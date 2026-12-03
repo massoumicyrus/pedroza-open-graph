@@ -126,6 +126,8 @@ w('| `MANIFEST.sha256` | SHA-256 of every file under `data/`. Check with `shasum
 w('| `tools/export.py` | The program that produced `data/` from the build\'s store. |')
 w('| `graph/` | The same objects as linked Markdown + JSON pages; see graph/README.md. |')
 w('| `GUIDE.md` | Plain-language guide. |')
+w('| `CONTRACTS.md` | 44 REST calls, least to most complex, each with the exact request and its live reply; contracts/sheet.gs runs them from a Google Sheet |')
+w('| `sources/` | Copies of records agencies released for the graph\'s records requests (Form 700s, the FPPC advice chain, the Walt Ranch grant file, a Cal-Access extract). Each is the `public_copy` of a `doc:<sha256>` object; check with `cd sources && shasum -a 256 -c SHA256SUMS`. See sources/README.md. |')
 w('| `tools/tree.py`, `tools/blob.py` | Programs that write `graph/` and the single JSON file. |')
 w('| `tools/readme.py` | The program that wrote this README from `data/contract.json`. |')
 w('')
