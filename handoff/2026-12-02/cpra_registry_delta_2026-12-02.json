@@ -1,15 +1,512 @@
 {
- "_about": "Delta between the Pedroza graph request register (export revision 3860, live 4181; County numbers up to 26-1720) and the requester mailbox as of 2026-12-02. Every row is a request the graph lacks or a status change it does not show. Source ids are Gmail message or thread ids in [requester email].",
- "_as_of": "2026-12-02T20:45:00-08:00",
+ "_about": "Delta between the Pedroza graph request register (export revision 3860; County numbers up to 26-1720) and the requester mailbox and portals as of 2026-12-03 05:15 UTC. v2 adds the 2026-12-02 afternoon portal filings, County closures of withdrawn requests, and the four requests filed from the chat session under template 1.0.0.",
+ "_as_of": "2026-12-03T05:15:00Z",
  "_counts": {
-  "City of Napa | withdrawn": 15,
+  "City of Napa | closed_withdrawn": 15,
+  "City of Napa | filed": 10,
   "Napa County | amended": 7,
-  "Napa County | closed": 50,
-  "Napa County | filed": 17,
-  "Napa County | withdrawn": 46,
+  "Napa County | closed": 53,
+  "Napa County | closed_withdrawn": 32,
+  "Napa County | filed": 50,
+  "Napa County | withdrawn": 14,
   "emailed": 5
  },
  "portal_requests": [
+  {
+   "registry_id": "request:city-of-napa:26-741",
+   "agency": "City of Napa",
+   "number": "26-741",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-741-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:31:55Z",
+     "type": "closure",
+     "source": "gmail:1a237d01e93542c4"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-742",
+   "agency": "City of Napa",
+   "number": "26-742",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-742-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:32:13Z",
+     "type": "closure",
+     "source": "gmail:1a237d062795dfc8"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-743",
+   "agency": "City of Napa",
+   "number": "26-743",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-743-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:32:37Z",
+     "type": "closure",
+     "source": "gmail:1a237d0bf41d8cf0"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-744",
+   "agency": "City of Napa",
+   "number": "26-744",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-744-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:33:00Z",
+     "type": "closure",
+     "source": "gmail:1a237d118e8ee152"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-745",
+   "agency": "City of Napa",
+   "number": "26-745",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-745-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:33:33Z",
+     "type": "closure",
+     "source": "gmail:1a237d19ccafad9c"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-746",
+   "agency": "City of Napa",
+   "number": "26-746",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-746-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:33:49Z",
+     "type": "closure",
+     "source": "gmail:1a237d1d8dc554cc"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-747",
+   "agency": "City of Napa",
+   "number": "26-747",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-747-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:34:03Z",
+     "type": "closure",
+     "source": "gmail:1a237d21002e130e"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-748",
+   "agency": "City of Napa",
+   "number": "26-748",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-748-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:34:15Z",
+     "type": "closure",
+     "source": "gmail:1a237d24055c6a8a"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-749",
+   "agency": "City of Napa",
+   "number": "26-749",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-749-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:34:29Z",
+     "type": "closure",
+     "source": "gmail:1a237d276702ccdd"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-750",
+   "agency": "City of Napa",
+   "number": "26-750",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-750-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:34:45Z",
+     "type": "closure",
+     "source": "gmail:1a237d2b626fcfef"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-751",
+   "agency": "City of Napa",
+   "number": "26-751",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-751-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:34:56Z",
+     "type": "closure",
+     "source": "gmail:1a237d2e0683e642"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-752",
+   "agency": "City of Napa",
+   "number": "26-752",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-752-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:35:15Z",
+     "type": "closure",
+     "source": "gmail:1a237d32a92c22dd"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-753",
+   "agency": "City of Napa",
+   "number": "26-753",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-753-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:35:27Z",
+     "type": "closure",
+     "source": "gmail:1a237d35850e9a50"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-754",
+   "agency": "City of Napa",
+   "number": "26-754",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-754-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:35:44Z",
+     "type": "closure",
+     "source": "gmail:1a237d39c02df1c4"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-755",
+   "agency": "City of Napa",
+   "number": "26-755",
+   "status": "closed_withdrawn",
+   "events": [
+    {
+     "at": "2026-12-01",
+     "type": "filed",
+     "source": "NextRequest submission notification"
+    },
+    {
+     "at": "2026-12-02T11:56:00Z",
+     "type": "withdrawal",
+     "source": "requester note posted to cityofnapaca_26-755-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:35:59Z",
+     "type": "closure",
+     "source": "gmail:1a237d3d6516f21c"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-758",
+   "agency": "City of Napa",
+   "number": "26-758",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T22:21:18Z",
+     "type": "filed",
+     "source": "gmail:1a238d90c0345cf5",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-760",
+   "agency": "City of Napa",
+   "number": "26-760",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:08:35Z",
+     "type": "filed",
+     "source": "gmail:1a2390456cf9a002",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-761",
+   "agency": "City of Napa",
+   "number": "26-761",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:11:35Z",
+     "type": "filed",
+     "source": "gmail:1a239071786beae7",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-762",
+   "agency": "City of Napa",
+   "number": "26-762",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:12:57Z",
+     "type": "filed",
+     "source": "gmail:1a2390855dcfcc53",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-763",
+   "agency": "City of Napa",
+   "number": "26-763",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:14:17Z",
+     "type": "filed",
+     "source": "gmail:1a23909904391f91",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-764",
+   "agency": "City of Napa",
+   "number": "26-764",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:15:40Z",
+     "type": "filed",
+     "source": "gmail:1a2390ad399f3596",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-765",
+   "agency": "City of Napa",
+   "number": "26-765",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:17:08Z",
+     "type": "filed",
+     "source": "gmail:1a2390c29e63dce1",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-766",
+   "agency": "City of Napa",
+   "number": "26-766",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:18:35Z",
+     "type": "filed",
+     "source": "gmail:1a2390d806aac732",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-767",
+   "agency": "City of Napa",
+   "number": "26-767",
+   "status": "filed",
+   "title": "Elder-abuse reports and the duties of officials who receive them (wording held privately in the graph)",
+   "template_version": "1.0.0",
+   "department": null,
+   "wording_ref": "handoff/2026-12-02/filed/",
+   "draft_ref": "document:draft-elder-abuse-officials-duties-cpra-20261202",
+   "events": [
+    {
+     "at": "2026-12-03T05:12:04Z",
+     "type": "filed",
+     "source": "gmail:1a23a511e49b6ff9",
+     "channel": "NextRequest portal, no address fields"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:city-of-napa:26-768",
+   "agency": "City of Napa",
+   "number": "26-768",
+   "status": "filed",
+   "title": "J4: settlements and outside counsel where officials were defendants; Gov. Code 910 claims register and notices of action, FY2016-17 to FY2025-26",
+   "template_version": "1.0.0",
+   "department": null,
+   "wording_ref": "handoff/2026-12-02/filed/",
+   "draft_ref": "document:juxtaposition-requests-20261202#J4",
+   "events": [
+    {
+     "at": "2026-12-03T05:12:36Z",
+     "type": "filed",
+     "source": "gmail:1a23a519c5d43bca",
+     "channel": "NextRequest portal, no address fields"
+    }
+   ]
+  },
   {
    "registry_id": "request:napa-county:26-1525",
    "agency": "Napa County",
@@ -584,6 +1081,19 @@
    ]
   },
   {
+   "registry_id": "request:napa-county:26-1607",
+   "agency": "Napa County",
+   "number": "26-1607",
+   "status": "closed",
+   "events": [
+    {
+     "at": "2026-12-03T00:00:09Z",
+     "type": "closure",
+     "source": "gmail:1a239338cbd2b0da"
+    }
+   ]
+  },
+  {
    "registry_id": "request:napa-county:26-1609",
    "agency": "Napa County",
    "number": "26-1609",
@@ -1023,7 +1533,7 @@
    "registry_id": "request:napa-county:26-1856",
    "agency": "Napa County",
    "number": "26-1856",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1034,6 +1544,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1856-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:57:33Z",
+     "type": "closure",
+     "source": "gmail:1a237b0a530ee238"
     }
    ]
   },
@@ -1041,7 +1556,7 @@
    "registry_id": "request:napa-county:26-1857",
    "agency": "Napa County",
    "number": "26-1857",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1052,6 +1567,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1857-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:58:13Z",
+     "type": "closure",
+     "source": "gmail:1a237b1415394b23"
     }
    ]
   },
@@ -1059,7 +1579,7 @@
    "registry_id": "request:napa-county:26-1858",
    "agency": "Napa County",
    "number": "26-1858",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1070,6 +1590,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1858-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:57:59Z",
+     "type": "closure",
+     "source": "gmail:1a237b10cf1e15af"
     }
    ]
   },
@@ -1077,7 +1602,7 @@
    "registry_id": "request:napa-county:26-1859",
    "agency": "Napa County",
    "number": "26-1859",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1088,6 +1613,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1859-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:57:08Z",
+     "type": "closure",
+     "source": "gmail:1a237b04339598a4"
     }
    ]
   },
@@ -1095,7 +1625,7 @@
    "registry_id": "request:napa-county:26-1860",
    "agency": "Napa County",
    "number": "26-1860",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1106,6 +1636,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1860-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:57:45Z",
+     "type": "closure",
+     "source": "gmail:1a237b0d46cfae02"
     }
    ]
   },
@@ -1113,7 +1648,7 @@
    "registry_id": "request:napa-county:26-1861",
    "agency": "Napa County",
    "number": "26-1861",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1124,6 +1659,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1861-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:57:23Z",
+     "type": "closure",
+     "source": "gmail:1a237b07e8761741"
     }
    ]
   },
@@ -1131,7 +1671,7 @@
    "registry_id": "request:napa-county:26-1862",
    "agency": "Napa County",
    "number": "26-1862",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1142,6 +1682,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1862-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:58:24Z",
+     "type": "closure",
+     "source": "gmail:1a237b16d822fdb8"
     }
    ]
   },
@@ -1149,7 +1694,7 @@
    "registry_id": "request:napa-county:26-1863",
    "agency": "Napa County",
    "number": "26-1863",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1160,6 +1705,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1863-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:58:33Z",
+     "type": "closure",
+     "source": "gmail:1a237b1912247926"
     }
    ]
   },
@@ -1167,7 +1717,7 @@
    "registry_id": "request:napa-county:26-1864",
    "agency": "Napa County",
    "number": "26-1864",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1178,6 +1728,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1864-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:58:48Z",
+     "type": "closure",
+     "source": "gmail:1a237b1cc1784c1e"
     }
    ]
   },
@@ -1204,7 +1759,7 @@
    "registry_id": "request:napa-county:26-1866",
    "agency": "Napa County",
    "number": "26-1866",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1215,6 +1770,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1866-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:59:05Z",
+     "type": "closure",
+     "source": "gmail:1a237b20ca84bf8a"
     }
    ]
   },
@@ -1222,7 +1782,7 @@
    "registry_id": "request:napa-county:26-1867",
    "agency": "Napa County",
    "number": "26-1867",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1233,6 +1793,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1867-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:59:21Z",
+     "type": "closure",
+     "source": "gmail:1a237b24b45038fd"
     }
    ]
   },
@@ -1240,7 +1805,7 @@
    "registry_id": "request:napa-county:26-1868",
    "agency": "Napa County",
    "number": "26-1868",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1251,6 +1816,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1868-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:59:31Z",
+     "type": "closure",
+     "source": "gmail:1a237b27222250a7"
     }
    ]
   },
@@ -1258,7 +1828,7 @@
    "registry_id": "request:napa-county:26-1869",
    "agency": "Napa County",
    "number": "26-1869",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1269,6 +1839,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1869-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:03:53Z",
+     "type": "closure",
+     "source": "gmail:1a237b6718ec1562"
     }
    ]
   },
@@ -1276,7 +1851,7 @@
    "registry_id": "request:napa-county:26-1870",
    "agency": "Napa County",
    "number": "26-1870",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1287,6 +1862,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1870-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:59:48Z",
+     "type": "closure",
+     "source": "gmail:1a237b2b3b7f8465"
     }
    ]
   },
@@ -1294,7 +1874,7 @@
    "registry_id": "request:napa-county:26-1871",
    "agency": "Napa County",
    "number": "26-1871",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1305,6 +1885,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1871-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:04:23Z",
+     "type": "closure",
+     "source": "gmail:1a237b6e6ec0cee6"
     }
    ]
   },
@@ -1312,7 +1897,7 @@
    "registry_id": "request:napa-county:26-1872",
    "agency": "Napa County",
    "number": "26-1872",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1323,6 +1908,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1872-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:00:56Z",
+     "type": "closure",
+     "source": "gmail:1a237b3bf994ac1b"
     }
    ]
   },
@@ -1330,7 +1920,7 @@
    "registry_id": "request:napa-county:26-1873",
    "agency": "Napa County",
    "number": "26-1873",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1341,6 +1931,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1873-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:04:33Z",
+     "type": "closure",
+     "source": "gmail:1a237b70eb556336"
     }
    ]
   },
@@ -1348,7 +1943,7 @@
    "registry_id": "request:napa-county:26-1874",
    "agency": "Napa County",
    "number": "26-1874",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1359,6 +1954,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1874-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:00:43Z",
+     "type": "closure",
+     "source": "gmail:1a237b38c32d8db4"
     }
    ]
   },
@@ -1366,7 +1966,7 @@
    "registry_id": "request:napa-county:26-1875",
    "agency": "Napa County",
    "number": "26-1875",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1377,6 +1977,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1875-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:04:47Z",
+     "type": "closure",
+     "source": "gmail:1a237b743b104e6e"
     }
    ]
   },
@@ -1384,7 +1989,7 @@
    "registry_id": "request:napa-county:26-1876",
    "agency": "Napa County",
    "number": "26-1876",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1395,6 +2000,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1876-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:01:03Z",
+     "type": "closure",
+     "source": "gmail:1a237b3dbe11edf7"
     }
    ]
   },
@@ -1402,7 +2012,7 @@
    "registry_id": "request:napa-county:26-1877",
    "agency": "Napa County",
    "number": "26-1877",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1413,6 +2023,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1877-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:01:17Z",
+     "type": "closure",
+     "source": "gmail:1a237b40fcb04990"
     }
    ]
   },
@@ -1420,7 +2035,7 @@
    "registry_id": "request:napa-county:26-1878",
    "agency": "Napa County",
    "number": "26-1878",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1431,6 +2046,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1878-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:04:01Z",
+     "type": "closure",
+     "source": "gmail:1a237b690d686dbc"
     }
    ]
   },
@@ -1438,7 +2058,7 @@
    "registry_id": "request:napa-county:26-1879",
    "agency": "Napa County",
    "number": "26-1879",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1449,6 +2069,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1879-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:04:14Z",
+     "type": "closure",
+     "source": "gmail:1a237b6c2b4d53ab"
     }
    ]
   },
@@ -1456,7 +2081,7 @@
    "registry_id": "request:napa-county:26-1880",
    "agency": "Napa County",
    "number": "26-1880",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1467,6 +2092,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1880-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T17:04:59Z",
+     "type": "closure",
+     "source": "gmail:1a237b773d6dc520"
     }
    ]
   },
@@ -1474,7 +2104,7 @@
    "registry_id": "request:napa-county:26-1883",
    "agency": "Napa County",
    "number": "26-1883",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1485,6 +2115,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1883-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:54:38Z",
+     "type": "closure",
+     "source": "gmail:1a237adfb22229ed"
     }
    ]
   },
@@ -1492,7 +2127,7 @@
    "registry_id": "request:napa-county:26-1884",
    "agency": "Napa County",
    "number": "26-1884",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1503,6 +2138,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1884-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:54:29Z",
+     "type": "closure",
+     "source": "gmail:1a237add5a371238"
     }
    ]
   },
@@ -1510,7 +2150,7 @@
    "registry_id": "request:napa-county:26-1885",
    "agency": "Napa County",
    "number": "26-1885",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1521,6 +2161,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1885-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:54:20Z",
+     "type": "closure",
+     "source": "gmail:1a237adb369a0ec2"
     }
    ]
   },
@@ -1528,7 +2173,7 @@
    "registry_id": "request:napa-county:26-1886",
    "agency": "Napa County",
    "number": "26-1886",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1539,6 +2184,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1886-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:54:12Z",
+     "type": "closure",
+     "source": "gmail:1a237ad93e527da0"
     }
    ]
   },
@@ -1546,7 +2196,7 @@
    "registry_id": "request:napa-county:26-1887",
    "agency": "Napa County",
    "number": "26-1887",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1557,6 +2207,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1887-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:54:01Z",
+     "type": "closure",
+     "source": "gmail:1a237ad6bb53a241"
     }
    ]
   },
@@ -1564,7 +2219,7 @@
    "registry_id": "request:napa-county:26-1888",
    "agency": "Napa County",
    "number": "26-1888",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1575,6 +2230,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1888-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:53:51Z",
+     "type": "closure",
+     "source": "gmail:1a237ad4425611f1"
     }
    ]
   },
@@ -1654,7 +2314,7 @@
    "registry_id": "request:napa-county:26-1893",
    "agency": "Napa County",
    "number": "26-1893",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1665,6 +2325,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1893-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T15:19:11Z",
+     "type": "closure",
+     "source": "gmail:1a2375695cfc2c2d"
     }
    ]
   },
@@ -1816,7 +2481,7 @@
    "registry_id": "request:napa-county:26-1902",
    "agency": "Napa County",
    "number": "26-1902",
-   "status": "withdrawn",
+   "status": "closed_withdrawn",
    "events": [
     {
      "at": "2026-12-01",
@@ -1827,6 +2492,11 @@
      "at": "2026-12-02T11:56:00Z",
      "type": "withdrawal",
      "source": "requester note posted to countyofnapa_26-1902-requester-notes@inbound.nextrequest.com"
+    },
+    {
+     "at": "2026-12-02T16:51:29Z",
+     "type": "closure",
+     "source": "gmail:1a237ab199df99b1"
     }
    ]
   },
@@ -1867,272 +2537,512 @@
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-741",
-   "agency": "City of Napa",
-   "number": "26-741",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1911",
+   "agency": "Napa County",
+   "number": "26-1911",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T22:22:07Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
-    {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-741-requester-notes@inbound.nextrequest.com"
+     "source": "gmail:1a238d9cd34b8b80",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-742",
-   "agency": "City of Napa",
-   "number": "26-742",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1912",
+   "agency": "Napa County",
+   "number": "26-1912",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:08:54Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
-    {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-742-requester-notes@inbound.nextrequest.com"
+     "source": "gmail:1a23904a0bf6d38f",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-743",
-   "agency": "City of Napa",
-   "number": "26-743",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1913",
+   "agency": "Napa County",
+   "number": "26-1913",
+   "status": "closed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:10:39Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
+     "source": "gmail:1a239063c0464fef",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     },
     {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-743-requester-notes@inbound.nextrequest.com"
+     "at": "2026-12-03T00:18:19Z",
+     "type": "closure",
+     "source": "gmail:1a239442dda1c152"
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-744",
-   "agency": "City of Napa",
-   "number": "26-744",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1914",
+   "agency": "Napa County",
+   "number": "26-1914",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:12:10Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
-    {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-744-requester-notes@inbound.nextrequest.com"
+     "source": "gmail:1a239079e1f99b9f",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-745",
-   "agency": "City of Napa",
-   "number": "26-745",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1915",
+   "agency": "Napa County",
+   "number": "26-1915",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:13:36Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
-    {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-745-requester-notes@inbound.nextrequest.com"
+     "source": "gmail:1a23908ef05a1787",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-746",
-   "agency": "City of Napa",
-   "number": "26-746",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1916",
+   "agency": "Napa County",
+   "number": "26-1916",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:15:01Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
-    {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-746-requester-notes@inbound.nextrequest.com"
+     "source": "gmail:1a2390a395c47e7b",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-747",
-   "agency": "City of Napa",
-   "number": "26-747",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1917",
+   "agency": "Napa County",
+   "number": "26-1917",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:16:22Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
-    {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-747-requester-notes@inbound.nextrequest.com"
+     "source": "gmail:1a2390b77bbbb76f",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-748",
-   "agency": "City of Napa",
-   "number": "26-748",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1918",
+   "agency": "Napa County",
+   "number": "26-1918",
+   "status": "closed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:17:48Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
+     "source": "gmail:1a2390cc69051140",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     },
     {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-748-requester-notes@inbound.nextrequest.com"
+     "at": "2026-12-03T00:09:15Z",
+     "type": "closure",
+     "source": "gmail:1a2393be06824a14"
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-749",
-   "agency": "City of Napa",
-   "number": "26-749",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1919",
+   "agency": "Napa County",
+   "number": "26-1919",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:19:17Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
-    {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-749-requester-notes@inbound.nextrequest.com"
+     "source": "gmail:1a2390e225b580ff",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-750",
-   "agency": "City of Napa",
-   "number": "26-750",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1920",
+   "agency": "Napa County",
+   "number": "26-1920",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:20:40Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
-    {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-750-requester-notes@inbound.nextrequest.com"
+     "source": "gmail:1a2390f691710ac6",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-751",
-   "agency": "City of Napa",
-   "number": "26-751",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1921",
+   "agency": "Napa County",
+   "number": "26-1921",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:22:03Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
-    {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-751-requester-notes@inbound.nextrequest.com"
+     "source": "gmail:1a23910ace760117",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-752",
-   "agency": "City of Napa",
-   "number": "26-752",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1922",
+   "agency": "Napa County",
+   "number": "26-1922",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:23:29Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
-    {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-752-requester-notes@inbound.nextrequest.com"
+     "source": "gmail:1a23911fc7d5f8f1",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-753",
-   "agency": "City of Napa",
-   "number": "26-753",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1923",
+   "agency": "Napa County",
+   "number": "26-1923",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:24:54Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
-    {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-753-requester-notes@inbound.nextrequest.com"
+     "source": "gmail:1a2391348ec5f9fb",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-754",
-   "agency": "City of Napa",
-   "number": "26-754",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1924",
+   "agency": "Napa County",
+   "number": "26-1924",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:26:23Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
-    {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-754-requester-notes@inbound.nextrequest.com"
+     "source": "gmail:1a23914a12b97ae1",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
     }
    ]
   },
   {
-   "registry_id": "request:city-of-napa:26-755",
-   "agency": "City of Napa",
-   "number": "26-755",
-   "status": "withdrawn",
+   "registry_id": "request:napa-county:26-1925",
+   "agency": "Napa County",
+   "number": "26-1925",
+   "status": "filed",
    "events": [
     {
-     "at": "2026-12-01",
+     "at": "2026-12-02T23:28:37Z",
      "type": "filed",
-     "source": "NextRequest submission notification"
-    },
+     "source": "gmail:1a23916ae77d2c4c",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1926",
+   "agency": "Napa County",
+   "number": "26-1926",
+   "status": "filed",
+   "events": [
     {
-     "at": "2026-12-02T11:56:00Z",
-     "type": "withdrawal",
-     "source": "requester note posted to cityofnapaca_26-755-requester-notes@inbound.nextrequest.com"
+     "at": "2026-12-02T23:30:33Z",
+     "type": "filed",
+     "source": "gmail:1a2391871eedfca5",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1927",
+   "agency": "Napa County",
+   "number": "26-1927",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:32:09Z",
+     "type": "filed",
+     "source": "gmail:1a23919e8f9a3959",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1928",
+   "agency": "Napa County",
+   "number": "26-1928",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:33:54Z",
+     "type": "filed",
+     "source": "gmail:1a2391b8394d8655",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1929",
+   "agency": "Napa County",
+   "number": "26-1929",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:35:33Z",
+     "type": "filed",
+     "source": "gmail:1a2391d09443bce6",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1930",
+   "agency": "Napa County",
+   "number": "26-1930",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:37:25Z",
+     "type": "filed",
+     "source": "gmail:1a2391ebe2bdff84",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1931",
+   "agency": "Napa County",
+   "number": "26-1931",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:38:59Z",
+     "type": "filed",
+     "source": "gmail:1a239202dd1526ca",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1932",
+   "agency": "Napa County",
+   "number": "26-1932",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:40:29Z",
+     "type": "filed",
+     "source": "gmail:1a239218b253f422",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1933",
+   "agency": "Napa County",
+   "number": "26-1933",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:42:17Z",
+     "type": "filed",
+     "source": "gmail:1a239233317dfa0e",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1934",
+   "agency": "Napa County",
+   "number": "26-1934",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:43:55Z",
+     "type": "filed",
+     "source": "gmail:1a23924aeab2005d",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1935",
+   "agency": "Napa County",
+   "number": "26-1935",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:45:21Z",
+     "type": "filed",
+     "source": "gmail:1a239260221c286a",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1936",
+   "agency": "Napa County",
+   "number": "26-1936",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:46:58Z",
+     "type": "filed",
+     "source": "gmail:1a239277be4df18d",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1937",
+   "agency": "Napa County",
+   "number": "26-1937",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:48:34Z",
+     "type": "filed",
+     "source": "gmail:1a23928f25def9d5",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1938",
+   "agency": "Napa County",
+   "number": "26-1938",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:50:06Z",
+     "type": "filed",
+     "source": "gmail:1a2392a5aef65143",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1939",
+   "agency": "Napa County",
+   "number": "26-1939",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:52:20Z",
+     "type": "filed",
+     "source": "gmail:1a2392c661274561",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1940",
+   "agency": "Napa County",
+   "number": "26-1940",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:54:10Z",
+     "type": "filed",
+     "source": "gmail:1a2392e1110aa9fa",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1941",
+   "agency": "Napa County",
+   "number": "26-1941",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:55:45Z",
+     "type": "filed",
+     "source": "gmail:1a2392f860c81058",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1942",
+   "agency": "Napa County",
+   "number": "26-1942",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:57:21Z",
+     "type": "filed",
+     "source": "gmail:1a23930fe8b3ead2",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1943",
+   "agency": "Napa County",
+   "number": "26-1943",
+   "status": "filed",
+   "events": [
+    {
+     "at": "2026-12-02T23:58:58Z",
+     "type": "filed",
+     "source": "gmail:1a2393279a964d2c",
+     "note": "Filed 2026-12-02 afternoon outside this chat session; wording not captured (portal sign-in needed)."
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1945",
+   "agency": "Napa County",
+   "number": "26-1945",
+   "status": "filed",
+   "title": "Elder-abuse reports and the duties of officials who receive them (wording held privately in the graph)",
+   "template_version": "1.0.0",
+   "department": "Clerk of the Board of Supervisors",
+   "wording_ref": "handoff/2026-12-02/filed/",
+   "draft_ref": "document:draft-elder-abuse-officials-duties-cpra-20261202",
+   "events": [
+    {
+     "at": "2026-12-03T05:10:47Z",
+     "type": "filed",
+     "source": "gmail:1a23a4ff21601d5c",
+     "channel": "NextRequest portal, no address fields"
+    }
+   ]
+  },
+  {
+   "registry_id": "request:napa-county:26-1946",
+   "agency": "Napa County",
+   "number": "26-1946",
+   "status": "filed",
+   "title": "J4: settlements and outside counsel where officials were defendants; Gov. Code 910 claims register and notices of action, FY2016-17 to FY2025-26",
+   "template_version": "1.0.0",
+   "department": "Office of County Counsel",
+   "wording_ref": "handoff/2026-12-02/filed/",
+   "draft_ref": "document:juxtaposition-requests-20261202#J4",
+   "events": [
+    {
+     "at": "2026-12-03T05:11:22Z",
+     "type": "filed",
+     "source": "gmail:1a23a507bf190dd8",
+     "channel": "NextRequest portal, no address fields"
     }
    ]
   }
@@ -2205,5 +3115,11 @@
    "status": "filed_no_receipt",
    "note": "Personal records request. Details held privately in the graph. Predates template 1.0.0 and does not meet rule R1."
   }
+ ],
+ "_version": 2,
+ "_open_issues": [
+  "Wording of County 26-1911..1943 and City 26-758, 760..766 not captured: needs a signed-in portal read.",
+  "Withdrawn County requests 26-1889..1904 not yet observed closed in this pass (14 closure notices beyond the first 50 not paged).",
+  "26-1913 and 26-1918 closed within an hour of filing; reasons not read."
  ]
 }
