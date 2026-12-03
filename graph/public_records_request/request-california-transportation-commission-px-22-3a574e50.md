@@ -26,12 +26,20 @@
   "correspondence_id": "mail:0:1a1d5878ddaa8f85",
   "source_id": "source:mail:0:1a1d5878ddaa8f85",
   "type": "outbound_message"
+ },
+ {
+  "at": "2026-11-23T15:58:07Z",
+  "correspondence_id": "correspondence:gmail:1a20921177e3bc8b",
+  "source_id": "source:gmail:message:1a20921177e3bc8b",
+  "type": "agency_request_update"
  }
 ]
 ```
 
-- **latest_observed_state**: Sent by email — agency ID pending
-- **latest_state_note**: `null`
+- **latest_observed_state**: Agency update
+- **latest_state_note**: The California Transportation Commission said it has no responsive records for PX-22 as written and asked for specific project names or numbers and more precise dates.
+- **latest_status_at**: 2026-11-23T15:58:07Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20921177e3bc8b
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -170,8 +178,9 @@
 
 ## Links in (other → this)
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a20921177e3bc8b](../agency_request_update/correspondence-gmail-1a20921177e3bc8b-2c05c77a.md) `correspondence:gmail:1a20921177e3bc8b`
 - [mail:0:1a1d5878ddaa8f85](../outbound_message/mail-0-1a1d5878ddaa8f85-26689ee1.md) `mail:0:1a1d5878ddaa8f85`
 
 **related_to** (1)
@@ -186,3 +195,4 @@
 ## Edit history
 
 - 2026-11-16T07:53:40.947Z edit: Reconcile canonical request, dated agency evidence and return references.
+- 2026-12-03T03:58:33.084Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

@@ -2,7 +2,7 @@
 
 Every public object of the Pedroza / Napa graph has two files here: `<name>.md` to read and `<name>.json`
 for programs. Both list the object's relationships, and each relationship links to the other object's file,
-so you can follow the graph by clicking. Data version: dataset `2f6ed0c247e86b38de965ab61a751cf8dd88647a6b6416d84579fda864e0beb0`, live revision `3860`.
+so you can follow the graph by clicking. Data version: dataset `2f6ed0c247e86b38de965ab61a751cf8dd88647a6b6416d84579fda864e0beb0`, live revision `4181`.
 
 ## Find an object
 
@@ -37,7 +37,7 @@ relationship lists are in `data/edges.part-*.jsonl`.
 | Type | Objects | Folder |
 |---|---:|---|
 | `source_observation` | 140,727 | [_sheets/](_sheets/README.md) |
-| `fact` | 32,626 | [fact/](fact/README.md) |
+| `fact` | 32,627 | [fact/](fact/README.md) |
 | `source_value` | 23,185 | [_sheets/](_sheets/README.md) |
 | `matter` | 10,898 | [matter/](matter/README.md) |
 | `source_link_cited_by_workbook` | 4,867 | [source_link_cited_by_workbook/](source_link_cited_by_workbook/README.md) |
@@ -45,12 +45,12 @@ relationship lists are in `data/edges.part-*.jsonl`.
 | `document` | 2,244 | [document/](document/README.md) |
 | `person` | 1,823 | [person/](person/README.md) |
 | `source_content` | 1,424 | [source_content/](source_content/README.md) |
-| `organization` | 1,277 | [organization/](organization/README.md) |
+| `organization` | 1,278 | [organization/](organization/README.md) |
 | `site` | 672 | [site/](site/README.md) |
 | `entity` | 647 | [entity/](entity/README.md) |
 | `decision` | 555 | [decision/](decision/README.md) |
 | `thing` | 523 | [thing/](thing/README.md) |
-| `public_records_request` | 391 | [public_records_request/](public_records_request/README.md) |
+| `public_records_request` | 394 | [public_records_request/](public_records_request/README.md) |
 | `protocol_task` | 305 | [protocol_task/](protocol_task/README.md) |
 | `sheet_reported_task` | 288 | [sheet_reported_task/](sheet_reported_task/README.md) |
 | `company` | 282 | [company/](company/README.md) |
@@ -65,13 +65,15 @@ relationship lists are in `data/edges.part-*.jsonl`.
 | `agency_submission_receipt` | 81 | [agency_submission_receipt/](agency_submission_receipt/README.md) |
 | `outbound_message` | 66 | [outbound_message/](outbound_message/README.md) |
 | `records-custodian` | 60 | [records_custodian/](records_custodian/README.md) |
+| `released_agency_document` | 55 | [released_agency_document/](released_agency_document/README.md) |
 | `place` | 52 | [place/](place/README.md) |
 | `org` | 51 | [org/](org/README.md) |
 | `sheet_tab` | 48 | [sheet_tab/](sheet_tab/README.md) |
+| `agency_request_update` | 45 | [agency_request_update/](agency_request_update/README.md) |
 | `property` | 45 | [property/](property/README.md) |
 | `project` | 44 | [project/](project/README.md) |
 | `contract` | 43 | [contract/](contract/README.md) |
-| `released_agency_document` | 29 | [released_agency_document/](released_agency_document/README.md) |
+| `agency_release_notice` | 42 | [agency_release_notice/](agency_release_notice/README.md) |
 | `committee` | 27 | [committee/](committee/README.md) |
 | `article` | 25 | [article/](article/README.md) |
 | `operator` | 25 | [operator/](operator/README.md) |
@@ -81,21 +83,19 @@ relationship lists are in `data/edges.part-*.jsonl`.
 | `native_task` | 21 | [native_task/](native_task/README.md) |
 | `official_custodian` | 20 | [official_custodian/](official_custodian/README.md) |
 | `task` | 19 | [task/](task/README.md) |
+| `agency_closure_notice` | 18 | [agency_closure_notice/](agency_closure_notice/README.md) |
 | `water_right` | 18 | [water_right/](water_right/README.md) |
 | `resolution-task` | 16 | [resolution_task/](resolution_task/README.md) |
 | `firm` | 15 | [firm/](firm/README.md) |
 | `ontology` | 15 | [ontology/](ontology/README.md) |
 | `permit` | 15 | [permit/](permit/README.md) |
-| `agency_request_update` | 14 | [agency_request_update/](agency_request_update/README.md) |
 | `address-cluster` | 12 | [address_cluster/](address_cluster/README.md) |
-| `agency_closure_notice` | 12 | [agency_closure_notice/](agency_closure_notice/README.md) |
 | `google_workbook` | 12 | [google_workbook/](google_workbook/README.md) |
 | `production` | 12 | [production/](production/README.md) |
 | `statement` | 12 | [statement/](statement/README.md) |
 | `correspondence` | 11 | [correspondence/](correspondence/README.md) |
 | `official_public_source` | 11 | [official_public_source/](official_public_source/README.md) |
 | `trust` | 11 | [trust/](trust/README.md) |
-| `agency_release_notice` | 10 | [agency_release_notice/](agency_release_notice/README.md) |
 | `instrument` | 10 | [instrument/](instrument/README.md) |
 | `law/policy` | 10 | [law_policy/](law_policy/README.md) |
 | `secured-party` | 10 | [secured_party/](secured_party/README.md) |

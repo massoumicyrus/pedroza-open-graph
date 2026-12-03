@@ -35,6 +35,12 @@
   "correspondence_id": "mail:0:1a1d11fe5f761bf8",
   "source_id": "source:mail:0:1a1d11fe5f761bf8",
   "type": "agency_request_update"
+ },
+ {
+  "at": "2026-11-18T22:55:03Z",
+  "correspondence_id": "correspondence:gmail:1a1f0deece2ddaa1",
+  "source_id": "source:gmail:message:1a1f0deece2ddaa1",
+  "type": "agency_release_notice"
  }
 ]
 ```
@@ -169,8 +175,9 @@
 
 - [Production logs for past already-assembled records](../proposed_evidence_acquisition/acquisition-g082-b29445a5.md) `acquisition:G082`
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a1f0deece2ddaa1](../agency_release_notice/correspondence-gmail-1a1f0deece2ddaa1-d060f5b5.md) `correspondence:gmail:1a1f0deece2ddaa1`
 - [mail:0:1a1d11fe5f761bf8](../agency_request_update/mail-0-1a1d11fe5f761bf8-bef06b22.md) `mail:0:1a1d11fe5f761bf8`
 
 **related_to** (1)
@@ -187,3 +194,4 @@
 - 2026-11-16T07:54:03.835Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-21T00:57:23.275Z edit: Link the verified files released with the County notice for 26-1527.
 - 2026-11-21T02:25:29.903Z edit: Match the original agency notice to its existing canonical request and correspondence record: correspondence:gmail:1a1f0df2882f1bb7
+- 2026-12-03T02:35:51.248Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

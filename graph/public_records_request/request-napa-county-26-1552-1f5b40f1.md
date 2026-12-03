@@ -26,14 +26,20 @@
   "correspondence_id": "correspondence:gmail:1a1dc9c96f0d3bd5",
   "source_id": "gmail:primary:1a1dc9c96f0d3bd5",
   "type": "agency_request_update"
+ },
+ {
+  "at": "2026-11-23T23:53:59Z",
+  "correspondence_id": "correspondence:gmail:1a20ad4af602f306",
+  "source_id": "source:gmail:message:1a20ad4af602f306",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
-- **latest_observed_state**: Agency reports duplicate of request 26-1576; records being compiled
-- **latest_state_note**: `null`
-- **latest_status_at**: 2026-11-15T00:30:11.000Z
-- **latest_status_evidence_id**: correspondence:gmail:1a1dc9c96f0d3bd5
+- **latest_observed_state**: Records released
+- **latest_state_note**: Released public memo to Board of Supervisors re subpoena power and Agreement 8532 (12/19/2017 agenda) space license agreement with licensee The Meritage. Item 2 to be answered in request 26-1532. Concludes the request.
+- **latest_status_at**: 2026-11-23T23:53:59Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20ad4af602f306
 - **original_text**: 
 
 ```json
@@ -136,9 +142,10 @@
 
 ## Links in (other → this)
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
 - [(External Message Added) Napa County public records request #26-1552](../agency_request_update/correspondence-gmail-1a1dc9c96f0d3bd5-94a1c01e.md) `correspondence:gmail:1a1dc9c96f0d3bd5`
+- [correspondence:gmail:1a20ad4af602f306](../agency_release_notice/correspondence-gmail-1a20ad4af602f306-3d3a29aa.md) `correspondence:gmail:1a20ad4af602f306`
 
 **related_to** (1)
 
@@ -152,3 +159,4 @@
 ## Edit history
 
 - 2026-11-16T07:54:17.303Z edit: Reconcile canonical request, dated agency evidence and return references.
+- 2026-12-03T02:33:52.673Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

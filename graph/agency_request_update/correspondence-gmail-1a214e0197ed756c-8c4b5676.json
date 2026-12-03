@@ -1,0 +1,92 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a214e0197ed756c",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a214e0197ed756c",
+ "md": "graph/agency_request_update/correspondence-gmail-1a214e0197ed756c-8c4b5676.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a214e0197ed756c-8c4b5676.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a214e0197ed756c-8c4b5676.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "California State University, Office of the Chancellor",
+  "at": "2026-11-25T22:42:37Z",
+  "created_at": "2026-12-03T03:11:06.270Z",
+  "event": "agency_response",
+  "evidence_status": "source_reported",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T04:12:25.543Z",
+    "previous_hash": "673d57ad8d48045c580cb8a79eea8300eb6e19825498c36ffe0bd1fbdbf09de0",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a214e0197ed756c",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a214e0197ed756c",
+  "observed_details": "CSU acknowledged the requester's clarification of the all-records request about Bill Dodd and confirmed the revised search parameters.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a214e0197ed756c"
+   }
+  ],
+  "provider_message_id": "1a214e0197ed756c",
+  "quote": "CSU acknowledges your revised search",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a214e0197ed756c",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a214e0197ed756c",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-25T22:42:37Z",
+    "relation": "correspondence_for_request",
+    "to": "request:california-state-university-office-of-the-chancellor:request:dodd-csu-all"
+   }
+  ],
+  "request_id": "request:dodd-csu-all",
+  "request_ids": [
+   "request:dodd-csu-all"
+  ],
+  "src": "gmail:message:1a214e0197ed756c",
+  "subject": "RE: CPRA request — ALL retained Bill Dodd records [DODD-CSU-ALL]",
+  "title": "California State University, Office of the Chancellor — agency response request:dodd-csu-all",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:a760658ce08cad535888da9c720a3659cfe826b5a2810fab05e3be63a76c17c8",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-csu-all",
+     "name": "California State University Office of the Chancellor — DODD-CSU-ALL",
+     "path": "graph/public_records_request/request-dodd-csu-all-8df5f0c2.json",
+     "edge_id": "edge:293da0af273e40990d7c1d9828f975dfab8b57829c189d308c0c5f3fb20a508f",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

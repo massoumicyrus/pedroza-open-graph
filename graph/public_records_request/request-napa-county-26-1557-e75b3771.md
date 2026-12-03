@@ -26,13 +26,21 @@
   "correspondence_id": "mail:0:1a1ca69afadae5f3",
   "source_id": "source:mail:0:1a1ca69afadae5f3",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-11-20T23:50:58Z",
+  "correspondence_id": "correspondence:gmail:1a1fb5edae5a4171",
+  "source_id": "source:gmail:message:1a1fb5edae5a4171",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
 - **historical_artifact_ref**: sha256:1a46bc849b7c9faeb9b3be3554059375b9af0ced5af594de3019e52568b0578c
-- **latest_observed_state**: Submitted — receipt verified
-- **latest_state_note**: `null`
+- **latest_observed_state**: Records released
+- **latest_state_note**: Item 1: history of MTC appointments; refers to BOS agendas/minutes of 1/10/2017, 4/16/2019 and 2/7/2023.
+- **latest_status_at**: 2026-11-20T23:50:58Z
+- **latest_status_evidence_id**: correspondence:gmail:1a1fb5edae5a4171
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -150,8 +158,9 @@
 - [Regional allocation beneficiaries](../proposed_evidence_acquisition/acquisition-g062-706fbce5.md) `acquisition:G062`
 - [Transportation contractors and beneficiaries](../proposed_evidence_acquisition/acquisition-g063-67a48ab8.md) `acquisition:G063`
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a1fb5edae5a4171](../agency_release_notice/correspondence-gmail-1a1fb5edae5a4171-aa6e954e.md) `correspondence:gmail:1a1fb5edae5a4171`
 - [mail:0:1a1ca69afadae5f3](../agency_submission_receipt/mail-0-1a1ca69afadae5f3-794fb115.md) `mail:0:1a1ca69afadae5f3`
 
 **related_to** (1)
@@ -167,3 +176,4 @@
 
 - 2026-11-16T07:54:19.534Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-21T00:40:49.971Z edit: Link the verified files released with the County notice for 26-1557.
+- 2026-12-03T02:34:29.951Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

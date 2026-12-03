@@ -1,0 +1,92 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a22e77a9068cbc4",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a22e77a9068cbc4",
+ "md": "graph/agency_request_update/correspondence-gmail-1a22e77a9068cbc4-b3883caf.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a22e77a9068cbc4-b3883caf.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a22e77a9068cbc4-b3883caf.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "Sonoma-Marin Area Rail Transit District",
+  "at": "2026-11-30T21:58:35Z",
+  "created_at": "2026-12-03T02:57:25.265Z",
+  "event": "acknowledged",
+  "evidence_status": "source_reported",
+  "from_as_retained": "SMART Public Records Act Coordinator",
+  "id": "correspondence:gmail:1a22e77a9068cbc4",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a22e77a9068cbc4",
+  "observed_details": "SMART acknowledged the November 20, 2026 request for records on Senator Bill Dodd's SB 904 (sponsorship, amendments, the Geyserville station provision, the $75,000 bidding threshold, Measure B and Appendix C fiscal scenarios). It said records are being searched for and compiled, listed possible exemptions (including pending litigation, real-property acquisitions and trade secrets), and said it expects to respond with records and any duplication cost by December 14, 2026.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a22e77a9068cbc4"
+   }
+  ],
+  "provider_message_id": "1a22e77a9068cbc4",
+  "quote": "The District anticipates doing so by December 14, 2026.",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a22e77a9068cbc4",
+    "evidence_status": "verified_return_bytes",
+    "observed_at": "2026-11-30T21:58:35Z",
+    "relation": "has_attachment",
+    "to": "doc:43a3dd10f4bcb640fcf94531d8fe59a3ad21f1177544f207e68e41d4149486c6"
+   },
+   {
+    "evidence": "gmail:message:1a22e77a9068cbc4",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a22e77a9068cbc4",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-30T21:58:35Z",
+    "relation": "correspondence_for_request",
+    "to": "request:sonoma-marin-area-rail-transit-district:SMART-SB904-2026-11-20"
+   }
+  ],
+  "request_id": "request:sonoma-marin-area-rail-transit-district:SMART-SB904-2026-11-20",
+  "request_ids": [
+   "request:sonoma-marin-area-rail-transit-district:SMART-SB904-2026-11-20"
+  ],
+  "src": "gmail:message:1a22e77a9068cbc4",
+  "subject": "Re: Public Records Request dated November 20, 2026",
+  "title": "Sonoma-Marin Area Rail Transit District — acknowledged SMART-SB904-2026-11-20",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:657db2d30604e42a856f97a2fc54a9a110a193dbf5e3d6fcbab7fdce1a7b3f0d",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "has_attachment": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:43a3dd10f4bcb640fcf94531d8fe59a3ad21f1177544f207e68e41d4149486c6",
+     "name": "11.30.26 Response Letter.pdf",
+     "path": "graph/released_agency_document/doc-43a3dd10f4bcb640fcf94531d8fe59a3ad21f1177544f207e68e41d4-9d4d621e.json",
+     "edge_id": "edge:87f6e5d080a892af85f27cce12711bf67be4d37a58b4315443ae60c2ad6fb08b",
+     "evidence_status": "verified_return_bytes"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

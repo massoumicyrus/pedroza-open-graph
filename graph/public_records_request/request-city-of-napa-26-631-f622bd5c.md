@@ -26,13 +26,26 @@
   "correspondence_id": "mail:0:1a1cbe4b75828a2b",
   "source_id": "source:mail:0:1a1cbe4b75828a2b",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-11-24T00:32:54Z",
+  "correspondence_id": "correspondence:gmail:1a20af8626ad747a",
+  "source_id": "source:gmail:message:1a20af8626ad747a",
+  "type": "agency_request_update"
  }
 ]
 ```
 
 - **historical_artifact_ref**: sha256:30ce9aa69effc696cfe1c5ea3cce93de02d6ee4ece95b8fa10be57b6392ee5bd
-- **latest_observed_state**: Submitted — receipt verified
-- **latest_state_note**: `null`
+- **latest_observed_state**: Agency update
+- **latest_state_note**: 
+
+```
+Letter dated November 23, 2026 (attachment 'Cyrus Nov-26 Response.pdf', 82,441 bytes, sha256 ffc7ea3bc4f8d47728740a254ea812088b93d0c1322d5455cdd6727373ccd575). The City administratively consolidated 47 requests (26-617 through 26-704) into eight reference requests: 26-631 Alfredo Pedroza (26-617 through 26-631); 26-662 Cyrus Massoumi (26-661, 662); 26-665 Citywide Governance and Systems (26-656, 658, 659, 660, 663, 664, 665); 26-689 Michael Murray (26-641, 642, 647, 689); 26-699 Measure G / Harvest School (standalone); 26-700 NRWS Agreement 8687 (26-623, 625, 639, 640, 641, 647, 685, 690, 700); 26-703 Napa Pipe Project (26-619, 646, 703); 26-704 Public Officials (26-653, 655, 657, 701-704). The City states it is in possession of responsive records, will produce on a rolling basis, and expects initial review and distribution to be completed by approximately December 16, 2026. It reserves 
+```
+
+- **latest_status_at**: 2026-11-24T00:32:54Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20af8626ad747a
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -141,8 +154,9 @@
 
 ## Links in (other → this)
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a20af8626ad747a](../agency_request_update/correspondence-gmail-1a20af8626ad747a-a7047ace.md) `correspondence:gmail:1a20af8626ad747a`
 - [mail:0:1a1cbe4b75828a2b](../agency_submission_receipt/mail-0-1a1cbe4b75828a2b-dab0bfe8.md) `mail:0:1a1cbe4b75828a2b`
 
 **related_to** (1)
@@ -157,3 +171,4 @@
 ## Edit history
 
 - 2026-11-16T07:53:49.284Z edit: Reconcile canonical request, dated agency evidence and return references.
+- 2026-12-03T02:20:21.539Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

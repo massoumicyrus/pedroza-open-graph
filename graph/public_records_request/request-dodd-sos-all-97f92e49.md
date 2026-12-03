@@ -7,11 +7,40 @@
 - **id**: request:dodd-sos-all
 - **type**: public_records_request
 - **title**: California Secretary of State — DODD-SOS-ALL
+- **agency_case_numbers**: 
+
+```json
+[
+ "26-1243"
+]
+```
+
 - **agency_label**: California Secretary of State
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:49:14.410Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-25T19:29:06Z",
+  "correspondence_id": "correspondence:gmail:1a2142efe4989cea",
+  "source_id": "source:gmail:message:1a2142efe4989cea",
+  "type": "agency_release_notice"
+ }
+]
+```
+
 - **filing_id**: DODD-SOS-ALL
-- **latest_observed_state**: 2026-11-15 PT: provider delivered; agency case and records production pending
+- **latest_observed_state**: Records released
+- **latest_state_note**: 
+
+```
+The Secretary of State (its number 26-1243) produced a Cal-Access extract about Bill Dodd: 6,103 records (10 recipient-committee rows, 4,947 transaction filings, 1,146 filings) in one spreadsheet. It reported that the State Archives hold 13 undigitized banker's boxes of Dodd bill files and background materials, 2015–2024 (Minerva key 5931), available for in-person inspection. It declined the rest of the request as overbroad, citing Rogers v. Superior Court, and asked for a narrower request because business-entity records cannot be searched by individual names.
+```
+
+- **latest_status_at**: 2026-11-25T19:29:06Z
+- **latest_status_evidence_id**: correspondence:gmail:1a2142efe4989cea
 - **production_tracker**: 
 
 ```json
@@ -109,7 +138,15 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a2142efe4989cea](../agency_release_notice/correspondence-gmail-1a2142efe4989cea-9965ab69.md) `correspondence:gmail:1a2142efe4989cea`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
 
+
+## Edit history
+
+- 2026-12-03T03:54:44.220Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

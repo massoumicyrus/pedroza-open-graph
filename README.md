@@ -17,10 +17,10 @@ No account, key or password is needed to read or query anything here. Everything
 | Field | Value |
 |---|---|
 | Dataset revision (frozen partitions) | `2f6ed0c247e86b38de965ab61a751cf8dd88647a6b6416d84579fda864e0beb0` |
-| Live revision (edits on top) | `3860` |
+| Live revision (edits on top) | `4181` |
 | Store head written at | `2026-11-21T03:11:59.957Z` |
-| Public objects | 227,538 |
-| Public relationships (edges) | 495,692 |
+| Public objects | 227,638 |
+| Public relationships (edges) | 495,830 |
 | Identity aliases | 5,049 |
 | Objects withheld (marked private, or deleted) | 632,182 |
 | Root object | `ENT-PERSON-PEDROZA` (Alfredo Pedroza) |
@@ -100,6 +100,8 @@ edges = [json.loads(l) for f in sorted(glob.glob('data/edges.*.jsonl')) for l in
 | `tools/export.py` | The program that produced `data/` from the build's store. |
 | `graph/` | The same objects as linked Markdown + JSON pages; see graph/README.md. |
 | `GUIDE.md` | Plain-language guide. |
+| `CONTRACTS.md` | 44 REST calls, least to most complex, each with the exact request and its live reply; contracts/sheet.gs runs them from a Google Sheet |
+| `sources/` | Copies of records agencies released for the graph's records requests (Form 700s, the FPPC advice chain, the Walt Ranch grant file, a Cal-Access extract). Each is the `public_copy` of a `doc:<sha256>` object; check with `cd sources && shasum -a 256 -c SHA256SUMS`. See sources/README.md. |
 | `tools/tree.py`, `tools/blob.py` | Programs that write `graph/` and the single JSON file. |
 | `tools/readme.py` | The program that wrote this README from `data/contract.json`. |
 
@@ -169,7 +171,7 @@ Objects by type (176 types):
 | Type | Objects | File(s) |
 |---|---:|---|
 | `source_observation` | 140,727 | `objects/source_observation.part-001.jsonl`, `objects/source_observation.part-002.jsonl`, `objects/source_observation.part-003.jsonl`, `objects/source_observation.part-004.jsonl`, `objects/source_observation.part-005.jsonl`, `objects/source_observation.part-006.jsonl`, `objects/source_observation.part-007.jsonl` |
-| `fact` | 32,626 | `objects/fact.jsonl` |
+| `fact` | 32,627 | `objects/fact.jsonl` |
 | `source_value` | 23,185 | `objects/source_value.jsonl` |
 | `matter` | 10,898 | `objects/matter.jsonl` |
 | `source_link_cited_by_workbook` | 4,867 | `objects/source_link_cited_by_workbook.jsonl` |
@@ -177,12 +179,12 @@ Objects by type (176 types):
 | `document` | 2,244 | `objects/document.jsonl` |
 | `person` | 1,823 | `objects/person.jsonl` |
 | `source_content` | 1,424 | `objects/source_content.part-001.jsonl`, `objects/source_content.part-002.jsonl`, `objects/source_content.part-003.jsonl` |
-| `organization` | 1,277 | `objects/organization.jsonl` |
+| `organization` | 1,278 | `objects/organization.jsonl` |
 | `site` | 672 | `objects/site.jsonl` |
 | `entity` | 647 | `objects/entity.jsonl` |
 | `decision` | 555 | `objects/decision.jsonl` |
 | `thing` | 523 | `objects/thing.jsonl` |
-| `public_records_request` | 391 | `objects/public_records_request.jsonl` |
+| `public_records_request` | 394 | `objects/public_records_request.jsonl` |
 | `protocol_task` | 305 | `objects/protocol_task.jsonl` |
 | `sheet_reported_task` | 288 | `objects/sheet_reported_task.jsonl` |
 | `company` | 282 | `objects/company.jsonl` |
@@ -197,13 +199,15 @@ Objects by type (176 types):
 | `agency_submission_receipt` | 81 | `objects/agency_submission_receipt.jsonl` |
 | `outbound_message` | 66 | `objects/outbound_message.jsonl` |
 | `records-custodian` | 60 | `objects/records_custodian.jsonl` |
+| `released_agency_document` | 55 | `objects/released_agency_document.jsonl` |
 | `place` | 52 | `objects/place.jsonl` |
 | `org` | 51 | `objects/org.jsonl` |
 | `sheet_tab` | 48 | `objects/sheet_tab.jsonl` |
+| `agency_request_update` | 45 | `objects/agency_request_update.jsonl` |
 | `property` | 45 | `objects/property.jsonl` |
 | `project` | 44 | `objects/project.jsonl` |
 | `contract` | 43 | `objects/contract.jsonl` |
-| `released_agency_document` | 29 | `objects/released_agency_document.jsonl` |
+| `agency_release_notice` | 42 | `objects/agency_release_notice.jsonl` |
 | `committee` | 27 | `objects/committee.jsonl` |
 | `article` | 25 | `objects/article.jsonl` |
 | `operator` | 25 | `objects/operator.jsonl` |
@@ -213,21 +217,19 @@ Objects by type (176 types):
 | `native_task` | 21 | `objects/native_task.jsonl` |
 | `official_custodian` | 20 | `objects/official_custodian.jsonl` |
 | `task` | 19 | `objects/task.jsonl` |
+| `agency_closure_notice` | 18 | `objects/agency_closure_notice.jsonl` |
 | `water_right` | 18 | `objects/water_right.jsonl` |
 | `resolution-task` | 16 | `objects/resolution_task.jsonl` |
 | `firm` | 15 | `objects/firm.jsonl` |
 | `ontology` | 15 | `objects/ontology.jsonl` |
 | `permit` | 15 | `objects/permit.jsonl` |
-| `agency_request_update` | 14 | `objects/agency_request_update.jsonl` |
 | `address-cluster` | 12 | `objects/address_cluster.jsonl` |
-| `agency_closure_notice` | 12 | `objects/agency_closure_notice.jsonl` |
 | `google_workbook` | 12 | `objects/google_workbook.jsonl` |
 | `production` | 12 | `objects/production.jsonl` |
 | `statement` | 12 | `objects/statement.jsonl` |
 | `correspondence` | 11 | `objects/correspondence.jsonl` |
 | `official_public_source` | 11 | `objects/official_public_source.jsonl` |
 | `trust` | 11 | `objects/trust.jsonl` |
-| `agency_release_notice` | 10 | `objects/agency_release_notice.jsonl` |
 | `instrument` | 10 | `objects/instrument.jsonl` |
 | `law/policy` | 10 | `objects/law_policy.jsonl` |
 | `secured-party` | 10 | `objects/secured_party.jsonl` |
@@ -345,13 +347,13 @@ Objects by type (176 types):
 | `working_protocol_specification` | 1 | `objects/working_protocol_specification.jsonl` |
 | `zoning designation` | 1 | `objects/zoning_designation.jsonl` |
 
-Relationships by relation (1601 relations; those with 10 or more shown, all are in `data/contract.json`):
+Relationships by relation (1602 relations; those with 10 or more shown, all are in `data/contract.json`):
 
 | Relation | Edges |
 |---|---:|
 | `sourced_from` | 186,915 |
 | `in_case` | 154,348 |
-| `about` | 60,605 |
+| `about` | 60,641 |
 | `has_value` | 42,839 |
 | `decided_by_board_incl` | 10,793 |
 | `vote_aye` | 7,883 |
@@ -376,13 +378,13 @@ Relationships by relation (1601 relations; those with 10 or more shown, all are 
 | `donated_to` | 257 |
 | `filing_addresses_proposed_acquisition` | 244 |
 | `contributed` | 233 |
+| `correspondence_for_request` | 229 |
 | `payee_as_reported` | 228 |
 | `payer_as_reported` | 228 |
 | `addressed_to_custodian` | 191 |
-| `correspondence_for_request` | 175 |
 | `temporal_proximity_90d` | 127 |
+| `document_released_for_request` | 126 |
 | `vote_absent` | 120 |
-| `document_released_for_request` | 104 |
 | `subject_of_case_request` | 98 |
 | `names_item` | 80 |
 | `announces_release_of` | 75 |
@@ -395,6 +397,7 @@ Relationships by relation (1601 relations; those with 10 or more shown, all are 
 | `awarded_to` | 29 |
 | `decided_by` | 28 |
 | `owns` | 28 |
+| `has_attachment` | 26 |
 | `has_case_task` | 25 |
 | `vote_recused` | 22 |
 | `filed_with` | 21 |

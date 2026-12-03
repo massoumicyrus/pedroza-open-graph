@@ -26,12 +26,20 @@
   "correspondence_id": "mail:0:1a1d5876ab8f6614",
   "source_id": "source:mail:0:1a1d5876ab8f6614",
   "type": "outbound_message"
+ },
+ {
+  "at": "2026-11-23T17:13:15Z",
+  "correspondence_id": "correspondence:gmail:1a20965ef1c3aa11",
+  "source_id": "source:gmail:message:1a20965ef1c3aa11",
+  "type": "agency_request_update"
  }
 ]
 ```
 
-- **latest_observed_state**: Sent by email — agency ID pending
-- **latest_state_note**: `null`
+- **latest_observed_state**: Agency update
+- **latest_state_note**: NVTA asked the requester to state the date range for the PX-12 records (NVTA and Tax Agency actions and allocations) before it processes the request.
+- **latest_status_at**: 2026-11-23T17:13:15Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20965ef1c3aa11
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -172,8 +180,9 @@
 
 ## Links in (other → this)
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a20965ef1c3aa11](../agency_request_update/correspondence-gmail-1a20965ef1c3aa11-db338ad8.md) `correspondence:gmail:1a20965ef1c3aa11`
 - [mail:0:1a1d5876ab8f6614](../outbound_message/mail-0-1a1d5876ab8f6614-1f565e19.md) `mail:0:1a1d5876ab8f6614`
 
 **related_to** (1)
@@ -188,3 +197,4 @@
 ## Edit history
 
 - 2026-11-16T07:54:58.787Z edit: Reconcile canonical request, dated agency evidence and return references.
+- 2026-12-03T04:01:10.505Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

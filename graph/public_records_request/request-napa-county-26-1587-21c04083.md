@@ -28,12 +28,25 @@
   "correspondence_id": "mail:0:1a1d58a29bbf3e76",
   "source_id": "source:mail:0:1a1d58a29bbf3e76",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-12-01T20:41:18Z",
+  "correspondence_id": "correspondence:gmail:1a2335723de61cc0",
+  "source_id": "source:gmail:message:1a2335723de61cc0",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
-- **latest_observed_state**: Filed — agency receipt verified
-- **latest_state_note**: `null`
+- **latest_observed_state**: Records released
+- **latest_state_note**: 
+
+```
+Contract master spreadsheet (tabs: contracts as entered; all contract numbers FY26 and prior; FY27). County logged contract numbers by approval level from FY2016: D = Department, C = CEO, B = Board of Supervisors. No export links the action; no procurement method; not maintained after later changes; no payment references.
+```
+
+- **latest_status_at**: 2026-12-01T20:41:18Z
+- **latest_status_evidence_id**: correspondence:gmail:1a2335723de61cc0
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -213,8 +226,9 @@
 
 ## Links in (other → this)
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a2335723de61cc0](../agency_release_notice/correspondence-gmail-1a2335723de61cc0-fee54e76.md) `correspondence:gmail:1a2335723de61cc0`
 - [mail:0:1a1d58a29bbf3e76](../agency_submission_receipt/mail-0-1a1d58a29bbf3e76-8f10f0b3.md) `mail:0:1a1d58a29bbf3e76`
 
 **related_to** (1)
@@ -229,3 +243,4 @@
 ## Edit history
 
 - 2026-11-16T07:54:35.204Z edit: Reconcile canonical request, dated agency evidence and return references.
+- 2026-12-03T02:26:51.189Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

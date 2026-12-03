@@ -29,6 +29,12 @@
   "correspondence_id": "correspondence:gmail:1a1e469c4fededb3",
   "source_id": "gmail:primary:1a1e469c4fededb3",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-11-24T17:20:20Z",
+  "correspondence_id": "correspondence:gmail:1a20e92a31caab7f",
+  "source_id": "source:gmail:message:1a20e92a31caab7f",
+  "type": "agency_request_update"
  }
 ]
 ```
@@ -41,8 +47,10 @@
 }
 ```
 
-- **latest_observed_state**: Submitted; agency acknowledgment verified; determination and substantive records production pending
-- **latest_status_at**: 2026-11-16T12:51:38.000Z
+- **latest_observed_state**: Agency update
+- **latest_state_note**: Records relating to Vinedos LLC are subject to a statutory fee (Gov. Code 7922.530(a)) and property-owner authorization is required on the attached agent authorization form.
+- **latest_status_at**: 2026-11-24T17:20:20Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20e92a31caab7f
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -149,6 +157,10 @@
 - [Napa County historical decision inventory and adversarial records audit](../task/task-napa-countywide-records-acquisition-2026-11-16-faee2f8f.md) `task:napa-countywide-records-acquisition-2026-11-16`
 - [Owner instruction to submit the discussed Napa County and City audit supplements](../task/task-owner-request-napa-county-city-supplements-20261116-ef907e21.md) `task:owner-request-napa-county-city-supplements-20261116`
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a20e92a31caab7f](../agency_request_update/correspondence-gmail-1a20e92a31caab7f-cada4943.md) `correspondence:gmail:1a20e92a31caab7f`
+
 **related_to** (2)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
@@ -158,3 +170,4 @@
 ## Edit history
 
 - 2026-11-16T14:05:02.586Z edit: Link exact request wording, original agency acknowledgments and owner instructions through shared canonical IDs
+- 2026-12-03T02:40:24.066Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

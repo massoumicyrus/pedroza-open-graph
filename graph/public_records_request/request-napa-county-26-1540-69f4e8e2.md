@@ -26,13 +26,21 @@
   "correspondence_id": "mail:0:1a1c920d5fc3e37d",
   "source_id": "source:mail:0:1a1c920d5fc3e37d",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-11-23T22:46:49Z",
+  "correspondence_id": "correspondence:gmail:1a20a972c5c16959",
+  "source_id": "source:gmail:message:1a20a972c5c16959",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
 - **historical_artifact_ref**: sha256:2cf65d72bc4c67c4be378f2670d59052c362e6b5e351d456f2b59114f7cc486a
-- **latest_observed_state**: Submitted — receipt verified
-- **latest_state_note**: `null`
+- **latest_observed_state**: Records released
+- **latest_state_note**: Released one scanned record; account numbers and signatures on personal checks redacted under Gov. Code 7922.000. Concludes the request.
+- **latest_status_at**: 2026-11-23T22:46:49Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20a972c5c16959
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -144,8 +152,9 @@
 
 - [Loans, guarantees and credit support](../proposed_evidence_acquisition/acquisition-g018-2456d61b.md) `acquisition:G018`
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a20a972c5c16959](../agency_release_notice/correspondence-gmail-1a20a972c5c16959-bccba651.md) `correspondence:gmail:1a20a972c5c16959`
 - [mail:0:1a1c920d5fc3e37d](../agency_submission_receipt/mail-0-1a1c920d5fc3e37d-80337b51.md) `mail:0:1a1c920d5fc3e37d`
 
 **related_to** (1)
@@ -160,3 +169,4 @@
 ## Edit history
 
 - 2026-11-16T07:54:10.166Z edit: Reconcile canonical request, dated agency evidence and return references.
+- 2026-12-03T02:40:00.501Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

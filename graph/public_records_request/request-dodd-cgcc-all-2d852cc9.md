@@ -11,8 +11,24 @@
 - **campaign**: dodd-records-2026-11-15
 - **coverage_note**: Response statements, receipt, production and requested-scope completeness remain separate. See linked original correspondence.
 - **created_at**: 2026-11-16T10:51:33.817Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-25T17:15:36Z",
+  "correspondence_id": "correspondence:gmail:1a213b4b1c3f64bf",
+  "source_id": "source:gmail:message:1a213b4b1c3f64bf",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-CGCC-ALL
-- **latest_observed_state**: The California Gambling Control Commission acknowledged receipt.
+- **latest_observed_state**: Agency update
+- **latest_state_note**: The California Gambling Control Commission answered the all-records request about William (Bill) Dodd, received Nov 16, 2026. The determination has not yet been read into the graph.
+- **latest_status_at**: 2026-11-25T17:15:36Z
+- **latest_status_evidence_id**: correspondence:gmail:1a213b4b1c3f64bf
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -124,6 +140,10 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a213b4b1c3f64bf](../agency_request_update/correspondence-gmail-1a213b4b1c3f64bf-79e54edd.md) `correspondence:gmail:1a213b4b1c3f64bf`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
@@ -133,3 +153,4 @@ Cyrus Massoumi
 
 - 2026-11-17T05:56:00.892Z edit: Reconcile the November 16 agency reply with the existing request
 - 2026-11-21T02:29:42.860Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T04:14:58.295Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

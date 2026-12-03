@@ -7,11 +7,40 @@
 - **id**: request:dodd-napaparks-all
 - **type**: public_records_request
 - **title**: Napa County Regional Park and Open Space District — DODD-NAPAPARKS-ALL
+- **agency_case_numbers**: 
+
+```json
+[
+ "PRA-20261115"
+]
+```
+
 - **agency_label**: Napa County Regional Park and Open Space District
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:54:29.106Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-12-02T22:01:14Z",
+  "correspondence_id": "correspondence:gmail:1a238c6d24fd5e3d",
+  "source_id": "source:gmail:message:1a238c6d24fd5e3d",
+  "type": "agency_release_notice"
+ }
+]
+```
+
 - **filing_id**: DODD-NAPAPARKS-ALL
-- **latest_observed_state**: 2026-11-15 PT: provider delivered; tracking matched; records production pending
+- **latest_observed_state**: Records released
+- **latest_state_note**: 
+
+```
+The Napa County Regional Park and Open Space District (request PRA-20261115, records about Bill Dodd) released its responsive records through a Box folder: email records plus a list of publicly available records with links, with private individuals' contact information redacted under Gov. Code 7927.700 and 7922.000, and declared the request concluded. On November 24 it had acknowledged the request and scheduled rolling production from December 2 to December 18, 2026. The folder's files have not yet been downloaded into the graph.
+```
+
+- **latest_status_at**: 2026-12-02T22:01:14Z
+- **latest_status_evidence_id**: correspondence:gmail:1a238c6d24fd5e3d
 - **production_tracker**: 
 
 ```json
@@ -111,7 +140,15 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a238c6d24fd5e3d](../agency_release_notice/correspondence-gmail-1a238c6d24fd5e3d-6c1c4ad5.md) `correspondence:gmail:1a238c6d24fd5e3d`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
 
+
+## Edit history
+
+- 2026-12-03T03:50:24.092Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

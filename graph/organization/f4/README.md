@@ -1,7 +1,8 @@
 # organization, group f4
 
-8 objects.
+9 objects.
 
+- [Altamura Company, LLC](org-altamura-company-llc-f4c3fba1.md) `org:altamura-company-llc`
 - [Amizetta Estate Family Winery](org-amizetta-estate-winery-f4873daf.md) `org:amizetta-estate-winery`
 - [CalEPA](agency-calepa-f41dc817.md) `agency-calepa`
 - [California County News](california-county-news-f4b4d221.md) `california-county-news`

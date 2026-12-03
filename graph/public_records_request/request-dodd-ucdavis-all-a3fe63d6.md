@@ -11,8 +11,24 @@
 - **campaign**: dodd-records-2026-11-15
 - **coverage_note**: Response statements, receipt, production and requested-scope completeness remain separate. See linked original correspondence.
 - **created_at**: 2026-11-16T10:55:24.604Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-23T17:00:25Z",
+  "correspondence_id": "correspondence:gmail:1a2095a12eeaf571",
+  "source_id": "source:gmail:message:1a2095a12eeaf571",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-UCDAVIS-ALL
-- **latest_observed_state**: UC Davis directed the requester to its records portal. A new filing remains unconfirmed.
+- **latest_observed_state**: Agency update
+- **latest_state_note**: UC Davis said it accepts electronic records requests only through its new online Records Request Portal, so the SB 442 project-file request must be filed again there.
+- **latest_status_at**: 2026-11-23T17:00:25Z
+- **latest_status_evidence_id**: correspondence:gmail:1a2095a12eeaf571
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -122,6 +138,10 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a2095a12eeaf571](../agency_request_update/correspondence-gmail-1a2095a12eeaf571-81cfb9e8.md) `correspondence:gmail:1a2095a12eeaf571`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
@@ -131,3 +151,4 @@ Cyrus Massoumi
 
 - 2026-11-17T05:39:31.596Z edit: Reconcile the November 16 agency reply with the existing request
 - 2026-11-21T02:19:30.028Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T04:13:59.001Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

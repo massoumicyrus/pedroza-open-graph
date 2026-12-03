@@ -1,0 +1,92 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a2095a12eeaf571",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a2095a12eeaf571",
+ "md": "graph/agency_request_update/correspondence-gmail-1a2095a12eeaf571-81cfb9e8.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a2095a12eeaf571-81cfb9e8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a2095a12eeaf571-81cfb9e8.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "University of California, Davis",
+  "at": "2026-11-23T17:00:25Z",
+  "created_at": "2026-12-03T03:13:45.480Z",
+  "event": "agency_response",
+  "evidence_status": "source_reported",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T04:13:40.172Z",
+    "previous_hash": "b1662478accbbbbde5f0dc0f9de13fae3ad07ac8d66dbf37efa857e9909b0bd2",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a2095a12eeaf571",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a2095a12eeaf571",
+  "observed_details": "UC Davis said it accepts electronic records requests only through its new online Records Request Portal, so the SB 442 project-file request must be filed again there.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a2095a12eeaf571"
+   }
+  ],
+  "provider_message_id": "1a2095a12eeaf571",
+  "quote": "electronic records requests will only be",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a2095a12eeaf571",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a2095a12eeaf571",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-23T17:00:25Z",
+    "relation": "correspondence_for_request",
+    "to": "request:university-of-california-davis:request:dodd-ucdavis-all"
+   }
+  ],
+  "request_id": "request:dodd-ucdavis-all",
+  "request_ids": [
+   "request:dodd-ucdavis-all"
+  ],
+  "src": "gmail:message:1a2095a12eeaf571",
+  "subject": "RE: CPRA | UC Davis Government and Community Relations | SB 442 project file",
+  "title": "University of California, Davis — agency response request:dodd-ucdavis-all",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:f14dd5d8c5490300837546b4cb79880551a53a2d6637a594e2579bc4bf53bb39",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-ucdavis-all",
+     "name": "University of California Davis — DODD-UCDAVIS-ALL",
+     "path": "graph/public_records_request/request-dodd-ucdavis-all-a3fe63d6.json",
+     "edge_id": "edge:b7bc9313fe60542f82d826371145b441132e09e0909dc61eb4fe85600d358354",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

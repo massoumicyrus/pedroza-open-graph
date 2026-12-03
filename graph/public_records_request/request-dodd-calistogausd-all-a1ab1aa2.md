@@ -7,11 +7,35 @@
 - **id**: request:dodd-calistogausd-all
 - **type**: public_records_request
 - **title**: Calistoga Joint Unified School District — DODD-CALISTOGAUSD-ALL
+- **agency_case_numbers**: 
+
+```json
+[
+ "26-27-12"
+]
+```
+
 - **agency_label**: Calistoga Joint Unified School District
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:54:47.723Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-12-02T22:30:54Z",
+  "correspondence_id": "correspondence:gmail:1a238e209b16a4f5",
+  "source_id": "source:gmail:message:1a238e209b16a4f5",
+  "type": "agency_closure_notice"
+ }
+]
+```
+
 - **filing_id**: DODD-CALISTOGAUSD-ALL
-- **latest_observed_state**: 2026-11-15 PT: provider delivered; tracking matched; records production pending
+- **latest_observed_state**: Closed by agency
+- **latest_state_note**: Calistoga Joint Unified School District answered the all-records request about Bill Dodd (its number 26-27-12): the District has no responsive records, and the response is complete.
+- **latest_status_at**: 2026-12-02T22:30:54Z
+- **latest_status_evidence_id**: correspondence:gmail:1a238e209b16a4f5
 - **production_tracker**: 
 
 ```json
@@ -111,7 +135,15 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a238e209b16a4f5](../agency_closure_notice/correspondence-gmail-1a238e209b16a4f5-003dd17e.md) `correspondence:gmail:1a238e209b16a4f5`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
 
+
+## Edit history
+
+- 2026-12-03T03:52:16.783Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

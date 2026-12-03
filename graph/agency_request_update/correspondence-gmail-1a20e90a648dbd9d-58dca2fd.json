@@ -1,0 +1,92 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a20e90a648dbd9d",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a20e90a648dbd9d",
+ "md": "graph/agency_request_update/correspondence-gmail-1a20e90a648dbd9d-58dca2fd.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a20e90a648dbd9d-58dca2fd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a20e90a648dbd9d-58dca2fd.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "California Transportation Commission",
+  "at": "2026-11-24T17:18:07Z",
+  "created_at": "2026-12-03T03:21:49.103Z",
+  "event": "acknowledged",
+  "evidence_status": "source_reported",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T04:18:15.206Z",
+    "previous_hash": "6fa5465a93e6cef59982222cb97684d85d85577eb5c9f2b00e0a175e39d5eef7",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a20e90a648dbd9d",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a20e90a648dbd9d",
+  "observed_details": "The California Transportation Commission said it has records responsive to the all-records request about Bill Dodd and will provide them by December 23, 2026.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a20e90a648dbd9d"
+   }
+  ],
+  "provider_message_id": "1a20e90a648dbd9d",
+  "quote": "The records will be made available to you no later than Wednesday, December 23",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a20e90a648dbd9d",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a20e90a648dbd9d",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-24T17:18:07Z",
+    "relation": "correspondence_for_request",
+    "to": "request:california-transportation-commission:request:dodd-ctc-all"
+   }
+  ],
+  "request_id": "request:dodd-ctc-all",
+  "request_ids": [
+   "request:dodd-ctc-all"
+  ],
+  "src": "gmail:message:1a20e90a648dbd9d",
+  "subject": "RE: CPRA request — ALL retained Bill Dodd records [DODD-CTC-ALL]",
+  "title": "California Transportation Commission — acknowledged request:dodd-ctc-all",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:f1bf7083ce11668ad9a76dcefe4ec35efd96f127ccf80671808e08108f4d2a75",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-ctc-all",
+     "name": "California Transportation Commission — DODD-CTC-ALL",
+     "path": "graph/public_records_request/request-dodd-ctc-all-e67e57f6.json",
+     "edge_id": "edge:dab0ca5721900ccb04f574599c35d16bb73c9a1345c0b0bb007f0eb7a6c7611e",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

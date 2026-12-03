@@ -19,13 +19,25 @@
   "correspondence_id": "correspondence:gmail:1a1d71d30d0d8be2",
   "source_id": "source:gmail:message:1a1d71d30d0d8be2",
   "type": "outbound_message"
+ },
+ {
+  "at": "2026-12-02T06:42:41Z",
+  "correspondence_id": "correspondence:gmail:1a2357dd9f2c9332",
+  "source_id": "source:gmail:message:1a2357dd9f2c9332",
+  "type": "agency_request_update"
  }
 ]
 ```
 
-- **latest_observed_state**: Sent — provider message observed; agency case number not evidenced
-- **latest_status_at**: 2026-11-13T22:52:56.000Z
-- **latest_status_evidence_id**: correspondence:gmail:1a1d71d30d0d8be2
+- **latest_observed_state**: Agency update
+- **latest_state_note**: 
+
+```
+Napa County Library searched its Napa Valley Register (NewsBank) database and could not locate a Local People for Balanced Leadership advertisement mentioning Alfredo Pedroza in the April 3, 2022 edition, including on adjacent dates. Its online Register archive runs only through 2020. The open question of where that advertisement ran remains unresolved.
+```
+
+- **latest_status_at**: 2026-12-02T06:42:41Z
+- **latest_status_evidence_id**: correspondence:gmail:1a2357dd9f2c9332
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -99,9 +111,10 @@
 
 ## Links in (other → this)
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
 - [Archive lookup — April 3, 2022 Napa Valley Register print edition (Murray-Archive)](../outbound_message/correspondence-gmail-1a1d71d30d0d8be2-aef547e5.md) `correspondence:gmail:1a1d71d30d0d8be2`
+- [correspondence:gmail:1a2357dd9f2c9332](../agency_request_update/correspondence-gmail-1a2357dd9f2c9332-1ff0dbc5.md) `correspondence:gmail:1a2357dd9f2c9332`
 
 **related_to** (1)
 
@@ -112,3 +125,4 @@
 
 - 2026-11-16T07:54:01.923Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-16T08:05:55.808Z edit: Complete the self-explaining owner request and agency request register.
+- 2026-12-03T02:51:40.282Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

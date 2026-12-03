@@ -1,0 +1,85 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a2357dd9f2c9332",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a2357dd9f2c9332",
+ "md": "graph/agency_request_update/correspondence-gmail-1a2357dd9f2c9332-1ff0dbc5.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a2357dd9f2c9332-1ff0dbc5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a2357dd9f2c9332-1ff0dbc5.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "Napa County Library",
+  "at": "2026-12-02T06:42:41Z",
+  "created_at": "2026-12-03T02:51:24.745Z",
+  "event": "no_records_located",
+  "evidence_status": "source_reported",
+  "from_as_retained": "Napa County Library reference staff",
+  "id": "correspondence:gmail:1a2357dd9f2c9332",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a2357dd9f2c9332",
+  "observed_details": "Napa County Library searched its Napa Valley Register (NewsBank) database and could not locate a Local People for Balanced Leadership advertisement mentioning Alfredo Pedroza in the April 3, 2022 edition, including on adjacent dates. Its online Register archive runs only through 2020. The open question of where that advertisement ran remains unresolved.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a2357dd9f2c9332"
+   }
+  ],
+  "provider_message_id": "1a2357dd9f2c9332",
+  "quote": "I don't see a Local People for Balanced Leadership advertisement mentioning Alfredo Pedroza.",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a2357dd9f2c9332",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "ENT-PERSON-PEDROZA"
+   },
+   {
+    "evidence": "gmail:message:1a2357dd9f2c9332",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-12-02T06:42:41Z",
+    "relation": "correspondence_for_request",
+    "to": "request:napa-county-library:Murray-Archive"
+   }
+  ],
+  "request_id": "request:napa-county-library:Murray-Archive",
+  "request_ids": [
+   "request:napa-county-library:Murray-Archive"
+  ],
+  "src": "gmail:message:1a2357dd9f2c9332",
+  "subject": "Re: Archive lookup — April 3, 2022 Napa Valley Register print edition [Murray-Archive]",
+  "title": "Napa County Library — no records located Murray-Archive",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d5dd5e6d86aeacd8c95fa7c8bf70f394e59398dee3843e0944b1bb4e8d855941",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county-library:Murray-Archive",
+     "name": "Archive lookup — April 3, 2022 Napa Valley Register print edition [Murray-Archive]",
+     "path": "graph/public_records_request/request-napa-county-library-murray-archive-44e8c584.json",
+     "edge_id": "edge:89209bce3ec844c27b8576909a416059091871ae048ffd86f829c84535936386",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

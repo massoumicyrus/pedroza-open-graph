@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a20a3df14ce2247",
+ "type": "agency_release_notice",
+ "name": "correspondence:gmail:1a20a3df14ce2247",
+ "md": "graph/agency_release_notice/correspondence-gmail-1a20a3df14ce2247-9acdc8f6.md",
+ "json": "graph/agency_release_notice/correspondence-gmail-1a20a3df14ce2247-9acdc8f6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_release_notice/correspondence-gmail-1a20a3df14ce2247-9acdc8f6.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "North Coast Regional Water Quality Control Board",
+  "at": "2026-11-23T21:09:17Z",
+  "created_at": "2026-12-03T03:04:41.287Z",
+  "event": "released",
+  "evidence_status": "source_reported",
+  "from_as_retained": "North Coast Water Board",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T04:03:21.424Z",
+    "previous_hash": "a5a34115c9e0dbb3db3bd0e9040e87b6e84a143d43dd9d89609dc9b014911af3",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a20a3df14ce2247",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a20a3df14ce2247",
+  "observed_details": "The North Coast Regional Water Board said it holds one document about Bill Dodd, the text of SB 901 (2017–18; forest and fuels management), which it attached.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a20a3df14ce2247"
+   }
+  ],
+  "provider_message_id": "1a20a3df14ce2247",
+  "quote": "North Coast Water Board staff have one document relative to Mr. Dodd",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a20a3df14ce2247",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a20a3df14ce2247",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-23T21:09:17Z",
+    "relation": "correspondence_for_request",
+    "to": "request:north-coast-regional-water-quality-control-board:request:dodd-water-r1-all"
+   }
+  ],
+  "released_document_count": 1,
+  "released_document_titles": [
+   "20170SB901_91.pdf"
+  ],
+  "request_id": "request:dodd-water-r1-all",
+  "request_ids": [
+   "request:dodd-water-r1-all"
+  ],
+  "retrieval_note": "The agency notice lists these file names. File bytes were not retrieved in this update; the release announcement alone does not prove what each file contains.",
+  "retrieval_state": "listed_in_release_notice_not_retrieved",
+  "src": "gmail:message:1a20a3df14ce2247",
+  "subject": "Your Public Records Act Request",
+  "title": "North Coast Regional Water Quality Control Board — released request:dodd-water-r1-all",
+  "type": "agency_release_notice",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:bd6a5066f1437797f60f8d7dedbb155e052a675d51c45a43674799750d3186c8",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-water-r1-all",
+     "name": "North Coast Regional Water Quality Control Board — DODD-WATER-R1-ALL",
+     "path": "graph/public_records_request/request-dodd-water-r1-all-f7c5ea9d.json",
+     "edge_id": "edge:4315dc156f5f3cb732859e753959aa2b60be00ca67e67f0f0ac08a99ea5545a5",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

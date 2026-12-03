@@ -94,8 +94,9 @@ Also recorded under: `company:hall-brambletree`, `company:hall-brambletree-assoc
 
 ## Links in (other → this)
 
-**about** (62)
+**about** (63)
 
+- [agency_update:gmail:1a1f526987b55a80](../agency_release_notice/agency-update-gmail-1a1f526987b55a80-76759d95.md) `agency_update:gmail:1a1f526987b55a80`
 - [alias_of](../fact/4b/fact-at01-f085-4bb178d7.md) `fact:AT01-F085`
 - [alias_of](../fact/84/fact-at01-f124-84230c69.md) `fact:AT01-F124`
 - [alias_of](../fact/08/fact-at01-f185-08f783e1.md) `fact:AT01-F185`

@@ -1,6 +1,6 @@
 # Type: public_records_request
 
-391 objects.
+394 objects.
 
 - [2018 Napa organics processing proposal and evaluation file](request-sonoma-county-waste-management-agency-new-091-81e57279.md) `request:sonoma-county-waste-management-agency:NEW-091`
 - [AAB adopted Findings of Fact, connected subset / AAB adopted Findings of Fact, full Murray tenure](request-napa-county-26-1655-bd1fdf19.md) `request:napa-county:26-1655`
@@ -223,6 +223,7 @@
 - [Lake County — DODD-LAKE-ALL](request-dodd-lake-all-37ac532b.md) `request:dodd-lake-all`
 - [Land-use, environmental, enforcement and tax decision registers](request-napa-county-26-1620-6c7cc709.md) `request:napa-county:26-1620`
 - [Levine Act (§ 84308) disclosure forms, 2023–2026](request-napa-county-26-1704-9702f094.md) `request:napa-county:26-1704`
+- [Lobbyist filer ID 1481091 (Alfredo Pedroza / AP Advisors LLC): registrations, Form 615 filing 3047128, suspension, ethics course and deficiency notices](request-california-secretary-of-state-political-reform-divis-54223752.md) `request:california-secretary-of-state-political-reform-division:LOBBY-1481091`
 - [Los Carneros Water District — DODD-CARNEROS-ALL](request-dodd-carneros-all-26b4b5e8.md) `request:dodd-carneros-all`
 - [MCE (Marin Clean Energy) — DODD-MCE-ALL](request-dodd-mce-all-3ed87a57.md) `request:dodd-mce-all`
 - [Mead & Hunt agreements, invoices, deliverables, 2018–2020](request-napa-county-26-1670-c177a072.md) `request:napa-county:26-1670`
@@ -239,6 +240,8 @@
 - [Napa County Airport APC federal grants and FBO compliance](request-faa-px-18-ec665666.md) `request:faa:PX-18`
 - [Napa County Mosquito Abatement District — DODD-MOSQUITO-ALL](request-dodd-mosquito-all-b7e022c0.md) `request:dodd-mosquito-all`
 - [Napa County Office of Education — DODD-NCOE-ALL](request-dodd-ncoe-all-80ef0822.md) `request:dodd-ncoe-all`
+- [Napa County public records request 26-1812](request-napa-county-26-1812-7a06844b.md) `request:napa-county:26-1812`
+- [Napa County public records request 26-1918](request-napa-county-26-1918-d7465431.md) `request:napa-county:26-1918`
 - [Napa County records request 26-1651](request-napa-county-26-1651-555a52f7.md) `request:napa-county:26-1651`
 - [Napa County Regional Park and Open Space District — DODD-NAPAPARKS-ALL](request-dodd-napaparks-all-86bc3eff.md) `request:dodd-napaparks-all`
 - [Napa County Resource Conservation District — DODD-NAPARCD-ALL](request-dodd-naparcd-all-0f31ff90.md) `request:dodd-naparcd-all`

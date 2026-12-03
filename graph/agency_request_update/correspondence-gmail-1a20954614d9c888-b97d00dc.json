@@ -1,0 +1,92 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a20954614d9c888",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a20954614d9c888",
+ "md": "graph/agency_request_update/correspondence-gmail-1a20954614d9c888-b97d00dc.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a20954614d9c888-b97d00dc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a20954614d9c888-b97d00dc.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "Napa County Mosquito Abatement District",
+  "at": "2026-11-23T16:54:10Z",
+  "created_at": "2026-12-03T03:18:18.110Z",
+  "event": "agency_response",
+  "evidence_status": "source_reported",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T04:16:25.399Z",
+    "previous_hash": "0661d90b77a6ea0aa579975a4e0c3374b5fe510002c3866fe2f9c980baa5a05b",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a20954614d9c888",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a20954614d9c888",
+  "observed_details": "The Napa County Mosquito Abatement District answered the request for records of transactions involving Bill Dodd, received Nov 16, 2026. The determination has not yet been read into the graph.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a20954614d9c888"
+   }
+  ],
+  "provider_message_id": "1a20954614d9c888",
+  "quote": "for any records of transactions involving Bill Dodd",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a20954614d9c888",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a20954614d9c888",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-23T16:54:10Z",
+    "relation": "correspondence_for_request",
+    "to": "request:napa-county-mosquito-abatement-district:request:dodd-mosquito-all"
+   }
+  ],
+  "request_id": "request:dodd-mosquito-all",
+  "request_ids": [
+   "request:dodd-mosquito-all"
+  ],
+  "src": "gmail:message:1a20954614d9c888",
+  "subject": "Re: CPRA request — ALL retained Bill Dodd records [DODD-MOSQUITO-ALL]",
+  "title": "Napa County Mosquito Abatement District — agency response request:dodd-mosquito-all",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:40ca426def263f55759ef0ca5a3532c3ce6fb9481c32be94c028fa8293f14431",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-mosquito-all",
+     "name": "Napa County Mosquito Abatement District — DODD-MOSQUITO-ALL",
+     "path": "graph/public_records_request/request-dodd-mosquito-all-b7e022c0.json",
+     "edge_id": "edge:264af4b24caf51f14bc6c12ceab08fdfdf1b3fa9f25edfda5e1566e8fb7d1ab5",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

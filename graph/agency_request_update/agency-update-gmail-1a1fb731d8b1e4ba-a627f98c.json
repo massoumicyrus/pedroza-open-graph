@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agency_update:gmail:1a1fb731d8b1e4ba",
+ "type": "agency_request_update",
+ "name": "agency_update:gmail:1a1fb731d8b1e4ba",
+ "md": "graph/agency_request_update/agency-update-gmail-1a1fb731d8b1e4ba-a627f98c.md",
+ "json": "graph/agency_request_update/agency-update-gmail-1a1fb731d8b1e4ba-a627f98c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/agency-update-gmail-1a1fb731d8b1e4ba-a627f98c.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "Sonoma State University",
+  "at": "2026-11-21T00:12:53Z",
+  "created_at": "2026-12-03T03:43:36.700Z",
+  "event": "clarification_requested",
+  "evidence_status": "source_reported",
+  "id": "agency_update:gmail:1a1fb731d8b1e4ba",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "agency_update:gmail:1a1fb731d8b1e4ba",
+  "observed_details": "Sonoma State University said the all-records request about Bill Dodd, as written, would require searching across hundreds of custodians, and asked the requester to narrow it.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a1fb731d8b1e4ba"
+   }
+  ],
+  "provider_message_id": "1a1fb731d8b1e4ba",
+  "quote": "As written, the request directs the University to search across hundreds of",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a1fb731d8b1e4ba",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a1fb731d8b1e4ba",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-21T00:12:53Z",
+    "relation": "correspondence_for_request",
+    "to": "request:dodd-sonomastate-all"
+   }
+  ],
+  "request_id": "request:dodd-sonomastate-all",
+  "request_ids": [
+   "request:dodd-sonomastate-all"
+  ],
+  "src": "gmail:message:1a1fb731d8b1e4ba",
+  "subject": "Re: CPRA request — ALL retained Bill Dodd records [DODD-SONOMASTATE-ALL]",
+  "title": "Sonoma State University — clarification requested request:dodd-sonomastate-all",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:46b832bf56f1cbe30c40ef4506214431b45fe0a62a94d16b84556aee30f28a03",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-sonomastate-all",
+     "name": "Sonoma State University — DODD-SONOMASTATE-ALL",
+     "path": "graph/public_records_request/request-dodd-sonomastate-all-387c9db5.json",
+     "edge_id": "edge:405ad88456e1834aacc2bbb1de08c77b49eedc37b79e9e3f1c07ebb096c94f5f",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

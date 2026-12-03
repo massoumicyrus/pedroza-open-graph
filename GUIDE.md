@@ -39,7 +39,7 @@ agency release it was taken from. It also says **how well it is supported**:
 - 10,898 county matters (the countywide list of board decisions) and 555 decisions examined in detail.
 - 1,823 people, about 1,900 companies, businesses and organizations, 209 donors, and 26 campaign committees.
 - 161 parcels, 2,257 licenses and 43 contracts.
-- 391 public-records requests and the agencies' replies, release notices and released documents.
+- 394 public-records requests and the agencies' replies, release notices and released documents.
 - 54 original documents (53 PDFs and one spreadsheet) that you can open directly.
 
 Most of the 227,538 objects are bookkeeping rather than real-world things. About 86% of them are rows read

@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a23461736c5e957",
+ "type": "agency_release_notice",
+ "name": "correspondence:gmail:1a23461736c5e957",
+ "md": "graph/agency_release_notice/correspondence-gmail-1a23461736c5e957-c8086a0b.md",
+ "json": "graph/agency_release_notice/correspondence-gmail-1a23461736c5e957-c8086a0b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_release_notice/correspondence-gmail-1a23461736c5e957-c8086a0b.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "Napa County",
+  "at": "2026-12-02T01:32:10Z",
+  "created_at": "2026-12-03T02:29:19.766Z",
+  "event": "released",
+  "evidence_status": "source_reported",
+  "id": "correspondence:gmail:1a23461736c5e957",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a23461736c5e957",
+  "observed_details": "Released 15 airport FBO RFP AIRPA001 records: proposer renderings and site plans (OA/Spector schemes A-C), J3 Jet submittal (redacted), NVA plan sets and proposal (redacted), and reference check summary.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a23461736c5e957"
+   }
+  ],
+  "provider_message_id": "1a23461736c5e957",
+  "quote": "Enclosed, please find a link to download records responsive to your request.",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a23461736c5e957",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-12-02T01:32:10Z",
+    "relation": "correspondence_for_request",
+    "to": "request:napa-county:26-1812"
+   }
+  ],
+  "released_document_count": 15,
+  "released_document_titles": [
+   "4e. OA Spector Rendering (pg 20).pdf",
+   "4f. OA Spector Rendering (pg 21).pdf",
+   "5a. OA 20200713_Site Plan_SchemeA_1-40_compressed.pdf",
+   "5b. OA 20200713_Site Plan_SchemeB_1-40_compressed.pdf",
+   "5c. OA 20200713_Site Plan_SchemeC_1-40_compressed.pdf",
+   "6. OA Specter Renderings.pdf",
+   "6. OA Site Plan Scheme A-C.pdf",
+   "J3 Jet_RFP_AIRPA001_Renderings.pdf",
+   "J3 Jet_RFP_AIRPA001_Submittal_Redacted.pdf",
+   "NVA 2020-03-16 24x36 Base Plan Set.pdf",
+   "NVA 2020-03-16 12x18 Base Plan Set.pdf",
+   "NVA 2020-03-16 24x36 Enhanced Plan Set.pdf",
+   "NVA 2020-03-16 12x18 Enhanced Plan Set.pdf",
+   "NVA Proposal RFP No AIRPA001_Redacted.pdf",
+   "Reference Check Summary (ONLINE).pdf"
+  ],
+  "request_id": "request:napa-county:26-1812",
+  "request_ids": [
+   "request:napa-county:26-1812"
+  ],
+  "retrieval_note": "The agency notice lists these file names. File bytes were not retrieved in this update; the release announcement alone does not prove what each file contains.",
+  "retrieval_state": "listed_in_release_notice_not_retrieved",
+  "src": "gmail:message:1a23461736c5e957",
+  "title": "Napa County — released 26-1812",
+  "type": "agency_release_notice",
+  "visibility": "public"
+ },
+ "out": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1812",
+     "name": "Napa County public records request 26-1812",
+     "path": "graph/public_records_request/request-napa-county-26-1812-7a06844b.json",
+     "edge_id": "edge:0eea19560efad4faf38982ebe7279d8cdfc683ea9163506c18e4eb40dac0cedd",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

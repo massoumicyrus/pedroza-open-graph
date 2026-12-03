@@ -1,6 +1,6 @@
 # fact, group c8
 
-131 objects.
+132 objects.
 
 - [abc_license](fact-sha256-5ea9efa3f365fae755a38ab98933b011296ace054014d541-c864e3b9.md) `fact:sha256:5ea9efa3f365fae755a38ab98933b011296ace054014d541d3e146b85b43cdde`
 - [abc_license_record](fact-vm16-lanea-00768-c89a4c33.md) `fact:vm16-laneA-00768`
@@ -79,6 +79,7 @@
 - [money_flow](fact-sha256-35ce09de2e5778f69f85039ff2d6882e174b8f0468908e12-c83e2285.md) `fact:sha256:35ce09de2e5778f69f85039ff2d6882e174b8f0468908e121bbeed5f7a7afb00`
 - [officer_of](fact-f-s0267-c8e4a851.md) `fact:F-S0267`
 - [officer_of](fact-f-s1283-c87f7f93.md) `fact:F-S1283`
+- [Pedroza and Gregory recused themselves on the OLE Health dental agreement](fact-974cc6519c794198-c828632e.md) `fact:974cc6519c794198`
 - [pedroza_recused](fact-sha256-620cbd4c70926c02e269fe18c8687c3c9d44f3515fe19c18-c8402cad.md) `fact:sha256:620cbd4c70926c02e269fe18c8687c3c9d44f3515fe19c1857d1070bf4c73bd0`
 - [press_claim_topic](fact-ep-f0093-c8ca7a63.md) `fact:EP-F0093`
 - [press_story_published](fact-ep-f0208-c8f7c35a.md) `fact:EP-F0208`

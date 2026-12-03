@@ -19,11 +19,26 @@
   "at": "2026-11-16T10:15:41+00:00",
   "correspondence_id": "correspondence:gmail:1a1e3dafccc9f5de",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-11-23T23:28:36Z",
+  "correspondence_id": "correspondence:gmail:1a20abd6e640971c",
+  "source_id": "source:gmail:message:1a20abd6e640971c",
+  "type": "agency_release_notice"
+ },
+ {
+  "at": "2026-11-30T18:49:56Z",
+  "correspondence_id": "correspondence:gmail:1a22dcad21b592c9",
+  "source_id": "source:gmail:message:1a22dcad21b592c9",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
-- **latest_observed_state**: Submitted — agency receipt verified; production pending
+- **latest_observed_state**: Records released
+- **latest_state_note**: Item 5: oaths of office for Supervisors Gallagher, Alessio, Cottrell, Manfree and Ramos.
+- **latest_status_at**: 2026-11-30T18:49:56Z
+- **latest_status_evidence_id**: correspondence:gmail:1a22dcad21b592c9
 - **portal_url**: https://countyofnapa.nextrequest.com/requests/26-1612
 - **prior_request_cross_references**: 
 
@@ -164,6 +179,11 @@ Please preserve the distinct scope of each category, custodian, date range, syst
 
 ## Links in (other → this)
 
+**correspondence_for_request** (2)
+
+- [correspondence:gmail:1a20abd6e640971c](../agency_release_notice/correspondence-gmail-1a20abd6e640971c-fbc01906.md) `correspondence:gmail:1a20abd6e640971c`
+- [correspondence:gmail:1a22dcad21b592c9](../agency_release_notice/correspondence-gmail-1a22dcad21b592c9-b09658b6.md) `correspondence:gmail:1a22dcad21b592c9`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
@@ -172,3 +192,5 @@ Please preserve the distinct scope of each category, custodian, date range, syst
 ## Edit history
 
 - 2026-11-16T10:56:18.836Z edit: Connect explicitly named supervisors using their existing IDs
+- 2026-12-03T02:37:03.883Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T02:38:13.454Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

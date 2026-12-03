@@ -18,6 +18,12 @@
     "correspondence_id": "mail:0:1a1ca68316632b0c",
     "source_id": "source:mail:0:1a1ca68316632b0c",
     "type": "agency_submission_receipt"
+   },
+   {
+    "at": "2026-11-24T00:37:21Z",
+    "correspondence_id": "correspondence:gmail:1a20afc633c5cd99",
+    "source_id": "source:gmail:message:1a20afc633c5cd99",
+    "type": "agency_closure_notice"
    }
   ],
   "historical_artifact_ref": "sha256:e0a54b7457c9e1a77425d6052cc6caa23a3cd6233d5071f303fe70d3b9361ca3",
@@ -27,11 +33,19 @@
     "at": "2026-11-16T07:53:43.904Z",
     "previous_hash": "587a48ed81771f5f4b90bd1d21c0bc10ab2fef8280db5a127d7eed26084c6b5e",
     "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-12-03T02:24:05.863Z",
+    "previous_hash": "a1c00b248381e46c8d0660adf8abba1bad8011034a2b55e7f0478a3f73ab92ed",
+    "reason": "Add agency correspondence received after live revision 3860 (mail update 2026-12-02)."
    }
   ],
   "id": "request:city-of-napa:26-617",
-  "latest_observed_state": "Submitted — receipt verified",
-  "latest_state_note": null,
+  "latest_observed_state": "Closed by agency",
+  "latest_state_note": "Closed with reason: REFERENCE REQUEST NUMBER 26-631. SEE \"DOCUMENTS\" SECTION",
+  "latest_status_at": "2026-11-24T00:37:21Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a20afc633c5cd99",
   "latest_status_evidence_ids": [
    "mail:0:1a1ca68316632b0c"
   ],
@@ -148,9 +162,16 @@
    ]
   },
   "correspondence_for_request": {
-   "count": 1,
-   "listed": 1,
+   "count": 2,
+   "listed": 2,
    "items": [
+    {
+     "id": "correspondence:gmail:1a20afc633c5cd99",
+     "name": "correspondence:gmail:1a20afc633c5cd99",
+     "path": "graph/agency_closure_notice/correspondence-gmail-1a20afc633c5cd99-e461931c.json",
+     "edge_id": "edge:d7bc0a3ff95be0554e910104fbc3712a4fb02ec5970f1eea2aebdca9d2134afb",
+     "evidence_status": "source_reported"
+    },
     {
      "id": "mail:0:1a1ca68316632b0c",
      "name": "mail:0:1a1ca68316632b0c",

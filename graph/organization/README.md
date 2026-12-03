@@ -1,6 +1,6 @@
 # Type: organization
 
-1277 objects, too many for one page, so they are split into 256 groups by the first two hex characters of sha256(id). Find one object by name with `grep` in [index.json](index.json) or `data/index.tsv`.
+1278 objects, too many for one page, so they are split into 256 groups by the first two hex characters of sha256(id). Find one object by name with `grep` in [index.json](index.json) or `data/index.tsv`.
 
 - [group 00](00/README.md) (5)
 - [group 01](01/README.md) (5)
@@ -246,7 +246,7 @@
 - [group f1](f1/README.md) (2)
 - [group f2](f2/README.md) (4)
 - [group f3](f3/README.md) (5)
-- [group f4](f4/README.md) (8)
+- [group f4](f4/README.md) (9)
 - [group f5](f5/README.md) (4)
 - [group f6](f6/README.md) (5)
 - [group f7](f7/README.md) (5)

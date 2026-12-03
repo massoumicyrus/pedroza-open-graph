@@ -1,14 +1,27 @@
 # Type: released_agency_document
 
-29 objects.
+55 objects.
 
+- [11.30.26 Response Letter.pdf](doc-43a3dd10f4bcb640fcf94531d8fe59a3ad21f1177544f207e68e41d4-9d4d621e.md) `doc:43a3dd10f4bcb640fcf94531d8fe59a3ad21f1177544f207e68e41d4149486c6`
+- [2026 11-30 PRA Resp Ltr - C Massoumi.pdf](doc-a50b13501342ebc36d0c2074355a17199f764f2517fefa97afbd2f0e-52ba208f.md) `doc:a50b13501342ebc36d0c2074355a17199f764f2517fefa97afbd2f0e53c234b2`
+- [22-144 Acquisition Invoice_cover sheet signed.pdf](released-document-9b5283878d972adac13c349df2fef8719fd5514285-17ec6217.md) `released_document:9b5283878d972adac13c349df2fef8719fd55142858cf90a066dfa2dd620c7ef`
+- [22-144 final.pdf](released-document-433b0e5fd79df3e62940aa1f70986b5f1515f54d46-d3577bab.md) `released_document:433b0e5fd79df3e62940aa1f70986b5f1515f54d46b9e09d689877ea8cb2e6b3`
 - [410 initial Feb 11 2015.pdf](source-nextrequest-document-74005128-255bcf98.md) `source:nextrequest:document:74005128`
 - [410 Initial Jan 30 2015.pdf](source-nextrequest-document-74005129-4766de87.md) `source:nextrequest:document:74005129`
 - [501  Initial Jan 30 2015.pdf](source-nextrequest-document-74005130-1db455d1.md) `source:nextrequest:document:74005130`
+- [Bill Dodd Request - PRA 26-1243.xlsx](doc-11365b71e0e07db3abeacfa76ef2c5d6ede8c2f822465b33f5e291b1-fbf2337a.md) `doc:11365b71e0e07db3abeacfa76ef2c5d6ede8c2f822465b33f5e291b1edf868b9`
 - [Call for Service.pdf](source-nextrequest-document-74008931-34a2a625.md) `source:nextrequest:document:74008931`
+- [Complete_with_DocuSign_22-144_Closure_Form.pdf](released-document-3aa5b4267045f9a3fcb885f9fec0d8606b239de23f-6e219a7f.md) `released_document:3aa5b4267045f9a3fcb885f9fec0d8606b239de23f20992ac1ad90ffe9030735`
+- [Complete_with_DocuSign_Completion_Letter.pdf](released-document-6bc864dad2a4a7da7b21f30ea5a1ffd1cf8ea89147-2b2ac232.md) `released_document:6bc864dad2a4a7da7b21f30ea5a1ffd1cf8ea891473626b450bea966af11cac7`
+- [CPRA ENF 2026-220 Cover Letter.pdf](doc-997ef2f4fcac0d458082b76cb0a071ffe13e5afb14e2042a2858cae4-534f48e1.md) `doc:997ef2f4fcac0d458082b76cb0a071ffe13e5afb14e2042a2858cae411da301e`
+- [CPRA ENF 2026-221 Cover Letter.pdf](doc-0a3a106725bb5c95b56c2b9a52c77b81f078c9d8f3da2df44f271d19-f6272d07.md) `doc:0a3a106725bb5c95b56c2b9a52c77b81f078c9d8f3da2df44f271d19fd7c0ab8`
+- [CPRA Response 2026-328.pdf](doc-420d52c7f28868e104605cb06689c583dd11bdf11ce505c4f648a458-5ade0468.md) `doc:420d52c7f28868e104605cb06689c583dd11bdf11ce505c4f648a458803142e9`
+- [DEED 2023-0008174.pdf](released-document-4e51a35dcf242c76ce14f6f40792f6a73892e6b690-b032827e.md) `released_document:4e51a35dcf242c76ce14f6f40792f6a73892e6b690d1bcbb7c9028c23fc72309`
 - [Dispatch (1).pdf](source-nextrequest-document-74074583-51e9e617.md) `source:nextrequest:document:74074583`
 - [Dispatch Rev-Exp Transaction 21-22.xlsx](source-nextrequest-document-74074587-66908a23.md) `source:nextrequest:document:74074587`
+- [FINAL BUYER STMT.pdf](released-document-24ec310e681fc46cf63c49c88b07550b597a2cd6fe-1b6b5dea.md) `released_document:24ec310e681fc46cf63c49c88b07550b597a2cd6fe24cbcad7447ab468199d5f`
 - [FY 21-22 Fully Executed Contract 170779B Amend 7.pdf](source-nextrequest-document-74074571-5f6116a6.md) `source:nextrequest:document:74074571`
+- [OTD 2023-0008175.pdf](released-document-8d65a1358b377e158164a57f18c37ad8398c1494e7-b57f53bc.md) `released_document:8d65a1358b377e158164a57f18c37ad8398c1494e755af78053b2ade74f5e8dc`
 - [Pedroza  Semi-Annual 460 Covering Jul 1- Dec 31, 2015.pdf](source-nextrequest-document-74005131-15d0909e.md) `source:nextrequest:document:74005131`
 - [Pedroza 460 Preelection Statement Covering April 24-May 21 2016 .pdf](source-nextrequest-document-74005133-c669e5bd.md) `source:nextrequest:document:74005133`
 - [Pedroza 460 Preelection Statement Covering Jan 1-April 23 2016.pdf](source-nextrequest-document-74005134-542d94d7.md) `source:nextrequest:document:74005134`
@@ -31,3 +44,16 @@
 - [Pedroza Semi Annual 460 Covering Jan 1-Jun 30 2018.pdf](source-nextrequest-document-74005152-80f0bfdd.md) `source:nextrequest:document:74005152`
 - [Pedroza Semi Annual 460 Covering Jul 1- Dec 31 2018.pdf](source-nextrequest-document-74005151-1d40b9d3.md) `source:nextrequest:document:74005151`
 - [Pedroza Semi-Annual 460 Covering Jan1- Jun 30, 2015.pdf](source-nextrequest-document-74005132-4a53d2df.md) `source:nextrequest:document:74005132`
+- [Pedroza_Alfredo_2018_Annual.pdf](doc-2a1c6698b72ce428362e144d1c47c5cbd675a63091fb14c77f9144ad-76ca73c9.md) `doc:2a1c6698b72ce428362e144d1c47c5cbd675a63091fb14c77f9144adde6f5df8`
+- [Pedroza_Alfredo_2019_Annual.pdf](doc-f7d1fc2ed79ea474f4ffe2d45ea27fa0cc1dce55a17ed08380b762d6-3c2d3b0b.md) `doc:f7d1fc2ed79ea474f4ffe2d45ea27fa0cc1dce55a17ed08380b762d68bd3fcfa`
+- [Pedroza_Alfredo_2019_Candidate.pdf](doc-115de4c2ab6009937c2a9fbe5cf447df00b39165a2003cfa1d823cd9-bd89edd9.md) `doc:115de4c2ab6009937c2a9fbe5cf447df00b39165a2003cfa1d823cd996bf4694`
+- [Pedroza_Alfredo_2020_Annual.pdf](doc-36b674a9a9135105b2bd6f8a2f089bd4c8edbb82495b876b794e11b6-b85779a4.md) `doc:36b674a9a9135105b2bd6f8a2f089bd4c8edbb82495b876b794e11b68fa87fdb`
+- [Pedroza_Alfredo_2021_Annual.pdf](doc-dcd74e9c61617b7948ba9e3b099f797f00202d31b64aa54699bc9586-7c550020.md) `doc:dcd74e9c61617b7948ba9e3b099f797f00202d31b64aa54699bc9586f781691a`
+- [Pedroza_Alfredo_2022_Annual.pdf](doc-26fa39c669367d0e1af882c5e11e08760c1316dce24aa51b0776da36-351e07cb.md) `doc:26fa39c669367d0e1af882c5e11e08760c1316dce24aa51b0776da368ec7dfb2`
+- [Pedroza_Alfredo_2023_Assuming.pdf](doc-cc7131d9d1fb932ea77b84a4008d25fc4b35a0fa9b403d97e75cc7fc-5e4b4c5e.md) `doc:cc7131d9d1fb932ea77b84a4008d25fc4b35a0fa9b403d97e75cc7fc2489523e`
+- [Pedroza_Alfredo_2024_Annual.pdf](doc-bdefc19a845460df8cd5c1fdcb4b7eb2bfa7088b27d7dcc10de94e64-f7adc535.md) `doc:bdefc19a845460df8cd5c1fdcb4b7eb2bfa7088b27d7dcc10de94e64a824d284`
+- [Pedroza_Alfredo_2024_Assuming.pdf](doc-f27228796d7938a6107b7bd1147d543ffc669dbb2791831c6cbc5f03-580f7125.md) `doc:f27228796d7938a6107b7bd1147d543ffc669dbb2791831c6cbc5f037b7fc80e`
+- [Pedroza_Alfredo_2024_Leaving.pdf](doc-f51c4c6e3f744c9d2e949c03dc1ff5da85e3bad4d9daa4fc45dd9964-78e86534.md) `doc:f51c4c6e3f744c9d2e949c03dc1ff5da85e3bad4d9daa4fc45dd996417b9af78`
+- [PRA 26-1227 Response.pdf](doc-6e803850c9a65e2fc32f2f6a24f4ccfd236a456d422c6a42e0d90dfd-34971edc.md) `doc:6e803850c9a65e2fc32f2f6a24f4ccfd236a456d422c6a42e0d90dfdc0d156cb`
+- [PROJECT_COMPLETION_AUDIT_signed.pdf](released-document-ef3f1846d110f67457600f8b3209eb725de1a28c50-9697e402.md) `released_document:ef3f1846d110f67457600f8b3209eb725de1a28c50c11be9a4c28e04a182c2f8`
+- [RE_ Supervisor Alfredo Pedroza_Redacted.pdf](doc-62567786fd0ba066989a2a7fef7b38e450ae64e6a0a6990cd8c8d1c0-9a142e71.md) `doc:62567786fd0ba066989a2a7fef7b38e450ae64e6a0a6990cd8c8d1c01adbeba8`

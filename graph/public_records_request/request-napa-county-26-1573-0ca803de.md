@@ -26,13 +26,21 @@
   "correspondence_id": "mail:0:1a1cbe38d9e2373e",
   "source_id": "source:mail:0:1a1cbe38d9e2373e",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-11-19T20:38:31Z",
+  "correspondence_id": "correspondence:gmail:1a1f588486818bc9",
+  "source_id": "source:gmail:message:1a1f588486818bc9",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
 - **historical_artifact_ref**: sha256:552a51d9ab4ec28faeaa4a141865809bea780fdb685439ae8086a61200b54b5a
-- **latest_observed_state**: Partial release notice — six items listed
-- **latest_state_note**: On November 16 the County listed six items and cited 26-1525 for part of the scope. The exact earlier coverage and underlying files remain unverified.
+- **latest_observed_state**: Records released
+- **latest_state_note**: Released two Legistar legislation detail reports (6/7/22 and 12/13/22).
+- **latest_status_at**: 2026-11-19T20:38:31Z
+- **latest_status_evidence_id**: correspondence:gmail:1a1f588486818bc9
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -159,8 +167,9 @@
 - [Runner-up / exclusion criteria](../proposed_evidence_acquisition/acquisition-g054-0d4ab45b.md) `acquisition:G054`
 - [FBO awarded and unsuccessful bidder chains](../proposed_evidence_acquisition/acquisition-g069-fbf3e64f.md) `acquisition:G069`
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a1f588486818bc9](../agency_release_notice/correspondence-gmail-1a1f588486818bc9-29cf7265.md) `correspondence:gmail:1a1f588486818bc9`
 - [mail:0:1a1cbe38d9e2373e](../agency_submission_receipt/mail-0-1a1cbe38d9e2373e-02882158.md) `mail:0:1a1cbe38d9e2373e`
 
 **related_to** (1)
@@ -179,3 +188,4 @@
 - 2026-11-18T08:42:32.848Z edit: Reconcile the dated agency release, routing or closure notice in the existing request archive.
 - 2026-11-21T00:48:54.714Z edit: Link the verified files released with the County notice for 26-1573.
 - 2026-11-21T00:57:04.205Z edit: Link the verified files released with the County notice for 26-1573.
+- 2026-12-03T02:28:35.278Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

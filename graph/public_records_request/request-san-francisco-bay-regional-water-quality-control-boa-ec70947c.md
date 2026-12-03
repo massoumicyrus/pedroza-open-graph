@@ -8,6 +8,14 @@
 - **type**: public_records_request
 - **name**: Clover Flat state permit, inspections and final compliance
 - **title**: Clover Flat state permit, inspections and final compliance
+- **agency_case_numbers**: 
+
+```json
+[
+ "PRA 26-0304"
+]
+```
+
 - **agency_id**: organization:records-custodian:san-francisco-bay-regional-water-quality-control-board
 - **agency_label**: San Francisco Bay Regional Water Quality Control Board
 - **aliases**: 
@@ -26,14 +34,20 @@
   "correspondence_id": "mail:0:1a1d58789ffdff57",
   "source_id": "source:mail:0:1a1d58789ffdff57",
   "type": "outbound_message"
+ },
+ {
+  "at": "2026-11-20T22:38:08Z",
+  "correspondence_id": "agency_update:gmail:1a1fb1c3c5502db5",
+  "source_id": "source:gmail:message:1a1fb1c3c5502db5",
+  "type": "agency_request_update"
  }
 ]
 ```
 
-- **latest_observed_state**: The Water Board reported responsive documents and estimated disclosure on or about December 11, 2026.
-- **latest_state_note**: `null`
-- **latest_status_at**: 2026-11-20T22:38:08+00:00
-- **latest_status_evidence_id**: correspondence:gmail:1a1fb1c3c5502db5
+- **latest_observed_state**: Agency update
+- **latest_state_note**: The San Francisco Bay Regional Water Board registered request PX-19 (Clover Flat Landfill) as PRA 26-0304, said it has responsive documents, and estimated disclosure of non-exempt records on or about December 11, 2026.
+- **latest_status_at**: 2026-11-20T22:38:08Z
+- **latest_status_evidence_id**: agency_update:gmail:1a1fb1c3c5502db5
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -178,8 +192,9 @@
 
 ## Links in (other → this)
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [agency_update:gmail:1a1fb1c3c5502db5](../agency_request_update/agency-update-gmail-1a1fb1c3c5502db5-1d19b959.md) `agency_update:gmail:1a1fb1c3c5502db5`
 - [mail:0:1a1d58789ffdff57](../outbound_message/mail-0-1a1d58789ffdff57-4ca6a56e.md) `mail:0:1a1d58789ffdff57`
 
 **related_to** (1)
@@ -195,3 +210,4 @@
 
 - 2026-11-16T07:55:00.546Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-21T01:05:41.788Z edit: Reconciled the agency response and retained original files against the existing request.
+- 2026-12-03T03:42:37.948Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

@@ -32,15 +32,26 @@
   "correspondence_id": "correspondence:gmail:1a1dca2fba85b304",
   "source_id": "gmail:primary:1a1dca2fba85b304",
   "type": "agency_request_update"
+ },
+ {
+  "at": "2026-11-18T04:38:14Z",
+  "correspondence_id": "correspondence:gmail:1a1ecf2c28f58f35",
+  "source_id": "source:gmail:message:1a1ecf2c28f58f35",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
 - **historical_artifact_ref**: sha256:cb4cccb880b5b7cd39fa9767ca3bcdcb9c541f7f6dca2ff8a4a691cbb2aab407
-- **latest_observed_state**: Closed — recall release listed; disclosure-link coverage open
-- **latest_state_note**: On November 17 the County announced a 20-item recall release and closed the request. Its earlier Form 700 referral was a separate response. Coverage of the requested years and amendments and the underlying recall files remain unverified.
-- **latest_status_at**: 2026-11-15T00:37:10.000Z
-- **latest_status_evidence_id**: correspondence:gmail:1a1dca2fba85b304
+- **latest_observed_state**: Records released
+- **latest_state_note**: 
+
+```
+Released 20 records of the 2022-23 recall effort against the 4th District Supervisor: notice of intent to recall (8-30-22), answer of recallee (9-06-22), petition submissions, rejection of 1st corrected petition (10-05-22), approval of 2nd corrected petition (10-11-22), recall election news release (11-01-22), and 'Recall Effort Fails' news release (2-10-23). Concludes the request.
+```
+
+- **latest_status_at**: 2026-11-18T04:38:14Z
+- **latest_status_evidence_id**: correspondence:gmail:1a1ecf2c28f58f35
 - **original_text**: 
 
 ```json
@@ -171,9 +182,10 @@
 
 - [All public political contributions](../proposed_evidence_acquisition/acquisition-g043-9b093c4b.md) `acquisition:G043`
 
-**correspondence_for_request** (2)
+**correspondence_for_request** (3)
 
 - [(External Message Added) Napa County public records request #26-1576](../agency_request_update/correspondence-gmail-1a1dca2fba85b304-99fcfc0f.md) `correspondence:gmail:1a1dca2fba85b304`
+- [correspondence:gmail:1a1ecf2c28f58f35](../agency_release_notice/correspondence-gmail-1a1ecf2c28f58f35-e17c55e4.md) `correspondence:gmail:1a1ecf2c28f58f35`
 - [mail:0:1a1cbe3bd5dd9c50](../agency_submission_receipt/mail-0-1a1cbe3bd5dd9c50-69c44942.md) `mail:0:1a1cbe3bd5dd9c50`
 
 **related_to** (1)
@@ -190,3 +202,4 @@
 - 2026-11-16T07:54:32.737Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-18T08:42:53.825Z edit: Reconcile the dated agency release, routing or closure notice in the existing request archive.
 - 2026-11-18T20:51:55.966Z edit: Link the individually identified files in the County release for 26-1576.
+- 2026-12-03T02:33:02.761Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

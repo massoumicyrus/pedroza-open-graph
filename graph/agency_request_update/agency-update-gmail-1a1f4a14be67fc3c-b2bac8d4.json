@@ -1,0 +1,85 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agency_update:gmail:1a1f4a14be67fc3c",
+ "type": "agency_request_update",
+ "name": "agency_update:gmail:1a1f4a14be67fc3c",
+ "md": "graph/agency_request_update/agency-update-gmail-1a1f4a14be67fc3c-b2bac8d4.md",
+ "json": "graph/agency_request_update/agency-update-gmail-1a1f4a14be67fc3c-b2bac8d4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/agency-update-gmail-1a1f4a14be67fc3c-b2bac8d4.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "California Secretary of State — Political Reform Division",
+  "at": "2026-11-19T16:26:05Z",
+  "created_at": "2026-12-03T03:41:05.404Z",
+  "event": "agency_response",
+  "evidence_status": "source_reported",
+  "from_as_retained": "Political Reform Division Staff",
+  "id": "agency_update:gmail:1a1f4a14be67fc3c",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "agency_update:gmail:1a1f4a14be67fc3c",
+  "observed_details": "The Political Reform Division states that no firm or employer is registered under the name AP Advisors LLC, no registration paperwork matching that name was filed, and no lobbyist registration was filed for Alfredo Pedroza #1481091. No correspondence exists under the filer ID. The filer is marked 'in-suspense' by default because no registration paperwork was filed. The Form 615 report filed (Cal-Access filing ID 3047128) 'was likely filed in error through a third-party software and has not been reviewed by staff.'",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a1f4a14be67fc3c"
+   }
+  ],
+  "provider_message_id": "1a1f4a14be67fc3c",
+  "quote": "nor is there lobbyist registration filed for Alfredo Pedroza #1481091",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a1f4a14be67fc3c",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "ENT-PERSON-PEDROZA"
+   },
+   {
+    "evidence": "gmail:message:1a1f4a14be67fc3c",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-19T16:26:05Z",
+    "relation": "correspondence_for_request",
+    "to": "request:california-secretary-of-state-political-reform-division:LOBBY-1481091"
+   }
+  ],
+  "request_id": "request:california-secretary-of-state-political-reform-division:LOBBY-1481091",
+  "request_ids": [
+   "request:california-secretary-of-state-political-reform-division:LOBBY-1481091"
+  ],
+  "src": "gmail:message:1a1f4a14be67fc3c",
+  "subject": "Re: Copy and Public Records Act request: lobbyist filer ID 1481091 (Alfredo Pedroza / AP Advisors LLC)",
+  "title": "California Secretary of State — Political Reform Division — agency response LOBBY-1481091",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:be66405905f28a300c4476ae1b6df3008958a42c9c198b09948b2b4277b42b06",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:california-secretary-of-state-political-reform-division:LOBBY-1481091",
+     "name": "Lobbyist filer ID 1481091 (Alfredo Pedroza / AP Advisors LLC): registrations, Form 615 filing 3047128, suspension, ethics course and deficiency notices",
+     "path": "graph/public_records_request/request-california-secretary-of-state-political-reform-divis-54223752.json",
+     "edge_id": "edge:82e71d945782e022c2cbf6a5b980c25d503c90f9400daa41e79753339367b871",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

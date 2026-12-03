@@ -1,0 +1,75 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a20e8262fdbc2cc",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a20e8262fdbc2cc",
+ "md": "graph/agency_request_update/correspondence-gmail-1a20e8262fdbc2cc-f881aa20.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a20e8262fdbc2cc-f881aa20.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a20e8262fdbc2cc-f881aa20.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "Napa County — Office of County Counsel",
+  "at": "2026-11-24T17:02:29Z",
+  "created_at": "2026-12-03T03:36:14.997Z",
+  "event": "agency_response",
+  "evidence_status": "source_reported",
+  "from_as_retained": "Napa County Counsel",
+  "id": "correspondence:gmail:1a20e8262fdbc2cc",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a20e8262fdbc2cc",
+  "observed_details": "Napa County Counsel told the requester that the County has the entire Walt Ranch administrative record, including correspondence with the Halls, and that this is already covered by one of the open requests. Counsel said the County has the Halls' and Michael Murray's email addresses and will look at what it can do with them, but cannot run term searches across all County records because its system has crashed when it tried before.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a20e8262fdbc2cc"
+   }
+  ],
+  "provider_message_id": "1a20e8262fdbc2cc",
+  "quote": "We have the entire administrative record for the Walt Ranch matter, which will include correspondence with the Halls.",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a20e8262fdbc2cc",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "company:walt-ranch-project-property"
+   },
+   {
+    "evidence": "gmail:message:1a20e8262fdbc2cc",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:michael-alan-murray"
+   }
+  ],
+  "request_ids": [],
+  "src": "gmail:message:1a20e8262fdbc2cc",
+  "subject": "RE: Regarding Email Production Burden",
+  "title": "Napa County — Office of County Counsel — agency response ",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company:walt-ranch-project-property",
+     "name": "company:walt-ranch-project-property",
+     "path": "graph/company/company-walt-ranch-project-property-f4d71a01.json",
+     "edge_id": "edge:0d735bb2db02171b215ba18ed8fdc8d9b12864fdeebe258462b4d156f9db6ae6",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "person:michael-alan-murray",
+     "name": "person:michael-alan-murray",
+     "path": "graph/person/ec/person-michael-alan-murray-ec187273.json",
+     "edge_id": "edge:cae5aba5870bdef5d2b2858a6fce50075928c5bb50d814c20318be16ae88c3ae",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

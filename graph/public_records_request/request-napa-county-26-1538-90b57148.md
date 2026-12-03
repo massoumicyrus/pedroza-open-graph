@@ -26,13 +26,21 @@
   "correspondence_id": "mail:0:1a1c91ff94cd7c8a",
   "source_id": "source:mail:0:1a1c91ff94cd7c8a",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-12-01T20:51:45Z",
+  "correspondence_id": "correspondence:gmail:1a23360b52e9109c",
+  "source_id": "source:gmail:message:1a23360b52e9109c",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
 - **historical_artifact_ref**: sha256:1b6e4de9655f167ea116b93a6c48f9494aec358e6897cdeb1942c6828a099704
-- **latest_observed_state**: Partial release notice — 25 items listed
-- **latest_state_note**: The November 16 notice lists 25 items and refers to case 25-1525 as written in the notice. Exact cross-case coverage and the underlying files remain unverified.
+- **latest_observed_state**: Records released
+- **latest_state_note**: Released 13 email files concerning Lynx / FBO lease negotiations at Napa County Airport.
+- **latest_status_at**: 2026-12-01T20:51:45Z
+- **latest_status_evidence_id**: correspondence:gmail:1a23360b52e9109c
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -166,8 +174,9 @@
 
 ## Links in (other → this)
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a23360b52e9109c](../agency_release_notice/correspondence-gmail-1a23360b52e9109c-e1822fc3.md) `correspondence:gmail:1a23360b52e9109c`
 - [mail:0:1a1c91ff94cd7c8a](../agency_submission_receipt/mail-0-1a1c91ff94cd7c8a-c8e0a508.md) `mail:0:1a1c91ff94cd7c8a`
 
 **related_to** (1)
@@ -184,3 +193,4 @@
 - 2026-11-16T07:54:09.201Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-17T01:57:05.552Z edit: Append actual released documents without treating production as complete
 - 2026-11-18T08:41:12.814Z edit: Reconcile the dated agency release, routing or closure notice in the existing request archive.
+- 2026-12-03T02:25:54.556Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

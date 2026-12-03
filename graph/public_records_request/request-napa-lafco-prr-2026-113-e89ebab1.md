@@ -8,6 +8,14 @@
 - **type**: public_records_request
 - **name**: Appointment and decision record for documented LAFCO participation
 - **title**: Appointment and decision record for documented LAFCO participation
+- **agency_case_numbers**: 
+
+```json
+[
+ "PRR-2026-113"
+]
+```
+
 - **agency_id**: organization:records-custodian:napa-lafco
 - **agency_label**: Napa LAFCO — Commission Clerk
 - **aliases**: 
@@ -34,12 +42,25 @@
   "correspondence_id": "mail:0:1a1d62772ee33d38",
   "source_id": "source:mail:0:1a1d62772ee33d38",
   "type": "agency_acknowledgment_with_tracking_number"
+ },
+ {
+  "at": "2026-11-23T20:15:58Z",
+  "correspondence_id": "correspondence:gmail:1a20a0d203c0efd8",
+  "source_id": "source:gmail:message:1a20a0d203c0efd8",
+  "type": "agency_closure_notice"
  }
 ]
 ```
 
-- **latest_observed_state**: acknowledged_with_agency_tracking_number
-- **latest_state_note**: Napa LAFCO assigned PRR-2026-113 to the scope sent as PX-14; the acknowledgment contains no production.
+- **latest_observed_state**: Closed by agency
+- **latest_state_note**: 
+
+```
+Napa LAFCO closed PRR-2026-113 (PX-14). It found no records of Alfredo Pedroza serving as a regular or alternate LAFCO Commissioner from January 2015 to January 2025, so there are no related action or roll-call records. It said its internal appointment log covers 1972–2019 and that membership after 2019 is shown only in meeting-packet headers and roll-call minutes.
+```
+
+- **latest_status_at**: 2026-11-23T20:15:58Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20a0d203c0efd8
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -187,8 +208,9 @@
 
 ## Links in (other → this)
 
-**correspondence_for_request** (2)
+**correspondence_for_request** (3)
 
+- [correspondence:gmail:1a20a0d203c0efd8](../agency_closure_notice/correspondence-gmail-1a20a0d203c0efd8-f10de343.md) `correspondence:gmail:1a20a0d203c0efd8`
 - [mail:0:1a1d5876f1ae4a8c](../outbound_message/mail-0-1a1d5876f1ae4a8c-169e7785.md) `mail:0:1a1d5876f1ae4a8c`
 - [mail:0:1a1d62772ee33d38](../agency_acknowledgment_with_tracking_number/mail-0-1a1d62772ee33d38-78f58cce.md) `mail:0:1a1d62772ee33d38`
 
@@ -204,3 +226,4 @@
 ## Edit history
 
 - 2026-11-16T07:54:55.821Z edit: Reconcile canonical request, dated agency evidence and return references.
+- 2026-12-03T03:57:08.081Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

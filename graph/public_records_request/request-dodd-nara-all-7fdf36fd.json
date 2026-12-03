@@ -8,9 +8,20 @@
  "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-dodd-nara-all-7fdf36fd.json",
  "aliases": [],
  "record": {
+  "agency_case_numbers": [
+   "27-24527"
+  ],
   "agency_label": "National Archives and Records Administration — archival records",
   "campaign": "dodd-records-2026-11-15",
   "created_at": "2026-11-16T10:54:14.931Z",
+  "events": [
+   {
+    "at": "2026-11-24T20:33:55Z",
+    "correspondence_id": "correspondence:gmail:1a20f440d3c37b16",
+    "source_id": "source:gmail:message:1a20f440d3c37b16",
+    "type": "agency_request_update"
+   }
+  ],
   "filing_id": "DODD-NARA-ALL",
   "history": [
    {
@@ -30,13 +41,19 @@
     "at": "2026-11-21T03:02:09.133Z",
     "previous_hash": "e52efa1109c50d48d4b7ae4098019ed815574555a75cb110a2318657f1639e21",
     "reason": "Reconciled the direct agency correspondence, exact source occurrences, filing receipts, and dated case evidence."
+   },
+   {
+    "action": "edit",
+    "at": "2026-12-03T04:05:33.209Z",
+    "previous_hash": "5314beec322b58715255c53223808aadda0e2fdc8f7f0e2abb6bb6d634643aa7",
+    "reason": "Add agency correspondence received after live revision 3860 (mail update 2026-12-02)."
    }
   ],
   "id": "request:dodd-nara-all",
-  "latest_observed_state": "NARA assigned 27-24527 and an archivist will contact the requester. NARA separately closed RD 93661 on Nov 18 after searching transferred FBI indexes.",
-  "latest_state_note": "NARA assigned 27-24527 and an archivist will contact the requester. NARA separately closed RD 93661 on Nov 18 after searching transferred FBI indexes.",
-  "latest_status_at": "2026-11-20T18:49:35.444Z",
-  "latest_status_evidence_id": "correspondence:resend:6d78edf7-2d6d-4afb-9cd8-e5bb699eec08",
+  "latest_observed_state": "Agency update",
+  "latest_state_note": "NARA answered FOIA request 27-24527 (all federal records about William Dodd). The full answer has not yet been read into the graph; only the opening of the reply is recorded.",
+  "latest_status_at": "2026-11-24T20:33:55Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a20f440d3c37b16",
   "production_tracker": {
    "appeals": [],
    "coverage_review": "pending_actual_production",
@@ -133,6 +150,19 @@
   }
  },
  "in": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a20f440d3c37b16",
+     "name": "correspondence:gmail:1a20f440d3c37b16",
+     "path": "graph/agency_request_update/correspondence-gmail-1a20f440d3c37b16-a1a7b732.json",
+     "edge_id": "edge:eb6f9a0d926a644cddf29d8b6162af76b59ec8c7f92ad98fc783d11584485082",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
   "related_to": {
    "count": 1,
    "listed": 1,

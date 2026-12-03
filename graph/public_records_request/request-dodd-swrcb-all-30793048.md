@@ -10,10 +10,24 @@
 - **agency_label**: State Water Resources Control Board
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:49:29.845Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-25T21:10:31Z",
+  "correspondence_id": "correspondence:gmail:1a2148be300fab81",
+  "source_id": "source:gmail:message:1a2148be300fab81",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-SWRCB-ALL
-- **latest_observed_state**: The requester answered the coordinator and requested the Region 2 and State Water Board questions in writing.
-- **latest_status_at**: 2026-11-20T18:47:59+00:00
-- **latest_status_evidence_id**: correspondence:gmail:1a1fa498887a9174
+- **latest_observed_state**: Agency update
+- **latest_state_note**: The State Water Board said the regional boards will send combined clarifying questions on the Nov 15 request after Thanksgiving. Which Water Board request this thread belongs to is inferred, not confirmed.
+- **latest_status_at**: 2026-11-25T21:10:31Z
+- **latest_status_evidence_id**: correspondence:gmail:1a2148be300fab81
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -127,6 +141,10 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a2148be300fab81](../agency_request_update/correspondence-gmail-1a2148be300fab81-04dd5377.md) `correspondence:gmail:1a2148be300fab81`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
@@ -137,3 +155,4 @@ Cyrus Massoumi
 - 2026-11-17T18:46:53.478Z edit: Reconcile concurrent November 17 agency response
 - 2026-11-21T01:05:58.835Z edit: Reconciled the agency response and retained original files against the existing request.
 - 2026-11-21T02:25:48.348Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T04:17:45.021Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

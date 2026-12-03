@@ -8,9 +8,20 @@
  "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-dodd-ucop-all-5622980c.json",
  "aliases": [],
  "record": {
+  "agency_case_numbers": [
+   "26-0495"
+  ],
   "agency_label": "University of California Office of the President",
   "campaign": "dodd-records-2026-11-15",
   "created_at": "2026-11-16T10:55:23.782Z",
+  "events": [
+   {
+    "at": "2026-11-19T20:42:37Z",
+    "correspondence_id": "agency_update:gmail:1a1f58c16fee8b81",
+    "source_id": "source:gmail:message:1a1f58c16fee8b81",
+    "type": "agency_request_update"
+   }
+  ],
   "filing_id": "DODD-UCOP-ALL",
   "history": [
    {
@@ -18,12 +29,19 @@
     "at": "2026-11-21T01:06:09.406Z",
     "previous_hash": "afec4f5c7ed76c1e9995491ff87b23832e393230f7005d0aeb66ebf96b1d7034",
     "reason": "Reconciled the agency response and retained original files against the existing request."
+   },
+   {
+    "action": "edit",
+    "at": "2026-12-03T03:44:25.499Z",
+    "previous_hash": "1731f730571dfaf46b6460a39bbe3201015743a15aeeb55ed0961511c8e8689b",
+    "reason": "Add agency correspondence received after live revision 3860 (mail update 2026-12-02)."
    }
   ],
   "id": "request:dodd-ucop-all",
-  "latest_observed_state": "The UC Office of the President confirmed it would search its US State Governmental Relations office under the narrowed request and promised responsive, disclosable records.",
-  "latest_status_at": "2026-11-19T18:33:15+00:00",
-  "latest_status_evidence_id": "correspondence:gmail:1a1f515b2e82fb08",
+  "latest_observed_state": "Agency update",
+  "latest_state_note": "UC Office of the President registered the all-records request about Bill Dodd as #26-0495 and made a preliminary determination that part of it seeks disclosable public records.",
+  "latest_status_at": "2026-11-19T20:42:37Z",
+  "latest_status_evidence_id": "agency_update:gmail:1a1f58c16fee8b81",
   "latest_status_evidence_ids": [
    "correspondence:gmail:1a1f515b2e82fb08"
   ],
@@ -110,6 +128,19 @@
   }
  },
  "in": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency_update:gmail:1a1f58c16fee8b81",
+     "name": "agency_update:gmail:1a1f58c16fee8b81",
+     "path": "graph/agency_request_update/agency-update-gmail-1a1f58c16fee8b81-9de1f44b.json",
+     "edge_id": "edge:314a6d13fbb930c54088b5928ed0b4eef3e5a677dd23a70ed8ae03d4529c4795",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
   "related_to": {
    "count": 1,
    "listed": 1,

@@ -10,8 +10,24 @@
 - **agency_label**: California Transportation Commission
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:54:49.738Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-24T17:18:07Z",
+  "correspondence_id": "correspondence:gmail:1a20e90a648dbd9d",
+  "source_id": "source:gmail:message:1a20e90a648dbd9d",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-CTC-ALL
-- **latest_observed_state**: 2026-11-15 PT: provider delivered; tracking matched; records production pending
+- **latest_observed_state**: Agency update
+- **latest_state_note**: The California Transportation Commission said it has records responsive to the all-records request about Bill Dodd and will provide them by December 23, 2026.
+- **latest_status_at**: 2026-11-24T17:18:07Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20e90a648dbd9d
 - **production_tracker**: 
 
 ```json
@@ -111,7 +127,15 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a20e90a648dbd9d](../agency_request_update/correspondence-gmail-1a20e90a648dbd9d-58dca2fd.md) `correspondence:gmail:1a20e90a648dbd9d`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
 
+
+## Edit history
+
+- 2026-12-03T04:18:34.598Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

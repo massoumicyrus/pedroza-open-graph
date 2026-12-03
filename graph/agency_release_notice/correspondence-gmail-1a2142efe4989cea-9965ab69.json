@@ -1,0 +1,127 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a2142efe4989cea",
+ "type": "agency_release_notice",
+ "name": "correspondence:gmail:1a2142efe4989cea",
+ "md": "graph/agency_release_notice/correspondence-gmail-1a2142efe4989cea-9965ab69.md",
+ "json": "graph/agency_release_notice/correspondence-gmail-1a2142efe4989cea-9965ab69.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_release_notice/correspondence-gmail-1a2142efe4989cea-9965ab69.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "California Secretary of State",
+  "at": "2026-11-25T19:29:06Z",
+  "created_at": "2026-12-03T02:56:22.657Z",
+  "event": "released",
+  "evidence_status": "source_reported",
+  "from_as_retained": "Secretary of State Legal Affairs Office",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T03:54:25.796Z",
+    "previous_hash": "f1d3c9e396e9ed0e9a28f3754ed29a421f987f9f01cd8f9480b2f2092b965a54",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a2142efe4989cea",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a2142efe4989cea",
+  "observed_details": "The Secretary of State (its number 26-1243) produced a Cal-Access extract about Bill Dodd: 6,103 records (10 recipient-committee rows, 4,947 transaction filings, 1,146 filings) in one spreadsheet. It reported that the State Archives hold 13 undigitized banker's boxes of Dodd bill files and background materials, 2015–2024 (Minerva key 5931), available for in-person inspection. It declined the rest of the request as overbroad, citing Rogers v. Superior Court, and asked for a narrower request because business-entity records cannot be searched by individual names.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a2142efe4989cea"
+   }
+  ],
+  "provider_message_id": "1a2142efe4989cea",
+  "quote": "we have 13 banker's boxes of Bill Dodd's bill files and background materials from 2015 to 2024",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a2142efe4989cea",
+    "evidence_status": "verified_return_bytes",
+    "observed_at": "2026-11-25T19:29:06Z",
+    "relation": "has_attachment",
+    "to": "doc:11365b71e0e07db3abeacfa76ef2c5d6ede8c2f822465b33f5e291b1edf868b9"
+   },
+   {
+    "evidence": "gmail:message:1a2142efe4989cea",
+    "evidence_status": "verified_return_bytes",
+    "observed_at": "2026-11-25T19:29:06Z",
+    "relation": "has_attachment",
+    "to": "doc:7be99739507826576b487c431f8cfeb498c194019b0f7a06a49379e7e85a0fa7"
+   },
+   {
+    "evidence": "gmail:message:1a2142efe4989cea",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a2142efe4989cea",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-25T19:29:06Z",
+    "relation": "correspondence_for_request",
+    "to": "request:california-secretary-of-state:request:dodd-sos-all"
+   }
+  ],
+  "released_document_count": 2,
+  "released_document_titles": [
+   "Bill Dodd Request - PRA 26-1243.xlsx",
+   "26-1243 Response.pdf"
+  ],
+  "request_id": "request:dodd-sos-all",
+  "request_ids": [
+   "request:dodd-sos-all"
+  ],
+  "retrieval_note": "The agency notice lists these file names. File bytes were not retrieved in this update; the release announcement alone does not prove what each file contains.",
+  "retrieval_state": "listed_in_release_notice_not_retrieved",
+  "src": "gmail:message:1a2142efe4989cea",
+  "subject": "26-1243 Public Records Act Request - Response",
+  "title": "California Secretary of State — released request:dodd-sos-all",
+  "type": "agency_release_notice",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:84b13a6536ebaa681050ba5170ee13934d0801a746b91e15821c40b706125a09",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-sos-all",
+     "name": "California Secretary of State — DODD-SOS-ALL",
+     "path": "graph/public_records_request/request-dodd-sos-all-97f92e49.json",
+     "edge_id": "edge:fddd5651a80eecab7f5412dd64b3e8d90013dd1669c1191832030137db03fad2",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "has_attachment": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:11365b71e0e07db3abeacfa76ef2c5d6ede8c2f822465b33f5e291b1edf868b9",
+     "name": "Bill Dodd Request - PRA 26-1243.xlsx",
+     "path": "graph/released_agency_document/doc-11365b71e0e07db3abeacfa76ef2c5d6ede8c2f822465b33f5e291b1-fbf2337a.json",
+     "edge_id": "edge:8eec27038bd4f7aea20d88fdb7c4c79b2de5250c237128f1f600dc138ac5bba3",
+     "evidence_status": "verified_return_bytes"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

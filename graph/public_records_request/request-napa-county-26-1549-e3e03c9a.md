@@ -26,13 +26,21 @@
   "correspondence_id": "mail:0:1a1c928d048d9bd8",
   "source_id": "source:mail:0:1a1c928d048d9bd8",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-11-24T16:55:26Z",
+  "correspondence_id": "correspondence:gmail:1a20e7bd86722206",
+  "source_id": "source:gmail:message:1a20e7bd86722206",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
 - **historical_artifact_ref**: sha256:45013047e2eb2068e799590c9ef29f4d0a79eb7b9b1cdde9d4d11ffbf2ecabfe
-- **latest_observed_state**: Submitted — receipt verified
-- **latest_state_note**: `null`
+- **latest_observed_state**: Records released
+- **latest_state_note**: Released subpoena response of 1-2-24, Agreement 6163 (200377B) Amendment 1, APC exclusive rights letter Jan 2022, FAA airport sponsor and user rights brochure, Agreement 3371 (200376B) Amendment 2. Concludes the request.
+- **latest_status_at**: 2026-11-24T16:55:26Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20e7bd86722206
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -144,8 +152,9 @@
 
 - [Recommendations carried into BOS action](../proposed_evidence_acquisition/acquisition-g066-12299604.md) `acquisition:G066`
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a20e7bd86722206](../agency_release_notice/correspondence-gmail-1a20e7bd86722206-68b98498.md) `correspondence:gmail:1a20e7bd86722206`
 - [mail:0:1a1c928d048d9bd8](../agency_submission_receipt/mail-0-1a1c928d048d9bd8-803d96a0.md) `mail:0:1a1c928d048d9bd8`
 
 **related_to** (1)
@@ -160,3 +169,4 @@
 ## Edit history
 
 - 2026-11-16T07:54:16.347Z edit: Reconcile canonical request, dated agency evidence and return references.
+- 2026-12-03T02:41:23.351Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

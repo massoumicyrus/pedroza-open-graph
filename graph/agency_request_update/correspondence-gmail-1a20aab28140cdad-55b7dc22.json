@@ -1,0 +1,92 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a20aab28140cdad",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a20aab28140cdad",
+ "md": "graph/agency_request_update/correspondence-gmail-1a20aab28140cdad-55b7dc22.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a20aab28140cdad-55b7dc22.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a20aab28140cdad-55b7dc22.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "Bay Area Air Quality Management District",
+  "at": "2026-11-23T23:08:26Z",
+  "created_at": "2026-12-03T03:09:02.135Z",
+  "event": "agency_response",
+  "evidence_status": "source_reported",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T04:08:36.935Z",
+    "previous_hash": "c7f122aaa80148c31c6108e3f9e00ad358c14d8ea2710fd1e30859a3f9c6d1e5",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a20aab28140cdad",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a20aab28140cdad",
+  "observed_details": "BAAQMD registered the all-records request about Bill Dodd as No. 2026-11-0286 and, under Gov. Code 7922.535(c)(2), issued a determination after the requester confirmed the request on Nov 20. The rest of the determination is not yet recorded.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a20aab28140cdad"
+   }
+  ],
+  "provider_message_id": "1a20aab28140cdad",
+  "quote": "pursuant to California Government Code Section 7922.535(c)(2), the Air District has determined",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a20aab28140cdad",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a20aab28140cdad",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-23T23:08:26Z",
+    "relation": "correspondence_for_request",
+    "to": "request:bay-area-air-quality-management-district:request:dodd-baaqmd-all"
+   }
+  ],
+  "request_id": "request:dodd-baaqmd-all",
+  "request_ids": [
+   "request:dodd-baaqmd-all"
+  ],
+  "src": "gmail:message:1a20aab28140cdad",
+  "subject": "Public Records Request No. 2026-11-0286 CRM:0687896",
+  "title": "Bay Area Air Quality Management District — agency response request:dodd-baaqmd-all",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:de4fd130ded7554403062c789cbcb5c0f475632b7d21700f20426ca57f0a4c74",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-baaqmd-all",
+     "name": "Bay Area Air District — DODD-BAAQMD-ALL",
+     "path": "graph/public_records_request/request-dodd-baaqmd-all-db81d8cf.json",
+     "edge_id": "edge:589103bece1a916c4ce63c14f9c337a6977ec679609236b897d193199de3fc03",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -11,8 +11,29 @@
 - **campaign**: dodd-records-2026-11-15
 - **coverage_note**: Response statements, receipt, production and requested-scope completeness remain separate. See linked original correspondence.
 - **created_at**: 2026-11-16T10:53:56.064Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-12-01T00:50:57Z",
+  "correspondence_id": "correspondence:gmail:1a22f156cbf3ffef",
+  "source_id": "source:gmail:message:1a22f156cbf3ffef",
+  "type": "agency_release_notice"
+ }
+]
+```
+
 - **filing_id**: DODD-DCA-ALL
-- **latest_observed_state**: Consumer Affairs acknowledged receipt and forwarded the request to Legal Affairs.
+- **latest_observed_state**: Records released
+- **latest_state_note**: 
+
+```
+The Department of Consumer Affairs answered the all-records request about Bill Dodd. It withheld complaint-investigation records under the Information Practices Act (Civ. Code 1798.40) and licensing investigatory files under Gov. Code 7923.600(a), and released non-exempt records, redacted for personal information, in a Box folder. The folder's files have not yet been downloaded into the graph.
+```
+
+- **latest_status_at**: 2026-12-01T00:50:57Z
+- **latest_status_evidence_id**: correspondence:gmail:1a22f156cbf3ffef
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -124,6 +145,10 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a22f156cbf3ffef](../agency_release_notice/correspondence-gmail-1a22f156cbf3ffef-ad5701a6.md) `correspondence:gmail:1a22f156cbf3ffef`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
@@ -133,3 +158,4 @@ Cyrus Massoumi
 
 - 2026-11-17T06:07:21.444Z edit: Reconcile the November 16 agency reply with the existing request
 - 2026-11-21T02:19:12.140Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T03:56:20.441Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

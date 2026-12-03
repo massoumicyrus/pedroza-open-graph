@@ -32,12 +32,13 @@
 
 - **historical_artifact_ref**: sha256:645c8dd11dafebccf9b76f36c7282acccd89a0f622493fb9551d8431ac979210
 - **latest_observed_state**: Closed — agency asserts production complete
-- **latest_state_note**: On November 17 the County closed the request and said it provided all disclosable responsive records. The closure notice alone leaves the release inventory and underlying files unverified.
+- **latest_state_note**: On November 17 the County closed the request and said it provided all disclosable responsive records. The closure notice alone leaves the release inventory and underlying files unverified. On November 20, 2026, Napa County emailed the requester that it had released a document for request 26-1566.
 - **latest_status_evidence_ids**: 
 
 ```json
 [
- "mail:0:1a1ca76f9839817d"
+ "mail:0:1a1ca76f9839817d",
+ "source:nextrequest:production:26-1566:1a1fbf03c535943e"
 ]
 ```
 
@@ -168,3 +169,4 @@
 
 - 2026-11-16T07:54:26.751Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-18T08:42:15.835Z edit: Reconcile the dated agency release, routing or closure notice in the existing request archive.
+- 2026-11-21T03:28:17.390Z edit: November 20 county release documentation

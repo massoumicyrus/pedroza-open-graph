@@ -282,10 +282,11 @@ Board Chairperson | Board Chairperson quoted | Board chairman; found no substant
 
 ## Links in (other → this)
 
-**about** (560, first 200 listed)
+**about** (561, first 200 listed)
 
 - [All In: The Pedroza Record](../../article/article-all-in-the-pedroza-record-74ee4d32.md) `article:all-in-the-pedroza-record`
 - [Gregory recused from Napa Valley Petroleum’s 2020 contract amendment](../../article/article-gregory-napa-valley-petroleum-recusal-b584f278.md) `article:gregory-napa-valley-petroleum-recusal`
+- [Pedroza and Gregory recused themselves on the OLE Health dental agreement](../../fact/c8/fact-974cc6519c794198-c828632e.md) `fact:974cc6519c794198`
 - [Gregory and current County supervisors — City-held official records](../../public_records_request/request-city-of-napa-26-657-888c2484.md) `request:city-of-napa:26-657`
 - [Ryan Gregory — complete retained public records and recusals](../../public_records_request/request-napa-county-26-1613-ce00762a.md) `request:napa-county:26-1613`
 - [vote 4761](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4761) `source_observation:legistar:napa:vote:4761`
@@ -483,7 +484,6 @@ Board Chairperson | Board Chairperson quoted | Board chairman; found no substant
 - [vote 6381](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6381) `source_observation:legistar:napa:vote:6381`
 - [vote 6386](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6386) `source_observation:legistar:napa:vote:6386`
 - [vote 6391](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6391) `source_observation:legistar:napa:vote:6391`
-- [vote 6396](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6396) `source_observation:legistar:napa:vote:6396`
 
 **contributed_to** (2)
 

@@ -10,8 +10,24 @@
 - **agency_label**: Central Valley Regional Water Quality Control Board
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:50:00.356Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-25T21:44:43Z",
+  "correspondence_id": "correspondence:gmail:1a214ab2cd2bbf26",
+  "source_id": "source:gmail:message:1a214ab2cd2bbf26",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-WATER-R5-ALL
-- **latest_observed_state**: 2026-11-15 PT: provider delivered; tracking matched; records production pending
+- **latest_observed_state**: Agency update
+- **latest_state_note**: The Region 5 (Fresno) Water Board office took extra time to search its files for the all-records request about Bill Dodd.
+- **latest_status_at**: 2026-11-25T21:44:43Z
+- **latest_status_evidence_id**: correspondence:gmail:1a214ab2cd2bbf26
 - **production_tracker**: 
 
 ```json
@@ -113,7 +129,15 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a214ab2cd2bbf26](../agency_request_update/correspondence-gmail-1a214ab2cd2bbf26-d8e519a9.md) `correspondence:gmail:1a214ab2cd2bbf26`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
 
+
+## Edit history
+
+- 2026-12-03T04:11:47.193Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

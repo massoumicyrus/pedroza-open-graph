@@ -1,0 +1,113 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a22f156cbf3ffef",
+ "type": "agency_release_notice",
+ "name": "correspondence:gmail:1a22f156cbf3ffef",
+ "md": "graph/agency_release_notice/correspondence-gmail-1a22f156cbf3ffef-ad5701a6.md",
+ "json": "graph/agency_release_notice/correspondence-gmail-1a22f156cbf3ffef-ad5701a6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_release_notice/correspondence-gmail-1a22f156cbf3ffef-ad5701a6.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "California Department of Consumer Affairs",
+  "at": "2026-12-01T00:50:57Z",
+  "created_at": "2026-12-03T02:59:26.980Z",
+  "event": "released",
+  "evidence_status": "source_reported",
+  "from_as_retained": "DCA Legal Affairs Division",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T03:55:46.125Z",
+    "previous_hash": "86c12908831870e1a88fcbd8d20936f5cbdecdf0bed9735c8ec8799395d05719",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a22f156cbf3ffef",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a22f156cbf3ffef",
+  "observed_details": "The Department of Consumer Affairs answered the all-records request about Bill Dodd. It withheld complaint-investigation records under the Information Practices Act (Civ. Code 1798.40) and licensing investigatory files under Gov. Code 7923.600(a), and released non-exempt records, redacted for personal information, in a Box folder. The folder's files have not yet been downloaded into the graph.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a22f156cbf3ffef"
+   }
+  ],
+  "provider_message_id": "1a22f156cbf3ffef",
+  "quote": "The Department discloses non-exempt records redacted of personal information exempt from disclosure",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a22f156cbf3ffef",
+    "evidence_status": "verified_return_bytes",
+    "observed_at": "2026-12-01T00:50:57Z",
+    "relation": "has_attachment",
+    "to": "doc:a50b13501342ebc36d0c2074355a17199f764f2517fefa97afbd2f0e53c234b2"
+   },
+   {
+    "evidence": "gmail:message:1a22f156cbf3ffef",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a22f156cbf3ffef",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-12-01T00:50:57Z",
+    "relation": "correspondence_for_request",
+    "to": "request:california-department-of-consumer-affairs:request:dodd-dca-all"
+   }
+  ],
+  "request_id": "request:dodd-dca-all",
+  "request_ids": [
+   "request:dodd-dca-all"
+  ],
+  "src": "gmail:message:1a22f156cbf3ffef",
+  "subject": "Response to Cyrus Massoumi Public Records Act Request",
+  "title": "California Department of Consumer Affairs — released request:dodd-dca-all",
+  "type": "agency_release_notice",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:616bbad6be063be5afde9bfd2a96de9169e6e7bc7467056eef74a166e2a025e4",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-dca-all",
+     "name": "California Department of Consumer Affairs — DODD-DCA-ALL",
+     "path": "graph/public_records_request/request-dodd-dca-all-43bf0aa3.json",
+     "edge_id": "edge:0c143133cfe004629ec212900660760cd2d87cfa40123f69760d35493fa18d6a",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "has_attachment": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:a50b13501342ebc36d0c2074355a17199f764f2517fefa97afbd2f0e53c234b2",
+     "name": "2026 11-30 PRA Resp Ltr - C Massoumi.pdf",
+     "path": "graph/released_agency_document/doc-a50b13501342ebc36d0c2074355a17199f764f2517fefa97afbd2f0e-52ba208f.json",
+     "edge_id": "edge:145db95b13f451855e45c4119042da908dde7aed418fa0ae412bc850664e62b7",
+     "evidence_status": "verified_return_bytes"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

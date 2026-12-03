@@ -19,11 +19,20 @@
   "at": "2026-11-16T10:21:37+00:00",
   "correspondence_id": "correspondence:gmail:1a1e3e06d91f8bff",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-11-23T23:21:34Z",
+  "correspondence_id": "correspondence:gmail:1a20ab7007bbcc67",
+  "source_id": "source:gmail:message:1a20ab7007bbcc67",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
-- **latest_observed_state**: Submitted — agency receipt verified; production pending
+- **latest_observed_state**: Records released
+- **latest_state_note**: Released Napa County Airport (APC) Airport Layout Plan Exhibit A. Concludes the request.
+- **latest_status_at**: 2026-11-23T23:21:34Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20ab7007bbcc67
 - **portal_url**: https://countyofnapa.nextrequest.com/requests/26-1617
 - **prior_request_cross_references**: 
 
@@ -142,8 +151,16 @@ Please preserve the distinct scope of each category, custodian, date range, syst
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a20ab7007bbcc67](../agency_release_notice/correspondence-gmail-1a20ab7007bbcc67-f3a7dbbd.md) `correspondence:gmail:1a20ab7007bbcc67`
+
 **related_to** (2)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
 - [Reconcile FAA earlier request and historical airport gaps](../task/task-napa-faa-historical-residual-gap-20261116-9966d0f7.md) `task:napa-faa-historical-residual-gap-20261116`
 
+
+## Edit history
+
+- 2026-12-03T02:38:50.545Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

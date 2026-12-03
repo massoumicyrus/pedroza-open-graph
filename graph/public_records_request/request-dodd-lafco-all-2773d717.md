@@ -7,11 +7,35 @@
 - **id**: request:dodd-lafco-all
 - **type**: public_records_request
 - **title**: Napa Local Agency Formation Commission — DODD-LAFCO-ALL
+- **agency_case_numbers**: 
+
+```json
+[
+ "PRR-2026-114"
+]
+```
+
 - **agency_label**: Napa Local Agency Formation Commission
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:49:21.997Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-12-01T19:43:21Z",
+  "correspondence_id": "correspondence:gmail:1a23322280986bd9",
+  "source_id": "source:gmail:message:1a23322280986bd9",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-LAFCO-ALL
-- **latest_observed_state**: Napa LAFCO acknowledged 2026-114, referred agendas to its archive and other custodians to the County and Legislature, and asserted a 14-day extension to search its own correspondence and internal files.
+- **latest_observed_state**: Agency update
+- **latest_state_note**: Napa LAFCO sent the status update it had promised on Nov 17 for PRR-2026-114, the all-records request about Bill Dodd. The update's contents have not yet been read into the graph.
+- **latest_status_at**: 2026-12-01T19:43:21Z
+- **latest_status_evidence_id**: correspondence:gmail:1a23322280986bd9
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -125,3 +149,4 @@ Cyrus Massoumi
 ## Edit history
 
 - 2026-11-21T02:31:09.259Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T04:08:16.994Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

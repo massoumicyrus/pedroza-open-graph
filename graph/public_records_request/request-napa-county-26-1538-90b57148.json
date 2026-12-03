@@ -18,6 +18,12 @@
     "correspondence_id": "mail:0:1a1c91ff94cd7c8a",
     "source_id": "source:mail:0:1a1c91ff94cd7c8a",
     "type": "agency_submission_receipt"
+   },
+   {
+    "at": "2026-12-01T20:51:45Z",
+    "correspondence_id": "correspondence:gmail:1a23360b52e9109c",
+    "source_id": "source:gmail:message:1a23360b52e9109c",
+    "type": "agency_release_notice"
    }
   ],
   "historical_artifact_ref": "sha256:1b6e4de9655f167ea116b93a6c48f9494aec358e6897cdeb1942c6828a099704",
@@ -39,11 +45,19 @@
     "at": "2026-11-18T08:41:12.814Z",
     "previous_hash": "36c228f3daae828d455f1a9abed21d9c303d15806c8683c14729e0e5b5bf2764",
     "reason": "Reconcile the dated agency release, routing or closure notice in the existing request archive."
+   },
+   {
+    "action": "edit",
+    "at": "2026-12-03T02:25:54.556Z",
+    "previous_hash": "59ad3f2f319333c1cfe9f89a036b102bac2c9d1352c7c4f4a5cda41b22d158fd",
+    "reason": "Add agency correspondence received after live revision 3860 (mail update 2026-12-02)."
    }
   ],
   "id": "request:napa-county:26-1538",
-  "latest_observed_state": "Partial release notice — 25 items listed",
-  "latest_state_note": "The November 16 notice lists 25 items and refers to case 25-1525 as written in the notice. Exact cross-case coverage and the underlying files remain unverified.",
+  "latest_observed_state": "Records released",
+  "latest_state_note": "Released 13 email files concerning Lynx / FBO lease negotiations at Napa County Airport.",
+  "latest_status_at": "2026-12-01T20:51:45Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a23360b52e9109c",
   "latest_status_evidence_ids": [
    "mail:0:1a1c91ff94cd7c8a"
   ],
@@ -172,9 +186,16 @@
  },
  "in": {
   "correspondence_for_request": {
-   "count": 1,
-   "listed": 1,
+   "count": 2,
+   "listed": 2,
    "items": [
+    {
+     "id": "correspondence:gmail:1a23360b52e9109c",
+     "name": "correspondence:gmail:1a23360b52e9109c",
+     "path": "graph/agency_release_notice/correspondence-gmail-1a23360b52e9109c-e1822fc3.json",
+     "edge_id": "edge:b4f6cb1c27caf941e63a1d2eadce065e7671c34a723738aa830bc9a24699c2fd",
+     "evidence_status": "source_reported"
+    },
     {
      "id": "mail:0:1a1c91ff94cd7c8a",
      "name": "mail:0:1a1c91ff94cd7c8a",

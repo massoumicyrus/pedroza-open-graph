@@ -1,0 +1,92 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a2148be300fab81",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a2148be300fab81",
+ "md": "graph/agency_request_update/correspondence-gmail-1a2148be300fab81-04dd5377.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a2148be300fab81-04dd5377.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a2148be300fab81-04dd5377.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "State Water Resources Control Board",
+  "at": "2026-11-25T21:10:31Z",
+  "created_at": "2026-12-03T03:19:29.898Z",
+  "event": "agency_response",
+  "evidence_status": "source_reported",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T04:16:45.084Z",
+    "previous_hash": "77095ec2299112f930dc69ddd96d740df3c59bdcb66c4117e4ce4a00571bb6ac",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a2148be300fab81",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a2148be300fab81",
+  "observed_details": "The State Water Board said the regional boards will send combined clarifying questions on the Nov 15 request after Thanksgiving. Which Water Board request this thread belongs to is inferred, not confirmed.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a2148be300fab81"
+   }
+  ],
+  "provider_message_id": "1a2148be300fab81",
+  "quote": "We will finalize any questions we may have collectively",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a2148be300fab81",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a2148be300fab81",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-25T21:10:31Z",
+    "relation": "correspondence_for_request",
+    "to": "request:state-water-resources-control-board:request:dodd-swrcb-all"
+   }
+  ],
+  "request_id": "request:dodd-swrcb-all",
+  "request_ids": [
+   "request:dodd-swrcb-all"
+  ],
+  "src": "gmail:message:1a2148be300fab81",
+  "subject": "RE: PRA Request Received 11/15/26",
+  "title": "State Water Resources Control Board — agency response request:dodd-swrcb-all",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:22850aaa3c5a9f69af3e3d59250841e8ca8bde5e44c517848a32e03c11fa6e01",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-swrcb-all",
+     "name": "State Water Resources Control Board — DODD-SWRCB-ALL",
+     "path": "graph/public_records_request/request-dodd-swrcb-all-30793048.json",
+     "edge_id": "edge:1c841c943e0b4f2bd30338ce4f0cfddce359f0029f5647f099a01a795da8b101",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

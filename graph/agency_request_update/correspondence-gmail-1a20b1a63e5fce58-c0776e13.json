@@ -1,0 +1,105 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a20b1a63e5fce58",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a20b1a63e5fce58",
+ "md": "graph/agency_request_update/correspondence-gmail-1a20b1a63e5fce58-c0776e13.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a20b1a63e5fce58-c0776e13.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a20b1a63e5fce58-c0776e13.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "California Fair Political Practices Commission",
+  "at": "2026-11-24T01:10:05Z",
+  "created_at": "2026-12-03T02:48:24.591Z",
+  "event": "agency_letter",
+  "evidence_status": "source_reported",
+  "from_as_retained": "FPPC Enforcement Division",
+  "id": "correspondence:gmail:1a20b1a63e5fce58",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a20b1a63e5fce58",
+  "observed_details": "FPPC Enforcement Division letter dated November 23, 2026 on Request No. ENF 2026-220 (Friends of Alfredo Pedroza 1374964; Local People for Balanced Leadership 1449337; complaint 2022-00267 status; case 14/1317). It identified responsive records and estimated delivery on or before November 30, 2026. Some responsive records relate to cases that are 'currently open and pending', so releasable information is limited under Gov. Code 7922.000; deliberative-process documents removed. Determinations by Commission Counsel Jack Blattner.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a20b1a63e5fce58"
+   }
+  ],
+  "provider_message_id": "1a20b1a63e5fce58",
+  "quote": "some responsive records are related to cases that are currently open and pending",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a20b1a63e5fce58",
+    "evidence_status": "verified_return_bytes",
+    "observed_at": "2026-11-24T01:10:05Z",
+    "relation": "has_attachment",
+    "to": "doc:997ef2f4fcac0d458082b76cb0a071ffe13e5afb14e2042a2858cae411da301e"
+   },
+   {
+    "evidence": "gmail:message:1a20b1a63e5fce58",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "ENT-PERSON-PEDROZA"
+   },
+   {
+    "evidence": "gmail:message:1a20b1a63e5fce58",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-24T01:10:05Z",
+    "relation": "correspondence_for_request",
+    "to": "request:california-fair-political-practices-commission:Murray-FPPC"
+   }
+  ],
+  "request_id": "request:california-fair-political-practices-commission:Murray-FPPC",
+  "request_ids": [
+   "request:california-fair-political-practices-commission:Murray-FPPC"
+  ],
+  "src": "gmail:message:1a20b1a63e5fce58",
+  "subject": "California Public Records Act Request ENF-2026-220",
+  "title": "California Fair Political Practices Commission — agency letter Murray-FPPC",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:2f250a65581a84b696cf4bef6545b66da734780e58c116646d9b6691b3b45a01",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:california-fair-political-practices-commission:Murray-FPPC",
+     "name": "Public records request — Public case and advice records for Local People and Murray 14/1317 [Murray-FPPC]",
+     "path": "graph/public_records_request/request-california-fair-political-practices-commission-murra-fa36d3ba.json",
+     "edge_id": "edge:c5a6e1aa84b0ac86b641351e228c9a8d621bc850a3c2fff1f6f60aaf10d176ae",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "has_attachment": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:997ef2f4fcac0d458082b76cb0a071ffe13e5afb14e2042a2858cae411da301e",
+     "name": "CPRA ENF 2026-220 Cover Letter.pdf",
+     "path": "graph/released_agency_document/doc-997ef2f4fcac0d458082b76cb0a071ffe13e5afb14e2042a2858cae4-534f48e1.json",
+     "edge_id": "edge:3ae311e09d2d7d6a1255d18c3b8ee8b583ecd11cc2f8ab6df0f7705e66b62cbf",
+     "evidence_status": "verified_return_bytes"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

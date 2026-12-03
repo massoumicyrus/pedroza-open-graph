@@ -1,0 +1,93 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a2140f2b8ca950f",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a2140f2b8ca950f",
+ "md": "graph/agency_request_update/correspondence-gmail-1a2140f2b8ca950f-14eee00b.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a2140f2b8ca950f-14eee00b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a2140f2b8ca950f-14eee00b.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "California Labor & Workforce Development Agency",
+  "at": "2026-11-25T18:54:24Z",
+  "created_at": "2026-12-03T03:06:27.354Z",
+  "event": "acknowledged",
+  "evidence_status": "source_reported",
+  "from_as_retained": "LWDA Legal",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T04:06:06.278Z",
+    "previous_hash": "65cd1702018ba1742a0dc7afda7cc13bef917d41750883350d9c0577ed9185b0",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a2140f2b8ca950f",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a2140f2b8ca950f",
+  "observed_details": "The Labor & Workforce Development Agency sent its 10-day determination letter on the all-records request about Bill Dodd (received Nov 15, 2026). The determination itself has not yet been read into the graph.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a2140f2b8ca950f"
+   }
+  ],
+  "provider_message_id": "1a2140f2b8ca950f",
+  "quote": "the Labor & Workforce Development Agency (LWDA) received your Public Records Act request seeking records concerning Bill Dodd",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a2140f2b8ca950f",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a2140f2b8ca950f",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-25T18:54:24Z",
+    "relation": "correspondence_for_request",
+    "to": "request:california-labor-workforce-development-agency:request:dodd-lwda-all"
+   }
+  ],
+  "request_id": "request:dodd-lwda-all",
+  "request_ids": [
+   "request:dodd-lwda-all"
+  ],
+  "src": "gmail:message:1a2140f2b8ca950f",
+  "subject": "10-Day Letter in response to CPRA Request - ALL retained Bill Dodd records [DODD-LWDA-ALL]",
+  "title": "California Labor & Workforce Development Agency — acknowledged request:dodd-lwda-all",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:f9851806f07f1a132f32d4446e401310530a4a899b30235c40ff4432dbf85b82",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-lwda-all",
+     "name": "California Labor and Workforce Development Agency — DODD-LWDA-ALL",
+     "path": "graph/public_records_request/request-dodd-lwda-all-3e321e13.json",
+     "edge_id": "edge:f24f57c5e75baef77211b18e4aa3030f1e373c4cb3e19a62935c916cf9e9f947",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

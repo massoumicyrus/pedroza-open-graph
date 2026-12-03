@@ -1,0 +1,93 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a238c6d24fd5e3d",
+ "type": "agency_release_notice",
+ "name": "correspondence:gmail:1a238c6d24fd5e3d",
+ "md": "graph/agency_release_notice/correspondence-gmail-1a238c6d24fd5e3d-6c1c4ad5.md",
+ "json": "graph/agency_release_notice/correspondence-gmail-1a238c6d24fd5e3d-6c1c4ad5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_release_notice/correspondence-gmail-1a238c6d24fd5e3d-6c1c4ad5.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "Napa County Regional Park and Open Space District",
+  "at": "2026-12-02T22:01:14Z",
+  "created_at": "2026-12-03T02:52:08.071Z",
+  "event": "released",
+  "evidence_status": "source_reported",
+  "from_as_retained": "District Secretary, Napa County Regional Park & Open Space District",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T03:50:05.824Z",
+    "previous_hash": "189cf956f66090e141071629ee3d74048d0f92c007f2830dcf04904bf857b493",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a238c6d24fd5e3d",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a238c6d24fd5e3d",
+  "observed_details": "The Napa County Regional Park and Open Space District (request PRA-20261115, records about Bill Dodd) released its responsive records through a Box folder: email records plus a list of publicly available records with links, with private individuals' contact information redacted under Gov. Code 7927.700 and 7922.000, and declared the request concluded. On November 24 it had acknowledged the request and scheduled rolling production from December 2 to December 18, 2026. The folder's files have not yet been downloaded into the graph.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a238c6d24fd5e3d"
+   }
+  ],
+  "provider_message_id": "1a238c6d24fd5e3d",
+  "quote": "This concludes your Public Records Act request.",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a238c6d24fd5e3d",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a238c6d24fd5e3d",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-12-02T22:01:14Z",
+    "relation": "correspondence_for_request",
+    "to": "request:napa-county-regional-park-and-open-space-district:DODD-NAPAPARKS-ALL"
+   }
+  ],
+  "request_id": "request:dodd-napaparks-all",
+  "request_ids": [
+   "request:dodd-napaparks-all"
+  ],
+  "src": "gmail:message:1a238c6d24fd5e3d",
+  "subject": "Re: Public Records Act Request – District Request No. PRA-20261115",
+  "title": "Napa County Regional Park and Open Space District — released DODD-NAPAPARKS-ALL",
+  "type": "agency_release_notice",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:e05813dda6640c74bef05d69b00548678a750944541573ce1783ca9f50d6060b",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-napaparks-all",
+     "name": "Napa County Regional Park and Open Space District — DODD-NAPAPARKS-ALL",
+     "path": "graph/public_records_request/request-dodd-napaparks-all-86bc3eff.json",
+     "edge_id": "edge:eb2798453eac32ae690356f9bbe8d4d02e40479812d717c994a55ad37e5ffad3",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

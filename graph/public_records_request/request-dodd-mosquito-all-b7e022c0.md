@@ -10,8 +10,24 @@
 - **agency_label**: Napa County Mosquito Abatement District
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:54:23.786Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-23T16:54:10Z",
+  "correspondence_id": "correspondence:gmail:1a20954614d9c888",
+  "source_id": "source:gmail:message:1a20954614d9c888",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-MOSQUITO-ALL
-- **latest_observed_state**: 2026-11-15 PT: provider delivered; tracking matched; records production pending
+- **latest_observed_state**: Agency update
+- **latest_state_note**: The Napa County Mosquito Abatement District answered the request for records of transactions involving Bill Dodd, received Nov 16, 2026. The determination has not yet been read into the graph.
+- **latest_status_at**: 2026-11-23T16:54:10Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20954614d9c888
 - **production_tracker**: 
 
 ```json
@@ -111,7 +127,15 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a20954614d9c888](../agency_request_update/correspondence-gmail-1a20954614d9c888-b97d00dc.md) `correspondence:gmail:1a20954614d9c888`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
 
+
+## Edit history
+
+- 2026-12-03T04:16:31.986Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

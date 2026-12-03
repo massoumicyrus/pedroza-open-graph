@@ -7,13 +7,41 @@
 - **id**: request:dodd-baaqmd-all
 - **type**: public_records_request
 - **title**: Bay Area Air District — DODD-BAAQMD-ALL
+- **agency_case_numbers**: 
+
+```json
+[
+ "2026-11-0286"
+]
+```
+
 - **agency_label**: Bay Area Air District
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:49:46.695Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-20T19:23:38Z",
+  "correspondence_id": "agency_update:gmail:1a1fa6a23728ee6b",
+  "source_id": "source:gmail:message:1a1fa6a23728ee6b",
+  "type": "agency_request_update"
+ },
+ {
+  "at": "2026-11-23T23:08:26Z",
+  "correspondence_id": "correspondence:gmail:1a20aab28140cdad",
+  "source_id": "source:gmail:message:1a20aab28140cdad",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-BAAQMD-ALL
-- **latest_observed_state**: The requester sent the requested clarification on the original agency thread on November 20.
-- **latest_status_at**: 2026-11-20T19:23:38+00:00
-- **latest_status_evidence_id**: correspondence:gmail:1a1fa6a23728ee6b
+- **latest_observed_state**: Agency update
+- **latest_state_note**: BAAQMD registered the all-records request about Bill Dodd as No. 2026-11-0286 and, under Gov. Code 7922.535(c)(2), issued a determination after the requester confirmed the request on Nov 20. The rest of the determination is not yet recorded.
+- **latest_status_at**: 2026-11-23T23:08:26Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20aab28140cdad
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -130,6 +158,11 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (2)
+
+- [agency_update:gmail:1a1fa6a23728ee6b](../agency_request_update/agency-update-gmail-1a1fa6a23728ee6b-78809643.md) `agency_update:gmail:1a1fa6a23728ee6b`
+- [correspondence:gmail:1a20aab28140cdad](../agency_request_update/correspondence-gmail-1a20aab28140cdad-55b7dc22.md) `correspondence:gmail:1a20aab28140cdad`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
@@ -139,3 +172,5 @@ Cyrus Massoumi
 
 - 2026-11-21T01:05:51.296Z edit: Reconciled the agency response and retained original files against the existing request.
 - 2026-11-21T02:26:02.028Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T03:43:23.013Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T04:08:58.528Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

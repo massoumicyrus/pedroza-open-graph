@@ -26,13 +26,21 @@
   "correspondence_id": "mail:0:1a1c91d23872fa59",
   "source_id": "source:mail:0:1a1c91d23872fa59",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-11-23T20:46:45Z",
+  "correspondence_id": "correspondence:gmail:1a20a2942cab3a67",
+  "source_id": "source:gmail:message:1a20a2942cab3a67",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
 - **historical_artifact_ref**: sha256:d70eee5306de69567d22bff5b04a0935ec4e52e0aa632210191267ec26bd071c
-- **latest_observed_state**: Submitted — receipt verified
-- **latest_state_note**: `null`
+- **latest_observed_state**: Records released
+- **latest_state_note**: Partial release: accounts payable detail 2021-2025.
+- **latest_status_at**: 2026-11-23T20:46:45Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20a2942cab3a67
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -146,8 +154,9 @@
 - [Existing record retention and custodianship maps](../proposed_evidence_acquisition/acquisition-g079-9fb530e4.md) `acquisition:G079`
 - [Government-held public-interest correspondence by decision](../proposed_evidence_acquisition/acquisition-g081-368e4b29.md) `acquisition:G081`
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a20a2942cab3a67](../agency_release_notice/correspondence-gmail-1a20a2942cab3a67-6f539bcf.md) `correspondence:gmail:1a20a2942cab3a67`
 - [mail:0:1a1c91d23872fa59](../agency_submission_receipt/mail-0-1a1c91d23872fa59-24300e99.md) `mail:0:1a1c91d23872fa59`
 
 **related_to** (1)
@@ -162,3 +171,4 @@
 ## Edit history
 
 - 2026-11-16T07:54:06.010Z edit: Reconcile canonical request, dated agency evidence and return references.
+- 2026-12-03T02:28:04.302Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

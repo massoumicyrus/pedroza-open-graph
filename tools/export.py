@@ -179,7 +179,7 @@ with open(os.path.join(OUT, 'index.tsv'), 'w') as fh:
 rel = collections.Counter(e['relation'] for e in edges.values())
 contract = {
     'graph': 'pedroza', 'root': 'ENT-PERSON-PEDROZA',
-    'dataset_revision': head['dataset'], 'live_revision': live.get('revision'),
+    'dataset_revision': head['dataset'], 'live_revision': live.get('revision'), 'public_revision': live.get('public_revision'),
     'store_head_created_at': head.get('created_at'),
     'published': {'objects': len(pub), 'edges': n_edges, 'aliases': n_alias},
     'withheld_from_public': {'private_or_deleted_objects': len(ids) - len(pub) - len(aliases)},

@@ -10,10 +10,24 @@
 - **agency_label**: California State University Office of the Chancellor
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:55:25.436Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-25T22:42:37Z",
+  "correspondence_id": "correspondence:gmail:1a214e0197ed756c",
+  "source_id": "source:gmail:message:1a214e0197ed756c",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-CSU-ALL
-- **latest_observed_state**: The requester sent the requested clarification on the original agency thread on November 20.
-- **latest_status_at**: 2026-11-18T17:51:39+00:00
-- **latest_status_evidence_id**: correspondence:gmail:1a1efc93573e83b5
+- **latest_observed_state**: Agency update
+- **latest_state_note**: CSU acknowledged the requester's clarification of the all-records request about Bill Dodd and confirmed the revised search parameters.
+- **latest_status_at**: 2026-11-25T22:42:37Z
+- **latest_status_evidence_id**: correspondence:gmail:1a214e0197ed756c
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -128,6 +142,10 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a214e0197ed756c](../agency_request_update/correspondence-gmail-1a214e0197ed756c-8c4b5676.md) `correspondence:gmail:1a214e0197ed756c`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
@@ -137,3 +155,4 @@ Cyrus Massoumi
 
 - 2026-11-21T01:06:24.977Z edit: Reconciled the agency response and retained original files against the existing request.
 - 2026-11-21T02:25:23.974Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T04:12:46.503Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

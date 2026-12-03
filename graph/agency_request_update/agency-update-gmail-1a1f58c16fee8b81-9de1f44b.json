@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agency_update:gmail:1a1f58c16fee8b81",
+ "type": "agency_request_update",
+ "name": "agency_update:gmail:1a1f58c16fee8b81",
+ "md": "graph/agency_request_update/agency-update-gmail-1a1f58c16fee8b81-9de1f44b.md",
+ "json": "graph/agency_request_update/agency-update-gmail-1a1f58c16fee8b81-9de1f44b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/agency-update-gmail-1a1f58c16fee8b81-9de1f44b.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "University of California Office of the President",
+  "at": "2026-11-19T20:42:37Z",
+  "created_at": "2026-12-03T03:44:10.225Z",
+  "event": "agency_response",
+  "evidence_status": "source_reported",
+  "id": "agency_update:gmail:1a1f58c16fee8b81",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "agency_update:gmail:1a1f58c16fee8b81",
+  "observed_details": "UC Office of the President registered the all-records request about Bill Dodd as #26-0495 and made a preliminary determination that part of it seeks disclosable public records.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a1f58c16fee8b81"
+   }
+  ],
+  "provider_message_id": "1a1f58c16fee8b81",
+  "quote": "we have preliminarily determined that your request in part seeks copies of disclosable public records",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a1f58c16fee8b81",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a1f58c16fee8b81",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-19T20:42:37Z",
+    "relation": "correspondence_for_request",
+    "to": "request:dodd-ucop-all"
+   }
+  ],
+  "request_id": "request:dodd-ucop-all",
+  "request_ids": [
+   "request:dodd-ucop-all"
+  ],
+  "src": "gmail:message:1a1f58c16fee8b81",
+  "subject": "RE: CPRA request #26-0495 — ALL retained Bill Dodd records [DODD-UCOP-ALL]",
+  "title": "University of California Office of the President — agency response request:dodd-ucop-all",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:2d51d6bdfd802ac5472046444ea3ac464b7ddd1c7e1b28c94bdc44b44d6ec8be",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-ucop-all",
+     "name": "University of California Office of the President — DODD-UCOP-ALL",
+     "path": "graph/public_records_request/request-dodd-ucop-all-5622980c.json",
+     "edge_id": "edge:314a6d13fbb930c54088b5928ed0b4eef3e5a677dd23a70ed8ae03d4529c4795",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

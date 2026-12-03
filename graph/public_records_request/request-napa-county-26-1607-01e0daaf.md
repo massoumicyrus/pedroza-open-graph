@@ -48,14 +48,25 @@
   "correspondence_id": "correspondence:gmail:1a1dbe2aa8cc0488",
   "source_id": "gmail:primary:1a1dbe2aa8cc0488",
   "type": "agency_release_notice"
+ },
+ {
+  "at": "2026-12-02T23:59:13Z",
+  "correspondence_id": "correspondence:gmail:1a23932b48f7523e",
+  "source_id": "source:gmail:message:1a23932b48f7523e",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
-- **latest_observed_state**: Authorization form released; agency says building records require owner authorization
-- **latest_state_note**: The verified returned bytes are the authorization form, not the underlying building records. The existing request/response scope conflict remains unresolved.
-- **latest_status_at**: 2026-11-14T21:07:06.000Z
-- **latest_status_evidence_id**: correspondence:gmail:1a1dbe2aa8cc0488
+- **latest_observed_state**: Records released
+- **latest_state_note**: 
+
+```
+Board of Supervisors approved a meeting stipend of $200 per meeting per Assessment Appeals Board member (4/24/2018 BOS staff report). AAB agendas/minutes from its initial meeting 9/6/2018 are on Granicus; minutes show attendance, no separate attendance records. Resolution 2025-131 references AAB conflict-of-interest rules under Local Rule No. 12.
+```
+
+- **latest_status_at**: 2026-12-02T23:59:13Z
+- **latest_status_evidence_id**: correspondence:gmail:1a23932b48f7523e
 - **original_text**: 
 
 ```json
@@ -194,10 +205,11 @@
 - [MR-093 — Public-business campaign correspondence](../proposed_evidence_acquisition/acquisition-murray-mr-093-0bfa4b17.md) `acquisition:murray:MR-093`
 - [Agency acknowledgment for 26-1607](../agency_submission_receipt/correspondence-gmail-1a1d72b2b7e7f289-833f6b06.md) `correspondence:gmail:1a1d72b2b7e7f289`
 
-**correspondence_for_request** (2)
+**correspondence_for_request** (3)
 
 - [Agency acknowledgment for 26-1607](../agency_submission_receipt/correspondence-gmail-1a1d72b2b7e7f289-833f6b06.md) `correspondence:gmail:1a1d72b2b7e7f289`
 - [(Document Released to Requester) Napa County public records request #26-1607](../agency_release_notice/correspondence-gmail-1a1dbe2aa8cc0488-8e17d472.md) `correspondence:gmail:1a1dbe2aa8cc0488`
+- [correspondence:gmail:1a23932b48f7523e](../agency_release_notice/correspondence-gmail-1a23932b48f7523e-39ffb847.md) `correspondence:gmail:1a23932b48f7523e`
 
 **related_to** (4)
 
@@ -213,3 +225,4 @@
 - 2026-11-16T08:02:35.379Z edit: Attach verified agency return bytes and provenance.
 - 2026-11-16T11:29:52.048Z edit: Preserve actual parcel-response constraints and distinguish an authorization form from underlying record production
 - 2026-11-21T00:41:17.639Z edit: Link the verified files released with the County notice for 26-1607.
+- 2026-12-03T02:25:17.965Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

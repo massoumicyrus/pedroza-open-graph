@@ -10,8 +10,24 @@
 - **agency_label**: California Department of Housing and Community Development
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:54:50.473Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-24T19:32:41Z",
+  "correspondence_id": "correspondence:gmail:1a20f0bdf4dd4163",
+  "source_id": "source:gmail:message:1a20f0bdf4dd4163",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-HCD-ALL
-- **latest_observed_state**: 2026-11-15 PT: provider delivered; tracking matched; records production pending
+- **latest_observed_state**: Agency update
+- **latest_state_note**: HCD said the all-records request about Bill Dodd does not identify the records specifically enough, and offered help writing a focused request under Gov. Code 7922.600.
+- **latest_status_at**: 2026-11-24T19:32:41Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20f0bdf4dd4163
 - **production_tracker**: 
 
 ```json
@@ -111,7 +127,15 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a20f0bdf4dd4163](../agency_request_update/correspondence-gmail-1a20f0bdf4dd4163-aba673e6.md) `correspondence:gmail:1a20f0bdf4dd4163`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
 
+
+## Edit history
+
+- 2026-12-03T04:15:50.484Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

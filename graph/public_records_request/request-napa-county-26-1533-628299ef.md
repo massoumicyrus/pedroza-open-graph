@@ -26,13 +26,21 @@
   "correspondence_id": "mail:0:1a1c91db9c414cc1",
   "source_id": "source:mail:0:1a1c91db9c414cc1",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-11-23T21:07:50Z",
+  "correspondence_id": "correspondence:gmail:1a20a3c907cfb892",
+  "source_id": "source:gmail:message:1a20a3c907cfb892",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
 - **historical_artifact_ref**: sha256:ace1beae0898cfa11088d1ab3d1385a952f0ed04800eb7d5b803b64c479b76b9
-- **latest_observed_state**: Submitted — receipt verified
-- **latest_state_note**: `null`
+- **latest_observed_state**: Records released
+- **latest_state_note**: Released retention schedules and system records. County states it neither authored nor received database schema documentation (no records); a schema listing could be generated at requester cost. Concludes the request.
+- **latest_status_at**: 2026-11-23T21:07:50Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20a3c907cfb892
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -144,8 +152,9 @@
 
 - [Production logs for past already-assembled records](../proposed_evidence_acquisition/acquisition-g082-b29445a5.md) `acquisition:G082`
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a20a3c907cfb892](../agency_release_notice/correspondence-gmail-1a20a3c907cfb892-ee6ada57.md) `correspondence:gmail:1a20a3c907cfb892`
 - [mail:0:1a1c91db9c414cc1](../agency_submission_receipt/mail-0-1a1c91db9c414cc1-26265112.md) `mail:0:1a1c91db9c414cc1`
 
 **related_to** (1)
@@ -160,3 +169,4 @@
 ## Edit history
 
 - 2026-11-16T07:54:06.551Z edit: Reconcile canonical request, dated agency evidence and return references.
+- 2026-12-03T02:27:33.860Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

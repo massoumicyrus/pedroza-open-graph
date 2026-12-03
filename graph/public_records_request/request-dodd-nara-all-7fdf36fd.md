@@ -7,14 +7,35 @@
 - **id**: request:dodd-nara-all
 - **type**: public_records_request
 - **title**: National Archives and Records Administration — archival records — DODD-NARA-ALL
+- **agency_case_numbers**: 
+
+```json
+[
+ "27-24527"
+]
+```
+
 - **agency_label**: National Archives and Records Administration — archival records
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:54:14.931Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-24T20:33:55Z",
+  "correspondence_id": "correspondence:gmail:1a20f440d3c37b16",
+  "source_id": "source:gmail:message:1a20f440d3c37b16",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-NARA-ALL
-- **latest_observed_state**: NARA assigned 27-24527 and an archivist will contact the requester. NARA separately closed RD 93661 on Nov 18 after searching transferred FBI indexes.
-- **latest_state_note**: NARA assigned 27-24527 and an archivist will contact the requester. NARA separately closed RD 93661 on Nov 18 after searching transferred FBI indexes.
-- **latest_status_at**: 2026-11-20T18:49:35.444Z
-- **latest_status_evidence_id**: correspondence:resend:6d78edf7-2d6d-4afb-9cd8-e5bb699eec08
+- **latest_observed_state**: Agency update
+- **latest_state_note**: NARA answered FOIA request 27-24527 (all federal records about William Dodd). The full answer has not yet been read into the graph; only the opening of the reply is recorded.
+- **latest_status_at**: 2026-11-24T20:33:55Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20f440d3c37b16
 - **production_tracker**: 
 
 ```json
@@ -137,6 +158,10 @@ For fee purposes, treat this as an other/noncommercial request concerning govern
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a20f440d3c37b16](../agency_request_update/correspondence-gmail-1a20f440d3c37b16-a1a7b732.md) `correspondence:gmail:1a20f440d3c37b16`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
@@ -147,3 +172,4 @@ For fee purposes, treat this as an other/noncommercial request concerning govern
 -  : 
 -  : 
 - 2026-11-21T03:02:09.133Z edit: Reconciled the direct agency correspondence, exact source occurrences, filing receipts, and dated case evidence.
+- 2026-12-03T04:05:33.209Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

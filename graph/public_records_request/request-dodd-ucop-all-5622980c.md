@@ -7,13 +7,35 @@
 - **id**: request:dodd-ucop-all
 - **type**: public_records_request
 - **title**: University of California Office of the President — DODD-UCOP-ALL
+- **agency_case_numbers**: 
+
+```json
+[
+ "26-0495"
+]
+```
+
 - **agency_label**: University of California Office of the President
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:55:23.782Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-19T20:42:37Z",
+  "correspondence_id": "agency_update:gmail:1a1f58c16fee8b81",
+  "source_id": "source:gmail:message:1a1f58c16fee8b81",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-UCOP-ALL
-- **latest_observed_state**: The UC Office of the President confirmed it would search its US State Governmental Relations office under the narrowed request and promised responsive, disclosable records.
-- **latest_status_at**: 2026-11-19T18:33:15+00:00
-- **latest_status_evidence_id**: correspondence:gmail:1a1f515b2e82fb08
+- **latest_observed_state**: Agency update
+- **latest_state_note**: UC Office of the President registered the all-records request about Bill Dodd as #26-0495 and made a preliminary determination that part of it seeks disclosable public records.
+- **latest_status_at**: 2026-11-19T20:42:37Z
+- **latest_status_evidence_id**: agency_update:gmail:1a1f58c16fee8b81
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -127,6 +149,10 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [agency_update:gmail:1a1f58c16fee8b81](../agency_request_update/agency-update-gmail-1a1f58c16fee8b81-9de1f44b.md) `agency_update:gmail:1a1f58c16fee8b81`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
@@ -135,3 +161,4 @@ Cyrus Massoumi
 ## Edit history
 
 - 2026-11-21T01:06:09.406Z edit: Reconciled the agency response and retained original files against the existing request.
+- 2026-12-03T03:44:25.499Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

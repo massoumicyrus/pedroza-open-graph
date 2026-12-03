@@ -1,0 +1,92 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a213b4b1c3f64bf",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a213b4b1c3f64bf",
+ "md": "graph/agency_request_update/correspondence-gmail-1a213b4b1c3f64bf-79e54edd.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a213b4b1c3f64bf-79e54edd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a213b4b1c3f64bf-79e54edd.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "California Gambling Control Commission",
+  "at": "2026-11-25T17:15:36Z",
+  "created_at": "2026-12-03T03:16:30.316Z",
+  "event": "agency_response",
+  "evidence_status": "source_reported",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T04:14:37.857Z",
+    "previous_hash": "1074df40703b1f2b4cdbdb20c181dd3c85a08ffbc74c2e2936e839a8d7edc80f",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a213b4b1c3f64bf",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a213b4b1c3f64bf",
+  "observed_details": "The California Gambling Control Commission answered the all-records request about William (Bill) Dodd, received Nov 16, 2026. The determination has not yet been read into the graph.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a213b4b1c3f64bf"
+   }
+  ],
+  "provider_message_id": "1a213b4b1c3f64bf",
+  "quote": "This responds to your California Public Records Act request received by email on November 16, 2026",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a213b4b1c3f64bf",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a213b4b1c3f64bf",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-25T17:15:36Z",
+    "relation": "correspondence_for_request",
+    "to": "request:california-gambling-control-commission:request:dodd-cgcc-all"
+   }
+  ],
+  "request_id": "request:dodd-cgcc-all",
+  "request_ids": [
+   "request:dodd-cgcc-all"
+  ],
+  "src": "gmail:message:1a213b4b1c3f64bf",
+  "subject": "RE: Public records request — ALL retained Bill Dodd records [DODD-CGCC-ALL]",
+  "title": "California Gambling Control Commission — agency response request:dodd-cgcc-all",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:9884e54b8eac762d1e55786b1054fc9e888801c5b11fb1c41c072ee1af42cf15",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-cgcc-all",
+     "name": "California Gambling Control Commission — DODD-CGCC-ALL",
+     "path": "graph/public_records_request/request-dodd-cgcc-all-2d852cc9.json",
+     "edge_id": "edge:a41efa14f0897c0f2fc38b4d5e034596670e92ba06485e3c207fa8983d5fb749",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

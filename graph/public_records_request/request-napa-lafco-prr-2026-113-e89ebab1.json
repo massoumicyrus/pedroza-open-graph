@@ -8,6 +8,9 @@
  "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-napa-lafco-prr-2026-113-e89ebab1.json",
  "aliases": [],
  "record": {
+  "agency_case_numbers": [
+   "PRR-2026-113"
+  ],
   "agency_id": "organization:records-custodian:napa-lafco",
   "agency_label": "Napa LAFCO — Commission Clerk",
   "aliases": [
@@ -26,6 +29,12 @@
     "correspondence_id": "mail:0:1a1d62772ee33d38",
     "source_id": "source:mail:0:1a1d62772ee33d38",
     "type": "agency_acknowledgment_with_tracking_number"
+   },
+   {
+    "at": "2026-11-23T20:15:58Z",
+    "correspondence_id": "correspondence:gmail:1a20a0d203c0efd8",
+    "source_id": "source:gmail:message:1a20a0d203c0efd8",
+    "type": "agency_closure_notice"
    }
   ],
   "history": [
@@ -34,11 +43,19 @@
     "at": "2026-11-16T07:54:55.821Z",
     "previous_hash": "19c176832bfaa4b52f98887acb4778dc4cde95bbab5eb65f39b8557db2849975",
     "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-12-03T03:57:08.081Z",
+    "previous_hash": "16fc9f01e95a15f8c5b46004c26f30737421f98f476d26c0cfba17b9a4f2a9e9",
+    "reason": "Add agency correspondence received after live revision 3860 (mail update 2026-12-02)."
    }
   ],
   "id": "request:napa-lafco:PRR-2026-113",
-  "latest_observed_state": "acknowledged_with_agency_tracking_number",
-  "latest_state_note": "Napa LAFCO assigned PRR-2026-113 to the scope sent as PX-14; the acknowledgment contains no production.",
+  "latest_observed_state": "Closed by agency",
+  "latest_state_note": "Napa LAFCO closed PRR-2026-113 (PX-14). It found no records of Alfredo Pedroza serving as a regular or alternate LAFCO Commissioner from January 2015 to January 2025, so there are no related action or roll-call records. It said its internal appointment log covers 1972–2019 and that membership after 2019 is shown only in meeting-packet headers and roll-call minutes.",
+  "latest_status_at": "2026-11-23T20:15:58Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a20a0d203c0efd8",
   "latest_status_evidence_ids": [
    "mail:0:1a1d62772ee33d38"
   ],
@@ -220,9 +237,16 @@
  },
  "in": {
   "correspondence_for_request": {
-   "count": 2,
-   "listed": 2,
+   "count": 3,
+   "listed": 3,
    "items": [
+    {
+     "id": "correspondence:gmail:1a20a0d203c0efd8",
+     "name": "correspondence:gmail:1a20a0d203c0efd8",
+     "path": "graph/agency_closure_notice/correspondence-gmail-1a20a0d203c0efd8-f10de343.json",
+     "edge_id": "edge:699bcbf374767c4d92d5068f1aa0fc4b62647bfc348e95a6aac8b7e6a6ef233b",
+     "evidence_status": "source_reported"
+    },
     {
      "id": "mail:0:1a1d5876f1ae4a8c",
      "name": "mail:0:1a1d5876f1ae4a8c",

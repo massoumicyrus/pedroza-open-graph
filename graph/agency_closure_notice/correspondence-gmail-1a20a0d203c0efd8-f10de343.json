@@ -1,0 +1,93 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a20a0d203c0efd8",
+ "type": "agency_closure_notice",
+ "name": "correspondence:gmail:1a20a0d203c0efd8",
+ "md": "graph/agency_closure_notice/correspondence-gmail-1a20a0d203c0efd8-f10de343.md",
+ "json": "graph/agency_closure_notice/correspondence-gmail-1a20a0d203c0efd8-f10de343.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_closure_notice/correspondence-gmail-1a20a0d203c0efd8-f10de343.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "Napa LAFCO",
+  "at": "2026-11-23T20:15:58Z",
+  "created_at": "2026-12-03T03:00:25.570Z",
+  "event": "closed",
+  "evidence_status": "source_reported",
+  "from_as_retained": "Napa LAFCO Interim Executive Officer",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T03:56:45.906Z",
+    "previous_hash": "17867993a9838186228564270e49c81f0dc83e1cfbaf8d5a91f6b91bb71b615b",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a20a0d203c0efd8",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a20a0d203c0efd8",
+  "observed_details": "Napa LAFCO closed PRR-2026-113 (PX-14). It found no records of Alfredo Pedroza serving as a regular or alternate LAFCO Commissioner from January 2015 to January 2025, so there are no related action or roll-call records. It said its internal appointment log covers 1972–2019 and that membership after 2019 is shown only in meeting-packet headers and roll-call minutes.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a20a0d203c0efd8"
+   }
+  ],
+  "provider_message_id": "1a20a0d203c0efd8",
+  "quote": "Napa LAFCO possesses no responsive records identifying Alfredo Pedroza in an official LAFCO capacity",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a20a0d203c0efd8",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "ENT-PERSON-PEDROZA"
+   },
+   {
+    "evidence": "gmail:message:1a20a0d203c0efd8",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-23T20:15:58Z",
+    "relation": "correspondence_for_request",
+    "to": "request:napa-lafco:request:napa-lafco:PRR-2026-113"
+   }
+  ],
+  "request_id": "request:napa-lafco:PRR-2026-113",
+  "request_ids": [
+   "request:napa-lafco:PRR-2026-113"
+  ],
+  "src": "gmail:message:1a20a0d203c0efd8",
+  "subject": "Final Determination and Response – CPRA Request PRR-2026-113 (PX-14)",
+  "title": "Napa LAFCO — closed request:napa-lafco:PRR-2026-113",
+  "type": "agency_closure_notice",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:aa26b02bb417511f637b76edab9fdb659b496c948bf0cab69359c1c1576d232b",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-lafco:PRR-2026-113",
+     "name": "Appointment and decision record for documented LAFCO participation",
+     "path": "graph/public_records_request/request-napa-lafco-prr-2026-113-e89ebab1.json",
+     "edge_id": "edge:699bcbf374767c4d92d5068f1aa0fc4b62647bfc348e95a6aac8b7e6a6ef233b",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -17,6 +17,12 @@
     "correspondence_id": "correspondence:gmail:1a1d71d30d0d8be2",
     "source_id": "source:gmail:message:1a1d71d30d0d8be2",
     "type": "outbound_message"
+   },
+   {
+    "at": "2026-12-02T06:42:41Z",
+    "correspondence_id": "correspondence:gmail:1a2357dd9f2c9332",
+    "source_id": "source:gmail:message:1a2357dd9f2c9332",
+    "type": "agency_request_update"
    }
   ],
   "history": [
@@ -31,12 +37,19 @@
     "at": "2026-11-16T08:05:55.808Z",
     "previous_hash": "2711cbc2b64ea6b5c8a0a0c3c4defa1ceeb14341c0b2bad98c6670552a8580c0",
     "reason": "Complete the self-explaining owner request and agency request register."
+   },
+   {
+    "action": "edit",
+    "at": "2026-12-03T02:51:40.282Z",
+    "previous_hash": "f6634b7035dc31ed5f0c302b3b4ab60eec895fed21002c6b67a046e8bdf976e7",
+    "reason": "Add agency correspondence received after live revision 3860 (mail update 2026-12-02)."
    }
   ],
   "id": "request:napa-county-library:Murray-Archive",
-  "latest_observed_state": "Sent — provider message observed; agency case number not evidenced",
-  "latest_status_at": "2026-11-13T22:52:56.000Z",
-  "latest_status_evidence_id": "correspondence:gmail:1a1d71d30d0d8be2",
+  "latest_observed_state": "Agency update",
+  "latest_state_note": "Napa County Library searched its Napa Valley Register (NewsBank) database and could not locate a Local People for Balanced Leadership advertisement mentioning Alfredo Pedroza in the April 3, 2022 edition, including on adjacent dates. Its online Register archive runs only through 2020. The open question of where that advertisement ran remains unresolved.",
+  "latest_status_at": "2026-12-02T06:42:41Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a2357dd9f2c9332",
   "latest_status_evidence_ids": [],
   "original_text": [
    {
@@ -90,14 +103,21 @@
  },
  "in": {
   "correspondence_for_request": {
-   "count": 1,
-   "listed": 1,
+   "count": 2,
+   "listed": 2,
    "items": [
     {
      "id": "correspondence:gmail:1a1d71d30d0d8be2",
      "name": "Archive lookup — April 3, 2022 Napa Valley Register print edition [Murray-Archive]",
      "path": "graph/outbound_message/correspondence-gmail-1a1d71d30d0d8be2-aef547e5.json",
      "edge_id": "edge:83d33eef543ba2d48422d92ef9d29101864c279e0cb6f3a73cafb5d83d858a58",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "correspondence:gmail:1a2357dd9f2c9332",
+     "name": "correspondence:gmail:1a2357dd9f2c9332",
+     "path": "graph/agency_request_update/correspondence-gmail-1a2357dd9f2c9332-1ff0dbc5.json",
+     "edge_id": "edge:89209bce3ec844c27b8576909a416059091871ae048ffd86f829c84535936386",
      "evidence_status": "source_reported"
     }
    ]

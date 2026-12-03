@@ -1749,8 +1749,9 @@ Also recorded under: `Alfredo Pedroza`, `donor:alfredo-pedroza`, `donor:pedroza-
 
 ## Links in (other → this)
 
-**about** (832, first 200 listed)
+**about** (842, first 200 listed)
 
+- [agency_update:gmail:1a1f4a14be67fc3c](../../agency_request_update/agency-update-gmail-1a1f4a14be67fc3c-b2bac8d4.md) `agency_update:gmail:1a1f4a14be67fc3c`
 - [All In: The Pedroza Record](../../article/article-all-in-the-pedroza-record-74ee4d32.md) `article:all-in-the-pedroza-record`
 - [Gregory recused from Napa Valley Petroleum’s 2020 contract amendment](../../article/article-gregory-napa-valley-petroleum-recusal-b584f278.md) `article:gregory-napa-valley-petroleum-recusal`
 - [Napa’s public record: stories, actors and decisions](../../article/article-napa-public-record-guide-d15b8874.md) `article:napa-public-record-guide`
@@ -1761,6 +1762,14 @@ Also recorded under: `Alfredo Pedroza`, `donor:alfredo-pedroza`, `donor:pedroza-
 - [The 2023 Pedroza recall effort ended without submitted petitions](../../article/article-pedroza-recall-petition-deadline-fc746fa3.md) `article:pedroza-recall-petition-deadline`
 - [Pedroza’s regional record includes transit funding and a withdrawn housing bond](../../article/article-pedroza-regional-transport-and-housing-c02db1ee.md) `article:pedroza-regional-transport-and-housing`
 - [Pedroza’s Walt Ranch record: yes votes, then recusals](../../article/article-pedroza-walt-ranch-votes-a9cf10e4.md) `article:pedroza-walt-ranch-votes`
+- [correspondence:gmail:1a209c447d6500cc](../../agency_request_update/correspondence-gmail-1a209c447d6500cc-afc93a45.md) `correspondence:gmail:1a209c447d6500cc`
+- [correspondence:gmail:1a20a0d203c0efd8](../../agency_closure_notice/correspondence-gmail-1a20a0d203c0efd8-f10de343.md) `correspondence:gmail:1a20a0d203c0efd8`
+- [correspondence:gmail:1a20a74637a95bd1](../../agency_release_notice/correspondence-gmail-1a20a74637a95bd1-2230d460.md) `correspondence:gmail:1a20a74637a95bd1`
+- [correspondence:gmail:1a20b17c4f82ff58](../../agency_release_notice/correspondence-gmail-1a20b17c4f82ff58-a2059ce6.md) `correspondence:gmail:1a20b17c4f82ff58`
+- [correspondence:gmail:1a20b1a63e5fce58](../../agency_request_update/correspondence-gmail-1a20b1a63e5fce58-c0776e13.md) `correspondence:gmail:1a20b1a63e5fce58`
+- [correspondence:gmail:1a2141aed8dc7347](../../agency_release_notice/correspondence-gmail-1a2141aed8dc7347-fbfe7c1c.md) `correspondence:gmail:1a2141aed8dc7347`
+- [correspondence:gmail:1a2357dd9f2c9332](../../agency_request_update/correspondence-gmail-1a2357dd9f2c9332-1ff0dbc5.md) `correspondence:gmail:1a2357dd9f2c9332`
+- [correspondence:gmail:1a238b2b46a46fb1](../../agency_request_update/correspondence-gmail-1a238b2b46a46fb1-bbc64073.md) `correspondence:gmail:1a238b2b46a46fb1`
 - [Coverage audit state at 2026-11-10 22:36 PT: paths closed by documents include the county committee Schedule E/D/F census 2019-2023, both recall committees' com](../../fact/dc/fact-0970db755ce0929e-dcd201de.md) `fact:0970db755ce0929e`
 - [Recused from the separate Walt Ranch findings resolution. The Board adopted it as amended 4–0.](../../fact/e5/fact-098602510f328761-e5d4cbdb.md) `fact:098602510f328761`
 - [The Governor’s 2015 release lists Pedroza as a then-current Mechanics Bank assistant vice president and reports earlier jobs at Redwood Credit Union and Bank of](../../fact/5c/fact-0b9e7d80702a9ced-5ce4a1a5.md) `fact:0b9e7d80702a9ced`
@@ -1795,6 +1804,7 @@ Also recorded under: `Alfredo Pedroza`, `donor:alfredo-pedroza`, `donor:pedroza-
 - [Pedroza's own statements as compiled in the case graph record that he and Brenda Pedroza were members of Vinedos AP LLC from January 29 to November 1, 2021 'to ](../../fact/10/fact-8aa00efef7819e7b-10d2f656.md) `fact:8aa00efef7819e7b`
 - [Pedroza voted yes to extend the Clipper START fare discount pilot.](../../fact/81/fact-8b3ebca34f80d8a2-81952cf0.md) `fact:8b3ebca34f80d8a2`
 - [The County City Selection Committee voted 4–0 to nominate Jill Techel, Geoff Ellsworth and Pedroza for the MTC seat. That nomination was separate from the Count](../../fact/f0/fact-91feb157880027e6-f09b8b87.md) `fact:91feb157880027e6`
+- [Pedroza and Gregory recused themselves on the OLE Health dental agreement](../../fact/c8/fact-974cc6519c794198-c828632e.md) `fact:974cc6519c794198`
 - [Voted yes on the separate Atlantic Aviation lease amendment, item 24-957. The Board approved it 4–0.](../../fact/a3/fact-9b466c6881278d07-a3968246.md) `fact:9b466c6881278d07`
 - [The County campaign portal search for candidate last name Pedroza returned three displayed rows: Alfredo Pedroza, Friends of Alfredo Pedroza for Supervisor 2024](../../fact/ad/fact-9b9531e5a7399cfa-ad8a52ad.md) `fact:9b9531e5a7399cfa`
 - [form_803_portal_result](../../fact/aa/fact-at-11-f048-aa7a09a1.md) `fact:AT-11-F048`
@@ -1941,16 +1951,6 @@ Also recorded under: `Alfredo Pedroza`, `donor:alfredo-pedroza`, `donor:pedroza-
 - [Recused from the Dental Access agreement vote. The item passed 3–0 after Pedroza and Gregory recused.](../../fact/30/fact-c41a61098d9bc420-30becf44.md) `fact:c41a61098d9bc420`
 - [As BAHFA board chair, Pedroza was a named co-issuer of the statement announcing the withdrawal of the proposed $20 billion regional affordable housing bond from](../../fact/a2/fact-c44678ccf3f91063-a2149223.md) `fact:c44678ccf3f91063`
 - [The County Board reappointed Pedroza to MTC 5–0, including his yes vote, for a scheduled term starting February 10, 2023. That scheduled term is not evidence he](../../fact/86/fact-c603d5c91543f7e6-86203026.md) `fact:c603d5c91543f7e6`
-- [Alfredo Pedroza was elected to Napa City Council, receiving 10,632 votes (21.3% of votes cast for candidates in the multi-seat contest).](../../fact/3a/fact-c660b12ccfb358c5-3af3c538.md) `fact:c660b12ccfb358c5`
-- [Pedroza reported to the County Board that he had met with Tesla, ChargePoint and PG&E regarding electric vehicle charging stations.](../../fact/c4/fact-cd08abf63cdf7984-c4138d66.md) `fact:cd08abf63cdf7984`
-- [Napa County’s historical roster lists Pedroza as the District 4 supervisor for 2014–2024.](../../fact/2a/fact-ce52e0045b411ab3-2ae60c5d.md) `fact:ce52e0045b411ab3`
-- [The Board minutes list Pedroza among the appointees to the Mental Health Board, Napa-Vallejo Waste Management Authority and Watershed Information and Conservati](../../fact/4c/fact-d0e817d0654b0b4b-4c93403e.md) `fact:d0e817d0654b0b4b`
-- [Pedroza resigned from Napa City Council effective January 2, 2015; the City says the vacant term would expire in November 2016.](../../fact/0e/fact-d3b487bdacd4b652-0e137297.md) `fact:d3b487bdacd4b652`
-- [Pedroza's public statement on the federal investigation, Napa Valley Register wording (February 2024, verbatim, different from the Press Democrat version and ar](../../fact/b3/fact-de0cf54b91fc95af-b35783e5.md) `fact:de0cf54b91fc95af`
-- [Napa County’s 2024 appointments list Pedroza and Belia Ramos for the Airport Industrial Area Subcommittee.](../../fact/7c/fact-de9f66904bab5e31-7cd6c46c.md) `fact:de9f66904bab5e31`
-- [The FPPC respondent search lists sworn complaint 2022-00267 under Conflict of Interests, opened March 25, 2022. On November 11, 2026 it showed open and pending ](../../fact/0b/fact-e0a094dd2298c5f3-0b746158.md) `fact:e0a094dd2298c5f3`
-- [Absent and excused at the original operator awards, item 22-2044. The Board approved the item 4–0.](../../fact/5c/fact-e6c7ff33a8a00d5a-5c0214e6.md) `fact:e6c7ff33a8a00d5a`
-- [Napa County Elections reported that the District 4 recall effort failed after no petitions were submitted by the February 9, 2023 deadline. There was no recall ](../../fact/31/fact-e97e3be4ded32a3e-312116d9.md) `fact:e97e3be4ded32a3e`
 
 **called_for_conflict_investigation_of_press_reported** (1)
 

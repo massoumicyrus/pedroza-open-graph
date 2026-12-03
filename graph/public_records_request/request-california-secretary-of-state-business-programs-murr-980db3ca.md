@@ -7,6 +7,14 @@
 - **id**: request:california-secretary-of-state-business-programs:Murray-Bizfile
 - **type**: public_records_request
 - **title**: Public records request — Business entity and UCC public filing histories [Murray-Bizfile]
+- **agency_case_numbers**: 
+
+```json
+[
+ "26-1227"
+]
+```
+
 - **agency_label**: California Secretary of State Business Programs
 - **classification**: tracked_request_or_submission
 - **created_at**: 2026-11-16T07:52:40.303Z
@@ -19,13 +27,25 @@
   "correspondence_id": "correspondence:gmail:1a1d71bfcd69518a",
   "source_id": "source:gmail:message:1a1d71bfcd69518a",
   "type": "outbound_message"
+ },
+ {
+  "at": "2026-11-23T19:21:12Z",
+  "correspondence_id": "correspondence:gmail:1a209db057f9500e",
+  "source_id": "source:gmail:message:1a209db057f9500e",
+  "type": "agency_closure_notice"
  }
 ]
 ```
 
-- **latest_observed_state**: Sent — provider message observed; agency case number not evidenced
-- **latest_status_at**: 2026-11-13T22:51:38.000Z
-- **latest_status_evidence_id**: correspondence:gmail:1a1d71bfcd69518a
+- **latest_observed_state**: Closed by agency
+- **latest_state_note**: 
+
+```
+The Secretary of State answered request Murray-Bizfile (its number 26-1227; business-entity filings for NRWS, NCRWS, NVIG, Napa On Ice, NRMC, Northern RWS, Northern Recycling, B & K Napa Waste and related entities, plus UCC filings) by pointing to free self-service copies on bizfile online, the paper order form for records not online, and UCC search. It said superseded Statements of Information are purged except the two most recent and that it holds no financial records for business entities. No documents were produced.
+```
+
+- **latest_status_at**: 2026-11-23T19:21:12Z
+- **latest_status_evidence_id**: correspondence:gmail:1a209db057f9500e
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -99,9 +119,10 @@
 
 ## Links in (other → this)
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
 - [Public records request — Business entity and UCC public filing histories (Murray-Bizfile)](../outbound_message/correspondence-gmail-1a1d71bfcd69518a-7083a888.md) `correspondence:gmail:1a1d71bfcd69518a`
+- [correspondence:gmail:1a209db057f9500e](../agency_closure_notice/correspondence-gmail-1a209db057f9500e-aa7b0b5f.md) `correspondence:gmail:1a209db057f9500e`
 
 **related_to** (1)
 
@@ -112,3 +133,4 @@
 
 - 2026-11-16T07:53:37.930Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-16T08:05:48.984Z edit: Complete the self-explaining owner request and agency request register.
+- 2026-12-03T03:53:02.582Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

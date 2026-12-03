@@ -26,14 +26,25 @@
   "correspondence_id": "mail:0:1a1d58cf0823be99",
   "source_id": "source:mail:0:1a1d58cf0823be99",
   "type": "outbound_message"
+ },
+ {
+  "at": "2026-11-19T18:51:37Z",
+  "correspondence_id": "agency_update:gmail:1a1f526987b55a80",
+  "source_id": "source:gmail:message:1a1f526987b55a80",
+  "type": "agency_release_notice"
  }
 ]
 ```
 
-- **latest_observed_state**: The State Coastal Conservancy returned eight Walt Ranch records, including executed grant 22-144, the buyer statement, grant invoice, audit, closure, completion letter and instruments 2023-0008174 and 2023-0008175. The agency stated that nothing was withheld.
-- **latest_state_note**: `null`
-- **latest_status_at**: 2026-11-19T18:51:37+00:00
-- **latest_status_evidence_id**: correspondence:gmail:1a1f526987b55a80
+- **latest_observed_state**: Records released
+- **latest_state_note**: 
+
+```
+The State Coastal Conservancy produced 8 records for Walt Ranch Acquisition project 22-092-01 and stated nothing was withheld: executed grant agreement 22-144 with the Land Trust of Napa County (April 28, 2023), the signed acquisition invoice cover sheet, agreement closure form (July 20, 2023), letter of completion (July 24, 2023), project completion audit (seller Hall Brambletree; $7,000,000 agreement, $7,000,000 spent; DGS appraisal review approved 3/23/2023), recorded deed 2023-0008174, recorded instrument 2023-0008175, and the Placer Title buyer final closing statement (file P-477507; sale price $18,000,000; close 5/31/2023; funded by $7,000,000 Conservancy grant 22-144, $2,000,000 Conservation Fund loan, $9,025,000 Land Trust deposits). Staff recommendation is posted at scc.ca.gov.
+```
+
+- **latest_status_at**: 2026-11-19T18:51:37Z
+- **latest_status_evidence_id**: agency_update:gmail:1a1f526987b55a80
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -77,14 +88,22 @@
 
 ```json
 [
- "doc:9b5283878d972adac13c349df2fef8719fd55142858cf90a066dfa2dd620c7ef",
+ "doc:24ec310e681fc46cf63c49c88b07550b597a2cd6fe24cbcad7447ab468199d5f",
  "doc:3aa5b4267045f9a3fcb885f9fec0d8606b239de23f20992ac1ad90ffe9030735",
  "doc:433b0e5fd79df3e62940aa1f70986b5f1515f54d46b9e09d689877ea8cb2e6b3",
- "doc:24ec310e681fc46cf63c49c88b07550b597a2cd6fe24cbcad7447ab468199d5f",
- "doc:6bc864dad2a4a7da7b21f30ea5a1ffd1cf8ea891473626b450bea966af11cac7",
  "doc:4e51a35dcf242c76ce14f6f40792f6a73892e6b690d1bcbb7c9028c23fc72309",
+ "doc:6bc864dad2a4a7da7b21f30ea5a1ffd1cf8ea891473626b450bea966af11cac7",
  "doc:8d65a1358b377e158164a57f18c37ad8398c1494e755af78053b2ade74f5e8dc",
- "doc:ef3f1846d110f67457600f8b3209eb725de1a28c50c11be9a4c28e04a182c2f8"
+ "doc:9b5283878d972adac13c349df2fef8719fd55142858cf90a066dfa2dd620c7ef",
+ "doc:ef3f1846d110f67457600f8b3209eb725de1a28c50c11be9a4c28e04a182c2f8",
+ "released_document:24ec310e681fc46cf63c49c88b07550b597a2cd6fe24cbcad7447ab468199d5f",
+ "released_document:3aa5b4267045f9a3fcb885f9fec0d8606b239de23f20992ac1ad90ffe9030735",
+ "released_document:433b0e5fd79df3e62940aa1f70986b5f1515f54d46b9e09d689877ea8cb2e6b3",
+ "released_document:4e51a35dcf242c76ce14f6f40792f6a73892e6b690d1bcbb7c9028c23fc72309",
+ "released_document:6bc864dad2a4a7da7b21f30ea5a1ffd1cf8ea891473626b450bea966af11cac7",
+ "released_document:8d65a1358b377e158164a57f18c37ad8398c1494e755af78053b2ade74f5e8dc",
+ "released_document:9b5283878d972adac13c349df2fef8719fd55142858cf90a066dfa2dd620c7ef",
+ "released_document:ef3f1846d110f67457600f8b3209eb725de1a28c50c11be9a4c28e04a182c2f8"
 ]
 ```
 
@@ -168,6 +187,17 @@
 
 - [California State Coastal Conservancy](../organization/9f/organization-records-custodian-california-state-coastal-cons-9f68831f.md) `organization:records-custodian:california-state-coastal-conservancy`
 
+**document_released_for_request** (8)
+
+- [FINAL BUYER STMT.pdf](../released_agency_document/released-document-24ec310e681fc46cf63c49c88b07550b597a2cd6fe-1b6b5dea.md) `released_document:24ec310e681fc46cf63c49c88b07550b597a2cd6fe24cbcad7447ab468199d5f`
+- [Complete_with_DocuSign_22-144_Closure_Form.pdf](../released_agency_document/released-document-3aa5b4267045f9a3fcb885f9fec0d8606b239de23f-6e219a7f.md) `released_document:3aa5b4267045f9a3fcb885f9fec0d8606b239de23f20992ac1ad90ffe9030735`
+- [22-144 final.pdf](../released_agency_document/released-document-433b0e5fd79df3e62940aa1f70986b5f1515f54d46-d3577bab.md) `released_document:433b0e5fd79df3e62940aa1f70986b5f1515f54d46b9e09d689877ea8cb2e6b3`
+- [DEED 2023-0008174.pdf](../released_agency_document/released-document-4e51a35dcf242c76ce14f6f40792f6a73892e6b690-b032827e.md) `released_document:4e51a35dcf242c76ce14f6f40792f6a73892e6b690d1bcbb7c9028c23fc72309`
+- [Complete_with_DocuSign_Completion_Letter.pdf](../released_agency_document/released-document-6bc864dad2a4a7da7b21f30ea5a1ffd1cf8ea89147-2b2ac232.md) `released_document:6bc864dad2a4a7da7b21f30ea5a1ffd1cf8ea891473626b450bea966af11cac7`
+- [OTD 2023-0008175.pdf](../released_agency_document/released-document-8d65a1358b377e158164a57f18c37ad8398c1494e7-b57f53bc.md) `released_document:8d65a1358b377e158164a57f18c37ad8398c1494e755af78053b2ade74f5e8dc`
+- [22-144 Acquisition Invoice_cover sheet signed.pdf](../released_agency_document/released-document-9b5283878d972adac13c349df2fef8719fd5514285-17ec6217.md) `released_document:9b5283878d972adac13c349df2fef8719fd55142858cf90a066dfa2dd620c7ef`
+- [PROJECT_COMPLETION_AUDIT_signed.pdf](../released_agency_document/released-document-ef3f1846d110f67457600f8b3209eb725de1a28c50-9697e402.md) `released_document:ef3f1846d110f67457600f8b3209eb725de1a28c50c11be9a4c28e04a182c2f8`
+
 **filing_addresses_proposed_acquisition** (6)
 
 - [Decision-date parcel ownership history](../proposed_evidence_acquisition/acquisition-g027-d5044a66.md) `acquisition:G027`
@@ -189,8 +219,9 @@
 
 ## Links in (other → this)
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [agency_update:gmail:1a1f526987b55a80](../agency_release_notice/agency-update-gmail-1a1f526987b55a80-76759d95.md) `agency_update:gmail:1a1f526987b55a80`
 - [mail:0:1a1d58cf0823be99](../outbound_message/mail-0-1a1d58cf0823be99-f6c103eb.md) `mail:0:1a1d58cf0823be99`
 
 **related_to** (1)
@@ -206,3 +237,5 @@
 
 - 2026-11-16T07:53:39.908Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-21T01:06:14.294Z edit: Reconciled the agency response and retained original files against the existing request.
+- 2026-12-03T03:42:11.084Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T03:49:56.599Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

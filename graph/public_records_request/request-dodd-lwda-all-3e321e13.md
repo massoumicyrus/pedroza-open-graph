@@ -10,8 +10,24 @@
 - **agency_label**: California Labor and Workforce Development Agency
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:55:22.576Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-25T18:54:24Z",
+  "correspondence_id": "correspondence:gmail:1a2140f2b8ca950f",
+  "source_id": "source:gmail:message:1a2140f2b8ca950f",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-LWDA-ALL
-- **latest_observed_state**: 2026-11-15 PT: provider delivered; tracking matched; records production pending
+- **latest_observed_state**: Agency update
+- **latest_state_note**: The Labor & Workforce Development Agency sent its 10-day determination letter on the all-records request about Bill Dodd (received Nov 15, 2026). The determination itself has not yet been read into the graph.
+- **latest_status_at**: 2026-11-25T18:54:24Z
+- **latest_status_evidence_id**: correspondence:gmail:1a2140f2b8ca950f
 - **production_tracker**: 
 
 ```json
@@ -111,7 +127,15 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a2140f2b8ca950f](../agency_request_update/correspondence-gmail-1a2140f2b8ca950f-14eee00b.md) `correspondence:gmail:1a2140f2b8ca950f`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
 
+
+## Edit history
+
+- 2026-12-03T04:06:24.303Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

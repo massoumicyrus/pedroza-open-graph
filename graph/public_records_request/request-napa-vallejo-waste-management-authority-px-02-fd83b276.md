@@ -26,14 +26,25 @@
   "correspondence_id": "mail:0:1a1d58414f163f4f",
   "source_id": "source:mail:0:1a1d58414f163f4f",
   "type": "outbound_message"
+ },
+ {
+  "at": "2026-11-24T22:10:32Z",
+  "correspondence_id": "correspondence:gmail:1a20f9c72dddd212",
+  "source_id": "source:gmail:message:1a20f9c72dddd212",
+  "type": "agency_request_update"
  }
 ]
 ```
 
-- **latest_observed_state**: Thirty-three files were received and verified. The requester replied to the Authority about seven remaining scope questions on November 20.
-- **latest_state_note**: `null`
-- **latest_status_at**: 2026-11-20T16:24:31-08:00
-- **latest_status_evidence_id**: correspondence:gmail:1a1fb7d9d3ed855c
+- **latest_observed_state**: Agency update
+- **latest_state_note**: 
+
+```
+The Napa-Vallejo Waste Management Authority answered follow-up questions on the Devlin Road C&D facility project 17810 (PX-02), after an earlier (Nov 20) message saying the request was complete with 33 files uploaded to a drop box. (1) It uploaded the executed second amended and restated operator Agreement 07-03 with Northern Recycling (File 25-1403, approved Nov 17, 2025), with signatures on page 77, and said the 138-page March 2010 agreement titled '07-03 Northern Recycling Waste Operations & Waste Services' contains all documents. (2) It said the contractor's (Modern Building Inc.) invoices and payments were already produced. (3) It uploaded a change-order register showing which change orders are executed. (4) It explained that the Sept 16 award letter's $30,212,690.97 went out before the bid tabulation and that $30,189,290.97 is the correct contract amount. (5) It said there is no ot
+```
+
+- **latest_status_at**: 2026-11-24T22:10:32Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20f9c72dddd212
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -216,8 +227,9 @@
 
 ## Links in (other → this)
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a20f9c72dddd212](../agency_request_update/correspondence-gmail-1a20f9c72dddd212-4b5b316e.md) `correspondence:gmail:1a20f9c72dddd212`
 - [mail:0:1a1d58414f163f4f](../outbound_message/mail-0-1a1d58414f163f4f-89dd24ca.md) `mail:0:1a1d58414f163f4f`
 
 **related_to** (2)
@@ -238,3 +250,4 @@
 - 2026-11-21T00:36:49.493Z edit: The Authority returned documents to both requests. Its remaining scope questions concern its own production.
 - 2026-11-21T00:59:47.450Z edit: Link the individually verified November 20 Dropbox originals to this request.
 - 2026-11-21T02:24:12.789Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T03:35:31.199Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

@@ -17,6 +17,12 @@
     "correspondence_id": "correspondence:gmail:1a1dc68df96ac2dc",
     "source_id": "gmail:primary:1a1dc68df96ac2dc",
     "type": "outbound_message"
+   },
+   {
+    "at": "2026-11-22T00:17:54Z",
+    "correspondence_id": "correspondence:gmail:1a2009dfa162505c",
+    "source_id": "source:gmail:message:1a2009dfa162505c",
+    "type": "agency_release_notice"
    }
   ],
   "history": [
@@ -31,12 +37,19 @@
     "at": "2026-11-16T08:05:50.362Z",
     "previous_hash": "2de9dc9e525308233071431ba76fbb00dc1dd8e02d07c51892ad9ce39d50b9c3",
     "reason": "Complete the self-explaining owner request and agency request register."
+   },
+   {
+    "action": "edit",
+    "at": "2026-12-03T04:31:54.598Z",
+    "previous_hash": "03674ba325ad92afe2ff23124a8666198e59165d4f147d0f983db36b1f36eda3",
+    "reason": "Add agency correspondence received after live revision 3860 (mail update 2026-12-02)."
    }
   ],
   "id": "request:city-of-calistoga:T-01",
-  "latest_observed_state": "Sent — provider message observed; agency case number not evidenced",
-  "latest_status_at": "2026-11-14T23:33:43.000Z",
-  "latest_status_evidence_id": "correspondence:gmail:1a1dc68df96ac2dc",
+  "latest_observed_state": "Records released",
+  "latest_state_note": "The City of Calistoga City Clerk sent its records on the 2022 Upper Valley Waste Management Agency assignments (T-01) as email attachments (about 3 MB), described as all the responsive records the City has. The attachment files have not yet been downloaded into the graph.",
+  "latest_status_at": "2026-11-22T00:17:54Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a2009dfa162505c",
   "latest_status_evidence_ids": [],
   "original_text": [
    {
@@ -90,14 +103,21 @@
  },
  "in": {
   "correspondence_for_request": {
-   "count": 1,
-   "listed": 1,
+   "count": 2,
+   "listed": 2,
    "items": [
     {
      "id": "correspondence:gmail:1a1dc68df96ac2dc",
      "name": "CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · City of Calistoga, City Clerk",
      "path": "graph/outbound_message/correspondence-gmail-1a1dc68df96ac2dc-0377e854.json",
      "edge_id": "edge:f85513308b743ce080dbf05e5c5681ebc6cf39a004c63e878630876c81ddecb1",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "correspondence:gmail:1a2009dfa162505c",
+     "name": "correspondence:gmail:1a2009dfa162505c",
+     "path": "graph/agency_release_notice/correspondence-gmail-1a2009dfa162505c-7ccbb434.json",
+     "edge_id": "edge:0b8025a2a881f503af5b4d137bf5102139488a9152b7f86a9c6cb74c5c6179ba",
      "evidence_status": "source_reported"
     }
    ]

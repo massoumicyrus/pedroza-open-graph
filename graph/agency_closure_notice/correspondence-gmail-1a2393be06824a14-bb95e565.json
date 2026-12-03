@@ -1,0 +1,64 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a2393be06824a14",
+ "type": "agency_closure_notice",
+ "name": "correspondence:gmail:1a2393be06824a14",
+ "md": "graph/agency_closure_notice/correspondence-gmail-1a2393be06824a14-bb95e565.md",
+ "json": "graph/agency_closure_notice/correspondence-gmail-1a2393be06824a14-bb95e565.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_closure_notice/correspondence-gmail-1a2393be06824a14-bb95e565.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "Napa County",
+  "at": "2026-12-03T00:09:14Z",
+  "created_at": "2026-12-03T02:31:27.314Z",
+  "event": "closed",
+  "evidence_status": "source_reported",
+  "id": "correspondence:gmail:1a2393be06824a14",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a2393be06824a14",
+  "observed_details": "Closed as duplicate; refers to request 2026-1923 for the response.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a2393be06824a14"
+   }
+  ],
+  "provider_message_id": "1a2393be06824a14",
+  "quote": "it is a duplicate of another request you submitted",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a2393be06824a14",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-12-03T00:09:14Z",
+    "relation": "correspondence_for_request",
+    "to": "request:napa-county:26-1918"
+   }
+  ],
+  "request_id": "request:napa-county:26-1918",
+  "request_ids": [
+   "request:napa-county:26-1918"
+  ],
+  "src": "gmail:message:1a2393be06824a14",
+  "title": "Napa County — closed 26-1918",
+  "type": "agency_closure_notice",
+  "visibility": "public"
+ },
+ "out": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1918",
+     "name": "Napa County public records request 26-1918",
+     "path": "graph/public_records_request/request-napa-county-26-1918-d7465431.json",
+     "edge_id": "edge:42be1a0602bdf003be1ef225c487ac16d9b9fd7ad7ff5f524f022c00ee7bd928",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

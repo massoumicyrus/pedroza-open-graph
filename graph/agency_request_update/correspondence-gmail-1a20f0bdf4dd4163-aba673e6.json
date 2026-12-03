@@ -1,0 +1,92 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a20f0bdf4dd4163",
+ "type": "agency_request_update",
+ "name": "correspondence:gmail:1a20f0bdf4dd4163",
+ "md": "graph/agency_request_update/correspondence-gmail-1a20f0bdf4dd4163-aba673e6.md",
+ "json": "graph/agency_request_update/correspondence-gmail-1a20f0bdf4dd4163-aba673e6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_request_update/correspondence-gmail-1a20f0bdf4dd4163-aba673e6.json",
+ "aliases": [],
+ "record": {
+  "access": "owner_private",
+  "agency_label": "California Department of Housing and Community Development",
+  "at": "2026-11-24T19:32:41Z",
+  "created_at": "2026-12-03T03:17:16.881Z",
+  "event": "clarification_requested",
+  "evidence_status": "source_reported",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-12-03T04:15:31.475Z",
+    "previous_hash": "c49ba6d6b2b39a1790e53421bf2a777e5b3939f7f1cc7f552ac57021c1ece523",
+    "reason": "Correct request link (writer bug doubled the request id) and link public document copies."
+   }
+  ],
+  "id": "correspondence:gmail:1a20f0bdf4dd4163",
+  "ingest_batch": "mail-update-2026-12-02",
+  "name": "correspondence:gmail:1a20f0bdf4dd4163",
+  "observed_details": "HCD said the all-records request about Bill Dodd does not identify the records specifically enough, and offered help writing a focused request under Gov. Code 7922.600.",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "message body",
+    "source_id": "source:gmail:message:1a20f0bdf4dd4163"
+   }
+  ],
+  "provider_message_id": "1a20f0bdf4dd4163",
+  "quote": "At present, your request does not sufficiently identify",
+  "relations": [
+   {
+    "evidence": "gmail:message:1a20f0bdf4dd4163",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "person:bill-dodd"
+   },
+   {
+    "evidence": "gmail:message:1a20f0bdf4dd4163",
+    "evidence_status": "source_reported",
+    "observed_at": "2026-11-24T19:32:41Z",
+    "relation": "correspondence_for_request",
+    "to": "request:california-department-of-housing-and-community-development:request:dodd-hcd-all"
+   }
+  ],
+  "request_id": "request:dodd-hcd-all",
+  "request_ids": [
+   "request:dodd-hcd-all"
+  ],
+  "src": "gmail:message:1a20f0bdf4dd4163",
+  "subject": "RE: CPRA request — ALL retained Bill Dodd records [DODD-HCD-ALL]",
+  "title": "California Department of Housing and Community Development — clarification requested request:dodd-hcd-all",
+  "type": "agency_request_update",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:24fe2d11b76dd4fd54dd0ecc473de5d04373258d46255d838c37132545e0c17b",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:dodd-hcd-all",
+     "name": "California Department of Housing and Community Development — DODD-HCD-ALL",
+     "path": "graph/public_records_request/request-dodd-hcd-all-23d30b8d.json",
+     "edge_id": "edge:361ed8e2a57258153bea84539f620a3dd71fdf680e05490ce312d4dd885d7b03",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

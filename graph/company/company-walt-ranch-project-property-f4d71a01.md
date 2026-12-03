@@ -40,7 +40,9 @@
 
 ## Links in (other → this)
 
-**about** (1)
+**about** (3)
 
+- [agency_update:gmail:1a1f526987b55a80](../agency_release_notice/agency-update-gmail-1a1f526987b55a80-76759d95.md) `agency_update:gmail:1a1f526987b55a80`
+- [correspondence:gmail:1a20e8262fdbc2cc](../agency_request_update/correspondence-gmail-1a20e8262fdbc2cc-f881aa20.md) `correspondence:gmail:1a20e8262fdbc2cc`
 - [holds_license](../fact/c6/fact-vm16-lanea-03027-c64f8a84.md) `fact:vm16-laneA-03027`
 

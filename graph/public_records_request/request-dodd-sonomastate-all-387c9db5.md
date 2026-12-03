@@ -10,10 +10,24 @@
 - **agency_label**: Sonoma State University
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:55:28.168Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-21T00:12:53Z",
+  "correspondence_id": "agency_update:gmail:1a1fb731d8b1e4ba",
+  "source_id": "source:gmail:message:1a1fb731d8b1e4ba",
+  "type": "agency_request_update"
+ }
+]
+```
+
 - **filing_id**: DODD-SONOMASTATE-ALL
-- **latest_observed_state**: The requester sent the requested clarification on the original agency thread on November 20.
-- **latest_status_at**: 2026-11-21T00:12:53+00:00
-- **latest_status_evidence_id**: correspondence:gmail:1a1fb731d8b1e4ba
+- **latest_observed_state**: Agency update
+- **latest_state_note**: Sonoma State University said the all-records request about Bill Dodd, as written, would require searching across hundreds of custodians, and asked the requester to narrow it.
+- **latest_status_at**: 2026-11-21T00:12:53Z
+- **latest_status_evidence_id**: agency_update:gmail:1a1fb731d8b1e4ba
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -128,6 +142,10 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [agency_update:gmail:1a1fb731d8b1e4ba](../agency_request_update/agency-update-gmail-1a1fb731d8b1e4ba-a627f98c.md) `agency_update:gmail:1a1fb731d8b1e4ba`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
@@ -137,3 +155,4 @@ Cyrus Massoumi
 
 - 2026-11-21T01:05:33.090Z edit: Reconciled the agency response and retained original files against the existing request.
 - 2026-11-21T02:26:56.745Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T03:43:51.931Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

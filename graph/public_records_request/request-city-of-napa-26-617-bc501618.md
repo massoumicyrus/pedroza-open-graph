@@ -26,13 +26,21 @@
   "correspondence_id": "mail:0:1a1ca68316632b0c",
   "source_id": "source:mail:0:1a1ca68316632b0c",
   "type": "agency_submission_receipt"
+ },
+ {
+  "at": "2026-11-24T00:37:21Z",
+  "correspondence_id": "correspondence:gmail:1a20afc633c5cd99",
+  "source_id": "source:gmail:message:1a20afc633c5cd99",
+  "type": "agency_closure_notice"
  }
 ]
 ```
 
 - **historical_artifact_ref**: sha256:e0a54b7457c9e1a77425d6052cc6caa23a3cd6233d5071f303fe70d3b9361ca3
-- **latest_observed_state**: Submitted — receipt verified
-- **latest_state_note**: `null`
+- **latest_observed_state**: Closed by agency
+- **latest_state_note**: Closed with reason: REFERENCE REQUEST NUMBER 26-631. SEE "DOCUMENTS" SECTION
+- **latest_status_at**: 2026-11-24T00:37:21Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20afc633c5cd99
 - **latest_status_evidence_ids**: 
 
 ```json
@@ -145,8 +153,9 @@
 
 - [City Council actions while Pedroza served](../proposed_evidence_acquisition/acquisition-g002-e0c5974d.md) `acquisition:G002`
 
-**correspondence_for_request** (1)
+**correspondence_for_request** (2)
 
+- [correspondence:gmail:1a20afc633c5cd99](../agency_closure_notice/correspondence-gmail-1a20afc633c5cd99-e461931c.md) `correspondence:gmail:1a20afc633c5cd99`
 - [mail:0:1a1ca68316632b0c](../agency_submission_receipt/mail-0-1a1ca68316632b0c-31c5c1c1.md) `mail:0:1a1ca68316632b0c`
 
 **related_to** (1)
@@ -161,3 +170,4 @@
 ## Edit history
 
 - 2026-11-16T07:53:43.904Z edit: Reconcile canonical request, dated agency evidence and return references.
+- 2026-12-03T02:24:05.863Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).

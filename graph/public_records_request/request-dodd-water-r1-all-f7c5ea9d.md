@@ -10,8 +10,24 @@
 - **agency_label**: North Coast Regional Water Quality Control Board
 - **campaign**: dodd-records-2026-11-15
 - **created_at**: 2026-11-16T10:49:53.882Z
+- **events**: 
+
+```json
+[
+ {
+  "at": "2026-11-23T21:09:17Z",
+  "correspondence_id": "correspondence:gmail:1a20a3df14ce2247",
+  "source_id": "source:gmail:message:1a20a3df14ce2247",
+  "type": "agency_release_notice"
+ }
+]
+```
+
 - **filing_id**: DODD-WATER-R1-ALL
-- **latest_observed_state**: 2026-11-15 PT: provider delivered; tracking matched; records production pending
+- **latest_observed_state**: Records released
+- **latest_state_note**: The North Coast Regional Water Board said it holds one document about Bill Dodd, the text of SB 901 (2017–18; forest and fuels management), which it attached.
+- **latest_status_at**: 2026-11-23T21:09:17Z
+- **latest_status_evidence_id**: correspondence:gmail:1a20a3df14ce2247
 - **production_tracker**: 
 
 ```json
@@ -113,7 +129,15 @@ Cyrus Massoumi
 
 ## Links in (other → this)
 
+**correspondence_for_request** (1)
+
+- [correspondence:gmail:1a20a3df14ce2247](../agency_release_notice/correspondence-gmail-1a20a3df14ce2247-9acdc8f6.md) `correspondence:gmail:1a20a3df14ce2247`
+
 **related_to** (1)
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
 
+
+## Edit history
+
+- 2026-12-03T04:03:48.595Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
