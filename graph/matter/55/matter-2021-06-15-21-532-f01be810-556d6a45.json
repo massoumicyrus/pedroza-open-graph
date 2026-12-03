@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2021-06-15-21-532-f01be810",
+ "type": "matter",
+ "name": "County Executive Officer will provide a report on pending future agenda items and request discussion and direction on whether to file an appeal of a decision of",
+ "md": "graph/matter/55/matter-2021-06-15-21-532-f01be810-556d6a45.md",
+ "json": "graph/matter/55/matter-2021-06-15-21-532-f01be810-556d6a45.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/55/matter-2021-06-15-21-532-f01be810-556d6a45.json",
+ "aliases": [
+  "matter:2021-06-15-21-532"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2021-06-15-21-532-f01be810",
+  "kind": "matter",
+  "name": "County Executive Officer will provide a report on pending future agenda items and request discussion and direction on whether to file an appeal of a decision of the Association of Bay Area Governments",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2021-06-15",
+   "file": "21-532",
+   "merged_alias_ids": [
+    "matter:2021-06-15-21-532"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=1783&GUID=3D1374A0-DCCE-4CA9-B532-7A7A2665BDD9"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15492",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d89a7cbc890fe236a93cc0973357a61f373a84b6e9e4c329ec31d400daf0cc1c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06109",
+     "name": "board_action_recorded",
+     "path": "graph/fact/11/fact-r2evote-06109-11aa621a.json",
+     "edge_id": "edge:ffc7f07c65a9881eb2ca24062e0fb92442bde2dd7f4d8761b6ccb0f4775df67a",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06110",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/fb/fact-r2evote-06110-fb7cf8ac.json",
+     "edge_id": "edge:30fac27aaffce270f641f94d10f3f254ada4b8fbef1a23d43379cc87ced0dd32",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:24a79b38bfabb0fa5c16e21a66c713182ad349c777b4bdac58177886a5deda02",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:2ad47d7b943b3f6c867be57b13e78e2a3ec2e4d2c9059297c53f7fd9c6dad369",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

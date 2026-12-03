@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:erwin-annau",
+ "type": "person",
+ "name": "Erwin Annau",
+ "md": "graph/person/27/person-erwin-annau-27425113.md",
+ "json": "graph/person/27/person-erwin-annau-27425113.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/27/person-erwin-annau-27425113.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:erwin-annau",
+  "kind": "person",
+  "name": "Erwin Annau",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9935",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clean-earth",
+     "name": "Clean Earth (formerly Stericycle Environmental Solutions)",
+     "path": "graph/company/company-clean-earth-5decfdae.json",
+     "edge_id": "edge:47858ee2e9fa4db919d2c4c14e0f6f3707456d91e065505d48818123c850dcd9",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clean-earth",
+     "name": "Clean Earth (formerly Stericycle Environmental Solutions)",
+     "path": "graph/company/company-clean-earth-5decfdae.json",
+     "edge_id": "edge:ce279b8b93ae9e94f5195b14c4ecaccd66309c4f833281b03bf050218ff3f4e7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01209",
+     "name": "registered_agent_of",
+     "path": "graph/fact/0b/fact-eppl-01209-0b605c7f.json",
+     "edge_id": "edge:59e7639fdd718e0e399b594c2811dc95b84e9aa3210d17c4530404f831802f51",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01210",
+     "name": "officer_of",
+     "path": "graph/fact/70/fact-eppl-01210-70db1399.json",
+     "edge_id": "edge:dbe70fed6622450a0fef8a23e6caa6e9b6b052e3b3fb34539cfc6f068771a412",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01211",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/fb/fact-eppl-01211-fb8b7261.json",
+     "edge_id": "edge:eae0eed7977d00b05a0710c4213c4a8fe17a98a744cf94fde570e4e7dc2c5ad9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1702",
+     "name": "registered_agent_of",
+     "path": "graph/fact/d0/fact-f-s1702-d085fec7.json",
+     "edge_id": "edge:97685d8c3cfb1742ffcf47f4d66e5a55f68587de42173cc0b509be5f167fd9dd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1703",
+     "name": "officer_of",
+     "path": "graph/fact/2c/fact-f-s1703-2c79a5d3.json",
+     "edge_id": "edge:5893310c4f887646decd582f56efb52fd636e23023eb3c25d7ef3a5bd4d4adc2",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

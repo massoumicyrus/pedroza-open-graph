@@ -1,0 +1,1202 @@
+{
+ "about_this_file": "Rows read from one spreadsheet tab. Each row is a source_observation (where it was read) joined to its source_value (the cell values). Row ids are the graph ids.",
+ "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+ "source": {
+  "canonical_aliases_to_write": 5037,
+  "credential_values_redacted": 0,
+  "duplicate_fact_occurrences_preserved": 132,
+  "existing_alias_rows_linked": 7,
+  "existing_ids_reused": 15,
+  "fact_objects": 32525,
+  "fact_subjects_resolved_through_aliases": 2935,
+  "facts_without_resolvable_subject": 5488,
+  "id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "name": "Napa working graph — November 18, 2026",
+  "provenance": [
+   {
+    "locator": "Muse workspace/napa-graph/graph"
+   }
+  ],
+  "relationships_with_same_mapped_endpoints_retained_as_evidence": 0,
+  "source_files": {
+   "aliases.tsv": {
+    "lines": 5038,
+    "sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+   },
+   "edges.jsonl": {
+    "lines": 39112,
+    "sha256": "60affd36b3bef3d876d06bf627accc3f90cb0af45b6ff1224b48f52e631511c9"
+   },
+   "facts.jsonl": {
+    "lines": 32657,
+    "sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   },
+   "objects.jsonl": {
+    "lines": 19109,
+    "sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  },
+  "source_rows": {
+   "aliases": 5037,
+   "edges": 39112,
+   "facts": 32657,
+   "objects": 19109
+  },
+  "type": "document",
+  "visibility": "public"
+ },
+ "rows": [
+  {
+   "row": null,
+   "id": "source_observation:25bb746ebf117db3739956b3afdb74d864795f2a6eecd6ed66b3a62c06ac16b7",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "identity_evidence": [
+     {
+      "alias_id": "person-anne-cottrell",
+      "basis": "exact normalized-name duplicate group",
+      "canonical_id": "person:anne-cottrell",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:160",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     }
+    ],
+    "name": "Anne Cottrell",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:44",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "person:anne-cottrell",
+     "kind": "person",
+     "name": "Anne Cottrell",
+     "props": {
+      "appearances_stories": "6",
+      "merged_alias_ids": [
+       "person-anne-cottrell"
+      ],
+      "note": "Chair, Board of Supervisors (Oct 2025 airport statements).",
+      "props": {
+       "appearances_stories": "6",
+       "merged_alias_ids": [
+        "person-anne-cottrell"
+       ],
+       "note": "Chair, Board of Supervisors (Oct 2025 airport statements).",
+       "sources": [
+        "lanes/laneC-grand-jury-findings.md §9"
+       ]
+      },
+      "sources": [
+       "lanes/laneC-grand-jury-findings.md §9"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:574aeb9b05d57a03a637406efd4bc60c671b7951184401de529c88a9bc06ae3f",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "name": "Lynx FBO Network / Lynx FBO Enterprise, LLC (Sterling Group platform; acquired by Atlantic Aviation)",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:1517",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "company-lynx-fbo-network",
+     "kind": "company",
+     "name": "Lynx FBO Network / Lynx FBO Enterprise, LLC (Sterling Group platform; acquired by Atlantic Aviation)",
+     "props": {
+      "date": "2018-06/2021-12",
+      "edges": [
+       {
+        "rel": "succeeded_by",
+        "to": "company-napa-jet-center-inc-atlantic"
+       },
+       {
+        "note": "Lynx purchased Napa Jet Center and assumed its County agreements, June 2018",
+        "rel": "owns",
+        "to": "company-napa-jet-center-inc-atlantic"
+       }
+      ],
+      "population_file": "population/06-airport-infrastructure.jsonl",
+      "priority_score": 85,
+      "process_basis": "The incumbent during the entire FBO saga: negotiated with the County in parallel with the RFP meant to introduce its competitor, then sold itself to Atlantic mid-negotiation (Nov-Dec 2021), so the counterparty across the table changed ownership while the 30-year lease was being negotiated",
+      "sources": [
+       "https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/5-7-2019/6N.pdf",
+       "https://www.ainonline.com/aviation-news/business-aviation/2022-02-28/atlantic-aviation-boosts-fbo-network-lynx-buy",
+       "https://www.mmuair.com/blog/atlantic-aviation-comes-to-morristown-airport/"
+      ],
+      "value_basis": "Bought Napa Jet Center June 2018 (price UNVERIFIED), becoming sole FBO at an airport pumping 2.25M gallons of fuel and handling 50,000+ operations/yr; Atlantic Aviation (KKR-backed) acquired the 9-location Lynx network in a deal announced Dec 1, 2021 / closed Feb 2022, terms undisclosed",
+      "verification": "sourced"
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:666f92571bc674dcaeb3f893b0848e2759d09dc3040418ae2275b00c77d53d87",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "name": "Alten Construction LLC",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:1522",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "company-alten-construction-llc",
+     "kind": "company",
+     "name": "Alten Construction LLC",
+     "props": {
+      "date": "2021-11-23",
+      "edges": [
+       {
+        "note": "direction: received award",
+        "rel": "awarded_to",
+        "to": "decision-2021-vine-transit-maintenance-facility"
+       }
+      ],
+      "population_file": "population/06-airport-infrastructure.jsonl",
+      "priority_score": 46,
+      "process_basis": "Selection method UNVERIFIED in fetched sources; contract approved by NVTA Nov 23, 2021 as part of a package with a federal TIFIA rural loan and a bank loan; facility delivered ~$1M under budget and opened April 12, 2024",
+      "props": {
+       "agent_address": "1141 MARINA WAY SO., RICHMOND, CA, 94804",
+       "agent_name": "ROBERT A. ALTEN",
+       "formation_date": "1995-12-19",
+       "mailing_address": "1141 MARINA WAY SO., RICHMOND, CA, 94804, United States",
+       "managers_members_officers": "ROBERT A. ALTEN; ROBERT A. ALTEN; SHANNON M ALTEN",
+       "principal_address": "1141 MARINA WAY SO., RICHMOND, CA, 94804",
+       "sos_entity_number": "C1955406",
+       "sos_entity_type": "Limited Liability Company",
+       "sos_jurisdiction": "California",
+       "sos_match_status": "FOUND",
+       "sos_source_url": "https://www.bizapedia.com/alten-construction-llc.html",
+       "sos_status": "Active"
+      },
+      "sources": [
+       "http://www.nvta.ca.gov/vine-transit-maintenance-facility",
+       "https://nvta.ca.gov/wp-content/uploads/2023/01/11.1_Project-Updates-_Feb-2022.pdf"
+      ],
+      "value_basis": "Builder of the $39M Vine Transit Maintenance Facility (construction $35.747M of a $40.65M total project cost, NVTA)",
+      "verification": "partially_verified"
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:a25bb1f018c624475d2c53b30f4dcb6666187201ea6b6d741587c7fc4a5367c2",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "identity_evidence": [
+     {
+      "alias_id": "person-mark-willey",
+      "basis": "exact normalized-name duplicate group",
+      "canonical_id": "person:mark-willey",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:163",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     }
+    ],
+    "name": "Mark Willey",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:283",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "person:mark-willey",
+     "kind": "person",
+     "name": "Mark Willey",
+     "props": {
+      "appearances_stories": "1",
+      "merged_alias_ids": [
+       "person-mark-willey"
+      ],
+      "note": "Managing Partner and CEO of Napa Jet Center, Inc. (to Jun 2018); shareholder in Corporate Airpark, Inc.; Airport Advisory Commission member to 2018-12-31",
+      "props": {
+       "appearances_stories": "1",
+       "merged_alias_ids": [
+        "person-mark-willey"
+       ],
+       "note": "Managing Partner and CEO of Napa Jet Center, Inc. (to Jun 2018); shareholder in Corporate Airpark, Inc.; Airport Advisory Commission member to 2018-12-31",
+       "sources": [
+        "round2/08-airport/laneB-entities.md §4.2",
+        "lanes/laneA-history-ownership.md fact 59"
+       ]
+      },
+      "sources": [
+       "round2/08-airport/laneB-entities.md §4.2",
+       "lanes/laneA-history-ownership.md fact 59"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:a3ac2b632b04257eb624dad5575f299ab856bc2bb574d2e4816ee4d0b368acad",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "identity_evidence": [
+     {
+      "alias_id": "donor:alfredo-pedroza",
+      "basis": "exact normalized-name duplicate group",
+      "canonical_id": "person:alfredo-pedroza",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:52",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "person:pedroza-alfredo",
+      "basis": "keeper pass 2: unified normalization (donor-kind neutral, comma-form reversal)",
+      "canonical_id": "person:alfredo-pedroza",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:205",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass 2, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "Alfredo Pedroza",
+      "basis": "keeper pass 2: unified normalization (donor-kind neutral, comma-form reversal)",
+      "canonical_id": "person:alfredo-pedroza",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:206",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass 2, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "person:pedroza",
+      "basis": "short-form id for the same man; voting and minutes lanes landed his edges on the short form",
+      "canonical_id": "person:alfredo-pedroza",
+      "grade": "HIGH (same person, corpus-verified)",
+      "locator": "aliases.tsv:361",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "traversal tests 2026-11-18, main-shell keeper pass",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "person-alfredo-pedroza",
+      "basis": "hyphen-form name variant of the same man",
+      "canonical_id": "person:alfredo-pedroza",
+      "grade": "HIGH (same person, corpus-verified)",
+      "locator": "aliases.tsv:362",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "traversal tests 2026-11-18, main-shell keeper pass",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "donor:pedroza-alfredo",
+      "basis": "Donor/form or name-variant object of the identical name as filed; shares edge target(s) committee:1374964 with the canonical object",
+      "canonical_id": "person:alfredo-pedroza",
+      "grade": "HIGH",
+      "locator": "aliases.tsv:368",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "objects.jsonl; edges.jsonl",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "person:alfredo-pedroza ('business properties')",
+      "basis": "Context-suffixed duplicate object for the same man; its sole edge is a loans_to relation from George Altamura, the canonical object's documented lender (Altamura loans to Pedroza)",
+      "canonical_id": "person:alfredo-pedroza",
+      "grade": "HIGH",
+      "locator": "aliases.tsv:369",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "objects.jsonl; edges.jsonl (loans_to from person:george-altamura)",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "person:alfredo-pedroza (Public Comment Ep. 36)",
+      "basis": "Context-suffixed duplicate object for the same man; its sole edge is podcast_guest_with on the Public Comment podcast, the canonical object's documented podcast appearance",
+      "canonical_id": "person:alfredo-pedroza",
+      "grade": "HIGH",
+      "locator": "aliases.tsv:370",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "objects.jsonl; edges.jsonl",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     }
+    ],
+    "name": "Alfredo Pedroza",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:1",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 0,
+     "id": "person:alfredo-pedroza",
+     "kind": "person",
+     "name": "Alfredo Pedroza",
+     "props": {
+      "_sources": [
+       "population/05"
+      ],
+      "appearances_stories": "125",
+      "city": "Napa",
+      "cluster": "central",
+      "confidence": "high",
+      "date": "2023-12-18",
+      "description": "Napa County Supervisor Dist. 4, 2015-2025; disclosed member of Vinedos AP LLC 1/29/21-11/1/21 on his own 2021 Form 700",
+      "disposition": "context",
+      "donor_or_financial_note": "Career filed total $424,817.67 itemized (county $412,867.67 + Senate $11,950); see donor notes per item",
+      "edges": [
+       {
+        "note": "Supervisor District 4; left office Jan 1, 2025",
+        "rel": "employed_by",
+        "to": "agency-napa-county-board-of-supervisors"
+       },
+       {
+        "rel": "named_in",
+        "to": "decision-2023-airport-federal-subpoena"
+       }
+      ],
+      "employer": "Napa County",
+      "evidentiary_status": "sourced-multiple",
+      "identity_note": "Napa Pedroza only. NOT the San Francisco Wells Fargo SVP Alfredo Pedroza, NOT the Idaho HR coordinator of the same name — both excluded on documented identity analysis (ontology/12 prosecutor row 26).",
+      "lanes": [
+       2,
+       5
+      ],
+      "merged_alias_ids": [
+       "donor:alfredo-pedroza",
+       "person:pedroza-alfredo",
+       "Alfredo Pedroza",
+       "person:pedroza",
+       "person-alfredo-pedroza",
+       "donor:pedroza-alfredo",
+       "person:alfredo-pedroza ('business properties')",
+       "person:alfredo-pedroza (Public Comment Ep. 36)"
+      ],
+      "note": "Candidate; Napa County Supervisor District 4, 2015–2025",
+      "notes": "Napa County Supervisor District 4 (2015 - Jan 1, 2025); Napa City Council 2012-14. Clinic Ole/OLE Health board: Director (FYE2014 return) -> Vice Chairman (FYE2015) -> Director (FYE2016) -> 'Director through 9/27/2016' (FYE2017). $0 compensation every year. Wife: Brenda Llamas Pedroza.",
+      "occupation": "Supervisor",
+      "population_file": "population/05-waste-utilities.jsonl",
+      "priority_score": 74,
+      "process_basis": "Individual votes on the FBO items: UNVERIFIED in fetched record (Legistar action row for File 22-2044 shows no vote result). No source ties Pedroza personally to any FBO party; the edge is structural - decider in the room for every phase of a process a grand jury called undermined, in a county where DOJ subpoenaed the airport's records a year after the leases closed",
+      "props": {
+       "note": "Candidate; Napa County Supervisor District 4, 2015–2025",
+       "source": "vm-round/vm03-donor-network/objects.jsonl (VM 03 phase 2 supply)"
+      },
+      "role_in_network": "NOT named in any subpoena obtained or reported; targeted line of Title III wiretap; home searched Dec 18 2023; connecting figure asserted by press narration only",
+      "source": "LA Times Mar 20 2024; PD Sep 24 2024; pedroza-object.json",
+      "sources": [
+       "~/workspace/research_notes/pedroza-napa-corruption-probe-20261102-0201/report.md (sections 1a, 1d, 2)",
+       "https://www.californiacountynews.org/news/2024/02/mystery-surrounds-fbi-probe-napa-valley"
+      ],
+      "value_basis": "Sitting supervisor throughout the FBO RFP, the no-award, the direct negotiations and the Dec 6, 2022 lease approvals; the airport was a named subject of the Dec 2023 federal grand jury subpoenas in the probe that converged on him",
+      "verification": "partially_verified",
+      "zip": "94558"
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:a4f184cb82f6addb10ae121162645662cd5698152f25c9a950e810c4aab8ae20",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "identity_evidence": [
+     {
+      "alias_id": "donor:carrie-campbell",
+      "basis": "exact normalized-name duplicate group",
+      "canonical_id": "person:carrie-campbell",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:55",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "person-carrie-campbell",
+      "basis": "exact normalized-name duplicate group",
+      "canonical_id": "person:carrie-campbell",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:161",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "person:campbell-carrie",
+      "basis": "keeper pass 2: unified normalization (donor-kind neutral, comma-form reversal) (direction flipped: natural-form id is canonical)",
+      "canonical_id": "person:carrie-campbell",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:234",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass 2, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "donor:campbell-carrie",
+      "basis": "Donor/form or name-variant object of the identical name as filed; shares edge target(s) committee:1374964 with the canonical object",
+      "canonical_id": "person:carrie-campbell",
+      "grade": "HIGH",
+      "locator": "aliases.tsv:374",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "objects.jsonl; edges.jsonl",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     }
+    ],
+    "name": "Carrie Campbell",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:284",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "person:carrie-campbell",
+     "kind": "person",
+     "name": "Carrie Campbell",
+     "props": {
+      "appearances_stories": "1",
+      "city": "Houston",
+      "employer": "Lynx FBO Network",
+      "merged_alias_ids": [
+       "donor:carrie-campbell",
+       "person-carrie-campbell",
+       "person:campbell-carrie",
+       "donor:campbell-carrie"
+      ],
+      "note": "GM of Lynx's Napa FBO from Jun 2018; carried over to Atlantic Aviation (rep through Feb 2022); left Atlantic by 2022-06-06",
+      "occupation": "General Manager",
+      "props": {
+       "appearances_stories": "1",
+       "city": "Houston",
+       "employer": "Lynx FBO Network",
+       "merged_alias_ids": [
+        "donor:carrie-campbell",
+        "person-carrie-campbell",
+        "person:campbell-carrie"
+       ],
+       "note": "GM of Lynx's Napa FBO from Jun 2018; carried over to Atlantic Aviation (rep through Feb 2022); left Atlantic by 2022-06-06",
+       "occupation": "General Manager",
+       "sources": [
+        "round2/08-airport/laneB-entities.md §4.1",
+        "lanes/laneB-procurement.md fact 27"
+       ],
+       "zip": "77006"
+      },
+      "sources": [
+       "round2/08-airport/laneB-entities.md §4.1",
+       "lanes/laneB-procurement.md fact 27"
+      ],
+      "zip": "77006"
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:a5b8d70e4743c043d04e57453a09b03a15b7c1871b037e404becf1ac0588c449",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "name": "Napa County Civil Grand Jury (2021-2022)",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:1536",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "agency-napa-county-civil-grand-jury",
+     "kind": "agency",
+     "name": "Napa County Civil Grand Jury (2021-2022)",
+     "props": {
+      "date": "2022-06-21",
+      "edges": [
+       {
+        "rel": "reported_on",
+        "to": "decision-2019-21-fbo-rfp-undermined"
+       }
+      ],
+      "population_file": "population/06-airport-infrastructure.jsonl",
+      "priority_score": 66,
+      "process_basis": "Deliberately withheld names of entities and individuals 'even though many are in the public record' because negotiations were ongoing - the official record of the county's largest recent allocation is anonymized at the source, which is itself a graph fact: the identities must be rebuilt from Board letters and trade press, as this aspect does",
+      "sources": [
+       "https://www.napa.courts.ca.gov/system/files/under-radar-saga-bring-napas-airport-21st-century.pdf"
+      ],
+      "value_basis": "Issued 'Under the Radar: The Saga to Bring Napa's Airport Into the 21st Century' (June 21, 2022) - 16+ findings on the FBO process; the only official body to document the process failure",
+      "verification": "sourced"
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:a7c92ab3af89eb66ba6d9f8a2ce50c33b30d60d3e4861720ac62707864f965d5",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "name": "Go Rentals",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:1523",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "company-go-rentals",
+     "kind": "company",
+     "name": "Go Rentals",
+     "props": {
+      "date": "2019-05-07",
+      "edges": [
+       {
+        "note": "direction: received sublease consent",
+        "rel": "awarded_to",
+        "to": "decision-2019-sublease-consents"
+       }
+      ],
+      "population_file": "population/06-airport-infrastructure.jsonl",
+      "priority_score": 44,
+      "process_basis": "Chosen by the incumbent FBO, ratified by discretionary County consent (May 7, 2019) - a concession allocated with no competition at either step",
+      "sources": [
+       "https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/5-7-2019/6N.pdf"
+      ],
+      "value_basis": "Car-rental sublease inside the incumbent FBO leasehold; Airport royalty = 3% of the FBO's commission on each rental transaction; sublease rent UNVERIFIED",
+      "verification": "sourced"
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:b7f3b2e331b2d886a56ae89973919faa791a305627f1c4b56bf7b362f768e134",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "identity_evidence": [
+     {
+      "alias_id": "person-minh-tran",
+      "basis": "Id-string stub (name == its own id) for the same man as the colon-form object",
+      "canonical_id": "person:minh-tran",
+      "grade": "HIGH",
+      "locator": "aliases.tsv:507",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "objects.jsonl",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     }
+    ],
+    "name": "Minh Tran",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:57",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "person:minh-tran",
+     "kind": "person",
+     "name": "Minh Tran",
+     "props": {
+      "appearances_stories": "5",
+      "merged_alias_ids": [
+       "person-minh-tran"
+      ],
+      "note": "Napa County CEO (formerly County Counsel); engaged Meyers Nave Mar 4, 2021; separated no-cause Jul 28, 2022; severance denied; settled his suit Jan 29, 2026 ($20,295.13 of $95,000). State Bar No. 179932, Active, no discipline.",
+      "props": {
+       "aliases": [
+        "Minh C. Tran"
+       ],
+       "branch_ids": [
+        "B2-024",
+        "B2-057",
+        "B2-104",
+        "B2-029",
+        "B5-090"
+       ],
+       "degree_out": [
+        {
+         "name": "Napa County",
+         "rel": "employer — County Counsel (2012–2017), then County Executive Officer (2017–2022)",
+         "source_url": "https://services.countyofnapa.org/AgendaNetDocs/Agendas/BOS/5-23-2017/6N.pdf"
+        }
+       ],
+       "interests": [
+        {
+         "description": "Severance dispute with Napa County: terminated without cause as CEO in July 2022; his Dec 2023 lawsuit sought the $467,000 severance the board first found him eligible for, then denied in June 2023",
+         "source_url": "https://edition.pagesuite.com/tribune/article_popover.aspx?guid=2ac0e566-221e-4dd6-ba03-3ba92cf74802"
+        }
+       ],
+       "links": [
+        {
+         "title": "BOS Board Agenda Letter, May 23, 2017 — ratification of appointment of Minh C. Tran as interim County Executive Officer",
+         "type": "filing",
+         "url": "https://services.countyofnapa.org/AgendaNetDocs/Agendas/BOS/5-23-2017/6N.pdf"
+        },
+        {
+         "title": "BOS Board Agenda Letter, Apr 19, 2016 — reappointment of Minh C. Tran as County Counsel (Agreement No. 7756)",
+         "type": "filing",
+         "url": "https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/4-19-2016/6FF.pdf"
+        },
+        {
+         "title": "Napa County news flash (Oct 19, 2022) — interim CEO named after the departure of former CEO Minh Tran in July 2022",
+         "type": "news",
+         "url": "https://www.napacounty.gov/m/newsflash/Archive/Item/386?arcId=647"
+        }
+       ],
+       "searches": [
+        "Minh Tran Napa County Counsel 2012 County Executive Officer contract",
+        "Minh Tran Napa County Executive Officer appointed 2017 county counsel"
+       ],
+       "status": "expanded"
+      },
+      "sources": [
+       "ontology/08-airport/builder.md §1 B4",
+       "lanes/laneC-grand-jury-findings.md fact 1"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:d3c0b5a75f4a948df3b109af66d5fe3952fdc4e5d228c3726ed06dd9c752a352",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "name": "Leading Edge California, LLC",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:1520",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "company-leading-edge-california-llc",
+     "kind": "company",
+     "name": "Leading Edge California, LLC",
+     "props": {
+      "date": "2022-12-06",
+      "edges": [
+       {
+        "rel": "guaranteed_by",
+        "to": "company-alis-ia-aviation-llc"
+       },
+       {
+        "rel": "named_in",
+        "to": "decision-2022-skyservice-fbo-lease"
+       }
+      ],
+      "population_file": "population/06-airport-infrastructure.jsonl",
+      "priority_score": 76,
+      "process_basis": "Entity appears in the County's approving documents only as the guaranteed obligor; its relationship to the named lessee is not explained in the Board letter. Members/managers: UNVERIFIED. A textbook spec case: the benefit sits behind a name that does not match the name on the lease",
+      "props": {
+       "agent_address": "3400 COTTAGE WAY STE G2, SACRAMENTO, CA, 95825",
+       "agent_name": "REPUBLIC REGISTERED AGENT INC.",
+       "formation_date": "2019-07-02",
+       "mailing_address": "3400 COTTAGE WAY, STE G2 #1040, SACRAMENTO, CA, 95825, United States",
+       "managers_members_officers": "LEADING EDGE LEADERSHIP GROUP LLC",
+       "principal_address": "3400 COTTAGE WAY, STE G2 #1040,, SACRAMENTO, CA, 95825",
+       "sos_entity_number": "201918610214",
+       "sos_entity_type": "Limited Liability Company",
+       "sos_jurisdiction": "California",
+       "sos_match_status": "FOUND",
+       "sos_source_url": "https://www.bizapedia.com/leading-edge-california-llc.html",
+       "sos_status": "Suspended - FTB"
+      },
+      "sources": [
+       "https://napa.legistar.com/LegislationDetail.aspx?ID=6349207&GUID=1E004EFB-F9DC-4FAC-8F34-74B18243BDD9&Options=&Search=&FullText=1"
+      ],
+      "value_basis": "Named in Guaranty Agreement No. 230235B as the entity whose obligations under Napa County Agreement No. 230234B are guaranteed - while the lease itself names SkyserviceUS California LLC as lessee",
+      "verification": "partially_verified"
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:ec37c4e4607f49e91c10da4f7901dbfafe2e52b4b9174f0f3d929a42cdee75d2",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "name": "person-ryan-gregory",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:2243",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "person-ryan-gregory",
+     "kind": "entity",
+     "name": "person-ryan-gregory"
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:eed03a7008f7050c8ffdbfc9461f1e484535d88dcf8ddce2a931c94e4a3fc16d",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "identity_evidence": [
+     {
+      "alias_id": "person-andrew-mazotti",
+      "basis": "exact normalized-name duplicate group",
+      "canonical_id": "person:andrew-mazotti",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:159",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     }
+    ],
+    "name": "Andrew Mazotti",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:562",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "person:andrew-mazotti",
+     "kind": "person",
+     "name": "Andrew Mazotti",
+     "props": {
+      "appearances_stories": "1",
+      "cluster": "coombs",
+      "merged_alias_ids": [
+       "person-andrew-mazotti"
+      ],
+      "note": "AAC nonvoting liaison (Planning Commission), appointed Sep 17, 2019.",
+      "props": {
+       "aliases": [
+        "Andrew Mazzotti"
+       ],
+       "branch_ids": [
+        "B5-045"
+       ],
+       "degree_out": [
+        {
+         "name": "Napa County Planning Commission",
+         "rel": "district_4_commissioner_and_chair (2022)",
+         "source_url": "https://archive.theboringparts.com/agenda/napa/324196.pdf"
+        },
+        {
+         "name": "Napa County Airport Advisory Commission",
+         "rel": "appointee (Dec 16, 2020 appointment letter)",
+         "source_url": "https://archive.theboringparts.com/agenda/napa/324196.pdf"
+        },
+        {
+         "name": "Napa Valley Car Club",
+         "rel": "founder",
+         "source_url": "https://www.instagram.com/p/DWhAP9wiVYS/"
+        }
+       ],
+       "interests": [
+        {
+         "description": "Founder of Napa Valley Car Club, Napa (public business venture published under his own name/account)",
+         "source_url": "https://www.instagram.com/p/DWhAP9wiVYS/"
+        }
+       ],
+       "links": [
+        {
+         "title": "Napa County Planning Commission agenda, Jan 19, 2022 — Andrew Mazotti, District 4 Commissioner and Chair",
+         "type": "project_record",
+         "url": "https://archive.theboringparts.com/agenda/napa/324196.pdf"
+        },
+        {
+         "title": "Napa County Planning Commission minutes, May 4, 2022 (Granicus)",
+         "type": "project_record",
+         "url": "https://napa.granicus.com/DocumentViewer.php?file=napa_c78909fa098b46d7eb2de1b99971ae0b.pdf&view=1"
+        }
+       ],
+       "searches": [
+        "Andrew Mazotti Napa Planning Commission chair",
+        "Andrew Mazzotti Napa planning commissioner spelling"
+       ],
+       "social_profiles": [
+        {
+         "basis": "Public Instagram account @andrewmazotti under his own name, publishing as founder of Napa Valley Car Club (public-facing business account activity)",
+         "platform": "Instagram",
+         "url": "https://www.instagram.com/p/DWhAP9wiVYS/"
+        }
+       ],
+       "status": "expanded"
+      },
+      "role_in_network": "Founder of Napa Valley Car Club; agent/manager across the Coombs building's car-club cluster (Silverado Investment Group SI, Mar 2024) (Lane B).",
+      "sources": [
+       "lanes/laneC-grand-jury-findings.md §9, fact 11"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:f1b4919fde278163db90387c63d03e602ec138749d639d801ec9e92ebddb8663",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "identity_evidence": [
+     {
+      "alias_id": "person:kate-miller",
+      "basis": "Donor/form or name-variant object of the identical name as filed; shares edge target(s) agency:napa-valley-transportation-authority with the canonical object",
+      "canonical_id": "person-kate-miller",
+      "grade": "HIGH",
+      "locator": "aliases.tsv:573",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "objects.jsonl; edges.jsonl",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     }
+    ],
+    "name": "Kate Miller (Executive Director, NVTA, 2012-2025)",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:1528",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "person-kate-miller",
+     "kind": "person",
+     "name": "Kate Miller (Executive Director, NVTA, 2012-2025)",
+     "props": {
+      "appearances_stories": "1",
+      "cluster": "podcast",
+      "date": "2012/2025",
+      "edges": [
+       {
+        "rel": "officer_of",
+        "to": "agency-nvta"
+       }
+      ],
+      "merged_alias_ids": [
+       "person:kate-miller"
+      ],
+      "population_file": "population/06-airport-infrastructure.jsonl",
+      "priority_score": 60,
+      "process_basis": "Single staff chokepoint for a decade of Napa transportation allocation; honored by Congress on retirement - no adverse findings in fetched sources; included for centrality, not for documented process weakness",
+      "props": {
+       "date": "2012/2025",
+       "edges": [
+        {
+         "rel": "officer_of",
+         "to": "agency-nvta"
+        }
+       ],
+       "population_file": "population/06-airport-infrastructure.jsonl",
+       "priority_score": 60,
+       "process_basis": "Single staff chokepoint for a decade of Napa transportation allocation; honored by Congress on retirement - no adverse findings in fetched sources; included for centrality, not for documented process weakness",
+       "sources": [
+        "https://www.congress.gov/congressional-record/volume-171/issue-94/extensions-of-remarks-section/article/E511-1"
+       ],
+       "value_basis": "Ran the agency that delivered Soscol Junction ($56M), the Vine Transit Maintenance Facility ($39M), Vine Trail construction, and the passage of Measure U ($1.2B over 30 years) - Congressional Record, June 3, 2025, honoring her retirement after 12 years at NVTA",
+       "verification": "sourced"
+      },
+      "role_in_network": "Executive Director, Napa Valley Transportation Authority — executive under Pedroza's NVTA chairmanship — and a recipient of the Sep 2024 DOJ wiretap-notification letters (an overheard interlocutor on Pedroza's tapped phone, not a target). Podcast guest Ep 28.",
+      "sources": [
+       "https://www.congress.gov/congressional-record/volume-171/issue-94/extensions-of-remarks-section/article/E511-1"
+      ],
+      "value_basis": "Ran the agency that delivered Soscol Junction ($56M), the Vine Transit Maintenance Facility ($39M), Vine Trail construction, and the passage of Measure U ($1.2B over 30 years) - Congressional Record, June 3, 2025, honoring her retirement after 12 years at NVTA",
+      "verification": "sourced"
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:f903c4b31e211f1a49e28fbeca0f7707d375ed8c5b0d87d55faf372f33dcb85b",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "identity_evidence": [
+     {
+      "alias_id": "agency-napa-bos",
+      "basis": "exact normalized-name duplicate group",
+      "canonical_id": "agency:napa-county-board-of-supervisors",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:2",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "agency-napa-county-board-of-supervisors",
+      "basis": "exact normalized-name duplicate group",
+      "canonical_id": "agency:napa-county-board-of-supervisors",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:4",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "body-napa-county-board-of-supervisors",
+      "basis": "exact normalized-name duplicate group",
+      "canonical_id": "agency:napa-county-board-of-supervisors",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:16",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "napa-county-board-of-supervisors",
+      "basis": "exact normalized-name duplicate group",
+      "canonical_id": "agency:napa-county-board-of-supervisors",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:99",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "org:napa-bos",
+      "basis": "exact normalized-name duplicate group",
+      "canonical_id": "agency:napa-county-board-of-supervisors",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:134",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "org:napa-county-bos",
+      "basis": "exact normalized-name duplicate group",
+      "canonical_id": "agency:napa-county-board-of-supervisors",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:135",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "graph/objects.jsonl duplicate-name pass, VM15 keeper 2026-11-10",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "agency:napa-county-bos",
+      "basis": "Same board; name adds only a role qualifier '(as franchisor and district board)'",
+      "canonical_id": "agency:napa-county-board-of-supervisors",
+      "grade": "HIGH (same name, corpus-verified)",
+      "locator": "aliases.tsv:591",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "front-b dedupe audit 2026-11-18; graph/objects.jsonl + graph/edges.jsonl as cited in basis",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "NAPA-COUNTY-BOS",
+      "basis": "Id-string stub; its only edge is a Board action (adopted -> RES-2016-184)",
+      "canonical_id": "agency:napa-county-board-of-supervisors",
+      "grade": "HIGH (same entity, corpus-verified)",
+      "locator": "aliases.tsv:592",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "front-b dedupe audit 2026-11-18; graph/objects.jsonl + graph/edges.jsonl as cited in basis",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     },
+     {
+      "alias_id": "org:napa-bos (County of Napa)",
+      "basis": "Id names the Board ('napa-bos'); its single edge is a suit against the Board (sued <- person:minh-tran)",
+      "canonical_id": "agency:napa-county-board-of-supervisors",
+      "grade": "HIGH (same entity, corpus-verified)",
+      "locator": "aliases.tsv:593",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_pointer": "front-b dedupe audit 2026-11-18; graph/objects.jsonl + graph/edges.jsonl as cited in basis",
+      "source_sha256": "45873ead1a56f3a56d16a7ff260c8e9e402e1348b96879136ebd008621e2432f"
+     }
+    ],
+    "name": "Napa County Board of Supervisors",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:2",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "agency:napa-county-board-of-supervisors",
+     "kind": "agency",
+     "name": "Napa County Board of Supervisors",
+     "props": {
+      "_sources": [
+       "population/05"
+      ],
+      "appearances_stories": "54",
+      "authority": "County legislative body: awards contracts, allocates MSA/grant funds, approves land-use permits and appeals, executes leases — full county authority.",
+      "date": "2016-2026",
+      "decisions_extracted": 546,
+      "edges": [
+       {
+        "note": "direction: decided",
+        "rel": "decided_by",
+        "to": "decision-2022-skyservice-fbo-lease"
+       },
+       {
+        "note": "direction: decided",
+        "rel": "decided_by",
+        "to": "decision-2022-atlantic-fbo-lease"
+       },
+       {
+        "note": "direction: decided",
+        "rel": "decided_by",
+        "to": "decision-2019-21-fbo-rfp-undermined"
+       }
+      ],
+      "lanes": [
+       "d"
+      ],
+      "matters_enumerated": 9820,
+      "merged_alias_ids": [
+       "agency-napa-bos",
+       "agency-napa-county-board-of-supervisors",
+       "body-napa-county-board-of-supervisors",
+       "napa-county-board-of-supervisors",
+       "org:napa-bos",
+       "org:napa-county-bos",
+       "agency:napa-county-bos",
+       "NAPA-COUNTY-BOS",
+       "org:napa-bos (County of Napa)"
+      ],
+      "note": "Ordered the vaccine fact-finding (Mar 4, 2021); requested the subpoena-authority memo (Mar 22, 2022); separated Tran (Jul 28, 2022); denied his severance (Jun 6, 2023); settled his suit (Jan 29, 2026); answers grand jury reports under Penal Code 933.",
+      "population_file": "population/06-airport-infrastructure.jsonl",
+      "priority_score": 88,
+      "process_basis": "Grand Jury: 'alleged misuse of Board of Supervisor closed sessions' compounded the FBO process failure; Board then refused the recommended transparency review (Rec 2) and disputed the leaks finding. Also the body whose airport records were subpoenaed by a federal grand jury in Dec 2023",
+      "props": {
+       "branch_ids": [
+        "B1-088",
+        "B2-003",
+        "B2-029",
+        "B2-052",
+        "B2-070",
+        "B2-071",
+        "B2-076",
+        "B2-103",
+        "B2-107",
+        "B3-010",
+        "B3-048",
+        "B3-080",
+        "B5-006",
+        "B5-026",
+        "B5-027",
+        "B5-044",
+        "B5-116",
+        "T-004"
+       ],
+       "degree_out": [
+        {
+         "name": "Joelle Gallagher",
+         "rel": "member, District 1 (per Apr 22, 2025 Legistar agenda)",
+         "source_url": "https://napa.legistar1.com/napa/meetings/2025/4/1885_A_Board_of_Supervisors_25-04-22_Agenda.pdf"
+        },
+        {
+         "name": "Liz Alessio",
+         "rel": "member, District 2 (per Apr 22, 2025 Legistar agenda)",
+         "source_url": "https://napa.legistar1.com/napa/meetings/2025/4/1885_A_Board_of_Supervisors_25-04-22_Agenda.pdf"
+        },
+        {
+         "name": "Anne Cottrell",
+         "rel": "member, District 3 (per Apr 22, 2025 Legistar agenda)",
+         "source_url": "https://napa.legistar1.com/napa/meetings/2025/4/1885_A_Board_of_Supervisors_25-04-22_Agenda.pdf"
+        },
+        {
+         "name": "Amber Manfree",
+         "rel": "member, District 4 (per Apr 22, 2025 Legistar agenda)",
+         "source_url": "https://napa.legistar1.com/napa/meetings/2025/4/1885_A_Board_of_Supervisors_25-04-22_Agenda.pdf"
+        },
+        {
+         "name": "Belia Ramos",
+         "rel": "member, District 5 (per Apr 22, 2025 Legistar agenda)",
+         "source_url": "https://napa.legistar1.com/napa/meetings/2025/4/1885_A_Board_of_Supervisors_25-04-22_Agenda.pdf"
+        }
+       ],
+       "links": [
+        {
+         "title": "Napa County official meeting calendar (Board of Supervisors)",
+         "type": "official_site",
+         "url": "https://www.countyofnapa.org/calendar.aspx?PREVIEW=YES&EID=10258"
+        },
+        {
+         "title": "Legistar agenda, Board of Supervisors, Apr 22, 2025 (members: Gallagher D1, Alessio D2, Cottrell D3, Manfree D4, Ramos D5)",
+         "type": "project_record",
+         "url": "https://napa.legistar1.com/napa/meetings/2025/4/1885_A_Board_of_Supervisors_25-04-22_Agenda.pdf"
+        }
+       ],
+       "searches": [
+        "Napa County Board of Supervisors members official",
+        "Napa County Board of Supervisors Legistar agenda 2025"
+       ],
+       "status": "expanded"
+      },
+      "sources": [
+       "https://www.napa.courts.ca.gov/system/files/under-radar-saga-bring-napas-airport-21st-century.pdf",
+       "https://www.cajmentor.com/system/files/general/grand-jury-response-airport.pdf"
+      ],
+      "value_basis": "Deciding body for the FBO leases (>$130M program), the $96.6M jail contract inside a $967M county budget, airport capital awards, and every Public Works contract in this aspect",
+      "verification": "sourced"
+     }
+    }
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:fbf7116c11b7e7f7a60cdd56c80f630c12ca9bdb67746f866097b6fbbc2edc74",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "name": "person-belia-ramos",
+    "provenance": [
+     {
+      "locator": "objects.jsonl:2244",
+      "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+      "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+     }
+    ],
+    "value": {
+     "degree": 1,
+     "id": "person-belia-ramos",
+     "kind": "entity",
+     "name": "person-belia-ramos"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:b1b509153aa2e9857caf54041a0fb70e8948ee9b80e34887870a78f5f8ec2452",
+ "type": "source_content",
+ "name": "Source content b1b509153aa2",
+ "md": "graph/source_content/6f/sha256-b1b509153aa2e9857caf54041a0fb70e8948ee9b80e34887870a7-6fe63f33.md",
+ "json": "graph/source_content/6f/sha256-b1b509153aa2e9857caf54041a0fb70e8948ee9b80e34887870a7-6fe63f33.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/6f/sha256-b1b509153aa2e9857caf54041a0fb70e8948ee9b80e34887870a7-6fe63f33.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:b1b509153aa2e9857caf54041a0fb70e8948ee9b80e34887870a78f5f8ec2452",
+  "name": "Source content b1b509153aa2",
+  "provenance": [
+   {
+    "locator": "content/sha256:b1b509153aa2e9857caf54041a0fb70e8948ee9b80e34887870a78f5f8ec2452",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "custodian": "County Auditor",
+   "domain": "Benefit allocation",
+   "drafting_rule": "Existing electronic records; exact IDs/date windows; ask zero-cost existing format; avoid duplicate productions",
+   "id": "G015",
+   "overlap_with_filed": "26-1537;26-1560",
+   "priority": "P1",
+   "record_class": "Award-to-payment reconciliations",
+   "relation_gained": "award→paid_to→vendor",
+   "scope": "Existing purchase order, invoice, warrant and payment files for decision-linked award IDs",
+   "status": "Portal receipts and email sends",
+   "trigger": "Whole tenure; narrowed by decision IDs"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:458216c33be8efaf860e2bfe03ac6fdf05c6e9b20d4ce7859da500436ce5b4e9",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "acquisition:G015",
+     "name": "Award-to-payment reconciliations",
+     "path": "graph/proposed_evidence_acquisition/acquisition-g015-316787ba.json",
+     "edge_id": "edge:6737c5a976b626e35abd9b5ac99ea723f83ab093c49b3a370f4ce086824f3756",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

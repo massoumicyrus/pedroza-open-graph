@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0036",
+ "type": "fact",
+ "name": "press_claim_topic",
+ "md": "graph/fact/07/fact-ep-f0036-070b765a.md",
+ "json": "graph/fact/07/fact-ep-f0036-070b765a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/07/fact-ep-f0036-070b765a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0036",
+  "name": "press_claim_topic",
+  "observed_at": "2021-02-26",
+  "predicate": "press_claim_topic",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10206",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "MTC chairmanship (non-probe)",
+  "src": "https://el-observador.com/2021/02/26/napa-county-supervisor-alfredo-pedroza-elected-mtc-chair/ | MASTER-stories.tsv S018 Topic field",
+  "subject": "agency:metropolitan-transportation-commission",
+  "text": "MTC chairmanship (non-probe)",
+  "type": "fact",
+  "value": {
+   "date": "2021-02-26",
+   "grade": "SOURCED",
+   "id": "EP-F0036",
+   "object": "MTC chairmanship (non-probe)",
+   "predicate": "press_claim_topic",
+   "source": "https://el-observador.com/2021/02/26/napa-county-supervisor-alfredo-pedroza-elected-mtc-chair/ | MASTER-stories.tsv S018 Topic field",
+   "subject": "agency:metropolitan-transportation-commission"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:metropolitan-transportation-commission",
+     "name": "Metropolitan Transportation Commission",
+     "path": "graph/agency/agency-metropolitan-transportation-commission-2dad28b2.json",
+     "edge_id": "edge:a98329163eb25d5f22414402b97d4745f8b8514a2c05254b6692da0ca76e32e0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT-11-F013",
+ "type": "fact",
+ "name": "lifetime_expenditures",
+ "md": "graph/fact/37/fact-at-11-f013-376d4046.md",
+ "json": "graph/fact/37/fact-at-11-f013-376d4046.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/37/fact-at-11-f013-376d4046.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:AT-11-F013",
+  "name": "lifetime_expenditures",
+  "observed_at": "2023-07-18",
+  "predicate": "lifetime_expenditures",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:30159",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Lifetime Line 6 cash payments $589,808.30; Line 11 total expenditures $652,583.37 (amended basis, filing A4); cash chain $192,880.20 (earliest portal statement A12) to $0.00 at termination (A1, filed 2023-07-18)",
+  "src": "vm-round/vm03-donor-network/lanes/l9-money-out.md §5.1-5.2, computed from county-forms-inventory.tsv",
+  "subject": "committee:1374964",
+  "text": "Lifetime Line 6 cash payments $589,808.30; Line 11 total expenditures $652,583.37 (amended basis, filing A4); cash chain $192,880.20 (earliest portal statement A12) to $0.00 at termination (A1, filed 2023-07-18)",
+  "type": "fact",
+  "value": {
+   "date": "2023-07-18",
+   "grade": "",
+   "id": "AT-11-F013",
+   "object": "Lifetime Line 6 cash payments $589,808.30; Line 11 total expenditures $652,583.37 (amended basis, filing A4); cash chain $192,880.20 (earliest portal statement A12) to $0.00 at termination (A1, filed 2023-07-18)",
+   "predicate": "lifetime_expenditures",
+   "source": "vm-round/vm03-donor-network/lanes/l9-money-out.md §5.1-5.2, computed from county-forms-inventory.tsv",
+   "subject": "committee:friends-of-alfredo-pedroza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:fe97c9a3ea1bc17dcc496a39236d3b849d37ac6b4403715c82a7b94e3ec646fb",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

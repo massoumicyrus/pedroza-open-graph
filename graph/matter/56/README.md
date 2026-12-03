@@ -1,0 +1,44 @@
+# matter, group 56
+
+40 objects.
+
+- [Acting County Executive Officer requests the following actions regarding the Napa County Child Care and Development Planning Council: 1. Appointment of Susan Sm](matter-2022-08-09-22-1470-141d5a20-56eea849.md) `matter:2022-08-09-22-1470-141d5a20`
+- [Assessor-Recorder-County Clerk requests approval of and authorization for the](matter-2016-10-18-6x-09260644-56553c3e.md) `matter:2016-10-18-6x-09260644`
+- [Chief Information Officer requests authorization to accept a grant award from the California Public Utilities Commission (CPUC) for an amount up to $500,000 fro](matter-2022-11-08-22-2004-83e11702-56c1f2c1.md) `matter:2022-11-08-22-2004-83e11702`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the April 4, 2023, meeting.](matter-2023-05-02-23-0690-e3aedfdc-5607dfaf.md) `matter:2023-05-02-23-0690-e3aedfdc`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APNs 043-203-007, 043-103-020, 043-103-021, 043-103-022 Negotiating Party](matter-2024-01-16-23-2056-26ba9aed-56f6b080.md) `matter:2024-01-16-23-2056-26ba9aed`
+- [Cooperative Joint Powers Agreement to Fund the Napa Countywide Stormwater Pollution Prevention Program for FY14-15](matter-2014-06-17-hist-10958-7f2b97b7-569fbe2e.md) `matter:2014-06-17-hist-10958-7f2b97b7`
+- [County Executive Officer requests approval of a Budget Amendment for a net increase of appropriations in the Fire Protection Fund-Salaries and Wages (2100000-51](matter-2023-11-07-23-1850-a5699a4e-5633edb3.md) `matter:2023-11-07-23-1850-a5699a4e`
+- [County Executive Officer requests consideration of the following applicants, Patrick Scribner Jr. and Cynthia Gosling, to fill one vacancy on the Monticello Pub](matter-2022-02-08-22-274-01e0dab0-563b2aa0.md) `matter:2022-02-08-22-274-01e0dab0`
+- [County Executive Officer requests the appointment of John Evans, General Manager of the Silverado Resort and Spa, to represent one of the top five revenue-gener](matter-2016-12-06-6p-f81ab957-56f8fa15.md) `matter:2016-12-06-6p-f81ab957`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-10-18-6e-c55e91c0-564dec62.md) `matter:2016-10-18-6e-c55e91c0`
+- [Director of Housing and Homeless Services requests the acceptance of Account Receivable Write-Offs totaling $4,994.00 and Pre-Paid Balance Write-Offs totaling $](matter-2022-07-26-22-1336-7931db1f-5630441e.md) `matter:2022-07-26-22-1336-7931db1f`
+- [Director of Public Works requests approval of and authorization for the Chair to sign an Easement Deed in favor of Pacific Gas & Electric Company (PG&E) for an ](matter-2023-12-05-23-1946-3739b8e0-561d7c5c.md) `matter:2023-12-05-23-1946-3739b8e0`
+- [Director of Public Works requests the following actions regarding the County Road Striping Maintenance Project, RDS 22-02: 1. Approval to create a new Roads CIP](matter-2022-06-21-22-1256-400918c7-56e066e5.md) `matter:2022-06-21-22-1256-400918c7`
+- [Director of Public Works requests the following related to Measure T funding for County Roads: 1. Adoption of a Resolution confirming commitment of funding for ](matter-2023-01-10-22-2328-ace5d68c-560dd13a.md) `matter:2023-01-10-22-2328-ace5d68c`
+- [matter:2015-03-10-9B](matter-2015-03-10-9b-5669b70b.md) `matter:2015-03-10-9B`
+- [matter:2015-07-14-10B](matter-2015-07-14-10b-56eaf934.md) `matter:2015-07-14-10B`
+- [matter:2015-09-15-6j-9d6c9652](matter-2015-09-15-6j-9d6c9652-5661ede6.md) `matter:2015-09-15-6j-9d6c9652`
+- [matter:2016-01-26-9B](matter-2016-01-26-9b-5618769d.md) `matter:2016-01-26-9B`
+- [matter:2016-09-13-9D](matter-2016-09-13-9d-56a519bb.md) `matter:2016-09-13-9D`
+- [matter:2017-01-24-3A](matter-2017-01-24-3a-56786441.md) `matter:2017-01-24-3A`
+- [matter:2017-07-11-4a-ea1d3c8a](matter-2017-07-11-4a-ea1d3c8a-56551755.md) `matter:2017-07-11-4a-ea1d3c8a`
+- [matter:2017-08-15-6AA](matter-2017-08-15-6aa-56008a9e.md) `matter:2017-08-15-6AA`
+- [matter:2017-10-12-6R](matter-2017-10-12-6r-565f3a37.md) `matter:2017-10-12-6R`
+- [matter:2018-04-24-6C](matter-2018-04-24-6c-5658c002.md) `matter:2018-04-24-6C`
+- [matter:2019-02-26-6J](matter-2019-02-26-6j-56c5d246.md) `matter:2019-02-26-6J`
+- [matter:2019-05-07-6O](matter-2019-05-07-6o-56fa363a.md) `matter:2019-05-07-6O`
+- [matter:2019-10-22-6A](matter-2019-10-22-6a-56e7d908.md) `matter:2019-10-22-6A`
+- [matter:2019-12-17-9C](matter-2019-12-17-9c-5622d181.md) `matter:2019-12-17-9C`
+- [matter:2020-12-15-6N](matter-2020-12-15-6n-564dc340.md) `matter:2020-12-15-6N`
+- [matter:2021-10-05-21-913-03b62aaf](matter-2021-10-05-21-913-03b62aaf-56326faa.md) `matter:2021-10-05-21-913-03b62aaf`
+- [matter:2022-02-01-22-170-f38641e8](matter-2022-02-01-22-170-f38641e8-5658bbe6.md) `matter:2022-02-01-22-170-f38641e8`
+- [matter:2022-06-21-22-1191-f258f7c2](matter-2022-06-21-22-1191-f258f7c2-5687aa0d.md) `matter:2022-06-21-22-1191-f258f7c2`
+- [Presentation of a Proclamation recognizing June 2024 as “Gun Violence Awareness Month” in Napa County. (No Fiscal Impact)](matter-2024-06-04-24-894-f6b9b742-56d165fb.md) `matter:2024-06-04-24-894-f6b9b742`
+- [PUBLIC HEARING -10:30 AM - 1 Hour Board of Supervisors will take public testimony and provide direction to staff on preparing final map adjusting supervisor dis](matter-2021-11-16-21-859-1eac11d8-5695cd85.md) `matter:2021-11-16-21-859-1eac11d8`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (See LBRID Minutes).](matter-2015-10-06-9c-bae6e134-56318161.md) `matter:2015-10-06-9c-bae6e134`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2015-02-10-9f-6ba376ea-5626e34b.md) `matter:2015-02-10-9f-6ba376ea`
+- [Release the Right of First Refusal](matter-2012-12-18-hist-8215-22312e31-5611763d.md) `matter:2012-12-18-hist-8215-22312e31`
+- [Resolution Approving a Salary Adjustment for the City Attorney and Revisions to Benefits for City Executive Staff](matter-2014-12-02-hist-11494-e6c04068-56bfb79a.md) `matter:2014-12-02-hist-11494-e6c04068`
+- [Risk and Emergency Services Manager requests approval of a Budget Adjustment in the amount of $20,000 increasing appropriations in Emergency Services (1000-1024](matter-2022-11-29-22-2036-c030c626-56308849.md) `matter:2022-11-29-22-2036-c030c626`
+- [SET MATTER 11:30 AM - CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4). (1 Case](matter-2022-06-07-22-1173-c462c11c-56374c4b.md) `matter:2022-06-07-22-1173-c462c11c`

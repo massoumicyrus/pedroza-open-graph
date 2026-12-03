@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00625",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/ea/fact-r2eperm-00625-ea22f060.md",
+ "json": "graph/fact/ea/fact-r2eperm-00625-ea22f060.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ea/fact-r2eperm-00625-ea22f060.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00625",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-08-04",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13273",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 5B-1 LAMOREAUX VINEYARDS; permit 2801073; permittee RIOS FARMING COMPANY; permit_yr 2026; status Issued; version 2; effective 2026-08-04; expiry 2026-12-31; reported size 707 ACRES; geometry calc_acres 114.8953474; crop OLIVE, PASTURELAND, GRAPE, WINE, UNCUL NON-AG; location 2200 WEST OAK KNOLL; permit_num_site_id 28010735B-1; pk_permit 1300572; pk_site_id 14730310; version rows in service for this site: 14",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801073' AND site_id='5B-1' (latest of 14 version rows, live fetch 2026-11-16)",
+  "subject": "site:5B-1-LAMOREAUX-VINEYARDS",
+  "text": "site 5B-1 LAMOREAUX VINEYARDS; permit 2801073; permittee RIOS FARMING COMPANY; permit_yr 2026; status Issued; version 2; effective 2026-08-04; expiry 2026-12-31; reported size 707 ACRES; geometry calc_acres 114.8953474; crop OLIVE, PASTURELAND, GRAPE, WINE, UNCUL NON-AG; location 2200 WEST OAK KNOLL; permit_num_site_id 28010735B-1; pk_permit 1300572; pk_site_id 14730310; version rows in service for this site: 14",
+  "type": "fact",
+  "value": {
+   "date": "2026-08-04",
+   "grade": "RECORD",
+   "id": "R2EPERM-00625",
+   "object": "site 5B-1 LAMOREAUX VINEYARDS; permit 2801073; permittee RIOS FARMING COMPANY; permit_yr 2026; status Issued; version 2; effective 2026-08-04; expiry 2026-12-31; reported size 707 ACRES; geometry calc_acres 114.8953474; crop OLIVE, PASTURELAND, GRAPE, WINE, UNCUL NON-AG; location 2200 WEST OAK KNOLL; permit_num_site_id 28010735B-1; pk_permit 1300572; pk_site_id 14730310; version rows in service for this site: 14",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801073' AND site_id='5B-1' (latest of 14 version rows, live fetch 2026-11-16)",
+   "subject": "site:5B-1-LAMOREAUX-VINEYARDS"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:5B-1-LAMOREAUX-VINEYARDS",
+     "name": "site:5B-1-LAMOREAUX-VINEYARDS",
+     "path": "graph/site/site-5b-1-lamoreaux-vineyards-db5744c1.json",
+     "edge_id": "edge:9375ab560f4b0d55da9fee2f5fd61ea9b3c5d14b338f255d5a47d9cbd36f5e00",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

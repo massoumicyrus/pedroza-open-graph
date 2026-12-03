@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2024-01-08-24-46-b9b4a0e5",
+ "type": "matter",
+ "name": "Election of Officers for Calendar Year 2024: 1. Board of Supervisors (Chair and Vice Chair) 2. Napa County Groundwater Sustainability Agency (Chair and Vice Cha",
+ "md": "graph/matter/94/matter-2024-01-08-24-46-b9b4a0e5-945a38df.md",
+ "json": "graph/matter/94/matter-2024-01-08-24-46-b9b4a0e5-945a38df.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/94/matter-2024-01-08-24-46-b9b4a0e5-945a38df.json",
+ "aliases": [
+  "matter:2024-01-08-24-46"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2024-01-08-24-46-b9b4a0e5",
+  "kind": "matter",
+  "name": "Election of Officers for Calendar Year 2024: 1. Board of Supervisors (Chair and Vice Chair) 2. Napa County Groundwater Sustainability Agency (Chair and Vice Chair) 3. Napa County Housing Authority (Ch",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2024-01-08",
+   "file": "24-46",
+   "merged_alias_ids": [
+    "matter:2024-01-08-24-46"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=8209&GUID=490BEE33-E500-4261-87F8-5E41DDEEF236"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:17458",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3f51494bb845f7d2d599fb3dc3e9437f06cc44c0b5a66b5f88481ced953ec4bc",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06891",
+     "name": "board_action_recorded",
+     "path": "graph/fact/1d/fact-r2evote-06891-1da4ba32.json",
+     "edge_id": "edge:ad5bc70b418765f60cee076dd660f661adc8e28c4973db31f0ba265d76c23c1c",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06892",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/1a/fact-r2evote-06892-1a4c1f2b.json",
+     "edge_id": "edge:e6668c59105b860a3682ba1683b40ba0aa112b28106cefe3af2d39e2f3d9bdad",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:0539179517d321521643205dc5fbfe8b457bc5828d47f5bf5e6a775a9bf5c3b9",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:386536e71e6524b07b086a67faf83eadf1bddd93e5f409e84c147000618e5355",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

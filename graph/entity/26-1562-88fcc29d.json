@@ -1,0 +1,70 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "26-1562",
+ "type": "entity",
+ "name": "26-1562",
+ "md": "graph/entity/26-1562-88fcc29d.md",
+ "json": "graph/entity/26-1562-88fcc29d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/entity/26-1562-88fcc29d.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "26-1562",
+  "kind": "entity",
+  "name": "26-1562",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:3515",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "entity",
+  "visibility": "public"
+ },
+ "out": {
+  "referred_to_records_held_by_other_agency_per_county_closure": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:a75161e45f066e44c3e251db2080976649986ae7d62ebe8055fe62a154ae1e62",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:E-REQ-F0038",
+     "name": "register_status",
+     "path": "graph/fact/fb/fact-e-req-f0038-fbbd0646.json",
+     "edge_id": "edge:d71d5e8a2da70acb102ee50bb26a850787166e9eb7a098e954ef49518b221688",
+     "evidence_status": "DOCUMENTED"
+    },
+    {
+     "id": "fact:E-REQ-F0234",
+     "name": "watch_manifest_event",
+     "path": "graph/fact/e8/fact-e-req-f0234-e8c7c342.json",
+     "edge_id": "edge:53f52a20cde92bc13e74ba54a417d7e0ae29e3dd2ef69e170663f442e9682531",
+     "evidence_status": "CONFIRMED"
+    },
+    {
+     "id": "fact:R2EREQ-00037",
+     "name": "closure_category",
+     "path": "graph/fact/59/fact-r2ereq-00037-591e812c.json",
+     "edge_id": "edge:0d4290c049d95d703d16cbab8fa18153a311e77065b75748ae0e5381d660b25c",
+     "evidence_status": "CONFIRMED"
+    }
+   ]
+  }
+ }
+}

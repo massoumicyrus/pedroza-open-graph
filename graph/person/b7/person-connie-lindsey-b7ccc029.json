@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:connie-lindsey",
+ "type": "person",
+ "name": "Connie Lindsey",
+ "md": "graph/person/b7/person-connie-lindsey-b7ccc029.md",
+ "json": "graph/person/b7/person-connie-lindsey-b7ccc029.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/b7/person-connie-lindsey-b7ccc029.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:connie-lindsey",
+  "kind": "person",
+  "name": "Connie Lindsey",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9710",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:american-cancer-society",
+     "name": "American Cancer Society",
+     "path": "graph/company/company-american-cancer-society-6ee9c8e6.json",
+     "edge_id": "edge:0d7bc692f13eca0703a457a8ec58ba21f91f6307cdd1400d3fcc226cfe4acfda",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00697",
+     "name": "officer_of",
+     "path": "graph/fact/ad/fact-eppl-00697-ad98a16e.json",
+     "edge_id": "edge:3ead5ad722a662977e10bb6cbf30c5e6c0a535505cb7c2ced16165e7a9ccb208",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00698",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/b5/fact-eppl-00698-b5809847.json",
+     "edge_id": "edge:d836140e188fc897cc1f565e691ad76d2f3b381c907c730eac72b04e78e00aa5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0541",
+     "name": "officer_of",
+     "path": "graph/fact/18/fact-f-s0541-18bedd96.json",
+     "edge_id": "edge:ae1bd923262c94b4da0f1effc3e4bccf7b76cdda503059c6bf4e3a399fd46109",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

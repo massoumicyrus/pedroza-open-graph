@@ -1,0 +1,102 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "native-task:T-0371",
+ "type": "native_task",
+ "name": "Pedroza AT-04 | Nonprofit and Grant Crosswalk",
+ "md": "graph/native_task/native-task-t-0371-d7a97b1a.md",
+ "json": "graph/native_task/native-task-t-0371-d7a97b1a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/native_task/native-task-t-0371-d7a97b1a.json",
+ "aliases": [],
+ "record": {
+  "case_snapshot_ref": "sha256:f9e3ea02153104474e19406c5d3800deb3b4527d3edcb051cfe427f7ec14231e",
+  "current_state": "open",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:25:38.148Z",
+    "previous_hash": "bd8e12f94c72d1059e75f47b8150ebe4821b5cf0a245ffd4533f1909d9797511",
+    "reason": "Reconcile current request and task evidence without changing underlying agency or native task states."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:27:17.957Z",
+    "previous_hash": "6f501e975389663e107823788a7cc3058b8521ece3ec3b7f9361664abb69f79f",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "native-task:T-0371",
+  "name": "Pedroza AT-04 | Nonprofit and Grant Crosswalk",
+  "native_id": "T-0371",
+  "owning_api": "/api/tasks/T-0371",
+  "owning_api_hash": "sha256:eb965b68604f75c5fe0f73e70f855eeafaa73f762639708f674014fdf732dfb1",
+  "owning_api_verified_at": "2026-11-21T02:22:20Z",
+  "provenance": [
+   {
+    "locator": "T-0371",
+    "source_id": "source:build:native-tasks"
+   }
+  ],
+  "source": "build native task API",
+  "source_state_note": "Current state and November 20 evidence verified through the owning task API.",
+  "title": "Pedroza AT-04 | Nonprofit and Grant Crosswalk",
+  "type": "native_task",
+  "updated": "2026-11-21T02:22:16.299Z",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:c2101a84cfe14ffc9fc8c1e990978149dfe51e6ac015f3d326e40c8acee7d531",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:f9e3ea02153104474e19406c5d3800deb3b4527d3edcb051cfe427f7ec14231e",
+     "name": "Pedroza AT-04 | Nonprofit and Grant Crosswalk",
+     "path": "graph/source_content/bf/sha256-f9e3ea02153104474e19406c5d3800deb3b4527d3edcb051cfe42-bf5e32d1.json",
+     "edge_id": "edge:3c926b5d745145c8d371558b7e4a204f70a708759fb9395fe27e23cdbc8c5825",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "has_case_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:b9750040432362ef29a47b6f6d4080146bdfaab28761747aba1c7561886f031d",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "linked_to_native_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:AT-04",
+     "name": "Nonprofit and Grant Crosswalk",
+     "path": "graph/protocol_task/protocol-task-task-at-04-2caf9bc6.json",
+     "edge_id": "edge:41e0448c3afcce0d27cb6cfaf09839ff5541be9e6e6b79424e9317e56044996e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

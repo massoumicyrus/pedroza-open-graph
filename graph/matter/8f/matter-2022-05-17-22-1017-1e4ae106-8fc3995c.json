@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-05-17-22-1017-1e4ae106",
+ "type": "matter",
+ "name": "County Executive Officer, on behalf of the Legislative Subcommittee, requests discussion and direction on a State legislative budget issue related to Excess Edu",
+ "md": "graph/matter/8f/matter-2022-05-17-22-1017-1e4ae106-8fc3995c.md",
+ "json": "graph/matter/8f/matter-2022-05-17-22-1017-1e4ae106-8fc3995c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/8f/matter-2022-05-17-22-1017-1e4ae106-8fc3995c.json",
+ "aliases": [
+  "matter:2022-05-17-22-1017"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-05-17-22-1017-1e4ae106",
+  "kind": "matter",
+  "name": "County Executive Officer, on behalf of the Legislative Subcommittee, requests discussion and direction on a State legislative budget issue related to Excess Educational Revenue Augmentation Fund (ERAF",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-05-17",
+   "file": "22-1017",
+   "merged_alias_ids": [
+    "matter:2022-05-17-22-1017"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=4791&GUID=90ED9501-7EBB-444C-AF08-6DF4BD07DEC1"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16242",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:71ed7491d31bd4103613b04f8601a534950603aecab1f98ddcf9c976f1ab4ab5",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06385",
+     "name": "board_action_recorded",
+     "path": "graph/fact/07/fact-r2evote-06385-0702876e.json",
+     "edge_id": "edge:53c073c49240a95690c4dc813baf491384bc966c52c4d47d0f7e0f7629db2917",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06386",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/fc/fact-r2evote-06386-fcda1d7b.json",
+     "edge_id": "edge:0e8d22f125d1ee91fff4e9749e8120af3d0d3029656a1f5c31f97d6a275aa7c1",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:37d0b000c674d27196db3c86898fecdcb700db700fa1c0449657138707270e88",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:db887325980ef152dc706ec7b055afe376070de5f0d1f83c832b012e1f1ef834",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

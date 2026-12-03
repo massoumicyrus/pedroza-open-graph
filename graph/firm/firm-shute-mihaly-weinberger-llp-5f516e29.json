@@ -1,0 +1,103 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "firm:shute-mihaly-weinberger-llp",
+ "type": "firm",
+ "name": "Shute, Mihaly & Weinberger LLP",
+ "md": "graph/firm/firm-shute-mihaly-weinberger-llp-5f516e29.md",
+ "json": "graph/firm/firm-shute-mihaly-weinberger-llp-5f516e29.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/firm/firm-shute-mihaly-weinberger-llp-5f516e29.json",
+ "aliases": [
+  "law firm:shute-mihaly-weinberger-llp",
+  "shute-mihaly-and-weinberger"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "firm:shute-mihaly-weinberger-llp",
+  "kind": "firm",
+  "name": "Shute, Mihaly & Weinberger LLP",
+  "props": {
+   "appearances_stories": "1",
+   "lanes": [
+    "e"
+   ],
+   "merged_alias_ids": [
+    "law firm:shute-mihaly-weinberger-llp",
+    "shute-mihaly-and-weinberger"
+   ],
+   "population_file": "population/08-intermediaries.jsonl"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:19091",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "firm",
+  "visibility": "public"
+ },
+ "out": {
+  "filed_fppc_complaint_against": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-board-of-supervisors",
+     "name": "Napa County Board of Supervisors",
+     "path": "graph/organization/3f/agency-napa-county-board-of-supervisors-3f43a9b1.json",
+     "edge_id": "edge:efd128462c14d431006bd206523d48b7c9d71987b533b9e8eb7a8b67dd7c527b",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:AT01-F093",
+     "name": "alias_of",
+     "path": "graph/fact/d3/fact-at01-f093-d38d9c15.json",
+     "edge_id": "edge:7a099e292a2285542e6b997564cceafec609f64c981d00cff9f299509e13b706",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT01-F170",
+     "name": "alias_of",
+     "path": "graph/fact/67/fact-at01-f170-672ab253.json",
+     "edge_id": "edge:7ee0a29ec966fb625298a09bef642a629f1f012a95575a89923fe7458c4da9ab",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:vm16-laneA-00428",
+     "name": "abc_license_search",
+     "path": "graph/fact/83/fact-vm16-lanea-00428-8370e611.json",
+     "edge_id": "edge:375b6daadad68b23075421b07853e3c6dcbda3589f9c36f4d4ca9b8d7acbf0cf",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-00479",
+     "name": "abc_license_search",
+     "path": "graph/fact/5e/fact-vm16-lanea-00479-5e5e3aaf.json",
+     "edge_id": "edge:0eacd6e151c580a791f526b7c75a1eeda4bf10b7fcaa6a018d9f5809b8c8307e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "campaign law firm; drafted Measure C": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:yes-on-c-campaign",
+     "name": "Yes on C campaign",
+     "path": "graph/organization/f0/organization-yes-on-c-campaign-f0004ceb.json",
+     "edge_id": "edge:061726f71976eb118b3a9831dfaafb3e052dcbe526804e4ba720bef9bda1ca0c",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ }
+}

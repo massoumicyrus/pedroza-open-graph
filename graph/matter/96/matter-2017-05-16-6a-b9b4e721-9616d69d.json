@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-05-16-6a-b9b4e721",
+ "type": "matter",
+ "name": "matter:2017-05-16-6a-b9b4e721",
+ "md": "graph/matter/96/matter-2017-05-16-6a-b9b4e721-9616d69d.md",
+ "json": "graph/matter/96/matter-2017-05-16-6a-b9b4e721-9616d69d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/96/matter-2017-05-16-6a-b9b4e721-9616d69d.json",
+ "aliases": [
+  "matter:2017-05-16-6A"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-05-16-6a-b9b4e721",
+  "kind": "matter",
+  "name": "matter:2017-05-16-6a-b9b4e721",
+  "props": {
+   "body": "lane2-bos-2017-2018.jsonl",
+   "date": "2017-05-16",
+   "file": "6A",
+   "merged_alias_ids": [
+    "matter:2017-05-16-6A"
+   ],
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=42549"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8179",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:redwood",
+     "name": "Redwood",
+     "path": "graph/organization/56/org-redwood-5609fa7c.json",
+     "edge_id": "edge:40a6c8f469104d599315c5f186fdbc83edc8302cb01f2073f5f0d003f700996a",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "person:redwood-toxicology-laboratory",
+     "name": "Redwood Toxicology Laboratory",
+     "path": "graph/person/05/person-redwood-toxicology-laboratory-0557fe6d.json",
+     "edge_id": "edge:5a122e1c4fcffd967e030f5f7f5f5584ab3960fb93a7b576873f3d55627a6bad",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3a6fc0c5d36a00519ecb46bbba5635b4992fa3dbdbf4cfce4e380c65aa60d2ba",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-01282",
+     "name": "board_action_recorded",
+     "path": "graph/fact/fb/fact-r2evote-01282-fbfbbe12.json",
+     "edge_id": "edge:886dc0a0a0a197610a183d94f56c8892a95a5451b4e1a1ec70df217f6a6c981c",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-01283",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/ae/fact-r2evote-01283-ae083d30.json",
+     "edge_id": "edge:8ff3aa643ae957e96c112ecc4781ba0009048399bb78bfe951cc02f6ad2e6f07",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d5977b44aabecd7a437efbc316ac748be34fe6d3aa1f99e3557c4e54e164e87f",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:c4a2fa29ebad50ed8062b658852cf49c2fa00e3a3f3cb6570447ac3792dbcdd5",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

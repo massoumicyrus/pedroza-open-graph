@@ -1,0 +1,46 @@
+# matter, group 72
+
+42 objects.
+
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2018-08-14-9a-e568256b-72edff64.md) `matter:2018-08-14-9a-e568256b`
+- [9:25 AM Napa County Mosquito Abatement District Manager Wesley Maffei to present a report on the District. Napa County Mosquito Abatement District Manager Wesel](matter-2017-05-09-9d-643502b6-722ee4bf.md) `matter:2017-05-09-9d-643502b6`
+- [Accept and file the report for the property tax administrative fee cost allocation to public entities in Napa County for Fiscal Year 2023-24 for services render](matter-2024-05-07-24-538-c571f19f-7249f5f9.md) `matter:2024-05-07-24-538-c571f19f`
+- [Acting Director of Human Resources and Director of Corrections request adoption of a resolution amending the Departmental Allocation List for the Corrections De](matter-2015-10-13-6h-6d142e51-728cdbbe.md) `matter:2015-10-13-6h-6d142e51`
+- [Acting Director of Human Resources and Director of Housing and Intergovernmental Affairs request adoption of a resolution amending appropriate Personnel Policie](matter-2015-06-16-6k-bd267ff2-72c2ae4d.md) `matter:2015-06-16-6k-bd267ff2`
+- [Amendment No. 4 to Agreement No. 9175 for 645 Soscol Avenue UST Investigation Project](matter-2013-11-19-hist-9665-286f17af-720b5cf9.md) `matter:2013-11-19-hist-9665-286f17af`
+- [ANNUAL FINANCIAL AUDIT REQUESTED ACTION: Approval and Acceptance of the Authority’s annual June 30, 2023 financial audit.](matter-2024-06-24-24-1097-26d1b1b6-7257837c.md) `matter:2024-06-24-24-1097-26d1b1b6`
+- [Approve Regular Meeting Minutes of the Housing Authority of the City of Napa (HACN)](matter-2013-11-05-hist-9653-d1e188d6-727153c7.md) `matter:2013-11-05-hist-9653-d1e188d6`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-05-24-6b-78c75e6e-72b98572.md) `matter:2016-05-24-6b-78c75e6e`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the April 7, June 9, June 23, August 18, and October 6, 2020 meetings.](matter-2013-05-07-hist-8560-9f76df50-7247e1e2.md) `matter:2013-05-07-hist-8560-9f76df50`
+- [CONSENT ITEMS](matter-2022-01-04-x-1d7c8f88-72f0567f.md) `matter:2022-01-04-x-1d7c8f88`
+- [County Counsel and County Executive Officer/Director of Emergency Services request the affirmation of Resolution No. 2015-36 extending the Proclamation of Local](matter-2015-11-24-6l-35dd8049-7221171c.md) `matter:2015-11-24-6l-35dd8049`
+- [County Executive Officer requests reappointment of the following members to the Napa County Arts and Culture Advisory Committee (ACAC), as recommended by the AC](matter-2021-11-16-21-1199-298539d1-7243575a.md) `matter:2021-11-16-21-1199-298539d1`
+- [County Fire Chief requests adoption of a resolution authorizing the County Fire Chief to enter into an agreement for the 2018-2019 California Climate Investment](matter-2018-12-04-6a-fc7b2107-72f4cd4f.md) `matter:2018-12-04-6a-fc7b2107`
+- [Director of Human Resources and Director of Public Works request adoption of a resolution amending the Departmental Allocation List for the Public Works Departm](matter-2016-12-06-6l-dfeb2cd3-72931f1e.md) `matter:2016-12-06-6l-dfeb2cd3`
+- [Director of Public Works requests the following actions regarding the South Campus HHSA Children Welfare Services Safety and Security Modification Project: 1. A](matter-2022-09-13-22-1693-b1b8db66-7211243b.md) `matter:2022-09-13-22-1693-b1b8db66`
+- [Interim County Executive Officer requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 180086B for $1,380,789 with Napa ](matter-2023-05-16-23-0819-fe279c15-72ce0f6d.md) `matter:2023-05-16-23-0819-fe279c15`
+- [matter:2015-04-07-6m-f6e2e14d](matter-2015-04-07-6m-f6e2e14d-72a2659a.md) `matter:2015-04-07-6m-f6e2e14d`
+- [matter:2017-01-31-6F](matter-2017-01-31-6f-722b073f.md) `matter:2017-01-31-6F`
+- [matter:2017-05-16-6N](matter-2017-05-16-6n-72db3f43.md) `matter:2017-05-16-6N`
+- [matter:2017-05-23-6L](matter-2017-05-23-6l-72723887.md) `matter:2017-05-23-6L`
+- [matter:2017-06-13-6C](matter-2017-06-13-6c-72ed7a3d.md) `matter:2017-06-13-6C`
+- [matter:2017-08-29-9A](matter-2017-08-29-9a-723133fe.md) `matter:2017-08-29-9A`
+- [matter:2017-12-05-6X](matter-2017-12-05-6x-723f44e7.md) `matter:2017-12-05-6X`
+- [matter:2017-12-19-6o-cf09fd84](matter-2017-12-19-6o-cf09fd84-72312a10.md) `matter:2017-12-19-6o-cf09fd84`
+- [matter:2018-09-11-3A](matter-2018-09-11-3a-72b9e7fd.md) `matter:2018-09-11-3A`
+- [matter:2019-06-18-6Q](matter-2019-06-18-6q-722b8438.md) `matter:2019-06-18-6Q`
+- [matter:2019-09-24-6K](matter-2019-09-24-6k-72f496b5.md) `matter:2019-09-24-6K`
+- [matter:2019-11-19-6H](matter-2019-11-19-6h-72d8f08e.md) `matter:2019-11-19-6H`
+- [matter:2020-02-04-6H](matter-2020-02-04-6h-72fcec45.md) `matter:2020-02-04-6H`
+- [matter:2020-08-11-6D](matter-2020-08-11-6d-72b337e6.md) `matter:2020-08-11-6D`
+- [matter:2020-08-18-6C](matter-2020-08-18-6c-72d14e0f.md) `matter:2020-08-18-6C`
+- [matter:2020-09-22-9F](matter-2020-09-22-9f-7281f270.md) `matter:2020-09-22-9F`
+- [matter:2020-10-20-6Q](matter-2020-10-20-6q-7272b933.md) `matter:2020-10-20-6Q`
+- [matter:2022-03-08-](matter-2022-03-08-72e77083.md) `matter:2022-03-08-`
+- [matter:2022-04-05-22-678-63c5b990](matter-2022-04-05-22-678-63c5b990-72348e8e.md) `matter:2022-04-05-22-678-63c5b990`
+- [Oak Creek Terrace Loan Interest Rate](matter-2014-07-11-hist-11010-28f95f3a-7240237c.md) `matter:2014-07-11-hist-11010-28f95f3a`
+- [Receive a presentation of the “State of Housing in Napa Valley” report. (No Fiscal Impact)](matter-2024-05-21-24-737-3311b8fa-72571d4b.md) `matter:2024-05-21-24-737-3311b8fa`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2016-04-19-9b-38cc97ed-720ef967.md) `matter:2016-04-19-9b-38cc97ed`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2015-09-15-9g-7c930411-721b15f4.md) `matter:2015-09-15-9g-7c930411`
+- [SET MATTER 11:00 AM - 25 Minutes Director of Health and Human Services requests the Board receive the following presentations regarding Napa County Emergency Me](matter-2021-06-08-21-294-b106b1f2-724dac68.md) `matter:2021-06-08-21-294-b106b1f2`
+- [SET MATTER 9:05 AM - 30 Minutes Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situat](matter-2021-05-18-21-363-1ad9648f-72b46971.md) `matter:2021-05-18-21-363-1ad9648f`

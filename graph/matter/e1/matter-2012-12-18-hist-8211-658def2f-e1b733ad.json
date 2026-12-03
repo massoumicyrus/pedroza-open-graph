@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2012-12-18-hist-8211-658def2f",
+ "type": "matter",
+ "name": "City Council Appointments to Local, Regional, and State Boards and Commissions",
+ "md": "graph/matter/e1/matter-2012-12-18-hist-8211-658def2f-e1b733ad.md",
+ "json": "graph/matter/e1/matter-2012-12-18-hist-8211-658def2f-e1b733ad.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/e1/matter-2012-12-18-hist-8211-658def2f-e1b733ad.json",
+ "aliases": [
+  "dec-2012-12-18-napa-hist-8211"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2012-12-18-hist-8211-658def2f",
+  "kind": "matter",
+  "name": "City Council Appointments to Local, Regional, and State Boards and Commissions",
+  "props": {
+   "action": "adopted",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [],
+   "body": "lane6-other-bodies.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2012-12-18",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "HIST-8211",
+   "flags": [],
+   "linked_entities": [],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2012-12-18-napa-hist-8211"
+   ],
+   "mover": "",
+   "notes": "matter status: Historical | Pedroza vote from City Council minutes (draft minutes PDF in Legistar), item 6B: Moved, seconded and carried (Inman/Mott) to approve the appointments to the Outside Boards and Commissions as  — https://napacity.legistar1.com/napacity/attachments/6423.pdf",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napacity.legistar.com/MeetingDetail.aspx?ID=1435&GUID=1b84fac5-15d0-42f6-90a6-c9b55457d332",
+   "vote_tally": "AYES: 5",
+   "why_included": [
+    "non_bos_body_recorded_decision"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:18077",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:6b9d9bf66d9ee94b0c59266a563aa4a5e397578eecb53f7f727f76937bacc4f8",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:800d7f2ef0e5288b436ea447686a430ca815ad8d9b5f5154a33d4c7e10b95dc9",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

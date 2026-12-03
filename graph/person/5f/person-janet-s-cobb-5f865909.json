@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:janet-s-cobb",
+ "type": "person",
+ "name": "Janet S Cobb",
+ "md": "graph/person/5f/person-janet-s-cobb-5f865909.md",
+ "json": "graph/person/5f/person-janet-s-cobb-5f865909.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/5f/person-janet-s-cobb-5f865909.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:janet-s-cobb",
+  "kind": "person",
+  "name": "Janet S Cobb",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9788",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:california-oak-foundation",
+     "name": "California Oak Foundation",
+     "path": "graph/organization/f5/organization-california-oak-foundation-f5b07d29.json",
+     "edge_id": "edge:fd0f6dd9374354fd9e0f5cca53d8cbf27019100c249350bd717407239bdf5c39",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:california-oak-foundation",
+     "name": "California Oak Foundation",
+     "path": "graph/organization/f5/organization-california-oak-foundation-f5b07d29.json",
+     "edge_id": "edge:baed5fe2d53d0bc877e6d23d2c93b2513b61335eaa1446fe4d79916be4168435",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-00858",
+     "name": "registered_agent_of",
+     "path": "graph/fact/71/fact-eppl-00858-712feafe.json",
+     "edge_id": "edge:5fcaa326353defaabb52d649fd11a08cd121dab4ca4e8aea2e3136969fb8f315",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00859",
+     "name": "officer_of",
+     "path": "graph/fact/33/fact-eppl-00859-332a0020.json",
+     "edge_id": "edge:c6ec57bf797ed76a03f11852fdf21748c480af1a1cf106ba0efdb5e07baef241",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00860",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/ce/fact-eppl-00860-cecab467.json",
+     "edge_id": "edge:0d20bae36aec6253800d827fe2dcf4a20149b4761bbb89382ad11a8690245fd1",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0813",
+     "name": "registered_agent_of",
+     "path": "graph/fact/40/fact-f-s0813-402ef571.json",
+     "edge_id": "edge:83f08eef597eec5b80c30633fb6ef6499188ad31fae9748ded572f6df78b655b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0814",
+     "name": "officer_of",
+     "path": "graph/fact/fe/fact-f-s0814-fe40dc2d.json",
+     "edge_id": "edge:c64d56dac7d39b454fe01ba05c3c3553c02036a7e207d2ec274a8907d8934eae",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

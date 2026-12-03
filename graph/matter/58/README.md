@@ -1,0 +1,56 @@
+# matter, group 58
+
+52 objects.
+
+- [2013 Local Appointments List of Boards, Commissions, and Committees](matter-2012-12-04-hist-7967-72dd4966-58b67ecf.md) `matter:2012-12-04-hist-7967-72dd4966`
+- [9:00 AM Recess to the Monticello Public Cemetery District (MPCD) meeting (see MPCD Minutes).](matter-2020-10-06-9a-0e014e00-585c0ef6.md) `matter:2020-10-06-9a-0e014e00`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) special meeting (see NBRID Minutes).](matter-2019-01-08-9g-4cd5e1ca-582ead77.md) `matter:2019-01-08-9g-4cd5e1ca`
+- [Adoption of Classification Specification and Salary Range in the Classified Service for Development Project Coordinator](matter-2014-12-16-hist-11730-7e9bb095-587cfb1a.md) `matter:2014-12-16-hist-11730-7e9bb095`
+- [Agricultural Commissioner/Sealer of Weights & Measures requests approval of and authorization for the](matter-2016-08-02-6g-88643141-580c9062.md) `matter:2016-08-02-6g-88643141`
+- [Agricultural Commissioner/Sealer of Weights & Measures requests approval of and authorization for the Chair to sign the renewal of Agreement No. 180051B with th](matter-2021-07-20-21-621-52e9c30b-58e4ff0c.md) `matter:2021-07-20-21-621-52e9c30b`
+- [Amend the Classification Specification for the Class of Geographic Information Systems Coordinator](matter-2013-10-01-hist-9471-b5282287-58d962c9.md) `matter:2013-10-01-hist-9471-b5282287`
+- [Annexation of 2063, 2065, 2075, 2083 and 2091 West Pueblo Avenue.](matter-2014-05-20-hist-10555-067cf0d8-581ba152.md) `matter:2014-05-20-hist-10555-067cf0d8`
+- [Authorize preparation of the necessary accounting entries to close the financial books for the fiscal year ended June 30, 2024. (Fiscal impact: identified with ](matter-2024-08-20-24-1274-ba09b30d-588c88de.md) `matter:2024-08-20-24-1274-ba09b30d`
+- [Authorize the purchase of office furniture for the County Fire Department to furnish the new Napa County Fire Operations and Fire Marshal Office and approve a B](matter-2024-03-12-24-307-8f4627e7-588f581f.md) `matter:2024-03-12-24-307-8f4627e7`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Amendment No. 4 to revenue Agreement No. 180023B, extending the term and ad](matter-2021-06-22-21-491-98990978-587a8f11.md) `matter:2021-06-22-21-491-98990978`
+- [CONFERENCE WITH LEGAL COUNSEL - Existing Litigation (Government Code Section 54956.9(d)(1)) Name of Case: Napa County and the People of the State of California ](matter-2024-12-03-24-1988-8444fb7f-58e5969b.md) `matter:2024-12-03-24-1988-8444fb7f`
+- [County Executive Officer requests Board discussion and direction regarding regional climate action efforts, including but not limited to exploring the creation ](matter-2019-04-23-10d-242c40f2-585ecb48.md) `matter:2019-04-23-10d-242c40f2`
+- [County Executive Officer requests the Board appoint one Supervisor to engage in future discussions with the City of Napa and the California legislature on possi](matter-2018-12-11-11a-3283799b-58bc67fb.md) `matter:2018-12-11-11a-3283799b`
+- [Director of Health and Human Services requests adoption of the following resolutions regarding the detention of mentally ill disordered persons for evaluation a](matter-2021-07-20-21-691-7419a067-581d17a4.md) `matter:2021-07-20-21-691-7419a067`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-09-6g-ab1e1f27-58146917.md) `matter:2016-08-09-6g-ab1e1f27`
+- [Director of Human Resources to introduce new County employees.](matter-2019-05-07-4b-082649f8-589e3b03.md) `matter:2019-05-07-4b-082649f8`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2018-02-06-4a-98b203f4-58844b88.md) `matter:2018-02-06-4a-98b203f4`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-06-07-6l-67490390-58362030.md) `matter:2016-06-07-6l-67490390`
+- [Director of Public Works requests approval of the following actions (4/5 vote required): Creation of new Capital Improvement Project (CIP) within the Roads Capi](matter-2020-05-05-6p-3599508a-58b17691.md) `matter:2020-05-05-6p-3599508a`
+- [Director of Public Works requests the following actions related to the maintenance of County heating, ventilation, and air conditioning (HVAC) systems: 1. A wai](matter-2023-06-27-23-1165-24f98800-58f2773d.md) `matter:2023-06-27-23-1165-24f98800`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certificate of Assurance for Compliance document that authorizes the District A](matter-2022-03-08-22-452-5c85b825-58bd0660.md) `matter:2022-03-08-22-452-5c85b825`
+- [Downtown Napa 2013 Business Review](matter-2014-01-21-hist-9939-56727bb9-585e35c8.md) `matter:2014-01-21-hist-9939-56727bb9`
+- [matter:2015-09-15-6u-c01a04b0](matter-2015-09-15-6u-c01a04b0-58e1facc.md) `matter:2015-09-15-6u-c01a04b0`
+- [matter:2016-03-08-11A](matter-2016-03-08-11a-58093093.md) `matter:2016-03-08-11A`
+- [matter:2017-03-21-6R](matter-2017-03-21-6r-5827fd88.md) `matter:2017-03-21-6R`
+- [matter:2017-04-04-11A](matter-2017-04-04-11a-58b27f68.md) `matter:2017-04-04-11A`
+- [matter:2017-06-20-9D](matter-2017-06-20-9d-58e929db.md) `matter:2017-06-20-9D`
+- [matter:2018-01-09-6Y](matter-2018-01-09-6y-58a7559e.md) `matter:2018-01-09-6Y`
+- [matter:2019-01-29-6O](matter-2019-01-29-6o-58d4b17b.md) `matter:2019-01-29-6O`
+- [matter:2019-03-12-6G](matter-2019-03-12-6g-58d45105.md) `matter:2019-03-12-6G`
+- [matter:2019-05-21-6R](matter-2019-05-21-6r-58142827.md) `matter:2019-05-21-6R`
+- [matter:2019-08-20-6F](matter-2019-08-20-6f-58e6f99d.md) `matter:2019-08-20-6F`
+- [matter:2019-09-17-10B](matter-2019-09-17-10b-58102466.md) `matter:2019-09-17-10B`
+- [matter:2019-10-22-6I](matter-2019-10-22-6i-58d09908.md) `matter:2019-10-22-6I`
+- [matter:2019-12-10-6Y](matter-2019-12-10-6y-584c4722.md) `matter:2019-12-10-6Y`
+- [matter:2020-06-23-9B](matter-2020-06-23-9b-58696c11.md) `matter:2020-06-23-9B`
+- [matter:2020-11-17-6Q](matter-2020-11-17-6q-589acdcd.md) `matter:2020-11-17-6Q`
+- [matter:2022-03-01-22-34-304a33be](matter-2022-03-01-22-34-304a33be-5834a8fb.md) `matter:2022-03-01-22-34-304a33be`
+- [matter:2022-06-21-22-1108-f6a66055](matter-2022-06-21-22-1108-f6a66055-587e8e4f.md) `matter:2022-06-21-22-1108-f6a66055`
+- [matter:2022-08-23-22-1566-d4085250](matter-2022-08-23-22-1566-d4085250-5865c0cc.md) `matter:2022-08-23-22-1566-d4085250`
+- [matter:2023-06-27-23-1056](matter-2023-06-27-23-1056-58eb3761.md) `matter:2023-06-27-23-1056`
+- [Presentation of a proclamation declaring May 1 - 7, 2016 as "Wildland Fire Awareness Week" in Napa County. Presented proclamation.](matter-2016-04-19-4b-8d56f1f8-5841d3c4.md) `matter:2016-04-19-4b-8d56f1f8`
+- [Presentation of a Proclamation recognizing May 12-18, 2024 as “Peace Officer Memorial Week” in Napa County.](matter-2024-05-07-24-669-8fadde67-580f0124.md) `matter:2024-05-07-24-669-8fadde67`
+- [Presentation of a proclamation to Jon Gjestvang, Chief Information Officer, declaring October 2015 as “Cyber Security Awareness Month” in Napa County. Presented](matter-2015-10-20-4a-8ad00c5b-58475373.md) `matter:2015-10-20-4a-8ad00c5b`
+- [Presentation of a proclamation to Kris Brown, Health and Human Services Agency Deputy Director - Comprehensive Services for Older Adults, and Leanne Martinsen, ](matter-2017-05-09-4a-55b5ea47-588354e8.md) `matter:2017-05-09-4a-55b5ea47`
+- [Proposed CDBG Funding for Fiscal Year 2013-2014.](matter-2013-03-19-hist-8549-3d4fba55-58f499dc.md) `matter:2013-03-19-hist-8549-3d4fba55`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2016-06-21-9a-c48f9d48-58260555.md) `matter:2016-06-21-9a-c48f9d48`
+- [Second Public Hearing on the City Charter Amendment to Modify the Rural Urban Limit (œRUL) Line](matter-2014-06-17-hist-10605-da2c610f-58641ae2.md) `matter:2014-06-17-hist-10605-da2c610f`
+- [Second Reading and Final Adoption Amending the Zoning of Properties at 819 and 827 Vallejo Street](matter-2014-05-06-hist-10441-3760d59b-58799396.md) `matter:2014-05-06-hist-10441-3760d59b`
+- [SET MATTER 10:00 AM - 10 Minutes County Fire Chief requests the first reading and intention to adopt an ordinance amending County Code Chapter 8.36 to improve t](matter-2021-05-04-21-116-688717e3-58659f1d.md) `matter:2021-05-04-21-116-688717e3`
+- [SET MATTER 9:15 AM Human Resources Director requests: 1. Appointment of Sheryl Bratton as Napa County Counsel for a four-year term pursuant to California Govern](matter-2022-12-13-22-2235-6317f246-587521c4.md) `matter:2022-12-13-22-2235-6317f246`

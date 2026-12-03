@@ -1,0 +1,41 @@
+# matter, group c7
+
+37 objects.
+
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2017-04-04-9i-0a2ec155-c7d067fc.md) `matter:2017-04-04-9i-0a2ec155`
+- [9:30 AM](matter-2019-12-10-9d-af54b93a-c74f7764.md) `matter:2019-12-10-9d-af54b93a`
+- [Adopt Amendment No. 1 to the Napa City Firefighters Association™s Memorandum of Understanding Approving Revisions to Benefits ,,](matter-2014-06-03-hist-10954-c8e60a10-c7cf9032.md) `matter:2014-06-03-hist-10954-c8e60a10`
+- [Adoption of a Resolution confirming the Council decision on March 18, 2014 to deny the Copia Liquidation Trust appeal](matter-2014-04-15-hist-10424-31c065aa-c7d9fa22.md) `matter:2014-04-15-hist-10424-31c065aa`
+- [Appointments to the Napa Public Access Cable TV Board and the Napa Sanitation District Board](matter-2013-02-19-hist-8486-e96af54f-c72a6368.md) `matter:2013-02-19-hist-8486-e96af54f`
+- [Chief Information Officer requests approval of and authorization for the Chair to sign Amendment No. 3 to Agreement No. 170662B with CivicPlus, LLC, increasing ](matter-2023-12-19-23-1844-4f6d10aa-c7be06fc.md) `matter:2023-12-19-23-1844-4f6d10aa`
+- [CONSENT ITEMS](matter-2022-09-13-x-fe9895e7-c7a631c6.md) `matter:2022-09-13-x-fe9895e7`
+- [County Executive Officer requests two (2) reappointments to the Napa County Wildlife Conservation Commission with the terms of office to commence immediately an](matter-2016-02-02-6i-365c1f60-c743bd34.md) `matter:2016-02-02-6i-365c1f60`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Revenue Agreement No. 240123B with Department o](matter-2023-09-26-23-1459-47045590-c7f9be9a.md) `matter:2023-09-26-23-1459-47045590`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 7682 with American Medical R](matter-2015-08-25-6g-64f27993-c724e8a4.md) `matter:2015-08-25-6g-64f27993`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No.](matter-2015-02-10-6t-c4c982a4-c7a6e875.md) `matter:2015-02-10-6t-c4c982a4`
+- [Director of Human Resources and Director of Housing and Homeless Services request adoption of a Resolution amending the Departmental Allocation List for the Hou](matter-2023-10-10-23-1692-612c3ac2-c78745c0.md) `matter:2023-10-10-23-1692-612c3ac2`
+- [Director of Public Works requests acceptance of donation of $3,232.18 in gift cards from Pet Food Express to the Napa County Animal Shelter and approval for the](matter-2021-05-18-21-242-9a9971aa-c7141dfc.md) `matter:2021-05-18-21-242-9a9971aa`
+- [Director of Public Works requests adoption of a Resolution summarily vacating an easement for drainage purposes lying across the westerly portion of Lot 172 in ](matter-2022-04-05-22-450-d33fafaf-c7b7c029.md) `matter:2022-04-05-22-450-d33fafaf`
+- [Director of Public Works requests approval of the following: 1. Declare certain capital asset vehicles as surplus, no longer required for public use, and approv](matter-2021-09-14-21-847-aa71add8-c739641b.md) `matter:2021-09-14-21-847-aa71add8`
+- [Director of Public Works requests direction to release a Request for Qualifications (RFQ) for an early fire sensing technology system.](matter-2021-09-14-21-862-a54a1ad7-c7accd1f.md) `matter:2021-09-14-21-862-a54a1ad7`
+- [Discussion and possible direction to staff regarding the position of the Registrar of Voter. Deputy County Executive Officer Helene Franchi made presentation. D](matter-2018-03-28-10a-e83cc5ef-c79bc639.md) `matter:2018-03-28-10a-e83cc5ef`
+- [FUTURE AGENDA ITEMS DISCUSSION ITEM: Discussion of any items Board members wish to have addressed at a future meeting date.](matter-2023-10-16-23-1747-ea193026-c7727ff2.md) `matter:2023-10-16-23-1747-ea193026`
+- [FUTURE AGENDA ITEMS DISCUSSION ITEM: Discussion of any items Board members wish to have addressed at a future meeting date.](matter-2024-06-24-24-996-03699ed7-c7ae5e80.md) `matter:2024-06-24-24-996-03699ed7`
+- [Interim County Executive Officer requests the appointment of Shauna Lewis to fill a term to represent Family Member of Consumer on the Napa County Mental Health](matter-2023-04-04-23-0563-b2d5bc53-c725e0a2.md) `matter:2023-04-04-23-0563-b2d5bc53`
+- [matter:2015-06-16-9D](matter-2015-06-16-9d-c745be4f.md) `matter:2015-06-16-9D`
+- [matter:2016-08-02-9B](matter-2016-08-02-9b-c7db4874.md) `matter:2016-08-02-9B`
+- [matter:2017-06-20-6M](matter-2017-06-20-6m-c78f4747.md) `matter:2017-06-20-6M`
+- [matter:2017-07-11-6I](matter-2017-07-11-6i-c7371080.md) `matter:2017-07-11-6I`
+- [matter:2019-02-26-10C](matter-2019-02-26-10c-c79d2b77.md) `matter:2019-02-26-10C`
+- [matter:2019-07-23-6L](matter-2019-07-23-6l-c707ea72.md) `matter:2019-07-23-6L`
+- [matter:2020-06-09-6N](matter-2020-06-09-6n-c75a78dc.md) `matter:2020-06-09-6N`
+- [matter:2020-12-15-6Y](matter-2020-12-15-6y-c7626a30.md) `matter:2020-12-15-6Y`
+- [matter:2021-05-18-21-128-12703621](matter-2021-05-18-21-128-12703621-c7fc3692.md) `matter:2021-05-18-21-128-12703621`
+- [matter:2024-03-26-24-448-7af4c100](matter-2024-03-26-24-448-7af4c100-c7e06345.md) `matter:2024-03-26-24-448-7af4c100`
+- [Presentation of a Proclamation to Susan Boswell, Chair of the Watershed Information and Conservation Council (WICC), declaring May 2016 as "Watershed Awareness ](matter-2016-05-10-4b-6b5c5f19-c7871b9f.md) `matter:2016-05-10-4b-6b5c5f19`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: Interim County Executive Officer](matter-2022-10-04-22-1839-04b88f49-c7adaa7d.md) `matter:2022-10-04-22-1839-04b88f49`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Titles: 1.](matter-2015-09-15-15a-121ec54e-c768e5fd.md) `matter:2015-09-15-15a-121ec54e`
+- [Receive presentation of the Napa Berryessa Resort Improvement District (NBRID) Water and Sewer Rate Study and instruct NBRID staff to advance either Scenario B ](matter-2024-10-29-24-1799-9c76dcbc-c733dfcf.md) `matter:2024-10-29-24-1799-9c76dcbc`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2016-05-10-9i-c26dfeb7-c765cd55.md) `matter:2016-05-10-9i-c26dfeb7`
+- [Second Reading and Final Adoption of Ordinance Amending City Ballot Measure Procedures](matter-2014-07-11-hist-10992-fed9c5e0-c7a066d3.md) `matter:2014-07-11-hist-10992-fed9c5e0`
+- [SET MATTER 9:00 AM Auditor-Controller requests authorization to carry forward estimated Fiscal Year 2021-22 remaining budget and related contract encumbrances f](matter-2022-06-21-22-1182-817cc85a-c7fc88c2.md) `matter:2022-06-21-22-1182-817cc85a`

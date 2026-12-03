@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00249",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/04/fact-r2eperm-00249-04254356.md",
+ "json": "graph/fact/04/fact-r2eperm-00249-04254356.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/04/fact-r2eperm-00249-04254356.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00249",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-06-08",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12897",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 8C-1 VILLA MILLE ROSE; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2026; status Issued; version 4; effective 2026-06-08; expiry 2026-12-31; reported size 6.64 ACRES; geometry calc_acres 5.59786104; crop GRAPE, WINE; location 7900 MONEY RD; permit_num_site_id 28002018C-1; pk_permit 1297433; pk_site_id 14645049; version rows in service for this site: 21",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800201' AND site_id='8C-1' (latest of 21 version rows, live fetch 2026-11-16)",
+  "subject": "site:8C-1-VILLA-MILLE-ROSE",
+  "text": "site 8C-1 VILLA MILLE ROSE; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2026; status Issued; version 4; effective 2026-06-08; expiry 2026-12-31; reported size 6.64 ACRES; geometry calc_acres 5.59786104; crop GRAPE, WINE; location 7900 MONEY RD; permit_num_site_id 28002018C-1; pk_permit 1297433; pk_site_id 14645049; version rows in service for this site: 21",
+  "type": "fact",
+  "value": {
+   "date": "2026-06-08",
+   "grade": "RECORD",
+   "id": "R2EPERM-00249",
+   "object": "site 8C-1 VILLA MILLE ROSE; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2026; status Issued; version 4; effective 2026-06-08; expiry 2026-12-31; reported size 6.64 ACRES; geometry calc_acres 5.59786104; crop GRAPE, WINE; location 7900 MONEY RD; permit_num_site_id 28002018C-1; pk_permit 1297433; pk_site_id 14645049; version rows in service for this site: 21",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800201' AND site_id='8C-1' (latest of 21 version rows, live fetch 2026-11-16)",
+   "subject": "site:8C-1-VILLA-MILLE-ROSE"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:8C-1-VILLA-MILLE-ROSE",
+     "name": "site:8C-1-VILLA-MILLE-ROSE",
+     "path": "graph/site/site-8c-1-villa-mille-rose-f99198c3.json",
+     "edge_id": "edge:690c4f5caf8288ff909f4264d582bb38a9adcc8e65698a1ef67264b53f35f06f",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

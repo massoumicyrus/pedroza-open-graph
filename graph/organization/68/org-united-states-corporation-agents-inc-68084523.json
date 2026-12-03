@@ -1,0 +1,243 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:united-states-corporation-agents-inc",
+ "type": "organization",
+ "name": "United States Corporation Agents, Inc.",
+ "md": "graph/organization/68/org-united-states-corporation-agents-inc-68084523.md",
+ "json": "graph/organization/68/org-united-states-corporation-agents-inc-68084523.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/68/org-united-states-corporation-agents-inc-68084523.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:united-states-corporation-agents-inc",
+  "kind": "organization",
+  "name": "United States Corporation Agents, Inc.",
+  "props": {
+   "cluster": "provecho-coombs",
+   "props": {
+    "agent_address": "954 VILLA STREET, MOUNTAIN VIEW, CA, 94041",
+    "agent_name": "LEGALZOOM.COM, INC.",
+    "formation_date": "2003-08-07",
+    "mailing_address": "500 NORTH BRAND BOULEVARD, SUITE 890, GLENDALE, CA, 91203, United States",
+    "managers_members_officers": "JEFF STIBEL; NICOLE MILLER; NICOLE MILLER; NOEL WATSON; NOEL WATSON",
+    "principal_address": "500 NORTH BRAND BOULEVARD SUITE 890, GLENDALE, CA, 91203",
+    "sos_entity_number": "C2555502",
+    "sos_entity_type": "Stock Corporation - General",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND",
+    "sos_source_url": "https://www.bizapedia.com/united-states-corporation-agents-inc.html",
+    "sos_status": "Active"
+   },
+   "role_in_network": "Registered agent for Provecho Wine Company LLC per its filed Statement of Information. A commercial registered-agent service; no independent relationship to the subject is asserted."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1970",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:provecho-wine-company-llc",
+     "name": "Provecho Wine Company LLC",
+     "path": "graph/organization/74/org-provecho-wine-company-llc-74d5612a.json",
+     "edge_id": "edge:95e6bd3a01b1cd30e27e57f9d4e8a8a5b65bd10bbdffe1ed9fd113e01018112c",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "subsidiary_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "LegalZoom",
+     "name": "LegalZoom",
+     "path": "graph/entity/legalzoom-ac71e634.json",
+     "edge_id": "edge:c0a32561e93a3827ac0563298ac088b882962cee8f466e2c779498e27d5f41ed",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 14,
+   "listed": 14,
+   "items": [
+    {
+     "id": "fact:EORG-1862",
+     "name": "entity_number",
+     "path": "graph/fact/8c/fact-eorg-1862-8c8e1fdf.json",
+     "edge_id": "edge:a16cef7b0e752d93f46c198a4cb0815e2718ee5a5ee3f2601edc801a9149fea6",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1863",
+     "name": "sos_status",
+     "path": "graph/fact/8e/fact-eorg-1863-8e46999e.json",
+     "edge_id": "edge:0b5a89d7c39fe0206296799c92e6aad0bca6565fa9c7e205a2282529605f8164",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1864",
+     "name": "entity_type",
+     "path": "graph/fact/ed/fact-eorg-1864-ed95d8fc.json",
+     "edge_id": "edge:9a79923d7d81581bbe82c77298958ca19f24482bc6867969e54bd6b7dd1d7c76",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1865",
+     "name": "formation_date",
+     "path": "graph/fact/b0/fact-eorg-1865-b0ab7d2f.json",
+     "edge_id": "edge:4634e2655036e7f362dddc80eca6e3680980c9cb21548a253ea9e73c0d5023e9",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1866",
+     "name": "principal_address",
+     "path": "graph/fact/72/fact-eorg-1866-721d4349.json",
+     "edge_id": "edge:75852d0e7a96273413c17abff0d44712066c513022df064e3f562e977b89903d",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1867",
+     "name": "mailing_address",
+     "path": "graph/fact/29/fact-eorg-1867-2972b27d.json",
+     "edge_id": "edge:66c7475c41c6380d1201c027420c048c65683a11be85758bdbb79be46be3d8c5",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1868",
+     "name": "agent_for_service",
+     "path": "graph/fact/a0/fact-eorg-1868-a002f654.json",
+     "edge_id": "edge:062c2458c327486729d4e9f2af5624e8e366d67b98c2edc272930c81cea018e5",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1869",
+     "name": "agent_address",
+     "path": "graph/fact/eb/fact-eorg-1869-ebca164d.json",
+     "edge_id": "edge:95d6b99e6b2a853cf26270f4629806bf4696977b2202c75214fe6af2a5072909",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1267",
+     "name": "registered_agent_of",
+     "path": "graph/fact/28/fact-f-s1267-2866cfef.json",
+     "edge_id": "edge:96d385db803032b9b4cf414c96eec55aae181c4393e2dc38fe4ecf8e667a82a6",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:F-S2515",
+     "name": "sos_entity_number",
+     "path": "graph/fact/5c/fact-f-s2515-5c11f794.json",
+     "edge_id": "edge:116ec1546460287ed2f9371928b59c87eebd20e1e3c4b1597b1bdae056691fa8",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2516",
+     "name": "sos_status",
+     "path": "graph/fact/f1/fact-f-s2516-f1e15017.json",
+     "edge_id": "edge:a2eaa0523f1920ae95919ae31e9cba6db4a57233030b5da7b5b5e8ebec7e18dd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2517",
+     "name": "formation_date",
+     "path": "graph/fact/28/fact-f-s2517-283f863e.json",
+     "edge_id": "edge:dfeedc9f9fd4a60917c9b4c4ea3a6af19d6026a6b570384ce633239332f0b3e0",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2518",
+     "name": "principal_address",
+     "path": "graph/fact/a5/fact-f-s2518-a582323e.json",
+     "edge_id": "edge:9768a2d5047dd68ebd23d6665feb762470bfc5ae91fe84eb84adb2dcea1c5203",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00435",
+     "name": "abc_license_search",
+     "path": "graph/fact/65/fact-vm16-lanea-00435-6526f6cf.json",
+     "edge_id": "edge:b47a0403778710e024f02d1ac0bbc6a413f2fef74baac66cf3e6411ff01f0986",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "person:jeff-stibel",
+     "name": "Jeff Stibel",
+     "path": "graph/person/cf/person-jeff-stibel-cff54aa0.json",
+     "edge_id": "edge:d38eab9a362e5b0506e9240819c09b9ad202f103502931a3b5a44cf653a7ec5e",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:nicole-miller",
+     "name": "Nicole Miller",
+     "path": "graph/person/a6/person-nicole-miller-a6e320b0.json",
+     "edge_id": "edge:a394b98e29b67155a21920bf99364b3748524fb4f476fed72a69ad183a88c507",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:noel-watson",
+     "name": "Noel Watson",
+     "path": "graph/person/b6/person-noel-watson-b6905a8e.json",
+     "edge_id": "edge:1f0a4d914a289b29b2bab58b42abf7e59f003925816bc4cf5809fd80c60e6dcd",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered agent, Provecho Wine Company LLC (SOS Statement of Information)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9f8ef1d07aebaf08043f565ee143835c646803ec84a03d689f5ac173de0b88fe",
+     "evidence_status": "registry"
+    }
+   ]
+  },
+  "registered_agent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:provecho-wine-company-llc",
+     "name": "Provecho Wine Company LLC",
+     "path": "graph/organization/74/org-provecho-wine-company-llc-74d5612a.json",
+     "edge_id": "edge:162f708122c6651ceb99172890c0d539ddb768d0d8d623d3dc37d6d8c5e1ac22",
+     "evidence_status": "primary document"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:legalzoom-com-inc",
+     "name": "Legalzoom.Com, Inc.",
+     "path": "graph/company/company-legalzoom-com-inc-e30b2b0a.json",
+     "edge_id": "edge:57b490248ceff63336b488588faec8c0f16f33feb4002da7632950ac63abf925",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

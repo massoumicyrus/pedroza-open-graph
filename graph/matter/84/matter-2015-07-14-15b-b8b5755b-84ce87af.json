@@ -1,0 +1,92 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-15b-b8b5755b",
+ "type": "matter",
+ "name": "CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 1419 Greenwood Avenue, Calistoga, CA 94515 (APN 017-210-021) Agency Negotia",
+ "md": "graph/matter/84/matter-2015-07-14-15b-b8b5755b-84ce87af.md",
+ "json": "graph/matter/84/matter-2015-07-14-15b-b8b5755b-84ce87af.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/84/matter-2015-07-14-15b-b8b5755b-84ce87af.json",
+ "aliases": [
+  "matter:2015-07-14-15B"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-15b-b8b5755b",
+  "kind": "matter",
+  "name": "CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 1419 Greenwood Avenue, Calistoga, CA 94515 (APN 017-210-021) Agency Negotiator: Tom Capriola, Deputy County Counsel",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "15B",
+   "merged_alias_ids": [
+    "matter:2015-07-14-15B"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:13008",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:de36647495dba658632897247d6865940c25eb6714dc1c577ba2a516958a14e1",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00271",
+     "name": "board_action_recorded",
+     "path": "graph/fact/32/fact-r2evote-00271-32855901.json",
+     "edge_id": "edge:6052f878ec583ae7c017b246c81a56c98e3c587265bace78b0e111edece076c2",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9228c00a68475400faaaca9906a298e2d5df04cd3b5d42556835f56326dab783",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:30b9f3c50a3977ddcbffda99963fb26a65725db687b9931ad06585c52a4e6c33",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

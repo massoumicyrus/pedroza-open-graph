@@ -1,0 +1,106 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "decision-2024-measure-u",
+ "type": "decision",
+ "name": "Measure U - Napa Valley Transportation Improvement Act passed (replaces Measure T)",
+ "md": "graph/decision/decision-2024-measure-u-bd1e7338.md",
+ "json": "graph/decision/decision-2024-measure-u-bd1e7338.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/decision/decision-2024-measure-u-bd1e7338.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "decision-2024-measure-u",
+  "kind": "decision",
+  "name": "Measure U - Napa Valley Transportation Improvement Act passed (replaces Measure T)",
+  "props": {
+   "date": "2024-11-05",
+   "edges": [
+    {
+     "rel": "decided_by",
+     "to": "agency-nvta"
+    },
+    {
+     "note": "Congressional Record: Miller 'led the passage of Measure U'",
+     "rel": "officer_of",
+     "to": "person-kate-miller"
+    }
+   ],
+   "population_file": "population/06-airport-infrastructure.jsonl",
+   "priority_score": 62,
+   "process_basis": "Voter-approved tax, so award discretion sits downstream: NVTA-TA Board sets the expenditure plan and jurisdictional distribution percentages for 30 years of allocations. Measure T (2012) had frozen 2012 distribution percentages for its 25-year life with no recalculation mechanism - criticized in the Measure U materials themselves",
+   "sources": [
+    "https://napacity.legistar.com/LegislationDetail.aspx?ID=6633501&GUID=3BE1037A-EC05-4A82-AFF3-FA5C450411DD&Options=&Search=",
+    "https://www.congress.gov/congressional-record/volume-171/issue-94/extensions-of-remarks-section/article/E511-1",
+    "https://napa.legistar.com/LegislationDetail.aspx?ID=6605860&GUID=AE87ADBD-2C2A-4AD5-A89C-FEA22457DD2B&Options=&Search=&FullText=1"
+   ],
+   "value_basis": "Half-cent sales tax, 30 years (2025-2055), projected to generate approximately $1.2 billion in transportation funds; 90% dedicated to Local Streets and Roads; distribution formula recalculated every 5 years; admin capped at 2% (NVTA-TA ordinance/expenditure plan; Congressional Record)",
+   "verification": "sourced"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1509",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "decision",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "agency-nvta",
+     "name": "Napa Valley Transportation Authority (NVTA / NVTA-Tax Agency)",
+     "path": "graph/agency/agency-nvta-e83fcf67.json",
+     "edge_id": "edge:2d69f8c4cea75b71b859ba5e5c17caf922a74b0e2aa0fb3648e2759e59ed6aca",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "agency:napa-valley-transportation-authority",
+     "name": "Napa Valley Transportation Authority",
+     "path": "graph/agency/agency-napa-valley-transportation-authority-c06a4e1a.json",
+     "edge_id": "edge:ab39d3e27ea3e0ebbae8f12128472522ca0bdeecf28fcacb518d145986ca5afd",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-kate-miller",
+     "name": "Kate Miller",
+     "path": "graph/person/18/person-kate-miller-18202e3d.json",
+     "edge_id": "edge:a33338ed55d879a8727f81b4f4a8ba4c40ea304003a66b0914140e455d19ed12",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "decided_by": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "agency-nvta",
+     "name": "Napa Valley Transportation Authority (NVTA / NVTA-Tax Agency)",
+     "path": "graph/agency/agency-nvta-e83fcf67.json",
+     "edge_id": "edge:3c137950760c7815bb07a876889b9a3c2e7fa987334dc3974fda10b3c89e3caa",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "agency:napa-valley-transportation-authority",
+     "name": "Napa Valley Transportation Authority",
+     "path": "graph/agency/agency-napa-valley-transportation-authority-c06a4e1a.json",
+     "edge_id": "edge:0f84cb993340a0be58dc5fd9bb51bafa03113a15ec2965b1400cc9c9c33db864",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

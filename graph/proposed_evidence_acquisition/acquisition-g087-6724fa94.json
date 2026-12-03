@@ -1,0 +1,100 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G087",
+ "type": "proposed_evidence_acquisition",
+ "name": "Publicly filed officeholder committees and controlled committees",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g087-6724fa94.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g087-6724fa94.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g087-6724fa94.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / Registrar",
+  "domain": "Discovery infrastructure",
+  "id": "acquisition:G087",
+  "name": "Publicly filed officeholder committees and controlled committees",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:144c8b9b749b423c14a1a31821f94cf4d312f79a61732423cf4b8545a11387b8",
+  "provenance": [
+   {
+    "locator": "acquisitions/G087",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Publicly filed officeholder committees and controlled committees",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G087"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1547",
+     "name": "Campaign filing records",
+     "path": "graph/public_records_request/request-napa-county-26-1547-0cd22fcd.json",
+     "edge_id": "edge:039426632203e06311d188213911d0ba7276ef59afad8f4e4b28a4c9c2337f19",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:e85a4ec206b20d05f355cb7356d6db5693372c92aff7e1f3e19c13e9cd0b97c0",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:144c8b9b749b423c14a1a31821f94cf4d312f79a61732423cf4b8545a11387b8",
+     "name": "Source content 144c8b9b749b",
+     "path": "graph/source_content/1c/sha256-144c8b9b749b423c14a1a31821f94cf4d312f79a61732423cf4b8-1c3f6be6.json",
+     "edge_id": "edge:c564314fda45462688c73fd8e13530c64e84383e2a31baa123b7b04d403cd08d",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:california-secretary-of-state-political-reform-division:PX-16",
+     "name": "State-held campaign filings and independent expenditure indexes",
+     "path": "graph/public_records_request/request-california-secretary-of-state-political-reform-divis-77b0b6aa.json",
+     "edge_id": "edge:9853119d8d13addc81f7f6f3da35af86eea91039179649a6d14a4d50fd7a3309",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:city-of-napa:PX-07",
+     "name": "Public disclosures and political-finance filing index",
+     "path": "graph/public_records_request/request-city-of-napa-px-07-3a3334d0.json",
+     "edge_id": "edge:aaf96ee856fd87898efd042d274fc97ed14e942893cd713490c9a15d50df6dbe",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1588",
+     "name": "Remaining public campaign and disclosure indexes and amendments",
+     "path": "graph/public_records_request/request-napa-county-26-1588-75aa8e12.json",
+     "edge_id": "edge:f86e7151fc9a879b157fd41d8d10a8d74dfb7768460a5fdd4d8ac09a3b64a81d",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

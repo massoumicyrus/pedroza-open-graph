@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:3181248d0d1cbc7cb66c7fa016b11a18b8c14e18b779ccce55efa341177aeef3",
+ "type": "source_content",
+ "name": "Query intermediary -> participated in procurement -> donor/recipient with date constraints",
+ "md": "graph/source_content/55/sha256-3181248d0d1cbc7cb66c7fa016b11a18b8c14e18b779ccce55efa-55bdb9e7.md",
+ "json": "graph/source_content/55/sha256-3181248d0d1cbc7cb66c7fa016b11a18b8c14e18b779ccce55efa-55bdb9e7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/55/sha256-3181248d0d1cbc7cb66c7fa016b11a18b8c14e18b779ccce55efa-55bdb9e7.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:3181248d0d1cbc7cb66c7fa016b11a18b8c14e18b779ccce55efa341177aeef3",
+  "name": "Query intermediary -> participated in procurement -> donor/recipient with date constraints",
+  "provenance": [
+   {
+    "locator": "content/sha256:3181248d0d1cbc7cb66c7fa016b11a18b8c14e18b779ccce55efa341177aeef3",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T20:10:00-08:00",
+   "completion_criteria": "Only records with valid temporal ordering",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T20:10:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T250",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 11",
+   "source_row": 251,
+   "source_state": "COMPLETED",
+   "source_where": "Contracts, public adviser lists, campaign data",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Query intermediary -> participated in procurement -> donor/recipient with date constraints",
+   "type": "task",
+   "work_id": "T250"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:73f370390a1ca200e7683588e7185edd03ab373a22bc5ff35d68dbe9d341c55d",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T250",
+     "name": "Query intermediary -> participated in procurement -> donor/recipient with date constraints",
+     "path": "graph/protocol_task/protocol-task-task-t250-f23b2a59.json",
+     "edge_id": "edge:d6450847e124a50bf8d0262287f69357703ca617a2cab4967281a3d5ae9db1e2",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

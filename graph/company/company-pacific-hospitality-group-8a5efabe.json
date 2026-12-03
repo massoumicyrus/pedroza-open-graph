@@ -1,0 +1,325 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:pacific-hospitality-group",
+ "type": "company",
+ "name": "Pacific Hospitality Group",
+ "md": "graph/company/company-pacific-hospitality-group-8a5efabe.md",
+ "json": "graph/company/company-pacific-hospitality-group-8a5efabe.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-pacific-hospitality-group-8a5efabe.json",
+ "aliases": [
+  "Pacific Hospitality Group",
+  "entity-pacific-hospitality-group-the-meritage-resort-and-spa"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:pacific-hospitality-group",
+  "kind": "company",
+  "name": "Pacific Hospitality Group",
+  "props": {
+   "appearances_stories": "2",
+   "benefit_received": "The Meritage was named in the Dec 14, 2023 federal winery subpoena. NO BOS decision benefiting the Meritage specifically is documented — a connection WITHOUT a found decision",
+   "connection_grade": "INDEPENDENT-SECONDARY (equity income); SINGLE-SOURCE (consulting)",
+   "decisions_benefited": "D45 (alleged consulting client); D46 (his disclosed share income)",
+   "entity_type": "Hospitality company",
+   "merged_alias_ids": [
+    "Pacific Hospitality Group",
+    "entity-pacific-hospitality-group-the-meritage-resort-and-spa"
+   ],
+   "notes": "The corpus's canonical object omits the PHG income fact entirely while carrying weaker claims — an integrity defect, not a sourcing one.",
+   "owner_or_parent": "Owner of The Meritage Resort (Press Democrat); ultimate ownership beyond the group name NOT documented in corpus",
+   "ownership_source": "Press Democrat, Mar 3, 2024 (Form 700 review)",
+   "pedroza_connection_documented": "TWO channels, never to be merged: (1) EQUITY — his Form 700s report $10,000–$100,000/yr income from PHG shares every year since 2017 (Press Democrat's own review — INDEPENDENT-SECONDARY, the form never opened). (2) ALLEGED CONSULTING — Meritage as a client of his unnamed business (SINGLE-SOURCE activist-paraphrase chain). Plus: his committee spent $55,000+ AT the Meritage in 2018–2020 (Press Democrat, from his Form 460s)",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B1-077"
+    ],
+    "degree_out": [
+     {
+      "name": "Timothy Busch",
+      "rel": "founder and CEO",
+      "source_url": "https://en.wikipedia.org/wiki/Pacific_Hospitality_Group"
+     },
+     {
+      "name": "The Meritage Resort and Spa",
+      "rel": "owned and operated property (Napa)",
+      "source_url": "https://www.pacifichospitality.com/phg-hotels-resorts"
+     },
+     {
+      "name": "Meritage Collection",
+      "rel": "proprietary brand portfolio",
+      "source_url": "https://www.pacifichospitality.com/phg-hotels-resorts"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Hotel investment, development and management firm, HQ Irvine, CA, founded 1987; owns and operates 12 hotels including The Meritage Resort and Spa, Napa (opened 2006)",
+      "source_url": "https://en.wikipedia.org/wiki/Pacific_Hospitality_Group"
+     }
+    ],
+    "links": [
+     {
+      "title": "Pacific Hospitality Group - PHG Hotels and Resorts / Our Brands",
+      "type": "official_site",
+      "url": "https://www.pacifichospitality.com/phg-hotels-resorts"
+     },
+     {
+      "title": "Wikipedia - Pacific Hospitality Group",
+      "type": "other",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Hospitality_Group"
+     }
+    ],
+    "searches": [
+     "Pacific Hospitality Group hotel management company Meritage Resort Irvine"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   },
+   "source": "war_room_beneficiary_owners"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:151",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "founder and CEO": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Timothy Busch",
+     "name": "Timothy Busch",
+     "path": "graph/entity/timothy-busch-4463501f.json",
+     "edge_id": "edge:74667129f06c45aead42013954d786febc8ef2411686029060955f7cb872e268",
+     "evidence_status": "registry"
+    }
+   ]
+  },
+  "owned and operated property (Napa)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:meritage-resort",
+     "name": "The Meritage Resort and Spa",
+     "path": "graph/organization/98/org-meritage-resort-986d6341.json",
+     "edge_id": "edge:1ff1226a683f7387d8b534ea3360e999c47603e38c07dc4ddf79eb544a7ad9e1",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "paid_income_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:7f5dcbaa7843aea8574fec1301c1948442aa74d3f28ab4c917e98e7658762d69",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "parent/operator of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:the-meritage-resort-south-napa",
+     "name": "The Meritage Resort (south Napa)",
+     "path": "graph/company/company-the-meritage-resort-south-napa-a2a77731.json",
+     "edge_id": "edge:08ed3c5bbe22afdb8d8f9b1804ff1f1f7c89c6ba9dcf4df6715cdb692ddeca8e",
+     "evidence_status": "INDEPENDENT-SECONDARY"
+    }
+   ]
+  },
+  "proprietary brand portfolio": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Meritage Collection",
+     "name": "Meritage Collection",
+     "path": "graph/entity/meritage-collection-e2dd3b51.json",
+     "edge_id": "edge:1b6367e912bd364cb2928a6dd0f1ca4e1e055eaa069dc525e4675f0b66cccb86",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 8,
+   "listed": 8,
+   "items": [
+    {
+     "id": "fact:AT01-F222",
+     "name": "alias_of",
+     "path": "graph/fact/b3/fact-at01-f222-b309e2ba.json",
+     "edge_id": "edge:22b081ea315a3228e65e7ed4fe70e398dc75389e38825e23af7919bcffe4208d",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:F-S0180",
+     "name": "sos_entity_number",
+     "path": "graph/fact/5d/fact-f-s0180-5d64c423.json",
+     "edge_id": "edge:e18c1d0e1578a2e552593e979a5864e7a000f7448d4909cbbdf8fe14830c53e2",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0181",
+     "name": "sos_status",
+     "path": "graph/fact/85/fact-f-s0181-8529bf9d.json",
+     "edge_id": "edge:440af9c7b63c9de17c0d4cd1cd4eadf290562dc84e10c018f886a9572e49b3d1",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0182",
+     "name": "formation_date",
+     "path": "graph/fact/49/fact-f-s0182-498884b4.json",
+     "edge_id": "edge:0c1b37bbc103c82dc68c6511edb072bf8070722cff1d3af752171859e09824a9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0183",
+     "name": "principal_address",
+     "path": "graph/fact/e1/fact-f-s0183-e1981a46.json",
+     "edge_id": "edge:e1a024870cd7fe83d80945b6da608213fc874acd81bc1d49585eecef2154149c",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:5c6c29626208efae9f95a498114d192c5c30fef4cfb23fd01e6bb819498fdfe0",
+     "name": "never held as shares by Pedroza",
+     "path": "graph/fact/a0/fact-sha256-5c6c29626208efae9f95a498114d192c5c30fef4cfb23fd0-a01b0513.json",
+     "edge_id": "edge:9e7b6425e3492d49940d3ce8c639bcc0d5a546d975d706b660f4798f4d1bb7ad",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:sha256:7908ed8b43ba8241d412cf442466f90574a40b88de810f4cb68c21adc8036021",
+     "name": "money_flow",
+     "path": "graph/fact/7e/fact-sha256-7908ed8b43ba8241d412cf442466f90574a40b88de810f4c-7e2c4879.json",
+     "edge_id": "edge:a8abc6e9482c33e25dce3b4532c80a11f57d063174b5ec4a1c67873327e534f4",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:vm16-laneA-00032",
+     "name": "abc_license_search",
+     "path": "graph/fact/2d/fact-vm16-lanea-00032-2de219f7.json",
+     "edge_id": "edge:e2104d1490fd32a245fb6d9dd7cce5c71f86327b1d793c0ee5a00282438157d4",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "consulting_client": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:ap-advisors-llc",
+     "name": "AP Advisors LLC",
+     "path": "graph/company/company-ap-advisors-llc-0d9b12ff.json",
+     "edge_id": "edge:121d284b38dd6c8c8239a553a4511aed0b35a90a8e0c6e9fd134bfafba99642b",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "consulting_client_per_form700": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:ap-advisors-llc",
+     "name": "AP Advisors LLC",
+     "path": "graph/company/company-ap-advisors-llc-0d9b12ff.json",
+     "edge_id": "edge:c300cf776b4a534d850bf39f3bf086bef5c5fad4b08074cb7954459d6c279c01",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "founder/CEO": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:timothy-r-busch",
+     "name": "Timothy R Busch",
+     "path": "graph/person/7a/person-timothy-r-busch-7aba87f4.json",
+     "edge_id": "edge:ffe8a2df9b5fec7736df53b83ad126861c84d4b53cbd3d1a822fed0d17dce91a",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:busch-financial-services",
+     "name": "Busch Financial Services",
+     "path": "graph/person/c7/person-busch-financial-services-c71d0ec5.json",
+     "edge_id": "edge:fb8a27cc6b9a1fcff8a14c2f77e05920acb0b53cff2880e5369e4337146f9fc1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "owned_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:meritage-resort",
+     "name": "The Meritage Resort and Spa",
+     "path": "graph/organization/98/org-meritage-resort-986d6341.json",
+     "edge_id": "edge:0bb7a5e206e28887125fe1855edebdf329e520d20ee79c821484789d40b5712e",
+     "evidence_status": "corpus-documented"
+    }
+   ]
+  },
+  "owner / operator": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:meritage-resort",
+     "name": "The Meritage Resort and Spa",
+     "path": "graph/organization/98/org-meritage-resort-986d6341.json",
+     "edge_id": "edge:ab27903c800e828112d28cb5717e527fcc5137867dff1c6af56bf4ead3cfcc59",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "owner_operator": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:meritage-resort",
+     "name": "The Meritage Resort and Spa",
+     "path": "graph/organization/98/org-meritage-resort-986d6341.json",
+     "edge_id": "edge:02937cb2625ca6d7e5cabb3302080ee039485dc70eaebea3d49e26b1f5865cc2",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:timothy-r-busch",
+     "name": "Timothy R Busch",
+     "path": "graph/person/7a/person-timothy-r-busch-7aba87f4.json",
+     "edge_id": "edge:046953a11ab399490ebdc030b7f6c3cd3bda375c03bf6fc383daefdb5ec1a5b0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

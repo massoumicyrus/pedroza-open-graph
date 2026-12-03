@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT04-F004",
+ "type": "fact",
+ "name": "county_agreement_25k",
+ "md": "graph/fact/34/fact-at04-f004-340448bc.md",
+ "json": "graph/fact/34/fact-at04-f004-340448bc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/34/fact-at04-f004-340448bc.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:AT04-F004",
+  "name": "county_agreement_25k",
+  "observed_at": "2015-01-06",
+  "predicate": "county_agreement_25k",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29972",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "organization:ole-health",
+  "src": "Napa County BOS agenda letter, 2015-01-06 item 6F: agreement with Community Health Clinic Ole, Inc., maximum $25,000 for one year, to facilitate the Operation Access Initiative (services.napacounty.gov AgendaNet PDF)",
+  "subject": "agency:napa-county",
+  "text": "organization:ole-health",
+  "type": "fact",
+  "value": {
+   "date": "2015-01-06",
+   "grade": "PRIMARY",
+   "id": "AT04-F004",
+   "object": "organization:ole-health",
+   "predicate": "county_agreement_25k",
+   "source": "Napa County BOS agenda letter, 2015-01-06 item 6F: agreement with Community Health Clinic Ole, Inc., maximum $25,000 for one year, to facilitate the Operation Access Initiative (services.napacounty.gov AgendaNet PDF)",
+   "subject": "agency:napa-county"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county",
+     "name": "Napa County",
+     "path": "graph/agency/agency-napa-county-f20d04c8.json",
+     "edge_id": "edge:33bc7c7bc178ae2db6e7a4800454c00579f0cd793329baac03a9745dc1d8c503",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

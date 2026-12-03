@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-2090",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/64/fact-eorg-2090-6487f179.md",
+ "json": "graph/fact/64/fact-eorg-2090-6487f179.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/64/fact-eorg-2090-6487f179.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-2090",
+  "name": "entity_type",
+  "observed_at": "2014-06-25",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6700",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Limited Liability Company",
+  "src": "https://www.bizapedia.com/ca/j-gregory-cellars-llc.html | objects.jsonl id=company:j-gregory-cellars-llc props.sos_* (match=FOUND (seed verification))",
+  "subject": "company:j-gregory-cellars-llc",
+  "text": "Limited Liability Company",
+  "type": "fact",
+  "value": {
+   "date": "2014-06-25",
+   "grade": "LEAD",
+   "id": "EORG-2090",
+   "object": "Limited Liability Company",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/ca/j-gregory-cellars-llc.html | objects.jsonl id=company:j-gregory-cellars-llc props.sos_* (match=FOUND (seed verification))",
+   "subject": "company:j-gregory-cellars-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:j-gregory-cellars-llc",
+     "name": "J Gregory Cellars, LLC",
+     "path": "graph/company/company-j-gregory-cellars-llc-a8f4ec1e.json",
+     "edge_id": "edge:a7455ef1ef683a98b48ae4003d45bef37216cd4a8533841fc8d11721c1e8a6fd",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,70 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:cory-wagner",
+ "type": "person",
+ "name": "person:cory-wagner",
+ "md": "graph/person/51/person-cory-wagner-51f2dbdc.md",
+ "json": "graph/person/51/person-cory-wagner-51f2dbdc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/51/person-cory-wagner-51f2dbdc.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:cory-wagner",
+  "kind": "person",
+  "name": "person:cory-wagner",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12469",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "flagged_for_resolution": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "resolution-task:cory-wagner",
+     "name": "resolution-task:cory-wagner",
+     "path": "graph/resolution_task/resolution-task-cory-wagner-d1bc626f.json",
+     "edge_id": "edge:932999991149e203ca68bf27be5f654b1ae69a99ec0c79e49ee64af55e11d90a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:AT01-F370",
+     "name": "identity_exclusion",
+     "path": "graph/fact/6c/fact-at01-f370-6c5feb38.json",
+     "edge_id": "edge:a05dcb76cd1049eb9ea1c98cc22d48abeca4d9c680d5ac02c2cb28331c425c51",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01728",
+     "name": "identity_exclusion",
+     "path": "graph/fact/a9/fact-eppl-01728-a9e47d60.json",
+     "edge_id": "edge:fb812f75ef5894577ff2d2c0f114920a68551aed603713f8b979fa475ce30b48",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:79ff1eafaded7d85e0af7bba433496345e48e655553cc0b1ffe5254eddc66f92",
+     "name": "identity_distinguished_from_caymus_wagners",
+     "path": "graph/fact/56/fact-sha256-79ff1eafaded7d85e0af7bba433496345e48e655553cc0b1-56b12c4e.json",
+     "edge_id": "edge:f8e99f8e42655c20b18fed0480b8bae6e40ff0460c080af9404653f3353dbab0",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

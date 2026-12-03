@@ -1,0 +1,127 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2024-05-07-24-781",
+ "type": "matter",
+ "name": "matter:2024-05-07-24-781",
+ "md": "graph/matter/19/matter-2024-05-07-24-781-191baa80.md",
+ "json": "graph/matter/19/matter-2024-05-07-24-781-191baa80.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/19/matter-2024-05-07-24-781-191baa80.json",
+ "aliases": [
+  "matter:2024-05-07-24-781-8eb6822f"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2024-05-07-24-781",
+  "kind": "matter",
+  "name": "matter:2024-05-07-24-781",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2024-05-07",
+   "file": "24-781",
+   "merged_alias_ids": [
+    "matter:2024-05-07-24-781-8eb6822f"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=8942&GUID=85A68819-D913-4012-B9F6-3F7B581E50F3"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6571",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9bf651ab6462ec28294da82848678db81e5dc2209cb7f78b8b1ab811b61df85e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06968",
+     "name": "board_action_recorded",
+     "path": "graph/fact/1f/fact-r2evote-06968-1f8bac23.json",
+     "edge_id": "edge:8935bd3b720da88dd0d1d10b787fe840f0744aa1a1ad732f11aed5ae3fbf5b35",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06969",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/0e/fact-r2evote-06969-0e58d48e.json",
+     "edge_id": "edge:aacc72373b80891ee7dbb9d65cb234d2d877db467cba13891fa2a2b7f33336b5",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:2e3b5ac6c7961913733fc96ba77295fcee917f470b645a82bc15178fedba9dea",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person-anne-cottrell",
+     "name": "Anne Cottrell",
+     "path": "graph/person/0b/person-anne-cottrell-0bb1b515.json",
+     "edge_id": "edge:206939ee28c9cadb47417e20b9f075ef0bda412aaf624eebf008588a2a4f81b9",
+     "evidence_status": "LEGISTAR-API"
+    },
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:0248755240d86588e826f7ea2b9a324353903bd8de442a1a232c118f7e03c939",
+     "evidence_status": "LEGISTAR-API"
+    },
+    {
+     "id": "person:joelle-gallagher",
+     "name": "Joelle Gallagher",
+     "path": "graph/person/4b/person-joelle-gallagher-4bf0cc29.json",
+     "edge_id": "edge:4c642fe79ecf6009ede5fc3e5480e44b9c6a1ffe7c2a59f07f3f671008ecffc1",
+     "evidence_status": "LEGISTAR-API"
+    },
+    {
+     "id": "person:ramos",
+     "name": "person:ramos",
+     "path": "graph/person/cb/person-ramos-cb63936e.json",
+     "edge_id": "edge:b886e9e418b63e16be399ee1c9d0e4826ce167ff2b8f8cd07699cf6e9cabc986",
+     "evidence_status": "LEGISTAR-API"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:274ddb2c450dd9697f2064972ae2e6f03b651880130011806b0562b89cd35126",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

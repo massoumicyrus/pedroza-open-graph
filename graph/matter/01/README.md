@@ -1,0 +1,51 @@
+# matter, group 01
+
+47 objects.
+
+- [8:00 AM](matter-2019-12-10-9a-b38e1323-0167ca2d.md) `matter:2019-12-10-9a-b38e1323`
+- [8:00 AM Special Meeting - Closed Session PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Public Defender](matter-2021-09-14-21-628-0ee1be06-016423f2.md) `matter:2021-09-14-21-628-0ee1be06`
+- [Agricultural Commissioner/Sealer of Weights & Measures requests approval of and authorization for the Chair to sign the renewals for the following revenue agree](matter-2022-06-07-22-1069-114ce80c-014f584b.md) `matter:2022-06-07-22-1069-114ce80c`
+- [APPROVAL OF MINUTES](matter-2022-01-11-x-5fffb218-0108d47a.md) `matter:2022-01-11-x-5fffb218`
+- [Auditor-Controller requests acceptance of the Financial Audit Report for Fiscal Year 2021-22 performed by Brown Armstrong, CPAs.](matter-2023-04-04-23-0455-bb4f3864-01bef68b.md) `matter:2023-04-04-23-0455-bb4f3864`
+- [Chief Probation Officer requests approval of a Budget Adjustment to: 1. Increase appropriations by $6,442 in Subdivision 14210-53 using Fund Balance as an offse](matter-2022-04-05-22-519-96dfaa5c-01a34bec.md) `matter:2022-04-05-22-519-96dfaa5c`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign the following agreements for the term December 15, 2015 through June 30, 20](matter-2015-12-15-6a-cfab556f-01c549ca.md) `matter:2015-12-15-6a-cfab556f`
+- [Commissioner Appreciation for Martha Wise](matter-2014-10-21-hist-11416-c7adf443-01343187.md) `matter:2014-10-21-hist-11416-c7adf443`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: James P. Wilson and Michael Hackett v. County of Napa;](matter-2016-08-09-15b-bc308653-01059252.md) `matter:2016-08-09-15b-bc308653`
+- [Director of Health and Human Services requests approval for Queen of the Valley Medical Center (QVMC) to assign its rights and obligations under the following e](matter-2018-06-19-6i-e868b5a1-010f8879.md) `matter:2018-06-19-6i-e868b5a1`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Agreement No.](matter-2015-09-15-6i-0786600a-013a0f5b.md) `matter:2015-09-15-6i-0786600a`
+- [Director of Human Resources to introduce new County employees.](matter-2023-06-06-23-0920-b165e4f2-01e1a894.md) `matter:2023-06-06-23-0920-b165e4f2`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2017-01-10-4a-771c0a5d-01e9c0bf.md) `matter:2017-01-10-4a-771c0a5d`
+- [Director of Library Services and Community Outreach requests the following actions regarding improving internet access at all four Library branches: 1. Approval](matter-2015-05-19-6o-23064534-01475755.md) `matter:2015-05-19-6o-23064534`
+- [Director of Library Services requests authorization to accept a donation in the amount of $5,000 from the Winiarski Family Foundation to be used to support gues](matter-2016-01-05-6c-00785cd4-01f24b44.md) `matter:2016-01-05-6c-00785cd4`
+- [Director of Public Works requests the following actions concerning County Service Area No. 3: Adoption of a resolution approving a service plan in accordance wi](matter-2016-05-24-6y-f6e49caa-0156e7f0.md) `matter:2016-05-24-6y-f6e49caa`
+- [Director of Public Works requests the following for the “South Napa Shelter Phase II - HVAC Project,” PW 20-16A: 1. Approval of plans and specifications and aut](matter-2023-01-10-22-2266-89bd5904-01e9712d.md) `matter:2023-01-10-22-2266-89bd5904`
+- [matter:2014-03-18-hist-10271-0b7d5e46](matter-2014-03-18-hist-10271-0b7d5e46-013a34ae.md) `matter:2014-03-18-hist-10271-0b7d5e46`
+- [matter:2016-01-26-3A](matter-2016-01-26-3a-01edf3ad.md) `matter:2016-01-26-3A`
+- [matter:2016-04-26-6c-6d472a0b](matter-2016-04-26-6c-6d472a0b-01f5cd93.md) `matter:2016-04-26-6c-6d472a0b`
+- [matter:2016-10-04-6L](matter-2016-10-04-6l-016a8b45.md) `matter:2016-10-04-6L`
+- [matter:2017-01-31-6M](matter-2017-01-31-6m-01e36e2c.md) `matter:2017-01-31-6M`
+- [matter:2017-07-11-6A](matter-2017-07-11-6a-01029c25.md) `matter:2017-07-11-6A`
+- [matter:2017-10-24-6K](matter-2017-10-24-6k-0129ebce.md) `matter:2017-10-24-6K`
+- [matter:2017-11-07-11A](matter-2017-11-07-11a-019da14d.md) `matter:2017-11-07-11A`
+- [matter:2018-01-09-6B](matter-2018-01-09-6b-014b25c2.md) `matter:2018-01-09-6B`
+- [matter:2018-09-18-6A](matter-2018-09-18-6a-016ebbd8.md) `matter:2018-09-18-6A`
+- [matter:2019-01-29-6P](matter-2019-01-29-6p-016bcd2b.md) `matter:2019-01-29-6P`
+- [matter:2019-05-07-6I](matter-2019-05-07-6i-01f7ebb0.md) `matter:2019-05-07-6I`
+- [matter:2019-05-21-6W](matter-2019-05-21-6w-014c4421.md) `matter:2019-05-21-6W`
+- [matter:2019-06-18-6C](matter-2019-06-18-6c-0123079d.md) `matter:2019-06-18-6C`
+- [matter:2019-12-10-6E](matter-2019-12-10-6e-0160a21a.md) `matter:2019-12-10-6E`
+- [matter:2020-03-17-6P](matter-2020-03-17-6p-017fe8be.md) `matter:2020-03-17-6P`
+- [matter:2020-08-11-6I](matter-2020-08-11-6i-0133ba90.md) `matter:2020-08-11-6I`
+- [matter:2020-09-15-6f-6fdb143b](matter-2020-09-15-6f-6fdb143b-01d4f396.md) `matter:2020-09-15-6f-6fdb143b`
+- [matter:2021-11-02-21-987-cebd2618](matter-2021-11-02-21-987-cebd2618-013e90dd.md) `matter:2021-11-02-21-987-cebd2618`
+- [matter:2022-04-05-22-623-4df3c830](matter-2022-04-05-22-623-4df3c830-011e2ef1.md) `matter:2022-04-05-22-623-4df3c830`
+- [matter:2022-07-12-22-1341-21d01835](matter-2022-07-12-22-1341-21d01835-016361a9.md) `matter:2022-07-12-22-1341-21d01835`
+- [matter:2022-11-08-22-1885-e07a3fb2](matter-2022-11-08-22-1885-e07a3fb2-01783581.md) `matter:2022-11-08-22-1885-e07a3fb2`
+- [Monthly update on the progress of the Napa River/Napa Creek Flood Protection Project.](matter-2023-12-05-23-1940-21c1ceae-01c20a8e.md) `matter:2023-12-05-23-1940-21c1ceae`
+- [Presentation of a Proclamation to Deputy Director of Health and Human Services Agency (HHSA) - Behavioral Health, Cassandra Eslami, and Chairs of the Napa Count](matter-2023-09-26-23-1605-0ad68723-01a060c2.md) `matter:2023-09-26-23-1605-0ad68723`
+- [Presentation of a Proclamation to Kris Brown, Deputy Director of Health and Human Services Agency (HHSA) Comprehensive Services for Older Adults (CSOA), declari](matter-2023-06-06-23-0845-1fc66438-01832618.md) `matter:2023-06-06-23-0845-1fc66438`
+- [Proposed Amendments to League of California Cities Bylaws](matter-2013-04-16-hist-8600-f254f2d0-01e72d82.md) `matter:2013-04-16-hist-8600-f254f2d0`
+- [PUBLIC HEARING - Napa River/Napa Creek Flood Control Project, Flood Walls North of the Bypass Conduct a Public Hearing to adopt a Resolution of Necessity with r](matter-2024-10-22-24-1734-b7428657-0113d028.md) `matter:2024-10-22-24-1734-b7428657`
+- [Receive a presentation on the status of the 2022 Building Resilient Infrastructure and Communities Grant application. (No Fiscal Impact)](matter-2024-05-07-24-784-29bdc1cb-012861b5.md) `matter:2024-05-07-24-784-29bdc1cb`
+- [Resolution Amending the PERS Cost Share Methodology for Mayor and City Councilmembers](matter-2013-12-17-hist-9927-90dfe551-016cc9db.md) `matter:2013-12-17-hist-9927-90dfe551`
+- [SET MATTER - 11:30 AM CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2](matter-2023-02-28-23-0202-8188bdf3-01026fb0.md) `matter:2023-02-28-23-0202-8188bdf3`

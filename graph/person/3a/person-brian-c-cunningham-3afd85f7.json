@@ -1,0 +1,67 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:brian-c-cunningham",
+ "type": "person",
+ "name": "Brian C Cunningham",
+ "md": "graph/person/3a/person-brian-c-cunningham-3afd85f7.md",
+ "json": "graph/person/3a/person-brian-c-cunningham-3afd85f7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/3a/person-brian-c-cunningham-3afd85f7.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:brian-c-cunningham",
+  "kind": "person",
+  "name": "Brian C Cunningham",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9894",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:genentech",
+     "name": "Genentech, Inc.",
+     "path": "graph/organization/f7/org-genentech-f737f26a.json",
+     "edge_id": "edge:a0949112d9c22a563947de6850c3147475611fb590fb4f128c0a7b3c5ec90dff",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:EPPL-01095",
+     "name": "registered_agent_of",
+     "path": "graph/fact/92/fact-eppl-01095-928fe402.json",
+     "edge_id": "edge:5f5e9b98aeb4fc2d4dbe27136667dc05e4135e9a2fdd82955a00eb4d9f6816a9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1380",
+     "name": "registered_agent_of",
+     "path": "graph/fact/56/fact-f-s1380-568f2299.json",
+     "edge_id": "edge:87ea77555952a451971b2a2dbe2ac038e4a19d66fd91755612eed25a9258904b",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

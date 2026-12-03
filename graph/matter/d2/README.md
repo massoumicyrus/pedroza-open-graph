@@ -1,0 +1,41 @@
+# matter, group d2
+
+37 objects.
+
+- [2014 Local Appointments List of Boards, Commissions, and Committees](matter-2013-12-17-hist-9884-534f0ac3-d281285c.md) `matter:2013-12-17-hist-9884-534f0ac3`
+- [Accept a donation in the amount of $2,000 from Cheri Ruise to the Napa County Animal Shelter and sign a letter of appreciation. (Fiscal Impact: $2,000 Revenue; ](matter-2024-06-11-24-988-53de708e-d235864e.md) `matter:2024-06-11-24-988-53de708e`
+- [Adoption of an Ordinance amending Title 2 (Administration and Personnel) Article III (Terms of Employment) and amending language in Chapter 2, Section 100.235 (](matter-2024-04-23-24-667-497da105-d201835d.md) `matter:2024-04-23-24-667-497da105`
+- [Appeal of Cultural Heritage Commission Action to Not Remove 1512 Fourth Street from the Historic Resources Inventory](matter-2012-12-18-hist-8194-ad67df60-d245c3b4.md) `matter:2012-12-18-hist-8194-ad67df60`
+- [Appointment of Vice Mayor and confirmation of Council Commission and Board Appointments](matter-2013-12-03-hist-9915-a97bd869-d23109cf.md) `matter:2013-12-03-hist-9915-a97bd869`
+- [APPROVAL OF MINUTES REQUESTED ACTION: Approval of the March xx, 2022 regular meeting minutes.](matter-2022-04-07-22-758-9a1ab99f-d2d9bce1.md) `matter:2022-04-07-22-758-9a1ab99f`
+- [Auditor-Controller requests authorization to deny four State assessed unitary property tax refund claims for return of 2017-18 taxes paid on Assessor Parcel Num](matter-2022-04-05-22-548-5e53be6c-d29423c7.md) `matter:2022-04-05-22-548-5e53be6c`
+- [Auditor-Controller requests the Board to accept the Audit Report for the Napa County Local Transportation Fund for Fiscal Year 2013-2014 issued by Gallina, LLP.](matter-2015-01-27-6i-1729da44-d2e0a0d2.md) `matter:2015-01-27-6i-1729da44`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1))](matter-2019-11-12-15a-c746d267-d23f59c0.md) `matter:2019-11-12-15a-c746d267`
+- [County Executive Officer acting as the Director of Emergency Services requests adoption of a resolution continuing the Local Emergency and Local Health Emergenc](matter-2020-03-24-10c-e06eae7d-d2c02c41.md) `matter:2020-03-24-10c-e06eae7d`
+- [County Executive Officer requests approval of a Budget Transfer increasing appropriations in the Special Revenue Fund Citizens’ Option for Public Safety (Fund 2](matter-2021-10-19-21-1064-7c414c85-d2d2d6e5.md) `matter:2021-10-19-21-1064-7c414c85`
+- [County Executive Officer requests the Board to hold a Fiscal Year 2019-20 Budget Study Session to include: 1. A review of the 2024 Strategic Financial Plan, inc](matter-2019-05-21-10b-8da0311c-d25a7f4a.md) `matter:2019-05-21-10b-8da0311c`
+- [County Executive Officer/Purchasing Agent and](matter-2015-10-13-6i-9a678389-d233626b.md) `matter:2015-10-13-6i-9a678389`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a Revenue Agreement with the California Department of Health ](matter-2020-04-14-6e-b468018f-d2ec515a.md) `matter:2020-04-14-6e-b468018f`
+- [Director of Planning, Building and Environmental Services requests the following: Approval of and authorization for the](matter-2016-07-19-6c-a275b583-d24f5041.md) `matter:2016-07-19-6c-a275b583`
+- [Director of Public Works requests adoption of a resolution that authorizes the](matter-2015-03-10-6d-18b92b3a-d28c6558.md) `matter:2015-03-10-6d-18b92b3a`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-05-10-6h-85c702ab-d248a44b.md) `matter:2016-05-10-6h-85c702ab`
+- [Director of Public Works requests approval of plans and specifications for the "Buhman Avenue Bridge, RDS 20-25", and authorization to advertise for sealed bids](matter-2021-06-22-21-185-b5af63b4-d227232c.md) `matter:2021-06-22-21-185-b5af63b4`
+- [Director of Public Works requests the following actions regarding the removal of hazardous woody debris in the Angwin area: 1. Determine that the emergency crea](matter-2023-05-16-23-0740-45934c76-d22e3714.md) `matter:2023-05-16-23-0740-45934c76`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance document that authorizes the District ](matter-2021-10-19-21-976-263e85b1-d2184c3d.md) `matter:2021-10-19-21-976-263e85b1`
+- [District Manager requests review and discussion of a presentation on the District’s responsibility to manage vegetation along waterways and how the work relates](matter-2012-12-04-hist-8128-ac0c654b-d27fc3a2.md) `matter:2012-12-04-hist-8128-ac0c654b`
+- [Interim County Executive Officer requests the appointment of Cassidy Nolan to fill a term to represent Veteran Member on the Napa County Mental Health Board (MH](matter-2023-06-13-23-1096-f04d53d1-d2e0f8de.md) `matter:2023-06-13-23-1096-f04d53d1`
+- [matter:2016-04-05-6i-96e94fe4](matter-2016-04-05-6i-96e94fe4-d2a9aac7.md) `matter:2016-04-05-6i-96e94fe4`
+- [matter:2017-01-10-6CC](matter-2017-01-10-6cc-d2d254fa.md) `matter:2017-01-10-6CC`
+- [matter:2017-08-22-9C](matter-2017-08-22-9c-d207e90e.md) `matter:2017-08-22-9C`
+- [matter:2017-10-06-6E](matter-2017-10-06-6e-d28a0398.md) `matter:2017-10-06-6E`
+- [matter:2018-01-30-6L](matter-2018-01-30-6l-d244fa5c.md) `matter:2018-01-30-6L`
+- [matter:2018-02-27-6L](matter-2018-02-27-6l-d24943a0.md) `matter:2018-02-27-6L`
+- [matter:2018-08-14-6V](matter-2018-08-14-6v-d2565e39.md) `matter:2018-08-14-6V`
+- [matter:2019-03-26-6J](matter-2019-03-26-6j-d204a1d0.md) `matter:2019-03-26-6J`
+- [matter:2019-07-09-9C](matter-2019-07-09-9c-d2747a25.md) `matter:2019-07-09-9C`
+- [matter:2020-05-05-6o-b248345f](matter-2020-05-05-6o-b248345f-d2824121.md) `matter:2020-05-05-6o-b248345f`
+- [matter:2023-04-18-23-0680](matter-2023-04-18-23-0680-d2e948ca.md) `matter:2023-04-18-23-0680`
+- [matter:2023-06-27-23-1175-2fa5542d](matter-2023-06-27-23-1175-2fa5542d-d223786a.md) `matter:2023-06-27-23-1175-2fa5542d`
+- [Proclamation Designating American Red Cross Month](matter-2014-03-04-hist-10278-4fa4cadd-d24a6615.md) `matter:2014-03-04-hist-10278-4fa4cadd`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) - County Counsel](matter-2020-08-18-15a-53ac6f0e-d2cf0632.md) `matter:2020-08-18-15a-53ac6f0e`
+- [State Lands Lease Agreement for the Main Street Boat Dock](matter-2013-01-15-hist-8230-6f18b9b6-d2596b60.md) `matter:2013-01-15-hist-8230-6f18b9b6`

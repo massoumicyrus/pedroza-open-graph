@@ -1,0 +1,117 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:donald-sodaro",
+ "type": "donor",
+ "name": "Donald Sodaro",
+ "md": "graph/donor/donor-donald-sodaro-cff43dbb.md",
+ "json": "graph/donor/donor-donald-sodaro-cff43dbb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-donald-sodaro-cff43dbb.json",
+ "aliases": [
+  "donor:sodaro-wines-llc-donald-sodaro"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "donor:donald-sodaro",
+  "kind": "donor",
+  "name": "Donald Sodaro",
+  "props": {
+   "merged_alias_ids": [
+    "donor:sodaro-wines-llc-donald-sodaro"
+   ],
+   "note": "County committee donor; printed forms: Donald Sodaro"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:828",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:1ac97327aac3c18814197c717578121242fd935cffcc6996f88654beb5e5ed57",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:86e17b2737ca619274c706c9729dc53cfb58452bd4dd7f2bc3dfd7b99dc6c102",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "contributed_to": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:6f7c69e8f8c00829596d9f2c58a93744a2a4a74f0acc61e915ced44d94527f39",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:6f8bc238b2ffc18cb8d480911b52b82c5b5cd97868647026f2d165b8eda6a2a3",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:df7a4c5602ccc22c45e82b826ffd2c50d5ffe669a9ffd43c20651bf01959eaad",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:R2EMNY-00078",
+     "name": "contribution_as_filed",
+     "path": "graph/fact/c8/fact-r2emny-00078-c8a4804a.json",
+     "edge_id": "edge:058ba0cdd99124d5618067715a8aeeaede6d28d1b7651a6f7f07edf5d6231b1d",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:R2EMNY-00330",
+     "name": "contribution_as_filed",
+     "path": "graph/fact/7a/fact-r2emny-00330-7a55cf6d.json",
+     "edge_id": "edge:2db89238ebb3eb2d003432f3e444f68552c72793ab7d4053eaa242b173bf805e",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:sha256:08ac65a4f30649c5c63b936e279274a5cdaa7359143ae7a1a5b6397312e0b144",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/e8/fact-sha256-08ac65a4f30649c5c63b936e279274a5cdaa7359143ae7a1-e80c3516.json",
+     "edge_id": "edge:b4684a99f5390210cef82927310197d4fecfd5591943dccf8ed64455a111a9a5",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

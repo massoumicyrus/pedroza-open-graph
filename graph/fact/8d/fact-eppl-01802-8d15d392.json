@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01802",
+ "type": "fact",
+ "name": "residence_described",
+ "md": "graph/fact/8d/fact-eppl-01802-8d15d392.md",
+ "json": "graph/fact/8d/fact-eppl-01802-8d15d392.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8d/fact-eppl-01802-8d15d392.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01802",
+  "name": "residence_described",
+  "observed_at": "2021-12-08",
+  "predicate": "residence_described",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10163",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Lives on Atlas Peak with her husband and two daughters (husband not named)",
+  "src": "SRC-LEDE-2021 | line 31-32 of retrieved page",
+  "subject": "person:janet-llamas",
+  "text": "Lives on Atlas Peak with her husband and two daughters (husband not named)",
+  "type": "fact",
+  "value": {
+   "date": "2021-12-08",
+   "grade": "SOURCED",
+   "id": "EPPL-01802",
+   "object": "Lives on Atlas Peak with her husband and two daughters (husband not named)",
+   "predicate": "residence_described",
+   "source": "SRC-LEDE-2021 | line 31-32 of retrieved page",
+   "subject": "person:janet-llamas"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:janet-llamas",
+     "name": "Janet Llamas",
+     "path": "graph/person/8c/person-janet-llamas-8c42059b.json",
+     "edge_id": "edge:da5a79637ba09a3b66204f8d4c230354a7aea8163bbf9eb1e680a849500a4216",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EL-0451",
+ "type": "fact",
+ "name": "instrument_chain_completeness",
+ "md": "graph/fact/7a/fact-el-0451-7ae952f2.md",
+ "json": "graph/fact/7a/fact-el-0451-7ae952f2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7a/fact-el-0451-7ae952f2.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "INDEX",
+  "id": "fact:EL-0451",
+  "name": "instrument_chain_completeness",
+  "observed_at": "2026-04-15",
+  "predicate": "instrument_chain_completeness",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2692",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "26 distinct base instruments indexed under VINEDOS AP LLC, 2021-05-28 through 2026-04-15 (46 document numbers incl. sub-numbers); count index-verified 2026-11-13/14",
+  "src": "codex-verify/cv-recorder/verdict.md | cv-recorder/verdict.md §2",
+  "subject": "company:vinedos-ap-llc",
+  "text": "26 distinct base instruments indexed under VINEDOS AP LLC, 2021-05-28 through 2026-04-15 (46 document numbers incl. sub-numbers); count index-verified 2026-11-13/14",
+  "type": "fact",
+  "value": {
+   "date": "2026-04-15",
+   "grade": "INDEX",
+   "id": "EL-0451",
+   "object": "26 distinct base instruments indexed under VINEDOS AP LLC, 2021-05-28 through 2026-04-15 (46 document numbers incl. sub-numbers); count index-verified 2026-11-13/14",
+   "predicate": "instrument_chain_completeness",
+   "source": "codex-verify/cv-recorder/verdict.md | cv-recorder/verdict.md §2",
+   "subject": "org:vinedos-ap-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:aaf89fcd14adef4acf5989ddb8931cbede68099428564cf426756268acdd5900",
+     "evidence_status": "INDEX"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

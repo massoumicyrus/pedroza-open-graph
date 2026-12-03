@@ -1,0 +1,97 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "mail:0:1a1d58b82c016aec",
+ "type": "outbound_message",
+ "name": "mail:0:1a1d58b82c016aec",
+ "md": "graph/outbound_message/mail-0-1a1d58b82c016aec-33d6c1de.md",
+ "json": "graph/outbound_message/mail-0-1a1d58b82c016aec-33d6c1de.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/outbound_message/mail-0-1a1d58b82c016aec-33d6c1de.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-13T15:34:12.000Z",
+  "attachment_metadata": [],
+  "body_ref": "sha256:92a93bd0f418ff6cb7915742547b97df76b02b0d20a5e0dfebdda9d88059aa01",
+  "cc": "",
+  "date_note": "Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:23.044Z",
+    "previous_hash": "8a5c74c5064048fc3a3d833cdae3e08fceeefb7de9253a4176f4d4e7e5b1b4a3",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:49:33.137Z",
+    "previous_hash": "964f3e9c5f780d53567f8f03fba32e75451d214f5180dcbaa14497a9d2ed24fd",
+    "reason": "Reconcile current evidence dates and missing request-return edges."
+   }
+  ],
+  "id": "mail:0:1a1d58b82c016aec",
+  "labels": [
+   "SENT"
+  ],
+  "name": "mail:0:1a1d58b82c016aec",
+  "observed_at": null,
+  "observed_request_state": "Sent — provider message observed",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "source_id": "source:mail:0:1a1d58b82c016aec"
+   }
+  ],
+  "provider_message_id": "1a1d58b82c016aec",
+  "public_text": "To the Association of Bay Area Governments records custodian:\n\nPlease route this written request to the public records coordinator for the named agency. The online submission form requires a portal account. Please confirm receipt and provide the reference number when assigned.\n\nPlease provide existing appointment, committee assignment, attendance and action indexes identifying Alfredo Pedroza in an official ABAG capacity during 2015–January 2025. Where the records confirm participation, please provide the corresponding item IDs, motion and roll call records, recusals and public action documents. For matched housing or RHNA actions, please include existing methodology/alternatives, local submissions, appeals, resulting Napa-area allocations and ABAG-held allocation transmittals. Limit the request to records held by ABAG and exclude duplicate City/County copies where already public.\n\nPlease acknowledge receipt and provide a tracking number. Please provide existing, reasonably segregable, nonexempt electronic records in the native or routinely exported format where available. Exact links to complete records are welcome. Please identify any withheld categories and the basis for withholding, and refer me to the correct custodian for records you do not hold. No fees are authorized. If a fee might apply, please give an estimate and a free electronic or inspection alternative before incurring any charge. Please omit nonpublic personal information and produce readily available records in batches where practical. This request does not seek a new report or custom programming.\n\nThank you,\nCyrus Massoumi\n[email omitted]",
+  "recipient": "info@bayareametro.gov",
+  "representation": "text/plain",
+  "request_id": "request:association-of-bay-area-governments:PX-11",
+  "sender": "Cyrus Massoumi <cc@llmasos.com>",
+  "source_id": "source:mail:0:1a1d58b82c016aec",
+  "subject": "California Public Records Act request PX-11 — Pedroza ABAG service and RHNA action records",
+  "type": "outbound_message",
+  "verified_at": "2026-11-16T08:49:31.922Z",
+  "visibility": "public"
+ },
+ "out": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:association-of-bay-area-governments:PX-11",
+     "name": "Pedroza ABAG service and RHNA action records",
+     "path": "graph/public_records_request/request-association-of-bay-area-governments-px-11-78dfe77a.json",
+     "edge_id": "edge:e9d0d5c6f3dc3bf4897a20ee34d44469c9722e30aca282de3e3c9d51cff9efd2",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:491c730b63f51ece993bb6795786dd5fc5a19e9156df5764f033050dae17ed8e",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:92a93bd0f418ff6cb7915742547b97df76b02b0d20a5e0dfebdda9d88059aa01",
+     "name": "Source content 92a93bd0f418",
+     "path": "graph/source_content/cc/sha256-92a93bd0f418ff6cb7915742547b97df76b02b0d20a5e0dfebdda-cc8ad22c.json",
+     "edge_id": "edge:947c20595a3e1ddc0e420c3c341695016eaaec70f7f540589a0190955fbc2772",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

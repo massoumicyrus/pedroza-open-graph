@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EAUD-00022",
+ "type": "fact",
+ "name": "nvta_executive_officer",
+ "md": "graph/fact/8d/fact-r2eaud-00022-8dfb9797.md",
+ "json": "graph/fact/8d/fact-r2eaud-00022-8dfb9797.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8d/fact-r2eaud-00022-8dfb9797.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY-AGENDA-PACKET",
+  "id": "fact:R2EAUD-00022",
+  "name": "nvta_executive_officer",
+  "observed_at": "2023-11-15",
+  "predicate": "nvta_executive_officer",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10858",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "NVTA Purchase Order 23-P3024 is issued under Kate Miller, Executive Director, NVTA (625 Burnell Street, Napa)",
+  "src": "https://nvta.ca.gov/wp-content/uploads/2023/11/NVTA-11-15-23-Agenda-Packet.pdf | PO 23-P3024 signature block",
+  "subject": "org:transdev",
+  "text": "NVTA Purchase Order 23-P3024 is issued under Kate Miller, Executive Director, NVTA (625 Burnell Street, Napa)",
+  "type": "fact",
+  "value": {
+   "date": "2023-11-15",
+   "grade": "PRIMARY-AGENDA-PACKET",
+   "id": "R2EAUD-00022",
+   "object": "NVTA Purchase Order 23-P3024 is issued under Kate Miller, Executive Director, NVTA (625 Burnell Street, Napa)",
+   "predicate": "nvta_executive_officer",
+   "source": "https://nvta.ca.gov/wp-content/uploads/2023/11/NVTA-11-15-23-Agenda-Packet.pdf | PO 23-P3024 signature block",
+   "subject": "org:transdev"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:transdev",
+     "name": "org:transdev",
+     "path": "graph/org/org-transdev-ab3f161b.json",
+     "edge_id": "edge:cb474ab6dc9ebbe9d23f8104df42b1e9d58f74d02f25828487d20a500c5a23e0",
+     "evidence_status": "PRIMARY-AGENDA-PACKET"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

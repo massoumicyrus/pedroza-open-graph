@@ -1,0 +1,51 @@
+# matter, group f3
+
+47 objects.
+
+- [11:40 AM - 1 Hour](matter-2020-04-07-15b-47c020cd-f386831e.md) `matter:2020-04-07-15b-47c020cd`
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (please see NCFCWCD Meeting Minutes).](matter-2019-03-19-9d-24db7d05-f39c6597.md) `matter:2019-03-19-9d-24db7d05`
+- [2012 Annual Housing Element Progress Report](matter-2013-04-16-hist-8599-c531bd5e-f3f4011d.md) `matter:2013-04-16-hist-8599-c531bd5e`
+- [8:00 AM](matter-2019-11-12-9a-773aa1f9-f35cd908.md) `matter:2019-11-12-9a-773aa1f9`
+- [9:30 AM](matter-2019-06-04-9c-ad3e3136-f3337528.md) `matter:2019-06-04-9c-ad3e3136`
+- [Adopt an Ordinance Reviewing and Approving Previously Adopted Ordinance No. 1476 Relating to the Sheriff’s Office Military Equipment Use Policy, Pursuant to AB ](matter-2024-05-21-24-738-d1c1c75e-f3b5415d.md) `matter:2024-05-21-24-738-d1c1c75e`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 17090](matter-2021-08-24-21-772-daefcff1-f36356fe.md) `matter:2021-08-24-21-772-daefcff1`
+- [Amendment to the Housing Rehabilitation Program Guidelines](matter-2014-02-18-hist-10011-5c74c725-f36ac460.md) `matter:2014-02-18-hist-10011-5c74c725`
+- [Approve and authorize Lease Agreement No. 240308B with the State of California Department of General Services for the term October 1, 2024 through September 30,](matter-2024-04-09-24-613-b1b9748b-f31ced1a.md) `matter:2024-04-09-24-613-b1b9748b`
+- [Approve Regular Meeting Minutes](matter-2013-07-23-hist-9187-00d40415-f346fdca.md) `matter:2013-07-23-hist-9187-00d40415`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 case) Closed session held.](matter-2017-04-04-15d-a7c0a695-f325d575.md) `matter:2017-04-04-15d-a7c0a695`
+- [County Executive Officer requests authorization for District 5 Supervisor-Elect Belia Ramos to travel to the California State Association of Counties Annual Mee](matter-2016-09-13-6m-b91a9dd8-f317bfd4.md) `matter:2016-09-13-6m-b91a9dd8`
+- [County Executive Officer requests authorization for out of state travel for Supervisor Alfredo Pedroza to Miami, Florida from September 13 through 15, 2018 to a](matter-2018-09-11-6s-01dbcf15-f33ead7c.md) `matter:2018-09-11-6s-01dbcf15`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 3 to Revenue Agreement No. 200303](matter-2022-09-27-22-1769-ebdcb0d9-f370d0d7.md) `matter:2022-09-27-22-1769-ebdcb0d9`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-10-18-6f-9e3500fc-f38abf4e.md) `matter:2016-10-18-6f-9e3500fc`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-11-08-6h-458e4b05-f38d6a85.md) `matter:2016-11-08-6h-458e4b05`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 200127B with the Califor](matter-2021-12-14-21-1189-28ad1092-f33d1dcb.md) `matter:2021-12-14-21-1189-28ad1092`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2016-06-07-4b-8e74f5a8-f30248f0.md) `matter:2016-06-07-4b-8e74f5a8`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution amending Napa County Policy Manual, Part I: Section 12C, "Maintain S](matter-2022-05-03-22-947-9995b204-f314f007.md) `matter:2022-05-03-22-947-9995b204`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the](matter-2016-11-08-6m-58dc19a9-f381283a.md) `matter:2016-11-08-6m-58dc19a9`
+- [Director of Public Works requests acceptance of a donation in the amount of $2,000 to the Animal Shelter and approval for the Chair to sign a letter of apprecia](matter-2015-10-20-6n-12e9dd74-f3ff0ef5.md) `matter:2015-10-20-6n-12e9dd74`
+- [Director of Public Works requests acceptance of a donation in the amount of $2,758.94 from The Pearl Huxtable Sherwood Revocable Trust to the Napa County Animal](matter-2022-06-07-22-1136-a7b0d3d2-f3252eb7.md) `matter:2022-06-07-22-1136-a7b0d3d2`
+- [Director of Public Works requests the following actions regarding the Chiles Pope Valley Road Bridge over Chiles Creek Replacement Project (21C0075): 1. Approva](matter-2021-12-14-21-739-67ef4c43-f3ee9806.md) `matter:2021-12-14-21-739-67ef4c43`
+- [Director of the Planning, Building, and Environmental Services (PBES) requests acceptance of and direction regarding procedures to implement the Governor’s Exec](matter-2022-06-07-22-1196-0350a198-f3eab175.md) `matter:2022-06-07-22-1196-0350a198`
+- [District Engineer requests the following actions related to receiving project grant funds from the Drinking Water State Revolving Fund Program from the State Wa](matter-2022-11-08-22-1966-13625d69-f38bd1fb.md) `matter:2022-11-08-22-1966-13625d69`
+- [Interim County Executive Officer requests the reappointment of James V. Jones as Trustee for the Bar Association and Anthony Halstead as Trustee for the Board o](matter-2023-01-10-22-2215-89db9ec9-f3cba4cf.md) `matter:2023-01-10-22-2215-89db9ec9`
+- [Interview and Appointment to the Senior Advisory Commission](matter-2013-04-16-hist-8604-1585c996-f30ed72b.md) `matter:2013-04-16-hist-8604-1585c996`
+- [matter:2015-09-22-6b-0d232e24](matter-2015-09-22-6b-0d232e24-f30c7645.md) `matter:2015-09-22-6b-0d232e24`
+- [matter:2016-06-21-9T](matter-2016-06-21-9t-f3da78ed.md) `matter:2016-06-21-9T`
+- [matter:2017-10-24-10D](matter-2017-10-24-10d-f36b31c2.md) `matter:2017-10-24-10D`
+- [matter:2018-03-20-6P](matter-2018-03-20-6p-f3e31dc6.md) `matter:2018-03-20-6P`
+- [matter:2019-01-08-6T](matter-2019-01-08-6t-f32aea34.md) `matter:2019-01-08-6T`
+- [matter:2019-06-04-6S](matter-2019-06-04-6s-f3d35e2a.md) `matter:2019-06-04-6S`
+- [matter:2019-07-09-6E](matter-2019-07-09-6e-f3933440.md) `matter:2019-07-09-6E`
+- [matter:2019-12-10-6R](matter-2019-12-10-6r-f3a4b40d.md) `matter:2019-12-10-6R`
+- [matter:2020-06-23-6Y](matter-2020-06-23-6y-f3fbdcdb.md) `matter:2020-06-23-6Y`
+- [matter:2020-07-14-6I](matter-2020-07-14-6i-f31e3ce3.md) `matter:2020-07-14-6I`
+- [matter:2020-12-15-6H](matter-2020-12-15-6h-f3e641eb.md) `matter:2020-12-15-6H`
+- [matter:2021-08-10-21-749-fe14a0bb](matter-2021-08-10-21-749-fe14a0bb-f3d0ee7a.md) `matter:2021-08-10-21-749-fe14a0bb`
+- [matter:2022-01-11-21-1358-571c25dd](matter-2022-01-11-21-1358-571c25dd-f307b8ec.md) `matter:2022-01-11-21-1358-571c25dd`
+- [matter:2022-03-22-](matter-2022-03-22-f319c845.md) `matter:2022-03-22-`
+- [matter:2022-08-09-22-912-aefaa70a](matter-2022-08-09-22-912-aefaa70a-f3f1da53.md) `matter:2022-08-09-22-912-aefaa70a`
+- [matter:2023-02-28-23-0240-3b8e4102](matter-2023-02-28-23-0240-3b8e4102-f31b17a6.md) `matter:2023-02-28-23-0240-3b8e4102`
+- [matter:2024-06-25-24-1011-25304feb](matter-2024-06-25-24-1011-25304feb-f3b6b2f1.md) `matter:2024-06-25-24-1011-25304feb`
+- [matter:2024-07-23-24-1178-d981704e](matter-2024-07-23-24-1178-d981704e-f3d732c0.md) `matter:2024-07-23-24-1178-d981704e`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Napa County Fire Chief Closed session held. No reportable action.](matter-2015-12-15-15a-7ac58d0a-f3677b96.md) `matter:2015-12-15-15a-7ac58d0a`
+- [SET MATTER 9:05 A.M. - 30 Minutes Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situ](matter-2021-09-14-21-776-a35b449e-f3dce5b1.md) `matter:2021-09-14-21-776-a35b449e`

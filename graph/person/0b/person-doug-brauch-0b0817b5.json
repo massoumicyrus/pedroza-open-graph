@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:doug-brauch",
+ "type": "person",
+ "name": "Doug Brauch",
+ "md": "graph/person/0b/person-doug-brauch-0b0817b5.md",
+ "json": "graph/person/0b/person-doug-brauch-0b0817b5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/0b/person-doug-brauch-0b0817b5.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:doug-brauch",
+  "kind": "person",
+  "name": "Doug Brauch",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9830",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:macy-s",
+     "name": "Macy's",
+     "path": "graph/company/company-macy-s-c3af3cd6.json",
+     "edge_id": "edge:47e1c4528510e542004d88b2ee076643121dfb5a715c1787b08d43ba5ab0cf49",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00946",
+     "name": "officer_of",
+     "path": "graph/fact/8c/fact-eppl-00946-8ced5600.json",
+     "edge_id": "edge:4126f5b369cb57256d335041b25cbec11efb4d43cfaf917a9cc1f078ea6517e6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00947",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/0a/fact-eppl-00947-0a7ea44f.json",
+     "edge_id": "edge:31dfff5031d2144645eebb50b6c3bc34c730fce11e943b514a2cd40b2b86b55e",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0970",
+     "name": "officer_of",
+     "path": "graph/fact/7f/fact-f-s0970-7ff6e3ff.json",
+     "edge_id": "edge:c8fea2dd91bcb03571dd1f4525d826d2e4bc7935ca311df5d57a3a2e8fc16d63",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

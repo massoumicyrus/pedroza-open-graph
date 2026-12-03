@@ -1,0 +1,46 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "property:1207-coombs-street",
+ "type": "property",
+ "name": "1207 Coombs Street, Napa (APN 003-133-009-000)",
+ "md": "graph/property/property-1207-coombs-street-1b838734.md",
+ "json": "graph/property/property-1207-coombs-street-1b838734.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/property/property-1207-coombs-street-1b838734.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "property:1207-coombs-street",
+  "kind": "property",
+  "name": "1207 Coombs Street, Napa (APN 003-133-009-000)",
+  "props": {
+   "grade": "PRIMARY + SOURCED",
+   "note": "Office building parcel. On Pedroza's Schedule B 2023 (acquired 2/16/23, FMV $100,001 - $1,000,000) and 2024 (acquired printed '02/16/24', FMV Over $1,000,000), Altamura lender both years. Legal owner per City PBID exhibits: 1207 Coombs Street LLC. Address of ap advisors llc (2023 Form 700) and of Provecho Wine Company LLC (2025 SOS). Tenant: Bonita Bonita tasting room.",
+   "source": "Form 700 2023/2024; City of Napa PBID exhibits; SOS filings"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1667",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "property",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "legal owner of the parcel (APN 003-133-009-000)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:1207-coombs-st-llc",
+     "name": "1207 Coombs St LLC",
+     "path": "graph/organization/b5/org-1207-coombs-st-llc-b57b830b.json",
+     "edge_id": "edge:79445fafcb873e17eb0617f9aae95ad48518bf18e60a6c20c75055eaed65072f",
+     "evidence_status": "SOURCED (official city document)"
+    }
+   ]
+  }
+ }
+}

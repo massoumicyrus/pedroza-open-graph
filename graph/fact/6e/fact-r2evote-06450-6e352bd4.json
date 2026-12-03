@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06450",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/6e/fact-r2evote-06450-6e352bd4.md",
+ "json": "graph/fact/6e/fact-r2evote-06450-6e352bd4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/6e/fact-r2evote-06450-6e352bd4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06450",
+  "name": "vote_tally_recorded",
+  "observed_at": "2022-06-21",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20025",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "4 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza) / 1 Absent (Belia Ramos)",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=4942&GUID=A611164B-0C79-4F0C-98B7-E11C432D7A35 | lane4-bos-2021-2022.jsonl date=2022-06-21 file=22-1168",
+  "subject": "matter:2022-06-21-22-1168-c3ba1574",
+  "text": "4 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza) / 1 Absent (Belia Ramos)",
+  "type": "fact",
+  "value": {
+   "date": "2022-06-21",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06450",
+   "object": "4 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza) / 1 Absent (Belia Ramos)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=4942&GUID=A611164B-0C79-4F0C-98B7-E11C432D7A35 | lane4-bos-2021-2022.jsonl date=2022-06-21 file=22-1168",
+   "subject": "matter:2022-06-21-22-1168"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2022-06-21-22-1168-c3ba1574",
+     "name": "PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for Napa County Community Facilities District - MST ",
+     "path": "graph/matter/19/matter-2022-06-21-22-1168-c3ba1574-19d3cf7d.json",
+     "edge_id": "edge:f37efa5c3e9f2c15fc4a4f2843bf8be5234e24d7d63f76d50ab2b7ac48c2869b",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

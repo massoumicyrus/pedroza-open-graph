@@ -1,0 +1,95 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:3214aa55ce2052ad",
+ "type": "fact",
+ "name": "fact:3214aa55ce2052ad",
+ "md": "graph/fact/4e/fact-3214aa55ce2052ad-4e5a8441.md",
+ "json": "graph/fact/4e/fact-3214aa55ce2052ad-4e5a8441.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4e/fact-3214aa55ce2052ad-4e5a8441.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-16T11:38:53.596Z",
+  "created_at": "2026-11-16T11:38:53.595Z",
+  "evidence_status": "documented_official_minutes",
+  "id": "fact:3214aa55ce2052ad",
+  "provenance": [
+   {
+    "locator": "page 6; discussion of Item 6G",
+    "source_id": "document:sha256:5434e620b44addb626ff76a307a54d44504c5d628b3c62b7ccb6b60bbf766447"
+   }
+  ],
+  "quote": "The record shall reflect that Supervisor Ryan Gregory recused himself from Item\n6G after stating his conflict of interest due to engineering work he performed on\nbehalf of Napa Valley Petroleum, and exited the Board Chambers.",
+  "relations": [
+   {
+    "evidence": "https://napa.granicus.com/MinutesViewer.php?clip_id=4544&doc_id=33ccd35e-1ed8-11eb-a4b6-0050569183fa&view_id=2",
+    "relation": "sourced_from",
+    "to": "document:sha256:5434e620b44addb626ff76a307a54d44504c5d628b3c62b7ccb6b60bbf766447"
+   },
+   {
+    "evidence": "https://napa.granicus.com/MinutesViewer.php?clip_id=4544&doc_id=33ccd35e-1ed8-11eb-a4b6-0050569183fa&view_id=2",
+    "relation": "about",
+    "to": "source_observation:napa-bos:2020-03-24:6G"
+   }
+  ],
+  "src": "https://napa.granicus.com/MinutesViewer.php?clip_id=4544&doc_id=33ccd35e-1ed8-11eb-a4b6-0050569183fa&view_id=2",
+  "text": "The record shall reflect that Supervisor Ryan Gregory recused himself from Item 6G after stating his conflict of interest due to engineering work he performed on behalf of Napa Valley Petroleum, and exited the Board Chambers.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "source_observation:napa-bos:2020-03-24:6G",
+     "name": "Agreement 180153B, Amendment 2 — Napa Valley Petroleum",
+     "path": "graph/_sheets/document-sha256-5434e620b44addb626ff76a307a54d44504c5d628b3c-b0b1d310#row-source_observation:napa-bos:2020-03-24:6G",
+     "edge_id": "edge:7bc9215d41b8bb3781a07a82275398937b03e1f3ad70979d0e0bc6ed43c8b349",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:sha256:5434e620b44addb626ff76a307a54d44504c5d628b3c62b7ccb6b60bbf766447",
+     "name": "Napa County Board minutes, March 24, 2020",
+     "path": "graph/document/b0/document-sha256-5434e620b44addb626ff76a307a54d44504c5d628b3c-b0b1d310.json",
+     "edge_id": "edge:c000d2d1477ef617e9e165a21c92a0cf4fb80a7248b2180c11c222af28e83704",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:d6436ce2875da52e7650c61853afe9b705a9d0e716a9d0e0053e1650e603c2a8",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:gregory-napa-valley-petroleum-recusal",
+     "name": "Gregory recused from Napa Valley Petroleum’s 2020 contract amendment",
+     "path": "graph/article/article-gregory-napa-valley-petroleum-recusal-b584f278.json",
+     "edge_id": "edge:ec8e1f8087a84e449032d03108e4b0edfdc988b969e33b6e1b3ab07797c6e788",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

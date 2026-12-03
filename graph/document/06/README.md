@@ -1,0 +1,15 @@
+# document, group 06
+
+11 objects.
+
+- [Official AgendaNet response 142a1394c01d](document-sha256-142a1394c01ddcedc962860832bc33c576733871a633-0693c408.md) `document:sha256:142a1394c01ddcedc962860832bc33c576733871a63373ae197223a5e6872834`
+- [Official AgendaNet response 9d51249e53b9](document-sha256-9d51249e53b988386911bbbe0b34b0ca3419b81123bd-0610f3fe.md) `document:sha256:9d51249e53b988386911bbbe0b34b0ca3419b81123bd9460138513db83eacf77`
+- [Official AgendaNet response a84b4f3dede7](document-sha256-a84b4f3dede7db722b7f088012d39372f7923755758c-06500305.md) `document:sha256:a84b4f3dede7db722b7f088012d39372f7923755758c3541c802a66713020081`
+- [Official Legistar API response 2eeb28b92499](document-sha256-2eeb28b92499f4f8ae057b39a92a3e9aeed56625d7bd-0691010a.md) `document:sha256:2eeb28b92499f4f8ae057b39a92a3e9aeed56625d7bd6bc392f9556a1144a8c6`
+- [Official Legistar API response 3cd95b8ec83f](document-sha256-3cd95b8ec83fc8f0ffe020416e0a9211a55b717169f2-06239c28.md) `document:sha256:3cd95b8ec83fc8f0ffe020416e0a9211a55b717169f22bb7ed12ef0003b87c01`
+- [Official Legistar API response 4bbb7dfb42fb](document-sha256-4bbb7dfb42fb76d24a558b82d1b66c01771d3d001743-06fdc899.md) `document:sha256:4bbb7dfb42fb76d24a558b82d1b66c01771d3d00174390a7005dcdf8cffdb537`
+- [Official Legistar API response 5ec41bff24d0](document-sha256-5ec41bff24d0431b1eaac0f997a2e7d8e9dd349ee74c-060b7b07.md) `document:sha256:5ec41bff24d0431b1eaac0f997a2e7d8e9dd349ee74c5031ea6e5726f45ca9d7`
+- [Official Legistar API response 927ea5fbff40](document-sha256-927ea5fbff405422faf2f5b67713a91d5d496969f232-06756e1c.md) `document:sha256:927ea5fbff405422faf2f5b67713a91d5d496969f2328b9dc6a30ddedd7f7282`
+- [Official Legistar API response 98f9ec7e6e3f](document-sha256-98f9ec7e6e3f7623271bcadb6b6dce08385c70ff642a-060a34b5.md) `document:sha256:98f9ec7e6e3f7623271bcadb6b6dce08385c70ff642a2d994f8ef648b279b15d`
+- [Official Legistar API response 9f35319093dc](document-sha256-9f35319093dc6cfe34002fcfc48cb2126289ae264b9f-06558b75.md) `document:sha256:9f35319093dc6cfe34002fcfc48cb2126289ae264b9f4c745113b217b15aa94c`
+- [Official Legistar API response b2bb36841920](document-sha256-b2bb36841920d70e97a310974f0caf579f1ea8c9f13f-063fc465.md) `document:sha256:b2bb36841920d70e97a310974f0caf579f1ea8c9f13fbd0908fffa6f930e38e0`

@@ -1,0 +1,77 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "role:napa-county-d4-successor",
+ "type": "public_office",
+ "name": "Napa County Board of Supervisors, District 4",
+ "md": "graph/public_office/role-napa-county-d4-successor-2bd6c577.md",
+ "json": "graph/public_office/role-napa-county-d4-successor-2bd6c577.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_office/role-napa-county-d4-successor-2bd6c577.json",
+ "aliases": [],
+ "record": {
+  "detail": "Amber Manfree succeeded Alfredo Pedroza. County historical list uses 2024; the county reports the incoming board taking office in January 2025. Exact transition date is not inferred from the difference.",
+  "end": null,
+  "evidence_status": "official_sources_verified",
+  "id": "role:napa-county-d4-successor",
+  "name": "Napa County Board of Supervisors, District 4",
+  "organization_id": "organization:napacounty.gov",
+  "person_id": "person:amber-manfree@organization:napacounty.gov",
+  "provenance": [
+   {
+    "source_id": "source:napa:district-4"
+   },
+   {
+    "source_id": "source:napa:past-members"
+   },
+   {
+    "source_id": "source:napa:2025-board-transition"
+   }
+  ],
+  "start": null,
+  "title": "Napa County Board of Supervisors, District 4",
+  "type": "public_office",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:0338fcf9b14a6d5aaf5b74d749c287b46284485d6abfa37b3eed13b1a67f9cf8",
+     "evidence_status": null
+    }
+   ]
+  },
+  "office_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:napacounty.gov",
+     "name": "County of Napa",
+     "path": "graph/organization/8a/organization-napacounty-gov-8adfbcfc.json",
+     "edge_id": "edge:b29e6fb8e68c8c0b0ff4ded85e1d19c155ae690b76c7c1bdf6b05105d0129205",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "held_public_office": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:amber-manfree@organization:napacounty.gov",
+     "name": "Amber Manfree",
+     "path": "graph/person/e4/person-amber-manfree-organization-napacounty-gov-e4a23228.json",
+     "edge_id": "edge:20a36b2f5d6c371c70c2febc534f807a923199f34ebecce111fbe8f51b2ae396",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,41 @@
+# matter, group 50
+
+37 objects.
+
+- [8:00 AM](matter-2019-04-16-9a-d36f2569-500cf888.md) `matter:2019-04-16-9a-d36f2569`
+- [9:30 AM Presentation by Visit Napa Valley on the Fiscal Year 2015-2016 marketing results and overview of Fiscal Year 2016-2017 activities. (CONTINUED FROM MARCH](matter-2017-04-11-9c-65e8f8dc-50c1f036.md) `matter:2017-04-11-9c-65e8f8dc`
+- [Adopt a Resolution authorizing the submittal of an application to the Department of Resources Recycling and Recovery for a solid waste Local Enforcement Agency ](matter-2024-05-21-24-859-38030642-5017a8aa.md) `matter:2024-05-21-24-859-38030642`
+- [Amendment to Communications Site Lease Agreement](matter-2013-05-07-hist-8779-1c046d2c-50f72785.md) `matter:2013-05-07-hist-8779-1c046d2c`
+- [County Executive Officer requests adoption of a Resolution making applicable to the Napa Valley Unified School District provisions of Education Code permitting ](matter-2022-05-03-22-919-1bcd36b4-5083f714.md) `matter:2022-05-03-22-919-1bcd36b4`
+- [County Executive Officer/Purchasing Agent and County Fire Chief request the following: 1. Declare safety equipment, none which are fixed assets, as surplus and ](matter-2016-03-22-6s-a19f6288-5039e626.md) `matter:2016-03-22-6s-a19f6288`
+- [Director of Corrections requests approval of and authorization for the Chair to sign Agreement No. 230117B with Mark Clementi, Ph.D. for a maximum of $20,000 fo](matter-2022-09-13-22-1629-55363ef5-508eddd6.md) `matter:2022-09-13-22-1629-55363ef5`
+- [Director of Housing and Homeless Services requests acceptance of fiscal year 2021-2022 donation report to Housing Authority for quarter ending March 30, 2022 an](matter-2022-08-23-22-1564-0150863e-50edf9da.md) `matter:2022-08-23-22-1564-0150863e`
+- [Director of Planning, Building, and Environmental Services (PBES) requests the following actions regarding the Resource Conservation District's (RCD) Re-Oaking ](matter-2018-05-22-10b-af1bf778-50b8f935.md) `matter:2018-05-22-10b-af1bf778`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-05-10-6k-f75ecec0-50980dcd.md) `matter:2016-05-10-6k-f75ecec0`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-11-22-6m-45c051a9-5055526c.md) `matter:2016-11-22-6m-45c051a9`
+- [Director of Public Works requests approval of the plans and specifications and authorization to advertise for sealed bids and opening of the bids at a time, dat](matter-2023-07-18-23-1213-0a45b573-5069a080.md) `matter:2023-07-18-23-1213-0a45b573`
+- [Director of Public Works requests the following actions regarding the Angwin Area Paving project (4/5 vote required): 1. Creation of a new Capital Improvement P](matter-2022-05-17-22-742-a3c93a03-50136a94.md) `matter:2022-05-17-22-742-a3c93a03`
+- [Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign the Acceptance of an Initial Real-time Allotment from](matter-2018-09-11-6f-e987e4a9-50233de0.md) `matter:2018-09-11-6f-e987e4a9`
+- [matter:2015-06-16-9A](matter-2015-06-16-9a-50c044ae.md) `matter:2015-06-16-9A`
+- [matter:2015-10-06-6k-9ff7b49b](matter-2015-10-06-6k-9ff7b49b-50a7522e.md) `matter:2015-10-06-6k-9ff7b49b`
+- [matter:2017-04-04-10A](matter-2017-04-04-10a-50cabf7d.md) `matter:2017-04-04-10A`
+- [matter:2017-08-15-4a-b3fa1919](matter-2017-08-15-4a-b3fa1919-5041181d.md) `matter:2017-08-15-4a-b3fa1919`
+- [matter:2017-08-29-6S](matter-2017-08-29-6s-50d84efc.md) `matter:2017-08-29-6S`
+- [matter:2018-06-05-6G](matter-2018-06-05-6g-506b0e39.md) `matter:2018-06-05-6G`
+- [matter:2019-06-04-6F](matter-2019-06-04-6f-50333489.md) `matter:2019-06-04-6F`
+- [matter:2019-09-10-6P](matter-2019-09-10-6p-5040f203.md) `matter:2019-09-10-6P`
+- [matter:2020-01-07-6C](matter-2020-01-07-6c-50cd29f3.md) `matter:2020-01-07-6C`
+- [matter:2020-06-16-6G](matter-2020-06-16-6g-501f56ef.md) `matter:2020-06-16-6G`
+- [matter:2020-12-15-11B](matter-2020-12-15-11b-5002c09d.md) `matter:2020-12-15-11B`
+- [matter:2021-06-08-21-213-802e8946](matter-2021-06-08-21-213-802e8946-5055711c.md) `matter:2021-06-08-21-213-802e8946`
+- [matter:2024-06-11-24-975-8b29b713](matter-2024-06-11-24-975-8b29b713-50cae26f.md) `matter:2024-06-11-24-975-8b29b713`
+- [Presentation of a proclamation declaring October 30-November 5, 2022, “Childhood Cancer Awareness Week in Napa County”. The proclamation will be received by a r](matter-2022-10-18-22-1951-90089bf8-50dcbd93.md) `matter:2022-10-18-22-1951-90089bf8`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2017-09-26-15b-07e8b177-508edca1.md) `matter:2017-09-26-15b-07e8b177`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2017-10-07-15a-a9f766f9-50b6431b.md) `matter:2017-10-07-15a-a9f766f9`
+- [PUBLIC HEARING 1:30 PM District Manager requests the following actions related to the Rutherford Reach Benefit Zone Assessment District 2008-1: 1. Open Public H](matter-2022-05-03-22-899-a0be775e-50a92f07.md) `matter:2022-05-03-22-899-a0be775e`
+- [PUBLIC HEARING 9:00 AM County Counsel requests adoption of a Resolution updating the Napa County Conflict of Interest Code.](matter-2022-06-21-22-438-f2912124-501494ae.md) `matter:2022-06-21-22-438-f2912124`
+- [PUBLIC HEARING: APPROVAL OF THE 2023/2024 FISCAL YEAR BUDGET REQUESTED ACTION: Staff requests approval and adoption of Agency Resolution No. 22-01 adopting the ](matter-2023-06-26-23-1110-88299dd9-50b5c3ca.md) `matter:2023-06-26-23-1110-88299dd9`
+- [REPORTS FROM JURISDICTIONS DISCUSSION ITEM: Reports by the member jurisdictions of current information relevant to the Agency: Napa County Calistoga St. Helena ](matter-2024-02-05-24-188-358a5457-50b453f0.md) `matter:2024-02-05-24-188-358a5457`
+- [Second Reading and Final Adoption of an Ordinance Rezoning the Property at 920 Third Street (Borreo Property)](matter-2013-07-23-hist-9186-dc9131cc-50b5aa34.md) `matter:2013-07-23-hist-9186-dc9131cc`
+- [September 17, 2013 City Council Meeting Minutes](matter-2013-10-01-hist-9480-da1a6ca4-50d2e61f.md) `matter:2013-10-01-hist-9480-da1a6ca4`
+- [Vallejo Street General Plan and Zoning Amendment of the properties at 819 and 827 Vallejo Street (Project #13-0122)](matter-2014-04-15-hist-10267-475bf8c7-502e5f5d.md) `matter:2014-04-15-hist-10267-475bf8c7`

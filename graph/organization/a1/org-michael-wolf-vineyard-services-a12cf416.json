@@ -1,0 +1,117 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:michael-wolf-vineyard-services",
+ "type": "organization",
+ "name": "Michael Wolf Vineyard Services",
+ "md": "graph/organization/a1/org-michael-wolf-vineyard-services-a12cf416.md",
+ "json": "graph/organization/a1/org-michael-wolf-vineyard-services-a12cf416.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/a1/org-michael-wolf-vineyard-services-a12cf416.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:michael-wolf-vineyard-services",
+  "kind": "organization",
+  "name": "Michael Wolf Vineyard Services",
+  "props": {
+   "disposition": "new",
+   "lanes": [
+    4
+   ],
+   "note": "Circle R Ranch's farming company; Mike Wolf has farmed Circle R since 2017; firm now owned by Domenick Bianco."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1644",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "permit_operator_on": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-550-022",
+     "name": "parcel:032-550-022",
+     "path": "graph/parcel/parcel-032-550-022-7309aff5.json",
+     "edge_id": "edge:dcd47ab2311fab754c67167afc90fa4d88bf1d424f9fb4226d6f474302e62074",
+     "evidence_status": "PRIMARY (CalAg permit record in hand)"
+    }
+   ]
+  },
+  "succeeded_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:bianco-winegrowing",
+     "name": "org:bianco-winegrowing",
+     "path": "graph/org/org-bianco-winegrowing-be0c4bcf.json",
+     "edge_id": "edge:563e6e33addf6f38bb97a6f7a7b04a1ea9d180921e30528f7e5ce500d1acdb7a",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 7,
+   "listed": 7,
+   "items": [
+    {
+     "id": "fact:EEDGE-F066",
+     "name": "permit_operator_on",
+     "path": "graph/fact/29/fact-eedge-f066-2962cfd0.json",
+     "edge_id": "edge:1a4283c68c483971ca8854b7ff53960172b93182ae1c40cfe82583b13f7962d6",
+     "evidence_status": "PRIMARY (CalAg permit record in hand)"
+    },
+    {
+     "id": "fact:R2EORG-00060",
+     "name": "founded",
+     "path": "graph/fact/15/fact-r2eorg-00060-15366f01.json",
+     "edge_id": "edge:eb78e4b197f8a6a82c9922e5413374dee56eb1ead8c1fba04352e30a4f71abd5",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:R2EORG-00061",
+     "name": "successor_transition",
+     "path": "graph/fact/f8/fact-r2eorg-00061-f84f3983.json",
+     "edge_id": "edge:415f04e0b79b9305af680b1284d81b52f2fee7905a3307162f12c7139ebb3913",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:R2EORG-00062",
+     "name": "acquisition_year_as_stated_by_bianco_side",
+     "path": "graph/fact/e7/fact-r2eorg-00062-e79b4e42.json",
+     "edge_id": "edge:fe11ce7209192efd6739c351bcf886f4f95de456ce6fcf7c6afdbdf43225d510",
+     "evidence_status": "CLAIMED"
+    },
+    {
+     "id": "fact:R2EORG-00063",
+     "name": "new_owner_as_stated_by_client",
+     "path": "graph/fact/7c/fact-r2eorg-00063-7c69f6d8.json",
+     "edge_id": "edge:225172e00f20348f329bd0b934615c576fb06bdf32268c22a5853e0cf2586439",
+     "evidence_status": "CLAIMED"
+    },
+    {
+     "id": "fact:R2EORG-00064",
+     "name": "circle_r_farmer_since",
+     "path": "graph/fact/a9/fact-r2eorg-00064-a915f495.json",
+     "edge_id": "edge:c50f62fcdc92e407539643966e8b692c3ec9b8ee7d80c7c0ad09093ef2c26013",
+     "evidence_status": "CLAIMED"
+    },
+    {
+     "id": "fact:vm16-laneA-00348",
+     "name": "abc_license_search",
+     "path": "graph/fact/ad/fact-vm16-lanea-00348-ad63c45d.json",
+     "edge_id": "edge:062046250835276447e0209c2e75411aca53784e0f2c909fdd7e6eb3a1b55616",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

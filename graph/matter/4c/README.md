@@ -1,0 +1,59 @@
+# matter, group 4c
+
+55 objects.
+
+- [2:00 PM Pacific Gas & Electric representatives will provide an update on activities to date in Napa County.](matter-2020-11-10-9f-d06ef478-4cd995ee.md) `matter:2020-11-10-9f-d06ef478`
+- [8:00 AM CLOSED SESSION: PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Child Support Services](matter-2020-08-11-9a-b61534d5-4cc866c0.md) `matter:2020-08-11-9a-b61534d5`
+- [9:00 AM Recess to the Silverado Community Services District (SCSD) special meeting (see SCSD Minutes).](matter-2017-01-10-9c-154af56a-4cc103e6.md) `matter:2017-01-10-9c-154af56a`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2020-09-01-9c-1be96104-4ccae6f3.md) `matter:2020-09-01-9c-1be96104`
+- [_ Presentation of a proclamation to Terry Scott, retired District 4 Planning Commissioner. Supervisor Alfredo Pedroza presented retired Planning Commissioner Te](matter-2018-10-16-4a-e646078a-4c2a9a96.md) `matter:2018-10-16-4a-e646078a`
+- [Acting Director of Human Resources, County Counsel, County Executive Officer, and Interim Director of Health and Human Services Agency (HHSA) request adoption o](matter-2018-07-24-6l-6955cab2-4cac361e.md) `matter:2018-07-24-6l-6955cab2`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests adoption of a resolution providing for the following: Accept the Engineer's Report for the Nap](matter-2020-04-21-6c-f7807252-4c2244e6.md) `matter:2020-04-21-6c-f7807252`
+- [Annual Report on Development Impact Fees for Fiscal Year 2012](matter-2013-02-19-hist-8125-5e842d5d-4cec2698.md) `matter:2013-02-19-hist-8125-5e842d5d`
+- [Approval of minutes from the March 26, 2024 regular meeting. (No Fiscal Impact)](matter-2024-04-09-24-572-da5d0bfd-4c3ab88d.md) `matter:2024-04-09-24-572-da5d0bfd`
+- [Approve a Budget Amendment for the Napa Berryessa Resort Improvement District (NBRID) Woodhaven Sewer Lift Station Project. (Fiscal Impact: $20,000 Expense, NBR](matter-2024-05-07-24-703-238114c1-4c47a1a4.md) `matter:2024-05-07-24-703-238114c1`
+- [Auditor-Controller requests the adoption of a resolution establishing the fiscal year 2016-17 appropriation limit and estimated revenue subject to the limit for](matter-2016-08-30-6v-7ca64cd2-4c737740.md) `matter:2016-08-30-6v-7ca64cd2`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2016-04-19-9a-30df0076-4cf5e6c3.md) `matter:2016-04-19-9a-30df0076`
+- [Board of Supervisors (BOS) - Closed Session (see Special 8:30 AM BOS Minutes).](matter-2016-11-22-9a-26623cb8-4c430788.md) `matter:2016-11-22-9a-26623cb8`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2021-10-19-21-1051-874840c9-4c3ef5a0.md) `matter:2021-10-19-21-1051-874840c9`
+- [County Executive Officer and Chief Probation Officer request the appointment of Jennifer Gonzales to represent Chief of Police on the Napa County Community Corr](matter-2022-06-21-22-1199-f261cd8b-4c9e42d0.md) `matter:2022-06-21-22-1199-f261cd8b`
+- [County Executive Officer and Director of Housing and Intergovernmental Affairs request the Board appoint Kristina Young to the Napa County Arts and Culture Advi](matter-2016-04-19-6gg-44a46cd5-4cadbd97.md) `matter:2016-04-19-6gg-44a46cd5`
+- [County Executive Officer requests authorization for the Auditor-Controller to pay five invoices from Environmental Aqua in the amount of $8,847.14 that are over](matter-2021-06-22-21-592-fb5578d6-4c4b36d5.md) `matter:2021-06-22-21-592-fb5578d6`
+- [County Executive Officer requests authorization for the Chair to sign a letter transmitting the response to the 2014-2015 Grand Jury Final Report on the Napa Co](matter-2015-03-24-6q-b632ea92-4c765605.md) `matter:2015-03-24-6q-b632ea92`
+- [County Executive Officer requests the appointment and reappointments of the following applicants to the Napa County Advisory Board on Alcohol and Drug Programs ](matter-2022-03-22-22-431-b7080ba8-4cf247a2.md) `matter:2022-03-22-22-431-b7080ba8`
+- [County Executive Officer will provide an update of activities at Lake Berryessa and requests approval of and authorization for the Chair to sign the following a](matter-2021-10-19-21-1053-5f4cf498-4c0e4b0e.md) `matter:2021-10-19-21-1053-5f4cf498`
+- [Deputy County Fire Chief requests the following actions regarding purchasing communication equipment for a Chief’s vehicle and utility pickup in the fire preven](matter-2023-12-05-23-1915-8c6e2fa5-4c318dd5.md) `matter:2023-12-05-23-1915-8c6e2fa5`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the](matter-2016-07-12-6bb-ebac322c-4cb6d345.md) `matter:2016-07-12-6bb-ebac322c`
+- [Director of Human Resources to introduce new County employees.](matter-2023-07-18-23-1166-ce84ff3b-4cff7053.md) `matter:2023-07-18-23-1166-ce84ff3b`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2016-04-05-4c-a3326d74-4c591166.md) `matter:2016-04-05-4c-a3326d74`
+- [Director of Public Works requests the following related to Measure T funding for County Roads: 1. Adoption of a Resolution confirming commitment of funding for ](matter-2023-12-05-23-1932-456b94c5-4c4cd5b9.md) `matter:2023-12-05-23-1932-456b94c5`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance that authorizes the District Attorney ](matter-2022-08-09-22-1474-7bdae8d9-4cd417b4.md) `matter:2022-08-09-22-1474-7bdae8d9`
+- [matter:2016-06-14-9B](matter-2016-06-14-9b-4c4c4e73.md) `matter:2016-06-14-9B`
+- [matter:2017-04-18-9D](matter-2017-04-18-9d-4c0bbc28.md) `matter:2017-04-18-9D`
+- [matter:2017-05-09-6I](matter-2017-05-09-6i-4c4e6913.md) `matter:2017-05-09-6I`
+- [matter:2017-08-15-6Z](matter-2017-08-15-6z-4c712019.md) `matter:2017-08-15-6Z`
+- [matter:2017-10-06-6D](matter-2017-10-06-6d-4c4b07b3.md) `matter:2017-10-06-6D`
+- [matter:2018-01-23-6F](matter-2018-01-23-6f-4c6fec58.md) `matter:2018-01-23-6F`
+- [matter:2018-02-06-6P](matter-2018-02-06-6p-4c6081ee.md) `matter:2018-02-06-6P`
+- [matter:2018-06-19-9A](matter-2018-06-19-9a-4c70ecda.md) `matter:2018-06-19-9A`
+- [matter:2018-07-10-6d-b1a4ea93](matter-2018-07-10-6d-b1a4ea93-4cff2b5e.md) `matter:2018-07-10-6d-b1a4ea93`
+- [matter:2019-05-21-6S](matter-2019-05-21-6s-4c9c75ed.md) `matter:2019-05-21-6S`
+- [matter:2019-06-18-6M](matter-2019-06-18-6m-4c3ece4c.md) `matter:2019-06-18-6M`
+- [matter:2019-07-23-6W](matter-2019-07-23-6w-4cb6c3c3.md) `matter:2019-07-23-6W`
+- [matter:2019-08-27-6O](matter-2019-08-27-6o-4ccd3895.md) `matter:2019-08-27-6O`
+- [matter:2019-09-10-6N](matter-2019-09-10-6n-4c7ec64d.md) `matter:2019-09-10-6N`
+- [matter:2020-03-10-6CC](matter-2020-03-10-6cc-4cfb85fe.md) `matter:2020-03-10-6CC`
+- [matter:2020-12-08-6L](matter-2020-12-08-6l-4cbe73dc.md) `matter:2020-12-08-6L`
+- [matter:2020-12-15-6I](matter-2020-12-15-6i-4cf7d87f.md) `matter:2020-12-15-6I`
+- [matter:2021-08-17-21-704-91762054](matter-2021-08-17-21-704-91762054-4ced3583.md) `matter:2021-08-17-21-704-91762054`
+- [matter:2022-09-13-22-1712-d4dc7bc2](matter-2022-09-13-22-1712-d4dc7bc2-4c699846.md) `matter:2022-09-13-22-1712-d4dc7bc2`
+- [matter:2023-02-07-23-0200](matter-2023-02-07-23-0200-4cd24a55.md) `matter:2023-02-07-23-0200`
+- [matter:2023-02-28-23-0146-ac2b6f22](matter-2023-02-28-23-0146-ac2b6f22-4c6a3d4a.md) `matter:2023-02-28-23-0146-ac2b6f22`
+- [matter:2023-03-28-22-1559-af8d4e07](matter-2023-03-28-22-1559-af8d4e07-4cd40701.md) `matter:2023-03-28-22-1559-af8d4e07`
+- [matter:2024-10-15-24-1693](matter-2024-10-15-24-1693-4c9c5ffa.md) `matter:2024-10-15-24-1693`
+- [Napa Villas Final Map](matter-2014-04-15-hist-10397-0eda98d9-4cc00312.md) `matter:2014-04-15-hist-10397-0eda98d9`
+- [Presentation on the annual water supply outlook for Napa County and its communities. (No Fiscal Impact)](matter-2024-03-19-24-416-bd9f3df0-4ceb6c56.md) `matter:2024-03-19-24-416-bd9f3df0`
+- [PUBLIC HEARING 10:30 A.M. - DUCKHORN VINEYARDS WINERY APPEAL (USE PERMIT MAJOR MODIFICATION NO. P19-00097-MOD) - CONTINUED FROM JULY 25, 2023. Consideration and](matter-2023-11-07-23-1412-2220fe55-4c4deb2a.md) `matter:2023-11-07-23-1412-2220fe55`
+- [Receive an update on the Napa Berryessa Resort Improvement District community meeting held on November 13, 2024 where various funding options were presented to ](matter-2024-12-17-24-2128-68104b1e-4c3b75de.md) `matter:2024-12-17-24-2128-68104b1e`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2016-04-05-9e-e0683f3c-4c782a01.md) `matter:2016-04-05-9e-e0683f3c`
+- [SET MATTER 9:00 AM (Crop Report) Agricultural Commissioner/Sealer of Weights & Measures to present the annual Crop Report for 2021.](matter-2022-06-07-22-873-06a4d159-4c877b3b.md) `matter:2022-06-07-22-873-06a4d159`

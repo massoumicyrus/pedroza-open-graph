@@ -1,0 +1,14 @@
+# source_content, group 52
+
+10 objects.
+
+- [Governor Brown announces appointments, December 29, 2014](sha256-4631fd90c5ffb331b4fbac231c14054da727fb8d5021ae10b76a1-5219a53d.md) `sha256:4631fd90c5ffb331b4fbac231c14054da727fb8d5021ae10b76a13347aaf1749`
+- [Nonprofit and Grant Crosswalk](sha256-af9dfe7d3b246df3e35fc8468a072c7f405f605b57c659288e79a-52541c39.md) `sha256:af9dfe7d3b246df3e35fc8468a072c7f405f605b57c659288e79aa453866ac8b`
+- [Obtain Dec 7 Public Works antitrust subpoena; resolve conflicting return dates](sha256-ad0eb07c59b2cfd0c48a1a4bbd59074b084d3b724ca22bdec64ac-521841c7.md) `sha256:ad0eb07c59b2cfd0c48a1a4bbd59074b084d3b724ca22bdec64ac9330a328cdd`
+- [Pedroza T031 | Trace waste franchise actual revenues and public payments](sha256-8d6647ce395cf5511ef63243384cdb712dabf3cc38c1f25644f3e-52dc24ff.md) `sha256:8d6647ce395cf5511ef63243384cdb712dabf3cc38c1f25644f3eaf5d91ccbe5`
+- [Source content 2eea2e9ccee6](sha256-2eea2e9ccee66ea4936ad1b1916923a46bff77d97d086ca489de4-52ad3c8e.md) `sha256:2eea2e9ccee66ea4936ad1b1916923a46bff77d97d086ca489de4fe5966b2f2b`
+- [Source content 4671f4153b41](sha256-4671f4153b412adeccbc7557a933dff50ee5cc53a1b621f23ac61-52bbdb72.md) `sha256:4671f4153b412adeccbc7557a933dff50ee5cc53a1b621f23ac61befbacfcb40`
+- [Source content 7ee39044001d](sha256-7ee39044001d620584c3e6b70b35388c45961c8b834bbf5db39c5-52b4ea36.md) `sha256:7ee39044001d620584c3e6b70b35388c45961c8b834bbf5db39c5897fde26489`
+- [Source content 8afdb0dc8f00](sha256-8afdb0dc8f002979449f048448c58b393e7630aa097ff01daffd3-52677a1d.md) `sha256:8afdb0dc8f002979449f048448c58b393e7630aa097ff01daffd3822b445aaf7`
+- [Source content 8b9109a1e17b](sha256-8b9109a1e17b70e78eaef91c4c5cdaf9763366ba38f792dbf34bb-529460ca.md) `sha256:8b9109a1e17b70e78eaef91c4c5cdaf9763366ba38f792dbf34bb41200d114d3`
+- [Source content 97b0fcd48467](sha256-97b0fcd48467c62a8815ad14b22f664b7adfc76bc81522769e2a9-5203669b.md) `sha256:97b0fcd48467c62a8815ad14b22f664b7adfc76bc81522769e2a97d4e0d9b233`

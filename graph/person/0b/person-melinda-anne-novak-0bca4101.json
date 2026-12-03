@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:melinda-anne-novak",
+ "type": "person",
+ "name": "Melinda Anne Novak",
+ "md": "graph/person/0b/person-melinda-anne-novak-0bca4101.md",
+ "json": "graph/person/0b/person-melinda-anne-novak-0bca4101.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/0b/person-melinda-anne-novak-0bca4101.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:melinda-anne-novak",
+  "kind": "person",
+  "name": "Melinda Anne Novak",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9665",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:spottswoode-winery",
+     "name": "Spottswoode Winery",
+     "path": "graph/company/company-spottswoode-winery-17710984.json",
+     "edge_id": "edge:689942e4da6a863630ee5396ed9feda522e215e73b79e04f480ec9024436dcd0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-00596",
+     "name": "officer_of",
+     "path": "graph/fact/a5/fact-eppl-00596-a5b3dc81.json",
+     "edge_id": "edge:909c5d4d18a7676fa5e0b7119b9bb4bcbd1c70a26c412bbd740ee52b55854c86",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00597",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/0d/fact-eppl-00597-0dd1b08b.json",
+     "edge_id": "edge:c8f65af92ce3f32bf6a1444807b346932ede73898f892e410b73a2dbb5be111a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0359",
+     "name": "officer_of",
+     "path": "graph/fact/39/fact-f-s0359-39088288.json",
+     "edge_id": "edge:572dff23a84482717ffe73ffbb0337a2d046ce874cb690c70578617872ec6132",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0360",
+     "name": "officer_of",
+     "path": "graph/fact/21/fact-f-s0360-21802a44.json",
+     "edge_id": "edge:73dc74dc8b6ca77a5f7ae8c1b211ee4f168b88203a3f844fd17afb6b85775523",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

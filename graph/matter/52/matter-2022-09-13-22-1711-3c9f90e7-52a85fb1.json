@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-09-13-22-1711-3c9f90e7",
+ "type": "matter",
+ "name": "matter:2022-09-13-22-1711-3c9f90e7",
+ "md": "graph/matter/52/matter-2022-09-13-22-1711-3c9f90e7-52a85fb1.md",
+ "json": "graph/matter/52/matter-2022-09-13-22-1711-3c9f90e7-52a85fb1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/52/matter-2022-09-13-22-1711-3c9f90e7-52a85fb1.json",
+ "aliases": [
+  "matter:2022-09-13-22-1711"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-09-13-22-1711-3c9f90e7",
+  "kind": "matter",
+  "name": "matter:2022-09-13-22-1711-3c9f90e7",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-09-13",
+   "file": "22-1711",
+   "merged_alias_ids": [
+    "matter:2022-09-13-22-1711"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=5485&GUID=5E89942E-B124-4BAC-B67A-418FFEA8D471"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8742",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:napa-valley-unified-school-district",
+     "name": "Napa Valley Unified School District",
+     "path": "graph/organization/93/org-napa-valley-unified-school-district-93d5e8b0.json",
+     "edge_id": "edge:a8e6f7e2077270b28ed9030892b5f7b6c9a1a38c2566f2d4abb06d73fd678486",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "org:the-napa-valley-unified-school-district-nvusd",
+     "name": "the Napa Valley Unified School District (NVUSD",
+     "path": "graph/organization/5f/org-the-napa-valley-unified-school-district-nvusd-5fc4d76e.json",
+     "edge_id": "edge:0cafc039a59a76fc9e0529a50570509b63fc187d17035a27426f87c1b39bf488",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9259afafa1e00e8b4adb43954b346ab5f7a5c34f5aa8fe60a8bc20c335bfc596",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06489",
+     "name": "board_action_recorded",
+     "path": "graph/fact/c9/fact-r2evote-06489-c9009d54.json",
+     "edge_id": "edge:be88cabda5f4622a907d774388e35074ca052bf0db7bf458bbba1a9fac16b58e",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06490",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/63/fact-r2evote-06490-63cc3722.json",
+     "edge_id": "edge:2f9a3f441df2f5250be6c99e2bfab4c47822dc4e99565b63972f0e1a06bb1a1a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:fb9d432dee22dde446957a88b7e0210f7a5cd17c7eb52a96f52c457335684a41",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:b7dc59256047e4e7b63b3beb1d6bb1fb2bc15e0de87acbdee64105d6280f49f6",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

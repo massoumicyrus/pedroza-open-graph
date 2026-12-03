@@ -1,0 +1,123 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:david-morrison",
+ "type": "person",
+ "name": "David Morrison",
+ "md": "graph/person/81/person-david-morrison-814c12b8.md",
+ "json": "graph/person/81/person-david-morrison-814c12b8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/81/person-david-morrison-814c12b8.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:david-morrison",
+  "kind": "person",
+  "name": "David Morrison",
+  "props": {
+   "appearances_stories": "11",
+   "description": "Napa County PBES Director; certified the Walt Ranch EIR and approved the ECP (2016) and the revised MM 6-1 (2021)",
+   "lanes": [
+    "b"
+   ],
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B3-022",
+     "B5-072",
+     "B2-052",
+     "B3-003"
+    ],
+    "degree_out": [
+     {
+      "name": "Napa County Planning, Building & Environmental Services",
+      "rel": "director",
+      "source_url": "https://www.napacounty.gov/m/newsflash/Archive/Item/386?arcId=647"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Napa County Director of Planning, Building & Environmental Services since 2014; named Interim County Executive Officer Oct 18, 2022; later succeeded as PBES director by Brian Bordona",
+      "source_url": "https://www.napacounty.gov/m/newsflash/Archive/Item/386?arcId=647"
+     }
+    ],
+    "links": [
+     {
+      "title": "Napa County news release naming David Morrison Interim County Executive Officer (Oct 18, 2022)",
+      "type": "news",
+      "url": "https://www.napacounty.gov/m/newsflash/Archive/Item/386?arcId=647"
+     }
+    ],
+    "searches": [
+     "David Morrison Napa County planning director interim county executive officer",
+     "David Morrison Napa County PBES director 2014"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:19",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "director": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county-planning-building-and-environmental-services-pbes",
+     "name": "Napa County Planning, Building and Environmental Services (PBES)",
+     "path": "graph/agency/agency-napa-county-planning-building-and-environmental-servi-79e86ccc.json",
+     "edge_id": "edge:6a10ae12f29b660b3a78643749cf96b89368fcd956d9787d202a2f7a0821119d",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:EPPL-00040",
+     "name": "role_or_description",
+     "path": "graph/fact/d7/fact-eppl-00040-d7c2f621.json",
+     "edge_id": "edge:6ff06c49787f8f8fd7d6b0f23596569109171a5deadacb6bf8577128398a372c",
+     "evidence_status": "LEAD"
+    }
+   ]
+  },
+  "benefited_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2023-04-18-23-0665-185a05e5",
+     "name": "matter:2023-04-18-23-0665-185a05e5",
+     "path": "graph/matter/af/matter-2023-04-18-23-0665-185a05e5-af8e8260.json",
+     "edge_id": "edge:86d646d1430d89699ced027310faed2cd7812a47afca52c315e7c102e85d52cd",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "director (earlier)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county-planning-building-and-environmental-services-pbes",
+     "name": "Napa County Planning, Building and Environmental Services (PBES)",
+     "path": "graph/agency/agency-napa-county-planning-building-and-environmental-servi-79e86ccc.json",
+     "edge_id": "edge:12d4727e2d4da70131a74b8a80f4e41954620f54ff6537b088ff1edac73f6674",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ }
+}

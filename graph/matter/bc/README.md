@@ -1,0 +1,62 @@
+# matter, group bc
+
+58 objects.
+
+- [- CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organiza](matter-2017-02-28-15a-eb3317af-bc3ba78d.md) `matter:2017-02-28-15a-eb3317af`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2017-06-13-9k-536cc8e4-bc55662a.md) `matter:2017-06-13-9k-536cc8e4`
+- [Acting Director of Human Resources requests adoption of a resolution to implement salary adjustments for five management positions in the Health and Human Servi](matter-2015-12-08-6i-270f34b8-bc04429d.md) `matter:2015-12-08-6i-270f34b8`
+- [Adopt a Resolution and approve and authorize Agreement No. 240259B taking necessary steps to sell approximately 70.6-acres of County-owned land commonly known a](matter-2024-01-09-24-3-e5a2be41-bcec2fe3.md) `matter:2024-01-09-24-3-e5a2be41`
+- [Adopt a Resolution establishing the Fiscal Year 2024-25 appropriation limit and estimated revenues subject to the limit for the Community Facilities District-Oa](matter-2024-10-22-24-1472-59d9867a-bc71093f.md) `matter:2024-10-22-24-1472-59d9867a`
+- [Approve and authorize a Certificate of Assurance for Compliance that authorizes the District Attorney to apply for and sign grant Subaward documents with the Ca](matter-2024-02-06-24-145-aeb0a1e1-bc7a7b84.md) `matter:2024-02-06-24-145-aeb0a1e1`
+- [Approve and authorize creation of Capital Improvement Project 25015 for the “Upper Partrick Road Rehabilitation Project” PW 24-37; and approve a Budget Amendmen](matter-2024-12-03-24-1894-7b23bff8-bcdd52ea.md) `matter:2024-12-03-24-1894-7b23bff8`
+- [Chief Information Officer and Director of Planning, Building and Environmental Services request approval of and authorization for the](matter-2016-06-07-6r-15daad50-bcb753ae.md) `matter:2016-06-07-6r-15daad50`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 case) Closed session held.](matter-2017-12-05-15b-a44fdaa1-bcdcecda.md) `matter:2017-12-05-15b-a44fdaa1`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Hudsonia, LLC and Robert Lee Hudson v. Robert J. Nicho](matter-2015-07-14-15a-64e9a272-bc38a676.md) `matter:2015-07-14-15a-64e9a272`
+- [County Executive Officer and Chief Information Officer request the following: 1. Declare certain items of personal property as surplus and no longer required fo](matter-2021-09-28-21-731-f8cb5b7a-bc1d2eb3.md) `matter:2021-09-28-21-731-f8cb5b7a`
+- [County Executive Officer requests approval of Budget Transfer No. CEO001 increasing appropriations in the General Expenditure budget (10510), Transfer Out- Accu](matter-2016-07-12-6ee-0135f09b-bc24b8fb.md) `matter:2016-07-12-6ee-0135f09b`
+- [Director of Health and Human Services requests adoption of a resolution authorizing application for the 2016 Emergency Solutions Grant program. R-2016-79 Commun](matter-2016-06-21-6u-a8b95d65-bc084308.md) `matter:2016-06-21-6u-a8b95d65`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 4 to Agreement No.](matter-2015-06-16-6a-5a455aee-bc3621cd.md) `matter:2015-06-16-6a-5a455aee`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of revenue Agreement No.](matter-2015-08-25-6d-dc3de25e-bc0e9556.md) `matter:2015-08-25-6d-dc3de25e`
+- [Director of Health and Human Services requests consideration of Napa State Hospital’s request for the Board of Supervisors to nominate Rebecca Gladding, M.D. fo](matter-2015-08-11-6j-ae4b8eb3-bcfb3292.md) `matter:2015-08-11-6j-ae4b8eb3`
+- [Director of Housing & Homeless Services requests approval of Budget Adjustments for increased expense in operating services and supplies, offset by expense savi](matter-2023-03-14-23-0412-3ea3acd0-bc52f2de.md) `matter:2023-03-14-23-0412-3ea3acd0`
+- [Director of Housing and Intergovernmental Affairs requests adoption of a resolution amending the bylaws of the Napa County Arts and Culture Advisory Committee. ](matter-2015-03-10-6h-da87e9a5-bcd09bd6.md) `matter:2015-03-10-6h-da87e9a5`
+- [Director of Library Services and Community Outreach requests authorization to waive fines for overdue library materials.](matter-2016-03-08-6f-cf55e174-bcb2fc80.md) `matter:2016-03-08-6f-cf55e174`
+- [Director of Library Services and Community Outreach requests the following: Acceptance of a $18,624 donation toward library programs, services and supplies; and](matter-2016-04-19-6n-d91590fa-bc24dc5a.md) `matter:2016-04-19-6n-d91590fa`
+- [Director of Public Works requests acceptance of a donation in the amount of $1,600 from Downtown Joe’s to the Napa County Animal Shelter and approval for the Ch](matter-2023-11-07-23-1758-4391ed15-bcf98be4.md) `matter:2023-11-07-23-1758-4391ed15`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 9 to Lease Agreement No. 170067B with Rockwater, LLC for 994](matter-2023-03-28-23-0403-697a056f-bc99405a.md) `matter:2023-03-28-23-0403-697a056f`
+- [Director of Public Works requests approval of and authorization for the Director of Public Works to sign a $102,500 change order to the “Steele Canyon 6.4 Slide](matter-2023-12-19-23-2015-1c42eefd-bc0fda15.md) `matter:2023-12-19-23-2015-1c42eefd`
+- [Director of Public Works requests approval of plans and specifications for the “Sullivan Parking Lot Rehabilitation Project”, PW 20-34, authorization to adverti](matter-2022-04-19-22-630-afd1b276-bcb3ff07.md) `matter:2022-04-19-22-630-afd1b276`
+- [District Manager and District Secretary request approval and adoption of the 2024 meeting calendar for the Board of Directors of the Napa County Flood Control a](matter-2023-12-05-23-1853-8f156e67-bcf19c7d.md) `matter:2023-12-05-23-1853-8f156e67`
+- [matter:2015-05-05-6b-2ab5fb60](matter-2015-05-05-6b-2ab5fb60-bcc3eb80.md) `matter:2015-05-05-6b-2ab5fb60`
+- [matter:2015-11-03-9C](matter-2015-11-03-9c-bcbddb55.md) `matter:2015-11-03-9C`
+- [matter:2017-01-10-6G](matter-2017-01-10-6g-bce3cd22.md) `matter:2017-01-10-6G`
+- [matter:2017-01-24-6C](matter-2017-01-24-6c-bc306655.md) `matter:2017-01-24-6C`
+- [matter:2017-01-24-6K](matter-2017-01-24-6k-bcd98b51.md) `matter:2017-01-24-6K`
+- [matter:2017-08-01-6U](matter-2017-08-01-6u-bc107d9e.md) `matter:2017-08-01-6U`
+- [matter:2017-08-29-6C](matter-2017-08-29-6c-bc24f612.md) `matter:2017-08-29-6C`
+- [matter:2017-11-21-6E](matter-2017-11-21-6e-bc41b233.md) `matter:2017-11-21-6E`
+- [matter:2018-01-30-6C](matter-2018-01-30-6c-bcfa3153.md) `matter:2018-01-30-6C`
+- [matter:2018-02-06-6E](matter-2018-02-06-6e-bcc49599.md) `matter:2018-02-06-6E`
+- [matter:2019-01-08-6S](matter-2019-01-08-6s-bc54f1da.md) `matter:2019-01-08-6S`
+- [matter:2019-01-29-6G](matter-2019-01-29-6g-bcba3654.md) `matter:2019-01-29-6G`
+- [matter:2019-02-05-6A](matter-2019-02-05-6a-bcd72ce5.md) `matter:2019-02-05-6A`
+- [matter:2019-03-26-6D](matter-2019-03-26-6d-bcc4b584.md) `matter:2019-03-26-6D`
+- [matter:2019-06-18-6Z](matter-2019-06-18-6z-bc5c9ca6.md) `matter:2019-06-18-6Z`
+- [matter:2019-07-09-6I](matter-2019-07-09-6i-bc62d202.md) `matter:2019-07-09-6I`
+- [matter:2019-07-23-9A](matter-2019-07-23-9a-bc347297.md) `matter:2019-07-23-9A`
+- [matter:2019-08-20-6H](matter-2019-08-20-6h-bc732780.md) `matter:2019-08-20-6H`
+- [matter:2019-11-12-6L](matter-2019-11-12-6l-bcc1b293.md) `matter:2019-11-12-6L`
+- [matter:2019-12-10-6I](matter-2019-12-10-6i-bc7a0efe.md) `matter:2019-12-10-6I`
+- [matter:2020-09-22-6O](matter-2020-09-22-6o-bcf8ed51.md) `matter:2020-09-22-6O`
+- [matter:2020-12-08-6W](matter-2020-12-08-6w-bc52ea3f.md) `matter:2020-12-08-6W`
+- [matter:2023-09-12-23-1508-f941b7f0](matter-2023-09-12-23-1508-f941b7f0-bc6b9573.md) `matter:2023-09-12-23-1508-f941b7f0`
+- [matter:2024-02-27-24-10](matter-2024-02-27-24-10-bcaf6d27.md) `matter:2024-02-27-24-10`
+- [matter:2024-06-25-24-987-614d7686](matter-2024-06-25-24-987-614d7686-bc7f8f0a.md) `matter:2024-06-25-24-987-614d7686`
+- [matter:2024-12-03-24-1372](matter-2024-12-03-24-1372-bcf718ad.md) `matter:2024-12-03-24-1372`
+- [Proclamation "National Public Works Week"](matter-2014-05-20-hist-10617-c6f1ed3d-bc41dac1.md) `matter:2014-05-20-hist-10617-c6f1ed3d`
+- [PUBLIC EMPLOYEE DISCIPLINE/DISMISSAL/RELEASE (Government Code Section 54957(b)(1)) Closed session held. No reportable action.](matter-2018-04-10-15e-63c38051-bcb3433c.md) `matter:2018-04-10-15e-63c38051`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Chief Probation Officer](matter-2020-07-21-15a-5b158042-bc48d2ed.md) `matter:2020-07-21-15a-5b158042`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Corrections Closed session held. No reportable action.](matter-2017-08-15-15a-7295ff70-bcc67081.md) `matter:2017-08-15-15a-7295ff70`
+- [PUBLIC HEARING - Napa River/Napa Creek Flood Control Project, Flood Walls North of the Bypass Conduct a Public Hearing to adopt a Resolution of Necessity with r](matter-2024-10-22-24-1725-d73a6895-bceb82ee.md) `matter:2024-10-22-24-1725-d73a6895`
+- [PUBLIC HEARING 9:00 AM Sheriff requests the following actions regarding California State Assembly Bill 481: 1. Introduction and intention to adopt an ordinance ](matter-2022-04-19-22-543-d3735df7-bc9ae50d.md) `matter:2022-04-19-22-543-d3735df7`
+- [SET MATTER - 2:00 PM (Facilities Master Plan) Receive the Facilities Master Plan report prepared by Gensler and provide direction to staff. (No fiscal impact)](matter-2024-04-09-24-459-5a10872a-bcf70a53.md) `matter:2024-04-09-24-459-5a10872a`

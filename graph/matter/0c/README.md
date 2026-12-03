@@ -1,0 +1,51 @@
+# matter, group 0c
+
+47 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2017-12-19-9a-934ace9f-0c074dd7.md) `matter:2017-12-19-9a-934ace9f`
+- [9:35 AM Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (see NCFPWIA Minutes).](matter-2018-04-24-9d-dcd44720-0cdcdef6.md) `matter:2018-04-24-9d-dcd44720`
+- [Approval of minutes from the January 23, 2024 regular meeting.](matter-2024-02-06-24-197-0a5ec3ac-0c10e305.md) `matter:2024-02-06-24-197-0a5ec3ac`
+- [Approval of minutes from the September 24, 2024 regular meeting. (No Fiscal Impact)](matter-2024-10-15-24-933-a03fc464-0c126395.md) `matter:2024-10-15-24-933-a03fc464`
+- [Approve and authorize creation of Project 25010 for the “Pueblo Pocket Sewer and Roadway Rehab Project,” RDS 26-01; and approve a Budget Amendment. (Fiscal Impa](matter-2024-09-24-24-1633-15d5a6a9-0c26cce5.md) `matter:2024-09-24-24-1633-15d5a6a9`
+- [Approve and authorize out of country travel for Chair Joelle Gallagher; Great Wine Capitals Executive Committee Member Supervisor Alfredo Pedroza; Director of P](matter-2024-07-23-24-1229-4dfc30f7-0cd6bf0f.md) `matter:2024-07-23-24-1229-4dfc30f7`
+- [Approve and authorize removal of two capital assets that fully depreciated and are no longer required for public use from the Planning, Building, and Environmen](matter-2024-11-05-24-1843-358c33cf-0c1a5c1f.md) `matter:2024-11-05-24-1843-358c33cf`
+- [Approve and authorize to declare Capital Asset No. 27219, a 2008 Chevrolet Van, as surplus and no longer required for public use, remove from inventory, and dis](matter-2024-12-03-24-2019-a36f4895-0c7caf74.md) `matter:2024-12-03-24-2019-a36f4895`
+- [Cancellation of the September 2, 2014 and November 5, 2014 City Council Meetings](matter-2014-07-22-hist-10994-4414a5a3-0c977dec.md) `matter:2014-07-22-hist-10994-4414a5a3`
+- [Chief Information Officer requests a revision of the Schedule of Approved Fixed Assets in the Final Budget for Fiscal Year 2015-16 in the amount of $352,558 to ](matter-2016-04-26-6d-2ccf2da6-0cc6bfec.md) `matter:2016-04-26-6d-2ccf2da6`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION](matter-2019-07-23-15a-adc6b474-0c99be86.md) `matter:2019-07-23-15a-adc6b474`
+- [CONFERENCE WITH LEGAL COUNSEL-EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Virginia Johansen v County of Napa, et al. US District C](matter-2022-08-09-22-1394-c9caa2ea-0c182bcf.md) `matter:2022-08-09-22-1394-c9caa2ea`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2023-10-17-23-1752-cc27bfaf-0c15024c.md) `matter:2023-10-17-23-1752-cc27bfaf`
+- [County Counsel requests authorization to consent to Best Best & Krieger, LLP's performance of limited advisory services for an out-of-state attorney who represe](matter-2018-12-11-6a-6cbde2b3-0cb2e3f9.md) `matter:2018-12-11-6a-6cbde2b3`
+- [County Executive Officer requests the Board: 1. Adopt a Resolution closing the Courthouse Construction Fund (Fund 3000, Subdivision 3002500), terminating penalt](matter-2023-09-26-23-1566-38aaec1b-0cd6a19b.md) `matter:2023-09-26-23-1566-38aaec1b`
+- [County Fire Chief requests approval of and authorization for the](matter-2016-10-18-6b-c897d737-0c6e2de5.md) `matter:2016-10-18-6b-c897d737`
+- [County Fire Chief requests authorization to accept a donation of a forklift valued at $28,000 from the Napa County Fire Fighters Association to be used at the N](matter-2015-11-24-6b-ea81826a-0c30c34b.md) `matter:2015-11-24-6b-ea81826a`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a Memorandum of Understanding between the California Departme](matter-2015-02-10-6f-0c9b8ac3-0c76916c.md) `matter:2015-02-10-6f-0c9b8ac3`
+- [Director of Library Services and Community Outreach requests the Board accept, and instruct the Clerk of the Board to file a report of donations in the amount o](matter-2018-09-11-6g-74f1246a-0c8ee249.md) `matter:2018-09-11-6g-74f1246a`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the](matter-2016-02-09-6h-500681a8-0ca8b867.md) `matter:2016-02-09-6h-500681a8`
+- [Director of Planning, Building and Environmental Services to provide an annual report regarding the status of the Napa County General Plan and progress in its i](matter-2019-03-19-10a-f0d13896-0cd14041.md) `matter:2019-03-19-10a-f0d13896`
+- [Director of Public Works Request the following actions regarding the South Campus Building 4 HVAC Upgrades project: 1. Creation of a new Capital Improvement Pro](matter-2022-09-13-22-1694-ab70ffa6-0c54ff8e.md) `matter:2022-09-13-22-1694-ab70ffa6`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-12-20-6q-31771ac3-0c770628.md) `matter:2016-12-20-6q-31771ac3`
+- [Director of Public Works requests approval of plans and specifications for the "2017 Napa Fire Complex Guardrail Project," RDS 17-21 (Project), authorization to](matter-2017-10-24-6m-434be259-0cf9d542.md) `matter:2017-10-24-6m-434be259`
+- [Director of Public Works requests approval of the Plans and Specifications and authorization to advertise for sealed bids and opening of the bids at a time, dat](matter-2023-09-12-23-1447-e3bdfaea-0c658a6e.md) `matter:2023-09-12-23-1447-e3bdfaea`
+- [Director of Public Works requests authorization for the](matter-2016-08-30-6n-61a9e97d-0cbc506f.md) `matter:2016-08-30-6n-61a9e97d`
+- [Director of Public Works requests the following actions related to installation services of surplus furniture to be used in the Hall of Justice: 1. A waiver of ](matter-2016-08-09-6m-a6a486bc-0ce46d79.md) `matter:2016-08-09-6m-a6a486bc`
+- [matter:2016-09-13-9E](matter-2016-09-13-9e-0ce7c3e0.md) `matter:2016-09-13-9E`
+- [matter:2016-11-08-9A](matter-2016-11-08-9a-0c7e0377.md) `matter:2016-11-08-9A`
+- [matter:2017-07-11-6D](matter-2017-07-11-6d-0c149ab4.md) `matter:2017-07-11-6D`
+- [matter:2017-11-21-6B](matter-2017-11-21-6b-0c2b7414.md) `matter:2017-11-21-6B`
+- [matter:2018-04-10-6j-dc49a554](matter-2018-04-10-6j-dc49a554-0c5b8f9f.md) `matter:2018-04-10-6j-dc49a554`
+- [matter:2019-04-09-6R](matter-2019-04-09-6r-0c933466.md) `matter:2019-04-09-6R`
+- [matter:2019-09-24-6Y](matter-2019-09-24-6y-0cdf4252.md) `matter:2019-09-24-6Y`
+- [matter:2020-06-23-6F](matter-2020-06-23-6f-0ca72c7b.md) `matter:2020-06-23-6F`
+- [matter:2020-07-21-6A](matter-2020-07-21-6a-0c0f4019.md) `matter:2020-07-21-6A`
+- [matter:2020-10-20-6T](matter-2020-10-20-6t-0cef9276.md) `matter:2020-10-20-6T`
+- [matter:2021-05-18-21-244-b7d09958](matter-2021-05-18-21-244-b7d09958-0ca810f4.md) `matter:2021-05-18-21-244-b7d09958`
+- [matter:2021-06-22-21-436-2b6f02ae](matter-2021-06-22-21-436-2b6f02ae-0c312452.md) `matter:2021-06-22-21-436-2b6f02ae`
+- [matter:2022-03-22-22-545-25f284bd](matter-2022-03-22-22-545-25f284bd-0c3bd2d8.md) `matter:2022-03-22-22-545-25f284bd`
+- [matter:2022-10-18-22-1796-dc912059](matter-2022-10-18-22-1796-dc912059-0cb8fb99.md) `matter:2022-10-18-22-1796-dc912059`
+- [matter:2022-12-06-22-2143-91b93fa5](matter-2022-12-06-22-2143-91b93fa5-0c85a6b2.md) `matter:2022-12-06-22-2143-91b93fa5`
+- [matter:2023-06-06-23-0843-92364e4d](matter-2023-06-06-23-0843-92364e4d-0cf3c485.md) `matter:2023-06-06-23-0843-92364e4d`
+- [matter:2024-04-09-24-485-2e3676b0](matter-2024-04-09-24-485-2e3676b0-0cd22b5d.md) `matter:2024-04-09-24-485-2e3676b0`
+- [matter:2024-06-04-24-864-8e7cfa2d](matter-2024-06-04-24-864-8e7cfa2d-0cf8bca3.md) `matter:2024-06-04-24-864-8e7cfa2d`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2019-01-29-15a-979e85cf-0ca1805d.md) `matter:2019-01-29-15a-979e85cf`
+- [SET MATTER 10:00 AM Director of Planning, Building and Environmental Services and Deputy Fire Chief to provide discussion and recommendations on rule changes pu](matter-2022-10-18-22-1835-dcc06a0e-0c29432f.md) `matter:2022-10-18-22-1835-dcc06a0e`

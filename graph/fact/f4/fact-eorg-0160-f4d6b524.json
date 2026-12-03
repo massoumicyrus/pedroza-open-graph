@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0160",
+ "type": "fact",
+ "name": "sos_status",
+ "md": "graph/fact/f4/fact-eorg-0160-f4d6b524.md",
+ "json": "graph/fact/f4/fact-eorg-0160-f4d6b524.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f4/fact-eorg-0160-f4d6b524.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0160",
+  "name": "sos_status",
+  "observed_at": "",
+  "predicate": "sos_status",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4770",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Active",
+  "src": "https://www.bizapedia.com/intel-llc.html | objects.jsonl id=company:intel props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:intel",
+  "text": "Active",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0160",
+   "object": "Active",
+   "predicate": "sos_status",
+   "source": "https://www.bizapedia.com/intel-llc.html | objects.jsonl id=company:intel props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:intel"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:intel",
+     "name": "Intel",
+     "path": "graph/company/company-intel-8629caa0.json",
+     "edge_id": "edge:36bf6275d7418b27abd0db01f629b8fd283bc77743d3b560905b28a3be7d087c",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

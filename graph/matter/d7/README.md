@@ -1,0 +1,47 @@
+# matter, group d7
+
+43 objects.
+
+- [1:30 PM](matter-2019-04-16-9b-537f43c8-d7a47b3c.md) `matter:2019-04-16-9b-537f43c8`
+- [Adopt a Resolution establishing the Fiscal Year 2024-25 appropriation limit and revenues subject to the limit for the Lake Berryessa Resort Improvement District](matter-2024-09-24-24-1473-662d683e-d7760fea.md) `matter:2024-09-24-24-1473-662d683e`
+- [Approval of Third Amendment to City-NRWS Agreement (Agreement No. 8687)](matter-2014-07-22-hist-11125-1dddc8a5-d7ea077f.md) `matter:2014-07-22-hist-11125-1dddc8a5`
+- [Approval to Submit CalRecycle Organics Grant for Fiscal Year 2014/2015](matter-2014-07-22-hist-11263-0c4dae2b-d74da21c.md) `matter:2014-07-22-hist-11263-0c4dae2b`
+- [Approve and authorize Purchase and Sale Agreement No 250246B (FC) for the acquisition of one Temporary Construction Easement on APN 044-220-018 owned James Ray ](matter-2024-11-26-24-1892-a2ed57e9-d7a39a3f.md) `matter:2024-11-26-24-1892-a2ed57e9`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 190229B with B.I. Incorporated to modify t](matter-2021-06-22-21-489-c88eb425-d7ba0e51.md) `matter:2021-06-22-21-489-c88eb425`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representative: Alice Hughey, Acting](matter-2015-09-15-15b-c128ea45-d725e4f4.md) `matter:2015-09-15-15b-c128ea45`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-220-017 Negotiating Party: Richard Thomasser, Flood District Mana](matter-2024-05-14-24-741-eb6adf9b-d7bcb214.md) `matter:2024-05-14-24-741-eb6adf9b`
+- [County Executive Officer requests appointment of the following applicant to serve on the Napa County Commission on Aging, with the term of office to commence im](matter-2018-10-09-6l-d01f88c3-d7adaa6b.md) `matter:2018-10-09-6l-d01f88c3`
+- [County Executive Officer requests the following actions regarding the Napa County Wildlife Conservation Commission: 1. The appointment of one of the following a](matter-2022-03-22-22-451-b88ac94d-d7585cd6.md) `matter:2022-03-22-22-451-b88ac94d`
+- [County Executive Officer will provide a report on the pending future agenda items listed below and seek direction from the Board for each item: Update on Bird C](matter-2020-10-27-10a-9f2b46cd-d7b5607e.md) `matter:2020-10-27-10a-9f2b46cd`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign agreements related to homelessness services in Napa County: 1](matter-2015-10-20-6d-eb1be8a7-d7dfda5c.md) `matter:2015-10-20-6d-eb1be8a7`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign an Inter-County Agreement among Napa, Sonoma and Marin Counti](matter-2015-05-05-6f-b10ba53b-d7d93623.md) `matter:2015-05-05-6f-b10ba53b`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Agreement No. 8549 with the California Departm](matter-2020-04-14-6a-3901ea00-d73d3d7a.md) `matter:2020-04-14-6a-3901ea00`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the Chair to sign Agreement No. 8641 with the State of Cali](matter-2022-01-11-21-1431-34183d7e-d7b69dc0.md) `matter:2022-01-11-21-1431-34183d7e`
+- [Director of Public Works and County Executive Officer to provide update on the Replacement Jail Project (Project).](matter-2020-05-05-10b-aaef039b-d7583b69.md) `matter:2020-05-05-10b-aaef039b`
+- [Director of Public Works Request the following actions regarding the “Napa County Replacement Detention Facility Project” PW 20-100: 1. Award of the contract fo](matter-2022-10-18-22-1891-f3c50150-d78af3e8.md) `matter:2022-10-18-22-1891-f3c50150`
+- [Director of Public Works requests approval of Budget Transfer No. DPWO60 for the following (4/5 vote required): 1 . Increase appropriations by $429,000 in Oakvi](matter-2018-04-10-6s-941d5573-d742b7a1.md) `matter:2018-04-10-6s-941d5573`
+- [Director of Public Works requests the Board to authorize and to direct the Director or designee to issue a notice of termination of Napa County Agreement No. 66](matter-2018-08-28-6n-e2ce9a55-d7d88c06.md) `matter:2018-08-28-6n-e2ce9a55`
+- [Interim County Executive Officer requests authorization for out of state travel for Supervisor Alfredo Pedroza to attend the National Association of Latino Elec](matter-2023-06-27-23-1183-bc89b209-d73fdde7.md) `matter:2023-06-27-23-1183-bc89b209`
+- [matter:2015-04-07-9B](matter-2015-04-07-9b-d7800f62.md) `matter:2015-04-07-9B`
+- [matter:2017-06-20-6dd-ac28ec58](matter-2017-06-20-6dd-ac28ec58-d783c54d.md) `matter:2017-06-20-6dd-ac28ec58`
+- [matter:2017-08-15-6b-fbc85dba](matter-2017-08-15-6b-fbc85dba-d71c3f72.md) `matter:2017-08-15-6b-fbc85dba`
+- [matter:2018-03-20-6AA](matter-2018-03-20-6aa-d75e2fd6.md) `matter:2018-03-20-6AA`
+- [matter:2018-05-08-6A](matter-2018-05-08-6a-d7f21c64.md) `matter:2018-05-08-6A`
+- [matter:2019-02-12-6B](matter-2019-02-12-6b-d735ff98.md) `matter:2019-02-12-6B`
+- [matter:2019-02-26-6I](matter-2019-02-26-6i-d7a7cecb.md) `matter:2019-02-26-6I`
+- [matter:2019-03-19-6B](matter-2019-03-19-6b-d7172be0.md) `matter:2019-03-19-6B`
+- [matter:2019-07-09-6B](matter-2019-07-09-6b-d7cbfaae.md) `matter:2019-07-09-6B`
+- [matter:2019-08-27-10B](matter-2019-08-27-10b-d7e44b21.md) `matter:2019-08-27-10B`
+- [matter:2019-09-10-6T](matter-2019-09-10-6t-d7f75c4a.md) `matter:2019-09-10-6T`
+- [matter:2019-10-22-6M](matter-2019-10-22-6m-d745ba6f.md) `matter:2019-10-22-6M`
+- [matter:2020-07-28-9B](matter-2020-07-28-9b-d71ed12c.md) `matter:2020-07-28-9B`
+- [matter:2020-11-10-9E](matter-2020-11-10-9e-d703edef.md) `matter:2020-11-10-9E`
+- [matter:2023-06-27-23-1093](matter-2023-06-27-23-1093-d74b3a95.md) `matter:2023-06-27-23-1093`
+- [matter:2024-01-09-23-1950-0ba67b8d](matter-2024-01-09-23-1950-0ba67b8d-d752385f.md) `matter:2024-01-09-23-1950-0ba67b8d`
+- [matter:2024-04-09-24-474-2c3cbd8b](matter-2024-04-09-24-474-2c3cbd8b-d74e7d58.md) `matter:2024-04-09-24-474-2c3cbd8b`
+- [matter:2024-12-17-24-1977](matter-2024-12-17-24-1977-d722ca14.md) `matter:2024-12-17-24-1977`
+- [Presentation of a Proclamation to Greg Clark, Agricultural Commissioner/Sealer of Weights and Measures, declaring March 1-7, 2015 as "Weights and Measures Week"](matter-2015-03-03-4b-06b1ae25-d7b47b02.md) `matter:2015-03-03-4b-06b1ae25`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes District Manager requests opening the Public Hearing to accept testimony on the Fiscal Year 2021-22 budget with a total appro](matter-2021-06-15-21-555-5fabfd49-d7f9f35e.md) `matter:2021-06-15-21-555-5fabfd49`
+- [Second reading and adoption of an ordinance approving the Design Guidelines for the Napa Pipe Project.](matter-2015-02-10-6z-e6ae9349-d7027d09.md) `matter:2015-02-10-6z-e6ae9349`
+- [SET MATTER 10:30 A.M. - 30 Minutes County Executive Officer requests the Board receive an annual report from representatives of the Unincorporated Napa Valley T](matter-2021-12-14-21-1270-8c66a882-d7f2aff5.md) `matter:2021-12-14-21-1270-8c66a882`
+- [Treasurer-Tax Collector requests Board permission to absent himself from the State for 31 days pursuant to Government Code Section 1063 due to a pre-scheduled t](matter-2019-04-23-6q-faba1334-d7875620.md) `matter:2019-04-23-6q-faba1334`

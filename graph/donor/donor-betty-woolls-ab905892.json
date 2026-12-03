@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:betty-woolls",
+ "type": "donor",
+ "name": "Betty Woolls",
+ "md": "graph/donor/donor-betty-woolls-ab905892.md",
+ "json": "graph/donor/donor-betty-woolls-ab905892.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-betty-woolls-ab905892.json",
+ "aliases": [
+  "person:betty-woolls"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "donor:betty-woolls",
+  "kind": "donor",
+  "name": "Betty Woolls",
+  "props": {
+   "merged_alias_ids": [
+    "person:betty-woolls"
+   ],
+   "note": "County committee donor; printed forms: Betty Woolls"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:819",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:771c88624c61a26632a1aea657772aa260b0734e21a04f42d66617b68dd20f54",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:5bf0a3df649ada6e66f62e8f9bd31be4ce229e279fc852bd1166008e0ab4931d",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:EPPL-00215",
+     "name": "role_or_description",
+     "path": "graph/fact/28/fact-eppl-00215-28a42630.json",
+     "edge_id": "edge:40a61813afae9224a403dbbdd7a8bfa35e56d9b14b2d58ba4753a87b6f90fd93",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:sha256:068bfc72968ddcb99544b8ba84d275e9084e4fdcf1b4a84acd3d707e76151aaa",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/23/fact-sha256-068bfc72968ddcb99544b8ba84d275e9084e4fdcf1b4a84a-23bc6c78.json",
+     "edge_id": "edge:1c97a49c87f6f08a4ea8a9516c8108374b3e44f1523aee6e6479bf3631a0a7a0",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

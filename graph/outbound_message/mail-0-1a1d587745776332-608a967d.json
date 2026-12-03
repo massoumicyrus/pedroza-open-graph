@@ -1,0 +1,97 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "mail:0:1a1d587745776332",
+ "type": "outbound_message",
+ "name": "mail:0:1a1d587745776332",
+ "md": "graph/outbound_message/mail-0-1a1d587745776332-608a967d.md",
+ "json": "graph/outbound_message/mail-0-1a1d587745776332-608a967d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/outbound_message/mail-0-1a1d587745776332-608a967d.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-13T15:29:46.000Z",
+  "attachment_metadata": [],
+  "body_ref": "sha256:1c935e6214e039238f2d49ecae735d4ba81ad217c20ed4d8abefbaf389bf22ef",
+  "cc": "",
+  "date_note": "Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:27.560Z",
+    "previous_hash": "beb6be05c52142f1af875e5323a66926284b5b9c25736529f609192cf189c58c",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:48:59.127Z",
+    "previous_hash": "582593321ca6a13e9b458114c8d5d944cfdc094abe6b4aac84d1e0fd7825857d",
+    "reason": "Reconcile current evidence dates and missing request-return edges."
+   }
+  ],
+  "id": "mail:0:1a1d587745776332",
+  "labels": [
+   "SENT"
+  ],
+  "name": "mail:0:1a1d587745776332",
+  "observed_at": null,
+  "observed_request_state": "Sent — provider message observed",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "source_id": "source:mail:0:1a1d587745776332"
+   }
+  ],
+  "provider_message_id": "1a1d587745776332",
+  "public_text": "To the California Fair Political Practices Commission records custodian:\n\nPlease provide the public records the Commission can release for case 2022-00267, if that case number is confirmed, including any public complaint or charging document, public correspondence/transmittals, final orders or disposition and releasable exhibits. Separately please provide public Form 700 receipt/filing indexes and missing Commission-held annual, assuming/leaving-office filings for Alfredo Pedroza’s City, County or regional roles from 2012–2025, plus any public role-related advisory opinions or Form 803 filings indexed under his name. Links to complete public records are welcome. Exclude confidential investigation records and private complainant information.\n\nPlease acknowledge receipt and provide a tracking number. Please provide existing, reasonably segregable, nonexempt electronic records in the native or routinely exported format where available. Exact links to complete records are welcome. Please identify any withheld categories and the basis for withholding, and refer me to the correct custodian for records you do not hold. No fees are authorized. If a fee might apply, please give an estimate and a free electronic or inspection alternative before incurring any charge. Please omit nonpublic personal information and produce readily available records in batches where practical. This request does not seek a new report or custom programming.\n\nThank you,\nCyrus Massoumi\n[email omitted]",
+  "recipient": "CPRA@fppc.ca.gov",
+  "representation": "text/plain",
+  "request_id": "request:california-fair-political-practices-commission:PX-15",
+  "sender": "Cyrus Massoumi <cc@llmasos.com>",
+  "source_id": "source:mail:0:1a1d587745776332",
+  "subject": "California Public Records Act request PX-15 — Public records of case 2022-00267 and office-specific disclosures",
+  "type": "outbound_message",
+  "verified_at": "2026-11-16T08:48:57.919Z",
+  "visibility": "public"
+ },
+ "out": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:california-fair-political-practices-commission:PX-15",
+     "name": "Public records of case 2022-00267 and office-specific disclosures",
+     "path": "graph/public_records_request/request-california-fair-political-practices-commission-px-15-2610241d.json",
+     "edge_id": "edge:ff1f65b6763c90da8996c4076fa8ba51a775a919eeddf36b40012707bc53b3ac",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:751d79d9085161cdac92746f421e93ce1766e860331e9beb9c52166a1ca41536",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:1c935e6214e039238f2d49ecae735d4ba81ad217c20ed4d8abefbaf389bf22ef",
+     "name": "Source content 1c935e6214e0",
+     "path": "graph/source_content/dd/sha256-1c935e6214e039238f2d49ecae735d4ba81ad217c20ed4d8abefb-ddac70b1.json",
+     "edge_id": "edge:eb54a11dd859ac01c4d70957e0d9317eae87e6f98175385fd3cabc284957505c",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

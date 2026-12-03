@@ -1,0 +1,88 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agency:napa-county-fire-department",
+ "type": "agency",
+ "name": "Napa County Fire Department",
+ "md": "graph/agency/agency-napa-county-fire-department-3ebfb25d.md",
+ "json": "graph/agency/agency-napa-county-fire-department-3ebfb25d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency/agency-napa-county-fire-department-3ebfb25d.json",
+ "aliases": [
+  "agency-napa-fire"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "agency:napa-county-fire-department",
+  "kind": "agency",
+  "name": "Napa County Fire Department",
+  "props": {
+   "appearances_stories": "1",
+   "lanes": [
+    "d"
+   ],
+   "merged_alias_ids": [
+    "agency-napa-fire"
+   ],
+   "props": {
+    "appearances_stories": "1",
+    "lanes": [
+     "d"
+    ],
+    "merged_alias_ids": [
+     "agency-napa-fire"
+    ]
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:288",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agency",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "Fire Administrator": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:david-shew",
+     "name": "David Shew",
+     "path": "graph/person/a9/person-david-shew-a92bb129.json",
+     "edge_id": "edge:2bd3bbb166b5db39a3332bdba41373044baf95bdd6a883d757340ba0a72a2df8",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:AT01-F004",
+     "name": "alias_of",
+     "path": "graph/fact/88/fact-at01-f004-8888c835.json",
+     "edge_id": "edge:8f1498fe55ec41bb80ef32891a69974609b65be0c460b25b32237169787f57ec",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:sha256:358a396ad3b10cce76f1810a843842d0b15bb6dc9fb7e1afe9475b284fb2da42",
+     "name": "fact:sha256:358a396ad3b10cce76f1810a843842d0b15bb6dc9fb7e1afe9475b284fb2da42",
+     "path": "graph/fact/40/fact-sha256-358a396ad3b10cce76f1810a843842d0b15bb6dc9fb7e1af-40bf98cb.json",
+     "edge_id": "edge:cda20c1eccb2bc3994dc7bfd6100148a8edaa4c429dd5a7ed73ed07c3078d713",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:af234bab6f2ce2556ca36c2149d71e2c30472b524d028a1359fb86ce811a7ca5",
+     "name": "fact:sha256:af234bab6f2ce2556ca36c2149d71e2c30472b524d028a1359fb86ce811a7ca5",
+     "path": "graph/fact/20/fact-sha256-af234bab6f2ce2556ca36c2149d71e2c30472b524d028a13-2058f1ba.json",
+     "edge_id": "edge:56db764aba01bd5837fa03e8db1359595dd7eed6afcf158f915270de59df5900",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

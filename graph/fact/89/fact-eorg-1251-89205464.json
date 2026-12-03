@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1251",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/89/fact-eorg-1251-89205464.md",
+ "json": "graph/fact/89/fact-eorg-1251-89205464.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/89/fact-eorg-1251-89205464.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1251",
+  "name": "entity_type",
+  "observed_at": "2008-09-05",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5861",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Limited Liability Company - Out of State",
+  "src": "https://www.bizapedia.com/ross-aviation-llc.html | objects.jsonl id=company-ross-aviation props.sos_* (match=AMBIGUOUS)",
+  "subject": "company-ross-aviation",
+  "text": "Limited Liability Company - Out of State",
+  "type": "fact",
+  "value": {
+   "date": "2008-09-05",
+   "grade": "LEAD",
+   "id": "EORG-1251",
+   "object": "Limited Liability Company - Out of State",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/ross-aviation-llc.html | objects.jsonl id=company-ross-aviation props.sos_* (match=AMBIGUOUS)",
+   "subject": "company-ross-aviation"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-ross-aviation",
+     "name": "Ross Aviation",
+     "path": "graph/company/company-ross-aviation-f7428b32.json",
+     "edge_id": "edge:9b189bac3642f9929b9835d187d3e4c95b550bd35f96368fcf15f3f37d17ace5",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

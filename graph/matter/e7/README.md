@@ -1,0 +1,52 @@
+# matter, group e7
+
+48 objects.
+
+- [9:15 AM Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County meeting (see IHSS Minutes).](matter-2018-06-19-9j-53527541-e734568b.md) `matter:2018-06-19-9j-53527541`
+- [Adopt a Resolution continuing the State of Local Emergency due to pervasive tree mortality in Napa County. (No Fiscal Impact; Discretionary)](matter-2024-04-09-24-588-9a12e7d8-e78c50a5.md) `matter:2024-04-09-24-588-9a12e7d8`
+- [Adopt a Resolution of the fiscal year 2024-25 recommended budget for Napa County Groundwater Sustainability Agency (NCGSA). (Fiscal Impact: Revenues of $2,508,0](matter-2024-06-25-24-1098-c6221c5d-e7700c86.md) `matter:2024-06-25-24-1098-c6221c5d`
+- [Adopt an Ordinance amending Napa County’s Contract with the Board of Administration of the California Public Employees’ Retirement System (CalPERS). (No Fiscal ](matter-2024-09-10-24-1455-cc33d80c-e745ccee.md) `matter:2024-09-10-24-1455-cc33d80c`
+- [Appointments to the Housing Authority of the City of Napa](matter-2014-09-16-hist-11304-d586a6e7-e778bd89.md) `matter:2014-09-16-hist-11304-d586a6e7`
+- [Approval of minutes from the December 19, 2023 regular meeting.](matter-2024-01-09-24-01-f067e9cf-e7db81cb.md) `matter:2024-01-09-24-01-f067e9cf`
+- [Commissioner Appreciation for Robert Peralta](matter-2014-10-07-hist-11417-79bf1eee-e7c16ca7.md) `matter:2014-10-07-hist-11417-79bf1eee`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (One case) Closed session hel](matter-2016-05-24-15b-23873940-e77532de.md) `matter:2016-05-24-15b-23873940`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (1 case) Closed se](matter-2015-01-13-15a-bea0c6b4-e7d9f880.md) `matter:2015-01-13-15a-bea0c6b4`
+- [CONFERENCE WITH LEGAL COUNSEL-EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Guillermo Castillas v County of Napa, et al. Napa County](matter-2022-08-09-22-1395-7e707e6e-e7a0f920.md) `matter:2022-08-09-22-1395-7e707e6e`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 2030 Airport Road, Napa, CA 94558 Agency Negotiator: Steve Lederer, Directo](matter-2017-07-18-15a-fe2df2bf-e7136cee.md) `matter:2017-07-18-15a-fe2df2bf`
+- [CONSENT ITEMS](matter-2021-12-07-x-fc4f4698-e73027b7.md) `matter:2021-12-07-x-fc4f4698`
+- [County Executive Officer requests the Board appoint Neha Hoskins as Clerk of the Board of Supervisors, effective June 26, 2021.](matter-2021-07-13-21-658-3d140371-e797a10d.md) `matter:2021-07-13-21-658-3d140371`
+- [County Fire Chief requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No.170397B-17 (formerly Agreement No. 8449-1) with J](matter-2017-06-06-6c-656e7542-e79e173a.md) `matter:2017-06-06-6c-656e7542`
+- [Deputy County Fire Chief requests the following actions in purchasing two (2) Self Contained Breathing Apparatus (SCBA) Fit Testing Systems (4/5 vote required);](matter-2023-04-04-23-0374-2e21cc64-e7df715c.md) `matter:2023-04-04-23-0374-2e21cc64`
+- [Director of Housing and Intergovernmental Affairs requests the following from the Special Projects Fund for the production of Arts in April:Approval of a one-ti](matter-2015-10-06-6m-eeb60be1-e71b7884.md) `matter:2015-10-06-6m-eeb60be1`
+- [Director of Human Resources requests adoption of a Resolution amending the Departmental Allocation List for the Human Resources Division of the County Executive](matter-2022-11-08-22-1963-ce0d49e5-e71c6abd.md) `matter:2022-11-08-22-1963-ce0d49e5`
+- [Director of Human Resources requests approval of and authorization for the Chair to sign an agreement with The Centre for Organizational Effectiveness with a ma](matter-2022-10-04-22-1819-cf778c15-e75f8997.md) `matter:2022-10-04-22-1819-cf778c15`
+- [Director of Planning, Building and Environmental Services and County Fire Chief request approval of and authorization for the Chair to sign written comments to ](matter-2022-01-11-21-1427-c014d9c5-e78341d9.md) `matter:2022-01-11-21-1427-c014d9c5`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-12-20-6t-c0289cfc-e779914c.md) `matter:2016-12-20-6t-c0289cfc`
+- [Director of Public Works requests approval of plans and specifications for "East Central Paving Project," RDS 21-25, authorization to advertise for sealed bids,](matter-2021-06-08-21-379-dfde0ded-e773a28d.md) `matter:2021-06-08-21-379-dfde0ded`
+- [Director of Public Works requests the following actions related to the Milliken-Sacro-Tulocay (MST) Recycled Water Project: 1. Approval and authorization for th](matter-2023-02-07-23-0093-f87e25b6-e79c5c14.md) `matter:2023-02-07-23-0093-f87e25b6`
+- [District Engineer requests approval of Budget Transfer No. LBR005 increasing appropriations by $6,613 in the Operations budget from funds remaining in the Capit](matter-2021-06-08-21-369-a43b0b5e-e7275ec3.md) `matter:2021-06-08-21-369-a43b0b5e`
+- [District Manager requests approval for the Chairperson, or in their absence the Vice Chairperson, to sign a letter indicating the District’s willingness to ente](matter-2021-08-17-21-760-42d216ba-e70aa8fd.md) `matter:2021-08-17-21-760-42d216ba`
+- [Interim County Executive Officer and Chief Probation Officer request the appointment of Christine McMillan to represent Interested Citizen Representing Victims ](matter-2023-07-18-23-0795-8f83d2fc-e7a3c8f9.md) `matter:2023-07-18-23-0795-8f83d2fc`
+- [matter:2015-10-20-10B](matter-2015-10-20-10b-e7c0127d.md) `matter:2015-10-20-10B`
+- [matter:2016-03-08-9A](matter-2016-03-08-9a-e7f257dc.md) `matter:2016-03-08-9A`
+- [matter:2017-05-09-6DD](matter-2017-05-09-6dd-e7ac612b.md) `matter:2017-05-09-6DD`
+- [matter:2017-10-24-6f-6bebe4b7](matter-2017-10-24-6f-6bebe4b7-e7a8e34c.md) `matter:2017-10-24-6f-6bebe4b7`
+- [matter:2017-12-19-6G](matter-2017-12-19-6g-e78aa2a2.md) `matter:2017-12-19-6G`
+- [matter:2018-04-24-6A](matter-2018-04-24-6a-e7c5e8e0.md) `matter:2018-04-24-6A`
+- [matter:2019-04-09-6E](matter-2019-04-09-6e-e7b16dae.md) `matter:2019-04-09-6E`
+- [matter:2019-04-09-6K](matter-2019-04-09-6k-e7ddf735.md) `matter:2019-04-09-6K`
+- [matter:2019-05-07-6B](matter-2019-05-07-6b-e79f7e45.md) `matter:2019-05-07-6B`
+- [matter:2019-06-18-6KK](matter-2019-06-18-6kk-e790ddab.md) `matter:2019-06-18-6KK`
+- [matter:2020-03-24-6L](matter-2020-03-24-6l-e7fc3c9e.md) `matter:2020-03-24-6L`
+- [matter:2020-06-09-9E](matter-2020-06-09-9e-e72d01ec.md) `matter:2020-06-09-9E`
+- [matter:2021-06-08-21-387-c6938adf](matter-2021-06-08-21-387-c6938adf-e7f169f7.md) `matter:2021-06-08-21-387-c6938adf`
+- [matter:2021-06-15-21-467-f54bb999](matter-2021-06-15-21-467-f54bb999-e71971d5.md) `matter:2021-06-15-21-467-f54bb999`
+- [matter:2021-09-14-21-790-61239710](matter-2021-09-14-21-790-61239710-e713161c.md) `matter:2021-09-14-21-790-61239710`
+- [matter:2024-05-21-24-312](matter-2024-05-21-24-312-e7b1241f.md) `matter:2024-05-21-24-312`
+- [matter:2024-06-24-24-1096-3edc9e56](matter-2024-06-24-24-1096-3edc9e56-e7a2b500.md) `matter:2024-06-24-24-1096-3edc9e56`
+- [PUBLIC HEARING - Introduction of Ordinance Introduction and intention to adopt an Ordinance amending Chapter 8.80 (Disaster Recovery) to extend the effective da](matter-2024-12-17-24-2021-fa7925d5-e70a13ab.md) `matter:2024-12-17-24-2021-fa7925d5`
+- [PUBLIC HEARING 9:00 AM - Fiscal Year 2024-25 Recommended Budget Continuation of Public Hearing from June 10, 2024 to accept testimony on the Fiscal Year 2024-25](matter-2024-06-11-24-778-1861fcef-e7850868.md) `matter:2024-06-11-24-778-1861fcef`
+- [PUBLIC HEARING 9:00 AM - Richards Boundary Petition County Executive Officer recommends that the Board of Supervisors hold a hearing on the boundary change prop](matter-2023-11-28-23-1911-86071251-e7c4aaa5.md) `matter:2023-11-28-23-1911-86071251`
+- [Recess to the Board of Equalization special meeting (See BOE Minutes).](matter-2015-01-27-9b-75dc854a-e75cad82.md) `matter:2015-01-27-9b-75dc854a`
+- [Registrar of Voters requests adoption of a resolution calling a special election of the San Francisco Bay Restoration Authority for Measure “AA” to impose a par](matter-2016-03-08-6w-c6bd9429-e7d3e031.md) `matter:2016-03-08-6w-c6bd9429`
+- [Second Reading and Final Adoption of an Ordinance for Materials Diversion Facility Pre-zone and Annexation.](matter-2012-12-04-hist-8174-771e29dd-e780abb3.md) `matter:2012-12-04-hist-8174-771e29dd`

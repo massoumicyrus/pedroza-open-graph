@@ -1,0 +1,104 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org-napa-valley-vintners-community-health-center",
+ "type": "organization",
+ "name": "Napa Valley Vintners Community Health Center",
+ "md": "graph/organization/63/org-napa-valley-vintners-community-health-center-6324e628.md",
+ "json": "graph/organization/63/org-napa-valley-vintners-community-health-center-6324e628.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/63/org-napa-valley-vintners-community-health-center-6324e628.json",
+ "aliases": [],
+ "record": {
+  "aliases": "NVV Community Health Center",
+  "evidence_status": "source_reported_entity",
+  "id": "org-napa-valley-vintners-community-health-center",
+  "identity_status": "source_registry_identity",
+  "name": "Napa Valley Vintners Community Health Center",
+  "ontology": "09 OLE Health",
+  "provenance": [
+   {
+    "locator": "canonical_name and entity_type",
+    "source_id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:18083"
+   }
+  ],
+  "roles_as_reported": "Related organization on OLE Health's Schedule R (EIN 68-0467715): leases healthcare facilities to OLE Health at a flat $120,000/yr (FYE2023-2025). President of record: Richard E. Walton. Napa Valley Vintners built the [street address omitted] facility and gifted the building to OLE Health in Aug 2022 (valued $17M).",
+  "source_entity_type": "nonprofit organization (facility lessor)",
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "classified_as": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ontology:pedroza:7e74babfd156c43e",
+     "name": "09 OLE Health",
+     "path": "graph/ontology/ontology-pedroza-7e74babfd156c43e-ae9c2dc5.json",
+     "edge_id": "edge:0f16bff3b172f085a9e783d3a3c9553e86ba23fa12612f0853c0db0b38b89961",
+     "evidence_status": null
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:e9a9f7c0df0c721772a2ea96afe4e8391b669896492ea6d41e6f7e472e0088f6",
+     "evidence_status": null
+    }
+   ]
+  },
+  "leases_facilities_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "thing:pedroza-source-label:964dba9357b14cc90d22",
+     "name": "OLE Health",
+     "path": "graph/thing/thing-pedroza-source-label-964dba9357b14cc90d22-a432c593.json",
+     "edge_id": "edge:f79c224a659eae8fee01de80f376de8ae45624979e051894fcf5f6a84a33d405",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:18083",
+     "name": "WAR ROOM — entity registry",
+     "path": "graph/_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9#row-18083",
+     "edge_id": "edge:04ac9e608ffaee58d62e6e263c2ebcf346a39b874b5491ea2f2d3c14b02490ed",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "payer_as_reported": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:17396",
+     "name": "WAR ROOM — money ledger",
+     "path": "graph/_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7#row-17396",
+     "edge_id": "edge:74fff2a4a4191a1010dfc0472ea2b49ff87ab2b6c734ac75cf03273380ef02e5",
+     "evidence_status": "source_reported_label"
+    },
+    {
+     "id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:17396",
+     "name": "WAR ROOM — money ledger",
+     "path": "graph/_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9#row-17396",
+     "edge_id": "edge:9f10020c465754a5da3b0cce8dc2829d68712e8e5ab7226968bd82f390558fae",
+     "evidence_status": "source_reported_label"
+    }
+   ]
+  }
+ }
+}

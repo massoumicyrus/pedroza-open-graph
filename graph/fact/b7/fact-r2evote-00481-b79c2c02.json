@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00481",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/b7/fact-r2evote-00481-b79c2c02.md",
+ "json": "graph/fact/b7/fact-r2evote-00481-b79c2c02.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b7/fact-r2evote-00481-b79c2c02.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00481",
+  "name": "board_action_recorded",
+  "observed_at": "2016-04-19",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:14056",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to: 1) Move $10.5 million from Fiscal Uncertainty in the General Fund to the Jail Construction reserve in Accumulated Capital Outlay; and 2) Subordinate the General Reserve funding requirement to the Fiscal Reserve Uncertainty funding requirement as long as the declaration of an emergency remains in place.; motion passed",
+  "src": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=3314 | lane1-bos-2015-2016.jsonl date=2016-04-19 file=10B",
+  "subject": "matter:2016-04-19-10B",
+  "text": "to: 1) Move $10.5 million from Fiscal Uncertainty in the General Fund to the Jail Construction reserve in Accumulated Capital Outlay; and 2) Subordinate the General Reserve funding requirement to the Fiscal Reserve Uncertainty funding requirement as long as the declaration of an emergency remains in place.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2016-04-19",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00481",
+   "object": "to: 1) Move $10.5 million from Fiscal Uncertainty in the General Fund to the Jail Construction reserve in Accumulated Capital Outlay; and 2) Subordinate the General Reserve funding requirement to the Fiscal Reserve Uncertainty funding requirement as long as the declaration of an emergency remains in place.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=3314 | lane1-bos-2015-2016.jsonl date=2016-04-19 file=10B",
+   "subject": "matter:2016-04-19-10B"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2016-04-19-10B",
+     "name": "matter:2016-04-19-10B",
+     "path": "graph/matter/3a/matter-2016-04-19-10b-3afc0c5e.json",
+     "edge_id": "edge:c6bc7b00015815e86d17c242b6d1233f199fca533a1ba7ea763156199b11686f",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

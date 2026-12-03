@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:dave-whitmer",
+ "type": "person",
+ "name": "Dave Whitmer",
+ "md": "graph/person/0d/person-dave-whitmer-0d80a452.md",
+ "json": "graph/person/0d/person-dave-whitmer-0d80a452.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/0d/person-dave-whitmer-0d80a452.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:dave-whitmer",
+  "kind": "person",
+  "name": "Dave Whitmer",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B5-021"
+    ],
+    "degree_out": [
+     {
+      "name": "Napa Valley Farmworker Foundation",
+      "rel": "Secretary of the Board",
+      "source_url": "http://www.farmworkerfoundation.org/board-of-directors"
+     },
+     {
+      "name": "Napa County",
+      "rel": "former Agricultural Commissioner",
+      "source_url": "https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/12-17-2013/4A.pdf"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Napa County Agricultural Commissioner / Sealer of Weights and Measures; retired December 2013 after 33 years with the county; succeeded by Greg Clark; led the European grapevine moth eradication program (2009–2016)",
+      "source_url": "https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/12-17-2013/4A.pdf"
+     }
+    ],
+    "links": [
+     {
+      "title": "Napa County Board of Supervisors retirement proclamation for Dave Whitmer (Dec 17, 2013)",
+      "type": "filing",
+      "url": "https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/12-17-2013/4A.pdf"
+     },
+     {
+      "title": "Napa Valley Farmworker Foundation — board of directors",
+      "type": "other",
+      "url": "http://www.farmworkerfoundation.org/board-of-directors"
+     }
+    ],
+    "searches": [
+     "Dave Whitmer Napa County Agricultural Commissioner retirement",
+     "Dave Whitmer Napa Valley Farmworker Foundation board"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:522",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "Secretary of the Board": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Napa Valley Farmworker Foundation",
+     "name": "Napa Valley Farmworker Foundation",
+     "path": "graph/entity/napa-valley-farmworker-foundation-96dca8e0.json",
+     "edge_id": "edge:6bcf01cf31a375d012d99951e654c5af553a53d65f12f320061b063c6c60bbb7",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "former Agricultural Commissioner": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county",
+     "name": "Napa County",
+     "path": "graph/agency/agency-napa-county-f20d04c8.json",
+     "edge_id": "edge:dcdf97b0dcf08ef7486f7bf8b325fc23e92d9f896d12918f87f42fb9c443018c",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

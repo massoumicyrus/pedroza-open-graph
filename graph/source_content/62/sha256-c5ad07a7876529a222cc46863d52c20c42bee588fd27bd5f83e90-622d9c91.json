@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:c5ad07a7876529a222cc46863d52c20c42bee588fd27bd5f83e902c82d169dc2",
+ "type": "source_content",
+ "name": "California SOS bizfile",
+ "md": "graph/source_content/62/sha256-c5ad07a7876529a222cc46863d52c20c42bee588fd27bd5f83e90-622d9c91.md",
+ "json": "graph/source_content/62/sha256-c5ad07a7876529a222cc46863d52c20c42bee588fd27bd5f83e90-622d9c91.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/62/sha256-c5ad07a7876529a222cc46863d52c20c42bee588fd27bd5f83e90-622d9c91.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:c5ad07a7876529a222cc46863d52c20c42bee588fd27bd5f83e902c82d169dc2",
+  "name": "California SOS bizfile",
+  "provenance": [
+   {
+    "locator": "content/sha256:c5ad07a7876529a222cc46863d52c20c42bee588fd27bd5f83e902c82d169dc2",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "listed_public_source",
+   "id": "page:https://bizfileonline.sos.ca.gov",
+   "source_registry_rows": [
+    {
+     "row": 9,
+     "tab": "VM Sources Queries"
+    }
+   ],
+   "title": "California SOS bizfile",
+   "type": "web_page",
+   "url": "https://bizfileonline.sos.ca.gov"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:4ddbb8eeccf588460ac9053f27ecbf8bebde20ee280bf24da7d61126453d59fa",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "page:https://bizfileonline.sos.ca.gov",
+     "name": "California SOS bizfile",
+     "path": "graph/web_page/page-https-bizfileonline-sos-ca-gov-250c5f0e.json",
+     "edge_id": "edge:99c4713f9fc93bed499f5fb4d8a2603f4ff93c333283565e1a7492e045df34f6",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:51447185181a6ec05da00d5ddb2167d79d11ed46f787d8de2cc8dc5b19e6a3fd",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

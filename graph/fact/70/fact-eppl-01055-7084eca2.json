@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01055",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/70/fact-eppl-01055-7084eca2.md",
+ "json": "graph/fact/70/fact-eppl-01055-7084eca2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/70/fact-eppl-01055-7084eca2.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01055",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9416",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Placer Title Company",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:keeya-adibi rel=officer_of dst=org:placer-title",
+  "subject": "person:keeya-adibi",
+  "text": "officer_of -> Placer Title Company",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01055",
+   "object": "officer_of -> Placer Title Company",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:keeya-adibi rel=officer_of dst=org:placer-title",
+   "subject": "person:keeya-adibi"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:keeya-adibi",
+     "name": "Keeya Adibi",
+     "path": "graph/person/fe/person-keeya-adibi-fe7eb538.json",
+     "edge_id": "edge:bcb4be697ef5a605ff42dea8afccab537fa391053160d3770da3381d4cb5a2a2",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

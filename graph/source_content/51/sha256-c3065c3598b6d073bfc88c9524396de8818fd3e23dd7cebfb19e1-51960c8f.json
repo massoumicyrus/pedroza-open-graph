@@ -1,0 +1,65 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:c3065c3598b6d073bfc88c9524396de8818fd3e23dd7cebfb19e17e97fa8a32d",
+ "type": "source_content",
+ "name": "Source content c3065c3598b6",
+ "md": "graph/source_content/51/sha256-c3065c3598b6d073bfc88c9524396de8818fd3e23dd7cebfb19e1-51960c8f.md",
+ "json": "graph/source_content/51/sha256-c3065c3598b6d073bfc88c9524396de8818fd3e23dd7cebfb19e1-51960c8f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/51/sha256-c3065c3598b6d073bfc88c9524396de8818fd3e23dd7cebfb19e1-51960c8f.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:c3065c3598b6d073bfc88c9524396de8818fd3e23dd7cebfb19e17e97fa8a32d",
+  "name": "Source content c3065c3598b6",
+  "provenance": [
+   {
+    "locator": "content/sha256:c3065c3598b6d073bfc88c9524396de8818fd3e23dd7cebfb19e17e97fa8a32d",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "custodian": "County filing officer",
+   "domain": "Declared incentives",
+   "drafting_rule": "Existing electronic records; exact IDs/date windows; ask zero-cost existing format; avoid duplicate productions",
+   "id": "G046",
+   "overlap_with_filed": "26-1547",
+   "priority": "P1",
+   "record_class": "Behested payments and amendments",
+   "relation_gained": "official→behested_payment→payor_and_payee",
+   "scope": "Existing local Form 803 filings, payor/payee, dates, official role",
+   "status": "Portal receipts and email sends",
+   "trigger": "Whole tenure; narrowed by decision IDs"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:b8c167451f595a1adfd01f8193299cb8458df2f0211c00255064250416785032",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "acquisition:G046",
+     "name": "Behested payments and amendments",
+     "path": "graph/proposed_evidence_acquisition/acquisition-g046-622f6f7f.json",
+     "edge_id": "edge:1177b9e09af848e0d5c891896cb00643bca6fadaa2ed99c98fed31c4238c9819",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

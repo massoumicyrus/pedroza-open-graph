@@ -1,0 +1,54 @@
+# matter, group d3
+
+50 objects.
+
+- [9:15 AM](matter-2020-06-09-9b-10c2d130-d30b011b.md) `matter:2020-06-09-9b-10c2d130`
+- [Acceptance of donation report for quarter ending December 31, 2023 (No Fiscal Impact; Discretionary)](matter-2024-02-27-24-148-5693cf6b-d3d55590.md) `matter:2024-02-27-24-148-5693cf6b`
+- [Acting Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2015-05-05-4d-e94f38e5-d3764330.md) `matter:2015-05-05-4d-e94f38e5`
+- [Adopt a Resolution authorizing the reissuance of two loans totaling $1,625,000 to the Napa Berryessa Resort Improvement District (NBRID) from the County and app](matter-2024-06-25-24-1126-a441c221-d34d8848.md) `matter:2024-06-25-24-1126-a441c221`
+- [Adopt a Resolution to accept Preliminary Engineer’s Report, approve the service plan, and schedule the public hearing for June 11, 2024, at 2:00 p.m. to levy as](matter-2024-05-21-24-787-dd9eb1d7-d33b94fd.md) `matter:2024-05-21-24-787-dd9eb1d7`
+- [Adopt a Resolution to amend the Table and Index of Classification and the Departmental Allocation List for the Public Works Department, with a 2.0 net increase ](matter-2024-10-29-24-1782-f275aea1-d3ca66fc.md) `matter:2024-10-29-24-1782-f275aea1`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign the Renewal of revenue Agreement No. 17090](matter-2021-05-18-21-284-75d6ae87-d33be247.md) `matter:2021-05-18-21-284-75d6ae87`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests the approval of and authorization for the Chair to sign renewals for the following revenue agr](matter-2022-07-12-22-1355-ca63dbeb-d3954791.md) `matter:2022-07-12-22-1355-ca63dbeb`
+- [Appointment to the NCTPA Active Transportation Advisory Committee](matter-2014-08-05-hist-11268-d807aefd-d3300e99.md) `matter:2014-08-05-hist-11268-d807aefd`
+- [Approve and authorize Amendment No. 5 to Revenue Agreement No. 200130B with California Department of Public Health (CDPH) Special Supplemental Nutrition Program](matter-2024-04-23-24-486-4e80a044-d37c61db.md) `matter:2024-04-23-24-486-4e80a044`
+- [Approve Plans and Specifications for the Dry Creek Road Bridge Replacement Project; authorize for sealed bids and opening of the bids at a time, date, and locat](matter-2024-09-24-24-166-96c0a970-d3151fc0.md) `matter:2024-09-24-24-166-96c0a970`
+- [Auditor-Controller requests the Board accept and instruct the Clerk of the Board to file a report on Community Facilities Districts 2012-1 Milliken-Sarco-Tuloca](matter-2022-12-06-22-2155-50ab2c6f-d3eaf99b.md) `matter:2022-12-06-22-2155-50ab2c6f`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2016-03-01-9a-1b34402d-d37775f6.md) `matter:2016-03-01-9a-1b34402d`
+- [Chief Information Officer requests adoption of a Resolution approving revisions and additions to the Animal Shelter, Airport, and Health and Human Services Agen](matter-2022-11-08-22-1959-8dca4a22-d3ba750b.md) `matter:2022-11-08-22-1959-8dca4a22`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION](matter-2019-11-19-15c-d2eadfb0-d3b51c89.md) `matter:2019-11-19-15c-d2eadfb0`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: APN 032-350-018 Agency negotiator: Bob Minahen, Treasurer Tax Collector Neg](matter-2023-07-18-23-1300-4e8755fb-d3175737.md) `matter:2023-07-18-23-1300-4e8755fb`
+- [County Counsel requests adoption of a resolution adding Section 8K to Part I of the County Policy Manual, delegating settlement authority in certain cases to Na](matter-2016-01-12-6j-fb8bf9bb-d31bdc83.md) `matter:2016-01-12-6j-fb8bf9bb`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-10-04-6e-73332fd2-d319d574.md) `matter:2016-10-04-6e-73332fd2`
+- [Director of Human Resources and District Attorney request adoption of a resolution amending the Departmental Allocation List for the District Attorney’s Office ](matter-2016-02-09-6m-d7a928a1-d3ccb484.md) `matter:2016-02-09-6m-d7a928a1`
+- [Director of Human Resources to introduce new County employees.](matter-2019-08-20-4a-14ae949f-d3dcc648.md) `matter:2019-08-20-4a-14ae949f`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2017-09-12-4a-33ccbdeb-d3d01537.md) `matter:2017-09-12-4a-33ccbdeb`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution providing direction to County staff regarding the County code compli](matter-2018-12-04-10a-8e1967e0-d362e728.md) `matter:2018-12-04-10a-8e1967e0`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the](matter-2016-06-21-6aa-11f97180-d34af5b2.md) `matter:2016-06-21-6aa-11f97180`
+- [Director of Public Works requests the Board take the following actions for the "Juvenile Hall Generator Project," PW 18-01: 1. Determine the engineer's cost est](matter-2018-12-18-6o-ad717416-d3b09074.md) `matter:2018-12-18-6o-ad717416`
+- [Director of Public Works requests the following actions regarding the purchase of eight Capital Assets (4/5 vote required): 1. Approval to establish eight Capit](matter-2023-12-19-23-2010-ff642933-d3558dbf.md) `matter:2023-12-19-23-2010-ff642933`
+- [matter:2015-11-24-6m-75380e07](matter-2015-11-24-6m-75380e07-d3fa6528.md) `matter:2015-11-24-6m-75380e07`
+- [matter:2017-02-07-6Y](matter-2017-02-07-6y-d37dd501.md) `matter:2017-02-07-6Y`
+- [matter:2017-11-21-10B](matter-2017-11-21-10b-d3d6e6d8.md) `matter:2017-11-21-10B`
+- [matter:2017-12-05-6F](matter-2017-12-05-6f-d3bb77b7.md) `matter:2017-12-05-6F`
+- [matter:2018-06-12-9M](matter-2018-06-12-9m-d39e7fec.md) `matter:2018-06-12-9M`
+- [matter:2018-10-16-9C](matter-2018-10-16-9c-d39d1261.md) `matter:2018-10-16-9C`
+- [matter:2019-05-14-10B](matter-2019-05-14-10b-d3d8f575.md) `matter:2019-05-14-10B`
+- [matter:2019-05-21-6C](matter-2019-05-21-6c-d326225b.md) `matter:2019-05-21-6C`
+- [matter:2019-06-18-6R](matter-2019-06-18-6r-d390a74d.md) `matter:2019-06-18-6R`
+- [matter:2019-06-18-6V](matter-2019-06-18-6v-d39ce0d0.md) `matter:2019-06-18-6V`
+- [matter:2019-10-08-6J](matter-2019-10-08-6j-d3b20835.md) `matter:2019-10-08-6J`
+- [matter:2019-12-10-6M](matter-2019-12-10-6m-d3a992c8.md) `matter:2019-12-10-6M`
+- [matter:2020-01-14-6T](matter-2020-01-14-6t-d3f55076.md) `matter:2020-01-14-6T`
+- [matter:2020-07-21-6B](matter-2020-07-21-6b-d36db223.md) `matter:2020-07-21-6B`
+- [matter:2021-11-16-21-1192-07f7521d](matter-2021-11-16-21-1192-07f7521d-d3701d12.md) `matter:2021-11-16-21-1192-07f7521d`
+- [matter:2022-04-05-](matter-2022-04-05-d3b83846.md) `matter:2022-04-05-`
+- [matter:2022-06-07-22-691-43c39b9e](matter-2022-06-07-22-691-43c39b9e-d3964226.md) `matter:2022-06-07-22-691-43c39b9e`
+- [matter:2022-08-09-22-1337-fff2a626](matter-2022-08-09-22-1337-fff2a626-d33d86fe.md) `matter:2022-08-09-22-1337-fff2a626`
+- [matter:2024-10-22-24-1675-16005c8f](matter-2024-10-22-24-1675-16005c8f-d37cc84a.md) `matter:2024-10-22-24-1675-16005c8f`
+- [Presentation of proclamation to 4-H Youth Development staff celebrating National 4-H Week, October 1-7, 2017 in Napa County. Presented proclamation. 5. DEPARTME](matter-2017-09-26-4a-a962ac99-d33eb58b.md) `matter:2017-09-26-4a-a962ac99`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Public Works](matter-2024-12-17-24-2108-f8c4ca20-d31c8015.md) `matter:2024-12-17-24-2108-f8c4ca20`
+- [PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the Lake Berryessa Resort Improvement District f](matter-2023-06-27-23-1057-fda20f56-d3c0c044.md) `matter:2023-06-27-23-1057-fda20f56`
+- [Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County special meeting (See IHSS Minutes).](matter-2015-12-15-9e-15e30733-d3bf6a5c.md) `matter:2015-12-15-9e-15e30733`
+- [Request for Outside Water Service at 1165 Rutherford Road and 1075 Atlas Peak Road](matter-2014-04-01-hist-10285-d896aac2-d3580f34.md) `matter:2014-04-01-hist-10285-d896aac2`
+- [Second reading and adoption of ordinance amending the Napa County Floodplain Management Ordinance, Chapter 16.04 of the County Code, to provide additional clari](matter-2022-04-19-22-731-f9ccfa74-d304963e.md) `matter:2022-04-19-22-731-f9ccfa74`

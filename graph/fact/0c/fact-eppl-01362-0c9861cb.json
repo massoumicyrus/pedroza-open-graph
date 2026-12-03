@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01362",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/0c/fact-eppl-01362-0c9861cb.md",
+ "json": "graph/fact/0c/fact-eppl-01362-0c9861cb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/0c/fact-eppl-01362-0c9861cb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01362",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9723",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> Fayard Winemaking / Maison Fayard",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:julien-lucien-fayard rel=member_of dst=org:fayard-winemaking-maison-fayard",
+  "subject": "person:julien-fayard",
+  "text": "member_of -> Fayard Winemaking / Maison Fayard",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01362",
+   "object": "member_of -> Fayard Winemaking / Maison Fayard",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:julien-lucien-fayard rel=member_of dst=org:fayard-winemaking-maison-fayard",
+   "subject": "person:julien-lucien-fayard"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:julien-fayard",
+     "name": "Julien Fayard",
+     "path": "graph/person/3f/person-julien-fayard-3f31b6a8.json",
+     "edge_id": "edge:d86feb9965087876bc7b2e6b5ce28dbcef1e1169936a9ffe1046b4b4f8d0b147",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,22 @@
+# RE: Request for written confirmation of receipt — City of Napa and Napa County public records requests
+
+`source:mail:0:1a1d5e941bf43b75` · type `gmail_message` · [JSON](source-mail-0-1a1d5e941bf43b75-fe4c7c11.json)
+
+## Record
+
+- **id**: source:mail:0:1a1d5e941bf43b75
+- **type**: gmail_message
+- **name**: RE: Request for written confirmation of receipt — City of Napa and Napa County public records requests
+- **title**: RE: Request for written confirmation of receipt — City of Napa and Napa County public records requests
+- **account**: work
+- **message_id**: 1a1d5e941bf43b75
+- **thread_id**: 1a1d5b6adeaf2639
+- **url**: https://mail.google.com/mail/u/?authuser=cc%40llmasos.com#all/1a1d5e941bf43b75
+- **visibility**: public
+
+## Links out (this → other)
+
+**in_case** (1)
+
+- [Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph](../graph/pedroza-graph-4dca0885.md) `pedroza-graph`
+

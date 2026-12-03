@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-2161",
+ "type": "fact",
+ "name": "usdot",
+ "md": "graph/fact/dc/fact-eorg-2161-dc0096aa.md",
+ "json": "graph/fact/dc/fact-eorg-2161-dc0096aa.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/dc/fact-eorg-2161-dc0096aa.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EORG-2161",
+  "name": "usdot",
+  "observed_at": "",
+  "predicate": "usdot",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6771",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "USDOT 2728493; FMCSA legal name UPPER VALLEY DISPOSAL SERVICE, DBA South Lake Refuse Recycling",
+  "src": "vm-round/vm05-waste/lanes/laneA-entities.jsonl | laneA-entities.jsonl id=company:uvds",
+  "subject": "company:upper-valley-disposal-service",
+  "text": "USDOT 2728493; FMCSA legal name UPPER VALLEY DISPOSAL SERVICE, DBA South Lake Refuse Recycling",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EORG-2161",
+   "object": "USDOT 2728493; FMCSA legal name UPPER VALLEY DISPOSAL SERVICE, DBA South Lake Refuse Recycling",
+   "predicate": "usdot",
+   "source": "vm-round/vm05-waste/lanes/laneA-entities.jsonl | laneA-entities.jsonl id=company:uvds",
+   "subject": "company:upper-valley-disposal-service"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:upper-valley-disposal-service",
+     "name": "Upper Valley Disposal Service",
+     "path": "graph/company/company-upper-valley-disposal-service-e7f8b462.json",
+     "edge_id": "edge:7044d86b05b63f5c390d5975341dd7a692be6ab91ce32cc5d9f76b90aeec1d21",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

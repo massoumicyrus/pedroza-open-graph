@@ -1,0 +1,42 @@
+# matter, group 70
+
+38 objects.
+
+- [10:00 AM](matter-2020-01-14-9f-edec4988-70b990f2.md) `matter:2020-01-14-9f-edec4988`
+- [2013 Annual Housing Element Progress Report](matter-2014-04-15-hist-10399-dcdf0612-70f34d4d.md) `matter:2014-04-15-hist-10399-dcdf0612`
+- [Auditor-Controller requests acceptance of the Napa County Housing Authority’s financial audit for fiscal year ended June 30, 2023, performed by Brown Armstrong,](matter-2023-12-19-23-2005-fe53c847-703a49ec.md) `matter:2023-12-19-23-2005-fe53c847`
+- [Comprehensive Annual Financial Report for the Year Ended June 30, 2013](matter-2014-04-01-hist-10288-acf05a07-7056b147.md) `matter:2014-04-01-hist-10288-acf05a07`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (1 case) Closed se](matter-2015-05-19-15c-64217c8e-70a904c8.md) `matter:2015-05-19-15c-64217c8e`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9 Name of case: United States et al. ex rel. Fulk vs. United Parcel Service e](matter-2015-11-03-15a-c0964b5a-706a2280.md) `matter:2015-11-03-15a-c0964b5a`
+- [County Executive Officer acting as the Director of Emergency Services requests adoption of a resolution ratifying and continuing a Proclamation of a Local Healt](matter-2017-10-19-6a-0904e0c3-70e3bc8d.md) `matter:2017-10-19-6a-0904e0c3`
+- [County Executive Officer requests discussion and direction on Napa County's efforts to temporarily prohibit evictions of any tenant who can demonstrate that the](matter-2020-07-21-10b-1276ecc6-70995629.md) `matter:2020-07-21-10b-1276ecc6`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Agreement No. 240068B with Marin General Hospit](matter-2023-07-18-23-1230-528bbe76-7076fbdf.md) `matter:2023-07-18-23-1230-528bbe76`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign the Acceptance of an Award from the California ](matter-2022-09-13-22-1723-8f091b36-70cefb10.md) `matter:2022-09-13-22-1723-8f091b36`
+- [Director of Human Resources and District Attorney request adoption of a Resolution amending the Table and Index of Classes and the Departmental Allocation List ](matter-2023-02-28-23-0315-57a4784a-7041f931.md) `matter:2023-02-28-23-0315-57a4784a`
+- [Director of Public Work requests approval to amend Purchase Order (PO) No. 3889 pursuant to Napa County Code Section 2.36.090, as follows to provide for the ong](matter-2021-06-08-21-410-190c7543-7099cf94.md) `matter:2021-06-08-21-410-190c7543`
+- [Director of Public Works requests the following actions regarding Install Metal Beam Guard Rail at Three Locations Project, RDS 15-04 (HSIPL-5921(065)): 1. Adop](matter-2016-05-10-6s-aa804759-70578c3b.md) `matter:2016-05-10-6s-aa804759`
+- [Director of Public Works requests the following: 1. Approval of Budget Transfer increasing appropriations in the Equipment Replacement-Roads budget (Fund 4100, ](matter-2021-08-10-21-721-d296537a-7093dcf6.md) `matter:2021-08-10-21-721-d296537a`
+- [matter:2015-04-07-10C](matter-2015-04-07-10c-7045a43d.md) `matter:2015-04-07-10C`
+- [matter:2017-01-24-6I](matter-2017-01-24-6i-70e37ebe.md) `matter:2017-01-24-6I`
+- [matter:2017-02-07-10A](matter-2017-02-07-10a-70cd4923.md) `matter:2017-02-07-10A`
+- [matter:2017-03-21-6CC](matter-2017-03-21-6cc-70a94ce2.md) `matter:2017-03-21-6CC`
+- [matter:2017-04-18-6L](matter-2017-04-18-6l-70e2f15e.md) `matter:2017-04-18-6L`
+- [matter:2017-06-20-6E](matter-2017-06-20-6e-708e7127.md) `matter:2017-06-20-6E`
+- [matter:2017-07-18-3A](matter-2017-07-18-3a-7046ed7f.md) `matter:2017-07-18-3A`
+- [matter:2018-03-20-3A](matter-2018-03-20-3a-7002446b.md) `matter:2018-03-20-3A`
+- [matter:2018-04-24-6I](matter-2018-04-24-6i-70e49788.md) `matter:2018-04-24-6I`
+- [matter:2018-05-18-6B](matter-2018-05-18-6b-70a79f7a.md) `matter:2018-05-18-6B`
+- [matter:2018-05-22-6N](matter-2018-05-22-6n-70925ef5.md) `matter:2018-05-22-6N`
+- [matter:2018-06-05-6T](matter-2018-06-05-6t-706d9ba7.md) `matter:2018-06-05-6T`
+- [matter:2018-06-12-6F](matter-2018-06-12-6f-703c184f.md) `matter:2018-06-12-6F`
+- [matter:2019-02-12-6G](matter-2019-02-12-6g-705fec88.md) `matter:2019-02-12-6G`
+- [matter:2019-03-26-6B](matter-2019-03-26-6b-7017e6c0.md) `matter:2019-03-26-6B`
+- [matter:2020-01-07-9I](matter-2020-01-07-9i-70a5b386.md) `matter:2020-01-07-9I`
+- [matter:2020-03-24-6P](matter-2020-03-24-6p-700b0298.md) `matter:2020-03-24-6P`
+- [matter:2020-06-09-6C](matter-2020-06-09-6c-705d3cfb.md) `matter:2020-06-09-6C`
+- [matter:2020-06-23-6U](matter-2020-06-23-6u-7063f253.md) `matter:2020-06-23-6U`
+- [matter:2020-11-10-10I](matter-2020-11-10-10i-7033065b.md) `matter:2020-11-10-10I`
+- [matter:2024-08-06-24-1290-5dc46970](matter-2024-08-06-24-1290-5dc46970-700f2f01.md) `matter:2024-08-06-24-1290-5dc46970`
+- [Planning Commission Recruitment Efforts](matter-2013-03-19-hist-8578-2f3ae293-70a8701d.md) `matter:2013-03-19-hist-8578-2f3ae293`
+- [Presentation of a Proclamation to the Napa County Chapter of the California Grand Jurors' Association declaring March 2017 as Napa County Grand Jury Awareness M](matter-2017-03-07-4a-a4d06b22-708162d1.md) `matter:2017-03-07-4a-a4d06b22`
+- [PUBLIC HEARING 1:30 PM District Manager requests the following regarding the Joint Zone Project 96-1 Assessment: 1. Acceptance of the Engineer’s Report for Fisc](matter-2022-04-05-22-676-7851b0ca-701af653.md) `matter:2022-04-05-22-676-7851b0ca`

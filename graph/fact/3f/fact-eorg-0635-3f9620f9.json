@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0635",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/3f/fact-eorg-0635-3f9620f9.md",
+ "json": "graph/fact/3f/fact-eorg-0635-3f9620f9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/3f/fact-eorg-0635-3f9620f9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0635",
+  "name": "entity_type",
+  "observed_at": "2021-02-16",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5245",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Stock Corporation - Out of State - Stock",
+  "src": "https://www.bizapedia.com/the-infatuation-inc.html | objects.jsonl id=organization:the-infatuation props.sos_* (match=FOUND-VARIANT)",
+  "subject": "organization:the-infatuation",
+  "text": "Stock Corporation - Out of State - Stock",
+  "type": "fact",
+  "value": {
+   "date": "2021-02-16",
+   "grade": "LEAD",
+   "id": "EORG-0635",
+   "object": "Stock Corporation - Out of State - Stock",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/the-infatuation-inc.html | objects.jsonl id=organization:the-infatuation props.sos_* (match=FOUND-VARIANT)",
+   "subject": "organization:the-infatuation"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:the-infatuation",
+     "name": "The Infatuation",
+     "path": "graph/organization/73/organization-the-infatuation-733fd151.json",
+     "edge_id": "edge:90ea2086f9706b3df1f85e06c6853b5cbc1d8fd111f870d91c8ec3f6bf48c0ec",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

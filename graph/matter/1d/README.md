@@ -1,0 +1,52 @@
+# matter, group 1d
+
+48 objects.
+
+- [2014 Long-Term Financial Plan](matter-2014-03-18-hist-10270-227cfd0e-1d4adf44.md) `matter:2014-03-18-hist-10270-227cfd0e`
+- [9:00 AM](matter-2020-05-12-9a-c40b9127-1d0bc606.md) `matter:2020-05-12-9a-c40b9127`
+- [9:00 AM PUBLIC HEARING Continuation of Fiscal Year 2018-2019 Recommended Budget Hearings in accordance with the Fiscal Year 2018-2019 Recommended Budget Hearing](matter-2018-06-12-9a-d65e295f-1d694590.md) `matter:2018-06-12-9a-d65e295f`
+- [9:15 AM](matter-2020-06-16-9f-4fef5b1b-1d27b8c6.md) `matter:2020-06-16-9f-4fef5b1b`
+- [9:30 AM PUBLIC HEARING](matter-2020-02-11-9c-f81d1b19-1d588e91.md) `matter:2020-02-11-9c-f81d1b19`
+- [Acting County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, f](matter-2022-10-18-22-1800-ef9ac94c-1d86e9b1.md) `matter:2022-10-18-22-1800-ef9ac94c`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval and authorization for the Chair to sign an agreement with the California Department o](matter-2020-05-05-6l-391ac374-1d928830.md) `matter:2020-05-05-6l-391ac374`
+- [Clerk of the Board requests approval of minutes from the June 7, 2022, June 13, 2022, and June 14, 2022 meetings.](matter-2022-06-21-22-1270-4f11ae9b-1d89d76e.md) `matter:2022-06-21-22-1270-4f11ae9b`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-01-10-15a-359918b5-1de95370.md) `matter:2017-01-10-15a-359918b5`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (One case) Closed ](matter-2015-09-15-15c-f18fd6bc-1d585e39.md) `matter:2015-09-15-15c-f18fd6bc`
+- [County Executive Officer requests adoption of a resolution amending Napa County Policy Manual, Part I: Section 8F, concerning the Special Projects Fund.](matter-2017-12-28-6a-726286a6-1ddab29a.md) `matter:2017-12-28-6a-726286a6`
+- [County Executive Officer requests appointment of Supervisor Ryan Gregory to serve as the Board of Supervisors representative to the Napa County Mental Health Bo](matter-2018-08-28-6w-e842e71f-1d23d91f.md) `matter:2018-08-28-6w-e842e71f`
+- [County Executive Officer requests approval of the following: 1. Accept and file the 2014-15 Grand Jury Final Report on Napa County Health and Human Services Age](matter-2015-05-05-6w-3a02c87d-1dba253f.md) `matter:2015-05-05-6w-3a02c87d`
+- [Danielle Schmitz, Napa Valley Transportation Authority Planning Manager, will be presenting an update on the Countywide Pedestrian Master Plan Special Meeting o](matter-2016-03-01-9d-0ac4245c-1d2b6c17.md) `matter:2016-03-01-9d-0ac4245c`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 210357B with N](matter-2022-09-13-22-1644-beff0b87-1daacbb0.md) `matter:2022-09-13-22-1644-beff0b87`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the Acceptance of an Award from the California Department of ](matter-2015-05-12-6d-ea681804-1d96d75d.md) `matter:2015-05-12-6d-ea681804`
+- [Director of Housing and Homeless Services requests authorization to transfer remaining Whole Person Care Pilot Program Funds available for specific homeless ser](matter-2023-06-13-23-1095-75308f94-1de65724.md) `matter:2023-06-13-23-1095-75308f94`
+- [Director of Human Resources and Sheriff request adoption of a Resolution amending the Table and Index of Classes and appropriate personnel policies, effective A](matter-2023-08-08-23-1343-9efba5ca-1de27c4b.md) `matter:2023-08-08-23-1343-9efba5ca`
+- [Director of Human Resources to introduce new County employees.](matter-2020-02-04-4a-f3131a66-1dd2aac2.md) `matter:2020-02-04-4a-f3131a66`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2018-08-14-4a-d8880ca9-1db3aeb2.md) `matter:2018-08-14-4a-d8880ca9`
+- [Director of Public Works requests adoption of a resolution regulating parking of County owned parking lots for the special event known as Bottle Rock, May 27 - ](matter-2016-04-05-6n-aeaab9fd-1d6a6b2a.md) `matter:2016-04-05-6n-aeaab9fd`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-04-19-6s-244658bb-1da81fe0.md) `matter:2016-04-19-6s-244658bb`
+- [Fiscal Year 2014-15 First Quarter Report](matter-2014-11-18-hist-11340-ca479526-1d2593b7.md) `matter:2014-11-18-hist-11340-ca479526`
+- [matter:2015-12-08-10A](matter-2015-12-08-10a-1d071121.md) `matter:2015-12-08-10A`
+- [matter:2017-02-28-6L](matter-2017-02-28-6l-1d531cb1.md) `matter:2017-02-28-6L`
+- [matter:2017-06-20-6HH](matter-2017-06-20-6hh-1da4ac7d.md) `matter:2017-06-20-6HH`
+- [matter:2018-01-23-10C](matter-2018-01-23-10c-1d929ad8.md) `matter:2018-01-23-10C`
+- [matter:2019-01-08-6O](matter-2019-01-08-6o-1d9fd0a4.md) `matter:2019-01-08-6O`
+- [matter:2019-04-16-6F](matter-2019-04-16-6f-1d254449.md) `matter:2019-04-16-6F`
+- [matter:2019-12-10-6T](matter-2019-12-10-6t-1d4c99c2.md) `matter:2019-12-10-6T`
+- [matter:2020-01-14-6W](matter-2020-01-14-6w-1d5178fa.md) `matter:2020-01-14-6W`
+- [matter:2020-03-10-10A](matter-2020-03-10-10a-1d454854.md) `matter:2020-03-10-10A`
+- [matter:2020-05-12-10A](matter-2020-05-12-10a-1d17e666.md) `matter:2020-05-12-10A`
+- [matter:2020-08-11-9E](matter-2020-08-11-9e-1d5844af.md) `matter:2020-08-11-9E`
+- [matter:2021-06-22-21-468-dfa28f71](matter-2021-06-22-21-468-dfa28f71-1dd246cb.md) `matter:2021-06-22-21-468-dfa28f71`
+- [matter:2022-01-04-21-1243-12fdbcb2](matter-2022-01-04-21-1243-12fdbcb2-1df71262.md) `matter:2022-01-04-21-1243-12fdbcb2`
+- [matter:2022-06-21-22-1203-aecd9846](matter-2022-06-21-22-1203-aecd9846-1d0c3d76.md) `matter:2022-06-21-22-1203-aecd9846`
+- [matter:2023-03-14-23-0365](matter-2023-03-14-23-0365-1df6d79a.md) `matter:2023-03-14-23-0365`
+- [matter:2023-07-18-23-0877-5453cc6a](matter-2023-07-18-23-0877-5453cc6a-1d67b52e.md) `matter:2023-07-18-23-0877-5453cc6a`
+- [matter:2024-12-17-24-2080-7ac51bcc](matter-2024-12-17-24-2080-7ac51bcc-1d60a57c.md) `matter:2024-12-17-24-2080-7ac51bcc`
+- [Proclamation "Domestic Violence Awareness Month October 2013"](matter-2013-10-15-hist-9609-a72db5e1-1d22997e.md) `matter:2013-10-15-hist-9609-a72db5e1`
+- [PUBLIC EMPLOYEE APPOINTMENT(Government Code Section 54957) Title: County Executive Officer Closed session not held.](matter-2016-06-14-15d-95127f02-1d7e9498.md) `matter:2016-06-14-15d-95127f02`
+- [PUBLIC HEARING 6:00 PM - Fiscal Year 2024-25 Recommended Budget Open Public Hearing to accept testimony on the Fiscal Year 2024-25 Recommended Budget and contin](matter-2024-06-10-24-765-6740794c-1d579334.md) `matter:2024-06-10-24-765-6740794c`
+- [Receive a presentation on 2024 operations of the Napa County Fire Department, including Napa Communities Firewise Foundation on community Fire Safe Councils, Fi](matter-2024-12-03-24-1656-d488b761-1dbe2843.md) `matter:2024-12-03-24-1656-d488b761`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2015-12-15-9b-00cab89f-1dd940eb.md) `matter:2015-12-15-9b-00cab89f`
+- [Recess to the Napa County Housing Authority (NCHA) meeting (See NCHA Minutes).](matter-2016-05-24-9d-c11eec57-1d0d60e1.md) `matter:2016-05-24-9d-c11eec57`
+- [Second reading and adoption of an ordinance adopting a military equipment use policy pursuant to California State Assembly Bill 481.](matter-2022-05-03-22-924-0b040a32-1d0fafc3.md) `matter:2022-05-03-22-924-0b040a32`
+- [Status Report and Indemnification Agreement for the Garaventa Annexation](matter-2013-06-18-hist-9111-7958a50d-1d855bd6.md) `matter:2013-06-18-hist-9111-7958a50d`

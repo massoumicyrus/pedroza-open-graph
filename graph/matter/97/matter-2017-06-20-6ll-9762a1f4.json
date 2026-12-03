@@ -1,0 +1,139 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-06-20-6LL",
+ "type": "matter",
+ "name": "matter:2017-06-20-6LL",
+ "md": "graph/matter/97/matter-2017-06-20-6ll-9762a1f4.md",
+ "json": "graph/matter/97/matter-2017-06-20-6ll-9762a1f4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/97/matter-2017-06-20-6ll-9762a1f4.json",
+ "aliases": [
+  "dec-2017-06-20-napa-6ll",
+  "matter:2017-06-20-6ll-1eb9abb0"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-06-20-6LL",
+  "kind": "matter",
+  "name": "matter:2017-06-20-6LL",
+  "props": {
+   "action": "consent calendar, passed as block, no individual vote recorded",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [
+    "Lipman LLP",
+    "The Gasser Foundation"
+   ],
+   "body": "Napa County Board of Supervisors",
+   "competition": "not_stated_in_record",
+   "date": "2017-06-20",
+   "disposition_basis": "no individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6LL",
+   "flags": [
+    "waiver_or_exception"
+   ],
+   "linked_entities": [
+    "Gasser Foundation"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2017-06-20-napa-6ll",
+    "matter:2017-06-20-6ll-1eb9abb0"
+   ],
+   "mover": "",
+   "notes": "block motion: moved by Alfredo Pedroza, seconded by Ryan Gregory, to approve consent items as amended — passed 4-0",
+   "pedroza_disposition": "not_recorded",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=42907",
+   "vote_tally": "4-0",
+   "why_included": [
+    "linked_entity:Gasser Foundation"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:4263",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:goldfarb-lipman",
+     "name": "Goldfarb & Lipman",
+     "path": "graph/organization/8a/org-goldfarb-lipman-8a85c19c.json",
+     "edge_id": "edge:5be5679d8e59ba8623f7ab6dbcafd219e0f17efb4419ee592f90fdb45fd39831",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:eec0b829688801b74accaa23961e74a3e87f63109affffff7136f713690767c5",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-01520",
+     "name": "board_action_recorded",
+     "path": "graph/fact/c7/fact-r2evote-01520-c772cba8.json",
+     "edge_id": "edge:fc9cf04ee03ebb26ce42e5da8c58d84bbd53c87f5f7cbc5fddbb5d36ba108c3e",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-01521",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/e1/fact-r2evote-01521-e16bbef0.json",
+     "edge_id": "edge:07722d04d054d29d2673141cd24d874b6fb7b9776c292933482ea5bb88fd7f87",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:15c4c3068fa65c3414b5877255101d9950cb24eaf1aa4456dd177c48a9a7e04f",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:6849063afca4806258fb03dddb30d48f6385f6283516a5bf5b8b92fcffe2996e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

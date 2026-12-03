@@ -1,0 +1,44 @@
+# matter, group ff
+
+40 objects.
+
+- [8:00 AM Special Meeting - Closed Session PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Public Works](matter-2021-07-20-21-624-eb5a7f2c-ff58efcd.md) `matter:2021-07-20-21-624-eb5a7f2c`
+- [9:00 AM](matter-2020-06-16-9a-0e539932-ff0eca2b.md) `matter:2020-06-16-9a-0e539932`
+- [9:00 AM Recess to the Napa County Public Improvement Corporation (NCPIC) special meeting (see NCPIC Minutes).](matter-2019-01-08-9a-249a273e-ff4a0900.md) `matter:2019-01-08-9a-249a273e`
+- [Amendment No. 2 to C2013 171 Memorandum of Understanding (MOU) between the City of Napa and Napa City Employees' Association](matter-2013-08-06-hist-9284-b43d47c7-ff7934b8.md) `matter:2013-08-06-hist-9284-b43d47c7`
+- [Approve and authorize Purchase and Sale Agreement No. 250025B (FC) for the acquisition of one Flood Protection Levee Easement, one Slope Easement, one Temporary](matter-2024-09-17-24-1583-10d7886a-ff8abe4f.md) `matter:2024-09-17-24-1583-10d7886a`
+- [Approve City Council Minutes for the Regular City Council and Special City Council Meetings.](matter-2013-02-05-hist-8469-5c89790c-ff825e8e.md) `matter:2013-02-05-hist-8469-5c89790c`
+- [Chief Probation Officer requests the following actions regarding the Community Recidivism Reduction Grant Program (Program): Authorization for the Chair to sign](matter-2015-08-11-6a-f607c71d-ffa4d904.md) `matter:2015-08-11-6a-f607c71d`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 2344 Old Sonoma Road, Napa, California Agency Negotiator: Steve Lederer, Di](matter-2021-09-14-21-883-74394cb6-ff7f63c1.md) `matter:2021-09-14-21-883-74394cb6`
+- [County Executive Officer recommends approval of and authorization for the Chair to sign a letter of support for Napa Valley Transportation Authority’s applicati](matter-2018-07-24-6o-636eecdb-ff7380c7.md) `matter:2018-07-24-6o-636eecdb`
+- [County Executive Officer requests the Board approve transmittal of the amended responses to the 2022-23 Grand Jury Final Report: “Napa County Groundwater Manage](matter-2023-09-12-23-1507-dea78132-ff3aab37.md) `matter:2023-09-12-23-1507-dea78132`
+- [Deputy Fire Chief requests approval of and authorization for the Chair to sign Agreement Nos. 230192B and 230191B with California Department of Veterans Affairs](matter-2022-11-08-22-1909-a31d492e-ff66fc37.md) `matter:2022-11-08-22-1909-a31d492e`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 220166B with t](matter-2023-07-25-23-1289-8cfac252-ffb00fca.md) `matter:2023-07-25-23-1289-8cfac252`
+- [Director of Human Resources and Director of Public Works request adoption of a Resolution amending the Departmental Allocation List for the Public Works Departm](matter-2022-05-17-22-897-72dda990-ffa61087.md) `matter:2022-05-17-22-897-72dda990`
+- [Director of Human Resources requests the following actions: 1. Adoption of a Resolution approving a cost-of-living adjustment of 6.5% and an inflation adjustmen](matter-2022-07-26-22-1437-7902c93d-ff0f4c15.md) `matter:2022-07-26-22-1437-7902c93d`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 220139B ](matter-2023-11-28-23-1705-3a3ab3fd-ff87cd00.md) `matter:2023-11-28-23-1705-3a3ab3fd`
+- [Director of Public Works requests adoption of a resolution temporarily closing a portion of Silverado Trail from Oakville Crossroad to Oak Knoll Avenue in Napa ](matter-2015-06-02-6m-e36281d5-ff1237ee.md) `matter:2015-06-02-6m-e36281d5`
+- [Director of Public Works requests the following actions regarding the 2022 Annual County Bridge Repairs Project, RDS 22-09: 1. Approval of and authorization for](matter-2022-10-18-22-1897-87f0201a-ffb366f2.md) `matter:2022-10-18-22-1897-87f0201a`
+- [Director of Public Works requests the following regarding Dry Creek Road MPM 9.75 Slide Repair Project (RDS 21-06): 1. Approval of and authorization for the Cha](matter-2023-12-19-23-1781-4e33614b-ff107035.md) `matter:2023-12-19-23-1781-4e33614b`
+- [In-Home Supportive Services Public Authority requests approval of and authorization for the Chair to sign Agreement No. 230034B with Excellesoft Partners, LLC, ](matter-2022-06-21-22-875-a90948c5-ffe7668b.md) `matter:2022-06-21-22-875-a90948c5`
+- [Interim County Executive Officer requests the reappointment of Charles Burton and Michael Sipiora to represent Public At Large on the Napa County Wildlife Conse](matter-2023-02-28-23-0247-303087a1-fff0f199.md) `matter:2023-02-28-23-0247-303087a1`
+- [Issuance of Multi-family Revenue Bonds for Oak Creek Terrace](matter-2014-04-01-hist-10311-9deb84b2-ff62b746.md) `matter:2014-04-01-hist-10311-9deb84b2`
+- [matter:2015-06-23-6gg-4c23e6f8](matter-2015-06-23-6gg-4c23e6f8-ff21a656.md) `matter:2015-06-23-6gg-4c23e6f8`
+- [matter:2015-12-15-6d-a9433fd8](matter-2015-12-15-6d-a9433fd8-ffce2f4b.md) `matter:2015-12-15-6d-a9433fd8`
+- [matter:2017-06-20-9E](matter-2017-06-20-9e-ff31d253.md) `matter:2017-06-20-9E`
+- [matter:2018-01-09-6R](matter-2018-01-09-6r-ffaf2614.md) `matter:2018-01-09-6R`
+- [matter:2018-02-06-6O](matter-2018-02-06-6o-ff6ffb87.md) `matter:2018-02-06-6O`
+- [matter:2018-05-08-6C](matter-2018-05-08-6c-ffd84dbc.md) `matter:2018-05-08-6C`
+- [matter:2018-06-12-9B](matter-2018-06-12-9b-ffa3de6f.md) `matter:2018-06-12-9B`
+- [matter:2018-11-13-10C](matter-2018-11-13-10c-ffcafd20.md) `matter:2018-11-13-10C`
+- [matter:2019-01-15-10B](matter-2019-01-15-10b-ff2dcb73.md) `matter:2019-01-15-10B`
+- [matter:2019-01-15-10C](matter-2019-01-15-10c-ff8f76e9.md) `matter:2019-01-15-10C`
+- [matter:2020-03-10-6I](matter-2020-03-10-6i-ff7c8570.md) `matter:2020-03-10-6I`
+- [matter:2022-07-12-22-990-43404810](matter-2022-07-12-22-990-43404810-ffc057f9.md) `matter:2022-07-12-22-990-43404810`
+- [matter:2023-06-27-23-0779-6b508306](matter-2023-06-27-23-0779-6b508306-ff3b5c32.md) `matter:2023-06-27-23-0779-6b508306`
+- [matter:2023-10-10-23-1452](matter-2023-10-10-23-1452-ff0225ed.md) `matter:2023-10-10-23-1452`
+- [matter:2026-03-10-26-382](matter-2026-03-10-26-382-ff0fac0f.md) `matter:2026-03-10-26-382`
+- [matter:2026-03-24-26-419](matter-2026-03-24-26-419-ff00e89f.md) `matter:2026-03-24-26-419`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Interim County Executive Officer Closed session held. No reportable action.](matter-2017-08-01-15b-82613aa8-ff0a3619.md) `matter:2017-08-01-15b-82613aa8`
+- [Recess to the Napa County Housing Authority (NCHA) meeting (See NCHA Minutes).](matter-2015-06-16-9l-93b93560-ff3afa74.md) `matter:2015-06-16-9l-93b93560`
+- [Supervisor Dillon will introduce and give a brief presentation on the](matter-2015-05-19-4b-5e131f93-ff34b01d.md) `matter:2015-05-19-4b-5e131f93`

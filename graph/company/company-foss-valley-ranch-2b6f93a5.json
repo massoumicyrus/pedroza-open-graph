@@ -1,0 +1,453 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:foss-valley-ranch",
+ "type": "company",
+ "name": "Foss Valley Ranch",
+ "md": "graph/company/company-foss-valley-ranch-2b6f93a5.md",
+ "json": "graph/company/company-foss-valley-ranch-2b6f93a5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-foss-valley-ranch-2b6f93a5.json",
+ "aliases": [
+  "company:foss-valley-ranch-llc",
+  "org:foss-valley-ranch-llc",
+  "winery-subpoena:item-05"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:foss-valley-ranch",
+  "kind": "company",
+  "name": "Foss Valley Ranch",
+  "props": {
+   "appearances_stories": "1",
+   "cluster": "atlas-peak-read-vinedos",
+   "confidence": "high",
+   "county_nexus": "County records sought; specific county matter (permit/vote/contract) not stated in instrument — must be established per item from county records, not inferred from naming alone",
+   "date": "2023-12-14",
+   "description": "Read entity; 2015 buyer (5 parcels/218.87 ac incl. -072, -086); 2021 seller; additional carryback lender per Form 700",
+   "donor_or_financial_note": "No Schedule A line found; 2015 transferor of Vinedos parcels ($3,838,000 component)",
+   "evidentiary_status": "primary-instrument",
+   "merged_alias_ids": [
+    "company:foss-valley-ranch-llc",
+    "org:foss-valley-ranch-llc",
+    "winery-subpoena:item-05"
+   ],
+   "note": "Read-controlled sister LLC; 2015 grantor and 2021 seller of two Vinedos parcels; additional lender on the Vinedos note per Pedroza's 2021 Form 700",
+   "props": {
+    "agent_address": "3547 WILKINSON LANE, LAFAYETTE, CA, 94549",
+    "agent_name": "PETER READ",
+    "formation_date": "2015-06-26",
+    "mailing_address": "3547 WILKINSON LANE, LAFAYETTE, CA, 94549, United States",
+    "managers_members_officers": "PETER READ",
+    "principal_address": "3547 WILKINSON LANE, LAFAYETTE, CA, 94549",
+    "sos_entity_number": "201518010135",
+    "sos_entity_type": "Limited Liability Company",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND-VARIANT",
+    "sos_source_url": "https://www.bizapedia.com/foss-valley-ranch-llc.html",
+    "sos_status": "Active"
+   },
+   "role_in_network": "Named in Dec 14 2023 winery subpoena to Napa County Counsel — county ordered to produce any and all documents relating to this item, Jan 1 2016–Dec 14 2023",
+   "source": "DOJ_Napa_Subponea.pdf (AO 110, USAO No. 2021R00859-160, Wed GJ 22-1), Dec 14 2023, transcription round2/02-federal/pdfs/DOJ_Napa_Subponea-transcription.txt; SHA-256 e6b941d8484c65edaa3fd580faed3fd3bf62f3ccfd1a8203365b684dac8c8297 | Napa County Form 460 Schedule A, committee 1374964, line-level pull round2/04-money/county-schedule-a-lines.tsv"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:279",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "conveyed_parcel_032-160-072-000": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:e7ae01a06a5c7ecbbcd0a2668015cd64eb7628e8de5d16415897672221c04b7c",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "conveyed_parcel_032-160-086-000": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:b111186bbdc51d210343957e398935cd80a5cd10cbfcfc5b6757c514ec8a8318",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "held_2015_to_2021": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "parcel:032-160-072",
+     "name": "APN 032-160-072",
+     "path": "graph/parcel/parcel-032-160-072-0309f392.json",
+     "edge_id": "edge:cc07b56c62876f8336ef45459aeeff476f762dfbac803eb68502379d88e17774",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "parcel:032-160-086",
+     "name": "APN 032-160-086",
+     "path": "graph/parcel/parcel-032-160-086-75c57271.json",
+     "edge_id": "edge:f32b3ed66ff7e3f52b79cd862b06ac9381060dc76d21f37c9e6285d4f8e57041",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "holder_2015_buyer_of": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "parcel:032-160-072",
+     "name": "APN 032-160-072",
+     "path": "graph/parcel/parcel-032-160-072-0309f392.json",
+     "edge_id": "edge:a9b24961d8ccc7fccff511f01f43bb47eabedb2a4aad02220af5c757fc43af7d",
+     "evidence_status": "INDEX"
+    },
+    {
+     "id": "parcel:032-160-086",
+     "name": "APN 032-160-086",
+     "path": "graph/parcel/parcel-032-160-086-75c57271.json",
+     "edge_id": "edge:caeae4398a33a7c5d45697d371365638376f92b958da279c855b2fef29f979ad",
+     "evidence_status": "INDEX"
+    },
+    {
+     "id": "parcel:032-550-015",
+     "name": "parcel:032-550-015",
+     "path": "graph/parcel/parcel-032-550-015-057b9b15.json",
+     "edge_id": "edge:21fde2a48dd423e6941e7aa01989d7368be069b32ba40d6c4d34318d0daad135",
+     "evidence_status": "INDEX"
+    },
+    {
+     "id": "parcel:032-550-017",
+     "name": "parcel:032-550-017",
+     "path": "graph/parcel/parcel-032-550-017-dafa3a2f.json",
+     "edge_id": "edge:4f5fea4f426099dbb24218a630938ebb6611cd6a2c227888d9dd568a52d6f15d",
+     "evidence_status": "INDEX"
+    },
+    {
+     "id": "parcel:032-550-022",
+     "name": "parcel:032-550-022",
+     "path": "graph/parcel/parcel-032-550-022-7309aff5.json",
+     "edge_id": "edge:48bbf215d91348282d412b0a4a35e35650e7de0a2a70c907637c7f80920ab1ce",
+     "evidence_status": "INDEX"
+    }
+   ]
+  },
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00618906",
+     "name": "CA ABC License 00618906 (FOSS VALLEY VINEYARDS LLC)",
+     "path": "graph/license/b2/license-abc-00618906-b20869cc.json",
+     "edge_id": "edge:175b2ef35bb42527d369f55aea216daf54761be6f433ef0778cb745544f88e61",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "manager_on_2021_deed": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:peter-read",
+     "name": "Peter Read",
+     "path": "graph/person/5b/person-peter-read-5b84cbf2.json",
+     "edge_id": "edge:0da8a76a1d83ffaa5f2331367dcbd0ad4a7701a024354c6ac1d819d43b6ec446",
+     "evidence_status": "CONFIRMED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 30,
+   "listed": 30,
+   "items": [
+    {
+     "id": "article:all-in-the-pedroza-record",
+     "name": "All In: The Pedroza Record",
+     "path": "graph/article/article-all-in-the-pedroza-record-74ee4d32.json",
+     "edge_id": "edge:f0788a66b78a2548cbbc1db3e4017fcbd9b73f57eb73d768de9949b4d2c06b43",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "fact:AT01-F039",
+     "name": "alias_of",
+     "path": "graph/fact/20/fact-at01-f039-20224ca7.json",
+     "edge_id": "edge:7dc59ee785d71f169b9cea8ab8c5adf70ac7d63085bd160c3b27b9e90f9eed7b",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT01-F121",
+     "name": "alias_of",
+     "path": "graph/fact/6d/fact-at01-f121-6ddc57aa.json",
+     "edge_id": "edge:6484626c69633ece37443287e61bd97cb68b5d8bd46ebd7c31ef6846f464c2fd",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT01-F178",
+     "name": "alias_of",
+     "path": "graph/fact/7b/fact-at01-f178-7b953991.json",
+     "edge_id": "edge:e3d2ce25e6963311bec74d0aa98815010063f1eece699a126e7a99dafd23bcb0",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT03-F029",
+     "name": "ucc_negative_exact_name",
+     "path": "graph/fact/61/fact-at03-f029-61115331.json",
+     "edge_id": "edge:70eb7ec2df5993a51d88d1e1e52d1e18a1a9ef57c7f8e90f0b70683337d2d020",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:EORG-0191",
+     "name": "entity_number",
+     "path": "graph/fact/e5/fact-eorg-0191-e5ed9993.json",
+     "edge_id": "edge:94505e359fb98c34e573305c9abf7ee855b7d5aeafec3b695e1df331d8e9e25e",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0192",
+     "name": "sos_status",
+     "path": "graph/fact/fb/fact-eorg-0192-fb124bec.json",
+     "edge_id": "edge:52382cf10f10f3e96a5c1fd0feca1b33837f0a3039ab4d1db7ec83f90b1549fe",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0193",
+     "name": "entity_type",
+     "path": "graph/fact/04/fact-eorg-0193-047ee399.json",
+     "edge_id": "edge:979017f7bc7d4842335bcf160e7343292f464c877fc0c429e5aabcc04b112e10",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0194",
+     "name": "formation_date",
+     "path": "graph/fact/21/fact-eorg-0194-21971fbf.json",
+     "edge_id": "edge:e19e44183b4086db83e78d1bb31c4d8a87ff4bfa382b175c31e25875c2c6adf4",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0195",
+     "name": "principal_address",
+     "path": "graph/fact/ef/fact-eorg-0195-ef9e4c6c.json",
+     "edge_id": "edge:9846026a50ec1a772cd561e8ebc256593ecb927130b08330c2bf50fe721d459e",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0196",
+     "name": "mailing_address",
+     "path": "graph/fact/06/fact-eorg-0196-06710bd8.json",
+     "edge_id": "edge:f8d8c6bec03089edac9f574bed375075976b3fbb7e97863185df896c9f12266b",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0197",
+     "name": "agent_for_service",
+     "path": "graph/fact/85/fact-eorg-0197-85c05e2d.json",
+     "edge_id": "edge:349f5966fbb1f8aea0fca3565b462df94db51b5957bc5bfc4cf1a0dd0aafaa8a",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0198",
+     "name": "agent_address",
+     "path": "graph/fact/b4/fact-eorg-0198-b48306d9.json",
+     "edge_id": "edge:0636366c9bd8d6b8c010aad02e29b352fdead5ce204b81ea91e73d4f79183745",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-2124",
+     "name": "manager_on_instrument",
+     "path": "graph/fact/bb/fact-eorg-2124-bbc05195.json",
+     "edge_id": "edge:764cc6cc7448748d52deb3d60b430b53a6cbd5abfbd22be38105c362809ae3de",
+     "evidence_status": "CONFIRMED"
+    },
+    {
+     "id": "fact:EORG-2125",
+     "name": "sos_record_status",
+     "path": "graph/fact/26/fact-eorg-2125-2618631b.json",
+     "edge_id": "edge:7edcde8f1f37b3d7b3efea0e129e005446da4104b456db6a59ca3fdda5597005",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0186",
+     "name": "sos_entity_number",
+     "path": "graph/fact/a1/fact-f-s0186-a1068cfb.json",
+     "edge_id": "edge:f29ee6b295458b31da4525396b0ad18556a242ef2458e01d18d12333e580c194",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0187",
+     "name": "sos_status",
+     "path": "graph/fact/a4/fact-f-s0187-a41353b9.json",
+     "edge_id": "edge:29b83a56d204612ca4facd70aaa22a249d92d556bdc2bb39ed8299c25cc87bbd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0188",
+     "name": "formation_date",
+     "path": "graph/fact/58/fact-f-s0188-58a59dd7.json",
+     "edge_id": "edge:56360eeaed3b0391faaa461e8cd760cc39b21e6cb8750fefed58f19c032aa49d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0189",
+     "name": "principal_address",
+     "path": "graph/fact/3e/fact-f-s0189-3e802040.json",
+     "edge_id": "edge:dfd9daa583f673fa9517f057bfbd4ac90a75dde2e02653d9445d3660eae39038",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0411",
+     "name": "sos_entity_number",
+     "path": "graph/fact/1a/fact-f-s0411-1a6b5cae.json",
+     "edge_id": "edge:e3f91bc5feb47181e9f5e238df6ef5bab60ea4b9b7f5ae7dea9751b3d379c802",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0412",
+     "name": "sos_status",
+     "path": "graph/fact/04/fact-f-s0412-04e25579.json",
+     "edge_id": "edge:1f1016bdb98a41802d60213e0a0c137d71fcb927f31a8b4bd909521d86055e01",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0413",
+     "name": "formation_date",
+     "path": "graph/fact/4c/fact-f-s0413-4c0e0a00.json",
+     "edge_id": "edge:593ca7d9505abd9518ed93d846cf1be771fe86618f4752d510ad746f95c0bfee",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0414",
+     "name": "principal_address",
+     "path": "graph/fact/6d/fact-f-s0414-6d6a5756.json",
+     "edge_id": "edge:2744aca5e88c47eb39279d2a5a668e4f4fe00ba33f75fc33a16a64e1a5e54345",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1107",
+     "name": "sos_entity_number",
+     "path": "graph/fact/39/fact-f-s1107-3979c76a.json",
+     "edge_id": "edge:f96c21246f5a3ebf7e61101db871de726393b7a53a7d862d56b735b45527fe59",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1108",
+     "name": "sos_status",
+     "path": "graph/fact/5d/fact-f-s1108-5db6e4c3.json",
+     "edge_id": "edge:3f7aa9362ccbdf8c2f3db75507b021fddb513e77ff2d8dae8b2f7da88342afe7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1109",
+     "name": "formation_date",
+     "path": "graph/fact/99/fact-f-s1109-9910db33.json",
+     "edge_id": "edge:e0166bff05b74c8916317950e7b9d38c3ca75853008885b3cebeccfd7d679226",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1110",
+     "name": "principal_address",
+     "path": "graph/fact/5d/fact-f-s1110-5d2783a2.json",
+     "edge_id": "edge:5f9563df58a0f057ff2110dfcd4bbea43c373a04fa77cc006b5b75131b520ed2",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-04542",
+     "name": "holds_license",
+     "path": "graph/fact/88/fact-vm16-lanea-04542-886278e7.json",
+     "edge_id": "edge:83d210d2f3bee88086b7ec640039cdbfa690ce3b8d72eb3e0c2c934f1184aaa7",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-04543",
+     "name": "holds_license",
+     "path": "graph/fact/e9/fact-vm16-lanea-04543-e9c25f12.json",
+     "edge_id": "edge:d6efe8ff3d7f82f27bd071bc0e35ffebcd7fe4614e5e0a2796e1aad52928537e",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-04544",
+     "name": "holds_license",
+     "path": "graph/fact/d0/fact-vm16-lanea-04544-d056b2d9.json",
+     "edge_id": "edge:ca744454a44b4d10e98fe7a73f4e63b11b8a8ed417f0cf3c183383decb3132fa",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "controls": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:peter-read",
+     "name": "Peter Read",
+     "path": "graph/person/5b/person-peter-read-5b84cbf2.json",
+     "edge_id": "edge:4b23c7cc09421d4978af1314cd51a508148f064eae8464efde12149fd0cab4e2",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:peter-read",
+     "name": "Peter Read",
+     "path": "graph/person/5b/person-peter-read-5b84cbf2.json",
+     "edge_id": "edge:db05e46aa92ae2693c1698e2b3cb4c140e7119e71b3e9022214bfbf73a3a67c6",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "names_item": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "instrument:winery-subpoena-2023-12-14",
+     "name": "instrument:winery-subpoena-2023-12-14",
+     "path": "graph/instrument/instrument-winery-subpoena-2023-12-14-f8cf4952.json",
+     "edge_id": "edge:e21cb8de648dac55f1b08fff47542562435717da0c93b4fb0450ed0588715790",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "winery-subpoena",
+     "name": "winery-subpoena",
+     "path": "graph/entity/winery-subpoena-9ca01006.json",
+     "edge_id": "edge:d837f3dd2468332de76851ddc38e729e4839d379cd6a9b941c306736c816e9b2",
+     "evidence_status": "primary-instrument"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:peter-read",
+     "name": "Peter Read",
+     "path": "graph/person/5b/person-peter-read-5b84cbf2.json",
+     "edge_id": "edge:61ca6bb17deb12d7d6829dfa29038fdf19fa575d853ab390e02025d661408484",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

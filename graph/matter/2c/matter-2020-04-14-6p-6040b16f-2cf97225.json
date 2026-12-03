@@ -1,0 +1,112 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-04-14-6p-6040b16f",
+ "type": "matter",
+ "name": "Director of Housing and Homeless Services requests the following regarding five (5) Permanent Supportive Housing Units at 1219 Jefferson Street in Napa: 1. Adop",
+ "md": "graph/matter/2c/matter-2020-04-14-6p-6040b16f-2cf97225.md",
+ "json": "graph/matter/2c/matter-2020-04-14-6p-6040b16f-2cf97225.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/2c/matter-2020-04-14-6p-6040b16f-2cf97225.json",
+ "aliases": [
+  "matter:2020-04-14-6P"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-04-14-6p-6040b16f",
+  "kind": "matter",
+  "name": "Director of Housing and Homeless Services requests the following regarding five (5) Permanent Supportive Housing Units at 1219 Jefferson Street in Napa: 1. Adoption of a resolution approving a loan to",
+  "props": {
+   "body": "lane3-bos-2019-2020.jsonl",
+   "date": "2020-04-14",
+   "file": "6P",
+   "merged_alias_ids": [
+    "matter:2020-04-14-6P"
+   ],
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4553"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15143",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a59fddcde9df011260461ddc841557885b2c8f9cddee658d50b24f9fcbff236b",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05080",
+     "name": "board_action_recorded",
+     "path": "graph/fact/2b/fact-r2evote-05080-2bb5edad.json",
+     "edge_id": "edge:7b770319fb4de78d2a2a637e088bf0839566d8ba72b89bb0f66aae328d7cd863",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05081",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/b7/fact-r2evote-05081-b71f0cb7.json",
+     "edge_id": "edge:25d3b63747a3a0e0080b72c0ade3cba4fbf1975c2727c4f2488a235dfa6f7d9b",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:52832a072101341cc02dec5cfa57a4ab05cc62cdc8006d4e9878653a472b0d11",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:ca84ec1cbdde9c767d6e4549ffa111f6cf532a069810fe021ae47f6a8f7ff1e6",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:28eb9b2b647f546fc3e65245ca81cfcbef727b433b8e937ffaa72dad047e9fec",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

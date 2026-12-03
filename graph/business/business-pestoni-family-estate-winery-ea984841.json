@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "business:pestoni-family-estate-winery",
+ "type": "business",
+ "name": "Pestoni Family Estate Winery",
+ "md": "graph/business/business-pestoni-family-estate-winery-ea984841.md",
+ "json": "graph/business/business-pestoni-family-estate-winery-ea984841.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/business/business-pestoni-family-estate-winery-ea984841.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "business:pestoni-family-estate-winery",
+  "kind": "business",
+  "name": "Pestoni Family Estate Winery",
+  "props": {
+   "appearances_stories": "5"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:54",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "business",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00578537",
+     "name": "CA ABC License 00578537 (PESTONI BROTHERS LLC)",
+     "path": "graph/license/e5/license-abc-00578537-e5ff8c69.json",
+     "edge_id": "edge:f79b4f5a0967e3c41746d1acc987eb48d57fad1cbf5a927b2a7675a37e9ca4aa",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-04060",
+     "name": "holds_license",
+     "path": "graph/fact/21/fact-vm16-lanea-04060-2145627c.json",
+     "edge_id": "edge:3cca1ab8ecb958e5511d0c85bf3b5f282b5c546bea532802641206d7c76c2859",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "family winery (formerly Rutherford Grove)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "family:pestoni-family",
+     "name": "Pestoni family",
+     "path": "graph/family/family-pestoni-family-d7df0e2a.json",
+     "edge_id": "edge:9fc05d1db4d85267dc8bb49fadabddae7ae9b2714a236b8def9b7dd5a0d9244c",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "family_winery": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:christy-pestoni",
+     "name": "Christy Pestoni",
+     "path": "graph/person/9f/person-christy-pestoni-9f5ce7cc.json",
+     "edge_id": "edge:b5724da1469584a5148d4acb28d9e71537a8d5d6c7c77a871d2dcb308601bf5a",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ }
+}

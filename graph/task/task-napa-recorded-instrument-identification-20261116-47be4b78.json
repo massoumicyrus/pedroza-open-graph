@@ -1,0 +1,105 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "task:napa-recorded-instrument-identification-20261116",
+ "type": "task",
+ "name": "Identify exact Recorder instruments for parcel evidence",
+ "md": "graph/task/task-napa-recorded-instrument-identification-20261116-47be4b78.md",
+ "json": "graph/task/task-napa-recorded-instrument-identification-20261116-47be4b78.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/task/task-napa-recorded-instrument-identification-20261116-47be4b78.json",
+ "aliases": [],
+ "record": {
+  "as_of": "2026-11-16T11:47:45.804336+00:00",
+  "created_at": "2026-11-16T11:50:19.302Z",
+  "delivery_status": "The Recorder distinguished instrument-specific copying from a title search. Existing instrument references and the deed-chain gaps remain under review.",
+  "fees_authorized_usd": 0,
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T11:50:26.778Z",
+    "previous_hash": "4931f05c32771f5c0b56edc97301338c39651feddc235acffbed05ff990e792f",
+    "reason": "Connect prepared coverage, tracker and gap evidence using existing canonical objects and relationship conventions"
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:21:03.539Z",
+    "previous_hash": "c5c2d1aa815e900ef3deb823f7f2c8c31f021f1f255bbf85bf12bdde2b6ddfba",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "task:napa-recorded-instrument-identification-20261116",
+  "provenance": [
+   {
+    "basis": "Reconciled276 canonical request objects,145 prior inventory records,112 Dodd ledger scopes,18 exact portal submissions,tracked Recorder receipt and actual parcel replies",
+    "observed_at": "2026-11-16T11:47:45.804336+00:00",
+    "source_id": "task:napa-countywide-records-acquisition-2026-11-16"
+   }
+  ],
+  "result_ids": [
+   "request:napa-county:26-1536",
+   "request:napa-recorder:napa-rec-20261116"
+  ],
+  "spec": "Use accessible public indexes,existing deeds/planning files and source-supported references to identify exact document numbers,recording dates and instrument types for the Vinedos and separate Walt Ranch parcel histories. Preserve query/result/provenance and distinguish predecessor/successor APNs. Do not ask Recorder for a constructed title search, invent numbers, authorize fees or treat an empty search as absence.",
+  "state": "open",
+  "submissions_authorized": false,
+  "title": "Identify exact Recorder instruments for parcel evidence",
+  "type": "task",
+  "visibility": "public"
+ },
+ "out": {
+  "part_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "task:napa-countywide-records-acquisition-2026-11-16",
+     "name": "Napa County historical decision inventory and adversarial records audit",
+     "path": "graph/task/task-napa-countywide-records-acquisition-2026-11-16-faee2f8f.json",
+     "edge_id": "edge:122ea4afa4492c9a3ea22213501b786823724b95b38816b4be9eb6e968a149f5",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "document:napa-countywide-unsent-gap-supplements-20261116",
+     "name": "Napa precise residual acquisition supplements — submitted and unsent",
+     "path": "graph/document/2d/document-napa-countywide-unsent-gap-supplements-20261116-2db70721.json",
+     "edge_id": "edge:4c506ab18bdefb7618ff20accf5636015ce2979d45ec627c9adbb3d1eb5aa333",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "request:napa-county:26-1536",
+     "name": "Original scope unavailable",
+     "path": "graph/public_records_request/request-napa-county-26-1536-94f486f1.json",
+     "edge_id": "edge:b193e4f0af653f118cad6b542073501636f3bd0bfcb040b999f99521144fcfa4",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "request:napa-county:26-1594",
+     "name": "Walt Ranch public assessment appeal and recorded instrument indexes",
+     "path": "graph/public_records_request/request-napa-county-26-1594-e0367a78.json",
+     "edge_id": "edge:2d83e1c974c5deb52e9c362c198300b65218376ff4bc2d4962a13c7c3fb9ef89",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "request:napa-county:26-1616",
+     "name": "Vinedos parcel approvals and reported acreage near Walt Ranch",
+     "path": "graph/public_records_request/request-napa-county-26-1616-6077ffdf.json",
+     "edge_id": "edge:495e758464f719c9dfd8445cb75d8acc26ea75681049a7f9bff1dee5a58f16ef",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "request:napa-recorder:napa-rec-20261116",
+     "name": "Vinedos recorded instruments — NAPA-REC-20261116",
+     "path": "graph/public_records_request/request-napa-recorder-napa-rec-20261116-084aa7d2.json",
+     "edge_id": "edge:8728aefaf078b83440b036995b54e01a0f1622078cb46c877812619c1acd87ca",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,89 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:cogency-global-inc",
+ "type": "company",
+ "name": "Cogency Global Inc.",
+ "md": "graph/company/company-cogency-global-inc-f8827952.md",
+ "json": "graph/company/company-cogency-global-inc-f8827952.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-cogency-global-inc-f8827952.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "company:cogency-global-inc",
+  "kind": "company",
+  "name": "Cogency Global Inc.",
+  "props": {
+   "props": {
+    "role": "registered agent (corporate)",
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9869",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "le-colline-llc",
+     "name": "Le Colline, LLC",
+     "path": "graph/organization/bd/le-colline-llc-bda92d55.json",
+     "edge_id": "edge:ef77e592e46c146620ff50d9e749d6ddab13341c943cd487c4afda483b315ef7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "org:clif-family-foundation",
+     "name": "Clif Family Foundation",
+     "path": "graph/organization/fa/org-clif-family-foundation-faa71efb.json",
+     "edge_id": "edge:8221cc73bfb1e8a362df3a633110adcdf9ed434d86157bb90c37f31d1dfb745b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "org:south-honcut-farms-llc",
+     "name": "South Honcut Farms, LLC",
+     "path": "graph/organization/73/org-south-honcut-farms-llc-73626ae3.json",
+     "edge_id": "edge:da9cb7d59c61bca999a4a86f0427dd1454da3134d70c8f0de63351c3928b589a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:F-S1149",
+     "name": "registered_agent_of",
+     "path": "graph/fact/0a/fact-f-s1149-0a605e06.json",
+     "edge_id": "edge:79ea224b38d9abf7310d1f991514d82272e6a4cc592281aef88efffdefa2cdb7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2224",
+     "name": "registered_agent_of",
+     "path": "graph/fact/83/fact-f-s2224-83a50739.json",
+     "edge_id": "edge:431bd6b81a6403243a5bf523a2f2c34b316a822edc3efadef2cc6a52984cc849",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2447",
+     "name": "registered_agent_of",
+     "path": "graph/fact/ab/fact-f-s2447-ab9576e5.json",
+     "edge_id": "edge:7c74a5848d822dd2d66e0bfbb6de0917f4ef7831de684953a7ee57c193fa77d3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

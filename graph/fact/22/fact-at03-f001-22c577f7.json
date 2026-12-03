@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT03-F001",
+ "type": "fact",
+ "name": "grants_security_interest_to",
+ "md": "graph/fact/22/fact-at03-f001-22c577f7.md",
+ "json": "graph/fact/22/fact-at03-f001-22c577f7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/22/fact-at03-f001-22c577f7.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:AT03-F001",
+  "name": "grants_security_interest_to",
+  "observed_at": "2021-10-12",
+  "predicate": "grants_security_interest_to",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29937",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:poppy-bank",
+  "src": "graph/objects.jsonl instrument:poppy-dot-parcels-2021-0031848; graph/STEERING.md reservoir 5; CA Comm. Code §9502 (Justia, web search 2026-11-10)",
+  "subject": "company:vinedos-ap-llc",
+  "text": "company:poppy-bank",
+  "type": "fact",
+  "value": {
+   "date": "2021-10-12",
+   "grade": "PRIMARY",
+   "id": "AT03-F001",
+   "object": "company:poppy-bank",
+   "predicate": "grants_security_interest_to",
+   "source": "graph/objects.jsonl instrument:poppy-dot-parcels-2021-0031848; graph/STEERING.md reservoir 5; CA Comm. Code §9502 (Justia, web search 2026-11-10)",
+   "subject": "company:vinedos-ap-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:0aeb8e9b71796701f9cb4062fd4e8352edc884bfe0bddc8f9dc4444ea6f739de",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

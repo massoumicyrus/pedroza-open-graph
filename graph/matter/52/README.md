@@ -1,0 +1,53 @@
+# matter, group 52
+
+49 objects.
+
+- [Adopt a Resolution to amend the Departmental Allocation List for the County Counsel’s Office effective March 2, 2024, with no increase to full-time equivalents ](matter-2024-02-27-24-264-55658af5-52f971d6.md) `matter:2024-02-27-24-264-55658af5`
+- [Award of Construction Contract for 2013 Street Rejuvenation Project](matter-2013-08-06-hist-9230-7e6eac5a-526f5c35.md) `matter:2013-08-06-hist-9230-7e6eac5a`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2016-10-04-9a-78ba8c4c-524f01b8.md) `matter:2016-10-04-9a-78ba8c4c`
+- [County Counsel and County Executive Officer/Director of Emergency Services request the affirmation of Resolution No. 2015-36 extending the Proclamation of Local](matter-2015-05-19-6w-57817584-52cba573.md) `matter:2015-05-19-6w-57817584`
+- [County Deputy Fire Chief requests the following actions regarding the purchase of a service body for a new pickup truck in the Fire Marshal’s subdivision: (4/5 ](matter-2023-02-07-23-0089-2db2ad04-52cc47d5.md) `matter:2023-02-07-23-0089-2db2ad04`
+- [County Executive Officer requests authorization for District 2 Supervisor-Elect Ryan Gregory to travel to the California State Association of Counties Annual Me](matter-2016-11-22-6z-dadec994-52367832.md) `matter:2016-11-22-6z-dadec994`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the following amendments to agreements for mental health serv](matter-2015-01-27-6a-12b84828-5215b8d3.md) `matter:2015-01-27-6a-12b84828`
+- [Director of Human Resources and Director of Director of Public Works request adoption of a Resolution amending the Departmental Allocation List for multiple div](matter-2023-04-18-23-0626-e48c0a86-52a47f1b.md) `matter:2023-04-18-23-0626-e48c0a86`
+- [Director of Human Resources requests adoption of a Resolution amending the Table and Index of Classes to increase the salary for the employees covered by the De](matter-2021-10-19-21-1052-c4ad6348-52dcddf3.md) `matter:2021-10-19-21-1052-c4ad6348`
+- [Director of Human Resources requests approval of a Budget Adjustment to increase appropriations in the amount of $432,637 increasing FY2022-23 appropriations in](matter-2023-08-08-23-1299-684813ed-5267e538.md) `matter:2023-08-08-23-1299-684813ed`
+- [Director of Public Works requests approval of plans and specifications for the Yountville Cross Road Bridge repair - DAF No. RAC-NAP-019-1, RDS 18-08 and author](matter-2020-04-07-6e-f0f9f235-52d6033b.md) `matter:2020-04-07-6e-f0f9f235`
+- [Director of Public Works requests the following actions for “South Campus Building A HVAC Project”: 1. Rename the South Campus Building A HVAC Upgrades Project ](matter-2023-07-18-23-0197-f19c0c86-5252e68b.md) `matter:2023-07-18-23-0197-f19c0c86`
+- [Director of Public Works requests the following actions related to the Business Park Area Traffic Mitigation Fee program: 1. Receive and instruct the Clerk of t](matter-2023-12-19-23-2013-7095ef1c-526d8e93.md) `matter:2023-12-19-23-2013-7095ef1c`
+- [Interim County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, ](matter-2023-02-07-23-0201-55fbfe45-52161825.md) `matter:2023-02-07-23-0201-55fbfe45`
+- [Interim County Executive Officer requests approval of the following actions regarding the 2022-23 Grand Jury Final Reports: 1. Accept and file the 2022-23 Grand](matter-2023-07-18-23-1205-5ab60812-526e90b7.md) `matter:2023-07-18-23-1205-5ab60812`
+- [Joint Powers Agreement to Fund the Napa Countywide Stormwater Pollution Prevention Program for FY13-14](matter-2013-08-20-hist-9275-1caae795-52db61af.md) `matter:2013-08-20-hist-9275-1caae795`
+- [Maintenance and Watershed Management Agreement](matter-2012-12-04-hist-8136-61ef9690-5221b772.md) `matter:2012-12-04-hist-8136-61ef9690`
+- [matter:2017-02-07-10E](matter-2017-02-07-10e-5274d848.md) `matter:2017-02-07-10E`
+- [matter:2017-03-07-9E](matter-2017-03-07-9e-527e4b03.md) `matter:2017-03-07-9E`
+- [matter:2017-06-20-10A](matter-2017-06-20-10a-52e5c2d9.md) `matter:2017-06-20-10A`
+- [matter:2018-02-27-6D](matter-2018-02-27-6d-52916cde.md) `matter:2018-02-27-6D`
+- [matter:2018-04-24-6H](matter-2018-04-24-6h-522ed2cb.md) `matter:2018-04-24-6H`
+- [matter:2019-04-16-6A](matter-2019-04-16-6a-52bbf44c.md) `matter:2019-04-16-6A`
+- [matter:2019-08-27-6G](matter-2019-08-27-6g-52110ed4.md) `matter:2019-08-27-6G`
+- [matter:2019-09-24-6J](matter-2019-09-24-6j-520ecf14.md) `matter:2019-09-24-6J`
+- [matter:2020-03-10-6V](matter-2020-03-10-6v-52f47a8f.md) `matter:2020-03-10-6V`
+- [matter:2020-04-21-6k-2f4389ef](matter-2020-04-21-6k-2f4389ef-524f4014.md) `matter:2020-04-21-6k-2f4389ef`
+- [matter:2020-07-28-6F](matter-2020-07-28-6f-52b205e4.md) `matter:2020-07-28-6F`
+- [matter:2020-08-18-6I](matter-2020-08-18-6i-52ab9cd4.md) `matter:2020-08-18-6I`
+- [matter:2020-11-10-6d-521b3054](matter-2020-11-10-6d-521b3054-524becf2.md) `matter:2020-11-10-6d-521b3054`
+- [matter:2020-11-10-6r-c39d0350](matter-2020-11-10-6r-c39d0350-5286aba1.md) `matter:2020-11-10-6r-c39d0350`
+- [matter:2020-12-15-6W](matter-2020-12-15-6w-52629fff.md) `matter:2020-12-15-6W`
+- [matter:2021-05-18-21-182-6ddfc227](matter-2021-05-18-21-182-6ddfc227-52d894de.md) `matter:2021-05-18-21-182-6ddfc227`
+- [matter:2022-02-08-21-1377-6603e5b5](matter-2022-02-08-21-1377-6603e5b5-52bcce8e.md) `matter:2022-02-08-21-1377-6603e5b5`
+- [matter:2022-04-05-22-680-d0ee865b](matter-2022-04-05-22-680-d0ee865b-52d8843c.md) `matter:2022-04-05-22-680-d0ee865b`
+- [matter:2022-08-23-22-1508-10a0782b](matter-2022-08-23-22-1508-10a0782b-525ae394.md) `matter:2022-08-23-22-1508-10a0782b`
+- [matter:2022-09-13-22-1711-3c9f90e7](matter-2022-09-13-22-1711-3c9f90e7-52a85fb1.md) `matter:2022-09-13-22-1711-3c9f90e7`
+- [matter:2023-05-02-23-0601-94da08e1](matter-2023-05-02-23-0601-94da08e1-523106e4.md) `matter:2023-05-02-23-0601-94da08e1`
+- [matter:2023-10-10-23-1322-dde36740](matter-2023-10-10-23-1322-dde36740-52bf97a0.md) `matter:2023-10-10-23-1322-dde36740`
+- [matter:2023-11-07-23-1594-7b007b85](matter-2023-11-07-23-1594-7b007b85-5267ca8f.md) `matter:2023-11-07-23-1594-7b007b85`
+- [matter:2023-11-07-23-1772-cba4008b](matter-2023-11-07-23-1772-cba4008b-527151cf.md) `matter:2023-11-07-23-1772-cba4008b`
+- [matter:2026-03-10-26-251](matter-2026-03-10-26-251-52fb7e8b.md) `matter:2026-03-10-26-251`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Planning, Building and Environmental Services Closed session held. No ](matter-2017-05-09-15b-1fdf2b5e-52febdd9.md) `matter:2017-05-09-15b-1fdf2b5e`
+- [PUBLIC HEARING 9:00 AM Director of Planning, Building, and Environmental Services requests adoption of a resolution regarding the proposed assessment for abatem](matter-2022-08-23-22-1403-cb909283-52f72548.md) `matter:2022-08-23-22-1403-cb909283`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (See LBRID Minutes).](matter-2016-09-13-9b-bdf1c8be-52ab2b9d.md) `matter:2016-09-13-9b-bdf1c8be`
+- [Resolution Accepting Conveyance of Real Properties to the City of Napa](matter-2014-05-06-hist-10447-8c2e824d-52f1e810.md) `matter:2014-05-06-hist-10447-8c2e824d`
+- [Second reading and adoption of an Ordinance approving a Development Agreement between Napa County and Carroll Living Trust, and Rezoning APN 049- 161-009 from R](matter-2018-08-28-6aa-f7b4cdc1-522dc798.md) `matter:2018-08-28-6aa-f7b4cdc1`
+- [SET MATTER 10:30 AM (Broadband) County Executive Officer, Chief Information Officer, Director of Library Services and Community Outreach, and CBG Communications](matter-2022-06-07-22-1053-c24e56e0-528445e1.md) `matter:2022-06-07-22-1053-c24e56e0`
+- [Update on the progress of the Napa River/Napa Creek Flood Protection Project. (No Fiscal Impact; Discretionary)](matter-2024-08-13-24-1331-bd58e7db-521dd49f.md) `matter:2024-08-13-24-1331-bd58e7db`

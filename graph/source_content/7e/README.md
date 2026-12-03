@@ -1,0 +1,13 @@
+# source_content, group 7e
+
+9 objects.
+
+- [Inspect airport enterprise fund, vendor contracts and economic alternatives](sha256-f9431ea2351ea5f92f2a3e6d23017c58c33f1bc7d607b155dce2e-7e2e7b48.md) `sha256:f9431ea2351ea5f92f2a3e6d23017c58c33f1bc7d607b155dce2ed4c32735f5d`
+- [Napa County Supervisor Pedroza withdraws from state Senate race](sha256-e1b030e7ad90b09fcff562fe97d85c88ac97d5a7c9e66ad26243d-7e928520.md) `sha256:e1b030e7ad90b09fcff562fe97d85c88ac97d5a7c9e66ad26243d404a5206d9d`
+- [NVTA and Tax Agency action and allocation records](sha256-45fb734523fb3fdf4b0edd772a977286438ada71ef20f7f320702-7e387809.md) `sha256:45fb734523fb3fdf4b0edd772a977286438ada71ef20f7f320702621cb897d12`
+- [Recurse on each losing airport bidder to test legitimate technical or financial disqualification](sha256-c81f47057a658e408f9a7bccce5add0b5a5ffe2437ab0e233370e-7e156d01.md) `sha256:c81f47057a658e408f9a7bccce5add0b5a5ffe2437ab0e233370e495a71ea572`
+- [Source content 4efe7670d032](sha256-4efe7670d032d0751e0361a7d6fb8f23d5b1004fb3811201eb25c-7e7a467b.md) `sha256:4efe7670d032d0751e0361a7d6fb8f23d5b1004fb3811201eb25c66442cd2340`
+- [Source content abbf57a9532d](sha256-abbf57a9532d67ca7f508926f7b53270b15a098ce074e4f65f2d2-7ef74e48.md) `sha256:abbf57a9532d67ca7f508926f7b53270b15a098ce074e4f65f2d2ac910da8040`
+- [Source content b6046f964e6c](sha256-b6046f964e6c5b6d4428140fdd44d7dd56ee75eab8bcf570fc31a-7eb2b517.md) `sha256:b6046f964e6c5b6d4428140fdd44d7dd56ee75eab8bcf570fc31a334cbe9ad23`
+- [Source content cbb6918fb5ba](sha256-cbb6918fb5bab25e27e7898517bfe8eaa1ebd2308702f7b64bc0a-7e0a0d3f.md) `sha256:cbb6918fb5bab25e27e7898517bfe8eaa1ebd2308702f7b64bc0ade3d185733d`
+- [Source content df34777dcefb](sha256-df34777dcefb4d559e818d3aa6d84226e5fd2c063a2178f306218-7e8d1a73.md) `sha256:df34777dcefb4d559e818d3aa6d84226e5fd2c063a2178f306218ba1ab79bd62`

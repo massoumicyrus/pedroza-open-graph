@@ -1,0 +1,51 @@
+# vote_tally_recorded
+
+`fact:R2EVOTE-03554` · type `fact` · [JSON](fact-r2evote-03554-4b2747eb.json)
+
+## Record
+
+- **id**: fact:R2EVOTE-03554
+- **type**: fact
+- **name**: vote_tally_recorded
+- **text**: passed 5-0
+- **quote**: passed 5-0
+- **src**: https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4309 | lane3-bos-2019-2020.jsonl date=2019-04-16 file=6E
+- **evidence_status**: MINUTES-EXTRACT
+- **observed_at**: 2019-04-16
+- **predicate**: vote_tally_recorded
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "facts.jsonl:17129",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+ }
+]
+```
+
+- **subject**: matter:2019-04-16-6E
+- **visibility**: public
+
+- **value**: 
+
+```json
+{
+ "date": "2019-04-16",
+ "grade": "MINUTES-EXTRACT",
+ "id": "R2EVOTE-03554",
+ "object": "passed 5-0",
+ "predicate": "vote_tally_recorded",
+ "source": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4309 | lane3-bos-2019-2020.jsonl date=2019-04-16 file=6E",
+ "subject": "matter:2019-04-16-6E"
+}
+```
+
+
+## Links out (this → other)
+
+**about** (1)
+
+- [matter:2019-04-16-6E](../../matter/0f/matter-2019-04-16-6e-0f09870a.md) `matter:2019-04-16-6E`
+

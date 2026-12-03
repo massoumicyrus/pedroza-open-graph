@@ -1,0 +1,43 @@
+# matter, group a3
+
+39 objects.
+
+- [9:05 AM Agricultural Commissioner/Sealer of Weights and Measures to present the annual Crop Report for 2017. Agricultural Commissioner and Sealer of Weights and](matter-2018-04-24-9b-837ef8da-a372dd22.md) `matter:2018-04-24-9b-837ef8da`
+- [9:10 AM PUBLIC HEARING Director of Planning, Building and Environmental Services requests adoption of a resolution establishing certain Agricultural Preserves (](matter-2018-12-18-9c-d6143c3f-a30e6a6b.md) `matter:2018-12-18-9c-d6143c3f`
+- [Adopt a Resolution to amend the Conflict of Interest Code for the Napa Flood Control and Water Conservation District. (No Fiscal Impact)](matter-2024-04-16-24-544-b8d8b579-a356e762.md) `matter:2024-04-16-24-544-b8d8b579`
+- [Appeal of a Cultural Heritage Commission Decision to Remove a Parcel from the Historic Resources Inventory.](matter-2013-09-17-hist-9377-d4d36dfc-a364d54b.md) `matter:2013-09-17-hist-9377-d4d36dfc`
+- [Approval of Predevelopment Loan to BRIDGE Tower LLC for Napa Creekside Affordable Housing Project](matter-2014-04-15-hist-10404-76421a32-a3e5c607.md) `matter:2014-04-15-hist-10404-76421a32`
+- [Auditor-Controller requests adoption of a resolution authorizing the implementation of the Teeter Plan as follows: Authorizing the continuance of the Teeter Pla](matter-2015-08-11-6v-ea30f465-a31dca44.md) `matter:2015-08-11-6v-ea30f465`
+- [County Executive Officer requests the following actions regarding the Napa County Arts and Culture Advisory Committee: 1. Appointment of one of the following ap](matter-2018-12-18-10b-8a2d6876-a3ab8893.md) `matter:2018-12-18-10b-8a2d6876`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-09-6e-8608bfb8-a3bfa797.md) `matter:2016-08-09-6e-8608bfb8`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-09-6i-669be80d-a35b52ed.md) `matter:2016-08-09-6i-669be80d`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of the following Agreements with The Regents of t](matter-2021-06-22-21-370-6bb4cb34-a35f9037.md) `matter:2021-06-22-21-370-6bb4cb34`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the Chair to sign the following agreements for the term of July 1, ](matter-2015-06-16-6m-23df7c49-a30d2a80.md) `matter:2015-06-16-6m-23df7c49`
+- [Director of Housing and Intergovernmental Affairs, at the request of Congressman Mike Thompson, requests adoption of a resolution recommending Garen and Shari S](matter-2016-03-22-6p-c4b9c8a2-a33513c4.md) `matter:2016-03-22-6p-c4b9c8a2`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2015-01-06-4a-d7326097-a3676f16.md) `matter:2015-01-06-4a-d7326097`
+- [District Attorney requests approval of and authorization for the](matter-2016-02-09-6b-a1b7202b-a3da3c18.md) `matter:2016-02-09-6b-a1b7202b`
+- [Federal Funding for Napa River/Napa Creek Flood Protection Project](matter-2013-02-05-hist-8425-edf21fed-a3f56848.md) `matter:2013-02-05-hist-8425-edf21fed`
+- [matter:2015-01-13-9A](matter-2015-01-13-9a-a35bb3ca.md) `matter:2015-01-13-9A`
+- [matter:2015-06-09-10B](matter-2015-06-09-10b-a361ce37.md) `matter:2015-06-09-10B`
+- [matter:2017-01-10-6N](matter-2017-01-10-6n-a3a6d49f.md) `matter:2017-01-10-6N`
+- [matter:2017-06-06-9I](matter-2017-06-06-9i-a398b48d.md) `matter:2017-06-06-9I`
+- [matter:2017-07-11-6S](matter-2017-07-11-6s-a338f03e.md) `matter:2017-07-11-6S`
+- [matter:2018-01-09-6K](matter-2018-01-09-6k-a37764fd.md) `matter:2018-01-09-6K`
+- [matter:2019-09-10-6O](matter-2019-09-10-6o-a38faf49.md) `matter:2019-09-10-6O`
+- [matter:2019-09-17-6F](matter-2019-09-17-6f-a3c918fd.md) `matter:2019-09-17-6F`
+- [matter:2019-09-24-6V](matter-2019-09-24-6v-a324698d.md) `matter:2019-09-24-6V`
+- [matter:2020-06-09-6T](matter-2020-06-09-6t-a379f195.md) `matter:2020-06-09-6T`
+- [matter:2020-06-23-6K](matter-2020-06-23-6k-a30f9bfd.md) `matter:2020-06-23-6K`
+- [matter:2020-12-08-6M](matter-2020-12-08-6m-a34ff476.md) `matter:2020-12-08-6M`
+- [matter:2020-12-15-6L](matter-2020-12-15-6l-a3904042.md) `matter:2020-12-15-6L`
+- [matter:2021-10-19-21-982-2474a9c1](matter-2021-10-19-21-982-2474a9c1-a380060e.md) `matter:2021-10-19-21-982-2474a9c1`
+- [matter:2022-09-13-22-1398-5a871bd9](matter-2022-09-13-22-1398-5a871bd9-a3b9dd42.md) `matter:2022-09-13-22-1398-5a871bd9`
+- [matter:2023-05-16-23-0821-9f280522](matter-2023-05-16-23-0821-9f280522-a31c1f9a.md) `matter:2023-05-16-23-0821-9f280522`
+- [matter:2026-03-24-26-415](matter-2026-03-24-26-415-a3f0aab9.md) `matter:2026-03-24-26-415`
+- [matter:2026-03-24-26-840](matter-2026-03-24-26-840-a3410de8.md) `matter:2026-03-24-26-840`
+- [Presentation of a Proclamation recognizing September 2024 as “National Recovery Month” in Napa County. (No Fiscal Impact)](matter-2024-09-10-24-1449-81927f21-a37a8a36.md) `matter:2024-09-10-24-1449-81927f21`
+- [Second reading and adoption of an Ordinance approving Amendment No. 1 to Agreement No. 8264 between the County and Napa Redevelopment Partners, LLC. The Amendme](matter-2015-09-22-6q-924cbb04-a3a75544.md) `matter:2015-09-22-6q-924cbb04`
+- [SET MATTER 10:00 AM - 5 Minutes Napa County Office of Education will present the results of the Williams Monitoring visits in Napa County Schools.](matter-2021-11-16-21-1217-d9fd95a4-a3eb1c32.md) `matter:2021-11-16-21-1217-d9fd95a4`
+- [SET MATTER 9:15 AM - Appointment of Napa County Executive Officer Director of Human Resources requests the following: 1. Appointment of Ryan Alsop as Napa Count](matter-2023-06-13-23-1075-fd04e2fa-a3152d30.md) `matter:2023-06-13-23-1075-fd04e2fa`
+- [Sheriff requests approval for the following actions related to the purchase of a capital asset for use by the Sheriff's Public Information and Outreach Officer:](matter-2018-09-11-6b-201141d4-a3ab6448.md) `matter:2018-09-11-6b-201141d4`
+- [SUPPLEMENTAL ITEM CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: County of Napa v. Service Employees ](matter-2022-10-04-22-1857-015cdd96-a362348b.md) `matter:2022-10-04-22-1857-015cdd96`

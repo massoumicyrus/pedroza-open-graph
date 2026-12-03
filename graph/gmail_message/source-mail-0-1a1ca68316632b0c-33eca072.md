@@ -1,0 +1,22 @@
+# Your City of Napa public records request #26-617 has been submitted.
+
+`source:mail:0:1a1ca68316632b0c` · type `gmail_message` · [JSON](source-mail-0-1a1ca68316632b0c-33eca072.json)
+
+## Record
+
+- **id**: source:mail:0:1a1ca68316632b0c
+- **type**: gmail_message
+- **name**: Your City of Napa public records request #26-617 has been submitted.
+- **title**: Your City of Napa public records request #26-617 has been submitted.
+- **account**: work
+- **message_id**: 1a1ca68316632b0c
+- **thread_id**: 1a1ca68316632b0c
+- **url**: https://mail.google.com/mail/u/?authuser=cc%40llmasos.com#all/1a1ca68316632b0c
+- **visibility**: public
+
+## Links out (this → other)
+
+**in_case** (1)
+
+- [Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph](../graph/pedroza-graph-4dca0885.md) `pedroza-graph`
+

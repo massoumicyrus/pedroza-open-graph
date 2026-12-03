@@ -1,0 +1,47 @@
+# matter, group 24
+
+43 objects.
+
+- [10:45 AM](matter-2019-05-21-9f-26a1798f-2432fc08.md) `matter:2019-05-21-9f-26a1798f`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (see LBRID Minutes).](matter-2019-01-08-9f-19d9f616-24aa7d19.md) `matter:2019-01-08-9f-19d9f616`
+- [Accept and instruct the Clerk of the Board to file the audit report of the Procurement Card Program for the period of July 1, 2023 - December 31, 2023. (Fiscal ](matter-2024-03-26-24-359-bbc2c3a8-244975d4.md) `matter:2024-03-26-24-359-bbc2c3a8`
+- [Approve minutes from the February 20, 2024 meeting.](matter-2024-03-19-24-456-5483dce4-2486e214.md) `matter:2024-03-19-24-456-5483dce4`
+- [Approve the Plans and Specifications for the “Redwood Road 5.76 Slide Repair Project,” and authorization to advertise for sealed bids, and opening of the bids a](matter-2024-05-07-24-652-845476d6-2415ffc2.md) `matter:2024-05-07-24-652-845476d6`
+- [Chief Information Officer requests the following: 1. Declare certain items of personal property as surplus and no longer required for public use; and 2. Authori](matter-2022-11-08-22-1958-f8e73492-244b816f.md) `matter:2022-11-08-22-1958-f8e73492`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 190320B for the term July 1, 2022 through ](matter-2022-06-07-22-1060-e3edf678-2441a92a.md) `matter:2022-06-07-22-1060-e3edf678`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6)](matter-2019-06-18-15a-cd07c8d2-24c5e0be.md) `matter:2019-06-18-15a-cd07c8d2`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 1435 North Oak Street, Calistoga, California Agency Negotiator: Minh C. Tra](matter-2018-05-08-15a-aaa341b3-249174fa.md) `matter:2018-05-08-15a-aaa341b3`
+- [County Counsel and County Executive Officer/Director of Emergency Services request the affirmation of Resolution No. 2015-36 extending the Proclamation of Local](matter-2015-12-15-6r-d0fb15fa-2442a7da.md) `matter:2015-12-15-6r-d0fb15fa`
+- [County Executive Officer and the Planning, Building, and Environmental Services Director will provide a report on pending future agenda items and seek direction](matter-2019-09-24-10c-eaf14850-242f43cb.md) `matter:2019-09-24-10c-eaf14850`
+- [County Executive Officer requests approval of the following Arts and Culture Advisory Committee grant award recommendations and authorization for the Chair to s](matter-2018-07-24-6n-02fac9bd-24d0b00d.md) `matter:2018-07-24-6n-02fac9bd`
+- [County Executive Officer requests the following actions regarding applicants for the Napa County Mental Health Board: 1. Approval of waiver pursuant to Article ](matter-2022-01-25-22-23-c015c79c-24db00d1.md) `matter:2022-01-25-22-23-c015c79c`
+- [County Executive Officer requests the reappointments of James V. Jones to represent Trustee for the Bar Association and Anthony Halstead to represent Trustee fo](matter-2022-01-04-21-1420-d3855c3c-24bb16bc.md) `matter:2022-01-04-21-1420-d3855c3c`
+- [County Executive Officer will provide an update on the impacts on County revenue due to the COVID-19 crisis and request direction from the Board.](matter-2020-08-18-10a-64d94575-24966c05.md) `matter:2020-08-18-10a-64d94575`
+- [Director of Human Resources and Interim County Executive Officer request adoption of a Resolution amending the Departmental Allocation List for the County Execu](matter-2022-11-08-22-2021-ce66b5b6-240fcf5c.md) `matter:2022-11-08-22-2021-ce66b5b6`
+- [Director of Human Resources requests adoption of a Resolution rescinding and replacing Resolution No. 2021-134, adopted November 16, 2021, correcting an adminis](matter-2022-04-05-22-557-d0d7bff5-24ebc8d1.md) `matter:2022-04-05-22-557-d0d7bff5`
+- [Director of Public Works requests approval of and authorization for the Chair to sign an agreement with the Napa County Resource Conservation District for a max](matter-2015-09-22-6c-561905aa-246396a9.md) `matter:2015-09-22-6c-561905aa`
+- [Director of Public Works requests the following (4/5 vote required): 1. Establishment of a new Airport Capital Improvement Project 24003 for the reconstruction ](matter-2023-06-27-23-1102-fe627cb4-24d16ffc.md) `matter:2023-06-27-23-1102-fe627cb4`
+- [Director of Public Works requests the following actions for the Dry Creek Road Bridge Replacement Project: 1. Approval and authorization for the Chair to sign P](matter-2023-02-28-23-0317-ad9faa1f-240b0acf.md) `matter:2023-02-28-23-0317-ad9faa1f`
+- [ELECTIONS REQUESTED ACTION: Accept nominations and elect officers for Chair and Vice-Chair. These selections will commence immediately and continue through the ](matter-2024-02-05-24-182-635a5ee3-24a543d5.md) `matter:2024-02-05-24-182-635a5ee3`
+- [matter:2014-10-21-hist-11464-f7db1b0c](matter-2014-10-21-hist-11464-f7db1b0c-248f9614.md) `matter:2014-10-21-hist-11464-f7db1b0c`
+- [matter:2015-10-06-10A](matter-2015-10-06-10a-24456030.md) `matter:2015-10-06-10A`
+- [matter:2017-04-04-6d-8c48a135](matter-2017-04-04-6d-8c48a135-249b941a.md) `matter:2017-04-04-6d-8c48a135`
+- [matter:2017-04-18-6C](matter-2017-04-18-6c-241fb0d2.md) `matter:2017-04-18-6C`
+- [matter:2018-11-13-9E](matter-2018-11-13-9e-24f6ee22.md) `matter:2018-11-13-9E`
+- [matter:2019-04-09-6D](matter-2019-04-09-6d-24f8532c.md) `matter:2019-04-09-6D`
+- [matter:2019-05-21-6U](matter-2019-05-21-6u-24e0a985.md) `matter:2019-05-21-6U`
+- [matter:2020-01-14-6O](matter-2020-01-14-6o-24661068.md) `matter:2020-01-14-6O`
+- [matter:2020-04-14-6i-6619f191](matter-2020-04-14-6i-6619f191-24707319.md) `matter:2020-04-14-6i-6619f191`
+- [matter:2020-06-23-6HH](matter-2020-06-23-6hh-24a4bf26.md) `matter:2020-06-23-6HH`
+- [matter:2020-06-23-6OO](matter-2020-06-23-6oo-24cff3c0.md) `matter:2020-06-23-6OO`
+- [matter:2020-07-21-6G](matter-2020-07-21-6g-241d9abc.md) `matter:2020-07-21-6G`
+- [matter:2022-02-08-22-237-2253a145](matter-2022-02-08-22-237-2253a145-2443f23d.md) `matter:2022-02-08-22-237-2253a145`
+- [matter:2022-07-12-22-1130-42168730](matter-2022-07-12-22-1130-42168730-24ee774f.md) `matter:2022-07-12-22-1130-42168730`
+- [matter:2022-10-04-22-1709-0cf0d3da](matter-2022-10-04-22-1709-0cf0d3da-248294bc.md) `matter:2022-10-04-22-1709-0cf0d3da`
+- [matter:2023-02-28-23-0325-e6219608](matter-2023-02-28-23-0325-e6219608-24bf7f94.md) `matter:2023-02-28-23-0325-e6219608`
+- [matter:2023-03-28-23-0453](matter-2023-03-28-23-0453-24b5304b.md) `matter:2023-03-28-23-0453`
+- [matter:2026-03-24-26-398](matter-2026-03-24-26-398-248a0bed.md) `matter:2026-03-24-26-398`
+- [Recess to the Napa County Housing Authority (NCHA) meeting (See NCHA Minutes).](matter-2016-06-14-9m-d1dc4634-242d0fbf.md) `matter:2016-06-14-9m-d1dc4634`
+- [Report on Actions Taken Regarding Properties in Foreclosure and Release of Option to Purchase](matter-2013-06-04-hist-8754-72486055-24881adc.md) `matter:2013-06-04-hist-8754-72486055`
+- [Senior Advisory Commission term extension.](matter-2013-02-19-hist-8491-7693e8cb-24f50dbc.md) `matter:2013-02-19-hist-8491-7693e8cb`
+- [Sheriff requests the following actions regarding law enforcement services for the City of American Canyon: 1. Approval of and authorization for the Chair to sig](matter-2022-09-13-22-1197-39e996f6-2432a50c.md) `matter:2022-09-13-22-1197-39e996f6`

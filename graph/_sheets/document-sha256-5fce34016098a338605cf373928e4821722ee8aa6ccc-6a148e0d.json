@@ -1,0 +1,70 @@
+{
+ "about_this_file": "Rows read from one spreadsheet tab. Each row is a source_observation (where it was read) joined to its source_value (the cell values). Row ids are the graph ids.",
+ "source_id": "document:sha256:5fce34016098a338605cf373928e4821722ee8aa6ccc53a9d0d15ec4bd4c39d3",
+ "source": {
+  "created_at": "2026-11-16T11:38:21.727Z",
+  "id": "document:sha256:5fce34016098a338605cf373928e4821722ee8aa6ccc53a9d0d15ec4bd4c39d3",
+  "observed_at": "2026-11-16T11:03:22.258Z",
+  "original_bytes": 43998,
+  "original_sha256": "5fce34016098a338605cf373928e4821722ee8aa6ccc53a9d0d15ec4bd4c39d3",
+  "provenance": [
+   {
+    "observed_at": "2026-11-16T11:03:22.258Z",
+    "sha256": "5fce34016098a338605cf373928e4821722ee8aa6ccc53a9d0d15ec4bd4c39d3",
+    "source_url": "https://common1.mptsweb.com/mbap/napa/Asr/AsrMain/032160084000"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "https://common1.mptsweb.com/mbap/napa/Asr/AsrMain/032160084000",
+    "relation": "source_content",
+    "to": "sha256:d45eb0e0a63f296e1cd57edf04d1a6ab92939166b2d92bac0fca74ed75861b19"
+   }
+  ],
+  "retrieval_state": "verified_original_bytes",
+  "src": "https://common1.mptsweb.com/mbap/napa/Asr/AsrMain/032160084000",
+  "title": "Napa County Assessor parcel 032-160-084-000 public record",
+  "type": "document",
+  "visibility": "public"
+ },
+ "rows": [
+  {
+   "row": null,
+   "id": "source_observation:napa-assessor:032160084000:20261116",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "apn": "032-160-084-000",
+    "created_at": "2026-11-16T11:38:34.709Z",
+    "interpretation": "Public assessor lookup metadata. Acreage is the parcel area, not acreage newly approved for vineyard development. The record does not establish the entire title chain or supply restricted building details.",
+    "owner_name_verified": false,
+    "provenance": [
+     {
+      "observed_at": "2026-11-16T11:03:22.258Z",
+      "source_id": "document:sha256:5fce34016098a338605cf373928e4821722ee8aa6ccc53a9d0d15ec4bd4c39d3",
+      "source_url": "https://common1.mptsweb.com/mbap/napa/Asr/AsrMain/032160084000"
+     }
+    ],
+    "relations": [
+     {
+      "evidence": "https://common1.mptsweb.com/mbap/napa/Asr/AsrMain/032160084000",
+      "relation": "sourced_from",
+      "to": "document:sha256:5fce34016098a338605cf373928e4821722ee8aa6ccc53a9d0d15ec4bd4c39d3"
+     },
+     {
+      "evidence": "https://common1.mptsweb.com/mbap/napa/Asr/AsrMain/032160084000",
+      "relation": "about",
+      "to": "property-parcel-apn-032-160-084-000"
+     }
+    ],
+    "source_reported_document": "2021R0018502",
+    "source_reported_document_date": "2021-05-28",
+    "source_reported_lot_acres": 155.96,
+    "source_reported_property_type": "VINEYARD LAND >5 AC",
+    "source_reported_status": "Active",
+    "src": "https://common1.mptsweb.com/mbap/napa/Asr/AsrMain/032160084000",
+    "title": "Public assessor lookup for APN 032-160-084-000"
+   }
+  }
+ ]
+}

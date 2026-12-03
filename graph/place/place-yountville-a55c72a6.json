@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "place:yountville",
+ "type": "place",
+ "name": "Yountville",
+ "md": "graph/place/place-yountville-a55c72a6.md",
+ "json": "graph/place/place-yountville-a55c72a6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/place/place-yountville-a55c72a6.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "place:yountville",
+  "kind": "place",
+  "name": "Yountville",
+  "props": {
+   "appearances_stories": "2",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B2-139",
+     "B5-093"
+    ],
+    "degree_out": [
+     {
+      "name": "Upper Valley Waste Management Agency (UVWMA)",
+      "rel": "member_jurisdiction_of",
+      "source_url": "https://www.napacounty.gov/1534/Upper-Valley-Waste-Management-Agency"
+     }
+    ],
+    "interests": [],
+    "links": [
+     {
+      "title": "Town of Yountville — official site",
+      "type": "official_site",
+      "url": "http://www.townofyountville.com/"
+     }
+    ],
+    "searches": [
+     "Town of Yountville official site town manager",
+     "Yountville UVWMA member jurisdiction"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:169",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "place",
+  "visibility": "public"
+ },
+ "out": {
+  "member_jurisdiction_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:e3ae0c32a3ba263db5a50b726f0def81bda4a6612e3a448f753f5dcc61fec067",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00376",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/94/fact-r2eperm-00376-94a8f276.md",
+ "json": "graph/fact/94/fact-r2eperm-00376-94a8f276.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/94/fact-r2eperm-00376-94a8f276.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00376",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13024",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 11B-5 HEFFERNAN VINEYARD; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 6 ACRES; geometry calc_acres 6.21429157; crop GRAPE, WINE; location 710 SILVERADO TRAIL; permit_num_site_id 280050111B-5; pk_permit 1303504; pk_site_id 14829204; version rows in service for this site: 35",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='11B-5' (latest of 35 version rows, live fetch 2026-11-16)",
+  "subject": "site:11B-5-HEFFERNAN-VINEYARD",
+  "text": "site 11B-5 HEFFERNAN VINEYARD; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 6 ACRES; geometry calc_acres 6.21429157; crop GRAPE, WINE; location 710 SILVERADO TRAIL; permit_num_site_id 280050111B-5; pk_permit 1303504; pk_site_id 14829204; version rows in service for this site: 35",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00376",
+   "object": "site 11B-5 HEFFERNAN VINEYARD; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 6 ACRES; geometry calc_acres 6.21429157; crop GRAPE, WINE; location 710 SILVERADO TRAIL; permit_num_site_id 280050111B-5; pk_permit 1303504; pk_site_id 14829204; version rows in service for this site: 35",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='11B-5' (latest of 35 version rows, live fetch 2026-11-16)",
+   "subject": "site:11B-5-HEFFERNAN-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:11B-5-HEFFERNAN-VINEYARD",
+     "name": "site:11B-5-HEFFERNAN-VINEYARD",
+     "path": "graph/site/site-11b-5-heffernan-vineyard-8b1509d7.json",
+     "edge_id": "edge:f2255b3b757124ab8fcdab35d481cfc02fdbfedaf816160977fe1494c5d6da86",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

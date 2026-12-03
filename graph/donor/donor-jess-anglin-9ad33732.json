@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:jess-anglin",
+ "type": "donor",
+ "name": "Jess Anglin",
+ "md": "graph/donor/donor-jess-anglin-9ad33732.md",
+ "json": "graph/donor/donor-jess-anglin-9ad33732.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-jess-anglin-9ad33732.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:jess-anglin",
+  "kind": "donor",
+  "name": "Jess Anglin",
+  "props": {
+   "note": "Senate committee donor (may duplicate a county donor object if name slug differs — reconciled in lanes pass)",
+   "occupation_employer": "ATTORNEY / HOLMAN TEAGUE ROCHE ANGLIN, LLP"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:879",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:b7f447a39f2f397a18eb6e6ca6e80ce570544d50b92f8a36654040ef77d824f5",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:37c5b09e306f1cebc1ba9f0dc6d04b2cc2f2cea83b13b2d4538900295b77ddf4",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:F187",
+     "name": "gave_to_senate_committee_total",
+     "path": "graph/fact/46/fact-f187-469f8621.json",
+     "edge_id": "edge:d69ddc7da6c4dda296dc40d8fe07452ce6450a36421d2d196fb639c4213cadf6",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

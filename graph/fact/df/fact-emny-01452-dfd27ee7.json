@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01452",
+ "type": "fact",
+ "name": "schedule_D_line",
+ "md": "graph/fact/df/fact-emny-01452-dfd27ee7.md",
+ "json": "graph/fact/df/fact-emny-01452-dfd27ee7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/df/fact-emny-01452-dfd27ee7.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01452",
+  "name": "schedule_D_line",
+  "observed_at": "2022-05-06",
+  "predicate": "schedule_D_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4254",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "John Dunbar - P2022 | $6643.38 | Tran_ID EDT91 | LIT, POS",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | farm-bureau_460_2022-0424-0521.xlsx period John Dunbar - P2022 Sch D Tran_ID EDT91",
+  "subject": "committee:1416219",
+  "text": "John Dunbar - P2022 | $6643.38 | Tran_ID EDT91 | LIT, POS",
+  "type": "fact",
+  "value": {
+   "date": "2022-05-06",
+   "grade": "PRIMARY",
+   "id": "EMNY-01452",
+   "object": "John Dunbar - P2022 | $6643.38 | Tran_ID EDT91 | LIT, POS",
+   "predicate": "schedule_D_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | farm-bureau_460_2022-0424-0521.xlsx period John Dunbar - P2022 Sch D Tran_ID EDT91",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:0ea4f25f8e605729f1e24e4b304893a9a9616815c84acbfd177ce56aef5a3ee2",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

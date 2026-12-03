@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:8b5b02cf252d9dd66ef41bc11234be63c32d6abef643f55cb8b17d45f8d05477",
+ "type": "source_content",
+ "name": "FAA",
+ "md": "graph/source_content/42/sha256-8b5b02cf252d9dd66ef41bc11234be63c32d6abef643f55cb8b17-42cc62bd.md",
+ "json": "graph/source_content/42/sha256-8b5b02cf252d9dd66ef41bc11234be63c32d6abef643f55cb8b17-42cc62bd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/42/sha256-8b5b02cf252d9dd66ef41bc11234be63c32d6abef643f55cb8b17-42cc62bd.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:8b5b02cf252d9dd66ef41bc11234be63c32d6abef643f55cb8b17d45f8d05477",
+  "name": "FAA",
+  "provenance": [
+   {
+    "locator": "content/sha256:8b5b02cf252d9dd66ef41bc11234be63c32d6abef643f55cb8b17d45f8d05477",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "listed_public_source",
+   "id": "page:https://www.faa.gov",
+   "source_registry_rows": [
+    {
+     "row": 21,
+     "tab": "VM Sources Queries"
+    }
+   ],
+   "title": "FAA",
+   "type": "web_page",
+   "url": "https://www.faa.gov"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:166391e8a1fdad99dd0e7c64f20a655e5e012b69226e80851795b6c75ba4a898",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "page:https://www.faa.gov",
+     "name": "FAA",
+     "path": "graph/web_page/page-https-www-faa-gov-a8580b53.json",
+     "edge_id": "edge:82cdb72709a9f7c42aedb238d6b76860723ccc230daa947b3898cdb1720b5db1",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:9c2a95396db16ad877670a3e8fa397b933deb3728ba1def44082f950627088a4",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

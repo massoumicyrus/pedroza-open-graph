@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:john-paul-hoffman",
+ "type": "person",
+ "name": "John Paul Hoffman",
+ "md": "graph/person/ca/person-john-paul-hoffman-ca3ac853.md",
+ "json": "graph/person/ca/person-john-paul-hoffman-ca3ac853.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/ca/person-john-paul-hoffman-ca3ac853.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:john-paul-hoffman",
+  "kind": "person",
+  "name": "John Paul Hoffman",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9662",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:spottswoode-winery",
+     "name": "Spottswoode Winery",
+     "path": "graph/company/company-spottswoode-winery-17710984.json",
+     "edge_id": "edge:64ada5fc00364c0a92a9437601b615844b24db01e0a642e16fa8d06a4c1ce175",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-00590",
+     "name": "officer_of",
+     "path": "graph/fact/92/fact-eppl-00590-9201e175.json",
+     "edge_id": "edge:040dc04dbdda15fb08a820127707767eb6b0a4d1d2cbc91d56832ea1b6e25d41",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00591",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/7f/fact-eppl-00591-7fcb0851.json",
+     "edge_id": "edge:376ba4f4666706be99082259ce7462f66cfbcca98323121df2c803bbf82ccc03",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0355",
+     "name": "officer_of",
+     "path": "graph/fact/88/fact-f-s0355-889a1154.json",
+     "edge_id": "edge:d98d88de9ac9bf7ac99465c8a4c63ff616eeed1f872c0e9e1eca51148fc5de7d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0356",
+     "name": "officer_of",
+     "path": "graph/fact/71/fact-f-s0356-71d3560f.json",
+     "edge_id": "edge:58284eae6ee0239b28b792958f525e0345f38f6e6a0f184db1f50e37849d2249",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

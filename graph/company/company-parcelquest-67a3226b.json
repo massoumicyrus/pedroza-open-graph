@@ -1,0 +1,114 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:parcelquest",
+ "type": "company",
+ "name": "Parcelquest",
+ "md": "graph/company/company-parcelquest-67a3226b.md",
+ "json": "graph/company/company-parcelquest-67a3226b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-parcelquest-67a3226b.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:parcelquest",
+  "kind": "company",
+  "name": "Parcelquest",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [
+     "ParcelQuest"
+    ],
+    "branch_ids": [
+     "B2-048"
+    ],
+    "degree_out": [
+     {
+      "name": "Microfiche Publishers, Inc.",
+      "rel": "predecessor company (formed 1963)",
+      "source_url": "https://www.parcelquest.com/about-us/"
+     },
+     {
+      "name": "Grant Mulligan",
+      "rel": "founder (1995)",
+      "source_url": "https://www.parcelquest.com/about-us/"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Sole provider of daily-updated California county assessor parcel data sourced directly from county assessors, per its official site",
+      "source_url": "https://www.parcelquest.com/"
+     }
+    ],
+    "links": [
+     {
+      "title": "ParcelQuest official site: daily-updated California assessor parcel data, 13 million parcels across all 58 counties; HQ 193 Blue Ravine Road Suite 120, Folsom CA",
+      "type": "official_site",
+      "url": "https://www.parcelquest.com/"
+     },
+     {
+      "title": "ParcelQuest About Us: launched 1995 by Grant Mulligan; predecessor Microfiche Publishers, Inc. formed in 1963 by his father David Mulligan, a title examiner in Napa",
+      "type": "official_site",
+      "url": "https://www.parcelquest.com/about-us/"
+     }
+    ],
+    "searches": [
+     "ParcelQuest California property data company official site about"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:296",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "founder (1995)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Grant Mulligan",
+     "name": "Grant Mulligan",
+     "path": "graph/entity/grant-mulligan-08ab762a.json",
+     "edge_id": "edge:0b728907adcdfc839c2041b6a30068b602292ff8a3d49ca58b25be7e86daedf9",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "predecessor company (formed 1963)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Microfiche Publishers, Inc.",
+     "name": "Microfiche Publishers, Inc.",
+     "path": "graph/entity/microfiche-publishers-inc-8e519ec4.json",
+     "edge_id": "edge:b4e2511c7e9c0f0c3c74bea18790ea6f3871b28582fbeeab96a125a56c28208d",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00064",
+     "name": "abc_license_search",
+     "path": "graph/fact/1b/fact-vm16-lanea-00064-1b7f8d6d.json",
+     "edge_id": "edge:b6241138fb8d4abefb5679cfda0e5b6c8ec4f0811dce7b13ac18dea4fd5075ed",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

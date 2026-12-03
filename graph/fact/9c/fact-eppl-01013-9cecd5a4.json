@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01013",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/9c/fact-eppl-01013-9cecd5a4.md",
+ "json": "graph/fact/9c/fact-eppl-01013-9cecd5a4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/9c/fact-eppl-01013-9cecd5a4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01013",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9374",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> California Association of Realtors",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:phil-hawkins rel=officer_of dst=organization:california-association-of-realtors",
+  "subject": "person:phil-hawkins",
+  "text": "officer_of -> California Association of Realtors",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01013",
+   "object": "officer_of -> California Association of Realtors",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:phil-hawkins rel=officer_of dst=organization:california-association-of-realtors",
+   "subject": "person:phil-hawkins"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:phil-hawkins",
+     "name": "Phil Hawkins",
+     "path": "graph/person/cf/person-phil-hawkins-cfab1d9e.json",
+     "edge_id": "edge:86a4a58b69514d2883d83b9151ffcef8e4b9974b1f6cfb779be44003dcb5bd80",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

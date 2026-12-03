@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:evan-w-edgar",
+ "type": "person",
+ "name": "Evan W Edgar",
+ "md": "graph/person/74/person-evan-w-edgar-74f3caed.md",
+ "json": "graph/person/74/person-evan-w-edgar-74f3caed.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/74/person-evan-w-edgar-74f3caed.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:evan-w-edgar",
+  "kind": "person",
+  "name": "Evan W Edgar",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9942",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:edgar-and-associates",
+     "name": "Edgar & Associates",
+     "path": "graph/company/company-edgar-and-associates-e0079d81.json",
+     "edge_id": "edge:4b80c112ac800169dd799fb8b00567d8100ea7b533026b5e1f3e60b591880824",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01224",
+     "name": "officer_of",
+     "path": "graph/fact/70/fact-eppl-01224-7073118f.json",
+     "edge_id": "edge:7c63d02ef2d6157dc8ab2883b85621842ebb330d444ea2a281e0a648e9311113",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01225",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/6d/fact-eppl-01225-6d54b988.json",
+     "edge_id": "edge:c1333d75094f8fe60cdf56ee5ca4a785c881931195f67dcf655514b946f90655",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1724",
+     "name": "officer_of",
+     "path": "graph/fact/67/fact-f-s1724-6771aa3c.json",
+     "edge_id": "edge:f345f3327a024c4803cb8c0a54e6141e48bdcc22b7313129307d4bc78d400308",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1725",
+     "name": "officer_of",
+     "path": "graph/fact/78/fact-f-s1725-784c5c83.json",
+     "edge_id": "edge:141a4ea3504fbf9bdc0d4dcf6cd2341c640ad094cb61a8af2126e89ecf52e8f7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:napa-county:T-03",
+ "type": "public_records_request",
+ "name": "CPRA Request · T-03 · County side of the Walt Ranch grants",
+ "md": "graph/public_records_request/request-napa-county-t-03-c1c34bee.md",
+ "json": "graph/public_records_request/request-napa-county-t-03-c1c34bee.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-napa-county-t-03-c1c34bee.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "Napa County",
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-16T07:52:36.087Z",
+  "events": [
+   {
+    "at": "2026-11-14T23:33:17.000Z",
+    "correspondence_id": "correspondence:gmail:1a1dc687abc7de64",
+    "source_id": "gmail:primary:1a1dc687abc7de64",
+    "type": "outbound_message"
+   }
+  ],
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:54:48.645Z",
+    "previous_hash": "8b5d0b85a4f726bca7b8e04f0d7dacaf20294508e26356064779bae1d8d7515a",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:06:00.110Z",
+    "previous_hash": "10ad94a9b786753a9dbf196da6491cf0a97a04bdf63121285548efddf63af0aa",
+    "reason": "Complete the self-explaining owner request and agency request register."
+   }
+  ],
+  "id": "request:napa-county:T-03",
+  "latest_observed_state": "Sent — provider message observed; agency case number not evidenced",
+  "latest_status_at": "2026-11-14T23:33:17.000Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a1dc687abc7de64",
+  "latest_status_evidence_ids": [],
+  "original_text": [
+   {
+    "correspondence_id": "correspondence:gmail:1a1dc687abc7de64",
+    "source_id": "correspondence:gmail:1a1dc687abc7de64",
+    "verification": "Sent or received CC provider message observed; public_text is a privacy-filtered transcription"
+   }
+  ],
+  "provenance": [
+   {
+    "locator": "Observed sent message or agency receipt; source correspondence linked separately",
+    "source_id": "correspondence:gmail:1a1dc687abc7de64"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1dc687abc7de64",
+    "evidence_status": "source_reported",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "released_document_ids": [],
+  "request_label_kind": "requester_reference_not_agency_number",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_status": "original_sent_text_available",
+  "status_reconciled_at": "2026-11-16T07:54:48.414Z",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1dc687abc7de64"
+  ],
+  "submission_state": "sent_message_verified",
+  "title": "CPRA Request · T-03 · County side of the Walt Ranch grants",
+  "tracking_id": "T-03",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:55113257be5038a95f4827a136866173258617e0d8157fe85a487e2aec6e65cc",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1dc687abc7de64",
+     "name": "CPRA Request · T-03 · County side of the Walt Ranch grants",
+     "path": "graph/outbound_message/correspondence-gmail-1a1dc687abc7de64-be599a6a.json",
+     "edge_id": "edge:386a4124c3575408454c6fa2258986311f45aa1ffb5af820d36e19612aac881b",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:786a770da0c0ab7b6b484deecbc991dd2a557ccbea07d8d7e31a4023005e6a33",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

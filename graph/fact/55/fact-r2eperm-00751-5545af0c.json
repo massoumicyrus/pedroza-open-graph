@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00751",
+ "type": "fact",
+ "name": "calag_field_record_version",
+ "md": "graph/fact/55/fact-r2eperm-00751-5545af0c.md",
+ "json": "graph/fact/55/fact-r2eperm-00751-5545af0c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/55/fact-r2eperm-00751-5545af0c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00751",
+  "name": "calag_field_record_version",
+  "observed_at": "2023-03-01",
+  "predicate": "calag_field_record_version",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13399",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 7E-2 CIRCLE R; permit 2800140; permittee PEARLS FARM LABOR INC; permit_yr 2023; status Revised; version 2; effective 2023-03-01; expiry 2023-12-31; reported size 7 ACRES; geometry calc_acres 7.10761239; crop GRAPE, WINE; location 3683 ATLAS PEAK; permit_num_site_id 28001407E-2; pk_permit 1165335; pk_site_id 12348109",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800140' AND site_id='7E-2'; pk_permit 1165335 (live fetch 2026-11-16)",
+  "subject": "site:7E-2-CIRCLE-R",
+  "text": "site 7E-2 CIRCLE R; permit 2800140; permittee PEARLS FARM LABOR INC; permit_yr 2023; status Revised; version 2; effective 2023-03-01; expiry 2023-12-31; reported size 7 ACRES; geometry calc_acres 7.10761239; crop GRAPE, WINE; location 3683 ATLAS PEAK; permit_num_site_id 28001407E-2; pk_permit 1165335; pk_site_id 12348109",
+  "type": "fact",
+  "value": {
+   "date": "2023-03-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00751",
+   "object": "site 7E-2 CIRCLE R; permit 2800140; permittee PEARLS FARM LABOR INC; permit_yr 2023; status Revised; version 2; effective 2023-03-01; expiry 2023-12-31; reported size 7 ACRES; geometry calc_acres 7.10761239; crop GRAPE, WINE; location 3683 ATLAS PEAK; permit_num_site_id 28001407E-2; pk_permit 1165335; pk_site_id 12348109",
+   "predicate": "calag_field_record_version",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800140' AND site_id='7E-2'; pk_permit 1165335 (live fetch 2026-11-16)",
+   "subject": "site:7E-2-CIRCLE-R"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:7E-2-CIRCLE-R",
+     "name": "site:7E-2-CIRCLE-R",
+     "path": "graph/site/site-7e-2-circle-r-2404146e.json",
+     "edge_id": "edge:d8848afa7ac4a52725f828c98aca70b58cb402f724eeebcf6c648cbcfd9c1a13",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

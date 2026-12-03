@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00075",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/45/fact-eppl-00075-45685822.md",
+ "json": "graph/fact/45/fact-eppl-00075-45685822.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/45/fact-eppl-00075-45685822.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00075",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8436",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Visit Napa Valley",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:linsey-gallagher rel=officer_of dst=organization:visit-napa-valley",
+  "subject": "person:linsey-gallagher",
+  "text": "officer_of -> Visit Napa Valley",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00075",
+   "object": "officer_of -> Visit Napa Valley",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:linsey-gallagher rel=officer_of dst=organization:visit-napa-valley",
+   "subject": "person:linsey-gallagher"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:linsey-gallagher",
+     "name": "Linsey Gallagher",
+     "path": "graph/person/ba/person-linsey-gallagher-baf3ec1a.json",
+     "edge_id": "edge:b5cb456a7c84312ee94720f1e439566dfd54769abc441e46d922fb45d54f451e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

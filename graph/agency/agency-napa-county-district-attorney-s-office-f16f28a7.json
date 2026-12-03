@@ -1,0 +1,131 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agency:napa-county-district-attorney-s-office",
+ "type": "agency",
+ "name": "Napa County District Attorney's Office",
+ "md": "graph/agency/agency-napa-county-district-attorney-s-office-f16f28a7.md",
+ "json": "graph/agency/agency-napa-county-district-attorney-s-office-f16f28a7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency/agency-napa-county-district-attorney-s-office-f16f28a7.json",
+ "aliases": [
+  "org:napa-county-da"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "agency:napa-county-district-attorney-s-office",
+  "kind": "agency",
+  "name": "Napa County District Attorney's Office",
+  "props": {
+   "_sources": [
+    "laneD"
+   ],
+   "appearances_stories": "3",
+   "merged_alias_ids": [
+    "org:napa-county-da"
+   ],
+   "note": "Filed the civil law enforcement action against Vista Corporation and Clover Flat Land Fill Inc. in Napa County Superior Court; settlement announced 2025-09-12; final judgment executed 2025-09-16.",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B5-117"
+    ],
+    "degree_out": [
+     {
+      "name": "Allison Haley",
+      "rel": "District Attorney (elected head of the office)",
+      "source_url": "https://www.countyofnapa.org/Directory.aspx?DID=75"
+     }
+    ],
+    "interests": [],
+    "links": [
+     {
+      "title": "Napa County staff directory: District Attorney's Office, 1250 Main Street Suite 300, Napa CA 94559, (707) 253-4211; Allison Haley, District Attorney (office site given on DA letterhead as countyofnapa.org/da)",
+      "type": "official_site",
+      "url": "https://www.countyofnapa.org/Directory.aspx?DID=75"
+     },
+     {
+      "title": "Napa County FAQ: District Attorney contact information, definitions and assistance",
+      "type": "official_site",
+      "url": "https://www.countyofnapa.org/FAQ.aspx?QID=249"
+     }
+    ],
+    "searches": [
+     "Napa County District Attorney official site countyofnapa.org district attorney Allison Haley"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:123",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agency",
+  "visibility": "public"
+ },
+ "out": {
+  "District Attorney (elected head of the office)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:allison-haley",
+     "name": "Allison Haley",
+     "path": "graph/person/d1/person-allison-haley-d1cdd623.json",
+     "edge_id": "edge:4b96ff3286730c7bc403c3e7b7f9c91041c3678c5811095777e2c158240613ed",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "sued": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company:clover-flat-landfill-inc",
+     "name": "Clover Flat Landfill, Inc. (incl. Clover Flat Resource Recovery Park)",
+     "path": "graph/company/company-clover-flat-landfill-inc-361636b6.json",
+     "edge_id": "edge:7a062eb98af8145d98f658464371646a1841fba18380c9ae01cd31a2c20d82b0",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "company:vista-corporation",
+     "name": "Vista Corporation",
+     "path": "graph/company/company-vista-corporation-ae50a7ca.json",
+     "edge_id": "edge:7549bf8dbce58ae38d3ba20f266fc74e72cefe5a98dfaccc7fdf06d3208398dc",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "District Attorney (appointed by the Board of Supervisors in 2016, elected 2018; first woman DA in Napa County; in the office since 2005)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:allison-haley",
+     "name": "Allison Haley",
+     "path": "graph/person/d1/person-allison-haley-d1cdd623.json",
+     "edge_id": "edge:f838191b9e853745a72efd1ff630bc9f0236763fd159b710b589afe194a53ec9",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:AT01-F135",
+     "name": "alias_of",
+     "path": "graph/fact/a0/fact-at01-f135-a0caba01.json",
+     "edge_id": "edge:c51933aeb0908719648093d1c67359d38ba9dcc28455c220addf242fba7d3cb7",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00389",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/bf/fact-eppl-00389-bf4e540f.md",
+ "json": "graph/fact/bf/fact-eppl-00389-bf4e540f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/bf/fact-eppl-00389-bf4e540f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00389",
+  "name": "officer_of",
+  "observed_at": "2004-10-19",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8750",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:poppy-bank",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0061 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/poppy-bank.html",
+  "subject": "person:louis-ratto",
+  "text": "company:poppy-bank",
+  "type": "fact",
+  "value": {
+   "date": "2004-10-19",
+   "grade": "SOURCED",
+   "id": "EPPL-00389",
+   "object": "company:poppy-bank",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0061 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/poppy-bank.html",
+   "subject": "person:louis-ratto"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:louis-ratto",
+     "name": "Louis Ratto",
+     "path": "graph/person/b7/person-louis-ratto-b76cc310.json",
+     "edge_id": "edge:c1c3c4fd6fc4d538c0c2d5b0deaeeaa53dfceb7be6dd6d1913c240386e84a9f3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

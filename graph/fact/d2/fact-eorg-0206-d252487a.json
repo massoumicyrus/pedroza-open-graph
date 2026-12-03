@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0206",
+ "type": "fact",
+ "name": "agent_address",
+ "md": "graph/fact/d2/fact-eorg-0206-d252487a.md",
+ "json": "graph/fact/d2/fact-eorg-0206-d252487a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/d2/fact-eorg-0206-d252487a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0206",
+  "name": "agent_address",
+  "observed_at": "",
+  "predicate": "agent_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4816",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "28 LIBERTY STREET, NEW YORK, NY, 10005",
+  "src": "https://www.bizapedia.com/napa-jet-center-inc.html | objects.jsonl id=company:napa-jet-center props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company-napa-jet-center-inc-atlantic",
+  "text": "28 LIBERTY STREET, NEW YORK, NY, 10005",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0206",
+   "object": "28 LIBERTY STREET, NEW YORK, NY, 10005",
+   "predicate": "agent_address",
+   "source": "https://www.bizapedia.com/napa-jet-center-inc.html | objects.jsonl id=company:napa-jet-center props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:napa-jet-center"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-napa-jet-center-inc-atlantic",
+     "name": "Napa Jet Center, Inc. dba Atlantic Aviation",
+     "path": "graph/company/company-napa-jet-center-inc-atlantic-c43075ec.json",
+     "edge_id": "edge:2f1459be6282c29dee7867278e63fa9b182c4c14e31081f11f80a26f5a07276a",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

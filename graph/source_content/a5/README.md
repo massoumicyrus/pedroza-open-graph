@@ -1,0 +1,11 @@
+# source_content, group a5
+
+7 objects.
+
+- [Audit task coverage against all relevant public-official positions and decision bodies](sha256-076ebb37d560affa698dbf7a77c1679b8dc2809d91a1ad5816798-a5b5f1d5.md) `sha256:076ebb37d560affa698dbf7a77c1679b8dc2809d91a1ad5816798024b11f3506`
+- [Retrieve publicly cited documents missing from article extractions](sha256-2477f09cc3cdf614e7359a568329e9a14fac0e2fdf8d167b41bba-a5c4a3bc.md) `sha256:2477f09cc3cdf614e7359a568329e9a14fac0e2fdf8d167b41bba38a27d77e88`
+- [Source content 4f07f7dd5bbe](sha256-4f07f7dd5bbe2eee030a619c45e32dc242ef5e8c0adb73a58cf44-a54c3fbc.md) `sha256:4f07f7dd5bbe2eee030a619c45e32dc242ef5e8c0adb73a58cf446ef2ba4b864`
+- [Source content 72f4e7d29caf](sha256-72f4e7d29caf86a2f2559b2749fd31ee484b03b7a2b11c23d20e7-a5e6bc0c.md) `sha256:72f4e7d29caf86a2f2559b2749fd31ee484b03b7a2b11c23d20e7fac80d2dc70`
+- [Source content 7a329918dbf5](sha256-7a329918dbf514235b692520dd7a9c2987924dce695289a63ad65-a59d01d1.md) `sha256:7a329918dbf514235b692520dd7a9c2987924dce695289a63ad65f562194dae3`
+- [Source content cc19d540af09](sha256-cc19d540af096650a01d82f3355324daf8986de0349146ff3b009-a575e2b6.md) `sha256:cc19d540af096650a01d82f3355324daf8986de0349146ff3b0096706332a190`
+- [SRC-LEGISTAR-BODIES](sha256-431b58272f5d066c836caff9be467ea4041ae8c19356207cb6913-a53133e1.md) `sha256:431b58272f5d066c836caff9be467ea4041ae8c19356207cb691352583a9b135`

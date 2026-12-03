@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01195",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/2b/fact-eppl-01195-2b5c1c8a.md",
+ "json": "graph/fact/2b/fact-eppl-01195-2b5c1c8a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2b/fact-eppl-01195-2b5c1c8a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01195",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9556",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Bay Cities Refuse",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:kim-christie rel=officer_of dst=company:bay-cities-refuse",
+  "subject": "person:kim-christie",
+  "text": "officer_of -> Bay Cities Refuse",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01195",
+   "object": "officer_of -> Bay Cities Refuse",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:kim-christie rel=officer_of dst=company:bay-cities-refuse",
+   "subject": "person:kim-christie"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:kim-christie",
+     "name": "Kim Christie",
+     "path": "graph/person/a5/person-kim-christie-a52f4aa1.json",
+     "edge_id": "edge:56093d8c085af4c7944fd77ce9c4a02ee0dda0d96243060c59545c031786751b",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

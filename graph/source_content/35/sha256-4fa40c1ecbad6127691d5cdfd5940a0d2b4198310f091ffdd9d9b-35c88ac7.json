@@ -1,0 +1,65 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:4fa40c1ecbad6127691d5cdfd5940a0d2b4198310f091ffdd9d9b90dcfc0585f",
+ "type": "source_content",
+ "name": "Source content 4fa40c1ecbad",
+ "md": "graph/source_content/35/sha256-4fa40c1ecbad6127691d5cdfd5940a0d2b4198310f091ffdd9d9b-35c88ac7.md",
+ "json": "graph/source_content/35/sha256-4fa40c1ecbad6127691d5cdfd5940a0d2b4198310f091ffdd9d9b-35c88ac7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/35/sha256-4fa40c1ecbad6127691d5cdfd5940a0d2b4198310f091ffdd9d9b-35c88ac7.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:4fa40c1ecbad6127691d5cdfd5940a0d2b4198310f091ffdd9d9b90dcfc0585f",
+  "name": "Source content 4fa40c1ecbad",
+  "provenance": [
+   {
+    "locator": "content/sha256:4fa40c1ecbad6127691d5cdfd5940a0d2b4198310f091ffdd9d9b90dcfc0585f",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "custodian": "Public agency finance",
+   "domain": "Entity control",
+   "drafting_rule": "Existing electronic records; exact IDs/date windows; ask zero-cost existing format; avoid duplicate productions",
+   "id": "G042",
+   "overlap_with_filed": "",
+   "priority": "P1",
+   "record_class": "Payment recipient vs contract counterparty",
+   "relation_gained": "award→payee_differs_from→recipient",
+   "scope": "Existing payee remittance name, assignment of receivables and vendor changes; redact protected account details",
+   "status": "Portal receipts and email sends",
+   "trigger": "Whole tenure; narrowed by decision IDs"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:a1f0c49b5259ec967f7c498c23fa3112800c54c5ec5e9e71fc9ca47ce10af213",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "acquisition:G042",
+     "name": "Payment recipient vs contract counterparty",
+     "path": "graph/proposed_evidence_acquisition/acquisition-g042-8f209764.json",
+     "edge_id": "edge:ab08fbc081a42cc1495faa6f76f36918092b5efc5f697ae585071bd99fc2f4c1",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

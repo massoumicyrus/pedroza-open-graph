@@ -1,0 +1,111 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:meyers-nave",
+ "type": "law-firm",
+ "name": "Meyers, Nave, Riback, Silver & Wilson (Meyers Nave)",
+ "md": "graph/law_firm/org-meyers-nave-92675ed3.md",
+ "json": "graph/law_firm/org-meyers-nave-92675ed3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/law_firm/org-meyers-nave-92675ed3.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:meyers-nave",
+  "kind": "law-firm",
+  "name": "Meyers, Nave, Riback, Silver & Wilson (Meyers Nave)",
+  "props": {
+   "note": "The County's standing outside HR-investigations firm since 2013 (Agreements AUD 6824, then No. 170640B); author of the May 7, 2021 vaccine fact-finding report; designated HQ Oakland. Separately general/labor counsel to the Napa Sanitation District under the District's own contract."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1958",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "law-firm",
+  "visibility": "public"
+ },
+ "out": {
+  "authored": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:vaccine-fact-finding-report",
+     "name": "Napa Vaccine Fact-Finding Report - Redacted 5.7.21 (Meyers Nave)",
+     "path": "graph/report/doc-vaccine-fact-finding-report-d208c224.json",
+     "edge_id": "edge:004d1dfe46228a4a03dac4a0ceaf81a7d0fc328dcd4a168dab2586742fcd2e50",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "conducted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:vaccine-fact-finding-2021",
+     "name": "COVID-19 vaccination-process fact-finding (Meyers Nave, 2021)",
+     "path": "graph/investigation/matter-vaccine-fact-finding-2021-4887bb6e.json",
+     "edge_id": "edge:4fe31fdf55c17082fb32c3cdb090568e17509a6a1df90d4fa5c6c68f014b3ef8",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "general/labor counsel to (separate contract, NOT County)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:napasan",
+     "name": "Napa Sanitation District (NapaSan)",
+     "path": "graph/special_district/org-napasan-ce9d22c9.json",
+     "edge_id": "edge:29f68fd7e2416b0fb23b2168983249b4207200625bd0b224869f2dca6fc0f7c8",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "standing HR-investigations contractor since 2013": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-board-of-supervisors",
+     "name": "Napa County Board of Supervisors",
+     "path": "graph/organization/3f/agency-napa-county-board-of-supervisors-3f43a9b1.json",
+     "edge_id": "edge:2f94841ddab23d6592f0f82f53e879b56a7cbeb1d17b6112d9c79d7e6b34965c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:sha256:4bd788d4199209a214302de65eb9cce02c188d4198544cd1689b04ad05464ad0",
+     "name": "fact:sha256:4bd788d4199209a214302de65eb9cce02c188d4198544cd1689b04ad05464ad0",
+     "path": "graph/fact/a7/fact-sha256-4bd788d4199209a214302de65eb9cce02c188d4198544cd1-a74eb290.json",
+     "edge_id": "edge:1548ce501b04889bb17c5aeff8edc4d571d2d5193d9f330f34c7a7f15f8c8d05",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:62a07e43e2024d0ca8e2b51b0d0e3c7488160612706787510b1b9dfd1bedb8ad",
+     "name": "fact:sha256:62a07e43e2024d0ca8e2b51b0d0e3c7488160612706787510b1b9dfd1bedb8ad",
+     "path": "graph/fact/7f/fact-sha256-62a07e43e2024d0ca8e2b51b0d0e3c748816061270678751-7fa0e93f.json",
+     "edge_id": "edge:49bbbb3b3d5879c866c01ee4f857be642e93b40aaccbf5363bacbb4aa1019120",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:7aff6c18053f29413983fb6e7d58c77cafc34a1e826b977e689446f9906f9999",
+     "name": "fact:sha256:7aff6c18053f29413983fb6e7d58c77cafc34a1e826b977e689446f9906f9999",
+     "path": "graph/fact/d1/fact-sha256-7aff6c18053f29413983fb6e7d58c77cafc34a1e826b977e-d1222097.json",
+     "edge_id": "edge:670927f474dadea6a851c527f02398980e8e55f19ee6d15cebaf96c3c047a204",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

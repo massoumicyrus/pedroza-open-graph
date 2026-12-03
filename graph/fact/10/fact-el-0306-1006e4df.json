@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EL-0306",
+ "type": "fact",
+ "name": "planted_acres_documented",
+ "md": "graph/fact/10/fact-el-0306-1006e4df.md",
+ "json": "graph/fact/10/fact-el-0306-1006e4df.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/10/fact-el-0306-1006e4df.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "DOCUMENT",
+  "id": "fact:EL-0306",
+  "name": "planted_acres_documented",
+  "observed_at": "2022-07-12",
+  "predicate": "planted_acres_documented",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2547",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "0 — ECP P11-00205-ECPA approved (209 net ac, Res. 2016-184 / final Res. R-2022-101 2022-07-12) but never built; no clearing carried out in any source retrieved",
+  "src": "~/workspace/napa-graph/walt-area-census/census.md | census.md §1",
+  "subject": "parcel:032-480-022",
+  "text": "0 — ECP P11-00205-ECPA approved (209 net ac, Res. 2016-184 / final Res. R-2022-101 2022-07-12) but never built; no clearing carried out in any source retrieved",
+  "type": "fact",
+  "value": {
+   "date": "2022-07-12",
+   "grade": "DOCUMENT",
+   "id": "EL-0306",
+   "object": "0 — ECP P11-00205-ECPA approved (209 net ac, Res. 2016-184 / final Res. R-2022-101 2022-07-12) but never built; no clearing carried out in any source retrieved",
+   "predicate": "planted_acres_documented",
+   "source": "~/workspace/napa-graph/walt-area-census/census.md | census.md §1",
+   "subject": "parcel:032-480-022"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-480-022",
+     "name": "parcel:032-480-022",
+     "path": "graph/parcel/parcel-032-480-022-7c44741b.json",
+     "edge_id": "edge:552d9ac0d9d45d279a842f44a213116498a6da1e797012faba99e702d1efb21b",
+     "evidence_status": "DOCUMENT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

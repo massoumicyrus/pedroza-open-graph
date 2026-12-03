@@ -1,0 +1,11 @@
+# source_content, group 78
+
+7 objects.
+
+- [Cross-index recurring lawyers, brokers and consultants across cases](sha256-1bf243790980c67906bb44d675e4f9817f6852d106b9c63f571a1-78aeb832.md) `sha256:1bf243790980c67906bb44d675e4f9817f6852d106b9c63f571a1badd6398043`
+- [MTC](sha256-f18aecd5e0ef83a28c248ad99e8c3c25a48ae21dbd584de387a63-78606b9d.md) `sha256:f18aecd5e0ef83a28c248ad99e8c3c25a48ae21dbd584de387a6361f4a32b846`
+- [Source content 1c355b251f5f](sha256-1c355b251f5fd2fd9f4ed80af4ee77d4dcfb3aa78e42d75c3480c-78b490de.md) `sha256:1c355b251f5fd2fd9f4ed80af4ee77d4dcfb3aa78e42d75c3480cf8ca0cd5519`
+- [Source content 3b29c895aace](sha256-3b29c895aace58ee95eb77353164249b4ce5217e28acc03cd6bc4-78ff05f3.md) `sha256:3b29c895aace58ee95eb77353164249b4ce5217e28acc03cd6bc43ba91645afd`
+- [Source content 5912bb4d93c1](sha256-5912bb4d93c1498dcdb1485ee5afc4d85211869cfbd18798e0613-78f271fa.md) `sha256:5912bb4d93c1498dcdb1485ee5afc4d85211869cfbd18798e0613ea1a4d82e16`
+- [Source content 8c0659378630](sha256-8c0659378630cb3acef7d7c4836d33c477828c90c57a41abc0193-784652b7.md) `sha256:8c0659378630cb3acef7d7c4836d33c477828c90c57a41abc01930c99f100594`
+- [Trace which contracts were signed under delegated purchasing authority without full Board vote](sha256-9852fc6f83bcbd7907a36189c877cab74cab8e1be392fbc0b96cb-7846ece1.md) `sha256:9852fc6f83bcbd7907a36189c877cab74cab8e1be392fbc0b96cb19027de7fbd`

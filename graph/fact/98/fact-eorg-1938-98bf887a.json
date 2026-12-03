@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1938",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/98/fact-eorg-1938-98bf887a.md",
+ "json": "graph/fact/98/fact-eorg-1938-98bf887a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/98/fact-eorg-1938-98bf887a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1938",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6548",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1215 K ST STE 1150, SACRAMENTO, CA, 95814",
+  "src": "https://www.bizapedia.com/platinum-advisors-llc.html | objects.jsonl id=firm:platinum-advisors props.sos_* (match=FOUND-VARIANT)",
+  "subject": "firm:platinum-advisors",
+  "text": "1215 K ST STE 1150, SACRAMENTO, CA, 95814",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1938",
+   "object": "1215 K ST STE 1150, SACRAMENTO, CA, 95814",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/platinum-advisors-llc.html | objects.jsonl id=firm:platinum-advisors props.sos_* (match=FOUND-VARIANT)",
+   "subject": "firm:platinum-advisors"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "firm:platinum-advisors",
+     "name": "firm:platinum-advisors",
+     "path": "graph/firm/firm-platinum-advisors-5aaf47b1.json",
+     "edge_id": "edge:176d37ec56afa09e1efbdfc3a72e8426fbbe287cb052c2a92965e50406a85e06",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

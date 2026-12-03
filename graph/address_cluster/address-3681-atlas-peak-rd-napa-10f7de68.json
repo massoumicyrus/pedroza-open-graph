@@ -1,0 +1,60 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "address:3681-atlas-peak-rd-napa",
+ "type": "address-cluster",
+ "name": "3681 Atlas Peak Rd, Napa, CA 94558",
+ "md": "graph/address_cluster/address-3681-atlas-peak-rd-napa-10f7de68.md",
+ "json": "graph/address_cluster/address-3681-atlas-peak-rd-napa-10f7de68.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/address_cluster/address-3681-atlas-peak-rd-napa-10f7de68.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "address:3681-atlas-peak-rd-napa",
+  "kind": "address-cluster",
+  "name": "3681 Atlas Peak Rd, Napa, CA 94558",
+  "props": {
+   "props": {
+    "note": "Circle R Ranch premises address (business listings; Peter Read identified as owner of the Circle R Ranch on Atlas Peak Road).",
+    "task": "AT-02"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12487",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "address-cluster",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:AT02-F012",
+     "name": "cluster_note",
+     "path": "graph/fact/45/fact-at02-f012-45556b2a.json",
+     "edge_id": "edge:30b2cc6ab8998e1c740393da6568c114249dc0a2c382dd615ebe2ce83f63ed42",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "premises_at": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:circle-r-ranch",
+     "name": "Circle R Ranch",
+     "path": "graph/company/company-circle-r-ranch-2706d89b.json",
+     "edge_id": "edge:c49e18a7ee1960d829342f1506f4ae8b8b4939a21b7a5c0fb11e651d3034adf3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

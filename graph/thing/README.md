@@ -1,0 +1,527 @@
+# Type: thing
+
+523 objects.
+
+- [161 winery/business donors](thing-pedroza-source-label-c006b816126dfaf8c1e9-3dd7e2fb.md) `thing:pedroza-source-label:c006b816126dfaf8c1e9`
+- [3431 Broadway, American Canyon (American Canyon Health Center)](property-3431-broadway-american-canyon-american-canyon-healt-1ce41e44.md) `property-3431-broadway-american-canyon-american-canyon-health-center`
+- [(street address omitted) (Pedroza home)](thing-pedroza-source-label-62131d57ac06ed317790-38aee82a.md) `thing:pedroza-source-label:62131d57ac06ed317790`
+- [(street address omitted) LLC, entity/doc 202354815808](thing-pedroza-source-label-a8303587d8c434b7101d-51b5e45b.md) `thing:pedroza-source-label:a8303587d8c434b7101d`
+- [(street address omitted) project](thing-pedroza-source-label-753de733ec047d4fb969-9611fbdc.md) `thing:pedroza-source-label:753de733ec047d4fb969`
+- [(street address omitted), Calistoga (APNs 011-062-008 / 011-062-009)](thing-pedroza-source-label-b937314edf875f4d2cef-78e39605.md) `thing:pedroza-source-label:b937314edf875f4d2cef`
+- [(street address omitted), Calistoga (Calistoga clinic)](property-911-washington-street-calistoga-calistoga-clinic-ded98099.md) `property-911-washington-street-calistoga-calistoga-clinic`
+- [(street address omitted), Calistoga (Rick Jones Up Valley Campus)](property-1861-lincoln-avenue-calistoga-rick-jones-up-valley-e313be5c.md) `property-1861-lincoln-avenue-calistoga-rick-jones-up-valley-campus`
+- [(street address omitted), Davis (Davis Community Clinic)](property-2051-john-jones-road-davis-davis-community-clinic-441ca9ca.md) `property-2051-john-jones-road-davis-davis-community-clinic`
+- [(street address omitted), Fairfield](thing-pedroza-source-label-7832b9c23bbd801db4c1-0522031a.md) `thing:pedroza-source-label:7832b9c23bbd801db4c1`
+- [(street address omitted), Fairfield (East Fairfield Health Center)](property-1101-b-gale-wilson-boulevard-fairfield-east-fairfie-22545ff1.md) `property-1101-b-gale-wilson-boulevard-fairfield-east-fairfield-health-center`
+- [(street address omitted), Fairfield (Travis Blvd. Health Center)](property-1313-travis-boulevard-fairfield-travis-blvd-health-3c0a14f0.md) `property-1313-travis-boulevard-fairfield-travis-blvd-health-center`
+- [(street address omitted), Fairfield (West Fairfield Health Center)](property-470-chadbourne-road-fairfield-west-fairfield-health-aae32216.md) `property-470-chadbourne-road-fairfield-west-fairfield-health-center`
+- [(street address omitted), Napa](thing-pedroza-source-label-99a29871f4265c1a3c4e-139a699b.md) `thing:pedroza-source-label:99a29871f4265c1a3c4e`
+- [(street address omitted), Napa (former Napa Clinic)](property-935-trancas-street-napa-former-napa-clinic-b9ea01a7.md) `property-935-trancas-street-napa-former-napa-clinic`
+- [(street address omitted), Napa (North Napa Campus + HQ)](property-1141-pear-tree-lane-napa-north-napa-campus-hq-0883e5ac.md) `property-1141-pear-tree-lane-napa-north-napa-campus-hq`
+- [(street address omitted), Napa (South Napa Campus)](property-300-hartle-court-napa-south-napa-campus-a75e9171.md) `property-300-hartle-court-napa-south-napa-campus`
+- [(street address omitted), St. Helena (St. Helena Health Center)](property-1222-pine-street-st-helena-st-helena-health-center-aee9a909.md) `property-1222-pine-street-st-helena-st-helena-health-center`
+- [(street address omitted), West Sacramento (Salud Clinic)](property-500-b-jefferson-boulevard-west-sacramento-salud-cli-78e9ba8f.md) `property-500-b-jefferson-boulevard-west-sacramento-salud-clinic`
+- [(street address omitted), West Sacramento (Vida Family Health Center)](property-954-sacramento-avenue-west-sacramento-vida-family-h-1495c0b6.md) `property-954-sacramento-avenue-west-sacramento-vida-family-health-center`
+- [(street address omitted), Woodland (Family Wellness Center)](property-455-first-street-woodland-family-wellness-center-7586903f.md) `property-455-first-street-woodland-family-wellness-center`
+- [(street address omitted), Woodland (Hansen Family Health Center)](property-215-w-beamer-street-woodland-hansen-family-health-c-e3002c4b.md) `property-215-w-beamer-street-woodland-hansen-family-health-center`
+- [ABAG / MTC](publication-abag-mtc-dbfe0042.md) `publication-abag-mtc`
+- [Abode Services, Inc. - Homeless Shelter Operations, Case Management and Housing Placement, Agreement 210018B](contract-abode-services-inc-homeless-shelter-operations-case-77a4d909.md) `contract-abode-services-inc-homeless-shelter-operations-case-management-and-housing-placement-agreement-210018b`
+- [Agricultural Preserve (Napa County)](place-agricultural-preserve-napa-county-3825bb1a.md) `place-agricultural-preserve-napa-county`
+- [Airport Fuel Farm Improvement Project PW 24-30, Construction - American Environmental Aviation, Inc.](contract-airport-fuel-farm-improvement-project-pw-24-30-cons-21773d5f.md) `contract-airport-fuel-farm-improvement-project-pw-24-30-construction-american-environmental-aviation-inc`
+- [Alberta, Canada](place-alberta-canada-6fcd748c.md) `place-alberta-canada`
+- [Aldea Children & Family Services documents](thing-pedroza-source-label-ed4d026e0a411533fc94-d7db5a6c.md) `thing:pedroza-source-label:ed4d026e0a411533fc94`
+- [Aldea Inc. (Amendment A-8207)](thing-pedroza-source-label-f4ac92de5a1d2601a110-aa6617fe.md) `thing:pedroza-source-label:f4ac92de5a1d2601a110`
+- [Alfredo & Brenda C. Pedroza (managers)](thing-pedroza-source-label-15a1a1445cb024a2b6e4-8532e5e6.md) `thing:pedroza-source-label:15a1a1445cb024a2b6e4`
+- [Alfredo & Brenda Pedroza (members)](thing-pedroza-source-label-31fd7677260e83a12060-0c05dcf1.md) `thing:pedroza-source-label:31fd7677260e83a12060`
+- [Alfredo Pedroza](thing-pedroza-source-label-443bba32724fd64ae985-300f111d.md) `thing:pedroza-source-label:443bba32724fd64ae985`
+- [Alfredo Pedroza & Benjamin Martinez (managers)](thing-pedroza-source-label-00b5a3e3d655ae9e5f16-b8bb349a.md) `thing:pedroza-source-label:00b5a3e3d655ae9e5f16`
+- [Alfredo Pedroza & Brenda Pedroza (borrowers, on their home (street address omitted))](thing-pedroza-source-label-32ee536de14f849346b0-0085807f.md) `thing:pedroza-source-label:32ee536de14f849346b0`
+- [Alfredo Pedroza (business properties)](thing-pedroza-source-label-a6c9b000299227a55e16-736433d1.md) `thing:pedroza-source-label:a6c9b000299227a55e16`
+- [Alfredo Pedroza (buyer)](thing-pedroza-source-label-9c115c9f29166072cad1-4b4a7a17.md) `thing:pedroza-source-label:9c115c9f29166072cad1`
+- [Alfredo Pedroza (candidate, self)](thing-pedroza-source-label-f5141d3a8d9c9df86227-46482fcd.md) `thing:pedroza-source-label:f5141d3a8d9c9df86227`
+- [Alfredo Pedroza (consulting income)](thing-pedroza-source-label-47b6ec38025efb7724b3-09ee5f7a.md) `thing:pedroza-source-label:47b6ec38025efb7724b3`
+- [Alfredo Pedroza (county-published number)](thing-pedroza-source-label-5683a875f4c75478baba-a9ef5607.md) `thing:pedroza-source-label:5683a875f4c75478baba`
+- [Alfredo Pedroza (final pay)](thing-pedroza-source-label-5baaaab05a81e8641ee2-511a6fde.md) `thing:pedroza-source-label:5baaaab05a81e8641ee2`
+- [Alfredo Pedroza (home refinance)](thing-pedroza-source-label-42ce1905aa332d337d68-8fd38485.md) `thing:pedroza-source-label:42ce1905aa332d337d68`
+- [Alfredo Pedroza (income from shares)](thing-pedroza-source-label-d3add39e404c494231e6-972b2da1.md) `thing:pedroza-source-label:d3add39e404c494231e6`
+- [Alfredo Pedroza (Silverado Springs / Troon Dr)](thing-pedroza-source-label-f31d82209cd2db96e545-84d56903.md) `thing:pedroza-source-label:f31d82209cd2db96e545`
+- [Alfredo Pedroza (supervisor pay)](thing-pedroza-source-label-84609bb4263274a470ab-005140a5.md) `thing:pedroza-source-label:84609bb4263274a470ab`
+- [Alfredo Pedroza (unnamed consulting business)](thing-pedroza-source-label-6ef8947a6f4a9a74903e-d648007f.md) `thing:pedroza-source-label:6ef8947a6f4a9a74903e`
+- [Alfredo Pedroza (Walt Ranch / Vinedos)](thing-pedroza-source-label-decd603bd0f2314a8c85-6af025fd.md) `thing:pedroza-source-label:decd603bd0f2314a8c85`
+- [Alfredo Pedroza and Benjamin Martinez](thing-pedroza-source-label-2df876b9972e2265ea10-1ce71753.md) `thing:pedroza-source-label:2df876b9972e2265ea10`
+- [Alfredo Pedroza and Brenda C. Pedroza](thing-pedroza-source-label-4b1cf24d0d0ed6fb66cc-6b000901.md) `thing:pedroza-source-label:4b1cf24d0d0ed6fb66cc`
+- [Alfredo Pedroza and Brenda Pedroza](thing-pedroza-source-label-7b4e0e5aaa2bf00ea719-27e91294.md) `thing:pedroza-source-label:7b4e0e5aaa2bf00ea719`
+- [Alfredo Pedroza and Brenda Pedroza ((street address omitted))](thing-pedroza-source-label-cd305755ee58b7116775-2d198cfb.md) `thing:pedroza-source-label:cd305755ee58b7116775`
+- [Alfredo Pedroza and Diane Dillon](thing-pedroza-source-label-8609c862a07725e8a8b8-bfc3f609.md) `thing:pedroza-source-label:8609c862a07725e8a8b8`
+- [Alfredo Pedroza and Ryan Gregory](thing-pedroza-source-label-c4cdcd7cbe4c0c182c29-f5dcf88c.md) `thing:pedroza-source-label:c4cdcd7cbe4c0c182c29`
+- [Alfredo Pedroza as Board Chair](thing-pedroza-source-label-e6938f1cd5bba7dbd431-d3c6dd76.md) `thing:pedroza-source-label:e6938f1cd5bba7dbd431`
+- [Alfredo Pedroza Campaign (committee not identified by FPPC ID)](thing-pedroza-source-label-3096428f28937992f946-3d3ed030.md) `thing:pedroza-source-label:3096428f28937992f946`
+- [Alfredo Pedroza on Walt Ranch GHG approval (File 21-1269)](thing-pedroza-source-label-a3a5938cb03500e3f931-89572b28.md) `thing:pedroza-source-label:a3a5938cb03500e3f931`
+- [Alicia Hardy, CEO (total compensation)](thing-pedroza-source-label-9d7f8678ad2cad2ee853-aa9edc1a.md) `thing:pedroza-source-label:9d7f8678ad2cad2ee853`
+- [ALIS IA Aviation LLC](thing-pedroza-source-label-b3e89ceba854e9c468b7-375b809d.md) `thing:pedroza-source-label:b3e89ceba854e9c468b7`
+- [All payers and sources](thing-pedroza-source-label-cf01058f907116af426d-61af1f0e.md) `thing:pedroza-source-label:cf01058f907116af426d`
+- [Amendment No. 3 to BA Group Agreement 170894B (second-FBO RFP support)](thing-pedroza-source-label-53f2ad42fb0d487edeb0-0e06e059.md) `thing:pedroza-source-label:53f2ad42fb0d487edeb0`
+- [American Canyon](place-american-canyon-2297fa1e.md) `place-american-canyon`
+- [American Environmental Aviation Inc. (Airport Fuel Farm Improvement Project PW 24-30)](thing-pedroza-source-label-84c3c49e4b9e9ac9f12a-eb7b0f50.md) `thing:pedroza-source-label:84c3c49e4b9e9ac9f12a`
+- [An interested FBO party (Jan 25, 2022 closed-session leak allegation)](thing-pedroza-source-label-a6a057fe51f61824352f-bdc3b756.md) `thing:pedroza-source-label:a6a057fe51f61824352f`
+- [Angwin](place-angwin-8cc3e8e4.md) `place-angwin`
+- [Anti-recall committee](thing-pedroza-source-label-52812ddfefa878e18f41-99ff78b7.md) `thing:pedroza-source-label:52812ddfefa878e18f41`
+- [Anti-recall committee (opposing Pedroza recall)](thing-pedroza-source-label-b27b609b44699b966e15-c76c88a8.md) `thing:pedroza-source-label:b27b609b44699b966e15`
+- [Any federal subpoena](thing-pedroza-source-label-1842672944d4a4fe8967-3990f735.md) `thing:pedroza-source-label:1842672944d4a4fe8967`
+- [Any payee (contributions made by the committee)](thing-pedroza-source-label-77aef485804f95bd0548-e2c9daa5.md) `thing:pedroza-source-label:77aef485804f95bd0548`
+- [Aonair Wines](thing-pedroza-source-label-8cbe0cd0f53fa401c4bc-88229d48.md) `thing:pedroza-source-label:8cbe0cd0f53fa401c4bc`
+- [Ashes & Diamonds](property-ashes-diamonds-a57926d9.md) `property-ashes-diamonds`
+- [Atlantic Aviation (Agreement 230232B)](thing-pedroza-source-label-f35bf89631c177257a8a-d26d09ec.md) `thing:pedroza-source-label:f35bf89631c177257a8a`
+- [Atlantic Aviation (at Napa County Airport)](thing-pedroza-source-label-8845d4719d7f04fdd9e9-f14f551e.md) `thing:pedroza-source-label:8845d4719d7f04fdd9e9`
+- [Atlantic Aviation (existing fuel farm equipment)](thing-pedroza-source-label-4707665a3e15025e77c8-d4b19016.md) `thing:pedroza-source-label:4707665a3e15025e77c8`
+- [Atlantic Aviation / Napa Jet Center Inc. and Skyservice (combined program)](thing-pedroza-source-label-d0c23c389a30d2833caa-f9c7d460.md) `thing:pedroza-source-label:d0c23c389a30d2833caa`
+- [Atlantic Aviation FBO Inc.](thing-pedroza-source-label-3921e191fad9554b8385-de466bf9.md) `thing:pedroza-source-label:3921e191fad9554b8385`
+- [Atlas Fire](event-atlas-fire-aa76e433.md) `event-atlas-fire`
+- [Atlas Peak](place-atlas-peak-15218d5c.md) `place-atlas-peak`
+- [Atlas Peak Road](place-atlas-peak-road-300f8161.md) `place-atlas-peak-road`
+- [Authorizing Public Works Director to sign fire-sensing agreement (File 21-793)](thing-pedroza-source-label-ab44999dc000306d1ef2-cffbcd72.md) `thing:pedroza-source-label:ab44999dc000306d1ef2`
+- [BAHFA Leadership Fund](thing-pedroza-source-label-6777fbf94f7ec4a3740d-58b9b13e.md) `thing:pedroza-source-label:6777fbf94f7ec4a3740d`
+- [BAHFA Oversight Committee](thing-pedroza-source-label-8c67d6d991c8db9849bd-9df12176.md) `thing:pedroza-source-label:8c67d6d991c8db9849bd`
+- [Bay City News](publication-bay-city-news-396a17c0.md) `publication-bay-city-news`
+- [Bay Link Blog (MTC/ABAG)](publication-bay-link-blog-mtc-abag-f7b45704.md) `publication-bay-link-blog-mtc-abag`
+- [Bell Canyon Reservoir](place-bell-canyon-reservoir-7ebc17cc.md) `place-bell-canyon-reservoir`
+- [Black Hawk helicopters](entity-black-hawk-helicopters-9c702643.md) `entity-black-hawk-helicopters`
+- [Black Stallion Winery](property-black-stallion-winery-bf472efe.md) `property-black-stallion-winery`
+- [Board ad hoc committee on monopole project (with Alfredo Pedroza)](thing-pedroza-source-label-80821282525c9d38ac46-49d3c1e4.md) `thing:pedroza-source-label:80821282525c9d38ac46`
+- [Board ad hoc committee on monopole project (with Diane Dillon)](thing-pedroza-source-label-89e43bd481d65db6ddc9-84089769.md) `thing:pedroza-source-label:89e43bd481d65db6ddc9`
+- [Board vote approving FBO leases 230232B / 230234B (File 22-2044)](thing-pedroza-source-label-9d601baa6f1ec4868271-d5a0feee.md) `thing:pedroza-source-label:9d601baa6f1ec4868271`
+- [Both Pedroza committees (1374964 + 1459667)](thing-pedroza-source-label-cb0442b525c6a89e4cd9-619eb9f3.md) `thing:pedroza-source-label:cb0442b525c6a89e4cd9`
+- [Boys & Girls Club of Napa Valley (Item 6X)](thing-pedroza-source-label-6b2c95175206ae67da79-590c4241.md) `thing:pedroza-source-label:6b2c95175206ae67da79`
+- [Brown Act](legal-brown-act-ed38eee9.md) `legal-brown-act`
+- [Browns Valley Road and Laurel Street Paving - Ghilotti Construction](contract-browns-valley-road-and-laurel-street-paving-ghilott-d003d6df.md) `contract-browns-valley-road-and-laurel-street-paving-ghilotti-construction`
+- [Bruce Tucker Construction](thing-pedroza-source-label-ae7da0a6dec53b6b3ede-10e82c0c.md) `thing:pedroza-source-label:ae7da0a6dec53b6b3ede`
+- [Bunny Foo Foo](property-bunny-foo-foo-e2e305aa.md) `property-bunny-foo-foo`
+- [Business Aviation (BA) Group Inc.](thing-pedroza-source-label-6fb0dcf419254fbb6046-c59e217d.md) `thing:pedroza-source-label:6fb0dcf419254fbb6046`
+- [CAL FIRE Cooperative Fire Protection Agreement (Napa County)](contract-cal-fire-cooperative-fire-protection-agreement-napa-83742b8a.md) `contract-cal-fire-cooperative-fire-protection-agreement-napa-county`
+- [CalFresh / Market Match](legal-calfresh-market-match-db39c14c.md) `legal-calfresh-market-match`
+- [California County News](publication-california-county-news-1e26eae3.md) `publication-california-county-news`
+- [California Environmental Quality Act (CEQA)](legal-california-environmental-quality-act-ceqa-48b8cdb1.md) `legal-california-environmental-quality-act-ceqa`
+- [California Health Facilities Financing Authority (CHFFA)](thing-pedroza-source-label-35ba23769bf85d9e4766-adc9e6bd.md) `thing:pedroza-source-label:35ba23769bf85d9e4766`
+- [California Political Reform Act](legal-california-political-reform-act-d3805580.md) `legal-california-political-reform-act`
+- [California Public Records Act](legal-california-public-records-act-01929c7a.md) `legal-california-public-records-act`
+- [Calistoga](place-calistoga-0e015bcb.md) `place-calistoga`
+- [CalMatters](publication-calmatters-0a608794.md) `publication-calmatters`
+- [Campaigns of Pedroza, Ramos and Gregory COMBINED](thing-pedroza-source-label-d8ac49457891f44eb57d-fc40edac.md) `thing:pedroza-source-label:d8ac49457891f44eb57d`
+- [Campaigns of Pedroza, Ramos, and Gregory (combined)](thing-pedroza-source-label-f45123299a543b5160a7-1f19a464.md) `thing:pedroza-source-label:f45123299a543b5160a7`
+- [Capital investment at (street address omitted) (minimum commitment)](thing-pedroza-source-label-d45f1ed807335da9bf68-3b4c9a89.md) `thing:pedroza-source-label:d45f1ed807335da9bf68`
+- [Carneros](place-carneros-14feb6cf.md) `place-carneros`
+- [Carrie Campbell (GM, Lynx FBO Network)](thing-pedroza-source-label-4c259fa7c6b3388b2eaf-5c491c53.md) `thing:pedroza-source-label:4c259fa7c6b3388b2eaf`
+- [Caymus (Wagner)](thing-pedroza-source-label-83b217e9df934fb00f11-4dd3926e.md) `thing:pedroza-source-label:83b217e9df934fb00f11`
+- [CBS News](publication-cbs-news-d0a94c19.md) `publication-cbs-news`
+- [Change.org](publication-change-org-69341722.md) `publication-change-org`
+- [Charles J. Wagner](thing-pedroza-source-label-20934a6aa17cf7b88dc3-78b5b450.md) `thing:pedroza-source-label:20934a6aa17cf7b88dc3`
+- [Charlie Wagner / Mer Soleil winery](thing-pedroza-source-label-a5f12363c542106177e7-86eea101.md) `thing:pedroza-source-label:a5f12363c542106177e7`
+- [Chase NMTC OLE Health Investment Fund LLC](thing-pedroza-source-label-000da348e7bcfc39ecdd-d2563940.md) `thing:pedroza-source-label:000da348e7bcfc39ecdd`
+- [Chase NMTC OLE Health Investment Fund LLC (NMTC structure)](thing-pedroza-source-label-e7792bad37878eddd026-2c209020.md) `thing:pedroza-source-label:e7792bad37878eddd026`
+- [Chiles & Pope Valley corridor (Maxwell, Chiles, Pope creeks → Lake Berryessa)](place-chiles-pope-valley-corridor-maxwell-chiles-pope-creeks-06fe3b30.md) `place-chiles-pope-valley-corridor-maxwell-chiles-pope-creeks-lake-berryessa`
+- [Christina Pestoni Abreu (Christy Pestoni)](thing-pedroza-source-label-0ad574b79839fc679984-553a89b0.md) `thing:pedroza-source-label:0ad574b79839fc679984`
+- [Christy Pestoni (Christina Pestoni Abreu)](thing-pedroza-source-label-87c87865948eaefd212c-82a6277a.md) `thing:pedroza-source-label:87c87865948eaefd212c`
+- [CIA at Copia](property-cia-at-copia-f4ee5d96.md) `property-cia-at-copia`
+- [Circle Oaks](place-circle-oaks-efd65d80.md) `place-circle-oaks`
+- [Circle R Ranch](property-circle-r-ranch-47541d3b.md) `property-circle-r-ranch`
+- [Circle R Ranch LLC (payoff) / Vinedos AP LLC (loan picked up)](thing-pedroza-source-label-e2c79a54f3b47636f666-429411d7.md) `thing:pedroza-source-label:e2c79a54f3b47636f666`
+- [Circle R Ranch LLC (seller financing)](thing-pedroza-source-label-6a3775e165201cd6f681-3dfd6a0d.md) `thing:pedroza-source-label:6a3775e165201cd6f681`
+- [Circle R Ranch LLC (Vinedos loan)](thing-pedroza-source-label-c5c2fbd671db5484c37d-8d3d0a07.md) `thing:pedroza-source-label:c5c2fbd671db5484c37d`
+- [Circle R Ranch LLC / Foss Valley Ranch LLC / Rocking R Ranch LLC](thing-pedroza-source-label-b4189390f077b4d55b1d-0c4872f8.md) `thing:pedroza-source-label:b4189390f077b4d55b1d`
+- [Circle R Ranch LLC / Foss Valley Ranch LLC / Rocking R Ranch LLC (all Peter Read-controlled)](thing-pedroza-source-label-18b19d26afaadee882dc-2b199105.md) `thing:pedroza-source-label:18b19d26afaadee882dc`
+- [City of Berkeley](place-city-of-berkeley-1b41ba72.md) `place-city-of-berkeley`
+- [City of Calistoga](place-city-of-calistoga-9b31ac3f.md) `place-city-of-calistoga`
+- [City of Napa CDBG / Housing Trust Fund items](thing-pedroza-source-label-75e047bc5361dffb813c-a6041576.md) `thing:pedroza-source-label:75e047bc5361dffb813c`
+- [City of Napa parking lot / old Cinedome Theater site, (street address omitted)](place-city-of-napa-parking-lot-old-cinedome-theater-site-110-859b5cab.md) `place-city-of-napa-parking-lot-old-cinedome-theater-site-1100-west-street`
+- [City of Napa ratepayers (projected)](thing-pedroza-source-label-381d8e2d150062ac78d0-9b48b427.md) `thing:pedroza-source-label:381d8e2d150062ac78d0`
+- [City of Napa Solid Waste & Recycling Franchise, Agreement No. 8687 (Napa Recycling & Waste Services LLC)](contract-city-of-napa-solid-waste-recycling-franchise-agreem-b8c084bc.md) `contract-city-of-napa-solid-waste-recycling-franchise-agreement-no-8687-napa-recycling-waste-services-llc`
+- [City of Napa — Lake Hennessey (Conn Creek) & Milliken Reservoir rights](project-city-of-napa-lake-hennessey-conn-creek-milliken-rese-5cb346a9.md) `project-city-of-napa-lake-hennessey-conn-creek-milliken-reservoir-rights`
+- [City of St. Helena](place-city-of-st-helena-c0d7a374.md) `place-city-of-st-helena`
+- [Civil Grand Jury investigative material sought by airport subpoena](thing-pedroza-source-label-7c3600ee4d6c25fd5158-d51ddb09.md) `thing:pedroza-source-label:7c3600ee4d6c25fd5158`
+- [Civil Grand Jury report - 'Under the Radar' (Napa County Airport FBO), 2021-22](case-civil-grand-jury-report-under-the-radar-napa-county-air-7746d148.md) `case-civil-grand-jury-report-under-the-radar-napa-county-airport-fbo-2021-22`
+- [Clinic OLE / OLE Health (leverage loan receivable leg)](thing-pedroza-source-label-661df2e531b43f5249cb-23c344bf.md) `thing:pedroza-source-label:661df2e531b43f5249cb`
+- [Clinic Ole Community Health (OLE Health)](thing-pedroza-source-label-c0452c46f5f5c86e3252-0026ac19.md) `thing:pedroza-source-label:c0452c46f5f5c86e3252`
+- [Clover Flat / Waste Connections](thing-pedroza-source-label-7c058874976d2e9bf476-bbc4d3a9.md) `thing:pedroza-source-label:7c058874976d2e9bf476`
+- [Clover Flat Land Fill Inc. - Landfill Franchise Agreement (UVWMA)](contract-clover-flat-land-fill-inc-landfill-franchise-agreem-06be5778.md) `contract-clover-flat-land-fill-inc-landfill-franchise-agreement-uvwma`
+- [Clover Flat Land Fill Inc. franchise to Waste Connections](thing-pedroza-source-label-28cfa0abe97fb784ff6d-28231bd3.md) `thing:pedroza-source-label:28cfa0abe97fb784ff6d`
+- [Clover Flat Landfill](property-clover-flat-landfill-0d6bb440.md) `property-clover-flat-landfill`
+- [Clover Flat Landfill Inc. and Vista Corporation](thing-pedroza-source-label-1c13684d08675ff2afb4-6a4b817d.md) `thing:pedroza-source-label:1c13684d08675ff2afb4`
+- [Cold Springs LLC](thing-pedroza-source-label-d4ba224bac12e8a7e88d-e018eff5.md) `thing:pedroza-source-label:d4ba224bac12e8a7e88d`
+- [CommuniCare Health Centers ((street address omitted), Woodland)](thing-pedroza-source-label-391c958382367f70447e-0473d4b0.md) `thing:pedroza-source-label:391c958382367f70447e`
+- [CommuniCare Health Centers (merger contribution)](thing-pedroza-source-label-60c16371df31a37f16b1-c9b3469c.md) `thing:pedroza-source-label:60c16371df31a37f16b1`
+- [CommuniCare Health Centers Inc.](thing-pedroza-source-label-1111ad6d77e399272998-ba89f1c3.md) `thing:pedroza-source-label:1111ad6d77e399272998`
+- [CommuniCare+OLE (OLE Health)](thing-pedroza-source-label-0cc8abed368d96c7295e-b302033b.md) `thing:pedroza-source-label:0cc8abed368d96c7295e`
+- [Community Wildfire Protection Plan](property-community-wildfire-protection-plan-8c7547bd.md) `property-community-wildfire-protection-plan`
+- [CompHealth (locum staffing)](thing-pedroza-source-label-6e142f84ed03203b10a7-3e3b1af5.md) `thing:pedroza-source-label:6e142f84ed03203b10a7`
+- [Conn Creek](place-conn-creek-cdd02a61.md) `place-conn-creek`
+- [Connect Bay Area Act (Senate Bill 1031)](legal-connect-bay-area-act-senate-bill-1031-de77e1f9.md) `legal-connect-bay-area-act-senate-bill-1031`
+- [Contributors](thing-pedroza-source-label-d415bfecf895dcc88baf-26a845ef.md) `thing:pedroza-source-label:d415bfecf895dcc88baf`
+- [Contributors (15 itemized)](thing-pedroza-source-label-2c67b45f4a009ee555ec-cb7c4974.md) `thing:pedroza-source-label:2c67b45f4a009ee555ec`
+- [Contributors (itemized + unitemized)](thing-pedroza-source-label-ed7ae38113c6daab5354-db2493c0.md) `thing:pedroza-source-label:ed7ae38113c6daab5354`
+- [County Agreements 3371 and 6163 (as amended)](thing-pedroza-source-label-8815d61d4a460f04255c-3f52d142.md) `thing:pedroza-source-label:8815d61d4a460f04255c`
+- [County of Napa](thing-pedroza-source-label-c859b6d67a3b45475c61-b3cd7aa2.md) `thing:pedroza-source-label:c859b6d67a3b45475c61`
+- [County of Napa (FBO RFP implementation)](thing-pedroza-source-label-958101fb210bcece6a47-66af7123.md) `thing:pedroza-source-label:958101fb210bcece6a47`
+- [County of Napa (news release)](publication-county-of-napa-news-release-fbc3805f.md) `publication-county-of-napa-news-release`
+- [Craig & Kathryn Hall](thing-pedroza-source-label-e9d9a0960690839d20dc-5967fa01.md) `thing:pedroza-source-label:e9d9a0960690839d20dc`
+- [Craig & Kathryn Hall (donated value)](thing-pedroza-source-label-f145c60e05292b7cad05-fa503454.md) `thing:pedroza-source-label:f145c60e05292b7cad05`
+- [Craig & Kathryn Hall (joint actors, not a legal person)](collective-craig-kathryn-hall-joint-actors-not-a-legal-perso-724c2611.md) `collective-craig-kathryn-hall-joint-actors-not-a-legal-person`
+- [Craig & Kathryn Hall (joint)](thing-pedroza-source-label-60902506323aba7277c5-653cdf08.md) `thing:pedroza-source-label:60902506323aba7277c5`
+- [Craig Hall (employer printed: Vintner, Hall Wines)](thing-pedroza-source-label-9b5717328208a5a06a48-3ca7e8e9.md) `thing:pedroza-source-label:9b5717328208a5a06a48`
+- [Craig Hall and Kathryn Hall](thing-pedroza-source-label-94bd04b6d835bc70f833-0601532e.md) `thing:pedroza-source-label:94bd04b6d835bc70f833`
+- [Craig Hall and Kathryn Hall / Hall Brambletree](thing-pedroza-source-label-545d6fdb67244d754155-47742471.md) `thing:pedroza-source-label:545d6fdb67244d754155`
+- [Craig Hall, Kathryn Hall, Chuck Wagner, Charlie Wagner, Robin Baggett, Dave Phinney, Grant Long Jr., Jayson Woodbridge and their winery entities](thing-pedroza-source-label-93340aa28ac409af3aba-826cd335.md) `thing:pedroza-source-label:93340aa28ac409af3aba`
+- [Crestwood Behavioral Health - Crisis Stabilization Unit, Agreement 210314B](contract-crestwood-behavioral-health-crisis-stabilization-un-4a26d8c9.md) `contract-crestwood-behavioral-health-crisis-stabilization-unit-agreement-210314b`
+- [Cyrus's mother (10-year exclusive grape contract, (street address omitted))](thing-pedroza-source-label-b620e3f5157595095170-834237d1.md) `thing:pedroza-source-label:b620e3f5157595095170`
+- [Daily Mail](publication-daily-mail-52390d51.md) `publication-daily-mail`
+- [David S. Phinney](thing-pedroza-source-label-8d9af2ec61ae37bef606-44374101.md) `thing:pedroza-source-label:8d9af2ec61ae37bef606`
+- [Deer Park / Crystal Springs / Howell Mountain corridor (Glass Fire origin)](place-deer-park-crystal-springs-howell-mountain-corridor-gla-dc40a271.md) `place-deer-park-crystal-springs-howell-mountain-corridor-glass-fire-origin`
+- [Doc 2021-18503 (Circle R carryback DOT)](thing-pedroza-source-label-6b3d5f759a39a8ca9993-b706fa30.md) `thing:pedroza-source-label:6b3d5f759a39a8ca9993`
+- [Doctors Company PAC](thing-pedroza-source-label-d8276d99c9bdc2f0606c-fe9ffedc.md) `thing:pedroza-source-label:d8276d99c9bdc2f0606c`
+- [DOJ](thing-pedroza-source-label-301ed192fd072a93939d-61ab1ed1.md) `thing:pedroza-source-label:301ed192fd072a93939d`
+- [DOJ / FBI](thing-pedroza-source-label-51bb0589d659f7c68567-edea0cf6.md) `thing:pedroza-source-label:51bb0589d659f7c68567`
+- [DOJ Antitrust Division](thing-pedroza-source-label-4a994511e168ae762806-ec4ec84c.md) `thing:pedroza-source-label:4a994511e168ae762806`
+- [DOJ Antitrust Division subpoenas - waste / Public Works (Dec 7, 2023 & Jan 18, 2024)](case-doj-antitrust-division-subpoenas-waste-public-works-dec-337edf87.md) `case-doj-antitrust-division-subpoenas-waste-public-works-dec-7-2023-jan-18-2024`
+- [DOJ wiretap inventory/notification letters](thing-pedroza-source-label-e9e14196c05abeed861f-21686b1a.md) `thing:pedroza-source-label:e9e14196c05abeed861f`
+- [Dry Creek Road](place-dry-creek-road-2ad3c387.md) `place-dry-creek-road`
+- [E-Fundraising Connections](thing-pedroza-source-label-0c4f3bcb01552a03ecc3-fa10af68.md) `thing:pedroza-source-label:0c4f3bcb01552a03ecc3`
+- [Eater SF](publication-eater-sf-bafca0a6.md) `publication-eater-sf`
+- [El Observador](publication-el-observador-88150e20.md) `publication-el-observador`
+- [Elections Code §9111 report on Measure C (69 pages)](thing-pedroza-source-label-56b4ae5b661917b00ae9-6f45c43f.md) `thing:pedroza-source-label:56b4ae5b661917b00ae9`
+- [Eric Hall and Christy Pestoni](thing-pedroza-source-label-5943344dcabbe4c1d8bd-8715e74a.md) `thing:pedroza-source-label:5943344dcabbe4c1d8bd`
+- [Eric Ratinoff and 14 other contributors](thing-pedroza-source-label-e4b6b3f3eb695485e91e-4fc79f81.md) `thing:pedroza-source-label:e4b6b3f3eb695485e91e`
+- [FBI / federal investigators](entity-fbi-federal-investigators-bbb8b71f.md) `entity-fbi-federal-investigators`
+- [FBI search of Pedroza's home (Dec 18, 2023)](case-fbi-search-of-pedroza-s-home-dec-18-2023-1f28f3a3.md) `case-fbi-search-of-pedroza-s-home-dec-18-2023`
+- [FBO entities (from non-County staff in closed sessions)](thing-pedroza-source-label-e938133fe460d847514d-a9799a6e.md) `thing:pedroza-source-label:e938133fe460d847514d`
+- [FBO RFP return direction (Napa Jet Center amendments item)](thing-pedroza-source-label-efd3b9dca2c64e8b135d-778267fb.md) `thing:pedroza-source-label:efd3b9dca2c64e8b135d`
+- [Federal agencies (USASpending recipient 'OLE HEALTH', 9 awards)](thing-pedroza-source-label-f4e7f89193a8b1aa489c-d9d93cca.md) `thing:pedroza-source-label:f4e7f89193a8b1aa489c`
+- [federal grand juries](entity-federal-grand-juries-c4b3b458.md) `entity-federal-grand-juries`
+- [Federal grand jury (San Francisco)](entity-federal-grand-jury-san-francisco-f06af005.md) `entity-federal-grand-jury-san-francisco`
+- [Federal grand jury subpoena (airport)](thing-pedroza-source-label-4625b95cb46d36c35238-b91ef175.md) `thing:pedroza-source-label:4625b95cb46d36c35238`
+- [Federal grand jury subpoena (winery)](thing-pedroza-source-label-0725a340fe6a3d0bb325-ef1aee5b.md) `thing:pedroza-source-label:0725a340fe6a3d0bb325`
+- [Federal grand jury subpoena - wineries (Dec 14, 2023)](case-federal-grand-jury-subpoena-wineries-dec-14-2023-9d0118bd.md) `case-federal-grand-jury-subpoena-wineries-dec-14-2023`
+- [Federal winery subpoena](thing-pedroza-source-label-6a1d235cdabb7f8324a7-462f5fde.md) `thing:pedroza-source-label:6a1d235cdabb7f8324a7`
+- [FEMA BRIC grants](legal-fema-bric-grants-de368101.md) `legal-fema-bric-grants`
+- [Fire Boss aircraft](entity-fire-boss-aircraft-4dcc641f.md) `entity-fire-boss-aircraft`
+- [Foss Valley Ranch LLC](thing-pedroza-source-label-57f752adc8f477ec8b4f-3bbf0ec8.md) `thing:pedroza-source-label:57f752adc8f477ec8b4f`
+- [Four QLICI lenders through Chase Bank](thing-pedroza-source-label-3004f6fbe93aa7393af2-6b111125.md) `thing:pedroza-source-label:3004f6fbe93aa7393af2`
+- [FPPC](thing-pedroza-source-label-29b13f6cb2f636fb0645-8937d515.md) `thing:pedroza-source-label:29b13f6cb2f636fb0645`
+- [FPPC (Pedroza investigation)](thing-pedroza-source-label-c079eb86b6c23d78f793-5f26d515.md) `thing:pedroza-source-label:c079eb86b6c23d78f793`
+- [FPPC complaint over Measure C §9111 report (with Board and Ramos)](thing-pedroza-source-label-3be5cd07fa06bc4b6f17-5c8f15cc.md) `thing:pedroza-source-label:3be5cd07fa06bc4b6f17`
+- [FPPC conflict-of-interest investigation of Pedroza (Vinedos/Walt Ranch)](case-fppc-conflict-of-interest-investigation-of-pedroza-vine-44d96576.md) `case-fppc-conflict-of-interest-investigation-of-pedroza-vinedos-walt-ranch`
+- [France](place-france-b314081e.md) `place-france`
+- [Friends of Alfredo Pedroza for Supervisor](thing-pedroza-source-label-3cebe89166b6bee3ae8f-f18153fd.md) `thing:pedroza-source-label:3cebe89166b6bee3ae8f`
+- [Fund to Protect Napa Valley Agriculture (Farm Bureau PAC)](thing-pedroza-source-label-913c3fe6f1c469baf8bb-f5c26f73.md) `thing:pedroza-source-label:913c3fe6f1c469baf8bb`
+- [Garbage & Greed: Trashed in the Napa Valley](publication-garbage-greed-trashed-in-the-napa-valley-8aee1aa8.md) `publication-garbage-greed-trashed-in-the-napa-valley`
+- [GeoTracker](publication-geotracker-db1ab402.md) `publication-geotracker`
+- [Gerald C. Gant and Helen Gant](thing-pedroza-source-label-86bb150c8076d519bc8a-4c0ff252.md) `thing:pedroza-source-label:86bb150c8076d519bc8a`
+- [Ghilotti (four awards incl. Soscol Junction and Vine Trail)](thing-pedroza-source-label-24771e36d6f105801302-d937701b.md) `thing:pedroza-source-label:24771e36d6f105801302`
+- [Glass Fire](place-glass-fire-bf8af99c.md) `place-glass-fire`
+- [Good Life Wine Collective (six couples)](thing-pedroza-source-label-14e7ddde3fc959c34731-909a1b10.md) `thing:pedroza-source-label:14e7ddde3fc959c34731`
+- [Government grants (all levels, per Form 990)](thing-pedroza-source-label-efa4fea13cbb8157b332-c231c808.md) `thing:pedroza-source-label:efa4fea13cbb8157b332`
+- [Hall (Craig and/or Kathryn)](thing-pedroza-source-label-5508fb4e49dcd7df4058-a2fb72f6.md) `thing:pedroza-source-label:5508fb4e49dcd7df4058`
+- [Hall Brambletree Associates LP](thing-pedroza-source-label-873cf43d5b09872c8b84-f5148839.md) `thing:pedroza-source-label:873cf43d5b09872c8b84`
+- [Hennessey Fire](event-hennessey-fire-16b591b4.md) `event-hennessey-fire`
+- [Highway 121](place-highway-121-e044d699.md) `place-highway-121`
+- [Highway 29](place-highway-29-276d6c0f.md) `place-highway-29`
+- [Howell Mountain](place-howell-mountain-3c766a84.md) `place-howell-mountain`
+- [HRSA ARP award H8F41680 (filed as H8FCS41680 on SEFA)](thing-pedroza-source-label-6cf81a3d8667346ebfc2-cdb93a3b.md) `thing:pedroza-source-label:6cf81a3d8667346ebfc2`
+- [HRSA Section 330 base grant H80CS04219](thing-pedroza-source-label-d58e8d0120b141c619b3-5cbd4479.md) `thing:pedroza-source-label:d58e8d0120b141c619b3`
+- [Hungary](place-hungary-e3e9f64e.md) `place-hungary`
+- [Illumination Technologies California (ITC)](thing-pedroza-source-label-0d3c0e323b701367d8fb-77d655dc.md) `thing:pedroza-source-label:0d3c0e323b701367d8fb`
+- [In-Home Supportive Services (IHSS)](legal-in-home-supportive-services-ihss-5c36a2e0.md) `legal-in-home-supportive-services-ihss`
+- [Infrastructure Investment and Jobs Act](legal-infrastructure-investment-and-jobs-act-677ca151.md) `legal-infrastructure-investment-and-jobs-act`
+- [Jail and Juvenile Hall Health Care Services, Agreement 190201B - California Forensic Medical Group dba Wellpath](contract-jail-and-juvenile-hall-health-care-services-agreeme-b8d556fe.md) `contract-jail-and-juvenile-hall-health-care-services-agreement-190201b-california-forensic-medical-group-dba-wellpath`
+- [Jennifer (Jenny) Wagner](thing-pedroza-source-label-88a9ddf47ca04742a386-4a5f6239.md) `thing:pedroza-source-label:88a9ddf47ca04742a386`
+- [Jenny Wagner (Emmolo)](thing-pedroza-source-label-620cb3761548fd5a4639-6f8ac275.md) `thing:pedroza-source-label:620cb3761548fd5a4639`
+- [Jessup Cellars (entity)](thing-pedroza-source-label-fcec728e98a059eee332-f18a4bd9.md) `thing:pedroza-source-label:fcec728e98a059eee332`
+- [Jessup Cellars Holding Company LLC](thing-pedroza-source-label-2288139728dd875b5234-5e1055c7.md) `thing:pedroza-source-label:2288139728dd875b5234`
+- [John Dunbar (Public Comment podcast)](thing-pedroza-source-label-71835b3617cf856c36e4-da356b66.md) `thing:pedroza-source-label:71835b3617cf856c36e4`
+- [Julien Fayard](thing-pedroza-source-label-8f28eb5f4b1b69160e31-c0527801.md) `thing:pedroza-source-label:8f28eb5f4b1b69160e31`
+- [Kaufman Legal Group 7988.53; River City Business Services 2080.88 + 1473.37; E-Fundraising Connections 556.22; unitemized 50.00](thing-pedroza-source-label-09bd4e3b4f86eed37a8d-c8d4d307.md) `thing:pedroza-source-label:09bd4e3b4f86eed37a8d`
+- [KCRA](publication-kcra-f069d7b5.md) `publication-kcra`
+- [Krupp Brothers LLC](thing-pedroza-source-label-3e1ecb400aac545a42f0-c8cf987f.md) `thing:pedroza-source-label:3e1ecb400aac545a42f0`
+- [KSRO](publication-ksro-281f881d.md) `publication-ksro`
+- [KTVU](publication-ktvu-0cb45cca.md) `publication-ktvu`
+- [Lake Berryessa](place-lake-berryessa-88174067.md) `place-lake-berryessa`
+- [Lake Hennessey](place-lake-hennessey-ad5c793d.md) `place-lake-hennessey`
+- [Lake Luciana golf course project](property-lake-luciana-golf-course-project-5f5589d0.md) `property-lake-luciana-golf-course-project`
+- [Land Trust of Napa County](thing-pedroza-source-label-48b25c1058b8ee7efc13-28219de2.md) `thing:pedroza-source-label:48b25c1058b8ee7efc13`
+- [Land Trust of Napa County (cash consideration)](thing-pedroza-source-label-25cc5d107d7a9b8fdf22-80fcb2ba.md) `thing:pedroza-source-label:25cc5d107d7a9b8fdf22`
+- [Land Trust of Napa County (to retire Walt Ranch loans)](thing-pedroza-source-label-ee84c27c63faa73ca8d6-b3eb5247.md) `thing:pedroza-source-label:ee84c27c63faa73ca8d6`
+- [Langtry Road overlay project (Napa County)](thing-pedroza-source-label-044b3048e5a115159e79-c6fee235.md) `thing:pedroza-source-label:044b3048e5a115159e79`
+- [Latino Caucus of California Counties](thing-pedroza-source-label-c59e354491963f547d61-ad176f4c.md) `thing:pedroza-source-label:c59e354491963f547d61`
+- [Laurel Street Improvements Phase 1 - Granite Rock Company](contract-laurel-street-improvements-phase-1-granite-rock-com-e67aae8e.md) `contract-laurel-street-improvements-phase-1-granite-rock-company`
+- [Le Colline](property-le-colline-cca0866a.md) `property-le-colline`
+- [Le Colline appeal (File 23-1418)](thing-pedroza-source-label-ad82477093f4c7c6cf8c-a02ae539.md) `thing:pedroza-source-label:ad82477093f4c7c6cf8c`
+- [Le Colline appeal stipulations (File 23-0788)](thing-pedroza-source-label-5f25b7a403059ba2f985-5ef2e6c6.md) `thing:pedroza-source-label:5f25b7a403059ba2f985`
+- [Le Colline Findings of Fact adoption (File 23-1849)](thing-pedroza-source-label-4acb7dad960489a4fd03-f41ee106.md) `thing:pedroza-source-label:4acb7dad960489a4fd03`
+- [Le Colline LLC](thing-pedroza-source-label-dacf85687e00ab949494-9e8acdc1.md) `thing:pedroza-source-label:dacf85687e00ab949494`
+- [Le Colline project](thing-pedroza-source-label-6ab759b9662a5a1cb6cc-dac62372.md) `thing:pedroza-source-label:6ab759b9662a5a1cb6cc`
+- [Le Colline Vineyard ECPA P14-00410-ECPA](thing-pedroza-source-label-9b342f8c60aec21e68c4-0e9b8f48.md) `thing:pedroza-source-label:9b342f8c60aec21e68c4`
+- [Leading Edge California LLC obligations under Agreement 230234B](thing-pedroza-source-label-bb58f72a4f5535e5e25a-f80f914a.md) `thing:pedroza-source-label:bb58f72a4f5535e5e25a`
+- [League of Women Voters of Napa County](publication-league-of-women-voters-of-napa-county-fbe83c4b.md) `publication-league-of-women-voters-of-napa-county`
+- [Lenawe Trust](thing-pedroza-source-label-c6d112539854c5cd00f8-7bc9243d.md) `thing:pedroza-source-label:c6d112539854c5cd00f8`
+- [Lenawee Trust](org-lenawee-trust-e3b2789c.md) `org-lenawee-trust`
+- [Los Angeles Times](publication-los-angeles-times-719d93e9.md) `publication-los-angeles-times`
+- [Lynx FBO Network + Mark Willey (3500) + Carrie Campbell (5000)](thing-pedroza-source-label-0781893c04d4cc4df549-cc6734d1.md) `thing:pedroza-source-label:0781893c04d4cc4df549`
+- [Lynx FBO Network sublease consent (Item 6N)](thing-pedroza-source-label-a31a4498a8711799630f-fa6fc988.md) `thing:pedroza-source-label:a31a4498a8711799630f`
+- [Lynx FBO Network, then Atlantic Aviation](thing-pedroza-source-label-87aa8acc54ec679f5a36-0014b31f.md) `thing:pedroza-source-label:87aa8acc54ec679f5a36`
+- [Lynx FBO Operating LLC](thing-pedroza-source-label-c9275194993af7026783-f4504600.md) `thing:pedroza-source-label:c9275194993af7026783`
+- [Mare Island Naval Shipyard](property-mare-island-naval-shipyard-db0165ac.md) `property-mare-island-naval-shipyard`
+- [Mark Jessup to Cyrus's mother](thing-pedroza-source-label-9be9fead8d793f3a72ad-8847dad1.md) `thing:pedroza-source-label:9be9fead8d793f3a72ad`
+- [Mass Transit Magazine](publication-mass-transit-magazine-4cf331a1.md) `publication-mass-transit-magazine`
+- [Massoumi family property, (street address omitted)](thing-pedroza-source-label-08b70f7305b489d5f61b-b998323e.md) `thing:pedroza-source-label:08b70f7305b489d5f61b`
+- [Maxville Winery water rights — Maxwell Creek (Chiles-Pope Valley)](project-maxville-winery-water-rights-maxwell-creek-chiles-po-40405a62.md) `project-maxville-winery-water-rights-maxwell-creek-chiles-pope-valley`
+- [Measure C](legal-measure-c-b87b54b7.md) `legal-measure-c`
+- [Measure D](legal-measure-d-8c34049d.md) `legal-measure-d`
+- [Measure J](legal-measure-j-debf5080.md) `legal-measure-j`
+- [Measure L](legal-measure-l-982c2ba0.md) `legal-measure-l`
+- [Measure P](legal-measure-p-78700554.md) `legal-measure-p`
+- [Melissa Marshall (severance)](thing-pedroza-source-label-f8e2d93519333223c441-92f014e1.md) `thing:pedroza-source-label:f8e2d93519333223c441`
+- [Meritage Resort](property-meritage-resort-f3e4ccf7.md) `property-meritage-resort`
+- [Meyers, Nave, Riback, Silver & Wilson](thing-pedroza-source-label-1716141ce2c6f17e13e2-a41b424f.md) `thing:pedroza-source-label:1716141ce2c6f17e13e2`
+- [Mike Smith Aviation](thing-pedroza-source-label-f75b71c5e5af737789ce-c79e58d2.md) `thing:pedroza-source-label:f75b71c5e5af737789ce`
+- [Miller Starr Regalia](thing-pedroza-source-label-317db43072b410c3df8a-f168bf68.md) `thing:pedroza-source-label:317db43072b410c3df8a`
+- [Millikan Creek](place-millikan-creek-85315a05.md) `place-millikan-creek`
+- [Milliken Creek](place-milliken-creek-b5915e44.md) `place-milliken-creek`
+- [Milliken Reservoir](property-milliken-reservoir-3df18332.md) `property-milliken-reservoir`
+- [Milliken watershed](place-milliken-watershed-5fe359b6.md) `place-milliken-watershed`
+- [MIT Living Wage Calculator](publication-mit-living-wage-calculator-05e39971.md) `publication-mit-living-wage-calculator`
+- [Monopole / fire-sensing system in county right-of-way](thing-pedroza-source-label-15db19c62a825467be46-47e05740.md) `thing:pedroza-source-label:15db19c62a825467be46`
+- [Monticello Road](place-monticello-road-14b959f7.md) `place-monticello-road`
+- [Mount Veeder](place-mount-veeder-c50fab00.md) `place-mount-veeder`
+- [Mount Veeder Road and Dry Creek Road intersection](place-mount-veeder-road-and-dry-creek-road-intersection-6fd445ff.md) `place-mount-veeder-road-and-dry-creek-road-intersection`
+- [Mountain Peak Findings of Fact on remand (File 21-576)](thing-pedroza-source-label-61f2330d1b52f18d4a6e-41cd4afb.md) `thing:pedroza-source-label:61f2330d1b52f18d4a6e`
+- [Mountain Peak Vineyards LLC](thing-pedroza-source-label-811ed70bca7102c06131-cfb98861.md) `thing:pedroza-source-label:811ed70bca7102c06131`
+- [Mountain Peak Winery developers](thing-pedroza-source-label-741e60c449ba9e36cf2f-07bd3724.md) `thing:pedroza-source-label:741e60c449ba9e36cf2f`
+- [Mountain Peak Winery Use Permit P13-00320-UP](thing-pedroza-source-label-ec4a337b148f6dae0c03-fe7c0cfb.md) `thing:pedroza-source-label:ec4a337b148f6dae0c03`
+- [Mt Veeder](place-mt-veeder-8b07b1f1.md) `place-mt-veeder`
+- [MTC Transportation Revenue Measure Select Committee](thing-pedroza-source-label-5772e9ebae0fdaa4c035-b1dd5b7e.md) `thing:pedroza-source-label:5772e9ebae0fdaa4c035`
+- [MTC Transportation Revenue Measure Select Committee (18 members)](thing-pedroza-source-label-9cbf2705a78bf8eb602f-d17254df.md) `thing:pedroza-source-label:9cbf2705a78bf8eb602f`
+- [Napa](place-napa-728f42bd.md) `place-napa`
+- [Napa County (Agreement 250090B, Dental Access Program)](thing-pedroza-source-label-b864476d1c6e50e94561-0627c908.md) `thing:pedroza-source-label:b864476d1c6e50e94561`
+- [Napa County (combined benefit claim)](thing-pedroza-source-label-630b123126a71aabd2f9-ad31ce0e.md) `thing:pedroza-source-label:630b123126a71aabd2f9`
+- [Napa County (donation of 0.27 acre, APN 025-365-001)](thing-pedroza-source-label-29aa3ef40b2397adfbb7-abee4bfc.md) `thing:pedroza-source-label:29aa3ef40b2397adfbb7`
+- [Napa County (Tobacco MSA Fund Balance)](thing-pedroza-source-label-626bce8ce971cab909de-0426c539.md) `thing:pedroza-source-label:626bce8ce971cab909de`
+- [Napa County / NVTA](thing-pedroza-source-label-4ee0a4f5f0c289cc1d62-ce1382dc.md) `thing:pedroza-source-label:4ee0a4f5f0c289cc1d62`
+- [Napa County Administration Building](property-napa-county-administration-building-d97fadc2.md) `property-napa-county-administration-building`
+- [Napa County Airport](property-napa-county-airport-8c3955ab.md) `property-napa-county-airport`
+- [Napa County Airport FBO Lease Agreement No. 230232B - Napa Jet Center, Inc. dba Atlantic Aviation](contract-napa-county-airport-fbo-lease-agreement-no-230232b-007eb502.md) `contract-napa-county-airport-fbo-lease-agreement-no-230232b-napa-jet-center-inc-dba-atlantic-aviation`
+- [Napa County Airport FBO Lease Agreement No. 230234B - SkyserviceUS California LLC](contract-napa-county-airport-fbo-lease-agreement-no-230234b-6c964a81.md) `contract-napa-county-airport-fbo-lease-agreement-no-230234b-skyserviceus-california-llc`
+- [Napa County Airport redevelopment records incl. Civil Grand Jury investigative material](thing-pedroza-source-label-37f1e1439a71dc5ab31c-d230499d.md) `thing:pedroza-source-label:37f1e1439a71dc5ab31c`
+- [Napa County environmental projects (pledge)](thing-pedroza-source-label-6b473ca08a4dcdc6c964-d71ab8d6.md) `thing:pedroza-source-label:6b473ca08a4dcdc6c964`
+- [Napa County Farm Bureau Foundation (a separate nonprofit)](thing-pedroza-source-label-49ae76465d1a7a5f55e4-1c3f34f8.md) `thing:pedroza-source-label:49ae76465d1a7a5f55e4`
+- [Napa County Farm Bureau Fund](thing-pedroza-source-label-ea09ed234bfd1c7641dd-9d0ae66e.md) `thing:pedroza-source-label:ea09ed234bfd1c7641dd`
+- [Napa County Flood Control & Water Conservation District](thing-pedroza-source-label-f17fa8948c9d77ff1c81-d35276f1.md) `thing:pedroza-source-label:f17fa8948c9d77ff1c81`
+- [Napa County General Plan](publication-napa-county-general-plan-34344265.md) `publication-napa-county-general-plan`
+- [Napa County Public Works](thing-pedroza-source-label-5fb21d7bfa602a457bcb-5b10fa0e.md) `thing:pedroza-source-label:5fb21d7bfa602a457bcb`
+- [Napa County Tobacco Master Settlement Agreement](legal-napa-county-tobacco-master-settlement-agreement-b7f5efdc.md) `legal-napa-county-tobacco-master-settlement-agreement`
+- [Napa County Treasurer-Tax Collector (property tax, six Vinedos parcels)](thing-pedroza-source-label-c2f5920983d7771e55bd-5b825f06.md) `thing:pedroza-source-label:c2f5920983d7771e55bd`
+- [Napa County Zone 1 Solid Waste Franchise (unincorporated area south of Yountville) - Napa County Recycling & Waste Services LLC](contract-napa-county-zone-1-solid-waste-franchise-unincorpor-9c6a3885.md) `contract-napa-county-zone-1-solid-waste-franchise-unincorporated-area-south-of-yountville-napa-county-recycling-waste-services-llc`
+- [Napa Emergency Women's Services / Shelter](thing-pedroza-source-label-0929faee8ca43cd421cf-38652e23.md) `thing:pedroza-source-label:0929faee8ca43cd421cf`
+- [Napa Jet Center Inc.](thing-pedroza-source-label-088d57d3b47a7461d9ff-076ca7bd.md) `thing:pedroza-source-label:088d57d3b47a7461d9ff`
+- [Napa Jet Center Inc. dba Atlantic Aviation](thing-pedroza-source-label-7918ccd58ccaf84a5f2f-80837771.md) `thing:pedroza-source-label:7918ccd58ccaf84a5f2f`
+- [Napa Jet Center Inc. FBO obligations to County of Napa](thing-pedroza-source-label-d8661c8575e44180c9e7-60e70f23.md) `thing:pedroza-source-label:d8661c8575e44180c9e7`
+- [Napa Jet Center lease/license amendments (3371 Amend. 2 / 6163 Amend. 1)](thing-pedroza-source-label-608f49f23b3679d5145f-e697c018.md) `thing:pedroza-source-label:608f49f23b3679d5145f`
+- [Napa Recycling](thing-pedroza-source-label-2ae94f78a8b9fcdd6a93-82ad258e.md) `thing:pedroza-source-label:2ae94f78a8b9fcdd6a93`
+- [Napa Recycling & Waste Services (NRWS franchise)](thing-pedroza-source-label-13047be9adb9aa4a38aa-f0596975.md) `thing:pedroza-source-label:13047be9adb9aa4a38aa`
+- [Napa Recycling & Waste Services LLC (NRWS)](thing-pedroza-source-label-94e1567895b13bb281eb-a76c410c.md) `thing:pedroza-source-label:94e1567895b13bb281eb`
+- [Napa River](place-napa-river-dc88b937.md) `place-napa-river`
+- [Napa River mainstem corridor (valley-floor diverters)](place-napa-river-mainstem-corridor-valley-floor-diverters-c3e2439f.md) `place-napa-river-mainstem-corridor-valley-floor-diverters`
+- [Napa River Oakville Crossroad-Oak Knoll Restoration Project Group D, PW 20-28 - Siteworks Construction Inc.](contract-napa-river-oakville-crossroad-oak-knoll-restoration-a230939a.md) `contract-napa-river-oakville-crossroad-oak-knoll-restoration-project-group-d-pw-20-28-siteworks-construction-inc`
+- [Napa River/Napa Creek Flood Protection Project - Floodwalls North of the Bypass, FC26-01 - Shimmick Corporation](contract-napa-river-napa-creek-flood-protection-project-floo-8c1f76b6.md) `contract-napa-river-napa-creek-flood-protection-project-floodwalls-north-of-the-bypass-fc26-01-shimmick-corporation`
+- [Napa Valley](place-napa-valley-2d28c5ba.md) `place-napa-valley`
+- [Napa Valley floor](place-napa-valley-floor-e4b13bae.md) `place-napa-valley-floor`
+- [Napa Valley Marketplace](publication-napa-valley-marketplace-deeb3b61.md) `publication-napa-valley-marketplace`
+- [Napa Valley Register](publication-napa-valley-register-c44b7094.md) `publication-napa-valley-register`
+- [Napa Valley Register - subpoenas disclosed via PRA (Feb 8, 2024)](publication-napa-valley-register-subpoenas-disclosed-via-pra-71c7d2af.md) `publication-napa-valley-register-subpoenas-disclosed-via-pra-feb-8-2024`
+- [Napa Valley Subbasin](place-napa-valley-subbasin-96c0f8be.md) `place-napa-valley-subbasin`
+- [Napa Valley Subbasin groundwater commons (all pumpers)](place-napa-valley-subbasin-groundwater-commons-all-pumpers-34e74ac6.md) `place-napa-valley-subbasin-groundwater-commons-all-pumpers`
+- [Napa Valley Transportation Authority](publication-napa-valley-transportation-authority-c45e198b.md) `publication-napa-valley-transportation-authority`
+- [Napa Valley Transportation Authority](thing-pedroza-source-label-2fb469179102bc9702de-5d92f35a.md) `thing:pedroza-source-label:2fb469179102bc9702de`
+- [Napa Valley Vine Trail](publication-napa-valley-vine-trail-8017f71a.md) `publication-napa-valley-vine-trail`
+- [Napa Valley Vintners Community Health Center (EIN 68-0467715)](thing-pedroza-source-label-26de8b49695ea0d92b7a-6f739d3e.md) `thing:pedroza-source-label:26de8b49695ea0d92b7a`
+- [Napa, Sonoma and Lake Counties](place-napa-sonoma-and-lake-counties-8748e213.md) `place-napa-sonoma-and-lake-counties`
+- [Nextdoor](publication-nextdoor-11a22c8a.md) `publication-nextdoor`
+- [Nickel & Nickel winery](property-nickel-nickel-winery-8a2dcd88.md) `property-nickel-nickel-winery`
+- [NMTC lenders (QLICI loan GUARANTEE exposure)](thing-pedroza-source-label-5555e7252852b2f57725-c949ab8c.md) `thing:pedroza-source-label:5555e7252852b2f57725`
+- [NMTC unwinding (non-cash loss, Part IX)](thing-pedroza-source-label-78750e445239401317c2-87b2b749.md) `thing:pedroza-source-label:78750e445239401317c2`
+- [North Bay Bohemian](publication-north-bay-bohemian-03e27d60.md) `publication-north-bay-bohemian`
+- [NRWS Anaerobic Digestion / Organics-to-RNG System (with Zero Waste Energy, Lafayette, as privately financing subcontractor)](contract-nrws-anaerobic-digestion-organics-to-rng-system-wit-b4d2daab.md) `contract-nrws-anaerobic-digestion-organics-to-rng-system-with-zero-waste-energy-lafayette-as-privately-financing-subcontractor`
+- [OCHIN (top contractor)](thing-pedroza-source-label-dc878e426b655f14354d-c1c8f586.md) `thing:pedroza-source-label:dc878e426b655f14354d`
+- [OLE Health](thing-pedroza-source-label-964dba9357b14cc90d22-a432c593.md) `thing:pedroza-source-label:964dba9357b14cc90d22`
+- [OLE Health ((street address omitted) building)](thing-pedroza-source-label-68d4a8ca38c327fa6236-3a8ba3b5.md) `thing:pedroza-source-label:68d4a8ca38c327fa6236`
+- [OLE Health ((street address omitted))](thing-pedroza-source-label-c73f3a39ffd480e2d8ad-d767375b.md) `thing:pedroza-source-label:c73f3a39ffd480e2d8ad`
+- [OLE Health (campus lease, (street address omitted))](thing-pedroza-source-label-cc647cccf01045c6dd8a-128ef6fa.md) `thing:pedroza-source-label:cc647cccf01045c6dd8a`
+- [OLE Health (contract maximums D1-D9)](thing-pedroza-source-label-08ae1bab86a0c7499763-23254d9d.md) `thing:pedroza-source-label:08ae1bab86a0c7499763`
+- [OLE Health (Dental Care Coordination)](thing-pedroza-source-label-d2f33e401b1e7f9f01ed-50c0bd32.md) `thing:pedroza-source-label:d2f33e401b1e7f9f01ed`
+- [OLE Health (integrated care coordination)](thing-pedroza-source-label-be51da52390c6654c0a0-a122622b.md) `thing:pedroza-source-label:be51da52390c6654c0a0`
+- [OLE Health (lease, (street address omitted))](thing-pedroza-source-label-26530ccf9aa8c7feacfb-7684cfe3.md) `thing:pedroza-source-label:26530ccf9aa8c7feacfb`
+- [OLE Health (Ole Health Care)](thing-pedroza-source-label-1d2391a1fa4750ffbe34-8b28f5a1.md) `thing:pedroza-source-label:1d2391a1fa4750ffbe34`
+- [OLE Health (other changes in net assets)](thing-pedroza-source-label-229636fc698c4e29cad6-309ddf1a.md) `thing:pedroza-source-label:229636fc698c4e29cad6`
+- [OLE Health (South Napa Campus)](thing-pedroza-source-label-998c52b7e5091bda7746-b9c5a957.md) `thing:pedroza-source-label:998c52b7e5091bda7746`
+- [OLE Health (without Pedroza, recused)](thing-pedroza-source-label-24e2f6d3b5add84c45d2-b8d5f31c.md) `thing:pedroza-source-label:24e2f6d3b5add84c45d2`
+- [OLE Health / CommuniCare+OLE](thing-pedroza-source-label-40b313c33b945d18e80f-011171b7.md) `thing:pedroza-source-label:40b313c33b945d18e80f`
+- [OLE Health Board items (2015-2024 series)](thing-pedroza-source-label-b58bb6ef702ba8c30625-9b176f86.md) `thing:pedroza-source-label:b58bb6ef702ba8c30625`
+- [OLE Health dba CommuniCare OLE (Dental Access Program)](thing-pedroza-source-label-c7941fc319a1b16962dc-d2c566cb.md) `thing:pedroza-source-label:c7941fc319a1b16962dc`
+- [OLE Health facility construction (contribution)](thing-pedroza-source-label-69bf3120f10a8757817c-3568b4da.md) `thing:pedroza-source-label:69bf3120f10a8757817c`
+- [OLE Health Foundation (EIN 68-0149424)](thing-pedroza-source-label-76e698a4089e5b23b875-cfc7a129.md) `thing:pedroza-source-label:76e698a4089e5b23b875`
+- [OLE Health Foundation (Schedule R grants)](thing-pedroza-source-label-f39d812ab2b0c4bd1362-a32b852c.md) `thing:pedroza-source-label:f39d812ab2b0c4bd1362`
+- [OLE Health Foundation / OLE Health NMTC](thing-pedroza-source-label-6c87c72624dcbb821817-05df1634.md) `thing:pedroza-source-label:6c87c72624dcbb821817`
+- [OLE Health NMTC ((street address omitted))](thing-pedroza-source-label-6152f177f89d10cc64b0-7a2f79cb.md) `thing:pedroza-source-label:6152f177f89d10cc64b0`
+- [OLE Health NMTC ((street address omitted), Room 111)](thing-pedroza-source-label-d9f0f27b1e5f51067b38-4030b2f7.md) `thing:pedroza-source-label:d9f0f27b1e5f51067b38`
+- [OLE Health NMTC (EIN 81-5395044)](thing-pedroza-source-label-74c9c0d621d05ca55c10-978930ca.md) `thing:pedroza-source-label:74c9c0d621d05ca55c10`
+- [Opportunity Fund (CDE)](thing-pedroza-source-label-f0b9f10a9766745b28cf-1244dce3.md) `thing:pedroza-source-label:f0b9f10a9766745b28cf`
+- [Orinda](place-orinda-fafd1787.md) `place-orinda`
+- [Pacaso (41 Burning Tree, Silverado)](thing-pedroza-source-label-d2a9397ca9ebc0e14d55-9fc19f93.md) `thing:pedroza-source-label:d2a9397ca9ebc0e14d55`
+- [Pacific Hospitality Group (owner of The Meritage Resort)](thing-pedroza-source-label-d760afdf811f70c621ab-7be3cc80.md) `thing:pedroza-source-label:d760afdf811f70c621ab`
+- [Patrick D. Robbins and Casey Boome](thing-pedroza-source-label-86e4962ce546fda6d8a6-fe7c4f83.md) `thing:pedroza-source-label:86e4962ce546fda6d8a6`
+- [Patrick Robbins (First Asst. U.S. Attorney) / Katherine Ferrato (FBI)](thing-pedroza-source-label-2212696f0803e121a927-865d9249.md) `thing:pedroza-source-label:2212696f0803e121a927`
+- [Pedroza 2016 committee](thing-pedroza-source-label-b9480221b35ae48991d9-36bcd27d.md) `thing:pedroza-source-label:b9480221b35ae48991d9`
+- [Pedroza 2016 supervisor committee](thing-pedroza-source-label-6b604daac7c0ec99a1e8-6a879f4b.md) `thing:pedroza-source-label:6b604daac7c0ec99a1e8`
+- [Pedroza 2016 supervisor committee (paper filings)](thing-pedroza-source-label-4ccdd9ffb2ab85c0fee7-12009766.md) `thing:pedroza-source-label:4ccdd9ffb2ab85c0fee7`
+- [Pedroza campaign](thing-pedroza-source-label-67f3f65be94c40b87106-58143952.md) `thing:pedroza-source-label:67f3f65be94c40b87106`
+- [Pedroza campaign committee(s)](thing-pedroza-source-label-bb5925aec8e7523b5bdd-f00cef6c.md) `thing:pedroza-source-label:bb5925aec8e7523b5bdd`
+- [Pedroza campaign events](thing-pedroza-source-label-d107b12b6af967aee3a2-a0723661.md) `thing:pedroza-source-label:d107b12b6af967aee3a2`
+- [Pedroza campaign events (wine, in-kind)](thing-pedroza-source-label-169b3e1a16be163c4175-563b0d29.md) `thing:pedroza-source-label:169b3e1a16be163c4175`
+- [Pedroza campaign fund](thing-pedroza-source-label-1299e0132edb1b3b85fa-e09e7a76.md) `thing:pedroza-source-label:1299e0132edb1b3b85fa`
+- [Pedroza campaigns](thing-pedroza-source-label-008f650c95e7b06e4097-df6a1e8a.md) `thing:pedroza-source-label:008f650c95e7b06e4097`
+- [Pedroza committees](thing-pedroza-source-label-bf94ff7fecf55891c688-4ef38aa7.md) `thing:pedroza-source-label:bf94ff7fecf55891c688`
+- [Pedroza wiretap](thing-pedroza-source-label-4b43d29b2ea44191a58b-26f3d0c7.md) `thing:pedroza-source-label:4b43d29b2ea44191a58b`
+- [Pestoni family](collective-pestoni-family-8504e8e3.md) `collective-pestoni-family`
+- [Pestoni Family Estate](thing-pedroza-source-label-83404c4532618162fe39-d2fd4958.md) `thing:pedroza-source-label:83404c4532618162fe39`
+- [Pestoni Family Estate land donation acceptance](thing-pedroza-source-label-416fbd880d1ed7be924a-0c9189ad.md) `thing:pedroza-source-label:416fbd880d1ed7be924a`
+- [Pete Richmond](thing-pedroza-source-label-cfa22535cc5c29bb1a65-22461ace.md) `thing:pedroza-source-label:cfa22535cc5c29bb1a65`
+- [Peter Read (and/or his companies)](thing-pedroza-source-label-d0eb13554ff8623c191c-6a36c82d.md) `thing:pedroza-source-label:d0eb13554ff8623c191c`
+- [Peter Read entities (2015 assemblage purchases)](thing-pedroza-source-label-b8d28fec8d1da13afaa5-1b5da4bc.md) `thing:pedroza-source-label:b8d28fec8d1da13afaa5`
+- [Plan Bay Area 2050](legal-plan-bay-area-2050-f7460640.md) `legal-plan-bay-area-2050`
+- [Pope Valley](place-pope-valley-c51f0d2e.md) `place-pope-valley`
+- [Poppy Bank](thing-pedroza-source-label-1e2e86a60a72e636eb5e-79e54c6f.md) `thing:pedroza-source-label:1e2e86a60a72e636eb5e`
+- [Poppy Bank refinance proceeds](thing-pedroza-source-label-000335134738d49eded9-15830585.md) `thing:pedroza-source-label:000335134738d49eded9`
+- [Potrero Hills Landfill](property-potrero-hills-landfill-f384d624.md) `property-potrero-hills-landfill`
+- [Pre-2019 committee funds (origin unexplained in record)](thing-pedroza-source-label-2578797c32127d080ba7-d1a1565f.md) `thing:pedroza-source-label:2578797c32127d080ba7`
+- [Press Democrat](publication-press-democrat-6894fef8.md) `publication-press-democrat`
+- [Pritchard Hill](property-pritchard-hill-9c65809e.md) `property-pritchard-hill`
+- [Progress Foundation, Inc. - Progress Place Mental Health Services, Agreement 220004B](contract-progress-foundation-inc-progress-place-mental-healt-26a0acd0.md) `contract-progress-foundation-inc-progress-place-mental-health-services-agreement-220004b`
+- [Protect Napa Watersheds](publication-protect-napa-watersheds-d1470d87.md) `publication-protect-napa-watersheds`
+- [Provecho La Amistad vineyard (Coombsville)](thing-pedroza-source-label-62e0804babbbc4c92901-b3f3c77e.md) `thing:pedroza-source-label:62e0804babbbc4c92901`
+- [Provecho Wine Company LLC](thing-pedroza-source-label-91479b87fdf136fc2811-a7043b0c.md) `thing:pedroza-source-label:91479b87fdf136fc2811`
+- [Provecho Wine Company LLC, CA SOS 202565418149 ('Making and selling wine')](thing-pedroza-source-label-7b0860df8f820108cdb5-f6cf48a5.md) `thing:pedroza-source-label:7b0860df8f820108cdb5`
+- [Ramos investigation](thing-pedroza-source-label-3073ed956cad4939fe0e-b180654c.md) `thing:pedroza-source-label:3073ed956cad4939fe0e`
+- [Ratepayers via Upper Valley Disposal Service (gross receipts)](thing-pedroza-source-label-7696034ff501b624ddc4-996ce49b.md) `thing:pedroza-source-label:7696034ff501b624ddc4`
+- [Recall effort against Pedroza (2022-2023)](case-recall-effort-against-pedroza-2022-2023-9771a5de.md) `case-recall-effort-against-pedroza-2022-2023`
+- [Rector Reservoir — Yountville Veterans Home (State of California)](project-rector-reservoir-yountville-veterans-home-state-of-c-af0f4526.md) `project-rector-reservoir-yountville-veterans-home-state-of-california`
+- [Replacement Jail Architectural and Engineering Services - Lionakis](contract-replacement-jail-architectural-and-engineering-serv-388554cf.md) `contract-replacement-jail-architectural-and-engineering-services-lionakis`
+- [Replacement Jail Construction Management (Consulting CM) - Vanir Construction Management, Inc.](contract-replacement-jail-construction-management-consulting-52cfc958.md) `contract-replacement-jail-construction-management-consulting-cm-vanir-construction-management-inc`
+- [Replacement Jail Construction, PW 20-100 - Broward Builders, Inc.](contract-replacement-jail-construction-pw-20-100-broward-bui-41c09985.md) `contract-replacement-jail-construction-pw-20-100-broward-builders-inc`
+- [Replacement Jail Early Site Work, PW 20-100A - Coleman Environmental](contract-replacement-jail-early-site-work-pw-20-100a-coleman-2a17fd0b.md) `contract-replacement-jail-early-site-work-pw-20-100a-coleman-environmental`
+- [Replacement Jail Landscape Maintenance and On-Call Services, Agreement 260236B - BrightView Landscape Services, Inc.](contract-replacement-jail-landscape-maintenance-and-on-call-36323cbd.md) `contract-replacement-jail-landscape-maintenance-and-on-call-services-agreement-260236b-brightview-landscape-services-inc`
+- [Restoration of 4.24 acres (2019 40000-gallon leachate spill)](thing-pedroza-source-label-158d45fe8fa79366bd3b-6020af83.md) `thing:pedroza-source-label:158d45fe8fa79366bd3b`
+- [Richard (Rick) Jones](thing-pedroza-source-label-836604a0e765d77ef6b1-818d5f34.md) `thing:pedroza-source-label:836604a0e765d77ef6b1`
+- [Richard (Rick) Jones ((street address omitted), Calistoga)](thing-pedroza-source-label-3eaa79b4abad65cbca48-975cce06.md) `thing:pedroza-source-label:3eaa79b4abad65cbca48`
+- [Ridge Tolbert](thing-pedroza-source-label-acfcd38718a4e9fe926b-6481aaf6.md) `thing:pedroza-source-label:acfcd38718a4e9fe926b`
+- [River City Business Services](thing-pedroza-source-label-9dcbe275ba8e7bf6a0b0-2e421898.md) `thing:pedroza-source-label:9dcbe275ba8e7bf6a0b0`
+- [Rocking R Ranch LLC](thing-pedroza-source-label-49f7ffb67b2210e07b58-f123442a.md) `thing:pedroza-source-label:49f7ffb67b2210e07b58`
+- [Rutherford AVA](place-rutherford-ava-c8971a7c.md) `place-rutherford-ava`
+- [Same committee (balance)](thing-pedroza-source-label-b699526858ac6f3d60d4-5e857459.md) `thing:pedroza-source-label:b699526858ac6f3d60d4`
+- [San Diego County](place-san-diego-county-3c9b2233.md) `place-san-diego-county`
+- [San Francisco Chronicle](publication-san-francisco-chronicle-46fa80f2.md) `publication-san-francisco-chronicle`
+- [San Jose](place-san-jose-02b6f1a1.md) `place-san-jose`
+- [SB 1439](legal-sb-1439-68d74c65.md) `legal-sb-1439`
+- [Seller of (street address omitted), Napa (APN 061-151-008-000)](thing-pedroza-source-label-a8ce64ca875687798936-a4266e9d.md) `thing:pedroza-source-label:a8ce64ca875687798936`
+- [Seller of Walt Ranch (2300 acres, Atlas Peak)](thing-pedroza-source-label-d319cb4a3964d61570b5-d04fb275.md) `thing:pedroza-source-label:d319cb4a3964d61570b5`
+- [Sellers (cash at closing)](thing-pedroza-source-label-b737ae67357a140cb708-0e14e8cd.md) `thing:pedroza-source-label:b737ae67357a140cb708`
+- [Sellers of the wider Read assemblage](thing-pedroza-source-label-10da8c23df54879d3088-a878aae3.md) `thing:pedroza-source-label:10da8c23df54879d3088`
+- [Senate Bill 3 (SB 3)](legal-senate-bill-3-sb-3-2e774415.md) `legal-senate-bill-3-sb-3`
+- [Senate Bill 925](legal-senate-bill-925-96c4304d.md) `legal-senate-bill-925`
+- [Setting aside Mountain Peak approval under court writ (File 22-1943)](thing-pedroza-source-label-3bb02f127cbfce02bc10-1f195028.md) `thing:pedroza-source-label:3bb02f127cbfce02bc10`
+- [Seven further named donors at 5000 each](thing-pedroza-source-label-41b597523a4ba9d9e5ae-35513d73.md) `thing:pedroza-source-label:41b597523a4ba9d9e5ae`
+- [SF Chronicle - Vinedos/Walt Ranch expose (Feb 27, 2022)](publication-sf-chronicle-vinedos-walt-ranch-expose-feb-27-20-07f1e83e.md) `publication-sf-chronicle-vinedos-walt-ranch-expose-feb-27-2022`
+- [Shute, Mihaly & Weinberger, LLP](company-shute-mihaly-weinberger-llp-81351099.md) `company-shute-mihaly-weinberger-llp`
+- [Sierra Club, Redwood Chapter (Napa Group blog)](publication-sierra-club-redwood-chapter-napa-group-blog-2315c0a9.md) `publication-sierra-club-redwood-chapter-napa-group-blog`
+- [Silver Oak Cellars](thing-pedroza-source-label-893c8d5a3cf609e18fab-8c6408ca.md) `thing:pedroza-source-label:893c8d5a3cf609e18fab`
+- [Silverado Country Club](place-silverado-country-club-923c89ce.md) `place-silverado-country-club`
+- [Silverado Resort](place-silverado-resort-b19dfac2.md) `place-silverado-resort`
+- [Silverado Springs Drive](place-silverado-springs-drive-cc3bdcc8.md) `place-silverado-springs-drive`
+- [Six parcels APNs 032-160-072/-084/-085/-086/-087/-088](thing-pedroza-source-label-5163ab98c93c268fcd2d-d039b0fe.md) `thing:pedroza-source-label:5163ab98c93c268fcd2d`
+- [Six winemakers / winemaking concerns](thing-pedroza-source-label-d96363025985361f107d-1281dd4f.md) `thing:pedroza-source-label:d96363025985361f107d`
+- [Skyservice (Agreement 230234B)](thing-pedroza-source-label-806f8392d3293610990b-bf02266e.md) `thing:pedroza-source-label:806f8392d3293610990b`
+- [SkyserviceUS California LLC](thing-pedroza-source-label-39914033b42f517003d9-dd549fda.md) `thing:pedroza-source-label:39914033b42f517003d9`
+- [Soda Canyon](place-soda-canyon-4d7ba8a8.md) `place-soda-canyon`
+- [Soda Canyon Road](place-soda-canyon-road-74c9ac72.md) `place-soda-canyon-road`
+- [Soda Canyon Road (sodacanyonroad.org)](publication-soda-canyon-road-sodacanyonroad-org-504fdb25.md) `publication-soda-canyon-road-sodacanyonroad-org`
+- [Soda Canyon Road / Silverado Trail, Napa](place-soda-canyon-road-silverado-trail-napa-f8475259.md) `place-soda-canyon-road-silverado-trail-napa`
+- [Soda Canyon Road corridor (Foss Valley / Atlas Peak west slope)](place-soda-canyon-road-corridor-foss-valley-atlas-peak-west-64602e21.md) `place-soda-canyon-road-corridor-foss-valley-atlas-peak-west-slope`
+- [Solano County](place-solano-county-2d4fe103.md) `place-solano-county`
+- [Sonia Tolbert](thing-pedroza-source-label-94ca149e3de09b2639e8-0f5f5a1a.md) `thing:pedroza-source-label:94ca149e3de09b2639e8`
+- [Sonia Tolbert, Chief Development Officer (the philanthropy function in the parent 990s)](thing-pedroza-source-label-58711fe0026282e46daa-7c519202.md) `thing:pedroza-source-label:58711fe0026282e46daa`
+- [Soscol Junction (SR-29/SR-221) Improvement Project - Ghilotti Construction](contract-soscol-junction-sr-29-sr-221-improvement-project-gh-d300260e.md) `contract-soscol-junction-sr-29-sr-221-improvement-project-ghilotti-construction`
+- [South Soscol Junction](property-south-soscol-junction-9f717760.md) `property-south-soscol-junction`
+- [St. Helena](place-st-helena-0dfba5d0.md) `place-st-helena`
+- [St. Helena Hospital](property-st-helena-hospital-4f962aa7.md) `property-st-helena-hospital`
+- [Staff to negotiate monopole contract and draft term sheet](thing-pedroza-source-label-d5a619f96afbe8e576df-ea6a3806.md) `thing:pedroza-source-label:d5a619f96afbe8e576df`
+- [State Coastal Conservancy (grant)](thing-pedroza-source-label-43dfad6f3209aada6068-07bf7275.md) `thing:pedroza-source-label:43dfad6f3209aada6068`
+- [Sterling Winery](property-sterling-winery-eac2b127.md) `property-sterling-winery`
+- [Steven Lederer to approve a monopole](thing-pedroza-source-label-dab35cd81c876687b454-bbc1d497.md) `thing:pedroza-source-label:dab35cd81c876687b454`
+- [The Conservation Fund (loan)](thing-pedroza-source-label-5fa548c96b3c9d8df3f0-36d0e6ea.md) `thing:pedroza-source-label:5fa548c96b3c9d8df3f0`
+- [The Daily Pour](publication-the-daily-pour-b185c988.md) `publication-the-daily-pour`
+- [The Guardian](publication-the-guardian-f2c558f1.md) `publication-the-guardian`
+- [The Meritage Resort (fundraiser venue spending)](thing-pedroza-source-label-e289c80b5a9638bfdf27-4c10bc6a.md) `thing:pedroza-source-label:e289c80b5a9638bfdf27`
+- [The Meritage Resort / Napa County Farm Bureau / Pacaso (alleged consulting clients)](thing-pedroza-source-label-c4f6df4e668b0b501925-5b24160e.md) `thing:pedroza-source-label:c4f6df4e668b0b501925`
+- [The New Lede](publication-the-new-lede-e7d59d2b.md) `publication-the-new-lede`
+- [The Press Democrat (Santa Rosa)](publication-the-press-democrat-santa-rosa-e745b59e.md) `publication-the-press-democrat-santa-rosa`
+- [The Yountvillian](publication-the-yountvillian-54565225.md) `publication-the-yountvillian`
+- [Third-party investigation of Supervisor Belia Ramos (vaccine)](thing-pedroza-source-label-9619e6785bea8e5a24a2-4b43a8ed.md) `thing:pedroza-source-label:9619e6785bea8e5a24a2`
+- [Title III wiretap of Pedroza's county cellphone](case-title-iii-wiretap-of-pedroza-s-county-cellphone-7e581dd2.md) `case-title-iii-wiretap-of-pedroza-s-county-cellphone`
+- [Town of Yountville](place-town-of-yountville-491482f8.md) `place-town-of-yountville`
+- [Traditions Behavioral Health - Psychiatrists and Medical Director, Behavioral Health Medication Clinic, Agreement 230240B](contract-traditions-behavioral-health-psychiatrists-and-medi-8f3d594e.md) `contract-traditions-behavioral-health-psychiatrists-and-medical-director-behavioral-health-medication-clinic-agreement-230240b`
+- [Type VI Fire Engine Purchase - Golden State Fire Apparatus, Inc.](contract-type-vi-fire-engine-purchase-golden-state-fire-appa-860e1e4b.md) `contract-type-vi-fire-engine-purchase-golden-state-fire-apparatus-inc`
+- [UC Davis](property-uc-davis-6468e6a8.md) `property-uc-davis`
+- [Unidentified supervisor](thing-pedroza-source-label-a64dae06ebce477ed736-738db462.md) `thing:pedroza-source-label:a64dae06ebce477ed736`
+- [Unincorporated Napa County](place-unincorporated-napa-county-dd871c9e.md) `place-unincorporated-napa-county`
+- [Upholding Le Colline appeal (File 23-1418)](thing-pedroza-source-label-f1ea49d6bda37f6d1553-f40a153f.md) `thing:pedroza-source-label:f1ea49d6bda37f6d1553`
+- [Upper Valley Disposal Holdings Inc.](thing-pedroza-source-label-fcf32638af41b49d6d72-8a13aa62.md) `thing:pedroza-source-label:fcf32638af41b49d6d72`
+- [Upper Valley Disposal Service - Amended and Restated Exclusive Franchise Agreement (UVWMA)](contract-upper-valley-disposal-service-amended-and-restated-8beb76bc.md) `contract-upper-valley-disposal-service-amended-and-restated-exclusive-franchise-agreement-uvwma`
+- [Upper Valley Disposal Service franchise fee revenue](thing-pedroza-source-label-6cae35855ab280a59b37-0cf52ceb.md) `thing:pedroza-source-label:6cae35855ab280a59b37`
+- [Uruguay](place-uruguay-4f84474e.md) `place-uruguay`
+- [UVDS collection franchise to Waste Connections](thing-pedroza-source-label-47f3553c4e50cd444fb2-3a8b385a.md) `thing:pedroza-source-label:47f3553c4e50cd444fb2`
+- [UVWMA](thing-pedroza-source-label-3627c250d0b96182312f-2864cd6b.md) `thing:pedroza-source-label:3627c250d0b96182312f`
+- [UVWMA / member agencies (franchise fee)](thing-pedroza-source-label-35966e227b6082f0e152-424ff4aa.md) `thing:pedroza-source-label:35966e227b6082f0e152`
+- [UVWMA Board](thing-pedroza-source-label-cf648df8d5da221b2563-db961080.md) `thing:pedroza-source-label:cf648df8d5da221b2563`
+- [UVWMA meeting of 2022-10-17](thing-pedroza-source-label-a8a14101d1f579ccbdc2-d38ff1fb.md) `thing:pedroza-source-label:a8a14101d1f579ccbdc2`
+- [UVWMA Res. 22-06 (UVDS franchise assignment, File 22-1952)](thing-pedroza-source-label-6490c678743d17bb5146-cf85882e.md) `thing:pedroza-source-label:6490c678743d17bb5146`
+- [UVWMA Res. 22-07 (Clover Flat franchise assignment, File 22-1955)](thing-pedroza-source-label-1b14c67b9d33cb115ad4-736b6faa.md) `thing:pedroza-source-label:1b14c67b9d33cb115ad4`
+- [Vine Trail St. Helena-Calistoga Segment Construction - Ghilotti Construction](contract-vine-trail-st-helena-calistoga-segment-construction-3c8eea41.md) `contract-vine-trail-st-helena-calistoga-segment-construction-ghilotti-construction`
+- [Vine Transit Operations and Maintenance, NVTA Agreement No. 21-12 - Transdev Services, Inc.](contract-vine-transit-operations-and-maintenance-nvta-agreem-1f7ba863.md) `contract-vine-transit-operations-and-maintenance-nvta-agreement-no-21-12-transdev-services-inc`
+- [Vinedos AP LLC](thing-pedroza-source-label-8b88923db7d612f5d164-5904dfdb.md) `thing:pedroza-source-label:8b88923db7d612f5d164`
+- [Vinedos AP LLC (cash out after paying off the 1700000 carryback)](thing-pedroza-source-label-b7342d5fac5ebe0a2d87-1d1c2025.md) `thing:pedroza-source-label:b7342d5fac5ebe0a2d87`
+- [Vinedos AP LLC (exit 'without financial gain')](thing-pedroza-source-label-79b1791000ba8ebb781b-e88b7e2a.md) `thing:pedroza-source-label:79b1791000ba8ebb781b`
+- [Vinedos AP LLC (six parcels)](thing-pedroza-source-label-db51dfb4f62e86a3c17a-ff7f70b3.md) `thing:pedroza-source-label:db51dfb4f62e86a3c17a`
+- [Vinedos AP LLC / Pedroza-Llamas parties](thing-pedroza-source-label-b906db19cb7753a72eb5-6a03c48b.md) `thing:pedroza-source-label:b906db19cb7753a72eb5`
+- [Vinedos AP LLC account (checks signed by Alfredo Pedroza)](thing-pedroza-source-label-2c2d14136b60b45fc076-b9d3872d.md) `thing:pedroza-source-label:2c2d14136b60b45fc076`
+- [Vinedos AP LLC parcels](thing-pedroza-source-label-18b16439b3e82961e514-1bd7cf9d.md) `thing:pedroza-source-label:18b16439b3e82961e514`
+- [Wagner (Chuck/Charlie)](thing-pedroza-source-label-9b940a34733ec762fdeb-eff52121.md) `thing:pedroza-source-label:9b940a34733ec762fdeb`
+- [Walt Ranch](property-walt-ranch-11438d42.md) `property-walt-ranch`
+- [Walt Ranch GHG plan / CBD appeal denial (File 21-1269)](thing-pedroza-source-label-2db9a9a12c42449023cf-95a54c43.md) `thing:pedroza-source-label:2db9a9a12c42449023cf`
+- [Walt Ranch redo hearings (Pedroza recused)](thing-pedroza-source-label-5ddb546fd727647fc00c-a83eda93.md) `thing:pedroza-source-label:5ddb546fd727647fc00c`
+- [Walt Ranch to Land Trust of Napa County](thing-pedroza-source-label-14b4fb08a2c24ebd0a76-fde2cb9f.md) `thing:pedroza-source-label:14b4fb08a2c24ebd0a76`
+- [Walt Ranch Vineyards ECPA / GHG plan](thing-pedroza-source-label-e96b0e2ac50e4b4dc3ae-3834e9fa.md) `thing:pedroza-source-label:e96b0e2ac50e4b4dc3ae`
+- [Waste Connections (acquisition of UVDS / Clover Flat)](thing-pedroza-source-label-c1bc12d57624f407312f-1974a4d8.md) `thing:pedroza-source-label:c1bc12d57624f407312f`
+- [Waste Connections Inc.](thing-pedroza-source-label-f96c2918f100955030a1-7f1c8fd1.md) `thing:pedroza-source-label:f96c2918f100955030a1`
+- [Waste Connections US Inc. / Waste Connections Inc.](thing-pedroza-source-label-0a9a3e31b32ed29ef005-71df7763.md) `thing:pedroza-source-label:0a9a3e31b32ed29ef005`
+- [Waste Dive](publication-waste-dive-36778102.md) `publication-waste-dive`
+- [Water, Forest and Oak Woodland Protection Initiative](legal-water-forest-and-oak-woodland-protection-initiative-f877b4a4.md) `legal-water-forest-and-oak-woodland-protection-initiative`
+- [Whitehall Lane dump](property-whitehall-lane-dump-86880ee2.md) `property-whitehall-lane-dump`
+- [Wildlake Preserve](place-wildlake-preserve-9ec4fdaf.md) `place-wildlake-preserve`
+- [Wildlife Conservation Board (grant)](thing-pedroza-source-label-468a0fda993c1bcef963-1ae21582.md) `thing:pedroza-source-label:468a0fda993c1bcef963`
+- [Wine Business](publication-wine-business-55ae96d9.md) `publication-wine-business`
+- [Wine County Live](publication-wine-county-live-80876522.md) `publication-wine-county-live`
+- [Wine Spectator](publication-wine-spectator-b05c3878.md) `publication-wine-spectator`
+- [Wine-Searcher](publication-wine-searcher-a5573f24.md) `publication-wine-searcher`
+- [Wine-Searcher - FBI at UVDS offices & Pestoni home (Sept 2024)](publication-wine-searcher-fbi-at-uvds-offices-pestoni-home-s-8f7d121b.md) `publication-wine-searcher-fbi-at-uvds-offices-pestoni-home-sept-2024`
+- [Wineries and business interests (87%)](thing-pedroza-source-label-a8ba6536330682780926-cfaf805b.md) `thing:pedroza-source-label:a8ba6536330682780926`
+- [Winery Definition Ordinance (WDO)](legal-winery-definition-ordinance-wdo-5ee01c6f.md) `legal-winery-definition-ordinance-wdo`
+- [Yolo County (Agreement 24-267)](thing-pedroza-source-label-f41fc375671eab07572d-28b60679.md) `thing:pedroza-source-label:f41fc375671eab07572d`
+- [Yolo Family Service Agency](thing-pedroza-source-label-ce7e6454cd51c31c4755-10b90d26.md) `thing:pedroza-source-label:ce7e6454cd51c31c4755`
+- [Yountville](place-yountville-148319da.md) `place-yountville`
+- [Zinfandel Lane Road Rehabilitation RDS 19-05 - Ghilotti Construction](contract-zinfandel-lane-road-rehabilitation-rds-19-05-ghilot-ad48d51f.md) `contract-zinfandel-lane-road-rehabilitation-rds-19-05-ghilotti-construction`

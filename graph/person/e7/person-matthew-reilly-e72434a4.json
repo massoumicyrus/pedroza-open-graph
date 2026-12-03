@@ -1,0 +1,189 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:matthew-reilly",
+ "type": "person",
+ "name": "person:matthew-reilly",
+ "md": "graph/person/e7/person-matthew-reilly-e72434a4.md",
+ "json": "graph/person/e7/person-matthew-reilly-e72434a4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/e7/person-matthew-reilly-e72434a4.json",
+ "aliases": [
+  "person:matt-reilly"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:matthew-reilly",
+  "kind": "person",
+  "name": "person:matthew-reilly",
+  "props": {
+   "merged_alias_ids": [
+    "person:matt-reilly"
+   ],
+   "note": "Sacramento Democratic political consultant (Reilly Consulting); formerly head of statewide political operations for Assembly Speakers Núñez and Bass; named contact of Corazon Media & Print Inc (Capitol Morning Report contact blocks, 2026)",
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:2674",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "contact_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:corazon-media",
+     "name": "Corazon Media & Print Inc",
+     "path": "graph/organization/c8/org-corazon-media-c831d509.json",
+     "edge_id": "edge:2d45a0ea194d3e4eadbf51b8b39826004cee452e257234c4ad579b7b48d5b324",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:corazon-media",
+     "name": "Corazon Media & Print Inc",
+     "path": "graph/organization/c8/org-corazon-media-c831d509.json",
+     "edge_id": "edge:0c956bfdad0767a3078727335c4120adb545a88febe719d1e31e21390724e7bc",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:corazon-media",
+     "name": "Corazon Media & Print Inc",
+     "path": "graph/organization/c8/org-corazon-media-c831d509.json",
+     "edge_id": "edge:94c13a1e7e7616caa118547fdd0dd3ee2337cc256102b2b7c4f63987ae6754e7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 13,
+   "listed": 13,
+   "items": [
+    {
+     "id": "fact:AT-11-F030",
+     "name": "corazon_contact_join",
+     "path": "graph/fact/a2/fact-at-11-f030-a2a53aec.json",
+     "edge_id": "edge:cfc786c3ff883d33517e2c41dc21c651df7bb4108fd67c30bfd1ec88b84bb022",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:EPPL-00225",
+     "name": "role_or_description",
+     "path": "graph/fact/7c/fact-eppl-00225-7c674110.json",
+     "edge_id": "edge:5635bba2e02837885be9c43db5b1e53a98529f12db734095d31367fa0c7c5913",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-00226",
+     "name": "two_committee_pattern",
+     "path": "graph/fact/b3/fact-eppl-00226-b3e885de.json",
+     "edge_id": "edge:d75bf2faf7a370867b8e23832e892313a0ba167a13db686a95f997be6352ddbd",
+     "evidence_status": "INDEPENDENT-SECONDARY"
+    },
+    {
+     "id": "fact:EPPL-00227",
+     "name": "corazon_contact_join",
+     "path": "graph/fact/dd/fact-eppl-00227-dd6dcd11.json",
+     "edge_id": "edge:23663aeadb71650074bbf5cca5e2891ae7ec2af321965133cd71bd1e657ca980",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-01123",
+     "name": "registered_agent_of",
+     "path": "graph/fact/fe/fact-eppl-01123-fee20f87.json",
+     "edge_id": "edge:4681978259231fbc3a8e0c3a15d413ca839bfd5cd9b1c3db18b4027101585387",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01124",
+     "name": "officer_of",
+     "path": "graph/fact/f0/fact-eppl-01124-f0ec1add.json",
+     "edge_id": "edge:22b74f194b65395917cbb395050dcd41e64d5fbb6eb7e0f76c6c66b88e860bfa",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01125",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/1c/fact-eppl-01125-1c1e8169.json",
+     "edge_id": "edge:667d8c6daedc8ed83ce14ed52937f60478ea5648bb8a2a9d7b4deb42a4bedab4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1433",
+     "name": "registered_agent_of",
+     "path": "graph/fact/67/fact-f-s1433-67bace89.json",
+     "edge_id": "edge:ec7a91a66b82f87d5b997c2fa8ec17e76826db15fbe5938050665f9a747e9385",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1434",
+     "name": "officer_of",
+     "path": "graph/fact/3b/fact-f-s1434-3bd3bdf0.json",
+     "edge_id": "edge:5e873959e62c828cab4003aa5651ec55c10ffb612f3f8e41cbc712ee3501aa54",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1435",
+     "name": "officer_of",
+     "path": "graph/fact/0f/fact-f-s1435-0fb75ab9.json",
+     "edge_id": "edge:90faa89c0d400092cca43fa870bccc9a677181abd8cf8774fd50294886a649a6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1436",
+     "name": "officer_of",
+     "path": "graph/fact/53/fact-f-s1436-538c5300.json",
+     "edge_id": "edge:d7c74471fc8491b7b2415e51f078182aef81e5125298a450409020c4ab2b79b1",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1437",
+     "name": "officer_of",
+     "path": "graph/fact/8d/fact-f-s1437-8dffb28f.json",
+     "edge_id": "edge:b84a8e34d671d2c8daaee6c134c0b4d19137cb187a257a21b2c8e361e91d2acd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F261",
+     "name": "two_committee_pattern",
+     "path": "graph/fact/ef/fact-f261-efb3de8d.json",
+     "edge_id": "edge:2501fb922954471b22c830b0dad9c381735cec678ab77c337edbc753699be968",
+     "evidence_status": "INDEPENDENT-SECONDARY"
+    }
+   ]
+  },
+  "registered_agent_and_sole_named_officer": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:corazon-media",
+     "name": "Corazon Media & Print Inc",
+     "path": "graph/organization/c8/org-corazon-media-c831d509.json",
+     "edge_id": "edge:f37bb82ecc79aab86cb763594c5960208f9580f25aef8787187c513f9ea8224d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

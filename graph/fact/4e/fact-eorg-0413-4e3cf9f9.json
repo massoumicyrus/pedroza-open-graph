@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0413",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/4e/fact-eorg-0413-4e3cf9f9.md",
+ "json": "graph/fact/4e/fact-eorg-0413-4e3cf9f9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4e/fact-eorg-0413-4e3cf9f9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0413",
+  "name": "entity_type",
+  "observed_at": "2001-03-15",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5023",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Nonprofit Corporation - Out of State",
+  "src": "https://www.bizapedia.com/environmental-working-group.html | objects.jsonl id=organization:environmental-working-group props.sos_* (match=FOUND)",
+  "subject": "organization:environmental-working-group",
+  "text": "Nonprofit Corporation - Out of State",
+  "type": "fact",
+  "value": {
+   "date": "2001-03-15",
+   "grade": "LEAD",
+   "id": "EORG-0413",
+   "object": "Nonprofit Corporation - Out of State",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/environmental-working-group.html | objects.jsonl id=organization:environmental-working-group props.sos_* (match=FOUND)",
+   "subject": "organization:environmental-working-group"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:environmental-working-group",
+     "name": "Environmental Working Group",
+     "path": "graph/organization/b9/organization-environmental-working-group-b9b3012b.json",
+     "edge_id": "edge:dd655c2608faaa406ad19314a22735b34a634cd0d4111a1245dc10995c5a53dd",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

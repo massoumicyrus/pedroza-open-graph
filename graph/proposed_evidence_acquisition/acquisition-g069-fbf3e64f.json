@@ -1,0 +1,100 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G069",
+ "type": "proposed_evidence_acquisition",
+ "name": "FBO awarded and unsuccessful bidder chains",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g069-fbf3e64f.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g069-fbf3e64f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g069-fbf3e64f.json",
+ "aliases": [],
+ "record": {
+  "custodian": "Airport / County purchasing",
+  "domain": "High-value tracks",
+  "id": "acquisition:G069",
+  "name": "FBO awarded and unsuccessful bidder chains",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:3fa67c5568a8a00ec6e3fd4fd9d7485b4cf9e09ad2ae23be494b8c4ef83bed79",
+  "provenance": [
+   {
+    "locator": "acquisitions/G069",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends | Existing FBO scopes covered; reconcile 26-1525/1548/1573",
+  "success_not_inferred": true,
+  "title": "FBO awarded and unsuccessful bidder chains",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G069"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:napa-county:26-1525",
+     "name": "Airport procurement and Pedroza official calendars",
+     "path": "graph/public_records_request/request-napa-county-26-1525-a993c831.json",
+     "edge_id": "edge:66083d360a81ab476c3eae91a2f740f603e5fc60ce11eecaf5e5d9876fa5dca0",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1573",
+     "name": "Airport fixed-base operator selection and 2019–2022 bid history",
+     "path": "graph/public_records_request/request-napa-county-26-1573-0ca803de.json",
+     "edge_id": "edge:63fa485be689e2c757396481b99b40ae34b9f4a624d9148522bf74d0909c77c8",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:48e6e822e2c3d6216ef45ebda1b52c9f597ebe2d0eb23c788884bc11018ca282",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:3fa67c5568a8a00ec6e3fd4fd9d7485b4cf9e09ad2ae23be494b8c4ef83bed79",
+     "name": "Source content 3fa67c5568a8",
+     "path": "graph/source_content/a7/sha256-3fa67c5568a8a00ec6e3fd4fd9d7485b4cf9e09ad2ae23be494b8-a7abcacd.json",
+     "edge_id": "edge:16ed579d23421a347b627877ed5ae48446c09a20befb0df8eeae65c838f69fa5",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:faa:PX-18",
+     "name": "Napa County Airport APC federal grants and FBO compliance",
+     "path": "graph/public_records_request/request-faa-px-18-ec665666.json",
+     "edge_id": "edge:4f455049a1ec42931ac08d052607cb8aa2a56aade7c811c5b61af4f4da46de62",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1589",
+     "name": "Prior request scope and release-index reconciliation",
+     "path": "graph/public_records_request/request-napa-county-26-1589-3f88ae1b.json",
+     "edge_id": "edge:352e01a41ddaefd260a7dc53d0fa388aaf42de16a0fbc3c3e037614efab648f2",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

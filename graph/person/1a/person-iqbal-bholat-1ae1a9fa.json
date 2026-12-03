@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:iqbal-bholat",
+ "type": "person",
+ "name": "Iqbal Bholat",
+ "md": "graph/person/1a/person-iqbal-bholat-1ae1a9fa.md",
+ "json": "graph/person/1a/person-iqbal-bholat-1ae1a9fa.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/1a/person-iqbal-bholat-1ae1a9fa.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:iqbal-bholat",
+  "kind": "person",
+  "name": "Iqbal Bholat",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9859",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:california-association-of-realtors",
+     "name": "California Association of Realtors",
+     "path": "graph/organization/a1/organization-california-association-of-realtors-a1f0d6aa.json",
+     "edge_id": "edge:82eee38874fbc03c0967e5c9b3c10f5ce585910321149e756cfdb52067c04e54",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01006",
+     "name": "officer_of",
+     "path": "graph/fact/cb/fact-eppl-01006-cbc2d3c2.json",
+     "edge_id": "edge:3f4f46654ec5f4305adacfc45b9ea241d037a2444bfac597de7de16b7b5888e7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01007",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/1b/fact-eppl-01007-1b790e99.json",
+     "edge_id": "edge:9d192dbfa5f535f44d8380aa8839f7204eadd62affb6355b33bd8754ff427ef0",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1024",
+     "name": "officer_of",
+     "path": "graph/fact/64/fact-f-s1024-64165a8c.json",
+     "edge_id": "edge:5e4415ef628f1a6e410f5005b31027b9362685875202bba2550653de9bd1dbe1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

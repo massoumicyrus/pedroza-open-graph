@@ -1,0 +1,49 @@
+# matter, group 30
+
+45 objects.
+
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2017-06-20-9t-aed67a45-307261b0.md) `matter:2017-06-20-9t-aed67a45`
+- [9:00 AM](matter-2020-06-09-9a-7870b8b6-30a57def.md) `matter:2020-06-09-9a-7870b8b6`
+- [Agreement for Downtown Two-way Signal Modification Project “ Phase 1](matter-2013-11-19-hist-9679-467c6937-304c3cc2.md) `matter:2013-11-19-hist-9679-467c6937`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign renewal of Revenue Agreement No.](matter-2015-12-08-6b-f1d5b296-3054e71a.md) `matter:2015-12-08-6b-f1d5b296`
+- [APPROVAL OF MINUTES REQUESTED ACTION: Approval of the June 24, 2024 regular meeting minutes.](matter-2024-10-21-24-1757-08bfbae3-30581b6c.md) `matter:2024-10-21-24-1757-08bfbae3`
+- [Approve the Downtown Street Banner Policy and Program Guidelines](matter-2014-01-21-hist-9924-ae24e027-3087fe02.md) `matter:2014-01-21-hist-9924-ae24e027`
+- [Auditor-Controller requests adoption of a Resolution establishing the Fiscal Year 2022-23 appropriation limit and estimated revenue subject to the limit for the](matter-2022-09-27-22-1368-7e31156b-3035ec05.md) `matter:2022-09-27-22-1368-7e31156b`
+- [Chief Information Officer requests approval of and authorization for the Purchasing Agent to issue a purchase order for annual PeopleSoft software license fee f](matter-2015-06-02-6n-e854fdb5-30c76f02.md) `matter:2015-06-02-6n-e854fdb5`
+- [Clerk of the Board requests approval of minutes from the special meeting of October 19, 2017 (Supervisor Brad Wagenknecht was excused during Item 1 0A"). "Excus](matter-2017-11-14-3a-09262d96-306574e9.md) `matter:2017-11-14-3a-09262d96`
+- [Clerk of the Board requests the appointment of Lynn Baker and reappointment of Anne Payne to the Napa/Solano Area Agency of Aging Advisory Council representing ](matter-2023-12-19-23-1869-f8c33184-30d0ece9.md) `matter:2023-12-19-23-1869-f8c33184`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-05-09-15d-afcdbe2f-3090dc11.md) `matter:2017-05-09-15d-afcdbe2f`
+- [CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Human Resources Employee O](matter-2023-11-28-23-1866-06624b3c-301d3939.md) `matter:2023-11-28-23-1866-06624b3c`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 Case)](matter-2021-08-24-21-821-786194de-30687e8b.md) `matter:2021-08-24-21-821-786194de`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9)](matter-2019-02-05-15a-360bfa39-307fa3f3.md) `matter:2019-02-05-15a-360bfa39`
+- [County Counsel requests approval of and authorization for the](matter-2016-06-07-6t-848d7648-30df011d.md) `matter:2016-06-07-6t-848d7648`
+- [County Executive Officer requests adoption of a resolution approving assignment of loan documents in connection with Burbank Housing Development Corporation’s (](matter-2021-06-15-21-425-44f9dca1-30c7743e.md) `matter:2021-06-15-21-425-44f9dca1`
+- [County Executive Officer requests that the Board of Supervisors receives reports from County Departments on resources available for individuals affected by the ](matter-2017-10-19-10a-678a2c4a-3083fe82.md) `matter:2017-10-19-10a-678a2c4a`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Agreement No. 230307B with Department of Health](matter-2023-02-07-23-0148-5920e746-30382449.md) `matter:2023-02-07-23-0148-5920e746`
+- [Director of Housing & Homeless Services requests the adoption of a Resolution rescinding and replacing Resolution 2021-97 to address minor changes needed in the](matter-2022-08-09-22-1505-c7301369-30c660d6.md) `matter:2022-08-09-22-1505-c7301369`
+- [Director of Human Resources and District Attorney request adoption of a Resolution amending the Table and Index of Classes and the Departmental Allocation List ](matter-2023-03-14-23-0429-07cb8dff-309daf13.md) `matter:2023-03-14-23-0429-07cb8dff`
+- [Director of Public Works requests adoption of a resolution establishing speed limits on various county roads, as follows: 1. Atlas Peak Road, from Hardman Avenu](matter-2016-11-08-10a-e7b1e5d9-30cac477.md) `matter:2016-11-08-10a-e7b1e5d9`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 230252B with Universal Protection Service](matter-2023-08-08-23-1387-6ec7d847-301db766.md) `matter:2023-08-08-23-1387-6ec7d847`
+- [Director of Public Works requests authorization to utilize up to $830,000 in excess funds which were allocated for the purchase of the South Campus Facility, in](matter-2016-08-09-6p-c44fd1b1-30906c85.md) `matter:2016-08-09-6p-c44fd1b1`
+- [Easum Drive Annexation (Project # 14-0069), a request to annex the three properties (totaling 3.14 acres) at 1036, 1038 and 1042 Easum Drive.](matter-2014-08-19-hist-11273-b51cb3a4-30e2b0af.md) `matter:2014-08-19-hist-11273-b51cb3a4`
+- [Executive Director requests approval of the following actions (4/5 vote required): 1. Approval to accept donations totaling $37,600 from Cinco de Mayo Golf Inc.](matter-2023-11-07-23-1718-242bdbec-30e4faf5.md) `matter:2023-11-07-23-1718-242bdbec`
+- [matter:2015-06-23-6e-d05f590b](matter-2015-06-23-6e-d05f590b-30cd3848.md) `matter:2015-06-23-6e-d05f590b`
+- [matter:2015-12-15-6b-b432447d](matter-2015-12-15-6b-b432447d-304e0cc3.md) `matter:2015-12-15-6b-b432447d`
+- [matter:2016-01-05-9J](matter-2016-01-05-9j-30df9585.md) `matter:2016-01-05-9J`
+- [matter:2016-06-13-9A](matter-2016-06-13-9a-30c4e879.md) `matter:2016-06-13-9A`
+- [matter:2016-09-20-10E](matter-2016-09-20-10e-305efc6f.md) `matter:2016-09-20-10E`
+- [matter:2017-02-07-10B](matter-2017-02-07-10b-305ca256.md) `matter:2017-02-07-10B`
+- [matter:2017-06-20-6TT](matter-2017-06-20-6tt-300f7c2d.md) `matter:2017-06-20-6TT`
+- [matter:2017-10-06-6A](matter-2017-10-06-6a-30a87df2.md) `matter:2017-10-06-6A`
+- [matter:2017-10-24-6B](matter-2017-10-24-6b-305904b2.md) `matter:2017-10-24-6B`
+- [matter:2018-08-14-6O](matter-2018-08-14-6o-308df524.md) `matter:2018-08-14-6O`
+- [matter:2019-02-26-10D](matter-2019-02-26-10d-30eb9f4d.md) `matter:2019-02-26-10D`
+- [matter:2019-06-04-6T](matter-2019-06-04-6t-30f5702c.md) `matter:2019-06-04-6T`
+- [matter:2019-06-18-6BB](matter-2019-06-18-6bb-30350aa5.md) `matter:2019-06-18-6BB`
+- [matter:2019-12-10-6S](matter-2019-12-10-6s-300c9b80.md) `matter:2019-12-10-6S`
+- [matter:2020-06-09-6DD](matter-2020-06-09-6dd-30aba19a.md) `matter:2020-06-09-6DD`
+- [matter:2020-12-15-6B](matter-2020-12-15-6b-30e2e7a5.md) `matter:2020-12-15-6B`
+- [matter:2022-04-05-22-611-407d27e4](matter-2022-04-05-22-611-407d27e4-308accb7.md) `matter:2022-04-05-22-611-407d27e4`
+- [matter:2022-07-12-22-1070-6d1b153a](matter-2022-07-12-22-1070-6d1b153a-309e83dc.md) `matter:2022-07-12-22-1070-6d1b153a`
+- [matter:2024-06-04-24-680-4a766b3c](matter-2024-06-04-24-680-4a766b3c-3031ebc4.md) `matter:2024-06-04-24-680-4a766b3c`
+- [SET MATTER - 10:30 AM County Executive Officer will provide an update on tree mortality in Napa County together with representatives from UC Davis, Resource Con](matter-2022-07-12-22-1377-29208690-307467d0.md) `matter:2022-07-12-22-1377-29208690`

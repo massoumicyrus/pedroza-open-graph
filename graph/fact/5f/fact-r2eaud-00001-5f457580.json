@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EAUD-00001",
+ "type": "fact",
+ "name": "zone1_rate_resolution_adopted",
+ "md": "graph/fact/5f/fact-r2eaud-00001-5f457580.md",
+ "json": "graph/fact/5f/fact-r2eaud-00001-5f457580.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5f/fact-r2eaud-00001-5f457580.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY-LEGISTAR-API",
+  "id": "fact:R2EAUD-00001",
+  "name": "zone1_rate_resolution_adopted",
+  "observed_at": "2024-08-20",
+  "predicate": "zone1_rate_resolution_adopted",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10837",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Legistar history for File 24-1325 records action 'Adopted the Resolution' with Passed flag on the Zone 1 rate adjustment effective 2024-10-01",
+  "src": "https://webapi.legistar.com/v1/napa/matters/9485/histories | MatterHistory 2024-08-20 Adopted the Resolution / Pass",
+  "subject": "company:napa-recycling-waste-services",
+  "text": "Legistar history for File 24-1325 records action 'Adopted the Resolution' with Passed flag on the Zone 1 rate adjustment effective 2024-10-01",
+  "type": "fact",
+  "value": {
+   "date": "2024-08-20",
+   "grade": "PRIMARY-LEGISTAR-API",
+   "id": "R2EAUD-00001",
+   "object": "Legistar history for File 24-1325 records action 'Adopted the Resolution' with Passed flag on the Zone 1 rate adjustment effective 2024-10-01",
+   "predicate": "zone1_rate_resolution_adopted",
+   "source": "https://webapi.legistar.com/v1/napa/matters/9485/histories | MatterHistory 2024-08-20 Adopted the Resolution / Pass",
+   "subject": "company:nrws"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:napa-recycling-waste-services",
+     "name": "Napa Recycling & Waste Services",
+     "path": "graph/company/company-napa-recycling-waste-services-ed55b611.json",
+     "edge_id": "edge:c905f3cb16390697cc78b11c63e70efc861d188c2556615444f3eb13bcb296f6",
+     "evidence_status": "PRIMARY-LEGISTAR-API"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

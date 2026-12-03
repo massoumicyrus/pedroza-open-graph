@@ -1,0 +1,100 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:gregory-smith",
+ "type": "person",
+ "name": "Gregory Smith",
+ "md": "graph/person/0a/person-gregory-smith-0ad69bda.md",
+ "json": "graph/person/0a/person-gregory-smith-0ad69bda.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/0a/person-gregory-smith-0ad69bda.json",
+ "aliases": [
+  "person:greg-smith"
+ ],
+ "record": {
+  "degree": 2,
+  "id": "person:gregory-smith",
+  "kind": "person",
+  "name": "Gregory Smith",
+  "props": {
+   "merged_alias_ids": [
+    "person:greg-smith"
+   ],
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9931",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:bay-cities-refuse",
+     "name": "Bay Cities Refuse",
+     "path": "graph/company/company-bay-cities-refuse-a567b38b.json",
+     "edge_id": "edge:5bd571a1204388107289f7b785dfda1599f59a6c4a207e6939e9bbc1e1f6d948",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 6,
+   "listed": 6,
+   "items": [
+    {
+     "id": "fact:EPPL-01196",
+     "name": "officer_of",
+     "path": "graph/fact/61/fact-eppl-01196-6128fd4e.json",
+     "edge_id": "edge:b4ef7e6bf2560af0865dc7964f6f6317c6d3ff18987921da068447458482daa1",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01197",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/db/fact-eppl-01197-db861c44.json",
+     "edge_id": "edge:372f73ab94f9ab1b0231dcd000c18c2b3e6ead4136d9b7898c18c83a19a81abe",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01200",
+     "name": "officer_of",
+     "path": "graph/fact/b5/fact-eppl-01200-b5ea62b6.json",
+     "edge_id": "edge:742c872f5ad2bd06c10264c9e9455ebba526a2292fefe73166ded1b1604b822b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01201",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/80/fact-eppl-01201-80335d78.json",
+     "edge_id": "edge:2dafea26d443f195a5a3174703e46af37a6314b3739420a083fab30cbe66742d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1655",
+     "name": "officer_of",
+     "path": "graph/fact/83/fact-f-s1655-832925d0.json",
+     "edge_id": "edge:b3429ef487cac0537db32d0060fec319bd2d2ef3a3a8749c91db234d438cf471",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1659",
+     "name": "officer_of",
+     "path": "graph/fact/cb/fact-f-s1659-cb6250ed.json",
+     "edge_id": "edge:60b6ec2b0c95f4dc56280936fdfe540c5a3a03b451ad4656e91afee054df0ff5",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

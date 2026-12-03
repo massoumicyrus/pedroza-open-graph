@@ -1,0 +1,63 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "property:la-amistad-vineyard",
+ "type": "property",
+ "name": "La Amistad vineyard (Coombsville)",
+ "md": "graph/property/property-la-amistad-vineyard-403b6d7f.md",
+ "json": "graph/property/property-la-amistad-vineyard-403b6d7f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/property/property-la-amistad-vineyard-403b6d7f.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "property:la-amistad-vineyard",
+  "kind": "property",
+  "name": "La Amistad vineyard (Coombsville)",
+  "props": {
+   "cluster": "provecho",
+   "disposition": "updated",
+   "lanes": [
+    1
+   ],
+   "note": "Source vineyard of Provecho's 2023 Cabernet; Provecho's site credits 'Farmer, Esteban Llamas.' Owner NOT established; no Coombsville vineyard of that name with a named owner surfaced (Amista Vineyards, Dry Creek, is a different property).",
+   "role_in_network": "The named vineyard source of Provecho's 2023 Cabernet Sauvignon ($95/bottle) on provechowines.com; the site names Esteban Llamas as the farmer. Ownership/location beyond the site's own statement: not established (Lane A)."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1653",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "property",
+  "visibility": "public"
+ },
+ "out": {
+  "grape_source_named_on_site": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:provecho-wine-company-llc",
+     "name": "Provecho Wine Company LLC",
+     "path": "graph/organization/74/org-provecho-wine-company-llc-74d5612a.json",
+     "edge_id": "edge:002f76af5bc7cc562438ebfbf90e62e14e3ba2cad37ae180839d5c2d81e14463",
+     "evidence_status": "sourced — the company's own site"
+    }
+   ]
+  },
+  "owner_identified": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "-",
+     "name": "-",
+     "path": "graph/entity/x-3973e022.json",
+     "edge_id": "edge:84313fb3ebd642b8b5ad222b808f195c4cef0b93fb0a76187b311f9b5ff2a233",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

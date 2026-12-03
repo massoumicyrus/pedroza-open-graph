@@ -1,0 +1,125 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-09-15-6k-6e036866",
+ "type": "matter",
+ "name": "matter:2015-09-15-6k-6e036866",
+ "md": "graph/matter/9a/matter-2015-09-15-6k-6e036866-9a0b066e.md",
+ "json": "graph/matter/9a/matter-2015-09-15-6k-6e036866-9a0b066e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/9a/matter-2015-09-15-6k-6e036866-9a0b066e.json",
+ "aliases": [
+  "dec-2015-09-15-napa-6k"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-09-15-6k-6e036866",
+  "kind": "matter",
+  "name": "matter:2015-09-15-6k-6e036866",
+  "props": {
+   "action": "consent calendar, passed as block",
+   "amounts_in_title": [
+    33800
+   ],
+   "beneficiary_candidates": [
+    "Human Services",
+    "Community Health",
+    "OLE Health"
+   ],
+   "body": "lane1-bos-2015-2016.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2015-09-15",
+   "disposition_basis": "no individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6K",
+   "flags": [],
+   "linked_entities": [
+    "OLE Health"
+   ],
+   "matrix_action": "Agreement A-8416, Community Health Clinic Ole, Inc. dba OLE Health — Medical Director services, Sep 15, 2015–Jun 30, 2016, annual renewal provision (Item 6K), $33,800 maximum",
+   "matrix_beneficiary": "OLE Health",
+   "matrix_connection_before": "He was Clinic Ole's board Vice Chair in 2015 (D21) — no recusal appears for this item in any source pulled; whether the item was consent-block (where Lane 1 records no individual votes for 1,238 items) is the likely mechanism, but no source says whether he participated",
+   "matrix_evidence_grade": "PRIMARY for the agreement (F1); NOT FOUND AFTER SEARCH for his role",
+   "matrix_id": "D29",
+   "matrix_missing_proof": "Whether this item was in the consent block he voted on as a block; his board-seat end date (again)",
+   "merged_alias_ids": [
+    "dec-2015-09-15-napa-6k"
+   ],
+   "mover": "",
+   "notes": "Enactment/agreement: A-8416; consent calendar, passed as block, no individual vote recorded; Block mover: Brad Wagenknecht; Seconder: Keith Caldwell",
+   "pedroza_disposition": "not_recorded",
+   "researched": true,
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=36453",
+   "vote_tally": "5-0",
+   "why_included": [
+    "linked_entity:OLE Health"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8092",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "org:community-health",
+     "name": "Community Health",
+     "path": "graph/organization/25/org-community-health-258989e7.json",
+     "edge_id": "edge:cd40d74f9603302e47d513410e519144c24e53075296f39e66ef6bd0c0ef8795",
+     "evidence_status": "researched"
+    },
+    {
+     "id": "org:human-services",
+     "name": "Human Services",
+     "path": "graph/organization/13/org-human-services-13323581.json",
+     "edge_id": "edge:5c8959a4cf6d41feaec0215f93b33312152ec99140a178b0a25f7072cd2ae9f9",
+     "evidence_status": "researched"
+    },
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:ae396016f9efd84ebb7b5b0b9847d7314ff793a62a535fc77114bfc080ff9a1d",
+     "evidence_status": "title-hit"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a151faa148349d854f1a1912abe5daeebfa03a19e594ac8f0d7717db07047e00",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:8d796289b0d67856c9f8d0083f995f4907be7b30cacb0b99afd35aa81bdb28c9",
+     "name": "researched_as",
+     "path": "graph/fact/46/fact-sha256-8d796289b0d67856c9f8d0083f995f4907be7b30cacb0b99-46e6a7c4.json",
+     "edge_id": "edge:7e40e4051333df569da50ef9c9e9d3ec235ac6ecb39080b7d95866aed020d293",
+     "evidence_status": "lane record"
+    }
+   ]
+  }
+ }
+}

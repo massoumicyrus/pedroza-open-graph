@@ -1,0 +1,75 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:625044e18dcbc8f6d8ba8493dd3164b1f63c508dac7123c7a7a9cac998aa1a7f",
+ "type": "source_content",
+ "name": "Source content 625044e18dcb",
+ "md": "graph/source_content/63/sha256-625044e18dcbc8f6d8ba8493dd3164b1f63c508dac7123c7a7a9c-6367a0eb.md",
+ "json": "graph/source_content/63/sha256-625044e18dcbc8f6d8ba8493dd3164b1f63c508dac7123c7a7a9c-6367a0eb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/63/sha256-625044e18dcbc8f6d8ba8493dd3164b1f63c508dac7123c7a7a9c-6367a0eb.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:625044e18dcbc8f6d8ba8493dd3164b1f63c508dac7123c7a7a9cac998aa1a7f",
+  "name": "Source content 625044e18dcb",
+  "provenance": [
+   {
+    "locator": "content/sha256:625044e18dcbc8f6d8ba8493dd3164b1f63c508dac7123c7a7a9cac998aa1a7f",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "verified_primary_record",
+   "id": "fact:e0a094dd2298c5f3",
+   "locator": "Exact respondent search, single matching row, case status and disposition columns",
+   "observed_at": "2026-11-11T11:50:56.479Z",
+   "predicate": "case_status",
+   "quote": "2022-00267",
+   "source_date": "2022-03-25",
+   "source_ids": [
+    "page:https://sfsearch.fppc.ca.gov/sfsearch/EnfCases/Search?ChosenFilter=Respondent%20%2F%20Complainant&q=Alfredo%20Pedroza"
+   ],
+   "src": "https://sfsearch.fppc.ca.gov/sfsearch/EnfCases/Search?ChosenFilter=Respondent%20%2F%20Complainant&q=Alfredo%20Pedroza",
+   "subject": "ENT-PERSON-PEDROZA",
+   "text": "The FPPC respondent search lists sworn complaint 2022-00267 under Conflict of Interests, opened March 25, 2022. On November 11, 2026 it showed open and pending and no disposition. The row does not establish a violation.",
+   "type": "fact"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:b3a2e8ddb67a2024ffda850b7456f19dd6a2673e27a99cf77964a28e5df6be3c",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:e0a094dd2298c5f3",
+     "name": "The FPPC respondent search lists sworn complaint 2022-00267 under Conflict of Interests, opened March 25, 2022. On November 11, 2026 it showed open and pending ",
+     "path": "graph/fact/0b/fact-e0a094dd2298c5f3-0b746158.json",
+     "edge_id": "edge:817f5d4367f13c4cadfefdaddf0138b80b5d6dcff67e93dec56a24ceac0b6cc6",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:a0780f213fa9f175883628e73251d5ddcc60fcc4b9c263c2716b2265f4da08dd",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

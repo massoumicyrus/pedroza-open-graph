@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EL-0474",
+ "type": "fact",
+ "name": "lot_line_adjustment_lineage",
+ "md": "graph/fact/8d/fact-el-0474-8d7126b1.md",
+ "json": "graph/fact/8d/fact-el-0474-8d7126b1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8d/fact-el-0474-8d7126b1.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:EL-0474",
+  "name": "lot_line_adjustment_lineage",
+  "observed_at": "1996-07-05",
+  "predicate": "lot_line_adjustment_lineage",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2715",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "LLA No. 1002 Parcel 1; creating document Doc 1996-016301 recorded 1996-07-05; Record of Survey 40 R/S 96; prior APN(s): was 032-080-065 & 032-160-069",
+  "src": "Napa County GIS Public Parcels layer CreatingDocumentNumber/Descr/Notes fields (assessor notations) | ~/workspace/napa-graph/walt-area-census/fleet-assessor/assessor.md Part D.1",
+  "subject": "parcel:032-160-084",
+  "text": "LLA No. 1002 Parcel 1; creating document Doc 1996-016301 recorded 1996-07-05; Record of Survey 40 R/S 96; prior APN(s): was 032-080-065 & 032-160-069",
+  "type": "fact",
+  "value": {
+   "date": "1996-07-05",
+   "grade": "RECORD",
+   "id": "EL-0474",
+   "object": "LLA No. 1002 Parcel 1; creating document Doc 1996-016301 recorded 1996-07-05; Record of Survey 40 R/S 96; prior APN(s): was 032-080-065 & 032-160-069",
+   "predicate": "lot_line_adjustment_lineage",
+   "source": "Napa County GIS Public Parcels layer CreatingDocumentNumber/Descr/Notes fields (assessor notations) | ~/workspace/napa-graph/walt-area-census/fleet-assessor/assessor.md Part D.1",
+   "subject": "parcel:032-160-084"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-160-084",
+     "name": "APN 032-160-084",
+     "path": "graph/parcel/parcel-032-160-084-8e2a88d3.json",
+     "edge_id": "edge:8c0d75e3beaa63ca3e01b7ee4fe94979c36822d041e180f22510a9446f74f3e4",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

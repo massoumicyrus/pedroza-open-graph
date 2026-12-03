@@ -1,0 +1,389 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agency:napa-valley-transportation-authority",
+ "type": "agency",
+ "name": "Napa Valley Transportation Authority",
+ "md": "graph/agency/agency-napa-valley-transportation-authority-c06a4e1a.md",
+ "json": "graph/agency/agency-napa-valley-transportation-authority-c06a4e1a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency/agency-napa-valley-transportation-authority-c06a4e1a.json",
+ "aliases": [
+  "NVTA (2024 State Legislative Update)",
+  "agency:napa-valley-transportation-authority-nvta",
+  "agency:nvta",
+  "org:nvta"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "agency:napa-valley-transportation-authority",
+  "kind": "agency",
+  "name": "Napa Valley Transportation Authority",
+  "props": {
+   "appearances_stories": "2",
+   "cluster": "wiretap-recipients",
+   "confidence": "medium",
+   "county_nexus": "",
+   "date": "2024-09-18",
+   "donor_or_financial_note": "—",
+   "evidentiary_status": "sourced-press; document not obtained",
+   "merged_alias_ids": [
+    "agency:napa-valley-transportation-authority-nvta",
+    "org:nvta",
+    "agency:nvta",
+    "NVTA (2024 State Legislative Update)"
+   ],
+   "props": {
+    "aliases": [
+     "NVTA"
+    ],
+    "branch_ids": [
+     "B6-029",
+     "B6-028"
+    ],
+    "degree_out": [
+     {
+      "name": "County of Napa",
+      "rel": "appointing authority for two of the 13 board seats (Board of Supervisors members)",
+      "source_url": "https://nvta.ca.gov/about-nvta/https-nvta-ca-gov-about-nvta-board-of-directors/"
+     }
+    ],
+    "interests": [],
+    "links": [
+     {
+      "title": "NVTA official site: Board of Directors (13-member board: mayors and councilmembers of the five cities, two Board of Supervisors members, Paratransit Coordinating Council ex-officio)",
+      "type": "official_site",
+      "url": "https://nvta.ca.gov/about-nvta/https-nvta-ca-gov-about-nvta-board-of-directors/"
+     },
+     {
+      "title": "NVTA official site: NVTA-Tax Agency (Measure T/U)",
+      "type": "official_site",
+      "url": "https://nvta.ca.gov/about-nvta/nvta-tax-agency/"
+     }
+    ],
+    "searches": [
+     "Napa Valley Transportation Authority NVTA official site board"
+    ],
+    "social_profiles": [
+     {
+      "basis": "Post by NVTA's own Instagram account @nvta.ca returned in search results (post URL; profile URL not directly returned)",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/p/DUTvxoCksUY/"
+     }
+    ],
+    "status": "expanded"
+   },
+   "role_in_network": "Named recipient (per ED Kate Miller) of wiretap notification; NVTA packets Sep-Dec 2024 text-searched round2: letter NOT in any packet — CPRA to NVTA for its copy is untested route",
+   "source": "Register Sep 25 2024; round2 lane3 NVTA packet searches (0 hits)"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:167",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agency",
+  "visibility": "public"
+ },
+ "out": {
+  "appointing authority for two of the 13 board seats (Board of Supervisors members)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county",
+     "name": "Napa County",
+     "path": "graph/agency/agency-napa-county-f20d04c8.json",
+     "edge_id": "edge:ecdb9909b06739cc9da189a47b70d4e5a7b613321982f94504311c57b81c4705",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "decided_by": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "decision-2022-soscol-junction-award",
+     "name": "Soscol Junction Interchange (SR-29/221) construction award to Ghilotti Construction",
+     "path": "graph/decision/decision-2022-soscol-junction-award-45b1d46b.json",
+     "edge_id": "edge:82090c24435ae08da204ac3a147b980f409509b9d8011c824f2cd5f73e5b4778",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision-2024-measure-u",
+     "name": "Measure U - Napa Valley Transportation Improvement Act passed (replaces Measure T)",
+     "path": "graph/decision/decision-2024-measure-u-bd1e7338.json",
+     "edge_id": "edge:0f84cb993340a0be58dc5fd9bb51bafa03113a15ec2965b1400cc9c9c33db864",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "employs_lobbying_firm": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "firm:platinum-advisors",
+     "name": "firm:platinum-advisors",
+     "path": "graph/firm/firm-platinum-advisors-5aaf47b1.json",
+     "edge_id": "edge:37c4f8e19784ed297a99beb00559af3f6e6cc4be133d26d0a3efd71b2e9e32b0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "interlocutor_of (communications intercepted on Pedroza's lines, Oct 26 - Dec 19 2023; interlocutor, NOT a target)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:1ae75fa91039dfb875e493be5bcdf72f2fe373b04c46c5097b73ec9a78d5ee52",
+     "evidence_status": "REPORTING"
+    }
+   ]
+  }
+ },
+ "in": {
+  "LEGISLATIVE_ADVOCATE_FOR": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "firm:platinum-advisors",
+     "name": "firm:platinum-advisors",
+     "path": "graph/firm/firm-platinum-advisors-5aaf47b1.json",
+     "edge_id": "edge:edfd4e0d5591bace81a439e41d0ebaca5c326642deef4720dbb8972b50a40486",
+     "evidence_status": "PROPOSED"
+    }
+   ]
+  },
+  "SOLD_USED_BUSES_TO": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:transdev",
+     "name": "org:transdev",
+     "path": "graph/org/org-transdev-ab3f161b.json",
+     "edge_id": "edge:160fe667469852249b4c6fecce4edefec4265ac6c8d4b4da2569d048b2f6b27c",
+     "evidence_status": "PRIMARY-AGENDA-PACKET"
+    }
+   ]
+  },
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:AT01-F011",
+     "name": "alias_of",
+     "path": "graph/fact/3b/fact-at01-f011-3be7dd0c.json",
+     "edge_id": "edge:71b4063aa11ad454a7ea236bda01419abbccffdf75098d8d059695be6af41366",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT01-F144",
+     "name": "alias_of",
+     "path": "graph/fact/94/fact-at01-f144-945d87c7.json",
+     "edge_id": "edge:71a52ef944576ab963c2c137141e8b1563dc40c87612544da2a10eae0a837e1e",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:vm16-laneA-00194",
+     "name": "abc_license_search",
+     "path": "graph/fact/5b/fact-vm16-lanea-00194-5b69d4b3.json",
+     "edge_id": "edge:86bd8a7b16e037133664f62270c06fb19e3bffca959fbfb120451c33b5f51f1e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "benefited_from": {
+   "count": 7,
+   "listed": 7,
+   "items": [
+    {
+     "id": "matter:2019-09-24-10A",
+     "name": "matter:2019-09-24-10A",
+     "path": "graph/matter/dc/matter-2019-09-24-10a-dc296ac1.json",
+     "edge_id": "edge:3c9f59357cb4e7828125f071c5c551f861824b86bcb1d37cb4c020a3e4b811a9",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2020-03-10-10A",
+     "name": "matter:2020-03-10-10A",
+     "path": "graph/matter/1d/matter-2020-03-10-10a-1d454854.json",
+     "edge_id": "edge:6c91482624a98c6d40bd79f6754d8090b7656184aec030aa56d57625515be230",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2020-09-01-6D",
+     "name": "matter:2020-09-01-6D",
+     "path": "graph/matter/7f/matter-2020-09-01-6d-7f4e5377.json",
+     "edge_id": "edge:2036f2084b98846e2eb9d3fd2a015dc2e404e24c6d9e4b1c263bd72d2e1f3787",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2021-06-22-21-482-6e5c3a2e",
+     "name": "matter:2021-06-22-21-482-6e5c3a2e",
+     "path": "graph/matter/aa/matter-2021-06-22-21-482-6e5c3a2e-aaab99c8.json",
+     "edge_id": "edge:b4d72caef1f605015d2f286d909f3ea967cce410c3837ace1b338ada58b5fc0e",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2023-08-22-23-1428-957bcc19",
+     "name": "matter:2023-08-22-23-1428-957bcc19",
+     "path": "graph/matter/ce/matter-2023-08-22-23-1428-957bcc19-ce0a14b9.json",
+     "edge_id": "edge:e6ff9a0239ff909db783daa29f0fb9a9a8ff30a12588689b2e662e4bb2c11592",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2024-04-09-24-399-4d64210f",
+     "name": "matter:2024-04-09-24-399-4d64210f",
+     "path": "graph/matter/6f/matter-2024-04-09-24-399-4d64210f-6f9babfe.json",
+     "edge_id": "edge:77689252890eb65f1ea6e69db3174c3cef89b823a5d5ee603cf96a6ecb5b8e4a",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2024-12-17-24-2055-a96a5fa4",
+     "name": "matter:2024-12-17-24-2055-a96a5fa4",
+     "path": "graph/matter/d5/matter-2024-12-17-24-2055-a96a5fa4-d58f2a81.json",
+     "edge_id": "edge:667bc026d9c282db28c09ef8c45cb7770bfad1ea4f3e85aee5e474b2c05110fb",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "board member (appointed 2018; Chair two years)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:liz-alessio",
+     "name": "Liz Alessio",
+     "path": "graph/person/86/person-liz-alessio-86d0f4e3.json",
+     "edge_id": "edge:032c72b535a242923d543ff950fe9ff4ea819d5bc27cd7e560f0dde9508cdf7c",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "commissioner / board member": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:margie-mohler",
+     "name": "Margie Mohler",
+     "path": "graph/person/86/person-margie-mohler-86255950.json",
+     "edge_id": "edge:58e2e519c76bf5acf057a57eb136e28489781a3ceed7081f485aee4dc36b6554",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "corridor_project_lead": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "place:highway-29",
+     "name": "Highway 29",
+     "path": "graph/place/place-highway-29-c5db548a.json",
+     "edge_id": "edge:320b0ffe8adb787b4d4b2c21c91bded0bcc2e1d71eb2b58a26ccfee3d94716cb",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "decided_by": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "decision-2021-vine-transit-maintenance-facility",
+     "name": "Vine Transit Maintenance Facility - construction contract and TIFIA/bank financing approved (NVTA)",
+     "path": "graph/decision/decision-2021-vine-transit-maintenance-facility-ebe1b08b.json",
+     "edge_id": "edge:98ada45d2b14859d5b0d7455a5030b4ba5703275f1ffc85cd576f0e0ef5e3e5d",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision-2022-soscol-junction-award",
+     "name": "Soscol Junction Interchange (SR-29/221) construction award to Ghilotti Construction",
+     "path": "graph/decision/decision-2022-soscol-junction-award-45b1d46b.json",
+     "edge_id": "edge:86fa52015ee03df6375e7253b0acf73afc937d4aeddc92b857762211ed29d6de",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision-2024-measure-u",
+     "name": "Measure U - Napa Valley Transportation Improvement Act passed (replaces Measure T)",
+     "path": "graph/decision/decision-2024-measure-u-bd1e7338.json",
+     "edge_id": "edge:ab39d3e27ea3e0ebbae8f12128472522ca0bdeecf28fcacb518d145986ca5afd",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "executive_director_2012_2025": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-kate-miller",
+     "name": "Kate Miller",
+     "path": "graph/person/18/person-kate-miller-18202e3d.json",
+     "edge_id": "edge:165b6168c6b903eebe8e710aa1f7e9ced2e11c40e18d50fa7ee2181ac973a35e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "executive_director_of; reporting channel for NVTA's Title III notice": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-kate-miller",
+     "name": "Kate Miller",
+     "path": "graph/person/18/person-kate-miller-18202e3d.json",
+     "edge_id": "edge:5bab31176d16264064483df053e40098dabda406b462dbf34e4eab1ada724ac0",
+     "evidence_status": "REPORTING"
+    }
+   ]
+  },
+  "noticed_by_title_iii_letter (organizational recipient per ED Kate Miller; NOT a target)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:patrick-robbins",
+     "name": "Patrick Robbins",
+     "path": "graph/person/b4/person-patrick-robbins-b4537da4.json",
+     "edge_id": "edge:eedba390a76c0ecdf349026d7875a006ff4db111cc9f2f1ed9d02c9e437bbb43",
+     "evidence_status": "REPORTING"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-kate-miller",
+     "name": "Kate Miller",
+     "path": "graph/person/18/person-kate-miller-18202e3d.json",
+     "edge_id": "edge:979e127813159f07eebd1c4825caf2ac5f69fc98e1a5d7273b72da141e192e84",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "sent_wiretap_notification_letter Sep 18 2024 (per ED Kate Miller)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:patrick-robbins",
+     "name": "Patrick Robbins",
+     "path": "graph/person/b4/person-patrick-robbins-b4537da4.json",
+     "edge_id": "edge:30b38910cc49934672ea33ef0fe4833ebfcd35bf883f6d19bf8aaa6c77e840e9",
+     "evidence_status": "letter not obtained"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00655",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/92/fact-eppl-00655-9238995c.md",
+ "json": "graph/fact/92/fact-eppl-00655-9238995c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/92/fact-eppl-00655-9238995c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00655",
+  "name": "officer_of",
+  "observed_at": "1907-08-03",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9016",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:mechanics-bank",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0461 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/mechanics-bank.html",
+  "subject": "person:nancy-pelligrino",
+  "text": "company:mechanics-bank",
+  "type": "fact",
+  "value": {
+   "date": "1907-08-03",
+   "grade": "SOURCED",
+   "id": "EPPL-00655",
+   "object": "company:mechanics-bank",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0461 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/mechanics-bank.html",
+   "subject": "person:nancy-pelligrino"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:nancy-pelligrino",
+     "name": "Nancy Pelligrino",
+     "path": "graph/person/13/person-nancy-pelligrino-13608b85.json",
+     "edge_id": "edge:c35805fa0bafa38fc487e5efbc4f23694a52ab200187b1fbe2ac14129a49374c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

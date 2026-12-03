@@ -1,0 +1,53 @@
+# matter, group 39
+
+49 objects.
+
+- [9:20 AM](matter-2019-06-04-9b-7f5094c9-39e7ac83.md) `matter:2019-06-04-9b-7f5094c9`
+- [9:20 AM](matter-2020-01-07-9f-8a7b2eb0-3964df8b.md) `matter:2020-01-07-9f-8a7b2eb0`
+- [9:20 AM](matter-2020-03-10-9c-064cb15a-3926aa7c.md) `matter:2020-03-10-9c-064cb15a`
+- [Accept and file the GANN Appropriation Limit agreed-upon procedure reports for fiscal years ended June 30, 2022 and June 30, 2023. (No Fiscal Impact, Mandatory)](matter-2024-01-23-24-65-f6599e58-39adf56d.md) `matter:2024-01-23-24-65-f6599e58`
+- [Acting County Executive Officer will provide a report on pending future agenda items requested at the Board meeting of August 23, 2022 and will request discussi](matter-2022-09-13-22-1648-83523f92-39ee1e17.md) `matter:2022-09-13-22-1648-83523f92`
+- [Approve and authorize Amendment No. 1 to Memorandum of Understanding Agreement No. 8680B with the Humboldt County Department of Child Support Services that impl](matter-2024-10-29-24-1798-d8aebf4c-39e3dbd6.md) `matter:2024-10-29-24-1798-d8aebf4c`
+- [Approve the Plans and Specifications for Phase I of the “LBRID Wastewater Ponds Groundwater Inflow Mitigation Project” and authorize the advertisement for seale](matter-2024-08-20-24-1359-b00038ff-392a9a0f.md) `matter:2024-08-20-24-1359-b00038ff`
+- [Auditor-Controller requests acceptance of the Audit Report for the Napa County Local Transportation Fund for the fiscal year ended June 30, 2022 performed by Br](matter-2023-01-24-23-0063-650877e6-39d06e0e.md) `matter:2023-01-24-23-0063-650877e6`
+- [CALIFORNIA INTEGRATED WASTE MANAGEMENT ACT DISCUSSION AND POSSIBLE ACTION: Staff to provide an update on the status of activities relevant to the Act.](matter-2022-10-17-22-1902-8f570ca2-397bc0ef.md) `matter:2022-10-17-22-1902-8f570ca2`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representative: Alice Hughey, Acting](matter-2015-10-06-15b-ab4c6bd7-393202f2.md) `matter:2015-10-06-15b-ab4c6bd7`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-04-11-15b-d2e8fce2-39ae3f57.md) `matter:2017-04-11-15b-d2e8fce2`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(e) (1): (1 case) Having me](matter-2017-10-24-15e-7896c6fa-39effcea.md) `matter:2017-10-24-15e-7896c6fa`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1))](matter-2019-06-04-15c-8186ffd8-39ecaf9d.md) `matter:2019-06-04-15c-8186ffd8`
+- [County Counsel and County Executive Officer/Director of Emergency Services request the adoption of the following resolutions and action: 1. Resolution extending](matter-2015-03-24-6k-0a898e33-392fd0ec.md) `matter:2015-03-24-6k-0a898e33`
+- [County Executive Officer requests the reappointment of Pamela Smithers, Michelle Benvenuto, David Graves, and Tosha Comendant to represent Public At Large, with](matter-2021-12-07-21-1337-cadacdc4-3977afb8.md) `matter:2021-12-07-21-1337-cadacdc4`
+- [County Executive Officer/Director of Emergency Services requests the following actions regarding Urban Areas Security Initiative (UASI) 2015 grant funding: 1. A](matter-2016-03-22-6r-8bb4cd2d-392919a1.md) `matter:2016-03-22-6r-8bb4cd2d`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-10-04-6d-0b377343-39b980ac.md) `matter:2016-10-04-6d-0b377343`
+- [Director of Housing & Homeless Services requests permission to apply for and accept Bay Area Housing Finance Authority (BAHFA) Older Adult Rental Assistance Pil](matter-2023-09-12-23-1539-e3434994-39dc4905.md) `matter:2023-09-12-23-1539-e3434994`
+- [Director of Library Services and Community Outreach requests acceptance of the California Library Literacy Services (CLLS) additional funding in the amount of $](matter-2023-05-02-23-0509-3ef1ff5b-391e7a9f.md) `matter:2023-05-02-23-0509-3ef1ff5b`
+- [Director of Public Works request the following actions regarding the Silverado Trail Bridge Over Bell Canyon Creek Project: 1. Approval of Budget Transfer for t](matter-2021-08-24-21-766-b892eca3-39c6740d.md) `matter:2021-08-24-21-766-b892eca3`
+- [Director of Public Works requests adoption of a Resolution temporarily closing portion of Duhig Road from 6:00 A.M. to 11:00 A.M. on Sunday, December 12, 2021, ](matter-2021-12-07-21-1275-7f7bd895-39f15b14.md) `matter:2021-12-07-21-1275-7f7bd895`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-05-24-6w-387e1d2d-3904df24.md) `matter:2016-05-24-6w-387e1d2d`
+- [Director of Public Works requests approval of plans and specifications for the Milton Road Paving, Phase 2/Marshall Avenue Drainage Project, RDS 19-18 and autho](matter-2020-05-12-6d-5305beac-392e1338.md) `matter:2020-05-12-6d-5305beac`
+- [District Engineer requests the following actions related to the 2022 Dredging Offhaul and Disposal Project FC 22-01: 1. Approval of plans and specifications; an](matter-2022-06-14-22-1210-9c805835-39987ea9.md) `matter:2022-06-14-22-1210-9c805835`
+- [Establish a Regular Housing Authority of the City of Napa Meeting for July 11, 2014](matter-2014-06-03-hist-10669-0530b798-39b49718.md) `matter:2014-06-03-hist-10669-0530b798`
+- [Interim Director of Planning, Building, and Environmental Services requests the Board of Supervisors receive an update regarding the watershed monitoring study ](matter-2023-01-10-22-2211-3b541834-39065d70.md) `matter:2023-01-10-22-2211-3b541834`
+- [matter:2015-02-03-6h-7b3ab006](matter-2015-02-03-6h-7b3ab006-39c7e64b.md) `matter:2015-02-03-6h-7b3ab006`
+- [matter:2015-02-10-11C](matter-2015-02-10-11c-3965e88a.md) `matter:2015-02-10-11C`
+- [matter:2017-05-16-6L](matter-2017-05-16-6l-393cbe34.md) `matter:2017-05-16-6L`
+- [matter:2017-10-24-10B](matter-2017-10-24-10b-39975c5c.md) `matter:2017-10-24-10B`
+- [matter:2018-02-27-6T](matter-2018-02-27-6t-39b3c2d1.md) `matter:2018-02-27-6T`
+- [matter:2018-03-20-6JJ](matter-2018-03-20-6jj-3935dd71.md) `matter:2018-03-20-6JJ`
+- [matter:2019-02-26-6O](matter-2019-02-26-6o-39fe78a4.md) `matter:2019-02-26-6O`
+- [matter:2019-06-04-10A](matter-2019-06-04-10a-3902c0e6.md) `matter:2019-06-04-10A`
+- [matter:2019-07-09-6L](matter-2019-07-09-6l-395400b3.md) `matter:2019-07-09-6L`
+- [matter:2019-07-23-6H](matter-2019-07-23-6h-39fd5f07.md) `matter:2019-07-23-6H`
+- [matter:2019-08-20-6GG](matter-2019-08-20-6gg-39f94684.md) `matter:2019-08-20-6GG`
+- [matter:2020-02-11-6O](matter-2020-02-11-6o-39b88744.md) `matter:2020-02-11-6O`
+- [matter:2020-05-05-6m-cf1e53e0](matter-2020-05-05-6m-cf1e53e0-39db065d.md) `matter:2020-05-05-6m-cf1e53e0`
+- [matter:2022-03-01-](matter-2022-03-01-39a40100.md) `matter:2022-03-01-`
+- [matter:2023-07-25-23-1329-eb08e064](matter-2023-07-25-23-1329-eb08e064-39cbf9bb.md) `matter:2023-07-25-23-1329-eb08e064`
+- [matter:2024-09-10-24-1409](matter-2024-09-10-24-1409-3963ee92.md) `matter:2024-09-10-24-1409`
+- [matter:2026-03-10-26-256](matter-2026-03-10-26-256-3941a417.md) `matter:2026-03-10-26-256`
+- [Nominations to the Napa County Park and Open Space Advisory Committee](matter-2014-08-05-hist-10670-7b669b72-397a78da.md) `matter:2014-08-05-hist-10670-7b669b72`
+- [Presentation of a Proclamation recognizing October 2024 as “Domestic Violence Awareness Month” in Napa County. (No Fiscal Impact)](matter-2024-10-15-24-1661-0b68393e-39ed0fb1.md) `matter:2024-10-15-24-1661-0b68393e`
+- [PUBLIC HEARING 10:05 AM - 5 Minutes Director of Health and Human Services requests adoption of a resolution establishing a revised Alcohol and Drug Services fee](matter-2021-06-22-21-459-1ad791df-39cbf2f5.md) `matter:2021-06-22-21-459-1ad791df`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes District Manager requests opening the Public Hearing to accept testimony on the Fiscal Year 2021-22 budget with a total appro](matter-2021-06-15-21-551-50354f14-3949d81e.md) `matter:2021-06-15-21-551-50354f14`
+- [Second Reading and Final Adoption Amending Municipal Code Chapter 2.73 Pertaining to the Bicycle and Trails Advisory Committee.](matter-2012-12-04-hist-8173-7e7b3c17-396649c6.md) `matter:2012-12-04-hist-8173-7e7b3c17`
+- [SET MATTER 10:30 AM Receive the Napa County Mental Health Board annual report covering Fiscal Year July 1, 2020, through June 30, 2021.](matter-2022-01-11-21-1348-14fa7377-392ae1d5.md) `matter:2022-01-11-21-1348-14fa7377`

@@ -1,0 +1,71 @@
+{
+ "about_this_file": "Rows read from one spreadsheet tab. Each row is a source_observation (where it was read) joined to its source_value (the cell values). Row ids are the graph ids.",
+ "source_id": "document:sha256:a75a5625393a0b12c0d9965cc30e0f57f59d28ce41129712b164daad82cfa278",
+ "source": {
+  "id": "document:sha256:a75a5625393a0b12c0d9965cc30e0f57f59d28ce41129712b164daad82cfa278",
+  "observed_at": "2026-11-16T11:51:01.900Z",
+  "original_bytes": 42011,
+  "original_sha256": "a75a5625393a0b12c0d9965cc30e0f57f59d28ce41129712b164daad82cfa278",
+  "provenance": [
+   {
+    "capture_file": "/var/lib/misc-sheets/napa-agendanet-bos-queries-20261116.jsonl",
+    "capture_line": 368,
+    "observed_at": "2026-11-16T11:51:01.900Z",
+    "query_capture_id": "source_observation:agendanet:BOS:capture:365c136a11a762d9f6dc62b8",
+    "sha256": "a75a5625393a0b12c0d9965cc30e0f57f59d28ce41129712b164daad82cfa278",
+    "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search"
+   }
+  ],
+  "retrieval_state": "verified_original_bytes",
+  "source_system": "AgendaNet",
+  "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search",
+  "src": "https://app.napacounty.gov/AgendaNetSearch?handler=Search",
+  "title": "Official AgendaNet response a75a5625393a",
+  "type": "document",
+  "visibility": "public"
+ },
+ "rows": [
+  {
+   "row": null,
+   "id": "source_observation:agendanet:BOS:item:31265",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "BOS",
+    "date": "2017-12-05T00:00:00",
+    "date_semantics": "AgendaDate is the recorded agenda date, not an application filing, completeness, approval or final decision date.",
+    "evidence_status": "official_source_record",
+    "fields": {
+     "Agency": "Board of Supervisors",
+     "AgendaDate": "2017-12-05T00:00:00",
+     "Category": "CONSENT ITEMS",
+     "Department": "Human Resources",
+     "ID": 31265,
+     "Subject": "Adoption of a Resolution Amending the Table and Index of Classes, Departmental Allocation List for Child Support Services, and Appropriate Personnel Policies"
+    },
+    "interpretation": "Original historical agenda index row. Preserve31 null fields as not supplied in this response; do not infer votes, participation, approvals, ownership, beneficiaries, outcomes or timing.",
+    "name": "Adoption of a Resolution Amending the Table and Index of Classes, Departmental Allocation List for Child Support Services, and Appropriate Personnel Policies",
+    "provenance": [
+     {
+      "capture_file": "/var/lib/misc-sheets/napa-agendanet-bos-queries-20261116.jsonl",
+      "capture_line": 368,
+      "index_path": "/var/lib/misc-sheets/napa-agendanet-bos-index-20261116.json",
+      "index_row_index": 14841,
+      "locator": "embedded data[11]; ID=31265",
+      "observed_at": "2026-11-16T11:51:01.900Z",
+      "query_capture_id": "source_observation:agendanet:BOS:capture:365c136a11a762d9f6dc62b8",
+      "source_id": "document:sha256:a75a5625393a0b12c0d9965cc30e0f57f59d28ce41129712b164daad82cfa278",
+      "source_row_index": 11,
+      "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search"
+     }
+    ],
+    "record_kind": "historical_agenda_item",
+    "source_agency_abbr": "BOS",
+    "source_record_id": 31265,
+    "source_system": "AgendaNet",
+    "src": "https://app.napacounty.gov/AgendaNetSearch/ItemView/31265",
+    "title": "Adoption of a Resolution Amending the Table and Index of Classes, Departmental Allocation List for Child Support Services, and Appropriate Personnel Policies"
+   }
+  }
+ ]
+}

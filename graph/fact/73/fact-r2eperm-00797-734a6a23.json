@@ -1,0 +1,41 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00797",
+ "type": "fact",
+ "name": "ecp_gis_layer_no_match",
+ "md": "graph/fact/73/fact-r2eperm-00797-734a6a23.md",
+ "json": "graph/fact/73/fact-r2eperm-00797-734a6a23.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/73/fact-r2eperm-00797-734a6a23.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00797",
+  "name": "ecp_gis_layer_no_match",
+  "observed_at": "",
+  "predicate": "ecp_gis_layer_no_match",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13445",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Erosion_Control_Plans_public query on PermitNum and FILENUM returned 0 records for P11-00205 on 2026-11-16",
+  "src": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Erosion_Control_Plans_public/FeatureServer/0 | query?where=PermitNum LIKE '%P11-00205%' AND FILENUM variant (live fetch 2026-11-16, 0 records)",
+  "subject": "permit:P11-00205",
+  "text": "Erosion_Control_Plans_public query on PermitNum and FILENUM returned 0 records for P11-00205 on 2026-11-16",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "R2EPERM-00797",
+   "object": "Erosion_Control_Plans_public query on PermitNum and FILENUM returned 0 records for P11-00205 on 2026-11-16",
+   "predicate": "ecp_gis_layer_no_match",
+   "source": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Erosion_Control_Plans_public/FeatureServer/0 | query?where=PermitNum LIKE '%P11-00205%' AND FILENUM variant (live fetch 2026-11-16, 0 records)",
+   "subject": "permit:P11-00205"
+  },
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {}
+}

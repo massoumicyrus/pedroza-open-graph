@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2023-07-18-23-1243-e0e79cce",
+ "type": "matter",
+ "name": "Sheriff requests adoption of a Resolution authorizing specified County officials to execute applications and related documents required to obtain federal and/or",
+ "md": "graph/matter/ab/matter-2023-07-18-23-1243-e0e79cce-ab12e5d8.md",
+ "json": "graph/matter/ab/matter-2023-07-18-23-1243-e0e79cce-ab12e5d8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/ab/matter-2023-07-18-23-1243-e0e79cce-ab12e5d8.json",
+ "aliases": [
+  "matter:2023-07-18-23-1243"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2023-07-18-23-1243-e0e79cce",
+  "kind": "matter",
+  "name": "Sheriff requests adoption of a Resolution authorizing specified County officials to execute applications and related documents required to obtain federal and/or state financial assistance in connectio",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2023-07-18",
+   "file": "23-1243",
+   "merged_alias_ids": [
+    "matter:2023-07-18-23-1243"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=7344&GUID=B242841E-581C-4AB6-9585-0AC2BF22DF19"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:17165",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:ed8c315be0eb6490f061576380becc3389172e540cc52b3d10dc15b29d5d2be4",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06809",
+     "name": "board_action_recorded",
+     "path": "graph/fact/39/fact-r2evote-06809-39072f2e.json",
+     "edge_id": "edge:8438a596db821e8a21420ad994021202eb959081271b71b302d41985828043ab",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06810",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/47/fact-r2evote-06810-4733a702.json",
+     "edge_id": "edge:532c350879b7398d0f24d420ddf8c7faedeedc785ff265d61f8c7daae09a6e14",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:7b6f7a25326269dea06274459135ba884b31f4b6066e83395a3671a6c4652e1c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:16013f31861af07aff3449d8384ceef75ba7b93c24df5ad8af7dd3d502a5aef1",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

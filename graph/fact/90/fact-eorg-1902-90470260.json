@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1902",
+ "type": "fact",
+ "name": "entity_number",
+ "md": "graph/fact/90/fact-eorg-1902-90470260.md",
+ "json": "graph/fact/90/fact-eorg-1902-90470260.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/90/fact-eorg-1902-90470260.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1902",
+  "name": "entity_number",
+  "observed_at": "2022-03-03",
+  "predicate": "entity_number",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6512",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "202206410198",
+  "src": "https://www.bizapedia.com/ap-advisors-llc.html | objects.jsonl id=company:ap-advisors props.sos_* (match=AMBIGUOUS)",
+  "subject": "company:ap-advisors-llc",
+  "text": "202206410198",
+  "type": "fact",
+  "value": {
+   "date": "2022-03-03",
+   "grade": "LEAD",
+   "id": "EORG-1902",
+   "object": "202206410198",
+   "predicate": "entity_number",
+   "source": "https://www.bizapedia.com/ap-advisors-llc.html | objects.jsonl id=company:ap-advisors props.sos_* (match=AMBIGUOUS)",
+   "subject": "company:ap-advisors"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:ap-advisors-llc",
+     "name": "AP Advisors LLC",
+     "path": "graph/company/company-ap-advisors-llc-0d9b12ff.json",
+     "edge_id": "edge:94eca45b8c553f23a963a37beb670863c48726d8044b80307825afc85252d5d2",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

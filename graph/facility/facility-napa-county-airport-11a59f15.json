@@ -1,0 +1,108 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "facility:napa-county-airport",
+ "type": "facility",
+ "name": "Napa County Airport",
+ "md": "graph/facility/facility-napa-county-airport-11a59f15.md",
+ "json": "graph/facility/facility-napa-county-airport-11a59f15.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/facility/facility-napa-county-airport-11a59f15.json",
+ "aliases": [
+  "custodian:napa-county-airport"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "facility:napa-county-airport",
+  "kind": "facility",
+  "name": "Napa County Airport",
+  "props": {
+   "appearances_stories": "20",
+   "facts": {},
+   "merged_alias_ids": [
+    "custodian:napa-county-airport"
+   ],
+   "population_file": "population/10-pedroza-proximity.jsonl",
+   "props": {
+    "aliases": [
+     "APC",
+     "KAPC"
+    ],
+    "branch_ids": [
+     "B1-085",
+     "B2-097",
+     "B3-056",
+     "B4-024",
+     "B3-070"
+    ],
+    "degree_out": [
+     {
+      "name": "Mark Witsoe",
+      "rel": "Airport Manager",
+      "source_url": "https://www.napacounty.gov/1003/Airport"
+     }
+    ],
+    "interests": [
+     {
+      "description": "County-owned and operated general aviation airport (FAA APC / ICAO KAPC); fixed-base operators Skyservice (new 40,000 sq ft hangar facility completed Oct 2025 under 30-year leases approved by the Board of Supervisors in Dec 2022) and Atlantic Aviation",
+      "source_url": "https://en.wikipedia.org/wiki/Napa_County_Airport"
+     }
+    ],
+    "links": [
+     {
+      "title": "Airport — County of Napa (Napa County Airport, 2000 Airport Road)",
+      "type": "official_site",
+      "url": "https://www.napacounty.gov/1003/Airport"
+     },
+     {
+      "title": "Napa County Airport — Wikipedia",
+      "type": "other",
+      "url": "https://en.wikipedia.org/wiki/Napa_County_Airport"
+     }
+    ],
+    "searches": [
+     "Napa County Airport APC official site manager FBO Skyservice Atlantic Aviation"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "facility",
+  "visibility": "public"
+ },
+ "out": {
+  "Airport Manager": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Mark Witsoe",
+     "name": "Mark Witsoe",
+     "path": "graph/entity/mark-witsoe-47a64a4e.json",
+     "edge_id": "edge:cc8f9168b38cd14714101f1c487bd8493182a1ae6e4ac4a353d572cb511ed9e8",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:all-in-the-pedroza-record",
+     "name": "All In: The Pedroza Record",
+     "path": "graph/article/article-all-in-the-pedroza-record-74ee4d32.json",
+     "edge_id": "edge:43d483bfc18a7861c70e9b19f50a259879a68b5da3517915487d847f278fc171",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ }
+}

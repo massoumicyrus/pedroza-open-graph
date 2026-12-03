@@ -1,0 +1,44 @@
+# matter, group ae
+
+40 objects.
+
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) special meeting (see NBRID Minutes).](matter-2017-04-11-9b-f7105010-ae8dabae.md) `matter:2017-04-11-9b-f7105010`
+- [Approval of minutes from the February 6, 2024 regular meeting. (No Fiscal Impact)](matter-2024-02-27-24-308-a0a066b8-ae2bcbcc.md) `matter:2024-02-27-24-308-a0a066b8`
+- [Approve October 7, 2014 Regular Meeting Minutes of the Housing Authority of the City of Napa (HACN)](matter-2014-11-18-hist-11466-b900914e-ae69ef94.md) `matter:2014-11-18-hist-11466-b900914e`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d) (2). (2 Cases)](matter-2021-11-05-21-1218-4737c506-ae392bf2.md) `matter:2021-11-05-21-1218-4737c506`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Napa County vs. Caymus Vineyards, et al. Napa County S](matter-2015-12-15-15a-773dc9c9-ae158ee3.md) `matter:2015-12-15-15a-773dc9c9`
+- [CONFERENCE WITH LEGAL COUNSEL - POTENTIAL INITIATION OF LITIGATION Potential initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 matt](matter-2021-10-19-21-1068-95a4e33d-ae8b7245.md) `matter:2021-10-19-21-1068-95a4e33d`
+- [County Executive Officer requests adoption of a resolution amending the County Policy Manual Part I, Section 43, Travel, and Part I, Section 08C, Department Hea](matter-2016-12-06-6o-17da2dcc-ae926dac.md) `matter:2016-12-06-6o-17da2dcc`
+- [Director of Health and Human Services and Veterans Service Officer to present the annual report of veterans services activities for Fiscal Year 2014-2015. Veter](matter-2015-11-03-9d-bed2c9e2-ae3feb14.md) `matter:2015-11-03-9d-bed2c9e2`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 200127B with the Califor](matter-2022-03-08-22-419-664f16aa-aec05b1f.md) `matter:2022-03-08-22-419-664f16aa`
+- [Director of Health and Human Services requests approval of two resolutions related to the California Mental Health Services Authority (CalMHSA), a Joint Powers ](matter-2021-09-14-21-757-b84a3b3a-ae8908ae.md) `matter:2021-09-14-21-757-b84a3b3a`
+- [Director of Housing and Homeless Services recommends adoption of a resolution of the Board of Commissioners of the Napa County Housing Authority amending the by](matter-2021-12-14-21-1361-3e90e2f2-ae67e044.md) `matter:2021-12-14-21-1361-3e90e2f2`
+- [Director of Human Resources and Director of Health and Human Services Agency (HHSA) request adoption of a Resolution amending the Table and Index of Classes and](matter-2023-04-18-23-0625-b14f94be-ae3c876e.md) `matter:2023-04-18-23-0625-b14f94be`
+- [District staff to present an update on the Flood Project.](matter-2021-11-02-21-1090-0ff7cf6a-ae9750ce.md) `matter:2021-11-02-21-1090-0ff7cf6a`
+- [Executive Director requests two actions to support a Farmworker Housing Needs Assessment in Fiscal Year 2023-2024: 1. Approval of and authorization for the Chai](matter-2023-06-27-23-1172-2fb382b9-ae942f2f.md) `matter:2023-06-27-23-1172-2fb382b9`
+- [Interim County Executive Officer will provide a report on pending future agenda items requested at the Board meeting of June 6, 2023 and will request discussion](matter-2023-06-27-23-1158-e05f3359-ae84b9b1.md) `matter:2023-06-27-23-1158-e05f3359`
+- [MANAGER'S REPORT DISCUSSION AND POSSIBLE ACTION: Manager to provide an update on the status of current activities.](matter-2023-04-17-23-0353-8a1bafde-aeddd85f.md) `matter:2023-04-17-23-0353-8a1bafde`
+- [matter:2015-03-17-9A](matter-2015-03-17-9a-ae055c0e.md) `matter:2015-03-17-9A`
+- [matter:2015-08-25-11A](matter-2015-08-25-11a-ae1b46e8.md) `matter:2015-08-25-11A`
+- [matter:2015-09-15-10B](matter-2015-09-15-10b-ae3f41fd.md) `matter:2015-09-15-10B`
+- [matter:2017-05-09-10D](matter-2017-05-09-10d-aeeb426e.md) `matter:2017-05-09-10D`
+- [matter:2017-06-20-6t-bec3f6e2](matter-2017-06-20-6t-bec3f6e2-aea6c8be.md) `matter:2017-06-20-6t-bec3f6e2`
+- [matter:2018-05-08-6H](matter-2018-05-08-6h-ae2790ed.md) `matter:2018-05-08-6H`
+- [matter:2018-06-19-6FF](matter-2018-06-19-6ff-aed6a609.md) `matter:2018-06-19-6FF`
+- [matter:2019-06-18-6G](matter-2019-06-18-6g-aebc8369.md) `matter:2019-06-18-6G`
+- [matter:2019-06-18-6II](matter-2019-06-18-6ii-ae45ea24.md) `matter:2019-06-18-6II`
+- [matter:2019-07-23-3A](matter-2019-07-23-3a-ae8e9199.md) `matter:2019-07-23-3A`
+- [matter:2019-10-22-6E](matter-2019-10-22-6e-ae598340.md) `matter:2019-10-22-6E`
+- [matter:2019-11-19-6E](matter-2019-11-19-6e-ae9c3d7e.md) `matter:2019-11-19-6E`
+- [matter:2020-05-19-9B](matter-2020-05-19-9b-ae63ad42.md) `matter:2020-05-19-9B`
+- [matter:2020-07-14-9F](matter-2020-07-14-9f-aeb679c8.md) `matter:2020-07-14-9F`
+- [matter:2020-10-06-6A](matter-2020-10-06-6a-aee16bd3.md) `matter:2020-10-06-6A`
+- [matter:2020-12-15-6P](matter-2020-12-15-6p-aefc3e24.md) `matter:2020-12-15-6P`
+- [matter:2023-08-08-23-1333-4a77c7a2](matter-2023-08-08-23-1333-4a77c7a2-ae503c44.md) `matter:2023-08-08-23-1333-4a77c7a2`
+- [matter:2024-08-20-24-1300-59b0136f](matter-2024-08-20-24-1300-59b0136f-ae24ba84.md) `matter:2024-08-20-24-1300-59b0136f`
+- [matter:2024-09-24-24-1671-77cb9aab](matter-2024-09-24-24-1671-77cb9aab-ae5e5722.md) `matter:2024-09-24-24-1671-77cb9aab`
+- [Police Department Staffing and Budget Allocation from Office of Traffic Safety (OTS) Grant Funds](matter-2013-10-01-hist-9463-16ac10a4-ae4449b9.md) `matter:2013-10-01-hist-9463-16ac10a4`
+- [Presentation of a proclamation to Napa County Fire Chief Geoff Belyea declaring Wildfire Prevention Week.](matter-2021-05-04-21-236-e8abd6f1-ae038ff1.md) `matter:2021-05-04-21-236-e8abd6f1`
+- [Proclamation "Bike to Work Day" and "National Bike Month"](matter-2014-05-06-hist-10465-3c13f6e9-aefce7ea.md) `matter:2014-05-06-hist-10465-3c13f6e9`
+- [REMOTE TELECONFERENCE MEETINGS REQUESTED ACTION: Executive Director requests approval of Resolution No. 22-04 making findings and declaring the Board's intent t](matter-2022-06-27-22-1316-de2bb859-aeaab734.md) `matter:2022-06-27-22-1316-de2bb859`
+- [SET MATTER 10:25 AM - 15 Minutes Presentation by Geoff Belyea, the County's Fire Chief and discussion regarding measures taken to prepare for the upcoming fire ](matter-2021-06-08-21-492-0af350f2-aee777e5.md) `matter:2021-06-08-21-492-0af350f2`

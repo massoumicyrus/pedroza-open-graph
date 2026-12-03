@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EORG-00058",
+ "type": "fact",
+ "name": "permit_daily_cap",
+ "md": "graph/fact/79/fact-r2eorg-00058-79bde831.md",
+ "json": "graph/fact/79/fact-r2eorg-00058-79bde831.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/79/fact-r2eorg-00058-79bde831.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "CONFIRMED",
+  "id": "fact:R2EORG-00058",
+  "name": "permit_daily_cap",
+  "observed_at": "",
+  "predicate": "permit_daily_cap",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12585",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "600 tons per day maximum",
+  "src": "https://www.napacounty.gov/1534/Upper-Valley-Waste-Management-Agency | UVWMA page, LEA Q&A on permitted volumes",
+  "subject": "company:clover-flat-land-fill-inc",
+  "text": "600 tons per day maximum",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "CONFIRMED",
+   "id": "R2EORG-00058",
+   "object": "600 tons per day maximum",
+   "predicate": "permit_daily_cap",
+   "source": "https://www.napacounty.gov/1534/Upper-Valley-Waste-Management-Agency | UVWMA page, LEA Q&A on permitted volumes",
+   "subject": "company:clover-flat-land-fill-inc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clover-flat-land-fill-inc",
+     "name": "Clover Flat Land Fill Inc.",
+     "path": "graph/company/company-clover-flat-land-fill-inc-b7b1f740.json",
+     "edge_id": "edge:8e59b888a7402af8c19f1ca5adbd533bc3c2945443e95579408edc37ffb117da",
+     "evidence_status": "CONFIRMED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

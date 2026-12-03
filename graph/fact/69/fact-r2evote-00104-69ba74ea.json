@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00104",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/69/fact-r2evote-00104-69ba74ea.md",
+ "json": "graph/fact/69/fact-r2evote-00104-69ba74ea.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/69/fact-r2evote-00104-69ba74ea.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00104",
+  "name": "board_action_recorded",
+  "observed_at": "2015-04-07",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13679",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to continue the Public Hearing to April 21, 2015 at 11:15 a.m.; motion passed",
+  "src": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=2943 | lane1-bos-2015-2016.jsonl date=2015-04-07 file=9B",
+  "subject": "matter:2015-04-07-9B",
+  "text": "to continue the Public Hearing to April 21, 2015 at 11:15 a.m.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2015-04-07",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00104",
+   "object": "to continue the Public Hearing to April 21, 2015 at 11:15 a.m.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=2943 | lane1-bos-2015-2016.jsonl date=2015-04-07 file=9B",
+   "subject": "matter:2015-04-07-9B"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2015-04-07-9B",
+     "name": "matter:2015-04-07-9B",
+     "path": "graph/matter/d7/matter-2015-04-07-9b-d7800f62.json",
+     "edge_id": "edge:e503d47dde82e1e2408d28e003c3a60e2dc1cdc5b1072925f71ea6e4819aaef0",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

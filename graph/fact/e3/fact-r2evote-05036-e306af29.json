@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-05036",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/e3/fact-r2evote-05036-e306af29.md",
+ "json": "graph/fact/e3/fact-r2evote-05036-e306af29.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e3/fact-r2evote-05036-e306af29.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-05036",
+  "name": "vote_tally_recorded",
+  "observed_at": "2020-04-07",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:18611",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "passed 5-0",
+  "src": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4546 | lane3-bos-2019-2020.jsonl date=2020-04-07 file=6A",
+  "subject": "matter:2020-04-07-6a-8b495f5a",
+  "text": "passed 5-0",
+  "type": "fact",
+  "value": {
+   "date": "2020-04-07",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-05036",
+   "object": "passed 5-0",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4546 | lane3-bos-2019-2020.jsonl date=2020-04-07 file=6A",
+   "subject": "matter:2020-04-07-6A"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2020-04-07-6a-8b495f5a",
+     "name": "Public Defender requests approval of an authorization for the Chair to sign the following Agreements for the provision of Spanish interpretation, each for a max",
+     "path": "graph/matter/fd/matter-2020-04-07-6a-8b495f5a-fd5646ad.json",
+     "edge_id": "edge:f92b274489409d4e4b85060e3b79aa568a70cfdabfc07e2d3f875e772263a4e3",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

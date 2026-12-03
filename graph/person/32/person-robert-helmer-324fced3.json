@@ -1,0 +1,67 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:robert-helmer",
+ "type": "person",
+ "name": "Robert Helmer",
+ "md": "graph/person/32/person-robert-helmer-324fced3.md",
+ "json": "graph/person/32/person-robert-helmer-324fced3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/32/person-robert-helmer-324fced3.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:robert-helmer",
+  "kind": "person",
+  "name": "Robert Helmer",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9726",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:trefethen",
+     "name": "Trefethen",
+     "path": "graph/company/company-trefethen-6cd2129c.json",
+     "edge_id": "edge:b0568a3a5fa2d35a17b73d5e405300fc414d25444c74c0bd764627dfad7ec5b3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:EPPL-00732",
+     "name": "registered_agent_of",
+     "path": "graph/fact/a2/fact-eppl-00732-a2378691.json",
+     "edge_id": "edge:68259c2a90fbf19bd838eb26cd04b234622a07818da79d6d9e6fb49fe26f7ef9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0601",
+     "name": "registered_agent_of",
+     "path": "graph/fact/37/fact-f-s0601-37866331.json",
+     "edge_id": "edge:489f297edfd3ce5264e1c604cf971052c09be51fc6f07a1c19a9c8f2b7c0c621",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT03-F018",
+ "type": "fact",
+ "name": "ucc_financing_statement",
+ "md": "graph/fact/f9/fact-at03-f018-f92d7789.md",
+ "json": "graph/fact/f9/fact-at03-f018-f92d7789.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f9/fact-at03-f018-f92d7789.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:AT03-F018",
+  "name": "ucc_financing_statement",
+  "observed_at": "2024-06-04",
+  "predicate": "ucc_financing_statement",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29954",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "UCC filing U240046341632: secured party BAY AREA AIR QUALITY MANAGEMENT DISTRICT (San Francisco, CA); status Active; filed 2024-06-04; lapse 2029-06-04",
+  "src": "CA Secretary of State UCC portal debtor-name search, bizfileonline.sos.ca.gov/search/ucc, run 2026-11-10 (portal: documents processed through 2026-11-05; free, no login; portal states its data is not a complete or certified record)",
+  "subject": "org:circle-r-ranch-management-llc",
+  "text": "UCC filing U240046341632: secured party BAY AREA AIR QUALITY MANAGEMENT DISTRICT (San Francisco, CA); status Active; filed 2024-06-04; lapse 2029-06-04",
+  "type": "fact",
+  "value": {
+   "date": "2024-06-04",
+   "grade": "PRIMARY",
+   "id": "AT03-F018",
+   "object": "UCC filing U240046341632: secured party BAY AREA AIR QUALITY MANAGEMENT DISTRICT (San Francisco, CA); status Active; filed 2024-06-04; lapse 2029-06-04",
+   "predicate": "ucc_financing_statement",
+   "source": "CA Secretary of State UCC portal debtor-name search, bizfileonline.sos.ca.gov/search/ucc, run 2026-11-10 (portal: documents processed through 2026-11-05; free, no login; portal states its data is not a complete or certified record)",
+   "subject": "org:circle-r-ranch-management-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:circle-r-ranch-management-llc",
+     "name": "Circle R Ranch Management LLC",
+     "path": "graph/organization/5b/org-circle-r-ranch-management-llc-5b67340b.json",
+     "edge_id": "edge:a18b99e666971792ce243befa33192a7e2b1e21e904a05ec7278723bac3a8f1f",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

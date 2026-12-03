@@ -1,0 +1,110 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:walt-wines",
+ "type": "company",
+ "name": "Walt Wines",
+ "md": "graph/company/company-walt-wines-c6c2febe.md",
+ "json": "graph/company/company-walt-wines-c6c2febe.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-walt-wines-c6c2febe.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:walt-wines",
+  "kind": "company",
+  "name": "Walt Wines",
+  "props": {
+   "appearances_stories": "1"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:511",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00504786",
+     "name": "CA ABC License 00504786 (HALL WINES LLC)",
+     "path": "graph/license/60/license-abc-00504786-608e6e95.json",
+     "edge_id": "edge:da5db1b3a969c96b303c089ed37bdfc02fdaa07e5291c148817390fddf20d39b",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-03028",
+     "name": "holds_license",
+     "path": "graph/fact/ab/fact-vm16-lanea-03028-ab99dcf1.json",
+     "edge_id": "edge:37afcc29684c0c60e0a416dbcd3a17828a2752dacacd21459c0024d4e42c9d41",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "co-owner (related label)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:craig-hall",
+     "name": "Craig Hall",
+     "path": "graph/person/b9/person-craig-hall-b9b76d02.json",
+     "edge_id": "edge:637a3abce5b5d3c2518cbcc47db3802816bad10210e9647125c75f5bdaa558e1",
+     "evidence_status": "registry"
+    }
+   ]
+  },
+  "president / international sales": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:mike-reynolds",
+     "name": "Mike Reynolds",
+     "path": "graph/person/09/person-mike-reynolds-09f38042.json",
+     "edge_id": "edge:f27fdafe780d1ae887bb56b66589dd73df1dfe7920a1bff0e5242f9b4404e289",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "proprietor": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:kathryn-hall",
+     "name": "Kathryn Hall",
+     "path": "graph/person/27/person-kathryn-hall-27e5c326.json",
+     "edge_id": "edge:c1c38aab57d1c1bac8986b7bc6038de6a0aa74a669ab116eb453472d3a68734e",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "sister brand": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:hall-wines-llc",
+     "name": "Hall Wines LLC",
+     "path": "graph/company/company-hall-wines-llc-8d962c42.json",
+     "edge_id": "edge:9a98c5151fdebd09f72127a1b8ece809599f5d9c1aa1923521ab608b38485bd3",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ }
+}

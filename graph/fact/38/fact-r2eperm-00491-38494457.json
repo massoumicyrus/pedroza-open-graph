@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00491",
+ "type": "fact",
+ "name": "calag_operator_history_summary",
+ "md": "graph/fact/38/fact-r2eperm-00491-38494457.md",
+ "json": "graph/fact/38/fact-r2eperm-00491-38494457.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/38/fact-r2eperm-00491-38494457.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00491",
+  "name": "calag_operator_history_summary",
+  "observed_at": "2026-05-13",
+  "predicate": "calag_operator_history_summary",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13139",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "permit 2800810; permittee: VINEDRESSER VINEYARD MANAGEMENT; CalAg records 164; distinct sites 19; permit years 2022-2026; latest record: site 10A-1 ARMSTRONG RANCH, status Issued, effective 2026-05-13, expiry 2026-12-31",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800810'&returnGeometry=false (live fetch 2026-11-16, 164 records)",
+  "subject": "operator:2800810",
+  "text": "permit 2800810; permittee: VINEDRESSER VINEYARD MANAGEMENT; CalAg records 164; distinct sites 19; permit years 2022-2026; latest record: site 10A-1 ARMSTRONG RANCH, status Issued, effective 2026-05-13, expiry 2026-12-31",
+  "type": "fact",
+  "value": {
+   "date": "2026-05-13",
+   "grade": "RECORD",
+   "id": "R2EPERM-00491",
+   "object": "permit 2800810; permittee: VINEDRESSER VINEYARD MANAGEMENT; CalAg records 164; distinct sites 19; permit years 2022-2026; latest record: site 10A-1 ARMSTRONG RANCH, status Issued, effective 2026-05-13, expiry 2026-12-31",
+   "predicate": "calag_operator_history_summary",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800810'&returnGeometry=false (live fetch 2026-11-16, 164 records)",
+   "subject": "operator:2800810"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "operator:2800810",
+     "name": "operator:2800810",
+     "path": "graph/operator/operator-2800810-a5ee7fb2.json",
+     "edge_id": "edge:acbdacdc3585dc0a9d819a901388e1cb07d2dd05e014a121a5d9ce014ce0e1a5",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

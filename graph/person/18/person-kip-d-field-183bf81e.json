@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:kip-d-field",
+ "type": "person",
+ "name": "Kip D Field",
+ "md": "graph/person/18/person-kip-d-field-183bf81e.md",
+ "json": "graph/person/18/person-kip-d-field-183bf81e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/18/person-kip-d-field-183bf81e.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:kip-d-field",
+  "kind": "person",
+  "name": "Kip D Field",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10095",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-wreco",
+     "name": "WRECO",
+     "path": "graph/organization/b0/org-wreco-b0408ac4.json",
+     "edge_id": "edge:e10dd03c0b2d91ed21d8cf1135e635a140079304d51999ee837e7dc3b911e306",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01582",
+     "name": "officer_of",
+     "path": "graph/fact/ac/fact-eppl-01582-ac82c2e9.json",
+     "edge_id": "edge:08d3f2c7d448ffa8a2a3a4d7d42cdeb86c7530325ad62726db57205666fe319c",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01583",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/c9/fact-eppl-01583-c92c876c.json",
+     "edge_id": "edge:d3a42ad1abefde9953c43fd36fb6739f4779664860d50b51ac6dcc2a9aeade34",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2430",
+     "name": "officer_of",
+     "path": "graph/fact/8e/fact-f-s2430-8e72a464.json",
+     "edge_id": "edge:2330256190689a70bc3c7e2d52a5955880ef3c89babfde883a3307d4492564fb",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2431",
+     "name": "officer_of",
+     "path": "graph/fact/f3/fact-f-s2431-f38187b5.json",
+     "edge_id": "edge:421436cd6fc9893d3d367961399b7e30df5bf3f22f9f887ebc840d0de151c468",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:L-F14",
+ "type": "fact",
+ "name": "state_lobbying",
+ "md": "graph/fact/c5/fact-l-f14-c50b50f4.md",
+ "json": "graph/fact/c5/fact-l-f14-c50b50f4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c5/fact-l-f14-c50b50f4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:L-F14",
+  "name": "state_lobbying",
+  "observed_at": "2026-11-10",
+  "predicate": "state_lobbying",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29529",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Pacaso, Inc. is a registered CA lobbyist employer using Platinum Advisors, LLC (employers section) and Redwood Public Affairs (firms-section client list). Pacaso is also a named alleged client of Pedroza's unnamed consulting business (graph d45) — no lobbying-registration tie between Pacaso and Pedroza exists in the directory.",
+  "src": "https://prd.cdn.sos.ca.gov/Lobbying_Directory.pdf",
+  "subject": "company:pacaso",
+  "text": "Pacaso, Inc. is a registered CA lobbyist employer using Platinum Advisors, LLC (employers section) and Redwood Public Affairs (firms-section client list). Pacaso is also a named alleged client of Pedroza's unnamed consulting business (graph d45) — no lobbying-registration tie between Pacaso and Pedroza exists in the directory.",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-10",
+   "grade": "SOURCED",
+   "id": "L-F14",
+   "object": "Pacaso, Inc. is a registered CA lobbyist employer using Platinum Advisors, LLC (employers section) and Redwood Public Affairs (firms-section client list). Pacaso is also a named alleged client of Pedroza's unnamed consulting business (graph d45) — no lobbying-registration tie between Pacaso and Pedroza exists in the directory.",
+   "predicate": "state_lobbying",
+   "source": "https://prd.cdn.sos.ca.gov/Lobbying_Directory.pdf",
+   "subject": "company:pacaso"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:pacaso",
+     "name": "Pacaso",
+     "path": "graph/company/company-pacaso-3c201190.json",
+     "edge_id": "edge:3dd6273e5926d220750655be6198b8bc0c86965b263512499a1fd272414dd396",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,44 @@
+# matter, group 5e
+
+40 objects.
+
+- [9:30 AM Recess to the Napa County Housing Authority (NCHA) meeting (see NCHA Minutes).](matter-2017-01-10-9i-83eaf5fb-5e204471.md) `matter:2017-01-10-9i-83eaf5fb`
+- [Acting County Executive Officer requests the following actions regarding the 2021-22 Grand Jury Final Report: 1. Review and provide input of the proposed respon](matter-2022-08-09-22-1436-2f178b5a-5e3c8d27.md) `matter:2022-08-09-22-1436-2f178b5a`
+- [APPROVAL OF MINUTES REQUESTED ACTION: Approval of the April 17, 2023 regular meeting minutes.](matter-2023-06-26-23-1107-b56bc1ca-5e935fa0.md) `matter:2023-06-26-23-1107-b56bc1ca`
+- [Approve and authorize Agreement No. 240373B with The Regents of the University of California - Davis Campus Continuing and Professional Education for a contract](matter-2024-05-21-24-748-d0680a39-5e7861a0.md) `matter:2024-05-21-24-748-d0680a39`
+- [Approve HOME Program FY2012-13 Budget Adjustment](matter-2013-06-04-hist-8805-270268e5-5eabdd6e.md) `matter:2013-06-04-hist-8805-270268e5`
+- [Approve the Plans and Specifications for the “Mt. Veeder Road MPM 3.99, RDS 23-23”, authorization to advertise for sealed bids and opening of the bids at a time](matter-2024-04-09-24-471-6092a033-5e35cdd9.md) `matter:2024-04-09-24-471-6092a033`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (1 case) Closed se](matter-2015-01-13-15b-d0b29489-5e42f3e1.md) `matter:2015-01-13-15b-d0b29489`
+- [County Executive Officer requests two (2) appointments to the Napa County Child Care Planning Council of Darrell Eugene Whitacre in the Public Agency category w](matter-2015-08-25-6dd-7f39a562-5e561ac5.md) `matter:2015-08-25-6dd-7f39a562`
+- [County Executive Officer to present Napa County’s 2021 Annual Report.](matter-2022-03-08-22-501-dc901027-5e3c652c.md) `matter:2022-03-08-22-501-dc901027`
+- [Director of Housing & Homeless Services request the Board of Supervisors approve a waiver of the maximum purchase price of a home under the Proximity Workforce ](matter-2023-07-18-23-1268-7a83b5e4-5e93d414.md) `matter:2023-07-18-23-1268-7a83b5e4`
+- [Director of Library Services and Community Outreach requests authorization to accept a North Napa Rotary grant in the amount of $3,000 for the Baby Readers for ](matter-2016-01-26-6g-fdfb623d-5e761859.md) `matter:2016-01-26-6g-fdfb623d`
+- [Director of Library Services and Community Outreach requests the following regarding Fiscal Year 2023-2024 California Library Literacy Services (CLLS) allocatio](matter-2023-11-28-23-1829-088dbf00-5e12b4e8.md) `matter:2023-11-28-23-1829-088dbf00`
+- [Director of Public Works request the following actions regarding the Capell Valley Fire Station project: 1. Creation of a new Capital Improvement project (CIP) ](matter-2022-09-13-22-1683-014d666b-5ee3c233.md) `matter:2022-09-13-22-1683-014d666b`
+- [Director of Public Works requests acceptance of the 2015 Update to the Watershed Information Center and Conservancy (WICC) Board's Strategic Plan. Public Works ](matter-2015-03-03-9g-2e485387-5e8e87f2.md) `matter:2015-03-03-9g-2e485387`
+- [Director of Public Works requests approval of plans and specification for the “White-Sobelman Landslide Nuisance Abatement - 3435 Redwood Road Project,” RDS 21-](matter-2022-06-07-22-1105-9fa5adc4-5ed257aa.md) `matter:2022-06-07-22-1105-9fa5adc4`
+- [Director of Public Works requests approval of the following actions regarding the “Sheriff Office Condensers Repair Project”, PW 22-08 (Project 22033): 1. Award](matter-2022-06-21-22-1008-b8d8ea90-5e1e72a8.md) `matter:2022-06-21-22-1008-b8d8ea90`
+- [Director of Public Works requests approval the following easements necessary for the “Chiles Pope Bridge Replacement Project”, RDS 15-23: 1. Approval and author](matter-2023-01-24-22-2280-f6136671-5e7d72bd.md) `matter:2023-01-24-22-2280-f6136671`
+- [Director of Public Works requests the following actions related to the use of County Unincorporated Area Measure "A" funds: 1. Authorization to rescind the prev](matter-2015-03-03-6f-ab842630-5e978a3b.md) `matter:2015-03-03-6f-ab842630`
+- [matter:2015-09-15-6p-804c55d3](matter-2015-09-15-6p-804c55d3-5ec4a04a.md) `matter:2015-09-15-6p-804c55d3`
+- [matter:2015-11-03-6k-7802e9c1](matter-2015-11-03-6k-7802e9c1-5e2a2a9b.md) `matter:2015-11-03-6k-7802e9c1`
+- [matter:2017-01-10-6J](matter-2017-01-10-6j-5ebc8da1.md) `matter:2017-01-10-6J`
+- [matter:2017-01-31-6D](matter-2017-01-31-6d-5ed0ea06.md) `matter:2017-01-31-6D`
+- [matter:2017-07-11-3A](matter-2017-07-11-3a-5e40d7aa.md) `matter:2017-07-11-3A`
+- [matter:2017-09-12-10B](matter-2017-09-12-10b-5ee46150.md) `matter:2017-09-12-10B`
+- [matter:2017-11-21-6D](matter-2017-11-21-6d-5e60da60.md) `matter:2017-11-21-6D`
+- [matter:2019-01-15-6E](matter-2019-01-15-6e-5e211d1c.md) `matter:2019-01-15-6E`
+- [matter:2019-09-24-6O](matter-2019-09-24-6o-5e47226b.md) `matter:2019-09-24-6O`
+- [matter:2019-11-12-6J](matter-2019-11-12-6j-5ee92b8b.md) `matter:2019-11-12-6J`
+- [matter:2019-11-12-6P](matter-2019-11-12-6p-5e63743c.md) `matter:2019-11-12-6P`
+- [matter:2020-03-24-6B](matter-2020-03-24-6b-5e887e55.md) `matter:2020-03-24-6B`
+- [matter:2020-05-05-9C](matter-2020-05-05-9c-5e386721.md) `matter:2020-05-05-9C`
+- [matter:2020-06-23-6KK](matter-2020-06-23-6kk-5ebdf05e.md) `matter:2020-06-23-6KK`
+- [matter:2020-06-23-6NN](matter-2020-06-23-6nn-5ec7dd05.md) `matter:2020-06-23-6NN`
+- [matter:2021-07-20-21-594-a3088499](matter-2021-07-20-21-594-a3088499-5e6f537d.md) `matter:2021-07-20-21-594-a3088499`
+- [matter:2022-05-17-22-938-fbcabf50](matter-2022-05-17-22-938-fbcabf50-5ebaebe6.md) `matter:2022-05-17-22-938-fbcabf50`
+- [matter:2023-01-10-22-2327](matter-2023-01-10-22-2327-5e35d107.md) `matter:2023-01-10-22-2327`
+- [Proclamation "Mental Health Awareness Month"](matter-2014-05-20-hist-10283-12680b5d-5ea3f2b6.md) `matter:2014-05-20-hist-10283-12680b5d`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2015-07-21-9a-a3575827-5e2f813a.md) `matter:2015-07-21-9a-a3575827`
+- [Registrar of Voters and County Counsel request the following actions to appoint in lieu of election the qualified candidates to those special district boards in](matter-2015-11-24-6q-92b922ba-5e31dd33.md) `matter:2015-11-24-6q-92b922ba`
+- [Treasurer-Tax Collector requests the adoption of a Resolution adopting the “Napa County Policy Regarding the Submission of Claims for Excess Proceeds,” delegati](matter-2022-02-08-21-1429-a549c0ee-5e0ab7c2.md) `matter:2022-02-08-21-1429-a549c0ee`

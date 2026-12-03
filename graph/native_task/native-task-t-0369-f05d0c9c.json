@@ -1,0 +1,102 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "native-task:T-0369",
+ "type": "native_task",
+ "name": "Pedroza AT-02 | Registered Agent and Legal Role Mapping",
+ "md": "graph/native_task/native-task-t-0369-f05d0c9c.md",
+ "json": "graph/native_task/native-task-t-0369-f05d0c9c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/native_task/native-task-t-0369-f05d0c9c.json",
+ "aliases": [],
+ "record": {
+  "case_snapshot_ref": "sha256:d31444df3b36d78e38f62c1d6e739ef5355775d06540347c84069edb58882849",
+  "current_state": "taken",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:25:32.387Z",
+    "previous_hash": "fab89066a3bac638136e6ecd4b62e85937267e1c19a04fff2e2a62f00d4b4fb6",
+    "reason": "Reconcile current request and task evidence without changing underlying agency or native task states."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:40:15.554Z",
+    "previous_hash": "a4431fa5c24dfa08cd8efe929c1ecbbccc39bdd77e83bc97bf58ed34464a8fe7",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "native-task:T-0369",
+  "name": "Pedroza AT-02 | Registered Agent and Legal Role Mapping",
+  "native_id": "T-0369",
+  "owning_api": "/api/tasks/T-0369",
+  "owning_api_hash": "sha256:dbb1aaa88abc102ecc6bb270b0f90ae44908882bef7edfcf12b72c77446f0502",
+  "owning_api_verified_at": "2026-11-21T02:39:43Z",
+  "provenance": [
+   {
+    "locator": "T-0369",
+    "source_id": "source:build:native-tasks"
+   }
+  ],
+  "source": "build native task API",
+  "source_state_note": "Current state and November 20 evidence verified through the owning task API.",
+  "title": "Pedroza AT-02 | Registered Agent and Legal Role Mapping",
+  "type": "native_task",
+  "updated": "2026-11-21T02:39:41.159Z",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:9ddd8606d459db018c00a0a6eb72dbda8d6dca12936bc03ab65cd40995739411",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:d31444df3b36d78e38f62c1d6e739ef5355775d06540347c84069edb58882849",
+     "name": "Pedroza AT-02 | Registered Agent and Legal Role Mapping",
+     "path": "graph/source_content/e4/sha256-d31444df3b36d78e38f62c1d6e739ef5355775d06540347c84069-e465576d.json",
+     "edge_id": "edge:0be92cfdc49ce3c449940c555d405e18b2e8bd9bc0016f49334f40abd832c639",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "has_case_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:30c5983e4dd0a128be009fb29e149eadc2eb74f6cc48a2a1633b5cd1f997a2ba",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "linked_to_native_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:AT-02",
+     "name": "Verify documented commercial entity and registered-agent roles",
+     "path": "graph/protocol_task/protocol-task-task-at-02-9872cddf.json",
+     "edge_id": "edge:bac16653abaf5be6a959cf6512da8da66541ad4457c795c9bf45e58e11647899",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00142",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/a7/fact-eppl-00142-a7cdfbac.md",
+ "json": "graph/fact/a7/fact-eppl-00142-a7cdfbac.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a7/fact-eppl-00142-a7cdfbac.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00142",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8503",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> Vida Valiente",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:hayes-drumwright rel=member_of dst=company:vida-valiente",
+  "subject": "person:hayes-drumwright",
+  "text": "member_of -> Vida Valiente",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00142",
+   "object": "member_of -> Vida Valiente",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:hayes-drumwright rel=member_of dst=company:vida-valiente",
+   "subject": "person:hayes-drumwright"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:hayes-drumwright",
+     "name": "Hayes Drumwright",
+     "path": "graph/person/82/person-hayes-drumwright-828cce50.json",
+     "edge_id": "edge:3c19b5c567a80c6289c8029231470491df32fdc9bb0ae2602b2d0890bff18386",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

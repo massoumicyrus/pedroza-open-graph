@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1083",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/6a/fact-eorg-1083-6a109445.md",
+ "json": "graph/fact/6a/fact-eorg-1083-6a109445.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/6a/fact-eorg-1083-6a109445.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1083",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5693",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1313 MCDONALD AVENUE, SANTA ROSA, CA, 95404",
+  "src": "https://www.bizapedia.com/redwood-empire-disposal-inc.html | objects.jsonl id=company:redwood-empire-disposal props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:redwood-empire-disposal",
+  "text": "1313 MCDONALD AVENUE, SANTA ROSA, CA, 95404",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1083",
+   "object": "1313 MCDONALD AVENUE, SANTA ROSA, CA, 95404",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/redwood-empire-disposal-inc.html | objects.jsonl id=company:redwood-empire-disposal props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:redwood-empire-disposal"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:redwood-empire-disposal",
+     "name": "Redwood Empire Disposal",
+     "path": "graph/company/company-redwood-empire-disposal-2a85017d.json",
+     "edge_id": "edge:b9849d6b88244c2d251ae744812fc18df2cf0934df61adcaf688263f6586d9f7",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

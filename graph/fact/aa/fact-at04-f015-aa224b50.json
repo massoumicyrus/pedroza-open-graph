@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT04-F015",
+ "type": "fact",
+ "name": "spouse_income_from_ole",
+ "md": "graph/fact/aa/fact-at04-f015-aa224b50.md",
+ "json": "graph/fact/aa/fact-at04-f015-aa224b50.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/aa/fact-at04-f015-aa224b50.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:AT04-F015",
+  "name": "spouse_income_from_ole",
+  "observed_at": "2016-12",
+  "predicate": "spouse_income_from_ole",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29983",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "organization:ole-health",
+  "src": "RESOLVED (route: the filer's own Form 700s, not the 990s): Brenda Pedroza was hired by OLE Health Foundation/OLE Health in December 2016 as Giving Manager; Schedule C (every entry marked spouse's income) reports $10,001-$100,000 for 2016-2018 (title Major Gifts Officer in 2018) and OVER $100,000 every year 2019-2024 as Director of Philanthropy (the 2019 Annual prints her title as 'Executive Director'). Her absence from all 16 searched Form 990s is now explained: 990 Part VII lists only the filing organization's own officers/directors/key employees of that EIN, and her comp sits in Alfredo's sworn Schedule C instead. Prior AT-04 returns.md statement superseded by this fact. | Pedroza Form 700 statements, Schedule C spouse-income entries (all statements), via round2/05-form700 extraction; memory-verified 2026-11-10",
+  "subject": "person:brenda-pedroza",
+  "text": "organization:ole-health",
+  "type": "fact",
+  "value": {
+   "date": "2016-12",
+   "grade": "PRIMARY",
+   "id": "AT04-F015",
+   "object": "organization:ole-health",
+   "predicate": "spouse_income_from_ole",
+   "source": "RESOLVED (route: the filer's own Form 700s, not the 990s): Brenda Pedroza was hired by OLE Health Foundation/OLE Health in December 2016 as Giving Manager; Schedule C (every entry marked spouse's income) reports $10,001-$100,000 for 2016-2018 (title Major Gifts Officer in 2018) and OVER $100,000 every year 2019-2024 as Director of Philanthropy (the 2019 Annual prints her title as 'Executive Director'). Her absence from all 16 searched Form 990s is now explained: 990 Part VII lists only the filing organization's own officers/directors/key employees of that EIN, and her comp sits in Alfredo's sworn Schedule C instead. Prior AT-04 returns.md statement superseded by this fact. | Pedroza Form 700 statements, Schedule C spouse-income entries (all statements), via round2/05-form700 extraction; memory-verified 2026-11-10",
+   "subject": "person:brenda-llamas-pedroza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:brenda-pedroza",
+     "name": "Brenda Pedroza",
+     "path": "graph/person/3b/person-brenda-pedroza-3b825820.json",
+     "edge_id": "edge:ed49d3ab7d456209afe826dbd995b851e69511da418a5577b8c2e49c3b2da84a",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

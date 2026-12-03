@@ -1,0 +1,114 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:hewitt-conrad",
+ "type": "person",
+ "name": "person:hewitt-conrad",
+ "md": "graph/person/95/person-hewitt-conrad-95769723.md",
+ "json": "graph/person/95/person-hewitt-conrad-95769723.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/95/person-hewitt-conrad-95769723.json",
+ "aliases": [
+  "donor:conrad-hewitt"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:hewitt-conrad",
+  "kind": "person",
+  "name": "person:hewitt-conrad",
+  "props": {
+   "city": "Napa",
+   "employer": "None",
+   "merged_alias_ids": [
+    "donor:conrad-hewitt"
+   ],
+   "note": "County committee donor; printed forms: Conrad Hewitt; Hewitt, Conrad",
+   "occupation": "Retired",
+   "zip": "94558"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12534",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:868bc3a033042ba76e537931dd43177817e36a5d8d570c64202f385f9e4cce03",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:65677542a12a1e1ad71015e1094ab488dfe01469334e7675e584bfea10d15a91",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "temporal_proximity_90d": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "dec-2021-12-14-napa-21-1269",
+     "name": "PUBLIC HEARING 2:00 P.M. - 2 Hours (Walt Ranch Appeal) Consideration and possible action regarding an appeal filed by Center for Biological Diversity (Appellant",
+     "path": "graph/decision/dec-2021-12-14-napa-21-1269-20117cc5.json",
+     "edge_id": "edge:f86b72d960369785978255925739231c6e70f0cdb1c04ca924743bfeec7af3ff",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision:poppy-refi-2021-10-12",
+     "name": "Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 (332 Troon)",
+     "path": "graph/decision/decision-poppy-refi-2021-10-12-76e190f1.json",
+     "edge_id": "edge:2a2923dc87cc6e3b31b2d20d88d7b6e20c3b39a77d5ab033164b09597894cc68",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:AT01-F269",
+     "name": "alias_of",
+     "path": "graph/fact/e5/fact-at01-f269-e56a6396.json",
+     "edge_id": "edge:3a6b7d5780563507328b468f41ccb1def8c95e1688cb9cce5211b237c8d46c28",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EPPL-01737",
+     "name": "role_or_description",
+     "path": "graph/fact/a9/fact-eppl-01737-a9ecc49d.json",
+     "edge_id": "edge:939c36d5338d63fb67ba8b50777fc46304726e074e0e718968c34447a2f0e1c1",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:sha256:105a31d8b842f56d7e69457899ed89da1e06b6cfdfe2f82d648f1d6ad55509ed",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/1c/fact-sha256-105a31d8b842f56d7e69457899ed89da1e06b6cfdfe2f82d-1ca58786.json",
+     "edge_id": "edge:13a8ae416d41c7a10ae8ef4b746d140b752cca9f94bac0b15a83ae26dec408fd",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

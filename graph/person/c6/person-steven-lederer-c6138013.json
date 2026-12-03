@@ -1,0 +1,452 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:steven-lederer",
+ "type": "person",
+ "name": "Steven Lederer",
+ "md": "graph/person/c6/person-steven-lederer-c6138013.md",
+ "json": "graph/person/c6/person-steven-lederer-c6138013.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/c6/person-steven-lederer-c6138013.json",
+ "aliases": [
+  "person-steven-lederer",
+  "person:steve-lederer"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:steven-lederer",
+  "kind": "person",
+  "name": "Steven Lederer",
+  "props": {
+   "_sources": [
+    "population/05",
+    "laneE"
+   ],
+   "appearances_stories": "6",
+   "cluster": "waste-antitrust",
+   "confidence": "high",
+   "county_nexus": "",
+   "date": "2023-12-07",
+   "donor_or_financial_note": "—",
+   "edges": [
+    {
+     "note": "Airport sits inside Public Works",
+     "rel": "employed_by",
+     "to": "agency-napa-county-airport"
+    },
+    {
+     "note": "File 22-2044 is from Lederer as Director of Public Works",
+     "rel": "reported_by_staff",
+     "to": "decision-2022-atlantic-fbo-lease"
+    }
+   ],
+   "evidentiary_status": "sourced-multiple",
+   "lanes": [
+    "c"
+   ],
+   "merged_alias_ids": [
+    "person-steven-lederer",
+    "person:steve-lederer"
+   ],
+   "note": "Dual-hat node: Napa County Director of Public Works AND Manager of UVWMA — the staff official on both sides of the Upvalley franchise, and the named recipient/custodian for both DOJ subpoenas (county Public Works, Dec 7 2023; UVWMA, Jan 18 2024)",
+   "population_file": "population/05-waste-utilities.jsonl",
+   "priority_score": 70,
+   "process_basis": "The permanent staff node across every decision class in this aspect: airport leases, jail construction, roads. Officials rotate; the Director of Public Works authored or signed the paper for all of it",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B1-070",
+     "B5-094"
+    ],
+    "degree_out": [
+     {
+      "name": "Upper Valley Waste Management Agency",
+      "rel": "Manager",
+      "source_url": "https://services.napacounty.gov/AgendaNetDocs/Agendas/UVWMA/9-20-2021-Spe/6B.pdf"
+     },
+     {
+      "name": "Napa County Public Works",
+      "rel": "Director",
+      "source_url": "https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/3-2-2021-Spe/11A.pdf"
+     }
+    ],
+    "interests": [],
+    "links": [
+     {
+      "title": "Upper Valley Waste Management Agency agenda item 6B (Sep 20, 2021) — names Steven Lederer",
+      "type": "filing",
+      "url": "https://services.napacounty.gov/AgendaNetDocs/Agendas/UVWMA/9-20-2021-Spe/6B.pdf"
+     }
+    ],
+    "searches": [
+     "Steven Lederer Napa County UVWMA official documents name spelling"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   },
+   "role_in_network": "Public Works Director and UVWMA manager; addressee of Dec 7 subpoena; confirmed Feb 20 2024 deadline missed and extension granted",
+   "source": "PD Mar 1 2024; Waste Dive Feb 23 2024",
+   "sources": [
+    "https://napa.legistar.com/LegislationDetail.aspx?ID=6349207&GUID=1E004EFB-F9DC-4FAC-8F34-74B18243BDD9&Options=&Search=&FullText=1",
+    "https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/6-16-2020/6I.pdf",
+    "https://napa.legistar.com/LegislationDetail.aspx?ID=6605860&GUID=AE87ADBD-2C2A-4AD5-A89C-FEA22457DD2B&Options=&Search=&FullText=1"
+   ],
+   "value_basis": "Signing official on the airport RFP direction letters (2019), the sublease consents, the jail contract awards, and the Dec 2022 FBO agreement item; still Public Works Director in Apr 2024 (Measure U support item)",
+   "verification": "sourced"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:42",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "Director": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county-department-of-public-works",
+     "name": "Napa County Department of Public Works",
+     "path": "graph/agency/agency-napa-county-department-of-public-works-cff216d1.json",
+     "edge_id": "edge:674464edd41befab78c480a775fb491ec33e5d21b88cfe639500808a44d701fd",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "Director (since 2012)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county-department-of-public-works",
+     "name": "Napa County Department of Public Works",
+     "path": "graph/agency/agency-napa-county-department-of-public-works-cff216d1.json",
+     "edge_id": "edge:f2a46c4f5212fa56238f8b58bfc636e65245df0f15e6d4aba7336759daacd57f",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "Manager": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:a3c32faa1ce0a89d37e13410f4bb610c3882e7a967e33d56a0fd7446a3e7c3ea",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "contracted_with": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-wreco",
+     "name": "WRECO",
+     "path": "graph/organization/b0/org-wreco-b0408ac4.json",
+     "edge_id": "edge:3bf424763ab2f240a865ef491ab74f4ec3ee954219969740287a07d7d3cc7969",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "director_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county-department-of-public-works",
+     "name": "Napa County Department of Public Works",
+     "path": "graph/agency/agency-napa-county-department-of-public-works-cff216d1.json",
+     "edge_id": "edge:779910dec06b46d4f4387dc0c627b78b3c0619775a29b9887e356c55bfe7a186",
+     "evidence_status": "sourced"
+    }
+   ]
+  },
+  "director_of_public_works_2012_to_2025": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-airport",
+     "name": "Napa County Airport (KAPC) - Public Works division",
+     "path": "graph/agency/agency-napa-county-airport-8886836d.json",
+     "edge_id": "edge:2d7f7403c048c862ebd85069349233c2767b2cee4691459aa97c468a21353b97",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "directs": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county-department-of-public-works",
+     "name": "Napa County Department of Public Works",
+     "path": "graph/agency/agency-napa-county-department-of-public-works-cff216d1.json",
+     "edge_id": "edge:0e714ce25e6ee5a9d177928a8f47332b1476d39ae06f1ba2fd2e336ef940070f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "employed_by": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "agency-napa-county-airport",
+     "name": "Napa County Airport (KAPC) - Public Works division",
+     "path": "graph/agency/agency-napa-county-airport-8886836d.json",
+     "edge_id": "edge:4cc999a2051030a6615bf2f90d248ff0993dfa3911d80a8962a0f8e632217e06",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "agency:napa-county-department-of-public-works",
+     "name": "Napa County Department of Public Works",
+     "path": "graph/agency/agency-napa-county-department-of-public-works-cff216d1.json",
+     "edge_id": "edge:6fe9cce0aee78d1b2c66963c3999422016a7c9c3aafd18245e7b6f93c597ec78",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "managed": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:7c00884130fa29adeed2c467971af9ceee2fd6802521b1f4a11f88b00e2c7b15",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "manager_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:b74ad35aada1f252b34895549d6869cf4c139ca6cfcaaa1b3056c1aca5d9c5de",
+     "evidence_status": "sourced"
+    }
+   ]
+  },
+  "manager_of; confirmed Feb 20 2024 waste deadline missed, extension obtained, joint production expected Mar 2024": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:bf36155865ecf2e9fe83ee351e84173f2faf7ab9d2ff564ac9af2985d0f2e7a6",
+     "evidence_status": "RECIPIENT STATEMENT"
+    }
+   ]
+  },
+  "named_in": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "case:doj-antitrust-subpoena-napa-pw-2023-12-07",
+     "name": "case:doj-antitrust-subpoena-napa-pw-2023-12-07",
+     "path": "graph/case/case-doj-antitrust-subpoena-napa-pw-2023-12-07-de91dba6.json",
+     "edge_id": "edge:2a22c2257d445eb716f1dae943353ba391ec0b3bc6f63095434cef91feaf43d5",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "case:doj-antitrust-subpoena-uvwma-2024-01-18",
+     "name": "case:doj-antitrust-subpoena-uvwma-2024-01-18",
+     "path": "graph/case/case-doj-antitrust-subpoena-uvwma-2024-01-18-e0c960c6.json",
+     "edge_id": "edge:759a6a80903f698fa3255ca610cf3674efeae46b0fb72094f4a1910e6b36eef4",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "related_subpoena_context_press_reported": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "instrument:uvwma-antitrust-subpoena-2024-01-18",
+     "name": "instrument:uvwma-antitrust-subpoena-2024-01-18",
+     "path": "graph/instrument/instrument-uvwma-antitrust-subpoena-2024-01-18-aa238efa.json",
+     "edge_id": "edge:a36a7c17bc8222f7d526d349ea9c0c8aac8f9dcfc3620fc754124a771576c840",
+     "evidence_status": "SOURCED (press)"
+    }
+   ]
+  },
+  "reported_by_staff": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2022-atlantic-fbo-lease",
+     "name": "Atlantic Aviation (Napa Jet Center, Inc.) FBO ground lease, license and operating agreement No. 230232B (30 yrs + 2x5 options)",
+     "path": "graph/decision/decision-2022-atlantic-fbo-lease-90ea5aa4.json",
+     "edge_id": "edge:cc4c9d81316fad9d1c18aa3fc42d9061e280231be4e642883f896e6434247dbf",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "subpoena_addressee": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:us-doj-antitrust-division",
+     "name": "org:us-doj-antitrust-division",
+     "path": "graph/org/org-us-doj-antitrust-division-a1cfcf38.json",
+     "edge_id": "edge:b8dab8c16c92e3aa8cbf085565667ec04121348b130661a4295c219a411a558b",
+     "evidence_status": "PRESS-READING"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 9,
+   "listed": 9,
+   "items": [
+    {
+     "id": "fact:AT05-F008",
+     "name": "role_in_network",
+     "path": "graph/fact/e8/fact-at05-f008-e8579c00.json",
+     "edge_id": "edge:a76d437be5f5cebbb7b1867ac5748e388bb4d5f428a0f7d89bdf4b9e6a2c839a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EAUD-F30",
+     "name": "signature_census_not_executed",
+     "path": "graph/fact/9d/fact-eaud-f30-9d5b4fca.json",
+     "edge_id": "edge:0c7e951b560aee855f275f14adf0ffe0f02cab63b164309ca262405c7af31a3b",
+     "evidence_status": "CORPUS-CARRIED"
+    },
+    {
+     "id": "fact:EP-F0222",
+     "name": "press_claim_e4",
+     "path": "graph/fact/5a/fact-ep-f0222-5aacc69b.json",
+     "edge_id": "edge:5ae39adfd8a6698aa89ea0cea1feeae051b138f9f74674d2e4a3725ffca7c07a",
+     "evidence_status": "CONFIRMED"
+    },
+    {
+     "id": "fact:EPPL-00052",
+     "name": "role_or_description",
+     "path": "graph/fact/e8/fact-eppl-00052-e85e44f8.json",
+     "edge_id": "edge:2e30adfa4888ddb99c1d952c306938d7164e40779be67699871d3614a3e766b0",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00053",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/09/fact-eppl-00053-0964c402.json",
+     "edge_id": "edge:2f6466ce51272649d4180bb9a31c15688402891d92de8acb39a43d8ce455e8fa",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00251",
+     "name": "role_in_network",
+     "path": "graph/fact/9e/fact-eppl-00251-9ef1479e.json",
+     "edge_id": "edge:b1cd5e8de0f5e124771529555be399e6538c22e703d94fba9d04845bfe974b06",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00252",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/d3/fact-eppl-00252-d3c6cb8a.json",
+     "edge_id": "edge:fa76c9d4ffc6a8bf604d84d4145f4a016db5f01c1a56e9e4472725b4cc5eb960",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EW-058",
+     "name": "doj_antitrust_subpoena_2023",
+     "path": "graph/fact/5c/fact-ew-058-5c871a7f.json",
+     "edge_id": "edge:d0c44acb4e59376012a7693622f7c3e100cf94bb2fff607be0b69cc14150e60e",
+     "evidence_status": "PRESS-READING"
+    },
+    {
+     "id": "fact:sha256:15a1c897cd02916486a9a0b07d6920ff9e9c2da94845814ce7065d666b31afc0",
+     "name": "fact:sha256:15a1c897cd02916486a9a0b07d6920ff9e9c2da94845814ce7065d666b31afc0",
+     "path": "graph/fact/df/fact-sha256-15a1c897cd02916486a9a0b07d6920ff9e9c2da94845814c-df5c9dcb.json",
+     "edge_id": "edge:1304953edcc536937864d44d131dae584246735990d7f3aaf49b2891627e307d",
+     "evidence_status": "SINGLE-SOURCE"
+    }
+   ]
+  },
+  "agency_manager": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:0fad64782ba3ed47e6c5e2e4e7c928483c848c4582dcfebb99148baa647ebc5c",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "directed_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county-department-of-public-works",
+     "name": "Napa County Department of Public Works",
+     "path": "graph/agency/agency-napa-county-department-of-public-works-cff216d1.json",
+     "edge_id": "edge:169da7a0d609b26b8d5096a95b6df8146c22bd01b72a4f3fba2de8cccf8275d1",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "director of public works": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county-department-of-public-works",
+     "name": "Napa County Department of Public Works",
+     "path": "graph/agency/agency-napa-county-department-of-public-works-cff216d1.json",
+     "edge_id": "edge:6a49fd464ae712a2f23beb9fc61761363dd13c9e58f58e245f7d3da7b4e01d81",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "managed_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:bec0c72f9bff72a0b8623105ea4c57b04083660cd66f3da6f750c25093f6b577",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "served_on": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "instrument:public-works-antitrust-subpoena-2023-12-07",
+     "name": "DOJ Antitrust Division subpoena to Napa County Public Works (attn. Steven Lederer), 2023-12-07",
+     "path": "graph/subpoena/instrument-public-works-antitrust-subpoena-2023-12-07-188e8b1f.json",
+     "edge_id": "edge:3a20a13d09afcccafeebf1426869a9e54b770feac60c7674c196e66b711fc126",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "about_this_file": "Rows read from one spreadsheet tab. Each row is a source_observation (where it was read) joined to its source_value (the cell values). Row ids are the graph ids.",
+ "source_id": "document:sha256:da5c279c6a0127dc633dd80cc674aea23a8bd9dfb51f3eb107ae782a30fdf9db",
+ "source": {
+  "id": "document:sha256:da5c279c6a0127dc633dd80cc674aea23a8bd9dfb51f3eb107ae782a30fdf9db",
+  "observed_at": "2026-11-16T11:46:29.755Z",
+  "original_bytes": 44025,
+  "original_sha256": "da5c279c6a0127dc633dd80cc674aea23a8bd9dfb51f3eb107ae782a30fdf9db",
+  "provenance": [
+   {
+    "capture_file": "/var/lib/misc-sheets/napa-agendanet-bos-queries-20261116.jsonl",
+    "capture_line": 311,
+    "observed_at": "2026-11-16T11:46:29.755Z",
+    "query_capture_id": "source_observation:agendanet:BOS:capture:d53d009e4c5b54d9bc4c7a24",
+    "sha256": "da5c279c6a0127dc633dd80cc674aea23a8bd9dfb51f3eb107ae782a30fdf9db",
+    "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search"
+   }
+  ],
+  "retrieval_state": "verified_original_bytes",
+  "source_system": "AgendaNet",
+  "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search",
+  "src": "https://app.napacounty.gov/AgendaNetSearch?handler=Search",
+  "title": "Official AgendaNet response da5c279c6a01",
+  "type": "document",
+  "visibility": "public"
+ },
+ "rows": [
+  {
+   "row": null,
+   "id": "source_observation:agendanet:BOS:item:4013",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "BOS",
+    "date": "2006-03-21T00:00:00",
+    "date_semantics": "AgendaDate is the recorded agenda date, not an application filing, completeness, approval or final decision date.",
+    "evidence_status": "official_source_record",
+    "fields": {
+     "Agency": "Board of Supervisors",
+     "AgendaDate": "2006-03-21T00:00:00",
+     "Category": "SET MATTERS OR PUBLIC HEARINGS",
+     "Department": "Conservation, Development & Planning ",
+     "ID": 4013,
+     "Subject": "Public Hearing - Home Occ/Ag Proc Ord"
+    },
+    "interpretation": "Original historical agenda index row. Preserve31 null fields as not supplied in this response; do not infer votes, participation, approvals, ownership, beneficiaries, outcomes or timing.",
+    "name": "Public Hearing - Home Occ/Ag Proc Ord",
+    "provenance": [
+     {
+      "capture_file": "/var/lib/misc-sheets/napa-agendanet-bos-queries-20261116.jsonl",
+      "capture_line": 311,
+      "index_path": "/var/lib/misc-sheets/napa-agendanet-bos-index-20261116.json",
+      "index_row_index": 2255,
+      "locator": "embedded data[43]; ID=4013",
+      "observed_at": "2026-11-16T11:46:29.755Z",
+      "query_capture_id": "source_observation:agendanet:BOS:capture:d53d009e4c5b54d9bc4c7a24",
+      "source_id": "document:sha256:da5c279c6a0127dc633dd80cc674aea23a8bd9dfb51f3eb107ae782a30fdf9db",
+      "source_row_index": 43,
+      "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search"
+     }
+    ],
+    "record_kind": "historical_agenda_item",
+    "source_agency_abbr": "BOS",
+    "source_record_id": 4013,
+    "source_system": "AgendaNet",
+    "src": "https://app.napacounty.gov/AgendaNetSearch/ItemView/4013",
+    "title": "Public Hearing - Home Occ/Ag Proc Ord"
+   }
+  }
+ ]
+}

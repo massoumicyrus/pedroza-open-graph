@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-6j-b3240622",
+ "type": "matter",
+ "name": "Director of Public Works requests approval of and authorization for the Chair to sign an agreement with the Napa County Resource Conservation District for a max",
+ "md": "graph/matter/80/matter-2015-07-14-6j-b3240622-8049a09f.md",
+ "json": "graph/matter/80/matter-2015-07-14-6j-b3240622-8049a09f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/80/matter-2015-07-14-6j-b3240622-8049a09f.json",
+ "aliases": [
+  "matter:2015-07-14-6J"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-6j-b3240622",
+  "kind": "matter",
+  "name": "Director of Public Works requests approval of and authorization for the Chair to sign an agreement with the Napa County Resource Conservation District for a maximum of $65,000 for the term July 1, 201",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "6J",
+   "merged_alias_ids": [
+    "matter:2015-07-14-6J"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12993",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:66d05fce6ac048dfb74e1add59152bb83a633ffa7d331f65184e553da49f1b93",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00233",
+     "name": "board_action_recorded",
+     "path": "graph/fact/ea/fact-r2evote-00233-eabf8153.json",
+     "edge_id": "edge:735d98cdfaa71740b0f7f9a1b1a0f7d7b9f22f3df1500a6731b6dd861a3ee243",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00234",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/3d/fact-r2evote-00234-3d18c8da.json",
+     "edge_id": "edge:f3fb4c496311c3e350d6e127da9c41f8c0b6cd61e12316a0b876d01e0c4b87c6",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:87f00f99e9c4c07f7aba49f03f5b8442a633e61fca25d6b778a8e3b8ca33643e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:276d3d98e65149589199bf7a05836b8781359a06755ad10335f488bd9a292fce",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

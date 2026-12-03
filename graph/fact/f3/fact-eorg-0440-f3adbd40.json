@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0440",
+ "type": "fact",
+ "name": "agent_for_service",
+ "md": "graph/fact/f3/fact-eorg-0440-f3adbd40.md",
+ "json": "graph/fact/f3/fact-eorg-0440-f3adbd40.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f3/fact-eorg-0440-f3adbd40.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0440",
+  "name": "agent_for_service",
+  "observed_at": "",
+  "predicate": "agent_for_service",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5050",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "MARTHA AREVALOS",
+  "src": "https://www.bizapedia.com/catholic-charities-of-the-diocese-of-stockton.html | objects.jsonl id=organization:catholic-charities props.sos_* (match=AMBIGUOUS)",
+  "subject": "organization:catholic-charities",
+  "text": "MARTHA AREVALOS",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0440",
+   "object": "MARTHA AREVALOS",
+   "predicate": "agent_for_service",
+   "source": "https://www.bizapedia.com/catholic-charities-of-the-diocese-of-stockton.html | objects.jsonl id=organization:catholic-charities props.sos_* (match=AMBIGUOUS)",
+   "subject": "organization:catholic-charities"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:catholic-charities",
+     "name": "Catholic Charities",
+     "path": "graph/organization/8d/organization-catholic-charities-8d3a14e6.json",
+     "edge_id": "edge:9daa68564dea4b585ff54e32fa49f42341decf67eee0b490ebe5a9fc295945f7",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

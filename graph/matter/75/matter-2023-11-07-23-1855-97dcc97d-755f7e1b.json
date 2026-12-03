@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2023-11-07-23-1855-97dcc97d",
+ "type": "matter",
+ "name": "Presentation of a Proclamation to be received by Napa County Clerk of the Board Neha Hoskins, recognizing November 27 - December 1, 2023 as “Clerk of the Board ",
+ "md": "graph/matter/75/matter-2023-11-07-23-1855-97dcc97d-755f7e1b.md",
+ "json": "graph/matter/75/matter-2023-11-07-23-1855-97dcc97d-755f7e1b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/75/matter-2023-11-07-23-1855-97dcc97d-755f7e1b.json",
+ "aliases": [
+  "matter:2023-11-07-23-1855"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2023-11-07-23-1855-97dcc97d",
+  "kind": "matter",
+  "name": "Presentation of a Proclamation to be received by Napa County Clerk of the Board Neha Hoskins, recognizing November 27 - December 1, 2023 as “Clerk of the Board of Supervisors Week.”",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2023-11-07",
+   "file": "23-1855",
+   "merged_alias_ids": [
+    "matter:2023-11-07-23-1855"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=7956&GUID=90F4D3BC-5BDA-4740-855F-21AE74270082"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:17336",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:0dd1bdba6048729b39a9d19335e6aedc494626716d9aab96d32d826b5f8ec04e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06869",
+     "name": "board_action_recorded",
+     "path": "graph/fact/61/fact-r2evote-06869-61f6ae42.json",
+     "edge_id": "edge:de1df6f0c4426179871037271d4d47f7ace44b93aca259306c4731525ea08e57",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06870",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/84/fact-r2evote-06870-84f89ad7.json",
+     "edge_id": "edge:2296171c604b74cb80c3065b190b397b50b413e8be30280bccccc1f857623806",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:590064119476b099013b235951aa5dd84393f1e2fe322a66e48fae4b6fc6d564",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:dcce99500772d84ded2237e53f10263c35b14f4e0ca3a6795519b52fd9c4b21d",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

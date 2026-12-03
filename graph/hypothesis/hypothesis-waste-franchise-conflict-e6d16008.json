@@ -1,0 +1,73 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "hypothesis:waste-franchise-conflict",
+ "type": "hypothesis",
+ "name": "Waste franchise path (UVWMA / Upper Valley Disposal -> Waste Connections) — conflict",
+ "md": "graph/hypothesis/hypothesis-waste-franchise-conflict-e6d16008.md",
+ "json": "graph/hypothesis/hypothesis-waste-franchise-conflict-e6d16008.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/hypothesis/hypothesis-waste-franchise-conflict-e6d16008.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "hypothesis:waste-franchise-conflict",
+  "kind": "hypothesis",
+  "name": "Waste franchise path (UVWMA / Upper Valley Disposal -> Waste Connections) — conflict",
+  "props": {
+   "source": "AT-07",
+   "statement": "The consent was given to a transaction the DOJ Antitrust Division later investigated for bid-rigging exposure, seeking bid/proposal records back to Jan 2019 — i.e., covering the period of the consent."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12563",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "hypothesis",
+  "visibility": "public"
+ },
+ "out": {
+  "alternative_explanation_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "path:waste-franchise",
+     "name": "Waste franchise path (UVWMA / Upper Valley Disposal -> Waste Connections)",
+     "path": "graph/material_path/path-waste-franchise-29e71fc6.json",
+     "edge_id": "edge:84dc2380dbda58c9b77d0b3fc828c8b318ae97906690502f29d5abed481d02c4",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:AT07-F016",
+     "name": "supporting_evidence",
+     "path": "graph/fact/0e/fact-at07-f016-0e5c6c9d.json",
+     "edge_id": "edge:e0dbc247c9239a0984d036286a44a1234b142164f5e02e9982895b612e01c66f",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:AT07-F017",
+     "name": "supporting_evidence",
+     "path": "graph/fact/b9/fact-at07-f017-b960ddd6.json",
+     "edge_id": "edge:9b0e9accd454fb76c25040a91f2c87522ae26025cd0f540d5e6e1145bf74d105",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:AT07-F018",
+     "name": "contrary_evidence",
+     "path": "graph/fact/f7/fact-at07-f018-f7283b89.json",
+     "edge_id": "edge:c4d88f971ca1e928931b9f8ee3f333f6e8df7a8bb11ddee9a129b049ad8daaed",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

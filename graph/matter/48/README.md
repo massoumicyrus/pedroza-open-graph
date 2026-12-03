@@ -1,0 +1,41 @@
+# matter, group 48
+
+37 objects.
+
+- [8:00 AM Special Meeting - Closed Session PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Corrections](matter-2021-06-22-21-475-804eb5e7-489d2e3f.md) `matter:2021-06-22-21-475-804eb5e7`
+- [9:00 AM PUBLIC HEARING Continuation of Fiscal Year 2017-2018 Recommended Budget Hearings in accordance with the Fiscal Year 2017-2018 Recommended Budget Hearing](matter-2017-06-13-9a-614439c0-486e3c65.md) `matter:2017-06-13-9a-614439c0`
+- [9:25 AM PUBLIC HEARING Consideration and possible direction regarding an appeal filed by Oakville Winery, LLC to a decision by the Napa County Planning Commissi](matter-2018-08-14-9b-efc0bb5b-487f356e.md) `matter:2018-08-14-9b-efc0bb5b`
+- [City of Napa Post-Earthquake Status Report](matter-2014-09-16-hist-11378-0575c445-48be11e2.md) `matter:2014-09-16-hist-11378-0575c445`
+- [Commissioner Appreciation for Deborah Macdonald](matter-2014-10-21-hist-11440-848d047d-48c7ec72.md) `matter:2014-10-21-hist-11440-848d047d`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Napa County v. John Alex Bremer and Laura Joyce Bremer](matter-2018-08-21-15a-2d984d74-4820ff8b.md) `matter:2018-08-21-15a-2d984d74`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 1435 North Oak Street, Calistoga, California Agency Negotiator: Elizabeth H](matter-2017-03-21-15b-4378b0bc-488ee236.md) `matter:2017-03-21-15b-4378b0bc`
+- [County Executive Officer requests approval of and authorization for the Chair to sign an agreement with MGT for America for a maximum amount of $30,000 per fisc](matter-2015-11-03-6m-9db69f53-48c690c4.md) `matter:2015-11-03-6m-9db69f53`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign an Agreement with the California Department of Public Health ](matter-2020-05-19-6g-103b26e2-48bff485.md) `matter:2020-05-19-6g-103b26e2`
+- [Director of Housing & Intergovernmental Affairs requests approval of and authorization for the Vice](matter-2015-12-08-6g-382d9dfd-4876ce17.md) `matter:2015-12-08-6g-382d9dfd`
+- [Director of Library Services and Community Outreach requests the following actions regarding the Yountville Branch: 1. Approval of and authorization for the Cha](matter-2015-05-19-6n-0837e48d-480abe68.md) `matter:2015-05-19-6n-0837e48d`
+- [Director of Public Works requests acceptance of a donation in the amount of $1,000 from Susan Wenner to the Napa County Animal Shelter and approval for the Chai](matter-2022-01-25-21-1457-8311d29f-48060ccd.md) `matter:2022-01-25-21-1457-8311d29f`
+- [Director of Public Works requests approval of the following Budget Transfer regarding the “Building 4 Roof Project”, PW 23-01 (4/5 vote required): 1. Increase a](matter-2022-08-23-22-1543-1f00f875-48538ebf.md) `matter:2022-08-23-22-1543-1f00f875`
+- [Director of Public Works requests the following: 1. Approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 200227B with GHD, Inc.,](matter-2021-06-08-21-278-899ce65c-48020c44.md) `matter:2021-06-08-21-278-899ce65c`
+- [Golf Course Use of Operating Reserves for FY 12/13](matter-2012-12-04-hist-8193-40e0d838-488dac61.md) `matter:2012-12-04-hist-8193-40e0d838`
+- [Grant authorization to apply for and accept U.S. Department of Housing & Urban Development Fiscal Year 2024 Continuum of Care Program Annual Funding Competition](matter-2024-09-10-24-1378-c36f11aa-4859dde0.md) `matter:2024-09-10-24-1378-c36f11aa`
+- [Interim County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, ](matter-2023-01-10-23-0047-1c73d120-48d48e94.md) `matter:2023-01-10-23-0047-1c73d120`
+- [Kay Altizer](matter-2019-08-27-10a-df6a109a-4887dcc3.md) `matter:2019-08-27-10a-df6a109a`
+- [matter:2016-03-01-9B](matter-2016-03-01-9b-48cfe836.md) `matter:2016-03-01-9B`
+- [matter:2017-09-26-6FF](matter-2017-09-26-6ff-48c3b5f9.md) `matter:2017-09-26-6FF`
+- [matter:2017-10-24-6W](matter-2017-10-24-6w-48b07e10.md) `matter:2017-10-24-6W`
+- [matter:2017-11-21-3A](matter-2017-11-21-3a-481fa089.md) `matter:2017-11-21-3A`
+- [matter:2018-01-23-6B](matter-2018-01-23-6b-48d5de4a.md) `matter:2018-01-23-6B`
+- [matter:2019-07-09-6JJ](matter-2019-07-09-6jj-484cab1d.md) `matter:2019-07-09-6JJ`
+- [matter:2019-08-20-6A](matter-2019-08-20-6a-48116844.md) `matter:2019-08-20-6A`
+- [matter:2020-01-28-6B](matter-2020-01-28-6b-48b8b18b.md) `matter:2020-01-28-6B`
+- [matter:2020-02-11-6AA](matter-2020-02-11-6aa-48ae5173.md) `matter:2020-02-11-6AA`
+- [matter:2020-06-09-6H](matter-2020-06-09-6h-48c5338e.md) `matter:2020-06-09-6H`
+- [matter:2021-11-02-21-972-59714285](matter-2021-11-02-21-972-59714285-48b446fd.md) `matter:2021-11-02-21-972-59714285`
+- [matter:2021-11-16-21-975-a4f92ada](matter-2021-11-16-21-975-a4f92ada-482db5f2.md) `matter:2021-11-16-21-975-a4f92ada`
+- [matter:2022-07-12-22-1178-d9b46ea5](matter-2022-07-12-22-1178-d9b46ea5-4822c648.md) `matter:2022-07-12-22-1178-d9b46ea5`
+- [matter:2023-06-13-23-1002-5c4d02bf](matter-2023-06-13-23-1002-5c4d02bf-48c61574.md) `matter:2023-06-13-23-1002-5c4d02bf`
+- [matter:2024-08-06-24-1255-47594160](matter-2024-08-06-24-1255-47594160-4828f39d.md) `matter:2024-08-06-24-1255-47594160`
+- [Oak Leaf Ranch II - Final Map](matter-2013-05-07-hist-8748-1014480a-486a9cda.md) `matter:2013-05-07-hist-8748-1014480a`
+- [Paramedic, Lake Park and River Park Estates Maintenance Districts Tax Rates ,](matter-2014-06-17-hist-10326-dd41cf40-480f6c22.md) `matter:2014-06-17-hist-10326-dd41cf40`
+- [Presentation of a Proclamation to Dr. Ronald Kraft, President/Superintendent of Napa Valley College, declaring April 2019 as Napa Valley College District Month ](matter-2019-04-16-4a-5827d869-48e91ae1.md) `matter:2019-04-16-4a-5827d869`
+- [Presentation of a Proclamation to Michele Grupe, Executive Director of Cope Family Center and Co-Chair of the Napa County Child Abuse Prevention Council (CAPC),](matter-2023-04-18-23-0581-8d2f531a-48eb3cf9.md) `matter:2023-04-18-23-0581-8d2f531a`

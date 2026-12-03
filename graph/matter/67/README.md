@@ -1,0 +1,42 @@
+# matter, group 67
+
+38 objects.
+
+- [10:00 AM Director of Public Works request that the Napa County Board of Supervisors receive a presentation on SB 1383 Organic Waste Diversion.](matter-2020-10-20-9c-e93f87e9-67cca478.md) `matter:2020-10-20-9c-e93f87e9`
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2017-05-09-9g-e655cbba-67264df5.md) `matter:2017-05-09-9g-e655cbba`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2017-02-07-9a-d72b45fa-672190f6.md) `matter:2017-02-07-9a-d72b45fa`
+- [Acting Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2015-07-14-4a-16e3340a-6748f296.md) `matter:2015-07-14-4a-16e3340a`
+- [Approve and authorize Agreement No. 240310B with Imperial County Office of Education (“ICOE”) to provide Internet service of up to1gbps (1 gigabit per second) t](matter-2024-03-12-24-384-2934c1fa-67f0bb25.md) `matter:2024-03-12-24-384-2934c1fa`
+- [Chief Information Officer requests establishment of capital assets for Dell Compellent storage and Storserver backup financed through capital leases. (4/5 vote ](matter-2016-09-20-6i-e1a6e7ef-6777b0de.md) `matter:2016-09-20-6i-e1a6e7ef`
+- [Clerk of the Board requests approval of minutes from the November 7, 2023 regular meeting.](matter-2023-11-28-23-1913-95fc33fb-6770829c.md) `matter:2023-11-28-23-1913-95fc33fb`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (3 cases) Closed s](matter-2016-02-02-15a-52975bc5-67ba24be.md) `matter:2016-02-02-15a-52975bc5`
+- [CONSENT ITEMS](matter-2022-02-01-x-0c6f791d-678a630c.md) `matter:2022-02-01-x-0c6f791d`
+- [Consider Ordinance amending NMC Chapter 1.08 and Policy Resolution No. 32 to adopt procedures for submitting ballot arguments.](matter-2014-06-17-hist-11012-1b6ace24-67cd560f.md) `matter:2014-06-17-hist-11012-1b6ace24`
+- [County Counsel requests approval of and authorization for the](matter-2016-12-06-6k-01b49177-679b6812.md) `matter:2016-12-06-6k-01b49177`
+- [County Executive Officer requests authorization for the Auditor-Controller to pay two invoices from Queen of the Valley Medical Center in the amount of $32,835.](matter-2021-06-22-21-590-fca1d3d7-67f8b577.md) `matter:2021-06-22-21-590-fca1d3d7`
+- [Declare elected those persons under its jurisdiction based on the certified results of the March 5, 2024 Primary Election. (No Fiscal Impact)](matter-2024-04-23-24-602-042353c7-67d4ebb1.md) `matter:2024-04-23-24-602-042353c7`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 3 to Agreement No. 170735B with James Richard G](matter-2022-05-17-22-960-97c28efd-67e783b7.md) `matter:2022-05-17-22-960-97c28efd`
+- [Director of Housing and Intergovernmental Affairs and](matter-2015-05-12-9h-e11d9945-671ac137.md) `matter:2015-05-12-9h-e11d9945`
+- [Director of Library Services and Community Outreach requests the following related to the Integrated Library System: 1. Approval of and authorization for the Pu](matter-2015-08-25-6m-1120ed1f-6716010f.md) `matter:2015-08-25-6m-1120ed1f`
+- [Director of Public Works requests approval of a Budget Transfer increasing appropriations in the Property Management-Custodial (Fund 4300, Org 4300005) budget w](matter-2022-08-09-22-1487-503bfa17-67e2e226.md) `matter:2022-08-09-22-1487-503bfa17`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-07-19-6d-a47f3bf0-67ef6fcd.md) `matter:2016-07-19-6d-a47f3bf0`
+- [Interview and Appointment to the Planning Commission](matter-2013-05-07-hist-8765-48955cba-676b9195.md) `matter:2013-05-07-hist-8765-48955cba`
+- [matter:2013-04-02-hist-8558-d0a3fe3a](matter-2013-04-02-hist-8558-d0a3fe3a-67b7e7ae.md) `matter:2013-04-02-hist-8558-d0a3fe3a`
+- [matter:2015-01-06-10E](matter-2015-01-06-10e-67df0e03.md) `matter:2015-01-06-10E`
+- [matter:2016-01-26-6A](matter-2016-01-26-6a-670b9566.md) `matter:2016-01-26-6A`
+- [matter:2016-11-08-10B](matter-2016-11-08-10b-67119c89.md) `matter:2016-11-08-10B`
+- [matter:2017-01-10-6D](matter-2017-01-10-6d-67e21ad7.md) `matter:2017-01-10-6D`
+- [matter:2017-02-07-6K](matter-2017-02-07-6k-67e6d498.md) `matter:2017-02-07-6K`
+- [matter:2017-02-28-6T](matter-2017-02-28-6t-67dad409.md) `matter:2017-02-28-6T`
+- [matter:2017-03-07-3A](matter-2017-03-07-3a-6700d386.md) `matter:2017-03-07-3A`
+- [matter:2018-05-18-6E](matter-2018-05-18-6e-67173ec2.md) `matter:2018-05-18-6E`
+- [matter:2020-08-11-6E](matter-2020-08-11-6e-6721b36b.md) `matter:2020-08-11-6E`
+- [matter:2020-09-01-4a-d9bb8a29](matter-2020-09-01-4a-d9bb8a29-678744ca.md) `matter:2020-09-01-4a-d9bb8a29`
+- [matter:2023-06-27-23-0863-742a64fd](matter-2023-06-27-23-0863-742a64fd-6773eafc.md) `matter:2023-06-27-23-0863-742a64fd`
+- [matter:2024-09-10-24-1301-acf47a5e](matter-2024-09-10-24-1301-acf47a5e-67ef90b0.md) `matter:2024-09-10-24-1301-acf47a5e`
+- [matter:2024-10-15-24-1264](matter-2024-10-15-24-1264-67fca300.md) `matter:2024-10-15-24-1264`
+- [matter:2026-03-10-26-335](matter-2026-03-10-26-335-67801b30.md) `matter:2026-03-10-26-335`
+- [Notice and Consolidation of the November 4, 2014 General Municipal Election](matter-2014-06-03-hist-10666-8d5cc3ec-671324db.md) `matter:2014-06-03-hist-10666-8d5cc3ec`
+- [PUBLIC HEARING 9:00 AM Director of Public Works and the Auditor-Controller request the following pertaining to the Fiscal Year 2022-23 Napa County Community Fac](matter-2022-06-14-22-1023-0f371029-67a2b13a.md) `matter:2022-06-14-22-1023-0f371029`
+- [Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County special meeting (See IHSS Minutes).](matter-2016-05-10-9g-5b1bac0a-677e2aa3.md) `matter:2016-05-10-9g-5b1bac0a`
+- [Second Reading and Adoption of an Ordinance amending Napa County Code Section 5.52.040 regarding annual registration fees for businesses using commercial weighi](matter-2021-08-10-21-667-2c10b976-6714bee8.md) `matter:2021-08-10-21-667-2c10b976`

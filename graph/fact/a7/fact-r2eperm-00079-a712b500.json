@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00079",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/a7/fact-r2eperm-00079-a712b500.md",
+ "json": "graph/fact/a7/fact-r2eperm-00079-a712b500.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a7/fact-r2eperm-00079-a712b500.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00079",
+  "name": "calag_site_latest_record",
+  "observed_at": "2023-01-19",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12727",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 7C-6 FRIEDMAN VINEYARD; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2023; status Revised; version 1; effective 2023-01-19; expiry 2023-12-31; reported size 5 ACRES; geometry calc_acres 5.11574297; crop GRAPE, WINE; location 6696 FINNELL ROAD; permit_num_site_id 28000457C-6; pk_permit 1154539; pk_site_id 12208850; version rows in service for this site: 4",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='7C-6' (latest of 4 version rows, live fetch 2026-11-16)",
+  "subject": "site:7C-6-FRIEDMAN-VINEYARD",
+  "text": "site 7C-6 FRIEDMAN VINEYARD; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2023; status Revised; version 1; effective 2023-01-19; expiry 2023-12-31; reported size 5 ACRES; geometry calc_acres 5.11574297; crop GRAPE, WINE; location 6696 FINNELL ROAD; permit_num_site_id 28000457C-6; pk_permit 1154539; pk_site_id 12208850; version rows in service for this site: 4",
+  "type": "fact",
+  "value": {
+   "date": "2023-01-19",
+   "grade": "RECORD",
+   "id": "R2EPERM-00079",
+   "object": "site 7C-6 FRIEDMAN VINEYARD; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2023; status Revised; version 1; effective 2023-01-19; expiry 2023-12-31; reported size 5 ACRES; geometry calc_acres 5.11574297; crop GRAPE, WINE; location 6696 FINNELL ROAD; permit_num_site_id 28000457C-6; pk_permit 1154539; pk_site_id 12208850; version rows in service for this site: 4",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='7C-6' (latest of 4 version rows, live fetch 2026-11-16)",
+   "subject": "site:7C-6-FRIEDMAN-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:7C-6-FRIEDMAN-VINEYARD",
+     "name": "site:7C-6-FRIEDMAN-VINEYARD",
+     "path": "graph/site/site-7c-6-friedman-vineyard-0e35ad0d.json",
+     "edge_id": "edge:9eba252bfe1b9f0f9f8b776d09a486846793f55c5b04ac34d0cca6707b19e039",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

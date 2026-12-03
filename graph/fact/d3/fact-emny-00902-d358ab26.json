@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00902",
+ "type": "fact",
+ "name": "schedule_E_line",
+ "md": "graph/fact/d3/fact-emny-00902-d358ab26.md",
+ "json": "graph/fact/d3/fact-emny-00902-d358ab26.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/d3/fact-emny-00902-d358ab26.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00902",
+  "name": "schedule_E_line",
+  "observed_at": "2023-11-13",
+  "predicate": "schedule_E_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3704",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Napa Printing | $790.81 | Tran_ID EXP309 | POS",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_460_2023-H2.xlsx period E Sch E Tran_ID EXP309",
+  "subject": "committee:1416219",
+  "text": "Napa Printing | $790.81 | Tran_ID EXP309 | POS",
+  "type": "fact",
+  "value": {
+   "date": "2023-11-13",
+   "grade": "PRIMARY",
+   "id": "EMNY-00902",
+   "object": "Napa Printing | $790.81 | Tran_ID EXP309 | POS",
+   "predicate": "schedule_E_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_460_2023-H2.xlsx period E Sch E Tran_ID EXP309",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:eddcdedba6fee22a9d216877b8c7d2bcd7e6d1c00c9a7a3529c4288c2322f1e7",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

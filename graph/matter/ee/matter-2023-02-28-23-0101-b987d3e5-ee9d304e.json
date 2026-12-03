@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2023-02-28-23-0101-b987d3e5",
+ "type": "matter",
+ "name": "Interim County Executive Officer and Risk and Emergency Services Manager recommend the Board of Supervisors receive a presentation from the County’s Excess Insu",
+ "md": "graph/matter/ee/matter-2023-02-28-23-0101-b987d3e5-ee9d304e.md",
+ "json": "graph/matter/ee/matter-2023-02-28-23-0101-b987d3e5-ee9d304e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/ee/matter-2023-02-28-23-0101-b987d3e5-ee9d304e.json",
+ "aliases": [
+  "matter:2023-02-28-23-0101"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2023-02-28-23-0101-b987d3e5",
+  "kind": "matter",
+  "name": "Interim County Executive Officer and Risk and Emergency Services Manager recommend the Board of Supervisors receive a presentation from the County’s Excess Insurance Coverage and Services Provider, PR",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2023-02-28",
+   "file": "23-0101",
+   "merged_alias_ids": [
+    "matter:2023-02-28-23-0101"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=6203&GUID=F4E909A0-6D80-44C1-92B2-B278DAE51939"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16844",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:acc15b711f443b9cf40f5816307128c29a0e41599f1d91033e5233f4b67adffb",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06599",
+     "name": "board_action_recorded",
+     "path": "graph/fact/c7/fact-r2evote-06599-c7ee02ac.json",
+     "edge_id": "edge:e3b90271639a92bd1e8363e406d9d9e5e1d32061872809deb8516edc34ea2b0e",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06600",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/0a/fact-r2evote-06600-0aa0b0d6.json",
+     "edge_id": "edge:bc027d17bf42aa42d6bad1d76fe5239ad864f238f39df6d1f7743e0d92b3e260",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:2ae9a2028a46982ca878ea642b1976ac64eb4fe767f5a86e405c7ea777d2a2eb",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d51872732e9b914a4a8fa4c8e7c9ad5b69413669f9f6b3ffeef166dea495582e",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

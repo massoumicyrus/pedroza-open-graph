@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00627",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/02/fact-r2evote-00627-02f8e5bb.md",
+ "json": "graph/fact/02/fact-r2evote-00627-02f8e5bb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/02/fact-r2evote-00627-02f8e5bb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00627",
+  "name": "board_action_recorded",
+  "observed_at": "2016-08-30",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:14202",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to approve motion of intent to adopt the ordinance.; motion passed",
+  "src": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=40063 | lane1-bos-2015-2016.jsonl date=2016-08-30 file=9D",
+  "subject": "matter:2016-08-30-9D",
+  "text": "to approve motion of intent to adopt the ordinance.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2016-08-30",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00627",
+   "object": "to approve motion of intent to adopt the ordinance.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=40063 | lane1-bos-2015-2016.jsonl date=2016-08-30 file=9D",
+   "subject": "matter:2016-08-30-9D"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2016-08-30-9D",
+     "name": "matter:2016-08-30-9D",
+     "path": "graph/matter/4a/matter-2016-08-30-9d-4ab02744.json",
+     "edge_id": "edge:1a4293b365954eeab9b34de976595c6650dea3775b19f7bcee2a5382411e3510",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

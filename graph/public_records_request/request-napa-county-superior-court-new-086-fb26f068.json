@@ -1,0 +1,107 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:napa-county-superior-court:NEW-086",
+ "type": "public_records_request",
+ "name": "Civil case index and public case files",
+ "md": "graph/public_records_request/request-napa-county-superior-court-new-086-fb26f068.md",
+ "json": "graph/public_records_request/request-napa-county-superior-court-new-086-fb26f068.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-napa-county-superior-court-new-086-fb26f068.json",
+ "aliases": [],
+ "record": {
+  "agency_id": "agency-napa-county-superior-court",
+  "agency_label": "Napa County Superior Court",
+  "aliases": [
+   "NEW-086"
+  ],
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-18T08:06:05.421Z",
+  "events": [],
+  "id": "request:napa-county-superior-court:NEW-086",
+  "latest_observed_state": "Pending — portal terms and court copy route",
+  "latest_state_note": "Free index requires accepting its terms. Formal staff searches and copies are by mail or in person, with payment details required on the form.",
+  "name": "Civil case index and public case files",
+  "portal_url": "https://www.napa.courts.ca.gov/research-records",
+  "provenance": [
+   {
+    "locator": "Requests row 199",
+    "source_id": "source:sheet:1nodXUL3ubvOnCgBwTNlZC2KijmVc6uW70Bpi6iN0Oqw:2035809293",
+    "url": "https://docs.google.com/spreadsheets/d/1nodXUL3ubvOnCgBwTNlZC2KijmVc6uW70Bpi6iN0Oqw/edit#gid=2035809293&range=A199:L199"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "https://docs.google.com/spreadsheets/d/1nodXUL3ubvOnCgBwTNlZC2KijmVc6uW70Bpi6iN0Oqw/edit#gid=2035809293&range=A199:L199",
+    "evidence_status": "source_reported",
+    "relation": "addressed_to_custodian",
+    "to": "agency-napa-county-superior-court"
+   },
+   {
+    "evidence": "https://docs.google.com/spreadsheets/d/1nodXUL3ubvOnCgBwTNlZC2KijmVc6uW70Bpi6iN0Oqw/edit#gid=2035809293&range=A199:L199",
+    "evidence_status": "source_reported",
+    "relation": "sourced_from",
+    "to": "source:sheet:1nodXUL3ubvOnCgBwTNlZC2KijmVc6uW70Bpi6iN0Oqw:2035809293"
+   }
+  ],
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_summaries": [
+   {
+    "locator": "row 199",
+    "representation": "Filing register scope label. Follow the linked register and case for the available scope record.",
+    "source_id": "source:sheet:1nodXUL3ubvOnCgBwTNlZC2KijmVc6uW70Bpi6iN0Oqw:2035809293",
+    "summary": "Civil case index and public case files"
+   }
+  ],
+  "status_reconciled_at": "2026-11-18T06:28:56.321Z",
+  "submission_audit": [
+   {
+    "agency_case_number": null,
+    "evidence_ref": "https://www.napa.courts.ca.gov/research-records",
+    "filing_id": "NEW-086",
+    "status_reported": "Pending — portal terms and court copy route"
+   }
+  ],
+  "submission_state": "prepared_not_submitted",
+  "title": "Civil case index and public case files",
+  "tracking_id": "NEW-086",
+  "type": "public_records_request",
+  "visibility": "public",
+  "workbook_entries": [
+   {
+    "reported_filed_at_pt": null,
+    "reported_status": "Pending — portal terms and court copy route",
+    "source_row": "sheetrow:1nodXUL3ubvOnCgBwTNlZC2KijmVc6uW70Bpi6iN0Oqw:2035809293:199",
+    "subject_connection": "NEW-086",
+    "submission_evidence": "https://www.napa.courts.ca.gov/research-records"
+   }
+  ]
+ },
+ "out": {
+  "addressed_to_custodian": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-superior-court",
+     "name": "Napa County Superior Court",
+     "path": "graph/organization/84/agency-napa-county-superior-court-845f3196.json",
+     "edge_id": "edge:6e246231dfcf8a7b1311e901dca854eaceb979c3fb236aec888c2c8fbd08a96d",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "source:sheet:1nodXUL3ubvOnCgBwTNlZC2KijmVc6uW70Bpi6iN0Oqw:2035809293",
+     "name": "Requests",
+     "path": "graph/sheet_tab/source-sheet-1nodxul3ubvoncgbwtnlzc2kijmvc6uw70bpi6in0oqw-20-811ff594.json",
+     "edge_id": "edge:8525c57591b09e5f95c98eef8aca5e305a7e155d7b9f0df31296a7165b7128f7",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01657",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/22/fact-eppl-01657-2235f9f2.md",
+ "json": "graph/fact/22/fact-eppl-01657-2235f9f2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/22/fact-eppl-01657-2235f9f2.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01657",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10018",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> Change Lending LLC",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:the-change-company-cdfi-llc rel=member_of dst=organization:CHANGE LENDING LLC",
+  "subject": "person:the-change-company-cdfi-llc",
+  "text": "member_of -> Change Lending LLC",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01657",
+   "object": "member_of -> Change Lending LLC",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:the-change-company-cdfi-llc rel=member_of dst=organization:CHANGE LENDING LLC",
+   "subject": "person:the-change-company-cdfi-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:the-change-company-cdfi-llc",
+     "name": "The Change Company Cdfi Llc",
+     "path": "graph/person/a0/person-the-change-company-cdfi-llc-a0a4ad4a.json",
+     "edge_id": "edge:f8b45d160f977654c434f2b2a695e9dc2abcc7347a1a45881a70d17a7fe90239",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

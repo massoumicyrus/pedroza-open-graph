@@ -1,0 +1,118 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:murray:treasurer-1374964",
+ "type": "fact",
+ "name": "Pedroza committee filings name Murray as treasurer",
+ "md": "graph/fact/4d/fact-murray-treasurer-1374964-4defaa9d.md",
+ "json": "graph/fact/4d/fact-murray-treasurer-1374964-4defaa9d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4d/fact-murray-treasurer-1374964-4defaa9d.json",
+ "aliases": [],
+ "record": {
+  "effective_termination": "2023-06-30",
+  "formation_filed": "2015-02-03",
+  "id": "fact:murray:treasurer-1374964",
+  "name": "Pedroza committee filings name Murray as treasurer",
+  "provenance": [
+   {
+    "locator": "pp. 1, 4, 6 and 8 of released Form 410 history",
+    "source_id": "source:ca-sos-political-reform:PX-16:2026-11-13"
+   }
+  ],
+  "qualifying_date": "2015-01-26",
+  "status": "verified_primary_records",
+  "termination_filed": "2023-07-25",
+  "title": "Pedroza committee filings name Murray as treasurer",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "ENT-PERSON-MICHAEL-ALAN-MURRAY",
+     "name": "Michael A. Murray",
+     "path": "graph/person/3a/ent-person-michael-alan-murray-3ad58db1.json",
+     "edge_id": "edge:5a29c5fb676268353ef2e2ebda33fbc31d8a6e20d20b20638ced6473545510ee",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:de984fbe0be51b509f02480f29d0c78f8c5d9129aff60ab7ba32c6983465b6cd",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "committee:fppc:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor",
+     "path": "graph/organization/23/committee-fppc-1374964-23221933.json",
+     "edge_id": "edge:c3a819ecba3ebf406a4d7383b05a5b966adf2e2ae6efc6a8bf1edba7a22804c4",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:e86c6edb417c7d8b003868e712d721fc3f389539d2ebf8fbc462bead3871005e",
+     "evidence_status": null
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:5db18f67eb636ebe13632d968c903adcf1e88d60468ad0cfe015719c327e6a42",
+     "name": "California Secretary of State — committee 1374964 Form 410 filing history",
+     "path": "graph/document/d0/doc-5db18f67eb636ebe13632d968c903adcf1e88d60468ad0cfe015719c-d0549cef.json",
+     "edge_id": "edge:93c78c6b11cf8323e8fc5a07a81e0f9732dd26045aebca14a3a10c7bf67a4dc5",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:dda7125bb7eb336753bc97a045772fd74a80bc6558d73306d79f5e1067923f09",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "article:murray-pedroza",
+     "name": "Pedroza’s campaign treasurer also presented Napa’s garbage rate increase",
+     "path": "graph/article/article-murray-pedroza-eb7d4e4c.json",
+     "edge_id": "edge:27aeaae323a27143cad521aedc60a490bcae0e056d5d14ebba753e6834312f5b",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "article:murray-treasurer-eight-years",
+     "name": "Murray appears from formation to termination of Pedroza’s supervisor committee",
+     "path": "graph/article/article-murray-treasurer-eight-years-dbbf770d.json",
+     "edge_id": "edge:adde26c1ab9c998c32792a30c55618e244f50df6c94364c2a70b99d1d5dea76f",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,53 @@
+# matter, group 88
+
+49 objects.
+
+- [1:30 PM](matter-2020-05-05-9g-5180b7d3-88f0aeb2.md) `matter:2020-05-05-9g-5180b7d3`
+- [Acting Director of Human Resources and Chief Probation Officer request adoption of a resolution amending the Departmental Allocation List for the Probation Depa](matter-2015-09-22-6m-788bbe87-88dbd7b0.md) `matter:2015-09-22-6m-788bbe87`
+- [Acting Director of Human Resources and Director of Health and Human Services request adoption of a resolution amending the Departmental Allocation Lists for the](matter-2015-09-22-6n-3942ca37-88e8dfb2.md) `matter:2015-09-22-6n-3942ca37`
+- [Adopt a Resolution approving the Fiscal Year 2024-2025 list of streets and roads projects and authorization to submit the list of projects to the California Tra](matter-2024-06-04-24-853-d539f742-88972f8a.md) `matter:2024-06-04-24-853-d539f742`
+- [Adopt a Resolution updating the procedure for the preparation and adoption of amendments to Napa County’s Conflict of Interest Code (No Fiscal Impact; Discretio](matter-2024-05-07-24-550-14b6ef19-88cd2ab8.md) `matter:2024-05-07-24-550-14b6ef19`
+- [Approve a Budget Amendment to increase appropriations in the District operations budget in the amount of $250,000 offset by its available fund balance to cover ](matter-2024-02-27-24-254-5d22e5c1-884deebb.md) `matter:2024-02-27-24-254-5d22e5c1`
+- [Auditor-Controller, Director of Human Resources and Chief Information Officer will provide an update on the Financial and Human Resource Enterprise Resource Pla](matter-2020-12-08-10c-6a107e25-88ecfa73.md) `matter:2020-12-08-10c-6a107e25`
+- [City of Napa FY 2013-14 and 2014-15 Proposed Budget Public Hearing](matter-2013-06-04-hist-9099-64094b55-88216464.md) `matter:2013-06-04-hist-9099-64094b55`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 Case)](matter-2014-05-20-hist-10618-2373b961-88ca5a0e.md) `matter:2014-05-20-hist-10618-2373b961`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d)(2): (1 case)](matter-2018-08-14-15b-886f9f29-88259ecd.md) `matter:2018-08-14-15b-886f9f29`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1))](matter-2020-11-17-15a-6d9d8a67-8842c14e.md) `matter:2020-11-17-15a-6d9d8a67`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Napa County vs. Caymus Vineyards, et al. Napa County S](matter-2016-01-12-15c-baa1f91a-8805cfb9.md) `matter:2016-01-12-15c-baa1f91a`
+- [County Counsel requests approval of and authorization for the Chair to sign Amendment No. 2 to an agreement (formerly Agreement No. 7279) with the Napa River Re](matter-2017-06-13-6r-5032559c-88837aed.md) `matter:2017-06-13-6r-5032559c`
+- [County Counsel requests ratification of and authorization for the](matter-2016-10-04-6w-9a3d32b9-88a274d6.md) `matter:2016-10-04-6w-9a3d32b9`
+- [County Counsel requests the following actions to appoint (in lieu of election) the qualified candidates to those special district boards in the County where the](matter-2022-11-29-22-1905-391f422d-88d06387.md) `matter:2022-11-29-22-1905-391f422d`
+- [County Executive Officer requests approval of the following actions regarding the 2019-2020 Grand Jury Final Reports: Approval of the responses to the 2019-2020](matter-2020-08-11-10b-f01cc751-8834da44.md) `matter:2020-08-11-10b-f01cc751`
+- [County Executive Officer requests the appointment of Patrick Scribner, Jr. to represent Alternate Member on the Monticello Public Cemetery District (MPCD) Advis](matter-2022-03-22-22-561-bc809266-88c7f0b7.md) `matter:2022-03-22-22-561-bc809266`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Agreement No. 230316B with A&A Health Services,](matter-2023-03-14-23-0228-55d94d7f-88025982.md) `matter:2023-03-14-23-0228-55d94d7f`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a revenue agreement with the Department of Health Care Servic](matter-2020-05-19-6i-8b831a83-885c08cb.md) `matter:2020-05-19-6i-8b831a83`
+- [Director of Human Resources and County Executive Officer request the adoption of a resolution amending the Departmental Allocation List for the County Executive](matter-2016-09-13-6i-ecb69768-88b35a31.md) `matter:2016-09-13-6i-ecb69768`
+- [Director of Human Resources requests adoption of a Resolution amending Napa County Policy Manual Part I: Section 37C-3, Management Compensation Plan - Managemen](matter-2022-09-13-22-1692-21618dcf-8882deb1.md) `matter:2022-09-13-22-1692-21618dcf`
+- [Director of Library Services and Community Outreach requests the adoption of a resolution approving amendments to the Napa County Library Commissions’ Bylaws. R](matter-2015-02-10-6j-e9e5306e-88d581c5.md) `matter:2015-02-10-6j-e9e5306e`
+- [MANAGER'S REPORT DISCUSSION AND POSSIBLE ACTION: Manager to provide an update on the status of current activities and obtain Board direction on a process for us](matter-2022-06-27-22-1318-6205a7f2-88fdc2b1.md) `matter:2022-06-27-22-1318-6205a7f2`
+- [matter:2017-02-28-6AA](matter-2017-02-28-6aa-8877550a.md) `matter:2017-02-28-6AA`
+- [matter:2017-03-21-6I](matter-2017-03-21-6i-8893ebb3.md) `matter:2017-03-21-6I`
+- [matter:2017-05-23-6F](matter-2017-05-23-6f-884ee8f2.md) `matter:2017-05-23-6F`
+- [matter:2017-11-21-9H](matter-2017-11-21-9h-885f84f4.md) `matter:2017-11-21-9H`
+- [matter:2018-05-18-6M](matter-2018-05-18-6m-8883f0f5.md) `matter:2018-05-18-6M`
+- [matter:2018-06-12-6N](matter-2018-06-12-6n-88f5cbc7.md) `matter:2018-06-12-6N`
+- [matter:2018-09-25-6F](matter-2018-09-25-6f-881c4ac9.md) `matter:2018-09-25-6F`
+- [matter:2019-04-09-6U](matter-2019-04-09-6u-8814c7ad.md) `matter:2019-04-09-6U`
+- [matter:2019-05-14-6L](matter-2019-05-14-6l-8869b480.md) `matter:2019-05-14-6L`
+- [matter:2019-11-19-6C](matter-2019-11-19-6c-88e43a1e.md) `matter:2019-11-19-6C`
+- [matter:2020-01-14-6L](matter-2020-01-14-6l-8836c8a9.md) `matter:2020-01-14-6L`
+- [matter:2020-05-05-10D](matter-2020-05-05-10d-882bc716.md) `matter:2020-05-05-10D`
+- [matter:2020-07-14-6Q](matter-2020-07-14-6q-8826a35d.md) `matter:2020-07-14-6Q`
+- [matter:2020-07-21-6M](matter-2020-07-21-6m-88518297.md) `matter:2020-07-21-6M`
+- [matter:2021-05-04-21-110-7524e097](matter-2021-05-04-21-110-7524e097-8857095a.md) `matter:2021-05-04-21-110-7524e097`
+- [matter:2022-02-08-21-1266-933c9b85](matter-2022-02-08-21-1266-933c9b85-8865a029.md) `matter:2022-02-08-21-1266-933c9b85`
+- [matter:2022-07-12-22-1388-04f9f98d](matter-2022-07-12-22-1388-04f9f98d-88a37659.md) `matter:2022-07-12-22-1388-04f9f98d`
+- [matter:2023-01-24-23-0115](matter-2023-01-24-23-0115-88c4d8d8.md) `matter:2023-01-24-23-0115`
+- [matter:2024-06-11-24-989-97eebf7a](matter-2024-06-11-24-989-97eebf7a-88192153.md) `matter:2024-06-11-24-989-97eebf7a`
+- [matter:2024-09-10-24-1390-2efe275e](matter-2024-09-10-24-1390-2efe275e-8832ba7e.md) `matter:2024-09-10-24-1390-2efe275e`
+- [matter:2024-11-26-24-1715-3a872c64](matter-2024-11-26-24-1715-3a872c64-880de548.md) `matter:2024-11-26-24-1715-3a872c64`
+- [matter:2024-12-03-24-2018-aab6d7cf](matter-2024-12-03-24-2018-aab6d7cf-8813e676.md) `matter:2024-12-03-24-2018-aab6d7cf`
+- [Presentation of proclamations recognizing Napa County Green Businesses certified in the past six months. (Supervisor Luce) Presented proclamations.](matter-2016-12-06-4a-95751f8a-8816d5af.md) `matter:2016-12-06-4a-95751f8a`
+- [Proclamation "Sexual Assault Awareness Month"](matter-2013-04-02-hist-8597-82022492-887a83ad.md) `matter:2013-04-02-hist-8597-82022492`
+- [Reappointment of Mike Carlson and Christopher M. Thompson, both for a second term, to represent Napa County Volunteer Firefighter position, on the Napa County F](matter-2024-06-25-24-1024-00a1a46e-88ac65d1.md) `matter:2024-06-25-24-1024-00a1a46e`
+- [Sheriff requests approval of and authorization for the](matter-2016-03-08-6c-673fff9f-88f54876.md) `matter:2016-03-08-6c-673fff9f`

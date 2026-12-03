@@ -1,0 +1,54 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:mv-transportation",
+ "type": "person",
+ "name": "MV Transportation",
+ "md": "graph/person/a2/person-mv-transportation-a2488778.md",
+ "json": "graph/person/a2/person-mv-transportation-a2488778.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/a2/person-mv-transportation-a2488778.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:mv-transportation",
+  "kind": "person",
+  "name": "MV Transportation",
+  "props": {
+   "props": {
+    "identified_via": "title-extraction",
+    "source": "vm04-beneficiaries"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:7101",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "matter:2017-02-07-6g-b048d0d9",
+     "name": "matter:2017-02-07-6g-b048d0d9",
+     "path": "graph/matter/6b/matter-2017-02-07-6g-b048d0d9-6b75e699.json",
+     "edge_id": "edge:e699e13d0464503cc2f5d21eeb749e1ae8f69d28ca2feceaf4cf87afcbf4ab87",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2018-06-19-6k-bf23b5e8",
+     "name": "matter:2018-06-19-6k-bf23b5e8",
+     "path": "graph/matter/81/matter-2018-06-19-6k-bf23b5e8-81056452.json",
+     "edge_id": "edge:6ce18424f8c4811a1e693128af9b34e4c7ebedb4e5add4307ea8cea735d2b65a",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:david-shew",
+ "type": "person",
+ "name": "David Shew",
+ "md": "graph/person/a9/person-david-shew-a92bb129.md",
+ "json": "graph/person/a9/person-david-shew-a92bb129.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/a9/person-david-shew-a92bb129.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:david-shew",
+  "kind": "person",
+  "name": "David Shew",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B1-096"
+    ],
+    "degree_out": [
+     {
+      "name": "Napa County Fire Department",
+      "rel": "Fire Administrator",
+      "source_url": "https://www.countyofnapa.org/CivicAlerts.aspx?AID=475&ARC=964"
+     },
+     {
+      "name": "Wildfire DefenseWorks",
+      "rel": "principal (his company)",
+      "source_url": "https://www.wildfiredefenseworks.com/"
+     },
+     {
+      "name": "CAL FIRE",
+      "rel": "former employer (32 years)",
+      "source_url": "https://www.countyofnapa.org/CivicAlerts.aspx?AID=475&ARC=964"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Napa County's first Fire Administrator (appointed effective Oct 30, 2023); 32-year CAL FIRE veteran, retired 2018 as Staff Chief for Planning and Risk Analysis (Office of the State Fire Marshal); principal of Wildfire DefenseWorks",
+      "source_url": "https://www.countyofnapa.org/CivicAlerts.aspx?AID=475&ARC=964"
+     }
+    ],
+    "links": [
+     {
+      "title": "Napa County announcement: David Shew appointed Napa County Fire Administrator (effective Oct 30, 2023)",
+      "type": "official_site",
+      "url": "https://www.countyofnapa.org/CivicAlerts.aspx?AID=475&ARC=964"
+     },
+     {
+      "title": "Wildfire DefenseWorks (David Shew's firm, Napa)",
+      "type": "official_site",
+      "url": "https://www.wildfiredefenseworks.com/"
+     }
+    ],
+    "searches": [
+     "David Shew Napa County Fire Administrator CAL FIRE",
+     "David Shew Wildfire DefenseWorks"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:289",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "Fire Administrator": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county-fire-department",
+     "name": "Napa County Fire Department",
+     "path": "graph/agency/agency-napa-county-fire-department-3ebfb25d.json",
+     "edge_id": "edge:2bd3bbb166b5db39a3332bdba41373044baf95bdd6a883d757340ba0a72a2df8",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "former employer (32 years)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:cal-fire",
+     "name": "Cal Fire",
+     "path": "graph/agency/agency-cal-fire-e4cb6e56.json",
+     "edge_id": "edge:0d5746052cfd1ad075bbddede14f191b67ffa364b1ee0df316ca3448ac29ca26",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "principal (his company)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Wildfire DefenseWorks",
+     "name": "Wildfire DefenseWorks",
+     "path": "graph/entity/wildfire-defenseworks-72790072.json",
+     "edge_id": "edge:c60b3d593504df782ca0c2138e0bc894bdb0161ed8e826d0a5becbc4c62cd281",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

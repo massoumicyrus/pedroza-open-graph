@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00270",
+ "type": "fact",
+ "name": "schedule_E_payment_made",
+ "md": "graph/fact/f1/fact-emny-00270-f1c16c4f.md",
+ "json": "graph/fact/f1/fact-emny-00270-f1c16c4f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f1/fact-emny-00270-f1c16c4f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00270",
+  "name": "schedule_E_payment_made",
+  "observed_at": "2023-04-27",
+  "predicate": "schedule_E_payment_made",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3072",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Napa Chamber of Commerce Foundation | $2500.0 | Tran_ID EX3751 | code CVC |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460-T_2023-H1.xlsx period Napa Chamber of Commerce Foundation Sch E Tran_ID EX3751",
+  "subject": "committee:1374964",
+  "text": "Napa Chamber of Commerce Foundation | $2500.0 | Tran_ID EX3751 | code CVC |",
+  "type": "fact",
+  "value": {
+   "date": "2023-04-27",
+   "grade": "PRIMARY",
+   "id": "EMNY-00270",
+   "object": "Napa Chamber of Commerce Foundation | $2500.0 | Tran_ID EX3751 | code CVC |",
+   "predicate": "schedule_E_payment_made",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460-T_2023-H1.xlsx period Napa Chamber of Commerce Foundation Sch E Tran_ID EX3751",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:417232d071de11d99d4bf5a64b661d7bcaf5dc66d74d0babc6854aab4dcf63b2",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,52 @@
+# matter, group 25
+
+48 objects.
+
+- [2014 Downtown Napa Property & Business Improvement District Annual Report and Levy of Assessments](matter-2014-06-03-hist-10556-16bc8d11-258f8685.md) `matter:2014-06-03-hist-10556-16bc8d11`
+- [6:30 PM County Executive Officer requests the Board of Supervisors hold a community forum pursuant to a requirement of the Transparent Review of Unjust Transfer](matter-2020-11-17-9b-6ee5cca2-25d06776.md) `matter:2020-11-17-9b-6ee5cca2`
+- [9:00 AM Recess to the Board of Equalization meeting (see BOE Minutes).](matter-2017-08-15-9b-d5b2e044-255e6319.md) `matter:2017-08-15-9b-d5b2e044`
+- [Amend procedures for Council's appointment applicants to City of Napa Boards and Commissions.](matter-2013-06-04-hist-9102-604c27e3-25d49054.md) `matter:2013-06-04-hist-9102-604c27e3`
+- [Appointment to the Civil Service Commission](matter-2014-06-17-hist-10984-a2fe7ffc-25fe2837.md) `matter:2014-06-17-hist-10984-a2fe7ffc`
+- [Approval of the City Council Meeting Minutes](matter-2014-08-05-hist-11309-a98843c5-25fc2ef2.md) `matter:2014-08-05-hist-11309-a98843c5`
+- [Citywide Landscape Maintenance Assessment District, FY 2013-2014](matter-2013-05-21-hist-8756-6fe1b135-25f79efb.md) `matter:2013-05-21-hist-8756-6fe1b135`
+- [Clerk of the Board requests approval of minutes from the July 22, 2022, July 26, 2022 and July 28, 2022 regular and special meetings.](matter-2022-08-09-22-1547-0982d9e7-25c9711a.md) `matter:2022-08-09-22-1547-0982d9e7`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2016-05-10-15a-a78f933e-25fa0334.md) `matter:2016-05-10-15a-a78f933e`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9)](matter-2019-01-15-15a-21cfbabe-252937c5.md) `matter:2019-01-15-15a-21cfbabe`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2022-05-03-x-16dc68cd-25883b79.md) `matter:2022-05-03-x-16dc68cd`
+- [Deputy County Fire Chief requests the following actions regarding the complimenting of purchased fire vehicles in the Operational and Fire Marshal subdivisions:](matter-2023-01-10-22-2196-80b9c013-253dd5fc.md) `matter:2023-01-10-22-2196-80b9c013`
+- [Director of Housing and Intergovernmental Affairs, on behalf of the Legislative Subcommittee of the Board of Supervisors, requests discussion of AB 2406 (Thurmo](matter-2016-04-19-11a-175e546b-258470c5.md) `matter:2016-04-19-11a-175e546b`
+- [Director of Human Resources requests approval of and authorization for the](matter-2016-05-10-6v-de7212e1-259f92fd.md) `matter:2016-05-10-6v-de7212e1`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the](matter-2016-01-12-6f-b0d67c28-25e0cd2f.md) `matter:2016-01-12-6f-b0d67c28`
+- [Director of Planning, Building, and Environmental Services will provide an update and presentation on the process for a comprehensive update to the Napa County ](matter-2022-08-23-22-1575-0922b137-2540f656.md) `matter:2022-08-23-22-1575-0922b137`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-03-22-6g-4c8bbd01-259913f8.md) `matter:2016-03-22-6g-4c8bbd01`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-05-10-6l-019c39dd-25847552.md) `matter:2016-05-10-6l-019c39dd`
+- [Director of Public Works requests approval of the following budget transfers for five 2023 Roadway Seals Projects (4/5 vote required): 1. Increase appropriation](matter-2022-07-12-22-1378-67e487b8-25939d3f.md) `matter:2022-07-12-22-1378-67e487b8`
+- [Establishment of Assistant City Attorney Position](matter-2013-08-06-hist-9299-62896db6-25cbaede.md) `matter:2013-08-06-hist-9299-62896db6`
+- [Interim County Executive Officer requests approval of the following actions regarding the 2022-23 Grand Jury Final Reports: 1. Accept and file the 2022-2023 Gra](matter-2023-06-06-23-0876-b6a9c3b3-25a6ceec.md) `matter:2023-06-06-23-0876-b6a9c3b3`
+- [matter:2015-01-06-6f-1c089c53](matter-2015-01-06-6f-1c089c53-25689ebd.md) `matter:2015-01-06-6f-1c089c53`
+- [matter:2015-04-07-6k-42966cbc](matter-2015-04-07-6k-42966cbc-251c3084.md) `matter:2015-04-07-6k-42966cbc`
+- [matter:2015-10-06-6j-92bde3b0](matter-2015-10-06-6j-92bde3b0-2597e93f.md) `matter:2015-10-06-6j-92bde3b0`
+- [matter:2015-10-20-3A](matter-2015-10-20-3a-25d94f13.md) `matter:2015-10-20-3A`
+- [matter:2016-10-18-6p-d9029b90](matter-2016-10-18-6p-d9029b90-25ffba77.md) `matter:2016-10-18-6p-d9029b90`
+- [matter:2017-01-10-6M](matter-2017-01-10-6m-2508d4ff.md) `matter:2017-01-10-6M`
+- [matter:2017-01-24-6A](matter-2017-01-24-6a-25e44d47.md) `matter:2017-01-24-6A`
+- [matter:2017-03-21-6T](matter-2017-03-21-6t-25c51b21.md) `matter:2017-03-21-6T`
+- [matter:2017-09-12-6J](matter-2017-09-12-6j-254c1132.md) `matter:2017-09-12-6J`
+- [matter:2018-03-20-10A](matter-2018-03-20-10a-257af413.md) `matter:2018-03-20-10A`
+- [matter:2018-06-12-6A](matter-2018-06-12-6a-25b701d0.md) `matter:2018-06-12-6A`
+- [matter:2018-07-31-6a-53584317](matter-2018-07-31-6a-53584317-250c5bd9.md) `matter:2018-07-31-6a-53584317`
+- [matter:2018-10-16-9d-9ced3e3f](matter-2018-10-16-9d-9ced3e3f-2512820e.md) `matter:2018-10-16-9d-9ced3e3f`
+- [matter:2019-01-29-6E](matter-2019-01-29-6e-25431979.md) `matter:2019-01-29-6E`
+- [matter:2019-03-26-6H](matter-2019-03-26-6h-252aeecf.md) `matter:2019-03-26-6H`
+- [matter:2019-04-16-11A](matter-2019-04-16-11a-25c907a6.md) `matter:2019-04-16-11A`
+- [matter:2019-08-20-6Y](matter-2019-08-20-6y-25e40c5a.md) `matter:2019-08-20-6Y`
+- [matter:2019-11-12-6G](matter-2019-11-12-6g-25752db8.md) `matter:2019-11-12-6G`
+- [matter:2020-01-14-6K](matter-2020-01-14-6k-2516e4ad.md) `matter:2020-01-14-6K`
+- [matter:2020-06-09-6E](matter-2020-06-09-6e-25348490.md) `matter:2020-06-09-6E`
+- [matter:2020-07-14-6G](matter-2020-07-14-6g-250c060a.md) `matter:2020-07-14-6G`
+- [matter:2020-10-20-6U](matter-2020-10-20-6u-252a71c2.md) `matter:2020-10-20-6U`
+- [matter:2020-12-08-9F](matter-2020-12-08-9f-2534f22e.md) `matter:2020-12-08-9F`
+- [matter:2024-06-18-24-961-fc8b80a2](matter-2024-06-18-24-961-fc8b80a2-254f77f7.md) `matter:2024-06-18-24-961-fc8b80a2`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)Title:](matter-2015-04-14-15a-d08d0f4f-2535b26a.md) `matter:2015-04-14-15a-d08d0f4f`
+- [PUBLIC HEARING 2:00 PM - Fiscal Year 2024-25 Napa Berryessa Resort Improvement District (NBRID) Budget Conduct a Public Hearing to consider testimony on the Fis](matter-2024-06-11-24-898-485f35ae-25376124.md) `matter:2024-06-11-24-898-485f35ae`
+- [Recess to the Board of Equalization special meeting (See BOE Minutes).](matter-2016-01-05-9a-477f738e-25b0cb51.md) `matter:2016-01-05-9a-477f738e`

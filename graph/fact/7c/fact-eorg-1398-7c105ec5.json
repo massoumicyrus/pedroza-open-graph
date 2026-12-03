@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1398",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/7c/fact-eorg-1398-7c105ec5.md",
+ "json": "graph/fact/7c/fact-eorg-1398-7c105ec5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7c/fact-eorg-1398-7c105ec5.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1398",
+  "name": "entity_type",
+  "observed_at": "2008-01-30",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6008",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Limited Liability Company",
+  "src": "https://www.bizapedia.com/anthem-winery-and-vineyards-llc.html | objects.jsonl id=org:anthem-winery props.sos_* (match=FOUND-VARIANT)",
+  "subject": "org:anthem-winery",
+  "text": "Limited Liability Company",
+  "type": "fact",
+  "value": {
+   "date": "2008-01-30",
+   "grade": "LEAD",
+   "id": "EORG-1398",
+   "object": "Limited Liability Company",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/anthem-winery-and-vineyards-llc.html | objects.jsonl id=org:anthem-winery props.sos_* (match=FOUND-VARIANT)",
+   "subject": "org:anthem-winery"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:anthem-winery",
+     "name": "Anthem Winery and Vineyards LLC / Arbuckle Family Trust",
+     "path": "graph/organization/9a/org-anthem-winery-9a5177da.json",
+     "edge_id": "edge:c0788eb1a8c7b66b5645f90db6c5e4377cf3e17f25381a8dd7d04d75d8031401",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

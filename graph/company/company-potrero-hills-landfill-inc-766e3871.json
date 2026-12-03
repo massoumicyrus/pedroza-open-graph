@@ -1,0 +1,233 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:potrero-hills-landfill-inc",
+ "type": "company",
+ "name": "Potrero Hills Landfill, Inc.",
+ "md": "graph/company/company-potrero-hills-landfill-inc-766e3871.md",
+ "json": "graph/company/company-potrero-hills-landfill-inc-766e3871.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-potrero-hills-landfill-inc-766e3871.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:potrero-hills-landfill-inc",
+  "kind": "company",
+  "name": "Potrero Hills Landfill, Inc.",
+  "props": {
+   "_sources": [
+    "laneB",
+    "laneE"
+   ],
+   "note": "California subsidiary in every WCN Exhibit 21.1 list FY2021-FY2025 — held years before the Napa acquisition. Suisun City (Solano County) landfill designated to receive Upvalley waste after Clover Flat closes; WCN holds both ends of the replacement route.",
+   "props": {
+    "agent_address": "251 LITTLE FALLS DRIVE, WILMINGTON, DE, 19808",
+    "agent_name": "CSC - LAWYERS INCORPORATING SERVICE",
+    "formation_date": "1984-06-07",
+    "mailing_address": "3 WATERWAY SQUARE PLACE, SUITE 110, THE WOODLANDS, TX, 77380, United States",
+    "managers_members_officers": "MARY ANNE WHITNEY; PATRICK SHEA; RONALD J MITTELSTAEDT; RONALD J MITTELSTAEDT",
+    "principal_address": "3 WATERWAY SQUARE PLACE, SUITE 110, THE WOODLANDS, TX, 77380",
+    "sos_entity_number": "C1248922",
+    "sos_entity_type": "Stock Corporation - General",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND",
+    "sos_source_url": "https://www.bizapedia.com/potrero-hills-landfill-inc.html",
+    "sos_status": "Active"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1466",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "operated_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:waste-connections",
+     "name": "Waste Connections, Inc. / Waste Connections US, Inc.",
+     "path": "graph/company/company-waste-connections-318a0cb2.json",
+     "edge_id": "edge:bfc5316a288c195edfb4915a48dc292130fc7121bb9180abe67b62830e6827c5",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "subsidiary_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:waste-connections",
+     "name": "Waste Connections, Inc. / Waste Connections US, Inc.",
+     "path": "graph/company/company-waste-connections-318a0cb2.json",
+     "edge_id": "edge:78cf80a703f3df8f9c87cc2a1017b08cc660f3320a54e776cf812e85c206fbca",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 14,
+   "listed": 14,
+   "items": [
+    {
+     "id": "fact:EORG-1063",
+     "name": "entity_number",
+     "path": "graph/fact/3e/fact-eorg-1063-3e820a83.json",
+     "edge_id": "edge:74b2053d661dfb425b06ed29473c1a5bbe2e32392950b57695802dbf46048871",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1064",
+     "name": "sos_status",
+     "path": "graph/fact/9e/fact-eorg-1064-9ebf3f03.json",
+     "edge_id": "edge:5ab57567af449ca76da2cdc40f4245045a8548d662411c2675d0b455874740ba",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1065",
+     "name": "entity_type",
+     "path": "graph/fact/36/fact-eorg-1065-362e8593.json",
+     "edge_id": "edge:a0c153e934387b9be4b82531332f2e2615d9d0ba0a3e8bbdeb540c8e833d6d19",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1066",
+     "name": "formation_date",
+     "path": "graph/fact/bb/fact-eorg-1066-bb5b3069.json",
+     "edge_id": "edge:37ff1199b53a750145c4b933bb0c6ea888dc03b7077328dd0b9464ad8997a1ce",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1067",
+     "name": "principal_address",
+     "path": "graph/fact/f3/fact-eorg-1067-f3c719d5.json",
+     "edge_id": "edge:a861f012c6c7829834259e583ce708d848f80688b97fefefabc55bc6ada59aa9",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1068",
+     "name": "mailing_address",
+     "path": "graph/fact/e6/fact-eorg-1068-e6886dff.json",
+     "edge_id": "edge:d1090086b0e42f792b7960a999e06a2365a17d2d5f889979b02cd522b4703945",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1069",
+     "name": "agent_for_service",
+     "path": "graph/fact/a7/fact-eorg-1069-a7ba5e3d.json",
+     "edge_id": "edge:e12c1cb2b0412d42b96922eab0b2b0fa6175ce4c2a5b610e75bef45a0ccfba04",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1070",
+     "name": "agent_address",
+     "path": "graph/fact/0c/fact-eorg-1070-0c28d779.json",
+     "edge_id": "edge:9c81ddc3d07c32263cf09e4d8afe856d8ab0d00bde4b84e4648d1606e73456e4",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1578",
+     "name": "sos_entity_number",
+     "path": "graph/fact/cc/fact-f-s1578-cc0be987.json",
+     "edge_id": "edge:7c6edc9eb8018f93cc8b023aac63f394cca1b1937725171b344203cff46c1d9f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1579",
+     "name": "sos_status",
+     "path": "graph/fact/7a/fact-f-s1579-7a00953b.json",
+     "edge_id": "edge:3b6cdc8b2c6eb5a544941a3bd0c404e29774e88798d81ca99b2282f66b6ea47d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1580",
+     "name": "formation_date",
+     "path": "graph/fact/74/fact-f-s1580-74d19d2b.json",
+     "edge_id": "edge:f766308e7fd5a9e38a19779ff50b703de29c18090d7af38a8f43f25e7d68f006",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1581",
+     "name": "principal_address",
+     "path": "graph/fact/49/fact-f-s1581-49abe033.json",
+     "edge_id": "edge:1306830611b78ff67592d98ecda1822001c0a7654d134927b9d203ba1c82b1c9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:02718aa31a037d95f1e8e00b92154f5ac59f4fe6f604fca4b5909e9a8f215ff8",
+     "name": "fact:sha256:02718aa31a037d95f1e8e00b92154f5ac59f4fe6f604fca4b5909e9a8f215ff8",
+     "path": "graph/fact/f8/fact-sha256-02718aa31a037d95f1e8e00b92154f5ac59f4fe6f604fca4-f897458e.json",
+     "edge_id": "edge:aa3a0fc3bb33ded08d4b0ae16eef293266e707fee7cfd0a2c7061be652f666a9",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:vm16-laneA-00264",
+     "name": "abc_license_search",
+     "path": "graph/fact/a3/fact-vm16-lanea-00264-a300141d.json",
+     "edge_id": "edge:f968e15ca3b416b8f5e811fb12f17ad9ce8dc5ef138cb30c19ce2e24a8cb559f",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "person:mary-anne-whitney",
+     "name": "Mary Anne Whitney",
+     "path": "graph/person/b0/person-mary-anne-whitney-b047f4ff.json",
+     "edge_id": "edge:b57e488dbf11504a3b5ea746680942b7345f934d152c27972b2dd07c4d179184",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:patrick-j-shea",
+     "name": "Patrick J. Shea",
+     "path": "graph/person/6a/person-patrick-j-shea-6aee0797.json",
+     "edge_id": "edge:3dbd0d53d5db49457122ef290f5283d48531ad72446b79f9bd9568e411587776",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:ronald-j-mittelstaedt",
+     "name": "Ronald J. Mittelstaedt",
+     "path": "graph/person/73/person-ronald-j-mittelstaedt-736eea46.json",
+     "edge_id": "edge:cc41d70a9485200240fa262ca0b52d0418a89fd6a66f1a316d97c76eb0ccf3a3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "operates_gas_to_energy_at": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:potrero-hills-energy-producers",
+     "name": "Potrero Hills Energy Producers",
+     "path": "graph/company/company-potrero-hills-energy-producers-bde2e20c.json",
+     "edge_id": "edge:13edb4b4263d73b10b9cfe11759b57f4701f2c769aff2eb9fe9b823761b0598f",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:csc-lawyers-incorporating-service",
+     "name": "Csc - Lawyers Incorporating Service",
+     "path": "graph/company/company-csc-lawyers-incorporating-service-72ae7ca9.json",
+     "edge_id": "edge:aef04e731448a3e0b9415450f43d3f682dda995d6233476c59be70818304debb",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

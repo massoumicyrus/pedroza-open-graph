@@ -1,0 +1,50 @@
+# matter, group 38
+
+46 objects.
+
+- [2:00 PM](matter-2020-06-16-9o-0e581989-38cb910f.md) `matter:2020-06-16-9o-0e581989`
+- [Amending the Civil Service Rules to Incorporate the Changes to the City Charter Resulting from the Passage of Measure B](matter-2014-12-16-hist-11731-107aa6ce-38bb1d9b.md) `matter:2014-12-16-hist-11731-107aa6ce`
+- [Application to develop a 4.12 acre property at 935 Hartle Court with a hotel and health club/fitness center.](matter-2013-12-03-hist-9610-ad3ab9b8-38fc0a62.md) `matter:2013-12-03-hist-9610-ad3ab9b8`
+- [Approve minutes from the May 14, 2024 meeting.](matter-2024-06-11-24-923-f8af9181-3823b098.md) `matter:2024-06-11-24-923-f8af9181`
+- [Auditor-Controller requests the acceptance of the internal audit quarterly monitoring report for the Napa County Housing Authority for the quarter ended Decembe](matter-2021-05-18-21-233-0c606db1-38eb713b.md) `matter:2021-05-18-21-233-0c606db1`
+- [Clerk of the Board requests adoption of a resolution consolidating the general municipal elections for the Cities of Napa, Calistoga, American Canyon, St. Helen](matter-2016-08-09-6t-c7b4613e-383f961b.md) `matter:2016-08-09-6t-c7b4613e`
+- [Commissioner Appreciation for City of Napa Representative G. Jack Benge](matter-2014-12-02-hist-11581-0a45fe4a-38b1dc88.md) `matter:2014-12-02-hist-11581-0a45fe4a`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (2 cases) Closed session held](matter-2017-10-24-15d-921ae41d-3838577b.md) `matter:2017-10-24-15d-921ae41d`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d)(2). (1 Case)](matter-2021-08-24-21-797-1590f695-38c1e99d.md) `matter:2021-08-24-21-797-1590f695`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION Government Code Section 54956.9(d)(1) Name of case: Carlos Perez Trujillo v. Town of American Canyon et al.,](matter-2020-05-05-15b-deba28a6-3874b52a.md) `matter:2020-05-05-15b-deba28a6`
+- [County Counsel requests adoption of a resolution authorizing the Napa Valley Unified School District to borrow funds for Fiscal Year 2015-2016 and for the issua](matter-2015-07-21-6k-64ecbde4-38db5852.md) `matter:2015-07-21-6k-64ecbde4`
+- [Director of Health and Human Services requests adoption of a resolution approving the Mental Health Services Act (MHSA) Fiscal Year 2015-2016 Annual Update to t](matter-2015-12-15-6h-3a42182c-38289b90.md) `matter:2015-12-15-6h-3a42182c`
+- [Director of Human Resources to introduce new County employees.](matter-2022-05-17-22-979-a44c883d-385ec313.md) `matter:2022-05-17-22-979-a44c883d`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to an Agreement (formerly No.](matter-2015-03-17-6d-52b285b6-3807df14.md) `matter:2015-03-17-6d-52b285b6`
+- [Director of Public Works requests approval of plans and specification and authorization to advertise for sealed bids and opening of the bids at a time, date, an](matter-2023-09-12-23-1550-bc90c4c8-38eca1d1.md) `matter:2023-09-12-23-1550-bc90c4c8`
+- [Director of Public Works/Aviation requests approval of and authorization for the](matter-2016-10-18-6q-ecc1bd7e-38b126c4.md) `matter:2016-10-18-6q-ecc1bd7e`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance document that authorizes the District ](matter-2022-09-13-22-1656-81762f6f-3896f3a0.md) `matter:2022-09-13-22-1656-81762f6f`
+- [LEVINE ACT TRAINING PRESENTATION AND DISCUSSION: Agency Counsel Gary Bell will provide the Board training on Senate Bills 1181 &1243, Reporting and Recusal Requ](matter-2024-12-16-24-2132-f7217c70-380afbf4.md) `matter:2024-12-16-24-2132-f7217c70`
+- [matter:2015-12-15-6l-285d80e6](matter-2015-12-15-6l-285d80e6-386d2193.md) `matter:2015-12-15-6l-285d80e6`
+- [matter:2016-04-05-11A](matter-2016-04-05-11a-3887714b.md) `matter:2016-04-05-11A`
+- [matter:2016-06-21-9E](matter-2016-06-21-9e-38ca2b35.md) `matter:2016-06-21-9E`
+- [matter:2017-01-10-6O](matter-2017-01-10-6o-385575b9.md) `matter:2017-01-10-6O`
+- [matter:2017-03-07-9A](matter-2017-03-07-9a-38d211fc.md) `matter:2017-03-07-9A`
+- [matter:2018-01-30-10A](matter-2018-01-30-10a-38847ec9.md) `matter:2018-01-30-10A`
+- [matter:2018-05-22-6L](matter-2018-05-22-6l-3809dd78.md) `matter:2018-05-22-6L`
+- [matter:2018-07-10-9C](matter-2018-07-10-9c-38bae9ed.md) `matter:2018-07-10-9C`
+- [matter:2019-04-23-11C](matter-2019-04-23-11c-38d2f9b9.md) `matter:2019-04-23-11C`
+- [matter:2019-05-21-10C](matter-2019-05-21-10c-38487c33.md) `matter:2019-05-21-10C`
+- [matter:2019-06-18-6TT](matter-2019-06-18-6tt-38e888d1.md) `matter:2019-06-18-6TT`
+- [matter:2020-03-10-6X](matter-2020-03-10-6x-38e2ca21.md) `matter:2020-03-10-6X`
+- [matter:2020-08-11-9D](matter-2020-08-11-9d-382d92ff.md) `matter:2020-08-11-9D`
+- [matter:2020-11-17-6X](matter-2020-11-17-6x-3844e1d3.md) `matter:2020-11-17-6X`
+- [matter:2020-12-08-6T](matter-2020-12-08-6t-38d03fc8.md) `matter:2020-12-08-6T`
+- [matter:2021-06-22-21-456-2dff1378](matter-2021-06-22-21-456-2dff1378-380552e9.md) `matter:2021-06-22-21-456-2dff1378`
+- [matter:2021-09-14-21-735-79dd4854](matter-2021-09-14-21-735-79dd4854-385a91e1.md) `matter:2021-09-14-21-735-79dd4854`
+- [matter:2022-06-21-22-1072-3e5967db](matter-2022-06-21-22-1072-3e5967db-38cffd5a.md) `matter:2022-06-21-22-1072-3e5967db`
+- [matter:2022-09-13-22-1411-00dec6ab](matter-2022-09-13-22-1411-00dec6ab-38cd426c.md) `matter:2022-09-13-22-1411-00dec6ab`
+- [matter:2023-06-13-23-1023](matter-2023-06-13-23-1023-384472b1.md) `matter:2023-06-13-23-1023`
+- [matter:2023-06-27-23-1171-5d507713](matter-2023-06-27-23-1171-5d507713-38cf51ec.md) `matter:2023-06-27-23-1171-5d507713`
+- [matter:2026-03-10-26-323](matter-2026-03-10-26-323-385b2c62.md) `matter:2026-03-10-26-323`
+- [Mills Act Contract Request 1202 First Street](matter-2014-12-02-hist-11697-93386fcd-38912808.md) `matter:2014-12-02-hist-11697-93386fcd`
+- [Presentation of a Proclamation Declaring Emergency Medical Services Week in Napa County May 19 - May 25, 2019 to Brian Henricksen, Napa County Emergency Medical](matter-2019-05-21-4a-54474751-3864300f.md) `matter:2019-05-21-4a-54474751`
+- [Presentation of a proclamation to the Napa County Suicide Prevention Council (NCSPC), through NCSPC Chair, Meshanette Johnson-Sims, Mental Health Assistant Depu](matter-2022-09-13-22-1708-4542a456-38e9fbcf.md) `matter:2022-09-13-22-1708-4542a456`
+- [PUBLIC HEARING 9:00 AM - Proposed General Plan Amendment: 2023-2031 Housing Element Update Director of Planning, Building and Environmental Services requests th](matter-2023-12-19-23-1935-4adbca37-386282b2.md) `matter:2023-12-19-23-1935-4adbca37`
+- [PUBLIC HEARING: APPROVAL OF THE 2023/2024 FISCAL YEAR BUDGET REQUESTED ACTION: Staff requests approval and adoption of Agency Resolution No. 24-01 adopting the ](matter-2024-06-24-24-999-e07a8f85-381ef7cb.md) `matter:2024-06-24-24-999-e07a8f85`
+- [SUPPLEMENTAL ITEM SET MATTER 3:30 PM - CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño,](matter-2022-07-28-22-1530-baae5abb-38c5b7a7.md) `matter:2022-07-28-22-1530-baae5abb`

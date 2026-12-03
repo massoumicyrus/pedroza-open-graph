@@ -1,0 +1,85 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person-mark-witsoe",
+ "type": "person",
+ "name": "Mark Witsoe (Airport Manager, 2024)",
+ "md": "graph/person/46/person-mark-witsoe-461851ca.md",
+ "json": "graph/person/46/person-mark-witsoe-461851ca.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/46/person-mark-witsoe-461851ca.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person-mark-witsoe",
+  "kind": "person",
+  "name": "Mark Witsoe (Airport Manager, 2024)",
+  "props": {
+   "date": "2024-10-07",
+   "edges": [
+    {
+     "rel": "employed_by",
+     "to": "agency-napa-county-airport"
+    }
+   ],
+   "population_file": "population/06-airport-infrastructure.jsonl",
+   "priority_score": 44,
+   "process_basis": "Post-award manager; handled tenant fallout of the negotiated structure (Mike Smith Aviation office-space dispute, Oct 2024 AAC minutes)",
+   "sources": [
+    "https://www.napacounty.gov/AgendaCenter/ViewFile/Minutes/_10072024-1539"
+   ],
+   "value_basis": "Airport Manager during terminal-area redevelopment and FBO construction (AAC minutes, Oct 7, 2024); named in the FAA airport record per the source-crawl audit",
+   "verification": "sourced"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1533",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "airport_manager_by_2023-02": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-airport",
+     "name": "Napa County Airport (KAPC) - Public Works division",
+     "path": "graph/agency/agency-napa-county-airport-8886836d.json",
+     "edge_id": "edge:b03a76216eda66e599403e694c9f7177e429b779c67f7e27ab47659c17e018f5",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "employed_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-airport",
+     "name": "Napa County Airport (KAPC) - Public Works division",
+     "path": "graph/agency/agency-napa-county-airport-8886836d.json",
+     "edge_id": "edge:93d13dd345407aba64b6de0d7d7f718baeddac39f0310f525bc22ca3082ecf24",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:EPPL-00262",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/14/fact-eppl-00262-14728524.json",
+     "edge_id": "edge:5b87b577a5a6fff3ffd1f2293a0788e18ca0f92ce11312f367baafa2542e3be0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

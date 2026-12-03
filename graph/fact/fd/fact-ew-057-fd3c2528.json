@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EW-057",
+ "type": "fact",
+ "name": "companion_financials_outstanding",
+ "md": "graph/fact/fd/fact-ew-057-fd3c2528.md",
+ "json": "graph/fact/fd/fact-ew-057-fd3c2528.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/fd/fact-ew-057-fd3c2528.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "DOCUMENTED-REFERENCE",
+  "id": "fact:EW-057",
+  "name": "companion_financials_outstanding",
+  "observed_at": "2020-01-01",
+  "predicate": "companion_financials_outstanding",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10831",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Unredacted/complete NCRWS audited financial statements and monthly franchise-fee reports under Agreements 6431/180215B, including the 2019 and 2020 audited statements used in the Exhibit M 9.5% profit test, are outstanding",
+  "src": "local:murray-sweep/MURRAY-COMPLETE-RECORD.md | §5.5 (O-04)",
+  "subject": "org:r3-consulting-group",
+  "text": "Unredacted/complete NCRWS audited financial statements and monthly franchise-fee reports under Agreements 6431/180215B, including the 2019 and 2020 audited statements used in the Exhibit M 9.5% profit test, are outstanding",
+  "type": "fact",
+  "value": {
+   "date": "2020-01-01",
+   "grade": "DOCUMENTED-REFERENCE",
+   "id": "EW-057",
+   "object": "Unredacted/complete NCRWS audited financial statements and monthly franchise-fee reports under Agreements 6431/180215B, including the 2019 and 2020 audited statements used in the Exhibit M 9.5% profit test, are outstanding",
+   "predicate": "companion_financials_outstanding",
+   "source": "local:murray-sweep/MURRAY-COMPLETE-RECORD.md | §5.5 (O-04)",
+   "subject": "org:r3-consulting-group"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:r3-consulting-group",
+     "name": "org:r3-consulting-group",
+     "path": "graph/org/org-r3-consulting-group-d1ecb0c0.json",
+     "edge_id": "edge:7505b354c0a39ec9ac9ac81ba9bdfb8b938bab143f6e200714d1c0cf6cfb3b36",
+     "evidence_status": "DOCUMENTED-REFERENCE"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

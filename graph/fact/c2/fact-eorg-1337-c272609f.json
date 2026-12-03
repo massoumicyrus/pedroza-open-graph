@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1337",
+ "type": "fact",
+ "name": "formation_date",
+ "md": "graph/fact/c2/fact-eorg-1337-c272609f.md",
+ "json": "graph/fact/c2/fact-eorg-1337-c272609f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c2/fact-eorg-1337-c272609f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1337",
+  "name": "formation_date",
+  "observed_at": "2008-02-28",
+  "predicate": "formation_date",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5947",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "2008-02-28",
+  "src": "https://www.bizapedia.com/adk-inc.html | objects.jsonl id=company-adk props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company-adk",
+  "text": "2008-02-28",
+  "type": "fact",
+  "value": {
+   "date": "2008-02-28",
+   "grade": "LEAD",
+   "id": "EORG-1337",
+   "object": "2008-02-28",
+   "predicate": "formation_date",
+   "source": "https://www.bizapedia.com/adk-inc.html | objects.jsonl id=company-adk props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company-adk"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-adk",
+     "name": "ADK (airport executive recruiting firm)",
+     "path": "graph/company/company-adk-53137f45.json",
+     "edge_id": "edge:06c3351d66740464b98b5155a9d2b36f868e1fec05c0d17e58df10692f5ac06e",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:napa-county:Murray-CountyProperty",
+ "type": "public_records_request",
+ "name": "Public records request — FBN, public roll, deeds and facility land-use records [Murray-CountyProperty]",
+ "md": "graph/public_records_request/request-napa-county-murray-countyproperty-f48b9a75.md",
+ "json": "graph/public_records_request/request-napa-county-murray-countyproperty-f48b9a75.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-napa-county-murray-countyproperty-f48b9a75.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "Napa County",
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-16T07:52:38.606Z",
+  "events": [
+   {
+    "at": "2026-11-13T22:52:42.000Z",
+    "correspondence_id": "correspondence:gmail:1a1d71cfa3ba8c48",
+    "source_id": "source:gmail:message:1a1d71cfa3ba8c48",
+    "type": "outbound_message"
+   }
+  ],
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:54:45.775Z",
+    "previous_hash": "68b81c20bcc0dfda97efd88df29e1ed0d24642d1a929be7f11d76c65632b2cc0",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:05:58.156Z",
+    "previous_hash": "6f555a2d0852c883c42b8fa343694a468897f6da892c238b3fde9e72c4a201e7",
+    "reason": "Complete the self-explaining owner request and agency request register."
+   }
+  ],
+  "id": "request:napa-county:Murray-CountyProperty",
+  "latest_observed_state": "Sent — provider message observed; agency case number not evidenced",
+  "latest_status_at": "2026-11-13T22:52:42.000Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a1d71cfa3ba8c48",
+  "latest_status_evidence_ids": [],
+  "original_text": [
+   {
+    "correspondence_id": "correspondence:gmail:1a1d71cfa3ba8c48",
+    "source_id": "correspondence:gmail:1a1d71cfa3ba8c48",
+    "verification": "Sent or received CC provider message observed; public_text is a privacy-filtered transcription"
+   }
+  ],
+  "provenance": [
+   {
+    "locator": "Observed sent message or agency receipt; source correspondence linked separately",
+    "source_id": "correspondence:gmail:1a1d71cfa3ba8c48"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1d71cfa3ba8c48",
+    "evidence_status": "source_reported",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "released_document_ids": [],
+  "request_label_kind": "requester_reference_not_agency_number",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_status": "original_sent_text_available",
+  "status_reconciled_at": "2026-11-16T07:54:45.485Z",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1d71cfa3ba8c48"
+  ],
+  "submission_state": "sent_message_verified",
+  "title": "Public records request — FBN, public roll, deeds and facility land-use records [Murray-CountyProperty]",
+  "tracking_id": "Murray-CountyProperty",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:2b440e7c1accec50ba3d463c300cf28ba4dc0bd20cc718f449774f6a2f384df0",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1d71cfa3ba8c48",
+     "name": "Public records request — FBN, public roll, deeds and facility land-use records [Murray-CountyProperty]",
+     "path": "graph/outbound_message/correspondence-gmail-1a1d71cfa3ba8c48-b4627aeb.json",
+     "edge_id": "edge:88e8a57b0daef6e4c9c96f6223ca7b50f9df3c25d7057f829482d33ba797056c",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:1f9dcdbc03bdb39495a11d94dc09266e638a86da9315c6367928f55d15bdd894",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

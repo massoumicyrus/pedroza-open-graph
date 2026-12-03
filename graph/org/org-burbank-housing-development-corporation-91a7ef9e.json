@@ -1,0 +1,109 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:burbank-housing-development-corporation",
+ "type": "org",
+ "name": "org:burbank-housing-development-corporation",
+ "md": "graph/org/org-burbank-housing-development-corporation-91a7ef9e.md",
+ "json": "graph/org/org-burbank-housing-development-corporation-91a7ef9e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/org/org-burbank-housing-development-corporation-91a7ef9e.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:burbank-housing-development-corporation",
+  "kind": "org",
+  "name": "org:burbank-housing-development-corporation",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:2282",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "org",
+  "visibility": "public"
+ },
+ "out": {
+  "secured_party_of__instrument:poppy-burbank-construction-2018": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:poppy-bank",
+     "name": "Poppy Bank",
+     "path": "graph/company/company-poppy-bank-3ca43cd3.json",
+     "edge_id": "edge:46283cc92a4aa40d30f6f74f2170e8b5ed08fe32895db4049d67a6788b30a7b7",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:AT03-F009",
+     "name": "grants_security_interest_to",
+     "path": "graph/fact/7e/fact-at03-f009-7e94aa29.json",
+     "edge_id": "edge:7ca36fe6a858ce16d19d6be44428fa5419e842d34acdd19951cb2638ae001726",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "benefited_from": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "matter:2017-06-20-6TT",
+     "name": "matter:2017-06-20-6TT",
+     "path": "graph/matter/30/matter-2017-06-20-6tt-300f7c2d.json",
+     "edge_id": "edge:327845ad20c622618c19224386b94e2f3888c0cb473009765d58eaf2f08f2b6f",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2021-08-24-21-817-f3d50395",
+     "name": "matter:2021-08-24-21-817-f3d50395",
+     "path": "graph/matter/21/matter-2021-08-24-21-817-f3d50395-21d796d8.json",
+     "edge_id": "edge:920e3cbbf74d165b4122efc15bca1de2ab193ca731e1afbfd0b703329b4b5c09",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2021-08-24-21-818-8b847576",
+     "name": "matter:2021-08-24-21-818-8b847576",
+     "path": "graph/matter/5b/matter-2021-08-24-21-818-8b847576-5bb360ae.json",
+     "edge_id": "edge:f34e5c5128c1d12693a7fbc51acbacd97da795c3a42bd565100f9826757f68bd",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "committed construction loan NOT TO EXCEED $13,725,000 (third-party project financing, not a county contract)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:poppy-bank",
+     "name": "Poppy Bank",
+     "path": "graph/company/company-poppy-bank-3ca43cd3.json",
+     "edge_id": "edge:151bb66cc1fec5332cf114875927dc45f6339da599102013d939e2dc6f1284a7",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "voted to fund Redwood Grove: AYE + seconder on $2M and mover on $900K (Jun 6, 2017); AYE + seconder on additional $650K loan (Sep 18, 2018, his first Poppy income year)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:bef3940046203d6c59b33ef3edef394e2b81473b560abb639879c3e503cf2974",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

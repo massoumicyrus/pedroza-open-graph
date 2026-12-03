@@ -1,0 +1,7 @@
+# source_content, group 0b
+
+3 objects.
+
+- [Source content 335af84adddf](sha256-335af84adddf1e5df5c8d41b288ab8edbd008244077c27a9963b3-0b515b6d.md) `sha256:335af84adddf1e5df5c8d41b288ab8edbd008244077c27a9963b30cb2c3fd503`
+- [Source content 5bf4ba6c108c](sha256-5bf4ba6c108cfd69bb98a6e223cd5ab41d4f2897258e681522622-0bced371.md) `sha256:5bf4ba6c108cfd69bb98a6e223cd5ab41d4f2897258e6815226222427baed998`
+- [Source content ae00a88fa8d2](sha256-ae00a88fa8d2f18b012a1ff325a02245cf0b1377c3aa7e715db80-0ba280f1.md) `sha256:ae00a88fa8d2f18b012a1ff325a02245cf0b1377c3aa7e715db80f436bfd21c3`

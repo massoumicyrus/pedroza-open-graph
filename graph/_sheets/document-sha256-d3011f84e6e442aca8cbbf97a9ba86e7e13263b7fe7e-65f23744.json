@@ -1,0 +1,71 @@
+{
+ "about_this_file": "Rows read from one spreadsheet tab. Each row is a source_observation (where it was read) joined to its source_value (the cell values). Row ids are the graph ids.",
+ "source_id": "document:sha256:d3011f84e6e442aca8cbbf97a9ba86e7e13263b7fe7e9b61d2be34ac327d58fc",
+ "source": {
+  "id": "document:sha256:d3011f84e6e442aca8cbbf97a9ba86e7e13263b7fe7e9b61d2be34ac327d58fc",
+  "observed_at": "2026-11-16T11:54:05.278Z",
+  "original_bytes": 46640,
+  "original_sha256": "d3011f84e6e442aca8cbbf97a9ba86e7e13263b7fe7e9b61d2be34ac327d58fc",
+  "provenance": [
+   {
+    "capture_file": "/var/lib/misc-sheets/napa-agendanet-nvwma-queries-20261116.jsonl",
+    "capture_line": 28,
+    "observed_at": "2026-11-16T11:54:05.278Z",
+    "query_capture_id": "source_observation:agendanet:NVWMA:capture:ad15cb87a01a622c05446394",
+    "sha256": "d3011f84e6e442aca8cbbf97a9ba86e7e13263b7fe7e9b61d2be34ac327d58fc",
+    "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search"
+   }
+  ],
+  "retrieval_state": "verified_original_bytes",
+  "source_system": "AgendaNet",
+  "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search",
+  "src": "https://app.napacounty.gov/AgendaNetSearch?handler=Search",
+  "title": "Official AgendaNet response d3011f84e6e4",
+  "type": "document",
+  "visibility": "public"
+ },
+ "rows": [
+  {
+   "row": null,
+   "id": "source_observation:agendanet:NVWMA:item:10979",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "NVWMA",
+    "date": "2009-03-05T00:00:00",
+    "date_semantics": "AgendaDate is the recorded agenda date, not an application filing, completeness, approval or final decision date.",
+    "evidence_status": "official_source_record",
+    "fields": {
+     "Agency": "Napa - Vallejo Waste Management Authority",
+     "AgendaDate": "2009-03-05T00:00:00",
+     "Category": "ADMINISTRATIVE ITEMS",
+     "Department": "Napa-Vallejo Waste Management Authority",
+     "ID": 10979,
+     "Subject": "Budget Transfer"
+    },
+    "interpretation": "Original historical agenda index row. Preserve31 null fields as not supplied in this response; do not infer votes, participation, approvals, ownership, beneficiaries, outcomes or timing.",
+    "name": "Budget Transfer",
+    "provenance": [
+     {
+      "capture_file": "/var/lib/misc-sheets/napa-agendanet-nvwma-queries-20261116.jsonl",
+      "capture_line": 28,
+      "index_path": "/var/lib/misc-sheets/napa-agendanet-nvwma-index-20261116.json",
+      "index_row_index": 479,
+      "locator": "embedded data[49]; ID=10979",
+      "observed_at": "2026-11-16T11:54:05.278Z",
+      "query_capture_id": "source_observation:agendanet:NVWMA:capture:ad15cb87a01a622c05446394",
+      "source_id": "document:sha256:d3011f84e6e442aca8cbbf97a9ba86e7e13263b7fe7e9b61d2be34ac327d58fc",
+      "source_row_index": 49,
+      "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search"
+     }
+    ],
+    "record_kind": "historical_agenda_item",
+    "source_agency_abbr": "NVWMA",
+    "source_record_id": 10979,
+    "source_system": "AgendaNet",
+    "src": "https://app.napacounty.gov/AgendaNetSearch/ItemView/10979",
+    "title": "Budget Transfer"
+   }
+  }
+ ]
+}

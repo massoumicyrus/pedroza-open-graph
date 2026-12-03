@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPERM-0838",
+ "type": "fact",
+ "name": "ag_layer_mapped_vineyard_acres_by_year",
+ "md": "graph/fact/a9/fact-eperm-0838-a904767b.md",
+ "json": "graph/fact/a9/fact-eperm-0838-a904767b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a9/fact-eperm-0838-a904767b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "COMPUTED",
+  "id": "fact:EPERM-0838",
+  "name": "ag_layer_mapped_vineyard_acres_by_year",
+  "observed_at": "2022",
+  "predicate": "ag_layer_mapped_vineyard_acres_by_year",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8318",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "year 2022: Vineyard 0.0 ac; Under Development 16.614 ac (all of it polygon OID 75962 on 032-160-084); 0 in every epoch 1993-2021",
+  "src": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Agriculture_Public/FeatureServer/0 | cv-aglayer/raw/analysis_output.txt; cv-aglayer/verdicts.md sec.2",
+  "subject": "property:vinedos-six-parcels",
+  "text": "year 2022: Vineyard 0.0 ac; Under Development 16.614 ac (all of it polygon OID 75962 on 032-160-084); 0 in every epoch 1993-2021",
+  "type": "fact",
+  "value": {
+   "date": "2022",
+   "grade": "COMPUTED",
+   "id": "EPERM-0838",
+   "object": "year 2022: Vineyard 0.0 ac; Under Development 16.614 ac (all of it polygon OID 75962 on 032-160-084); 0 in every epoch 1993-2021",
+   "predicate": "ag_layer_mapped_vineyard_acres_by_year",
+   "source": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Agriculture_Public/FeatureServer/0 | cv-aglayer/raw/analysis_output.txt; cv-aglayer/verdicts.md sec.2",
+   "subject": "property:vinedos-six-parcels"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "property:vinedos-six-parcels",
+     "name": "property:vinedos-six-parcels",
+     "path": "graph/property/property-vinedos-six-parcels-10deeea3.json",
+     "edge_id": "edge:1be93a73b86b64397e6bf7b8df8a365157eeb5a12597f0daa062c5c0c2de37f2",
+     "evidence_status": "COMPUTED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00340",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/b6/fact-eppl-00340-b62a73d6.md",
+ "json": "graph/fact/b6/fact-eppl-00340-b62a73d6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b6/fact-eppl-00340-b62a73d6.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00340",
+  "name": "officer_of",
+  "observed_at": "2008-12-11",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8701",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:kaufman-legal-group",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0439 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/kaufman-legal-group-a-pr",
+  "subject": "person:stephen-kaufman",
+  "text": "company:kaufman-legal-group",
+  "type": "fact",
+  "value": {
+   "date": "2008-12-11",
+   "grade": "SOURCED",
+   "id": "EPPL-00340",
+   "object": "company:kaufman-legal-group",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0439 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/kaufman-legal-group-a-pr",
+   "subject": "person:stephen-kaufman"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:stephen-kaufman",
+     "name": "Stephen J. Kaufman",
+     "path": "graph/person/1b/person-stephen-kaufman-1b329ca4.json",
+     "edge_id": "edge:19fa92ebc904482a68fd5ea3e22f4cb8dd5d0b3c39e5d43d40461311f2c1dc38",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

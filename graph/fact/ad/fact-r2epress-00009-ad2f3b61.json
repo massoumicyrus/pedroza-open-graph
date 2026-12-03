@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPRESS-00009",
+ "type": "fact",
+ "name": "acquisition_press_reported",
+ "md": "graph/fact/ad/fact-r2epress-00009-ad2f3b61.md",
+ "json": "graph/fact/ad/fact-r2epress-00009-ad2f3b61.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ad/fact-r2epress-00009-ad2f3b61.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:R2EPRESS-00009",
+  "name": "acquisition_press_reported",
+  "observed_at": "2021-05",
+  "predicate": "acquisition_press_reported",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13501",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Wine Business (S046) reports: 'In May 2021, Vinedos AP acquired the six parcels for $2 million from Circle R Ranch LLC, according to county documents community members presented last month to the board of supervisors'",
+  "src": "https://www.winebusiness.com/news/article/256388 | Line quoted in value field",
+  "subject": "company:vinedos-ap-llc",
+  "text": "Wine Business (S046) reports: 'In May 2021, Vinedos AP acquired the six parcels for $2 million from Circle R Ranch LLC, according to county documents community members presented last month to the board of supervisors'",
+  "type": "fact",
+  "value": {
+   "date": "2021-05",
+   "grade": "SOURCED",
+   "id": "R2EPRESS-00009",
+   "object": "Wine Business (S046) reports: 'In May 2021, Vinedos AP acquired the six parcels for $2 million from Circle R Ranch LLC, according to county documents community members presented last month to the board of supervisors'",
+   "predicate": "acquisition_press_reported",
+   "source": "https://www.winebusiness.com/news/article/256388 | Line quoted in value field",
+   "subject": "company:vinedos-ap-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:829a877911b0545139b736511f4dab81564c35c9855fc3440860be39874c2803",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

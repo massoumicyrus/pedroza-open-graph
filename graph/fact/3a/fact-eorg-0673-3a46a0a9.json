@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0673",
+ "type": "fact",
+ "name": "entity_number",
+ "md": "graph/fact/3a/fact-eorg-0673-3a46a0a9.md",
+ "json": "graph/fact/3a/fact-eorg-0673-3a46a0a9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/3a/fact-eorg-0673-3a46a0a9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0673",
+  "name": "entity_number",
+  "observed_at": "2013-11-12",
+  "predicate": "entity_number",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5283",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "201331710409",
+  "src": "https://www.bizapedia.com/read-investments-llc.html | objects.jsonl id=org:read-investments props.sos_* (match=FOUND-VARIANT)",
+  "subject": "org:read-investments",
+  "text": "201331710409",
+  "type": "fact",
+  "value": {
+   "date": "2013-11-12",
+   "grade": "LEAD",
+   "id": "EORG-0673",
+   "object": "201331710409",
+   "predicate": "entity_number",
+   "source": "https://www.bizapedia.com/read-investments-llc.html | objects.jsonl id=org:read-investments props.sos_* (match=FOUND-VARIANT)",
+   "subject": "org:read-investments"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:read-investments",
+     "name": "Read Investments",
+     "path": "graph/organization/3e/org-read-investments-3ee1043b.json",
+     "edge_id": "edge:efa8225ecd335b71455ac5330abafb117fd4d3a288afaa5f85bdb012b84aa6ba",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

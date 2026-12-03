@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:r-barry-mccomic",
+ "type": "person",
+ "name": "R. Barry Mccomic",
+ "md": "graph/person/3b/person-r-barry-mccomic-3bd5705c.md",
+ "json": "graph/person/3b/person-r-barry-mccomic-3bd5705c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/3b/person-r-barry-mccomic-3bd5705c.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:r-barry-mccomic",
+  "kind": "person",
+  "name": "R. Barry Mccomic",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10109",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:rbmc-advisors-llc",
+     "name": "RBMC Advisors, LLC",
+     "path": "graph/organization/e5/org-rbmc-advisors-llc-e5a42b63.json",
+     "edge_id": "edge:69cc47baa5faeafef8dfbb75540bc9ee9c8544065eade855ad2a1c6d092a30f6",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01612",
+     "name": "member_of",
+     "path": "graph/fact/68/fact-eppl-01612-683469c3.json",
+     "edge_id": "edge:ac03466ba7c04a975d333cd555a4c052a3e010724b1e5dc800914c674494f50b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01613",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/3c/fact-eppl-01613-3ca9b0bb.json",
+     "edge_id": "edge:47fc5dfcd92ff93afe6f1e0bf2f5d32b30540b71b705743f2253701bc198f8a4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2488",
+     "name": "member_of",
+     "path": "graph/fact/1c/fact-f-s2488-1cd7c83b.json",
+     "edge_id": "edge:86d370f8d386164d987b538491614a63542b6ba5074bd17c6019dafcb216ec59",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

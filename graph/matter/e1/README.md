@@ -1,0 +1,50 @@
+# matter, group e1
+
+46 objects.
+
+- [2014-2015 Housing Choice Voucher Annual Plan](matter-2014-04-01-hist-10247-26e08615-e1f2e8f7.md) `matter:2014-04-01-hist-10247-26e08615`
+- [8:00 AM CLOSED SESSION PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Planning, Building, and Environmental Services](matter-2022-03-01-22-345-8ca6207c-e102f61b.md) `matter:2022-03-01-22-345-8ca6207c`
+- [Agreement between the City and Napa Public Access Cable Television, Inc.](matter-2014-06-17-hist-10426-a1a263eb-e114f061.md) `matter:2014-06-17-hist-10426-a1a263eb`
+- [Approval of minutes from the November 12, 2024 regular meeting. (No Fiscal Impact)](matter-2024-12-03-24-937-e29b21f5-e1d0e294.md) `matter:2024-12-03-24-937-e29b21f5`
+- [Approve minutes from the December 5, 2023 meeting.](matter-2024-01-16-24-60-c103f092-e18aa282.md) `matter:2024-01-16-24-60-c103f092`
+- [Auditor-Controller requests acceptance of the Audit Report for the Napa County Local Transportation Fund for the fiscal year ended June 30, 2021 issued by Brown](matter-2022-01-25-22-94-0f874c83-e138db60.md) `matter:2022-01-25-22-94-0f874c83`
+- [Authorize purchase of a capital asset for a Key Fill Device required for the encryption of the Communications radio system and approve a related Budget Amendmen](matter-2024-10-15-24-1749-ff4a2114-e1299ca5.md) `matter:2024-10-15-24-1749-ff4a2114`
+- [Chief Information Officer requests the following: 1. Declare certain items of personal property as surplus and no longer required for public use; and 2. Authori](matter-2023-11-07-23-1813-0e06ed0c-e11dd9ef.md) `matter:2023-11-07-23-1813-0e06ed0c`
+- [City Council Appointments to Local, Regional, and State Boards and Commissions](matter-2012-12-18-hist-8211-658def2f-e1b733ad.md) `matter:2012-12-18-hist-8211-658def2f`
+- [County Executive Officer requests appointment of one of the applicants, Geoffrey Gorsuch or Steve Epstein, to represent the General Public on the Napa County Ai](matter-2022-01-04-21-1055-45111a96-e1035c69.md) `matter:2022-01-04-21-1055-45111a96`
+- [County Executive Officer requests authorization for out of state travel for Supervisor Belia Ramos to attend the Slow Food Nations Summit in Denver, CO from Jul](matter-2018-06-19-6ll-59dfa54e-e108ab4f.md) `matter:2018-06-19-6ll-59dfa54e`
+- [County Executive Officer requests the appointment of Kanvar Sidhu to represent Student Member on the Napa County Advisory Board on Alcohol and Drug Programs (AB](matter-2021-07-13-21-659-f216531d-e1cf644d.md) `matter:2021-07-13-21-659-f216531d`
+- [County Executive Officer requests the following actions regarding the Napa County Juvenile Justice Coordinating Council (JJCC): 1. Adoption of a Resolution reap](matter-2016-02-02-6h-eb257d1e-e176384d.md) `matter:2016-02-02-6h-eb257d1e`
+- [Director of Corrections and County Executive Officer request approval of and authorization for the Chair to sign two agreements with the California Department o](matter-2017-02-07-6a-755a2d10-e121df37.md) `matter:2017-02-07-6a-755a2d10`
+- [Director of Health and Human Services requests acceptance and ratification of an anonymous donation in the amount of $1,475 in Wal-Mart gift cards on behalf of ](matter-2016-07-12-6l-589c8fd8-e13b382e.md) `matter:2016-07-12-6l-589c8fd8`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign an Intergovernmental Agreement](matter-2020-09-15-6e-9c1e11c7-e17888ed.md) `matter:2020-09-15-6e-9c1e11c7`
+- [Director of Human Resources and Director of Health and Human Services request adoption of a resolution amending the Departmental Allocation List for the Mental ](matter-2016-01-12-6l-d705582b-e118bd59.md) `matter:2016-01-12-6l-d705582b`
+- [Director of Human Resources and Director of Health and Human Services requests adoption of a resolution amending the Departmental Allocation List for the Compre](matter-2017-03-07-6j-f391cf6b-e1be9705.md) `matter:2017-03-07-6j-f391cf6b`
+- [Director of Library Services and Community Outreach requests the Board accept, and instruct the Clerk of the Board to file the quarterly report of donations in ](matter-2023-10-17-23-1716-7f12b1b7-e17bae7a.md) `matter:2023-10-17-23-1716-7f12b1b7`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-04-05-6k-2bc6218f-e1633e84.md) `matter:2016-04-05-6k-2bc6218f`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 170853B with Allegion Access Technologies](matter-2023-11-28-23-1878-13a9f785-e14ea677.md) `matter:2023-11-28-23-1878-13a9f785`
+- [Director of Public Works requests the following regarding the Chiles Pope Valley Bridge Replacement Project, RDS 15-23 for a total of $105,275: 1. Approval of a](matter-2023-10-10-23-1570-a9412cc2-e19a56a6.md) `matter:2023-10-10-23-1570-a9412cc2`
+- [District Engineer requests approval of plans and specifications for the Wastewater Pond No. 2 Slide Repair Project, NB 22-01, authorization to advertise for sea](matter-2022-09-13-22-1672-cd5b91cd-e183c51e.md) `matter:2022-09-13-22-1672-cd5b91cd`
+- [District Manager requests adoption of a Resolution in support of the proposed Alternate Intake Project (AIP) that would divert State Water Project (SWP) deliver](matter-2022-03-01-22-422-5c9b967a-e1c19e65.md) `matter:2022-03-01-22-422-5c9b967a`
+- [District Manager requests the following actions related to the Bale Slough - Bear Creek Restoration Project - Group A FC 23-01: 1. Award the base contract and o](matter-2023-06-13-23-0805-10d5aa5a-e1da65a7.md) `matter:2023-06-13-23-0805-10d5aa5a`
+- [matter:2015-05-05-9B](matter-2015-05-05-9b-e1990570.md) `matter:2015-05-05-9B`
+- [matter:2016-02-02-11B](matter-2016-02-02-11b-e17f632f.md) `matter:2016-02-02-11B`
+- [matter:2017-07-11-6G](matter-2017-07-11-6g-e12c7704.md) `matter:2017-07-11-6G`
+- [matter:2017-09-26-10B](matter-2017-09-26-10b-e162b63c.md) `matter:2017-09-26-10B`
+- [matter:2018-04-24-3A](matter-2018-04-24-3a-e1f5da7e.md) `matter:2018-04-24-3A`
+- [matter:2019-03-26-6G](matter-2019-03-26-6g-e1b2a870.md) `matter:2019-03-26-6G`
+- [matter:2019-06-18-6NN](matter-2019-06-18-6nn-e18752bc.md) `matter:2019-06-18-6NN`
+- [matter:2019-06-18-9B](matter-2019-06-18-9b-e154a73f.md) `matter:2019-06-18-9B`
+- [matter:2019-08-27-6D](matter-2019-08-27-6d-e1d86a2d.md) `matter:2019-08-27-6D`
+- [matter:2021-05-18-21-183-89b13696](matter-2021-05-18-21-183-89b13696-e11829fb.md) `matter:2021-05-18-21-183-89b13696`
+- [matter:2021-08-17-21-661-25f82605](matter-2021-08-17-21-661-25f82605-e1955835.md) `matter:2021-08-17-21-661-25f82605`
+- [matter:2022-06-07-22-874-0b2d9558](matter-2022-06-07-22-874-0b2d9558-e10c60aa.md) `matter:2022-06-07-22-874-0b2d9558`
+- [matter:2023-05-16-23-0747-38d54584](matter-2023-05-16-23-0747-38d54584-e1f490a8.md) `matter:2023-05-16-23-0747-38d54584`
+- [matter:2023-05-16-23-0794](matter-2023-05-16-23-0794-e118f653.md) `matter:2023-05-16-23-0794`
+- [matter:2023-06-27-23-0992-20ed24b3](matter-2023-06-27-23-0992-20ed24b3-e1b615da.md) `matter:2023-06-27-23-0992-20ed24b3`
+- [matter:2023-06-27-23-1128-169e0bbc](matter-2023-06-27-23-1128-169e0bbc-e1ae2366.md) `matter:2023-06-27-23-1128-169e0bbc`
+- [matter:2023-11-28-23-1881-bdaa372b](matter-2023-11-28-23-1881-bdaa372b-e1c8cfca.md) `matter:2023-11-28-23-1881-bdaa372b`
+- [matter:2024-11-12-24-1368](matter-2024-11-12-24-1368-e176e6ce.md) `matter:2024-11-12-24-1368`
+- [Presentation of a proclamation to Pam Kindig, Chair of the Napa County Library Commission, in recognition of the Library system’s centennial birthday. Presented](matter-2016-02-09-4a-aeeba679-e1665215.md) `matter:2016-02-09-4a-aeeba679`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Corrections Closed session held. No reportable action.](matter-2018-05-22-15a-cdbbe34a-e1b04965.md) `matter:2018-05-22-15a-cdbbe34a`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Titles:](matter-2016-04-19-15a-b1316fcc-e144a41f.md) `matter:2016-04-19-15a-b1316fcc`

@@ -1,0 +1,148 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:pete-richmond",
+ "type": "person",
+ "name": "Pete Richmond",
+ "md": "graph/person/35/person-pete-richmond-358d6c58.md",
+ "json": "graph/person/35/person-pete-richmond-358d6c58.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/35/person-pete-richmond-358d6c58.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:pete-richmond",
+  "kind": "person",
+  "name": "Pete Richmond",
+  "props": {
+   "disposition": "new",
+   "lanes": [
+    1
+   ],
+   "note": "Vice Chair, OLE Health Operating Board, and Secretary, OLE Health Foundation Board (olehealth.org/leadership). OLE-internal interlock; no Pedroza/Llamas connection found or asserted."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1609",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:ole-health-foundation",
+     "name": "OLE Health Foundation",
+     "path": "graph/organization/1f/org-ole-health-foundation-1f9de96b.json",
+     "edge_id": "edge:525eb6f47286ed78e56f07ff86c828b4a95e90af1685108233a33e570bc7917e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "secretary_foundation_board": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:ole-health-foundation",
+     "name": "OLE Health Foundation",
+     "path": "graph/organization/1f/org-ole-health-foundation-1f9de96b.json",
+     "edge_id": "edge:9df83c3c5ce829d58455d2b895871957992d5f63b83866e369517bf0672c7aa7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "vice_chair_and_secretary": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:ole-health / org:ole-health-foundation",
+     "name": "org:ole-health / org:ole-health-foundation",
+     "path": "graph/org/org-ole-health-org-ole-health-foundation-03fcc890.json",
+     "edge_id": "edge:2bdeb8c8b754f19a00e598b4a40c3139a95de51db8486c04beb8ad02ae0a0153",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "vice_chair_operating_board": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:99e1fbec19a152b4decbfa7b32d9658028e52d581c2b4de53112db44b8d79366",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-00303",
+     "name": "role_or_description",
+     "path": "graph/fact/8b/fact-eppl-00303-8bb53cba.json",
+     "edge_id": "edge:1b1fabcbffc802ef1dee6521e63099b5e1c8a0dbdb6be7fe4ef3a19564850c39",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-00304",
+     "name": "officer_of",
+     "path": "graph/fact/c2/fact-eppl-00304-c2b326f9.json",
+     "edge_id": "edge:694f0db0332ea2d8a3cf86b9e0cfe29bbbe3e5cb12cd6c7340722b87d81ec5c9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00305",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/6e/fact-eppl-00305-6e33f4de.json",
+     "edge_id": "edge:6275b71b85fff855b1c6d99a6814f2ab831a2345f1b3d4dbaafa06de61701755",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1934",
+     "name": "officer_of",
+     "path": "graph/fact/60/fact-f-s1934-609ce2f3.json",
+     "edge_id": "edge:4f4cf8f640c378ed1b897227da86b4f1fd6d84263468bdf1c317e490d9a84de1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "commissioner_district_4_vice_chair": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county-planning-commission",
+     "name": "Napa County Planning Commission",
+     "path": "graph/agency/agency-napa-county-planning-commission-0b9e5356.json",
+     "edge_id": "edge:506c1aabfcfc16a88fae457de1f5e80ed83f914c09518ccb28aaad55507c8b10",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "secretary": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:ole-health-foundation",
+     "name": "OLE Health Foundation",
+     "path": "graph/organization/1f/org-ole-health-foundation-1f9de96b.json",
+     "edge_id": "edge:6e8a7ea5eb2beef8bcf6377f2cd744ff6206abfef60cf2b2baed07b280aef7c3",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

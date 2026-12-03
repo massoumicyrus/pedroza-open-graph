@@ -1,0 +1,50 @@
+# matter, group 7b
+
+46 objects.
+
+- [8:00 AM CLOSED SESSION: PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Agricultural Commissioner/Sealer of Weights & Measures](matter-2020-12-08-9a-40848e21-7b1bd5e1.md) `matter:2020-12-08-9a-40848e21`
+- [9:00 AM](matter-2019-04-09-9a-40ad1407-7ba870ee.md) `matter:2019-04-09-9a-40ad1407`
+- [_ Presentation of proclamation to 4-H All Star Ambassadors celebrating National 4-H Week, October 7-13, 2018 in Napa County. Chair Wagenknecht presented proclam](matter-2018-10-09-4a-e2594edf-7b5154bf.md) `matter:2018-10-09-4a-e2594edf`
+- [Acting Director of Human Resources requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No.](matter-2015-10-06-6n-bad13d3a-7bd5fc29.md) `matter:2015-10-06-6n-bad13d3a`
+- [Adopt a Resolution to amend Napa County Policy Manual Part I, Section 37BB - Hiring and Promotional Incentive Pilot Program Policy, effective November 12, 2024.](matter-2024-11-12-24-1857-06df1f26-7bf7fece.md) `matter:2024-11-12-24-1857-06df1f26`
+- [Adopt a Resolution to approve the retirement cost sharing contributions for Napa County employees effective June 22, 2024, for Fiscal Year 2024-2025.](matter-2024-06-04-24-869-46be167f-7b660727.md) `matter:2024-06-04-24-869-46be167f`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the](matter-2016-10-18-6j-b310d530-7beb2c4d.md) `matter:2016-10-18-6j-b310d530`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign the renewal of the following revenue agree](matter-2018-07-31-6f-70c71629-7bcc840e.md) `matter:2018-07-31-6f-70c71629`
+- [Chief Information Officer, Auditor Controller and Director of Human Resources request the following actions regarding Financial and Human Capital Management (HC](matter-2022-06-21-22-995-4eb0fd7f-7b044f87.md) `matter:2022-06-21-22-995-4eb0fd7f`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6)](matter-2019-08-20-15a-3ae54a27-7bea6016.md) `matter:2019-08-20-15a-3ae54a27`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representative: Heather Ruiz, Human Resources Director Employee Organizatio](matter-2016-06-14-15a-aee55bfd-7be44241.md) `matter:2016-06-14-15a-aee55bfd`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION](matter-2019-12-17-15b-d37882fc-7b5501f5.md) `matter:2019-12-17-15b-d37882fc`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of Case: 3030 Airport Road, LLC vs. County of Napa et. al., Nap](matter-2021-08-24-21-823-39b2f5cb-7b7d4cb5.md) `matter:2021-08-24-21-823-39b2f5cb`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Guerrera-Vega et al. v. County of Napa et al. (Napa Co](matter-2015-04-21-15a-c55196aa-7bbc87f2.md) `matter:2015-04-21-15a-c55196aa`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011- 140-](matter-2018-08-28-15a-f6608bf6-7b30cd8f.md) `matter:2018-08-28-15a-f6608bf6`
+- [County Executive Officer requests adoption of a resolution amending Napa County Policy Manual in Part 1 as follows: 1. Add Section 8I as the Initial and Continu](matter-2015-04-14-6h-656fd4ef-7b91610b.md) `matter:2015-04-14-6h-656fd4ef`
+- [County Executive Officer requests approval of and authorization for the](matter-2016-03-22-6aa-e03c5407-7bb1e9a6.md) `matter:2016-03-22-6aa-e03c5407`
+- [County Executive Officer/Purchasing Agent and](matter-2016-06-21-6ss-768a4203-7b96a342.md) `matter:2016-06-21-6ss-768a4203`
+- [Deputy County Fire Chief requests approval of and authorization for the Chair to sign Revenue Agreement No. 240081B with the California Department of Veterans A](matter-2023-07-25-23-1200-9f75f812-7b800516.md) `matter:2023-07-25-23-1200-9f75f812`
+- [Director of Corrections requests the Board accept and instruct the Clerk of the Board to file the letter of expenditures of the Inmate Welfare Fund for Fiscal Y](matter-2023-10-10-23-0817-2c1dd183-7bf6ba8e.md) `matter:2023-10-10-23-0817-2c1dd183`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 180001B with C](matter-2022-06-21-22-1222-db32fe9c-7b13da20.md) `matter:2022-06-21-22-1222-db32fe9c`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-09-6d-67780a09-7bca8e1c.md) `matter:2016-08-09-6d-67780a09`
+- [Director of Human Resources to introduce new County employees. Introduced new employees. s. DEPARTMENT HEADS REPORTS AND ANNOUNCEMENTS Director of Planning, Bui](matter-2017-11-14-4a-b33ff594-7becd3d3.md) `matter:2017-11-14-4a-b33ff594`
+- [Director of Public Works requests the following actions regarding the Campbell Creek Culvert/Fish Passage Project, RDS 22-01: 1. Approval of and authorization f](matter-2023-01-24-22-2222-456759e7-7b35e871.md) `matter:2023-01-24-22-2222-456759e7`
+- [Impacts of 2013 Sequestration on Section 8 Programs](matter-2013-05-07-hist-8757-c7861780-7b45bdf5.md) `matter:2013-05-07-hist-8757-c7861780`
+- [matter:2017-02-07-6V](matter-2017-02-07-6v-7bf54c72.md) `matter:2017-02-07-6V`
+- [matter:2017-07-11-6DD](matter-2017-07-11-6dd-7b9ade91.md) `matter:2017-07-11-6DD`
+- [matter:2017-12-05-6L](matter-2017-12-05-6l-7b08eec2.md) `matter:2017-12-05-6L`
+- [matter:2018-10-30-6H](matter-2018-10-30-6h-7bca7a4e.md) `matter:2018-10-30-6H`
+- [matter:2018-11-13-6I](matter-2018-11-13-6i-7b1d5963.md) `matter:2018-11-13-6I`
+- [matter:2019-01-08-6R](matter-2019-01-08-6r-7b435982.md) `matter:2019-01-08-6R`
+- [matter:2019-04-23-6j-d7926ab3](matter-2019-04-23-6j-d7926ab3-7b2d3ca2.md) `matter:2019-04-23-6j-d7926ab3`
+- [matter:2019-05-21-3A](matter-2019-05-21-3a-7bd4bb71.md) `matter:2019-05-21-3A`
+- [matter:2019-12-10-6O](matter-2019-12-10-6o-7bf53769.md) `matter:2019-12-10-6O`
+- [matter:2020-02-11-6P](matter-2020-02-11-6p-7bc46996.md) `matter:2020-02-11-6P`
+- [matter:2020-06-23-9F](matter-2020-06-23-9f-7b1fff37.md) `matter:2020-06-23-9F`
+- [matter:2020-11-17-6K](matter-2020-11-17-6k-7b161b75.md) `matter:2020-11-17-6K`
+- [matter:2021-06-08-21-313-f73a6277](matter-2021-06-08-21-313-f73a6277-7bb837d3.md) `matter:2021-06-08-21-313-f73a6277`
+- [matter:2023-03-14-23-0341-df3c7908](matter-2023-03-14-23-0341-df3c7908-7bc1b846.md) `matter:2023-03-14-23-0341-df3c7908`
+- [matter:2023-06-06-23-0788](matter-2023-06-06-23-0788-7bb0e6a6.md) `matter:2023-06-06-23-0788`
+- [matter:2024-06-25-24-1113-c48bc4a5](matter-2024-06-25-24-1113-c48bc4a5-7b2a0159.md) `matter:2024-06-25-24-1113-c48bc4a5`
+- [matter:2026-03-24-26-312](matter-2026-03-24-26-312-7b438608.md) `matter:2026-03-24-26-312`
+- [Presentation of a proclamation to Carole Tommasi, Napa County Counsel Office manager, for her retirement from public service. Presented proclamation.](matter-2015-10-06-4a-6e854e3a-7bb88e7c.md) `matter:2015-10-06-4a-6e854e3a`
+- [PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the Lake Berryessa Resort Improvement District f](matter-2022-06-21-22-1155-c47fbfaa-7b2f733b.md) `matter:2022-06-21-22-1155-c47fbfaa`
+- [Second reading and adoption of an ordinance making non-substantive, technical changes to various sections of the Napa County Code.](matter-2015-03-24-6s-2257bdbf-7b48bffd.md) `matter:2015-03-24-6s-2257bdbf`
+- [Sheriff requests approval of and authorization for the Chair to sign Amendment No. 3 to Agreement No. 180110B with Legacy Removal Services, LLC, extending the t](matter-2023-06-27-23-0501-ebc6bb35-7b73c6b5.md) `matter:2023-06-27-23-0501-ebc6bb35`

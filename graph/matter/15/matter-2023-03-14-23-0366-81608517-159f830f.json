@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2023-03-14-23-0366-81608517",
+ "type": "matter",
+ "name": "Director of Human Resources to introduce new County employees.",
+ "md": "graph/matter/15/matter-2023-03-14-23-0366-81608517-159f830f.md",
+ "json": "graph/matter/15/matter-2023-03-14-23-0366-81608517-159f830f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/15/matter-2023-03-14-23-0366-81608517-159f830f.json",
+ "aliases": [
+  "matter:2023-03-14-23-0366"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2023-03-14-23-0366-81608517",
+  "kind": "matter",
+  "name": "Director of Human Resources to introduce new County employees.",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2023-03-14",
+   "file": "23-0366",
+   "merged_alias_ids": [
+    "matter:2023-03-14-23-0366"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=6468&GUID=398C79CB-5997-4B5F-86CF-1B2A3BC9AA3C"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16873",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:34192d253b8d455d290304b9924c6e313e3383c941b5b68cd7088962cdb054ad",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06623",
+     "name": "board_action_recorded",
+     "path": "graph/fact/48/fact-r2evote-06623-48116c62.json",
+     "edge_id": "edge:e8956839871f06ca9d75a1370a9dd0b1aa96a12b29eb71b7ca2f0d146eb8e60d",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06624",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/98/fact-r2evote-06624-9858cb46.json",
+     "edge_id": "edge:2bda92787563dd1c6ebb23b3eccdb4981d523cddc80e757a1d5f576db3073db4",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:6448d24cf3c1c0b05296089792a985b0a17f5617020c2a5b53b763b2a639ed1a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:f8fa921fc6832ca95bc3c0525a39e8a79f23be91f352bd52af79b8327e51947b",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

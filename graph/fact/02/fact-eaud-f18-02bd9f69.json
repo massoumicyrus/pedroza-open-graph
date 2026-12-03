@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EAUD-F18",
+ "type": "fact",
+ "name": "amendment_2023",
+ "md": "graph/fact/02/fact-eaud-f18-02bd9f69.md",
+ "json": "graph/fact/02/fact-eaud-f18-02bd9f69.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/02/fact-eaud-f18-02bd9f69.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY-MINUTES",
+  "id": "fact:EAUD-F18",
+  "name": "amendment_2023",
+  "observed_at": "2023-11-15",
+  "predicate": "amendment_2023",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2106",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "NVTA Res 23-25 amending Agreement 21-12 with Transdev approved 2023-11-15 unanimously (Garcia/Knight; Pedroza aye)",
+  "src": "https://nvta.ca.gov/wp-content/uploads/2023/11/NVTA-11-15-23-Agenda-Packet.pdf | NVTA minutes item 11.6",
+  "subject": "org:transdev",
+  "text": "NVTA Res 23-25 amending Agreement 21-12 with Transdev approved 2023-11-15 unanimously (Garcia/Knight; Pedroza aye)",
+  "type": "fact",
+  "value": {
+   "date": "2023-11-15",
+   "grade": "PRIMARY-MINUTES",
+   "id": "EAUD-F18",
+   "object": "NVTA Res 23-25 amending Agreement 21-12 with Transdev approved 2023-11-15 unanimously (Garcia/Knight; Pedroza aye)",
+   "predicate": "amendment_2023",
+   "source": "https://nvta.ca.gov/wp-content/uploads/2023/11/NVTA-11-15-23-Agenda-Packet.pdf | NVTA minutes item 11.6",
+   "subject": "org:transdev"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:transdev",
+     "name": "org:transdev",
+     "path": "graph/org/org-transdev-ab3f161b.json",
+     "edge_id": "edge:67cd1b313234fc3dc065e2cc79df33317ee61eafe07ce3026bdf45142f0e9017",
+     "evidence_status": "PRIMARY-MINUTES"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

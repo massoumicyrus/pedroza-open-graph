@@ -1,0 +1,67 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:scott-hubbard",
+ "type": "person",
+ "name": "Scott Hubbard",
+ "md": "graph/person/5d/person-scott-hubbard-5d69f8c8.md",
+ "json": "graph/person/5d/person-scott-hubbard-5d69f8c8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/5d/person-scott-hubbard-5d69f8c8.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:scott-hubbard",
+  "kind": "person",
+  "name": "Scott Hubbard",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9796",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:circle-oaks-homes-association",
+     "name": "Circle Oaks Homes Association",
+     "path": "graph/organization/99/organization-circle-oaks-homes-association-9966e72e.json",
+     "edge_id": "edge:e7ccf137ced0b5939eae8c414ec8bbc5f5782c24f36b4cbbeaa7f32d11969929",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:EPPL-00874",
+     "name": "registered_agent_of",
+     "path": "graph/fact/17/fact-eppl-00874-174614d6.json",
+     "edge_id": "edge:ee4adb1ca7385e21f4c9b70ab9f92175956febd1f93ef91cd12a9adcf0dcac24",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0870",
+     "name": "registered_agent_of",
+     "path": "graph/fact/a0/fact-f-s0870-a02f3de9.json",
+     "edge_id": "edge:0783b64860abb590d6219af7a3dc58f660a915eb4ef1d21b49487cf683e076fb",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

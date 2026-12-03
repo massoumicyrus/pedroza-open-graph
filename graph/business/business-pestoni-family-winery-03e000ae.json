@@ -1,0 +1,137 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "business:pestoni-family-winery",
+ "type": "business",
+ "name": "Pestoni Family Winery",
+ "md": "graph/business/business-pestoni-family-winery-03e000ae.md",
+ "json": "graph/business/business-pestoni-family-winery-03e000ae.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/business/business-pestoni-family-winery-03e000ae.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "business:pestoni-family-winery",
+  "kind": "business",
+  "name": "Pestoni Family Winery",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [
+     "Pestoni Family Estate Winery"
+    ],
+    "branch_ids": [
+     "B5-103"
+    ],
+    "degree_out": [
+     {
+      "name": "Andy Pestoni",
+      "rel": "winemaker (fourth generation)",
+      "source_url": "https://www.napawineproject.com/pestoni-family-estate-winery/"
+     },
+     {
+      "name": "Greg Pestoni",
+      "rel": "general manager",
+      "source_url": "https://www.pestonifamily.com/press/"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Family winery at 1673 St Helena Hwy, St. Helena; winemaking since 1892 (Albino Pestoni, Bonded Winery No. 935); opened as Rutherford Grove Winery in 1994 and renamed Pestoni Family Estate Winery on Jan 1, 2017; nearly 60 acres of estate vineyards in Rutherford, St. Helena and Howell Mountain plus a Lake County mountain vineyard; currently led by fourth-generation Aimee and Greg Pestoni",
+      "source_url": "https://www.napawineproject.com/pestoni-family-estate-winery/"
+     }
+    ],
+    "links": [
+     {
+      "title": "Pestoni Family Estate Winery — official site",
+      "type": "official_site",
+      "url": "http://www.pestonifamily.com/"
+     },
+     {
+      "title": "Heritage — Pestoni Family Estate Winery",
+      "type": "other",
+      "url": "https://www.pestonifamily.com/heritage/"
+     },
+     {
+      "title": "Press — Pestoni Family Estate Winery",
+      "type": "other",
+      "url": "https://www.pestonifamily.com/press/"
+     },
+     {
+      "title": "Pestoni Family Estate Winery — Napa Wine Project",
+      "type": "other",
+      "url": "https://www.napawineproject.com/pestoni-family-estate-winery/"
+     }
+    ],
+    "searches": [
+     "Pestoni Family Winery St. Helena official website"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:615",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "business",
+  "visibility": "public"
+ },
+ "out": {
+  "general manager": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory-john-pestoni",
+     "name": "Gregory John Pestoni",
+     "path": "graph/person/45/person-gregory-john-pestoni-45a68ba7.json",
+     "edge_id": "edge:14ced988b52a1f2e410cc415e072b50b6ed5a64796697042e12f4a472bbbe5e9",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00578537",
+     "name": "CA ABC License 00578537 (PESTONI BROTHERS LLC)",
+     "path": "graph/license/e5/license-abc-00578537-e5ff8c69.json",
+     "edge_id": "edge:44ffb08e01d8f7021fcd6c28b302527e005199f3d84ded6525178bb79ce476bd",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "winemaker (fourth generation)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:andrew-h-pestoni",
+     "name": "Andrew H. Pestoni",
+     "path": "graph/person/5b/person-andrew-h-pestoni-5b290903.json",
+     "edge_id": "edge:1e67ee8f704728e7f2bbe9689004224e511be085c53208c99fe6733271e8145a",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-04061",
+     "name": "holds_license",
+     "path": "graph/fact/a7/fact-vm16-lanea-04061-a7fcd66b.json",
+     "edge_id": "edge:f26318f242cc0ddc286b2ebc149448f621947654a1fec1d5e48d0685918d565d",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

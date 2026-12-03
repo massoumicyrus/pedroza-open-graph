@@ -1,0 +1,60 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "address:4484-hess-rd-american-canyon",
+ "type": "address-cluster",
+ "name": "4484 Hess Road, American Canyon, CA 94503",
+ "md": "graph/address_cluster/address-4484-hess-rd-american-canyon-aa13d8ac.md",
+ "json": "graph/address_cluster/address-4484-hess-rd-american-canyon-aa13d8ac.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/address_cluster/address-4484-hess-rd-american-canyon-aa13d8ac.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "address:4484-hess-rd-american-canyon",
+  "kind": "address-cluster",
+  "name": "4484 Hess Road, American Canyon, CA 94503",
+  "props": {
+   "props": {
+    "note": "Initial/principal address of 1207 Coombs St LLC per its SOS record (attn. Benjamin Martinez) — the owner LLC of 1207 Coombs is itself registered at a Martinez address, not at Coombs.",
+    "task": "AT-02"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12481",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "address-cluster",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:AT02-F006",
+     "name": "cluster_note",
+     "path": "graph/fact/fa/fact-at02-f006-fa7a2182.json",
+     "edge_id": "edge:f8f1ff571c2e449e4a4123fc59baab4e2a42ebfdb29c9e39cc685adf82ef24bf",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "principal_address_at": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:1207-coombs-st-llc",
+     "name": "1207 Coombs St LLC",
+     "path": "graph/organization/b5/org-1207-coombs-st-llc-b57b830b.json",
+     "edge_id": "edge:e6904019f50c551c18e4df447aa842e7405fde26d94680b6a4ed226997c43431",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

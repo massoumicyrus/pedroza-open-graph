@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00019",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/74/fact-r2eperm-00019-7493171d.md",
+ "json": "graph/fact/74/fact-r2eperm-00019-7493171d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/74/fact-r2eperm-00019-7493171d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00019",
+  "name": "calag_site_latest_record",
+  "observed_at": "2025-12-02",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12667",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 3B-8 BRIAN ALLEN; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2025; status Revised; version 8; effective 2025-12-02; expiry 2025-12-31; reported size 1.2 ACRES; geometry calc_acres 1.03979446; crop GRAPE, WINE; location 1670 SOUTH AVE; permit_num_site_id 28000453B-8; pk_permit 1268415; pk_site_id 14219433; version rows in service for this site: 18",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='3B-8' (latest of 18 version rows, live fetch 2026-11-16)",
+  "subject": "site:3B-8-BRIAN-ALLEN",
+  "text": "site 3B-8 BRIAN ALLEN; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2025; status Revised; version 8; effective 2025-12-02; expiry 2025-12-31; reported size 1.2 ACRES; geometry calc_acres 1.03979446; crop GRAPE, WINE; location 1670 SOUTH AVE; permit_num_site_id 28000453B-8; pk_permit 1268415; pk_site_id 14219433; version rows in service for this site: 18",
+  "type": "fact",
+  "value": {
+   "date": "2025-12-02",
+   "grade": "RECORD",
+   "id": "R2EPERM-00019",
+   "object": "site 3B-8 BRIAN ALLEN; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2025; status Revised; version 8; effective 2025-12-02; expiry 2025-12-31; reported size 1.2 ACRES; geometry calc_acres 1.03979446; crop GRAPE, WINE; location 1670 SOUTH AVE; permit_num_site_id 28000453B-8; pk_permit 1268415; pk_site_id 14219433; version rows in service for this site: 18",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='3B-8' (latest of 18 version rows, live fetch 2026-11-16)",
+   "subject": "site:3B-8-BRIAN-ALLEN"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:3B-8-BRIAN-ALLEN",
+     "name": "site:3B-8-BRIAN-ALLEN",
+     "path": "graph/site/site-3b-8-brian-allen-7b8f8c30.json",
+     "edge_id": "edge:c4bcc5754f83494d48c8301e9ccb489e7e73beab811398e0091fa87075cdf881",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

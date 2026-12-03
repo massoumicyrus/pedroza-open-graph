@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-06-21-22-438-f2912124",
+ "type": "matter",
+ "name": "PUBLIC HEARING 9:00 AM County Counsel requests adoption of a Resolution updating the Napa County Conflict of Interest Code.",
+ "md": "graph/matter/50/matter-2022-06-21-22-438-f2912124-501494ae.md",
+ "json": "graph/matter/50/matter-2022-06-21-22-438-f2912124-501494ae.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/50/matter-2022-06-21-22-438-f2912124-501494ae.json",
+ "aliases": [
+  "matter:2022-06-21-22-438"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-06-21-22-438-f2912124",
+  "kind": "matter",
+  "name": "PUBLIC HEARING 9:00 AM County Counsel requests adoption of a Resolution updating the Napa County Conflict of Interest Code.",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-06-21",
+   "file": "22-438",
+   "merged_alias_ids": [
+    "matter:2022-06-21-22-438"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=4212&GUID=76156D26-BE6A-4B1A-94F8-69DFA224BF15"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16312",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:1bc33d25313604748e1cad9323d78dc9d33a55f6868d9ef5f2b441ef3432b673",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06413",
+     "name": "board_action_recorded",
+     "path": "graph/fact/9b/fact-r2evote-06413-9b57f40f.json",
+     "edge_id": "edge:d90dacd8b6505741e6ad5f6c504205333cfc8b3bb54f26d15186d40dc8da5d0a",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06414",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/0f/fact-r2evote-06414-0fc795ee.json",
+     "edge_id": "edge:101c95245da3a9d3e6e366af6356fbe0f87a9c05e9d3f022a06409c25f77fe80",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:b1971c2abaff6430e9628aff7b4b56d6ab8d9c92eb16584cd9ae77d0a07e5e44",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:26b2c9028c57d186f46e0c2716750eb6851783b33fd8c799162c18fc6c99cacb",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

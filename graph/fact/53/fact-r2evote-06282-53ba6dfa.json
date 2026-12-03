@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06282",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/53/fact-r2evote-06282-53ba6dfa.md",
+ "json": "graph/fact/53/fact-r2evote-06282-53ba6dfa.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/53/fact-r2evote-06282-53ba6dfa.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06282",
+  "name": "vote_tally_recorded",
+  "observed_at": "2022-01-11",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:19857",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "4 Yes (Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos) / 1 Excused (Ryan Gregory)",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=3605&GUID=C1FB83E4-E8F5-4CE7-AE1A-3C6C84EDB4C5 | lane4-bos-2021-2022.jsonl date=2022-01-11 file=21-1354",
+  "subject": "matter:2022-01-11-21-1354-228b063a",
+  "text": "4 Yes (Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos) / 1 Excused (Ryan Gregory)",
+  "type": "fact",
+  "value": {
+   "date": "2022-01-11",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06282",
+   "object": "4 Yes (Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos) / 1 Excused (Ryan Gregory)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=3605&GUID=C1FB83E4-E8F5-4CE7-AE1A-3C6C84EDB4C5 | lane4-bos-2021-2022.jsonl date=2022-01-11 file=21-1354",
+   "subject": "matter:2022-01-11-21-1354"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2022-01-11-21-1354-228b063a",
+     "name": "County Executive Officer requests approval of the Fiscal Year 2022-23 Budget Policies and Budget Calendar.",
+     "path": "graph/matter/2b/matter-2022-01-11-21-1354-228b063a-2b2649d2.json",
+     "edge_id": "edge:104dc92f451d10aeaadfae20a20d757036275969b071cab91119af19451ffaf4",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

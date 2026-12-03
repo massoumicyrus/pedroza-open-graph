@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06180",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/01/fact-r2evote-06180-01086182.md",
+ "json": "graph/fact/01/fact-r2evote-06180-01086182.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/01/fact-r2evote-06180-01086182.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06180",
+  "name": "vote_tally_recorded",
+  "observed_at": "2021-07-13",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:19755",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "3 Yes (Alfredo Pedroza, Ryan Gregory, Brad Wagenknecht) / 1 No (Diane Dillon)",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=1827&GUID=2985F0AF-6331-4208-8B99-063E480002D9 | lane4-bos-2021-2022.jsonl date=2021-07-13 file=21-576",
+  "subject": "matter:2021-07-13-21-576-f3ba51d1",
+  "text": "3 Yes (Alfredo Pedroza, Ryan Gregory, Brad Wagenknecht) / 1 No (Diane Dillon)",
+  "type": "fact",
+  "value": {
+   "date": "2021-07-13",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06180",
+   "object": "3 Yes (Alfredo Pedroza, Ryan Gregory, Brad Wagenknecht) / 1 No (Diane Dillon)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=1827&GUID=2985F0AF-6331-4208-8B99-063E480002D9 | lane4-bos-2021-2022.jsonl date=2021-07-13 file=21-576",
+   "subject": "matter:2021-07-13-21-576"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2021-07-13-21-576-f3ba51d1",
+     "name": "matter:2021-07-13-21-576-f3ba51d1",
+     "path": "graph/matter/85/matter-2021-07-13-21-576-f3ba51d1-853ff09a.json",
+     "edge_id": "edge:cdaf9d0dc6fe6b61f1b9e6b5aad943844c5d0578cb6d87e6e2c5b5eb179a27c0",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EEDGE-F014",
+ "type": "fact",
+ "name": "refund_paid_by_beneficiary_committee",
+ "md": "graph/fact/55/fact-eedge-f014-55e10454.md",
+ "json": "graph/fact/55/fact-eedge-f014-55e10454.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/55/fact-eedge-f014-55e10454.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY (filed Schedules F/E)",
+  "id": "fact:EEDGE-F014",
+  "name": "refund_paid_by_beneficiary_committee",
+  "observed_at": "2022-07-31",
+  "predicate": "refund_paid_by_beneficiary_committee",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2138",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "committee:friends-of-alfredo-pedroza",
+  "src": "murray-sweep/MURRAY-COMPLETE-RECORD.md | §4.5",
+  "subject": "company:pearls-farm-labor-inc",
+  "text": "committee:friends-of-alfredo-pedroza",
+  "type": "fact",
+  "value": {
+   "date": "2022-07-31",
+   "grade": "PRIMARY (filed Schedules F/E)",
+   "id": "EEDGE-F014",
+   "object": "committee:friends-of-alfredo-pedroza",
+   "predicate": "refund_paid_by_beneficiary_committee",
+   "source": "murray-sweep/MURRAY-COMPLETE-RECORD.md | §4.5",
+   "subject": "company:pearls-farm-labor-inc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:pearls-farm-labor-inc",
+     "name": "company:pearls-farm-labor-inc",
+     "path": "graph/company/company-pearls-farm-labor-inc-4cc6279d.json",
+     "edge_id": "edge:923a0ba112be258d61cc2b023b174d8fb753662fff4a1263aad2b6f8c2794882",
+     "evidence_status": "PRIMARY (filed Schedules F/E)"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

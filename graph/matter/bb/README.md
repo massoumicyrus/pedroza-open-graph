@@ -1,0 +1,41 @@
+# matter, group bb
+
+37 objects.
+
+- [9:15 AM](matter-2019-05-21-9b-c1df182e-bb8506b2.md) `matter:2019-05-21-9b-c1df182e`
+- [9:25 AM](matter-2020-01-07-9g-8f36b54d-bb71b742.md) `matter:2020-01-07-9g-8f36b54d`
+- [Adopt a Resolution authorizing the filing of an application, acceptance of allocation of funds, and execution of a grant agreement by the Director of Public Wor](matter-2024-08-20-24-1299-058da449-bbd91316.md) `matter:2024-08-20-24-1299-058da449`
+- [Approve and authorize Purchase and Sale Agreement No. 250027B (FC) for the acquisition of one Flood Protection Levee Easement, one Slope Easement, one Temporary](matter-2024-10-22-24-1742-ab9fd715-bb11cfa6.md) `matter:2024-10-22-24-1742-ab9fd715`
+- [Approve out of state travel for Supervisor Anne Cottrell to Washington, D.C. from April 28 - May 3, 2024 to conduct meetings on behalf of Napa County with key f](matter-2024-04-09-24-612-8b73ebda-bb5bd941.md) `matter:2024-04-09-24-612-8b73ebda`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-230-004 Negotiating Party: Richard Thomasser, Flood District Mana](matter-2024-09-17-24-1424-4c1d218e-bbef6ff3.md) `matter:2024-09-17-24-1424-4c1d218e`
+- [County Executive Officer requests adoption of a Resolution to apply for and accept the 2022 Pet Assistance and Support (PAS) program competitive allocation in a](matter-2022-04-05-22-668-2bf8a83a-bba8ed85.md) `matter:2022-04-05-22-668-2bf8a83a`
+- [Director of Health and Human Services Agency (HHSA) requests adoption of a Resolution to defer implementation of Senate Bill (SB) 43 to January 1, 2026, as allo](matter-2023-12-05-23-1833-296b1ab1-bb84579c.md) `matter:2023-12-05-23-1833-296b1ab1`
+- [Director of Human Resources and County Executive Officer request adoption of a Resolution amending the Departmental Allocation List for the County Fire Departme](matter-2023-10-10-23-1695-b3c5edf4-bbfcec62.md) `matter:2023-10-10-23-1695-b3c5edf4`
+- [Director of Human Resources and Director of Health and Human Services request adoption of a resolution amending the Departmental Allocation List for the Adminis](matter-2017-03-07-6i-091044c2-bb0c5d97.md) `matter:2017-03-07-6i-091044c2`
+- [Director of Human Resources requests adoption of a Resolution approving adjustments for certain supervisory and management classifications due to compaction, ef](matter-2022-07-26-22-1455-1d23f5f5-bb8060a2.md) `matter:2022-07-26-22-1455-1d23f5f5`
+- [Director of Human Resources requests adoption of a Resolution establishing Juneteenth as an observed Napa County holiday effective June 19, 2022, and every June](matter-2022-04-19-22-708-e0b483e8-bbcf23e3.md) `matter:2022-04-19-22-708-e0b483e8`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution authorizing the following: 1. Submittal of an application to the Dep](matter-2022-06-07-22-1059-7708cc52-bbbdf6d9.md) `matter:2022-06-07-22-1059-7708cc52`
+- [Director of Public Works requests approval of a Budget Transfer increasing appropriation by $8,000 in Landscaping Services (2850-2850000) with the use of its av](matter-2022-05-03-22-776-24b34d17-bb4baa27.md) `matter:2022-05-03-22-776-24b34d17`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-05-10-6n-880203ad-bb939fd9.md) `matter:2016-05-10-6n-880203ad`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-11-08-6n-a33eaaeb-bb7cd70c.md) `matter:2016-11-08-6n-a33eaaeb`
+- [Director of Public Works requests the following actions regarding the "Carithers Earthquake Repairs - Phase 2 Project", PW 15-10B: 1. Present results of bid pro](matter-2015-05-19-10a-378cf66d-bb3b5d46.md) `matter:2015-05-19-10a-378cf66d`
+- [District Manager requests approval of a Resolution making findings and declaring its intent to continue remote teleconference meetings pursuant to Government Co](matter-2021-12-07-21-1302-fdaa9230-bb563334.md) `matter:2021-12-07-21-1302-fdaa9230`
+- [District Manager requests approval of and authorization for the Chairperson to sign the following agreements for the term of July 1, 2021 through June 30, 2022,](matter-2021-06-08-21-221-a097540d-bbb01594.md) `matter:2021-06-08-21-221-a097540d`
+- [Interim County Executive Officer requests discussion and direction regarding preparation of a Regional Climate Action Plan.](matter-2023-06-06-23-1014-890aab92-bb07a075.md) `matter:2023-06-06-23-1014-890aab92`
+- [Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Revenue Agreement No. 8304 with th](matter-2018-09-11-6c-c62af12c-bb5d5f0f.md) `matter:2018-09-11-6c-c62af12c`
+- [matter:2017-06-20-6MM](matter-2017-06-20-6mm-bb79e8ef.md) `matter:2017-06-20-6MM`
+- [matter:2017-12-05-9E](matter-2017-12-05-9e-bb0077cd.md) `matter:2017-12-05-9E`
+- [matter:2018-01-23-6K](matter-2018-01-23-6k-bbfba1b5.md) `matter:2018-01-23-6K`
+- [matter:2019-02-26-6F](matter-2019-02-26-6f-bb2c4bf7.md) `matter:2019-02-26-6F`
+- [matter:2019-05-21-6T](matter-2019-05-21-6t-bb9f3de9.md) `matter:2019-05-21-6T`
+- [matter:2019-07-09-9D](matter-2019-07-09-9d-bb9f1b3a.md) `matter:2019-07-09-9D`
+- [matter:2020-02-11-6U](matter-2020-02-11-6u-bb2f6992.md) `matter:2020-02-11-6U`
+- [matter:2021-05-18-21-380-27bff5e0](matter-2021-05-18-21-380-27bff5e0-bb396850.md) `matter:2021-05-18-21-380-27bff5e0`
+- [matter:2021-09-14-21-724-549360ee](matter-2021-09-14-21-724-549360ee-bb4c5031.md) `matter:2021-09-14-21-724-549360ee`
+- [matter:2022-02-01-22-16-5050b49f](matter-2022-02-01-22-16-5050b49f-bbd5d4dd.md) `matter:2022-02-01-22-16-5050b49f`
+- [matter:2023-06-13-23-0930](matter-2023-06-13-23-0930-bbbb61f1.md) `matter:2023-06-13-23-0930`
+- [matter:2024-01-09-24-48-35980b8e](matter-2024-01-09-24-48-35980b8e-bbee3741.md) `matter:2024-01-09-24-48-35980b8e`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Health and Human Services Closed session held. No reportable action.](matter-2018-04-10-15a-90223966-bb9303c6.md) `matter:2018-04-10-15a-90223966`
+- [Resolution Approving an Agreement Regarding Reinstatement of a City Loan Made to the Former Redevelopment Agency](matter-2014-07-22-hist-11021-cf4e9841-bbf48696.md) `matter:2014-07-22-hist-11021-cf4e9841`
+- [SET MATTER 2:00 PM - CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Human](matter-2022-07-26-22-1472-4ca47ce2-bbb0b2c5.md) `matter:2022-07-26-22-1472-4ca47ce2`
+- [SPECIAL JOINT MEETING - BOARD OF SUPERVISORS & NAPA CITY COUNCIL Receive an annual report on homeless services from the Director of Housing & Homeless Services ](matter-2024-05-21-24-914-179cae5e-bbddf020.md) `matter:2024-05-21-24-914-179cae5e`

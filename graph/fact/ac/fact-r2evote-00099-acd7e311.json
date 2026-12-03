@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00099",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/ac/fact-r2evote-00099-acd7e311.md",
+ "json": "graph/fact/ac/fact-r2evote-00099-acd7e311.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ac/fact-r2evote-00099-acd7e311.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00099",
+  "name": "board_action_recorded",
+  "observed_at": "2015-03-24",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13674",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "No motion recorded in minutes",
+  "src": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35408 | lane1-bos-2015-2016.jsonl date=2015-03-24 file=6B",
+  "subject": "matter:2015-03-24-6b-b57eb179",
+  "text": "No motion recorded in minutes",
+  "type": "fact",
+  "value": {
+   "date": "2015-03-24",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00099",
+   "object": "No motion recorded in minutes",
+   "predicate": "board_action_recorded",
+   "source": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35408 | lane1-bos-2015-2016.jsonl date=2015-03-24 file=6B",
+   "subject": "matter:2015-03-24-6B"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2015-03-24-6b-b57eb179",
+     "name": "Director of Planning, Building and Environmental Services requests adoption of a resolution establishing the bylaws for the Agricultural Protection Advisory Com",
+     "path": "graph/matter/31/matter-2015-03-24-6b-b57eb179-31cd1ca7.json",
+     "edge_id": "edge:65256c3eb712a26b301ddc738f833dda76054a12cc735ddd259b013fdf8727f4",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

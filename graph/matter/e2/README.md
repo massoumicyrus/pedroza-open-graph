@@ -1,0 +1,45 @@
+# matter, group e2
+
+41 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2017-08-15-9a-a02e6fd4-e2ba31ec.md) `matter:2017-08-15-9a-a02e6fd4`
+- [8:00 AM Special Meeting - Closed Session PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Napa County Fire Chief](matter-2021-05-18-21-367-0b702991-e28336ce.md) `matter:2021-05-18-21-367-0b702991`
+- [9:30 AM Recess to the Napa County Housing Authority (NCHA) meeting (see NCHA Minutes).](matter-2017-06-20-9o-7bb49d5c-e282aa10.md) `matter:2017-06-20-9o-7bb49d5c`
+- [Adopt 2014 City Council Calendar](matter-2013-11-19-hist-9887-335850d6-e2190330.md) `matter:2013-11-19-hist-9887-335850d6`
+- [Appointment of Juan F. Garcia to the Napa County Flood Control and Water Conservation District to represent the First Floating Alternate Director with a term of](matter-2024-04-23-24-712-a3ff9b92-e2393128.md) `matter:2024-04-23-24-712-a3ff9b92`
+- [Approve out of state travel for District Attorney Allison Haley to Dallas, Texas from August 11 - 15, 2024 to attend the 36th Annual Crimes Against Children Con](matter-2024-07-09-24-1006-bb0f0f00-e27b6809.md) `matter:2024-07-09-24-1006-bb0f0f00`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION](matter-2019-12-10-15d-ef844991-e25246e5.md) `matter:2019-12-10-15d-ef844991`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 2344 Old Sonoma Road, Napa, California Agency Negotiator: Steve Lederer, Di](matter-2021-08-24-21-820-3f0bc8f2-e23e2de1.md) `matter:2021-08-24-21-820-3f0bc8f2`
+- [County Executive Officer requests appointment of Neha Sidhu to the Napa County Advisory Board on Alcohol and Drug Programs representing the category of Student ](matter-2015-06-16-6o-0827acf4-e2246f8d.md) `matter:2015-06-16-6o-0827acf4`
+- [Director of Child Support Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 220218B with North Coast Region](matter-2022-04-19-22-749-c2d115c3-e284124a.md) `matter:2022-04-19-22-749-c2d115c3`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the Acceptance of an Award from the California Department of ](matter-2015-02-10-6h-0ad6f579-e2f9daa6.md) `matter:2015-02-10-6h-0ad6f579`
+- [Director of Human Resources to introduce new County employees.](matter-2022-02-08-22-259-832188ba-e2c2ae54.md) `matter:2022-02-08-22-259-832188ba`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution amending the bylaws for the Agriculutral Protection Advisory Committ](matter-2015-04-21-6i-4cb9d96b-e24fc905.md) `matter:2015-04-21-6i-4cb9d96b`
+- [Director of Public Works and the County Executive Officer requests the following actions related to the purchase of a 2018 certified pre-owned Toyota Rav4 Hybri](matter-2021-07-20-21-693-032ce7b3-e2c26b6e.md) `matter:2021-07-20-21-693-032ce7b3`
+- [Director of Public Works requests approval and authorization for the Chair to sign Amendment No. 2 to Agreement No. 7899 with Paula Stabler, amending the Agreem](matter-2015-03-24-6d-2886add3-e27f49e1.md) `matter:2015-03-24-6d-2886add3`
+- [Director of Public Works requests approval of a Budget Transfer increasing transfer out appropriations by $566,830 in the Accumulated Capital Outlay Fund (Fund ](matter-2023-07-18-23-1269-201e46fb-e20b62a5.md) `matter:2023-07-18-23-1269-201e46fb`
+- [Director of Public Works requests the following for the “Silverado Trail Striping Project” RDS 20-02 Federal Project #HSIPL 5921 (080) Project: 1. Adoption of a](matter-2022-09-13-22-1635-48abd645-e2de67ed.md) `matter:2022-09-13-22-1635-48abd645`
+- [Disposition and Development Agreement Between City of Napa and West Pueblo Partners for the Sale of the Borreo Building](matter-2014-07-22-hist-11025-f18df01c-e2980ee8.md) `matter:2014-07-22-hist-11025-f18df01c`
+- [matter:2014-01-21-hist-9889-cd4058e6](matter-2014-01-21-hist-9889-cd4058e6-e22dc6d3.md) `matter:2014-01-21-hist-9889-cd4058e6`
+- [matter:2015-08-11-6g-3b7c5842](matter-2015-08-11-6g-3b7c5842-e2e9f532.md) `matter:2015-08-11-6g-3b7c5842`
+- [matter:2015-09-15-6aa-eddb307b](matter-2015-09-15-6aa-eddb307b-e252a409.md) `matter:2015-09-15-6aa-eddb307b`
+- [matter:2017-05-16-6M](matter-2017-05-16-6m-e2f67564.md) `matter:2017-05-16-6M`
+- [matter:2017-07-11-6F](matter-2017-07-11-6f-e28ff840.md) `matter:2017-07-11-6F`
+- [matter:2018-01-30-6K](matter-2018-01-30-6k-e2a5979f.md) `matter:2018-01-30-6K`
+- [matter:2018-05-08-6D](matter-2018-05-08-6d-e2ce32d1.md) `matter:2018-05-08-6D`
+- [matter:2018-06-05-6D](matter-2018-06-05-6d-e286bddb.md) `matter:2018-06-05-6D`
+- [matter:2018-10-09-6M](matter-2018-10-09-6m-e2c339af.md) `matter:2018-10-09-6M`
+- [matter:2019-02-05-9B](matter-2019-02-05-9b-e213d6c3.md) `matter:2019-02-05-9B`
+- [matter:2019-02-26-6U](matter-2019-02-26-6u-e2a7d57c.md) `matter:2019-02-26-6U`
+- [matter:2019-05-14-6H](matter-2019-05-14-6h-e2747f54.md) `matter:2019-05-14-6H`
+- [matter:2019-05-21-6J](matter-2019-05-21-6j-e2337930.md) `matter:2019-05-21-6J`
+- [matter:2019-06-18-9F](matter-2019-06-18-9f-e256ae5d.md) `matter:2019-06-18-9F`
+- [matter:2019-09-10-6I](matter-2019-09-10-6i-e2363287.md) `matter:2019-09-10-6I`
+- [matter:2020-03-17-6I](matter-2020-03-17-6i-e28c520a.md) `matter:2020-03-17-6I`
+- [matter:2020-03-24-6M](matter-2020-03-24-6m-e2143f78.md) `matter:2020-03-24-6M`
+- [matter:2022-10-04-22-1731-9ef4cde8](matter-2022-10-04-22-1731-9ef4cde8-e27e3747.md) `matter:2022-10-04-22-1731-9ef4cde8`
+- [matter:2023-06-27-23-1146-e7afa561](matter-2023-06-27-23-1146-e7afa561-e20766ab.md) `matter:2023-06-27-23-1146-e7afa561`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Counsel](matter-2024-04-09-24-548-a92fd886-e27bd14f.md) `matter:2024-04-09-24-548-a92fd886`
+- [Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (See NCFPWIA Minutes).](matter-2015-01-27-9h-9cbeb9cd-e2ffa14f.md) `matter:2015-01-27-9h-9cbeb9cd`
+- [Second Reading and Final Adoption Amending Chapter 15.04, Adopting by Reference the Most Recent Edition of the California Building Standards Codes](matter-2013-11-19-hist-9683-9a3e768d-e2808c94.md) `matter:2013-11-19-hist-9683-9a3e768d`
+- [SUPPLEMENTAL ITEM CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4). (1 Case)](matter-2021-09-28-21-951-28862a7c-e2febecc.md) `matter:2021-09-28-21-951-28862a7c`

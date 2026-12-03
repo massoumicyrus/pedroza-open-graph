@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0904",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/dd/fact-eorg-0904-dd7ff502.md",
+ "json": "graph/fact/dd/fact-eorg-0904-dd7ff502.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/dd/fact-eorg-0904-dd7ff502.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0904",
+  "name": "entity_type",
+  "observed_at": "2023-04-03",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5514",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Limited Liability Company",
+  "src": "https://www.bizapedia.com/silver-trail-ventures-llc.html | objects.jsonl id=org:silver-trail-ventures props.sos_* (match=FOUND-VARIANT)",
+  "subject": "org:silver-trail-ventures",
+  "text": "Limited Liability Company",
+  "type": "fact",
+  "value": {
+   "date": "2023-04-03",
+   "grade": "LEAD",
+   "id": "EORG-0904",
+   "object": "Limited Liability Company",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/silver-trail-ventures-llc.html | objects.jsonl id=org:silver-trail-ventures props.sos_* (match=FOUND-VARIANT)",
+   "subject": "org:silver-trail-ventures"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:silver-trail-ventures",
+     "name": "Silver Trail Ventures",
+     "path": "graph/organization/0f/org-silver-trail-ventures-0f0fb393.json",
+     "edge_id": "edge:40eafbefce5af8ed7eb147e3d46356b2928acd33b665b590fab1162be9de744f",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

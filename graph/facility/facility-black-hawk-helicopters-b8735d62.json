@@ -1,0 +1,98 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "facility:black-hawk-helicopters",
+ "type": "facility",
+ "name": "Black Hawk helicopters",
+ "md": "graph/facility/facility-black-hawk-helicopters-b8735d62.md",
+ "json": "graph/facility/facility-black-hawk-helicopters-b8735d62.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/facility/facility-black-hawk-helicopters-b8735d62.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "facility:black-hawk-helicopters",
+  "kind": "facility",
+  "name": "Black Hawk helicopters",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B1-003"
+    ],
+    "degree_out": [
+     {
+      "name": "Blue Sky Helicopters",
+      "rel": "operator of the county-contracted Black Hawk (2021)",
+      "source_url": "https://aerialfiremag.com/2021/08/24/napa-county-adds-a-locally-controlled-firefighting-helicopter-2/"
+     },
+     {
+      "name": "Napa County Board of Supervisors",
+      "rel": "contracting authority",
+      "source_url": "https://aerialfiremag.com/2021/08/24/napa-county-adds-a-locally-controlled-firefighting-helicopter-2/"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Napa County Board of Supervisors approved a $1.65M contract (total cost $1.86M with insurance and operations) for a Sikorsky UH-60 Black Hawk with a 900-gallon bucket devoted to the county, Aug 15 – Nov 13, 2021, after CAL FIRE reassigned its Napa County Airport-based Chinook elsewhere",
+      "source_url": "https://aerialfiremag.com/2021/08/24/napa-county-adds-a-locally-controlled-firefighting-helicopter-2/"
+     }
+    ],
+    "links": [
+     {
+      "title": "Napa County adds a locally controlled firefighting helicopter — AerialFire Magazine (Aug 24, 2021)",
+      "type": "news",
+      "url": "https://aerialfiremag.com/2021/08/24/napa-county-adds-a-locally-controlled-firefighting-helicopter-2/"
+     },
+     {
+      "title": "Napa County invests nearly $2 million in firefighting helicopter — Flex Air Aviation",
+      "type": "news",
+      "url": "https://www.flexairco.com/news/2021/helicopters/emergency-services/napa-county-invests-nearly-2-million-in-firefighting-helicopter/"
+     }
+    ],
+    "searches": [
+     "Black Hawk helicopter Napa County firefighting proposal"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:255",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "facility",
+  "visibility": "public"
+ },
+ "out": {
+  "contracting authority": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-board-of-supervisors",
+     "name": "Napa County Board of Supervisors",
+     "path": "graph/organization/3f/agency-napa-county-board-of-supervisors-3f43a9b1.json",
+     "edge_id": "edge:7c3a4c818e4df5f1edbeb4b3b8488c9aa713dffde5a94586f2b154ec1a5688fc",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "operator of the county-contracted Black Hawk (2021)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Blue Sky Helicopters",
+     "name": "Blue Sky Helicopters",
+     "path": "graph/entity/blue-sky-helicopters-8b9fca36.json",
+     "edge_id": "edge:19128227314ac0880b88cf151eab985cd3880ccabaa0a405cdc3490852e4ee63",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

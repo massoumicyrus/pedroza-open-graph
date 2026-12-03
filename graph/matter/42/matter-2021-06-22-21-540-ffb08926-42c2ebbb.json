@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2021-06-22-21-540-ffb08926",
+ "type": "matter",
+ "name": "PUBLIC HEARING 9:30 AM - 5 Minutes Auditor-Controller requests adoption of a resolution adopting the recommended budget for Monticello Public Cemetery District ",
+ "md": "graph/matter/42/matter-2021-06-22-21-540-ffb08926-42c2ebbb.md",
+ "json": "graph/matter/42/matter-2021-06-22-21-540-ffb08926-42c2ebbb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/42/matter-2021-06-22-21-540-ffb08926-42c2ebbb.json",
+ "aliases": [
+  "matter:2021-06-22-21-540"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2021-06-22-21-540-ffb08926",
+  "kind": "matter",
+  "name": "PUBLIC HEARING 9:30 AM - 5 Minutes Auditor-Controller requests adoption of a resolution adopting the recommended budget for Monticello Public Cemetery District for Fiscal Year 2021-2022. (4/5 vote req",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2021-06-22",
+   "file": "21-540",
+   "merged_alias_ids": [
+    "matter:2021-06-22-21-540"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=1791&GUID=BA10BF56-E73E-4558-929A-13D6C0BFF20A"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15544",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:77e52981065e15b8311a13d4e28d1225a915f7c7101c8a1ce8d719e9048b41c7",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06145",
+     "name": "board_action_recorded",
+     "path": "graph/fact/91/fact-r2evote-06145-915ba70d.json",
+     "edge_id": "edge:b6c849951fd7a15df2a969c853cf6d8d96ffccd6479eb3778145cab823a52a3e",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06146",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/33/fact-r2evote-06146-3392d36d.json",
+     "edge_id": "edge:8632fd22101c342d749e8de57e114b60c03db2e6148638158b5d3ba56d39e21c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:edf313cbc1cb8f4881d406c0628b7398362303dccd9ff08813f0c1ec06d96a5c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d95233750a04bf742e3c14e43837a84fc5e05d098b67819699a515df4b95a93d",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

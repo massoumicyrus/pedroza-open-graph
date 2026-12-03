@@ -1,0 +1,43 @@
+# matter, group 47
+
+39 objects.
+
+- [8:00 AM](matter-2019-08-27-9a-a5b0c862-47d0997f.md) `matter:2019-08-27-9a-a5b0c862`
+- [9:15 AM Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Board direction](matter-2020-07-28-9a-f3cf3ab5-47299f6a.md) `matter:2020-07-28-9a-f3cf3ab5`
+- [Agricultural Commissioner requests adoption of a resolution providing for the following: 1. Acceptance of the Engineer's Report for the Napa County Winegrape Pe](matter-2016-06-07-6k-95d02182-472fac17.md) `matter:2016-06-07-6k-95d02182`
+- [Approve and authorize Agreement No. 250000B to enter into a Joint Exercise of Powers Agreement for a contract maximum of $178,326 per fiscal year for Fiscal Yea](matter-2024-06-25-24-1048-c9072eca-4736c44b.md) `matter:2024-06-25-24-1048-c9072eca`
+- [Approve the CalWORKs System Improvement Plan (Cal-SIP) Report for implementation as mandated by the State. (No Fiscal Impact; Mandatory).](matter-2024-05-21-24-770-a653aa11-4762becc.md) `matter:2024-05-21-24-770-a653aa11`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Guerrera-Vega et al. v. County of Napa et al. (Napa Co](matter-2015-05-05-15a-a477f570-471c75c7.md) `matter:2015-05-05-15a-a477f570`
+- [County Executive Officer and Director of Human Resources request adoption of a Resolution establishing a $1,000 Matching Employer Contribution for Management, C](matter-2021-12-07-21-1286-f81bb27a-470b0195.md) `matter:2021-12-07-21-1286-f81bb27a`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-04-19-6k-66f92f69-47cd4aff.md) `matter:2016-04-19-6k-66f92f69`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the following agreements with the Regents of the University o](matter-2015-06-02-6d-3e97cb6f-47da5d11.md) `matter:2015-06-02-6d-3e97cb6f`
+- [Director of Human Resources and Director of Public Works request adoption of a Resolution amending the Departmental Allocation List for the Public Works Departm](matter-2022-09-27-22-1763-6bb5adac-4767b8c3.md) `matter:2022-09-27-22-1763-6bb5adac`
+- [Director of Human Resources requests adoption of a Resolution approving the Memoranda of Understanding (MOU) for the Napa Association of Public Employees Servic](matter-2023-07-18-23-1267-d6c4ed7b-47f07115.md) `matter:2023-07-18-23-1267-d6c4ed7b`
+- [Director of Library Services and Community Outreach requests the Board accept, and instruct the Clerk of the Board to file, the quarterly report of donations in](matter-2021-06-08-21-336-fd013980-475ec372.md) `matter:2021-06-08-21-336-fd013980`
+- [Director of Planning, Building and Environmental Services requests approval of Budget Transfer No. PBE004 appropriating $200,000 in the PBES CEQA budget with of](matter-2016-04-19-6p-2f2d3565-47478ccd.md) `matter:2016-04-19-6p-2f2d3565`
+- [Director of Planning, Building, and Environmental Services requests discussion and direction regarding preparation of the following documents to initiate the co](matter-2022-05-03-22-968-a90a2cae-4717c2b9.md) `matter:2022-05-03-22-968-a90a2cae`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-03-08-6m-56fc3e97-47fb4c85.md) `matter:2016-03-08-6m-56fc3e97`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-05-24-6u-f398453f-477139af.md) `matter:2016-05-24-6u-f398453f`
+- [Director of Public Works requests the Board receive and instruct the Clerk of the Board to file reports required by Government Code Section 66006 (b) for the Tr](matter-2016-10-04-6p-115ed828-47bab7d2.md) `matter:2016-10-04-6p-115ed828`
+- [Director of Public Works requests the following: 1. Award of the contract for the South Campus Building B Emergency Power Project, PW 21-20 to Lords Electric In](matter-2021-07-20-21-657-b77518b0-47fe6abc.md) `matter:2021-07-20-21-657-b77518b0`
+- [Interim County Executive Officer requests the reappointment of Barbara Pahre to serve as the Board of Supervisors' representative on the Golden Gate Bridge, Hig](matter-2023-01-10-22-2168-14d118d4-47711fdb.md) `matter:2023-01-10-22-2168-14d118d4`
+- [matter:2015-09-15-6bb-8e11d47a](matter-2015-09-15-6bb-8e11d47a-47b166cf.md) `matter:2015-09-15-6bb-8e11d47a`
+- [matter:2015-09-22-9C](matter-2015-09-22-9c-472814a2.md) `matter:2015-09-22-9C`
+- [matter:2015-12-08-9B](matter-2015-12-08-9b-47cece3c.md) `matter:2015-12-08-9B`
+- [matter:2017-02-28-6A](matter-2017-02-28-6a-47cabb01.md) `matter:2017-02-28-6A`
+- [matter:2017-02-28-6B](matter-2017-02-28-6b-477ab4c5.md) `matter:2017-02-28-6B`
+- [matter:2017-10-06-6G](matter-2017-10-06-6g-4739e991.md) `matter:2017-10-06-6G`
+- [matter:2018-02-27-6AA](matter-2018-02-27-6aa-471c33d8.md) `matter:2018-02-27-6AA`
+- [matter:2019-01-29-6N](matter-2019-01-29-6n-47eeb855.md) `matter:2019-01-29-6N`
+- [matter:2019-09-24-6X](matter-2019-09-24-6x-4753dc9c.md) `matter:2019-09-24-6X`
+- [matter:2019-10-15-6C](matter-2019-10-15-6c-47e300f8.md) `matter:2019-10-15-6C`
+- [matter:2019-11-19-6J](matter-2019-11-19-6j-47372bbd.md) `matter:2019-11-19-6J`
+- [matter:2020-03-10-6E](matter-2020-03-10-6e-47e11061.md) `matter:2020-03-10-6E`
+- [matter:2020-06-23-6P](matter-2020-06-23-6p-47f26dfb.md) `matter:2020-06-23-6P`
+- [matter:2020-10-20-6B](matter-2020-10-20-6b-478f7422.md) `matter:2020-10-20-6B`
+- [matter:2020-12-08-9G](matter-2020-12-08-9g-4723ce1c.md) `matter:2020-12-08-9G`
+- [matter:2024-12-03-24-1899-dde34b2b](matter-2024-12-03-24-1899-dde34b2b-47e841a9.md) `matter:2024-12-03-24-1899-dde34b2b`
+- [Mechanical Sludge Dewatering Contract for the Barwick Jamieson Canyon Water Treatment Plant](matter-2013-06-18-hist-9106-8d8d7919-47662afc.md) `matter:2013-06-18-hist-9106-8d8d7919`
+- [Naming of the Oxbow Bypass Kayak Launch in honor of Jim Hench](matter-2014-05-06-hist-10378-0eee3a13-47502175.md) `matter:2014-05-06-hist-10378-0eee3a13`
+- [Presentation of a Proclamation to Kris Brown, Health and Human Services Agency Deputy Director, Comprehensive Services for Older Adults, declaring May 2015 as "](matter-2015-05-12-4b-201a2fd8-47774c90.md) `matter:2015-05-12-4b-201a2fd8`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Chief Probation Officer & Interim Director of Health and Human Services Closed ses](matter-2018-12-04-15a-f591d46f-47d53a07.md) `matter:2018-12-04-15a-f591d46f`

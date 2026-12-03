@@ -1,0 +1,227 @@
+# Contextual mention — no material ontology established in the corpus
+
+`ontology:pedroza:00a6969d63a4b15a` · type `ontology` · [JSON](ontology-pedroza-00a6969d63a4b15a-864d3d85.json)
+
+## Record
+
+- **id**: ontology:pedroza:00a6969d63a4b15a
+- **type**: ontology
+- **name**: Contextual mention — no material ontology established in the corpus
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "canonical_name and entity_type",
+  "source_id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:17420"
+ }
+]
+```
+
+- **visibility**: public
+
+## Links in (other → this)
+
+**classified_as** (595, first 200 listed)
+
+- [American Canyon Police Department](../organization/88/agency-american-canyon-police-department-88ad0ab4.md) `agency-american-canyon-police-department`
+- [Association of Bay Area Governments (ABAG)](../organization/02/agency-association-of-bay-area-governments-abag-02c94102.md) `agency-association-of-bay-area-governments-abag`
+- [BART Board of Directors](../organization/7e/agency-bart-board-of-directors-7ecb11cb.md) `agency-bart-board-of-directors`
+- [Bay Area Air Quality Management District](../organization/cf/agency-bay-area-air-quality-management-district-cff82dd6.md) `agency-bay-area-air-quality-management-district`
+- [CalEPA](../organization/f4/agency-calepa-f41dc817.md) `agency-calepa`
+- [California Board of Forestry](../organization/68/agency-california-board-of-forestry-68d87365.md) `agency-california-board-of-forestry`
+- [California Coastal Conservancy](../organization/da/agency-california-coastal-conservancy-dac4f487.md) `agency-california-coastal-conservancy`
+- [California Department of Alcoholic Beverage Control](../organization/74/agency-california-department-of-alcoholic-beverage-control-749bb7d3.md) `agency-california-department-of-alcoholic-beverage-control`
+- [California Department of Finance](../organization/9e/agency-california-department-of-finance-9e1f53d8.md) `agency-california-department-of-finance`
+- [California Department of Fish and Wildlife](../organization/e1/agency-california-department-of-fish-and-wildlife-e1a07d76.md) `agency-california-department-of-fish-and-wildlife`
+- [California Department of Water Resources (DWR)](../organization/96/agency-california-department-of-water-resources-dwr-96aa0e12.md) `agency-california-department-of-water-resources-dwr`
+- [California Fair Political Practices Commission (FPPC)](../organization/ec/agency-california-fair-political-practices-commission-fppc-ec954363.md) `agency-california-fair-political-practices-commission-fppc`
+- [California Legislature](../organization/3d/agency-california-legislature-3df9e78e.md) `agency-california-legislature`
+- [California Natural Resources Agency](../organization/67/agency-california-natural-resources-agency-679a3186.md) `agency-california-natural-resources-agency`
+- [California Regional Water Quality Control Board](../organization/0a/agency-california-regional-water-quality-control-board-0a14e070.md) `agency-california-regional-water-quality-control-board`
+- [California State Transportation Agency](../organization/41/agency-california-state-transportation-agency-417aac0f.md) `agency-california-state-transportation-agency`
+- [CalRecycle](../organization/60/agency-calrecycle-60e7e991.md) `agency-calrecycle`
+- [Caltrans](../organization/4b/agency-caltrans-4b20d166.md) `agency-caltrans`
+- [Capitol Corridor](../organization/23/agency-capitol-corridor-233007fa.md) `agency-capitol-corridor`
+- [City of Napa — NRWS franchise extension (2018)](../organization/c4/agency-city-of-napa-nrws-franchise-extension-2018-c48c63d7.md) `agency-city-of-napa-nrws-franchise-extension-2018`
+- [City of Napa](../organization/f4/agency-city-of-napa-f457ac09.md) `agency-city-of-napa`
+- [Contra Costa County Sheriff's Office](../organization/df/agency-contra-costa-county-sheriff-s-office-df1a2e34.md) `agency-contra-costa-county-sheriff-s-office`
+- [County of Sonoma](../organization/aa/agency-county-of-sonoma-aa9bec81.md) `agency-county-of-sonoma`
+- [EPA Department of Toxic Substances Control (DTSC)](../organization/87/agency-epa-department-of-toxic-substances-control-dtsc-871546c5.md) `agency-epa-department-of-toxic-substances-control-dtsc`
+- [First District Court of Appeal](../organization/3e/agency-first-district-court-of-appeal-3e48f083.md) `agency-first-district-court-of-appeal`
+- [Grid Deployment Authority](../organization/5b/agency-grid-deployment-authority-5bf0ba0f.md) `agency-grid-deployment-authority`
+- [Local Enforcement Agency (LEA)](../organization/18/agency-local-enforcement-agency-lea-18a85d40.md) `agency-local-enforcement-agency-lea`
+- [Marin Transit District](../organization/c1/agency-marin-transit-district-c1052e55.md) `agency-marin-transit-district`
+- [Measure U - Napa Valley Transportation Improvement Act passed (replaces Measure T)](../organization/c9/agency-measure-u-napa-valley-transportation-improvement-act-c9fa3b69.md) `agency-measure-u-napa-valley-transportation-improvement-act-passed-replaces-measure-t`
+- [Metropolitan Transportation Commission (MTC)](../organization/05/agency-metropolitan-transportation-commission-mtc-05be0f36.md) `agency-metropolitan-transportation-commission-mtc`
+- [Napa City Council](../organization/b8/agency-napa-city-council-b87d8c4f.md) `agency-napa-city-council`
+- [Napa County Assessor's Office](../organization/05/agency-napa-county-assessor-s-office-0509c1fd.md) `agency-napa-county-assessor-s-office`
+- [Napa County Climate Action Committee](../organization/d7/agency-napa-county-climate-action-committee-d7ee3969.md) `agency-napa-county-climate-action-committee`
+- [Napa County District Attorney's Office](../organization/28/agency-napa-county-district-attorney-s-office-28a216e4.md) `agency-napa-county-district-attorney-s-office`
+- [Napa County Elections Office](../organization/1b/agency-napa-county-elections-office-1b35a3fd.md) `agency-napa-county-elections-office`
+- [Napa County Fire Department](../organization/46/agency-napa-county-fire-department-46576f04.md) `agency-napa-county-fire-department`
+- [Napa County Groundwater Sustainability Agency](../organization/1d/agency-napa-county-groundwater-sustainability-agency-1d3a278c.md) `agency-napa-county-groundwater-sustainability-agency`
+- [Napa County Planning, Building and Environmental Services (PBES)](../organization/c2/agency-napa-county-planning-building-and-environmental-servi-c26a1771.md) `agency-napa-county-planning-building-and-environmental-services-pbes`
+- [Napa County Planning Commission](../organization/b6/agency-napa-county-planning-commission-b6c5db4e.md) `agency-napa-county-planning-commission`
+- [Napa County Public Health Officer](../organization/1c/agency-napa-county-public-health-officer-1c20f44b.md) `agency-napa-county-public-health-officer`
+- [Napa County Registrar of Voters](../organization/ce/agency-napa-county-registrar-of-voters-ce035bd1.md) `agency-napa-county-registrar-of-voters`
+- [Napa County Superior Court](../organization/84/agency-napa-county-superior-court-845f3196.md) `agency-napa-county-superior-court`
+- [Napa County Tax Collector](../organization/59/agency-napa-county-tax-collector-59017e47.md) `agency-napa-county-tax-collector`
+- [Napa Sanitation District (NapaSan)](../organization/fe/agency-napa-sanitation-district-napasan-fe106f80.md) `agency-napa-sanitation-district-napasan`
+- [Rutherford volunteer fire department](../organization/bb/agency-rutherford-volunteer-fire-department-bb5d352c.md) `agency-rutherford-volunteer-fire-department`
+- [San Francisco Bay Regional Water Quality Control Board](../organization/08/agency-san-francisco-bay-regional-water-quality-control-boar-083b07e5.md) `agency-san-francisco-bay-regional-water-quality-control-board`
+- [San Francisco Environment Commission](../organization/60/agency-san-francisco-environment-commission-60365e9c.md) `agency-san-francisco-environment-commission`
+- [San Mateo Police Department](../organization/2d/agency-san-mateo-police-department-2d7311a6.md) `agency-san-mateo-police-department`
+- [SMART (Sonoma-Marin Area Rail Transit District)](../organization/5f/agency-smart-sonoma-marin-area-rail-transit-district-5f707d1f.md) `agency-smart-sonoma-marin-area-rail-transit-district`
+- [Sonoma County Human Services Division](../organization/dd/agency-sonoma-county-human-services-division-dd429875.md) `agency-sonoma-county-human-services-division`
+- [Sonoma Valley Groundwater Sustainability Agency](../organization/55/agency-sonoma-valley-groundwater-sustainability-agency-55fea9b2.md) `agency-sonoma-valley-groundwater-sustainability-agency`
+- [Soscol Junction Interchange (SR-29/221) construction award to Ghilotti Construction](../organization/26/agency-soscol-junction-interchange-sr-29-221-construction-aw-26af244b.md) `agency-soscol-junction-interchange-sr-29-221-construction-award-to-ghilotti-construction`
+- [State of California Department of Industrial Relations](../organization/90/agency-state-of-california-department-of-industrial-relation-903d83cc.md) `agency-state-of-california-department-of-industrial-relations`
+- [State Water Project](../organization/64/agency-state-water-project-64bb6a03.md) `agency-state-water-project`
+- [Transportation Authority of Marin](../organization/33/agency-transportation-authority-of-marin-33319d5a.md) `agency-transportation-authority-of-marin`
+- [U.S. Army Corps of Engineers](../organization/3b/agency-u-s-army-corps-of-engineers-3b7bc0a1.md) `agency-u-s-army-corps-of-engineers`
+- [U.S. Congress](../organization/c8/agency-u-s-congress-c882861c.md) `agency-u-s-congress`
+- [US Forest Service](../organization/5e/agency-us-forest-service-5e80a0f7.md) `agency-us-forest-service`
+- [USDA](../organization/1b/agency-usda-1b6ae367.md) `agency-usda`
+- [Recall effort against Pedroza (2022-2023)](../thing/case-recall-effort-against-pedroza-2022-2023-9771a5de.md) `case-recall-effort-against-pedroza-2022-2023`
+- [Abbott Labs](../business/company-abbott-labs-954ffe02.md) `company-abbott-labs`
+- [Alchera, Inc.](../business/company-alchera-inc-45c2281b.md) `company-alchera-inc`
+- [Antica](../business/company-antica-01d459ee.md) `company-antica`
+- [Antinori](../business/company-antinori-03edf6d3.md) `company-antinori`
+- [AP Advisors LLC](../business/company-ap-advisors-llc-2684a02a.md) `company-ap-advisors-llc`
+- [Balanced Planning, Inc.](../business/company-balanced-planning-inc-85b899b6.md) `company-balanced-planning-inc`
+- [Bank of America](../business/company-bank-of-america-c9b9c052.md) `company-bank-of-america`
+- [Benjamin Ranch Winery](../business/company-benjamin-ranch-winery-e43bd68f.md) `company-benjamin-ranch-winery`
+- [Best Food Truck](../business/company-best-food-truck-5bd51093.md) `company-best-food-truck`
+- [Bremer Family Winery](../business/company-bremer-family-winery-6974dfe5.md) `company-bremer-family-winery`
+- [Bremmer](../business/company-bremmer-88bed8b1.md) `company-bremmer`
+- [California Forensic Medical Group dba Wellpath (Wellpath Management, Inc.)](../business/company-california-forensic-medical-group-dba-wellpath-wellp-6d936e85.md) `company-california-forensic-medical-group-dba-wellpath-wellpath-management-inc`
+- [Cara's Cupcakes](../business/company-cara-s-cupcakes-faafbd3d.md) `company-cara-s-cupcakes`
+- [Castello di Amorosa](../business/company-castello-di-amorosa-a3c2a8ac.md) `company-castello-di-amorosa`
+- [Chappellet Vineyard](../business/company-chappellet-vineyard-f003f96f.md) `company-chappellet-vineyard`
+- [Chappellet winery](../business/company-chappellet-winery-28b930eb.md) `company-chappellet-winery`
+- [Charles Krug Winery](../business/company-charles-krug-winery-ddf5b3a1.md) `company-charles-krug-winery`
+- [Clark-Claudon Vineyards](../business/company-clark-claudon-vineyards-f86fd9cd.md) `company-clark-claudon-vineyards`
+- [CMP Civil Engineering & Land Surveying](../business/company-cmp-civil-engineering-land-surveying-78d144d8.md) `company-cmp-civil-engineering-land-surveying`
+- [Coleman Environmental Engineering, Inc. (Upper Lake)](../business/company-coleman-environmental-engineering-inc-upper-lake-09b3b4e2.md) `company-coleman-environmental-engineering-inc-upper-lake`
+- [Costco](../business/company-costco-13e9b4d4.md) `company-costco`
+- [Crestwood Behavioral Health, Inc.](../business/company-crestwood-behavioral-health-inc-0de22d50.md) `company-crestwood-behavioral-health-inc`
+- [CVS](../business/company-cvs-d7642fc4.md) `company-cvs`
+- [Da Due Compliance and Logistics](../business/company-da-due-compliance-and-logistics-68160316.md) `company-da-due-compliance-and-logistics`
+- [Dickenson, Peatman & Fogarty (DP&F)](../business/company-dickenson-peatman-fogarty-dp-f-a98af877.md) `company-dickenson-peatman-fogarty-dp-f`
+- [Dunn Vineyards](../business/company-dunn-vineyards-5e03bfef.md) `company-dunn-vineyards`
+- [El Molino Winery](../business/company-el-molino-winery-4d099407.md) `company-el-molino-winery`
+- [Emmolo River Ranch LLC](../business/company-emmolo-river-ranch-llc-4ee48bb2.md) `company-emmolo-river-ranch-llc`
+- [Emmolo Wines](../business/company-emmolo-wines-85b3c696.md) `company-emmolo-wines`
+- [Frank Family Vineyards](../business/company-frank-family-vineyards-e607abc9.md) `company-frank-family-vineyards`
+- [Gaw Van Male (GVM Law)](../business/company-gaw-van-male-gvm-law-9eb05d03.md) `company-gaw-van-male-gvm-law`
+- [Get a Grip On Growth](../business/company-get-a-grip-on-growth-af2761a7.md) `company-get-a-grip-on-growth`
+- [Ghilotti Construction Company](../business/company-ghilotti-construction-company-1d5da0eb.md) `company-ghilotti-construction-company`
+- [Grocery Outlet](../business/company-grocery-outlet-e4616fc1.md) `company-grocery-outlet`
+- [GRR Vineyard, LLC](../business/company-grr-vineyard-llc-83e9595d.md) `company-grr-vineyard-llc`
+- [Heritage Eats](../business/company-heritage-eats-add4c23d.md) `company-heritage-eats`
+- [Honig Vineyard and Winery](../business/company-honig-vineyard-and-winery-fae8c345.md) `company-honig-vineyard-and-winery`
+- [Hoopes Vineyard](../business/company-hoopes-vineyard-b2aa76f3.md) `company-hoopes-vineyard`
+- [Hopper Creek Vineyard and Winery](../business/company-hopper-creek-vineyard-and-winery-c46556dd.md) `company-hopper-creek-vineyard-and-winery`
+- [Illumination Technologies](../business/company-illumination-technologies-9416b881.md) `company-illumination-technologies`
+- [Intel](../business/company-intel-288817fc.md) `company-intel`
+- [Kaiser](../business/company-kaiser-19a9046f.md) `company-kaiser`
+- [Kaufman Legal Group](../business/company-kaufman-legal-group-a62a1cd2.md) `company-kaufman-legal-group`
+- [La Toque](../business/company-la-toque-94a5d616.md) `company-la-toque`
+- [Land Use Planning Services (Jeff Redding)](../business/company-land-use-planning-services-jeff-redding-25800f97.md) `company-land-use-planning-services-jeff-redding`
+- [Lawrence Wine Estates](../business/company-lawrence-wine-estates-8e5fff4c.md) `company-lawrence-wine-estates`
+- [Long Meadow Ranch](../business/company-long-meadow-ranch-6fc999a3.md) `company-long-meadow-ranch`
+- [Lucky's](../business/company-lucky-s-907188c2.md) `company-lucky-s`
+- [Luhdorff & Scalmanini](../business/company-luhdorff-scalmanini-d873be1e.md) `company-luhdorff-scalmanini`
+- [Macy's](../business/company-macy-s-3d78f6a3.md) `company-macy-s`
+- [Mechanics Bank](../business/company-mechanics-bank-f705ed46.md) `company-mechanics-bank`
+- [Memento Mori](../business/company-memento-mori-83ee8ae9.md) `company-memento-mori`
+- [Meteor Vineyard](../business/company-meteor-vineyard-932c5c51.md) `company-meteor-vineyard`
+- [Model Bakery](../business/company-model-bakery-276a2076.md) `company-model-bakery`
+- [Monteverdi Consulting LLC](../business/company-monteverdi-consulting-llc-78aaf09f.md) `company-monteverdi-consulting-llc`
+- [Mothers Tacos](../business/company-mothers-tacos-62553628.md) `company-mothers-tacos`
+- [Muelrath Public Affairs](../business/company-muelrath-public-affairs-a8c5d702.md) `company-muelrath-public-affairs`
+- [Napa Recycling & Waste Services LLC (NRWS) and affiliate Napa County Recycling & Waste Services LLC](../business/company-napa-recycling-waste-services-llc-nrws-and-affiliate-bbdb3f29.md) `company-napa-recycling-waste-services-llc-nrws-and-affiliate-napa-county-recycling-waste-services-llc`
+- [Napa Valley Lobster Co.](../business/company-napa-valley-lobster-co-7aed1794.md) `company-napa-valley-lobster-co`
+- [Newton Vineyards](../business/company-newton-vineyards-84dc1048.md) `company-newton-vineyards`
+- [Nissen Vineyard Services Inc.](../business/company-nissen-vineyard-services-inc-5f331178.md) `company-nissen-vineyard-services-inc`
+- [Nob Hill](../business/company-nob-hill-ffd8416d.md) `company-nob-hill`
+- [Oakville Winery LLC](../business/company-oakville-winery-llc-3b8f8a9e.md) `company-oakville-winery-llc`
+- [Parcelquest](../business/company-parcelquest-090fb154.md) `company-parcelquest`
+- [Patland Estate Vineyards (Soda Canyon Road)](../business/company-patland-estate-vineyards-soda-canyon-road-7e571c32.md) `company-patland-estate-vineyards-soda-canyon-road`
+- [Plans4Wine (Donna B. Oldford)](../business/company-plans4wine-donna-b-oldford-139b8b45.md) `company-plans4wine-donna-b-oldford`
+- [Platinum Advisors](../business/company-platinum-advisors-5b7cf2bf.md) `company-platinum-advisors`
+- [Platypus Wine Tours](../business/company-platypus-wine-tours-389e3462.md) `company-platypus-wine-tours`
+- [Prisoner Wine Company](../business/company-prisoner-wine-company-0f0ed239.md) `company-prisoner-wine-company`
+- [Raley's](../business/company-raley-s-6df06a55.md) `company-raley-s`
+- [Raymond Vineyards](../business/company-raymond-vineyards-ea2c829b.md) `company-raymond-vineyards`
+- [Redfin](../business/company-redfin-1035dcaa.md) `company-redfin`
+- [Redwood Credit Union](../business/company-redwood-credit-union-194198f8.md) `company-redwood-credit-union`
+- [Relic](../business/company-relic-dd56a14c.md) `company-relic`
+- [Rocca Family Vineyards Inc.](../business/company-rocca-family-vineyards-inc-d8ed4d18.md) `company-rocca-family-vineyards-inc`
+- [Roy Estate (Soda Canyon Road)](../business/company-roy-estate-soda-canyon-road-ac0e7d80.md) `company-roy-estate-soda-canyon-road`
+- [RSA+ (Riechers Spence and Associates)](../business/company-rsa-riechers-spence-and-associates-bf52ac51.md) `company-rsa-riechers-spence-and-associates`
+- [Safeway](../business/company-safeway-c459b474.md) `company-safeway`
+- [Savage and Cooke Distillery](../business/company-savage-and-cooke-distillery-4990d604.md) `company-savage-and-cooke-distillery`
+- [Sherwood Design Engineers](../business/company-sherwood-design-engineers-713aede1.md) `company-sherwood-design-engineers`
+- [Shute, Mihaly & Weinberger, LLP](../thing/company-shute-mihaly-weinberger-llp-81351099.md) `company-shute-mihaly-weinberger-llp`
+- [Signorello Estate — Ray Signorello (Silverado Trail)](../business/company-signorello-estate-ray-signorello-silverado-trail-91bff67d.md) `company-signorello-estate-ray-signorello-silverado-trail`
+- [Silicon Valley Bank](../business/company-silicon-valley-bank-02a3ae5b.md) `company-silicon-valley-bank`
+- [Silver Oak](../business/company-silver-oak-12404f52.md) `company-silver-oak`
+- [Smith-Madrone Vineyards & Winery](../business/company-smith-madrone-vineyards-winery-fafb3584.md) `company-smith-madrone-vineyards-winery`
+- [Soda Canyon Store](../business/company-soda-canyon-store-96424c92.md) `company-soda-canyon-store`
+- [Spottswoode Winery](../business/company-spottswoode-winery-9f3b6962.md) `company-spottswoode-winery`
+- [Summit Engineering, Inc.](../business/company-summit-engineering-inc-dd60f616.md) `company-summit-engineering-inc`
+- [Sweetie Pies](../business/company-sweetie-pies-5f1d755e.md) `company-sweetie-pies`
+- [Target (Novato)](../business/company-target-novato-33509521.md) `company-target-novato`
+- [The Caves at Soda Canyon](../business/company-the-caves-at-soda-canyon-ef001d27.md) `company-the-caves-at-soda-canyon`
+- [The Prisoner (wine brand)](../business/company-the-prisoner-wine-brand-92352845.md) `company-the-prisoner-wine-brand`
+- [Toasted](../business/company-toasted-883e7d14.md) `company-toasted`
+- [Trader Joe's](../business/company-trader-joe-s-0d694ada.md) `company-trader-joe-s`
+- [Transdev Services, Inc.](../business/company-transdev-services-inc-07071c18.md) `company-transdev-services-inc`
+- [TRC Companies, Inc.](../business/company-trc-companies-inc-7b4e064d.md) `company-trc-companies-inc`
+- [Trefethen](../business/company-trefethen-96b2b5c8.md) `company-trefethen`
+- [V. Sattui Winery](../business/company-v-sattui-winery-8050fb81.md) `company-v-sattui-winery`
+- [Verizon](../business/company-verizon-59c380f3.md) `company-verizon`
+- [Vida Valiente](../business/company-vida-valiente-b169ebda.md) `company-vida-valiente`
+- [Walgreens](../business/company-walgreens-c0160727.md) `company-walgreens`
+- [Walmart](../business/company-walmart-49bb137c.md) `company-walmart`
+- [Walt Wines](../business/company-walt-wines-68210e11.md) `company-walt-wines`
+- [Wells Fargo](../business/company-wells-fargo-eeedf103.md) `company-wells-fargo`
+- [White Rock Vineyards (Soda Canyon / Stags Leap edge)](../business/company-white-rock-vineyards-soda-canyon-stags-leap-edge-34d47e41.md) `company-white-rock-vineyards-soda-canyon-stags-leap-edge`
+- [Zillow](../business/company-zillow-573e5929.md) `company-zillow`
+- [Abode Services, Inc. - Homeless Shelter Operations, Case Management and Housing Placement, Agreement 210018B](../thing/contract-abode-services-inc-homeless-shelter-operations-case-77a4d909.md) `contract-abode-services-inc-homeless-shelter-operations-case-management-and-housing-placement-agreement-210018b`
+- [Browns Valley Road and Laurel Street Paving - Ghilotti Construction](../thing/contract-browns-valley-road-and-laurel-street-paving-ghilott-d003d6df.md) `contract-browns-valley-road-and-laurel-street-paving-ghilotti-construction`
+- [CAL FIRE Cooperative Fire Protection Agreement (Napa County)](../thing/contract-cal-fire-cooperative-fire-protection-agreement-napa-83742b8a.md) `contract-cal-fire-cooperative-fire-protection-agreement-napa-county`
+- [City of Napa Solid Waste & Recycling Franchise, Agreement No. 8687 (Napa Recycling & Waste Services LLC)](../thing/contract-city-of-napa-solid-waste-recycling-franchise-agreem-b8c084bc.md) `contract-city-of-napa-solid-waste-recycling-franchise-agreement-no-8687-napa-recycling-waste-services-llc`
+- [Crestwood Behavioral Health - Crisis Stabilization Unit, Agreement 210314B](../thing/contract-crestwood-behavioral-health-crisis-stabilization-un-4a26d8c9.md) `contract-crestwood-behavioral-health-crisis-stabilization-unit-agreement-210314b`
+- [Laurel Street Improvements Phase 1 - Granite Rock Company](../thing/contract-laurel-street-improvements-phase-1-granite-rock-com-e67aae8e.md) `contract-laurel-street-improvements-phase-1-granite-rock-company`
+- [Napa County Zone 1 Solid Waste Franchise (unincorporated area south of Yountville) - Napa County Recycling & Waste Services LLC](../thing/contract-napa-county-zone-1-solid-waste-franchise-unincorpor-9c6a3885.md) `contract-napa-county-zone-1-solid-waste-franchise-unincorporated-area-south-of-yountville-napa-county-recycling-waste-services-llc`
+- [Napa River/Napa Creek Flood Protection Project - Floodwalls North of the Bypass, FC26-01 - Shimmick Corporation](../thing/contract-napa-river-napa-creek-flood-protection-project-floo-8c1f76b6.md) `contract-napa-river-napa-creek-flood-protection-project-floodwalls-north-of-the-bypass-fc26-01-shimmick-corporation`
+- [Napa River Oakville Crossroad-Oak Knoll Restoration Project Group D, PW 20-28 - Siteworks Construction Inc.](../thing/contract-napa-river-oakville-crossroad-oak-knoll-restoration-a230939a.md) `contract-napa-river-oakville-crossroad-oak-knoll-restoration-project-group-d-pw-20-28-siteworks-construction-inc`
+- [NRWS Anaerobic Digestion / Organics-to-RNG System (with Zero Waste Energy, Lafayette, as privately financing subcontractor)](../thing/contract-nrws-anaerobic-digestion-organics-to-rng-system-wit-b4d2daab.md) `contract-nrws-anaerobic-digestion-organics-to-rng-system-with-zero-waste-energy-lafayette-as-privately-financing-subcontractor`
+- [Progress Foundation, Inc. - Progress Place Mental Health Services, Agreement 220004B](../thing/contract-progress-foundation-inc-progress-place-mental-healt-26a0acd0.md) `contract-progress-foundation-inc-progress-place-mental-health-services-agreement-220004b`
+- [Replacement Jail Architectural and Engineering Services - Lionakis](../thing/contract-replacement-jail-architectural-and-engineering-serv-388554cf.md) `contract-replacement-jail-architectural-and-engineering-services-lionakis`
+- [Replacement Jail Construction, PW 20-100 - Broward Builders, Inc.](../thing/contract-replacement-jail-construction-pw-20-100-broward-bui-41c09985.md) `contract-replacement-jail-construction-pw-20-100-broward-builders-inc`
+- [Replacement Jail Early Site Work, PW 20-100A - Coleman Environmental](../thing/contract-replacement-jail-early-site-work-pw-20-100a-coleman-2a17fd0b.md) `contract-replacement-jail-early-site-work-pw-20-100a-coleman-environmental`
+- [Replacement Jail Landscape Maintenance and On-Call Services, Agreement 260236B - BrightView Landscape Services, Inc.](../thing/contract-replacement-jail-landscape-maintenance-and-on-call-36323cbd.md) `contract-replacement-jail-landscape-maintenance-and-on-call-services-agreement-260236b-brightview-landscape-services-inc`
+- [Soscol Junction (SR-29/SR-221) Improvement Project - Ghilotti Construction](../thing/contract-soscol-junction-sr-29-sr-221-improvement-project-gh-d300260e.md) `contract-soscol-junction-sr-29-sr-221-improvement-project-ghilotti-construction`
+- [Traditions Behavioral Health - Psychiatrists and Medical Director, Behavioral Health Medication Clinic, Agreement 230240B](../thing/contract-traditions-behavioral-health-psychiatrists-and-medi-8f3d594e.md) `contract-traditions-behavioral-health-psychiatrists-and-medical-director-behavioral-health-medication-clinic-agreement-230240b`
+- [Vine Transit Operations and Maintenance, NVTA Agreement No. 21-12 - Transdev Services, Inc.](../thing/contract-vine-transit-operations-and-maintenance-nvta-agreem-1f7ba863.md) `contract-vine-transit-operations-and-maintenance-nvta-agreement-no-21-12-transdev-services-inc`
+- [Zinfandel Lane Road Rehabilitation RDS 19-05 - Ghilotti Construction](../thing/contract-zinfandel-lane-road-rehabilitation-rds-19-05-ghilot-ad48d51f.md) `contract-zinfandel-lane-road-rehabilitation-rds-19-05-ghilotti-construction`
+- [Fire Boss aircraft](../thing/entity-fire-boss-aircraft-4dcc641f.md) `entity-fire-boss-aircraft`
+- [CalFresh / Market Match](../thing/legal-calfresh-market-match-db39c14c.md) `legal-calfresh-market-match`
+- [California Environmental Quality Act (CEQA)](../thing/legal-california-environmental-quality-act-ceqa-48b8cdb1.md) `legal-california-environmental-quality-act-ceqa`
+- [California Political Reform Act](../thing/legal-california-political-reform-act-d3805580.md) `legal-california-political-reform-act`
+- [California Public Records Act](../thing/legal-california-public-records-act-01929c7a.md) `legal-california-public-records-act`
+- [Connect Bay Area Act (Senate Bill 1031)](../thing/legal-connect-bay-area-act-senate-bill-1031-de77e1f9.md) `legal-connect-bay-area-act-senate-bill-1031`
+- [FEMA BRIC grants](../thing/legal-fema-bric-grants-de368101.md) `legal-fema-bric-grants`
+- [In-Home Supportive Services (IHSS)](../thing/legal-in-home-supportive-services-ihss-5c36a2e0.md) `legal-in-home-supportive-services-ihss`
+- [Infrastructure Investment and Jobs Act](../thing/legal-infrastructure-investment-and-jobs-act-677ca151.md) `legal-infrastructure-investment-and-jobs-act`
+- [Measure D](../thing/legal-measure-d-8c34049d.md) `legal-measure-d`
+- [Measure J](../thing/legal-measure-j-debf5080.md) `legal-measure-j`
+- [Measure L](../thing/legal-measure-l-982c2ba0.md) `legal-measure-l`
+- [Measure P](../thing/legal-measure-p-78700554.md) `legal-measure-p`
+- [Napa County Tobacco Master Settlement Agreement](../thing/legal-napa-county-tobacco-master-settlement-agreement-b7f5efdc.md) `legal-napa-county-tobacco-master-settlement-agreement`
+- [Plan Bay Area 2050](../thing/legal-plan-bay-area-2050-f7460640.md) `legal-plan-bay-area-2050`
+

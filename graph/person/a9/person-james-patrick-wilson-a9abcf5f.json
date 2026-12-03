@@ -1,0 +1,106 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:james-patrick-wilson",
+ "type": "person",
+ "name": "James Patrick Wilson",
+ "md": "graph/person/a9/person-james-patrick-wilson-a9abcf5f.md",
+ "json": "graph/person/a9/person-james-patrick-wilson-a9abcf5f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/a9/person-james-patrick-wilson-a9abcf5f.json",
+ "aliases": [
+  "person:james-wilson"
+ ],
+ "record": {
+  "degree": 2,
+  "id": "person:james-patrick-wilson",
+  "kind": "person",
+  "name": "James Patrick Wilson",
+  "props": {
+   "merged_alias_ids": [
+    "person:james-wilson"
+   ],
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9800",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:save-napa-valley-foundation",
+     "name": "Save Napa Valley Foundation",
+     "path": "graph/organization/e5/organization-save-napa-valley-foundation-e57d8559.json",
+     "edge_id": "edge:e64029036b859464aff38579fc0b241441e4794fbd9b444575934213c2191220",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:save-napa-valley-foundation",
+     "name": "Save Napa Valley Foundation",
+     "path": "graph/organization/e5/organization-save-napa-valley-foundation-e57d8559.json",
+     "edge_id": "edge:faab42cf9a53e0ed32f6d004362f238e02d504d74bbda42c46fa4b39fca46001",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-00884",
+     "name": "registered_agent_of",
+     "path": "graph/fact/77/fact-eppl-00884-77306c6c.json",
+     "edge_id": "edge:32ba2de4b2537046d6d8dc56ca79b8fe33f4b078e3862a2e007a2a590ada93f6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00885",
+     "name": "officer_of",
+     "path": "graph/fact/7c/fact-eppl-00885-7c0ff92e.json",
+     "edge_id": "edge:8cca4e74402732d9e318cb54e1191fc0d938d77a329d048a61d95da766e66e3a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00886",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/b6/fact-eppl-00886-b6181245.json",
+     "edge_id": "edge:43c6cb9feed6c7a8d7d37f4c5c70ed860b548f1d9b9cf7332b74cebaa66ee347",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0884",
+     "name": "registered_agent_of",
+     "path": "graph/fact/ae/fact-f-s0884-aed3b604.json",
+     "edge_id": "edge:fcbc30b5b3207bd7871d4f1e2d5bd5dc6afdf8303ca61b17d83e31910166ab6d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0885",
+     "name": "officer_of",
+     "path": "graph/fact/ff/fact-f-s0885-ffec22b7.json",
+     "edge_id": "edge:d56dd4a626da750eaeea67f4ee03efdcb845b503cbec6eb6509b62a4d679ac67",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

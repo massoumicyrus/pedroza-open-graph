@@ -1,0 +1,130 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:napa-recorder:napa-rec-20261116",
+ "type": "public_records_request",
+ "name": "Vinedos recorded instruments — NAPA-REC-20261116",
+ "md": "graph/public_records_request/request-napa-recorder-napa-rec-20261116-084aa7d2.md",
+ "json": "graph/public_records_request/request-napa-recorder-napa-rec-20261116-084aa7d2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-napa-recorder-napa-rec-20261116-084aa7d2.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "Napa County Recorder",
+  "campaign": "napa-countywide-acquisition-2026-11-16",
+  "cc": "cc@llmasos.com",
+  "created_at": "2026-11-16T10:56:17.713Z",
+  "filing_id": "NAPA-REC-20261116",
+  "id": "request:napa-recorder:napa-rec-20261116",
+  "latest_observed_state": "Dispatched and tracked; agency acknowledgment and production pending",
+  "production_tracker": {
+   "appeals": [],
+   "coverage_review": "pending_production",
+   "determination": null,
+   "extensions": [],
+   "fees_authorized_usd": 0,
+   "fees_estimate": null,
+   "production_batches": [],
+   "withholdings": []
+  },
+  "provenance": [
+   {
+    "locator": "Provider send result; recipient and campaign also verified in mail view",
+    "source_id": "https://miscsubjects.com/a/invocation-1972c6d51964f9f16fe994b49d06473f9e94825142487a94bcee6ae2c5652e70.json"
+   },
+   {
+    "locator": "Delivered CC MIME headers independently read",
+    "source_id": "gmail:primary:1a1e3dd542188a94"
+   }
+  ],
+  "provider_message_id": "01a1e3dd-51ec-7a33-8395-7f964cf94d2a",
+  "recipient": "recorder-clerk@countyofnapa.org",
+  "relations": [
+   {
+    "evidence": "Owner authorized records acquisition",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   },
+   {
+    "evidence": "Current acquisition batch",
+    "relation": "about",
+    "to": "task:napa-countywide-records-acquisition-2026-11-16"
+   }
+  ],
+  "request_label_kind": "requester_reference",
+  "request_text": "To the Napa County Recorder/County Clerk:\n\nPlease provide existing non-exempt electronic copies of the following recorded instruments: 2021-0018502, 2021-0018503, 2021-0031848, 2022-0002256 and 2022-0002257, including recorded exhibits and attachments. These numbers appear in the public Vinedos AP LLC name index. Please preserve each instrument's recording number, date, document type, page count, parties and cross-referenced instruments; the index alone is not a substitute for the recorded document.\n\nFor APNs 032-160-072, 032-160-084, 032-160-085, 032-160-086, 032-160-087 and 032-160-088, please provide existing public parcel-history and recorded-instrument indexes from the earliest retained entry through the search date, including predecessor/successor APNs, deeds and transfers, deeds of trust, assignments, releases, parcel maps, lot-line adjustments, subdivisions, easements, restrictions and recorded development instruments. Please provide available ordinary database exports, maintained index keys and data dictionaries. This does not ask you to research a new chain-of-title report or create new records. Exclude confidential taxpayer and ownership-change statements and protected personal identifiers.\n\nThis concerns the listed Vinedos-related parcel lead. The separately requested Walt Ranch project parcels in 26-1594 are not being asserted to be these parcels or to have the same ownership. If any requested document is already covered by an existing request, identify the specific request and exact production, and process the additional instruments, periods and categories. Please identify any category for which no records are held, any withholding and its legal basis, and the correct custodian for a portion you do not hold. Existing exact download links are welcome; a general search homepage does not supply the numbered instruments.\n\nPlease acknowledge with a tracking number and provide the statutory determination and estimated production timing. Electronic, uncertified copies and rolling delivery are requested. I authorize $0 in fees. Before any charge, provide the legal basis, itemized estimate and any free electronic or inspection alternative and obtain my written approval. Please release no-fee portions while any fee issue is resolved.\n\nCyrus Massoumi",
+  "request_text_sha256": "c3d52aa26698f1f299e8103c9c0401e23792a3477814a61004ed17ae2a50fad6",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1e3dd542188a94"
+  ],
+  "submission_state": "provider_sent_and_tracking_verified",
+  "submitted_at": "2026-11-16T10:18:10.856Z",
+  "title": "Vinedos recorded instruments — NAPA-REC-20261116",
+  "tracking_id_build": "es_dc1f83d413e9f1e07968",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "task:napa-countywide-records-acquisition-2026-11-16",
+     "name": "Napa County historical decision inventory and adversarial records audit",
+     "path": "graph/task/task-napa-countywide-records-acquisition-2026-11-16-faee2f8f.json",
+     "edge_id": "edge:662caba193ea84456e20eea6619733f4fd18e914dd0dbf528ac1235fbd37b32a",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:f042d8f12a55eada20470a5adc9c23a73aca782cc95add702731045cf25c92e3",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "related_to": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:de624d74fe10ac38a41f50524da579062d16caef7f96d73367b9a59f0b758e96",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "native-task:T-0362",
+     "name": "Pedroza T012 | Recover original 2015 deed chains for six Vinedos parcels",
+     "path": "graph/native_task/native-task-t-0362-c7612cc2.json",
+     "edge_id": "edge:3b0cc1e329330e5d315a854eb32ea6b405918dec9b7b9163e679d4bea4ca1b6e",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "native-task:T-0377",
+     "name": "Pedroza AT-10 | Parcel and Title Chain Completion",
+     "path": "graph/native_task/native-task-t-0377-f6d0d694.json",
+     "edge_id": "edge:109686e9232b2b7502a732d78a16aebfdd5019ab82e199eb73562474c286af42",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "task:napa-recorded-instrument-identification-20261116",
+     "name": "Identify exact Recorder instruments for parcel evidence",
+     "path": "graph/task/task-napa-recorded-instrument-identification-20261116-47be4b78.json",
+     "edge_id": "edge:8728aefaf078b83440b036995b54e01a0f1622078cb46c877812619c1acd87ca",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

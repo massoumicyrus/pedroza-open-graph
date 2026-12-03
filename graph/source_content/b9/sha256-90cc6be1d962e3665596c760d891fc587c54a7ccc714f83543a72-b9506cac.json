@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:90cc6be1d962e3665596c760d891fc587c54a7ccc714f83543a72c84cf90aae6",
+ "type": "source_content",
+ "name": "SRC-LEGISTAR-EVENTITEMS-VOTES",
+ "md": "graph/source_content/b9/sha256-90cc6be1d962e3665596c760d891fc587c54a7ccc714f83543a72-b9506cac.md",
+ "json": "graph/source_content/b9/sha256-90cc6be1d962e3665596c760d891fc587c54a7ccc714f83543a72-b9506cac.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/b9/sha256-90cc6be1d962e3665596c760d891fc587c54a7ccc714f83543a72-b9506cac.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:90cc6be1d962e3665596c760d891fc587c54a7ccc714f83543a72c84cf90aae6",
+  "name": "SRC-LEGISTAR-EVENTITEMS-VOTES",
+  "provenance": [
+   {
+    "locator": "content/sha256:90cc6be1d962e3665596c760d891fc587c54a7ccc714f83543a72c84cf90aae6",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "listed_public_source",
+   "id": "page:https://webapi.legistar.com/v1/napa/events/{id}/eventitems",
+   "source_registry_rows": [
+    {
+     "row": 6,
+     "tab": "coverage_ledger"
+    }
+   ],
+   "title": "SRC-LEGISTAR-EVENTITEMS-VOTES",
+   "type": "web_page",
+   "url": "https://webapi.legistar.com/v1/napa/events/{id}/eventitems"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:05e1b1329e3c9581abf0c86fadf8e0d88013d25fee5a4c5c1de45e7f078810ba",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "page:https://webapi.legistar.com/v1/napa/events/{id}/eventitems",
+     "name": "SRC-LEGISTAR-EVENTITEMS-VOTES",
+     "path": "graph/web_page/page-https-webapi-legistar-com-v1-napa-events-id-eventitems-5e221133.json",
+     "edge_id": "edge:51cd8923165cc1091fa37bbc52c4efeb5fed3b9fa3c110b0a617b4109a79e3db",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:b755bfe833aa19fb0b9fc3658d4cb5c733d2a667bdbf87b6defe7d9d5895920f",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

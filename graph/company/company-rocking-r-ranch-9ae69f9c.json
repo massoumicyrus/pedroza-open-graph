@@ -1,0 +1,481 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:rocking-r-ranch",
+ "type": "company",
+ "name": "Rocking R Ranch",
+ "md": "graph/company/company-rocking-r-ranch-9ae69f9c.md",
+ "json": "graph/company/company-rocking-r-ranch-9ae69f9c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-rocking-r-ranch-9ae69f9c.json",
+ "aliases": [
+  "company:rocking-r-ranch-llc",
+  "org:rocking-r-ranch-llc",
+  "winery-subpoena:item-04"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:rocking-r-ranch",
+  "kind": "company",
+  "name": "Rocking R Ranch",
+  "props": {
+   "appearances_stories": "1",
+   "cluster": "atlas-peak-read-vinedos",
+   "confidence": "high",
+   "county_nexus": "County records sought; specific county matter (permit/vote/contract) not stated in instrument — must be established per item from county records, not inferred from naming alone",
+   "date": "2023-12-14",
+   "description": "Read entity; 2015 buyer (8 parcels/527.29 ac incl. -085, -087); 2021 seller; carryback beneficiary",
+   "donor_or_financial_note": "No Schedule A line found under this name; 2015 transferor of Vinedos parcels ($6,666,500 component)",
+   "evidentiary_status": "primary-instrument",
+   "merged_alias_ids": [
+    "company:rocking-r-ranch-llc",
+    "org:rocking-r-ranch-llc",
+    "winery-subpoena:item-04"
+   ],
+   "note": "Read-controlled sister LLC; 2015 grantor and 2021 seller of two Vinedos parcels; co-lender on the Vinedos note",
+   "props": {
+    "agent_address": "13357 VERBENA ST, TRONA, CA, 93562",
+    "agent_name": "KENNETH JOHN MERTZ JR",
+    "formation_date": "1999-08-27",
+    "mailing_address": "12118 LAKEVIEW DR, TRONA, CA, 93562, United States",
+    "managers_members_officers": "BRIAN K GRIM",
+    "principal_address": "12118 LAKEVIEW DR,, TRONA, CA 93562, United States",
+    "sos_entity_number": "C2174234",
+    "sos_entity_type": "Nonprofit Corporation - Public Benefit",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND",
+    "sos_source_url": "https://www.bizapedia.com/rocking-r-ranch.html",
+    "sos_status": "Suspended - SOS"
+   },
+   "role_in_network": "Named in Dec 14 2023 winery subpoena to Napa County Counsel — county ordered to produce any and all documents relating to this item, Jan 1 2016–Dec 14 2023",
+   "source": "DOJ_Napa_Subponea.pdf (AO 110, USAO No. 2021R00859-160, Wed GJ 22-1), Dec 14 2023, transcription round2/02-federal/pdfs/DOJ_Napa_Subponea-transcription.txt; SHA-256 e6b941d8484c65edaa3fd580faed3fd3bf62f3ccfd1a8203365b684dac8c8297 | Napa County Form 460 Schedule A, committee 1374964, line-level pull round2/04-money/county-schedule-a-lines.tsv"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:278",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "conveyed_parcel_032-160-085-000": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:ade96f77f8ddfd0622061009c0b428bfec727c5e9bd1f00894ef3c6dc80de2af",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "conveyed_parcel_032-160-087-000": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:6633a2299f219a20ff04ce96ccb2fc1e11f764b9502591f638c089f9a1ebddbb",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "held_2015_to_2021": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "parcel:032-160-085",
+     "name": "APN 032-160-085",
+     "path": "graph/parcel/parcel-032-160-085-284321bc.json",
+     "edge_id": "edge:0c62c57c6875cc02f4db70376af02e1ac580b9902b54472bd36eb602ee9aa603",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "parcel:032-160-087",
+     "name": "APN 032-160-087",
+     "path": "graph/parcel/parcel-032-160-087-966e423b.json",
+     "edge_id": "edge:a54f9bf643bb1b341341e19860e9f81f2e14df48f89db08555111f15a1379a13",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "holder_2015_buyer_of": {
+   "count": 8,
+   "listed": 8,
+   "items": [
+    {
+     "id": "parcel:032-160-085",
+     "name": "APN 032-160-085",
+     "path": "graph/parcel/parcel-032-160-085-284321bc.json",
+     "edge_id": "edge:e3aef97742712aadda571157ce515d8b857f0eb6c50a6e546572c1ea1ef26994",
+     "evidence_status": "INDEX"
+    },
+    {
+     "id": "parcel:032-160-087",
+     "name": "APN 032-160-087",
+     "path": "graph/parcel/parcel-032-160-087-966e423b.json",
+     "edge_id": "edge:10ebb40c5f6ee92894992d605d75ab592ff4bec1ed502afcd229349762a801e3",
+     "evidence_status": "INDEX"
+    },
+    {
+     "id": "parcel:032-550-014",
+     "name": "parcel:032-550-014",
+     "path": "graph/parcel/parcel-032-550-014-455c059d.json",
+     "edge_id": "edge:cac05bbae3a50a6544889d46bc7746a3f9d22b0db47030083d8f67c223ba76ef",
+     "evidence_status": "INDEX"
+    },
+    {
+     "id": "parcel:032-550-016",
+     "name": "parcel:032-550-016",
+     "path": "graph/parcel/parcel-032-550-016-c51cca81.json",
+     "edge_id": "edge:6f9d6c7187ae5d19df16c3baf24089e9dbfd3b23fdf128e2ee8dda9fc0304929",
+     "evidence_status": "INDEX"
+    },
+    {
+     "id": "parcel:032-550-020",
+     "name": "parcel:032-550-020",
+     "path": "graph/parcel/parcel-032-550-020-f724fe89.json",
+     "edge_id": "edge:70de25295b615ad02f76e6a9b592afe8467a85b25aaeda424c522241070ee7b0",
+     "evidence_status": "INDEX"
+    },
+    {
+     "id": "parcel:032-550-021",
+     "name": "parcel:032-550-021",
+     "path": "graph/parcel/parcel-032-550-021-59856f6b.json",
+     "edge_id": "edge:50243061388d4442d855256a40d14b78a5ce60f6b948253644cf3a97bb11fbed",
+     "evidence_status": "INDEX"
+    },
+    {
+     "id": "parcel:032-550-023",
+     "name": "parcel:032-550-023",
+     "path": "graph/parcel/parcel-032-550-023-b334c88a.json",
+     "edge_id": "edge:4700e9e6870d12a1ebca4c345ba0dc0316b4055f09b4071aa0d24e55f114a3f1",
+     "evidence_status": "INDEX"
+    },
+    {
+     "id": "parcel:032-550-025",
+     "name": "parcel:032-550-025",
+     "path": "graph/parcel/parcel-032-550-025-624708ec.json",
+     "edge_id": "edge:2bfbe3aa92450b0118b129bb9fe7927a1963871742d80e2abeb74f95e79cb92e",
+     "evidence_status": "INDEX"
+    }
+   ]
+  },
+  "manager_on_2021_deed": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:peter-read",
+     "name": "Peter Read",
+     "path": "graph/person/5b/person-peter-read-5b84cbf2.json",
+     "edge_id": "edge:9820d2f507a126a9c5cdfa64929f7193e49b4c09077b1d2921386f170466b7fb",
+     "evidence_status": "CONFIRMED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 30,
+   "listed": 30,
+   "items": [
+    {
+     "id": "article:all-in-the-pedroza-record",
+     "name": "All In: The Pedroza Record",
+     "path": "graph/article/article-all-in-the-pedroza-record-74ee4d32.json",
+     "edge_id": "edge:07d380cedb09120b57d17ec43962d202e90ab75dd4488cf63094d7c6162a50f4",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "fact:AT01-F043",
+     "name": "alias_of",
+     "path": "graph/fact/ad/fact-at01-f043-ad43e3f2.json",
+     "edge_id": "edge:dc9e47191b57634a9b201ae1b09d313de035624fbec45aae3ae0bba12017499d",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT01-F148",
+     "name": "alias_of",
+     "path": "graph/fact/30/fact-at01-f148-30920c9d.json",
+     "edge_id": "edge:0146517c60fc3d581ff37f0f50698d647c1315d4166a9285494fde0bace12c72",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT01-F177",
+     "name": "alias_of",
+     "path": "graph/fact/97/fact-at01-f177-97cd5d5e.json",
+     "edge_id": "edge:b9faea693b1786f9e918972cd88841204a54b190ef08099cdf643429880598aa",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT03-F028",
+     "name": "ucc_negative_exact_name",
+     "path": "graph/fact/4b/fact-at03-f028-4b1a9a77.json",
+     "edge_id": "edge:f37aedd5664b75f6ba5013d9270b5f1b177a9dc5c2fd122f356dab9884a03b0e",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:EORG-0183",
+     "name": "entity_number",
+     "path": "graph/fact/67/fact-eorg-0183-6734c478.json",
+     "edge_id": "edge:8fbeb216639571a20cda25bd1bc9d0c73cbb3104789f42bea46c19dcdb1b5526",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0184",
+     "name": "sos_status",
+     "path": "graph/fact/45/fact-eorg-0184-4569634f.json",
+     "edge_id": "edge:fc5a3fb5953311eb28de90a9a6198429f25fbc0df52aebaed686078c89504000",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0185",
+     "name": "entity_type",
+     "path": "graph/fact/53/fact-eorg-0185-53b9f926.json",
+     "edge_id": "edge:58d35bd2465b568c66c6cc629a18ae5390cd2b82004c607829154295ed513c35",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0186",
+     "name": "formation_date",
+     "path": "graph/fact/d9/fact-eorg-0186-d9e5a452.json",
+     "edge_id": "edge:2fd2e9c5b09e2491ca6a24648d843746d11915c2fd9f980c2056b71322940f0d",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0187",
+     "name": "principal_address",
+     "path": "graph/fact/71/fact-eorg-0187-71074c90.json",
+     "edge_id": "edge:8cfb03ca1f8242a2d1c74c2a875756e1ea85c62e3af29a6a0d5c71856f1f5e40",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0188",
+     "name": "mailing_address",
+     "path": "graph/fact/eb/fact-eorg-0188-ebe8aa19.json",
+     "edge_id": "edge:8e592fc43d49b229774a4ccba3353a19a49b2d07fb0973c9a1ffae9a0e47f4d2",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0189",
+     "name": "agent_for_service",
+     "path": "graph/fact/28/fact-eorg-0189-28a72d75.json",
+     "edge_id": "edge:90658c12d1f28fa2afe6e19b485ae155c2f910642207d9f9644e584f998b9051",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0190",
+     "name": "agent_address",
+     "path": "graph/fact/62/fact-eorg-0190-62604d98.json",
+     "edge_id": "edge:a680117008c44c3d04cc9220b29a94251cda0f6f51a603a3a76e1d814dc0ac2f",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-2122",
+     "name": "manager_on_instrument",
+     "path": "graph/fact/13/fact-eorg-2122-13816024.json",
+     "edge_id": "edge:9364a075f70b27193931d23b9e901fa2646e0a6ef3e03dd34bd71d8e14ed4b5d",
+     "evidence_status": "CONFIRMED"
+    },
+    {
+     "id": "fact:EORG-2123",
+     "name": "sos_record_status",
+     "path": "graph/fact/e8/fact-eorg-2123-e84f7aec.json",
+     "edge_id": "edge:ac7a85257faeab7c7eb8d9c5175c68bde8608732832c01a157e4f3feab973897",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0192",
+     "name": "sos_entity_number",
+     "path": "graph/fact/2d/fact-f-s0192-2dc13e15.json",
+     "edge_id": "edge:e07eb699610f42a8fe4a4d663de179536e42bd807e425c26d359dc0c26d88bf1",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0193",
+     "name": "sos_status",
+     "path": "graph/fact/ec/fact-f-s0193-eca41ca7.json",
+     "edge_id": "edge:abc2b372dea2b77d400509dabb2fc174b107bf7934762b47d0002badac4bc09b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0194",
+     "name": "formation_date",
+     "path": "graph/fact/09/fact-f-s0194-0982d349.json",
+     "edge_id": "edge:d2d7aaa1973b85178bf516712f47a6a86b8e787f8ab52c4c652a6f8d8ecd2fa0",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0195",
+     "name": "principal_address",
+     "path": "graph/fact/d2/fact-f-s0195-d23eb0df.json",
+     "edge_id": "edge:99275c7bc2905b7148b3768c0cc87d50746f665102bd9d3ed678b95623fb5457",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0405",
+     "name": "sos_entity_number",
+     "path": "graph/fact/59/fact-f-s0405-590cdeae.json",
+     "edge_id": "edge:262900c59f9fab65aef5e4c21e2df8228885f10bdedebabf0b310a27c72187b5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0406",
+     "name": "sos_status",
+     "path": "graph/fact/4f/fact-f-s0406-4ffac109.json",
+     "edge_id": "edge:b419b795b29b97cd7446e68833b509c0c103b6eb3edcefc425a918e9f9158aff",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0407",
+     "name": "formation_date",
+     "path": "graph/fact/25/fact-f-s0407-25c6f3ad.json",
+     "edge_id": "edge:97609f9352f8b95001fb3e0cfb7724dfd9fa98ae84b2a5c299c5410e72885222",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0408",
+     "name": "principal_address",
+     "path": "graph/fact/aa/fact-f-s0408-aa15ec3a.json",
+     "edge_id": "edge:53e2318557f0c1492ae845cbd8383684675653c2eddd2af7f29388d841ace6dd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1113",
+     "name": "sos_entity_number",
+     "path": "graph/fact/a2/fact-f-s1113-a29b7b3e.json",
+     "edge_id": "edge:9fca45dfabf03d188d85372980e7df46bbbd4a2ac4b32296df9879329d757181",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1114",
+     "name": "sos_status",
+     "path": "graph/fact/9a/fact-f-s1114-9acfb16e.json",
+     "edge_id": "edge:bfcfb4bf8bb00248b019a5f713608074c15c53aae445322ed974b7e0deb30d53",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1115",
+     "name": "formation_date",
+     "path": "graph/fact/53/fact-f-s1115-53333c11.json",
+     "edge_id": "edge:39e353ccde22f01fbbdaa65135314f5f500f2bbc3e9ed47c7c7f02b5d60c4563",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1116",
+     "name": "principal_address",
+     "path": "graph/fact/fa/fact-f-s1116-fa458632.json",
+     "edge_id": "edge:a3ef405ad78cfbba9f4521bab21abd17eb4544437f1a03ec4c377c32bc871a46",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00034",
+     "name": "abc_license_search",
+     "path": "graph/fact/e5/fact-vm16-lanea-00034-e581a445.json",
+     "edge_id": "edge:ec54d89a8efad67ba917291a9ac8863c4b05304e8453adc69c2f2fc60efb8782",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-00056",
+     "name": "abc_license_search",
+     "path": "graph/fact/88/fact-vm16-lanea-00056-8859c963.json",
+     "edge_id": "edge:4995fce0b8ce80570e87b5edbfbbca0c6c6d18b7aaf09f5e9c712370513c583d",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-00197",
+     "name": "abc_license_search",
+     "path": "graph/fact/ee/fact-vm16-lanea-00197-ee736814.json",
+     "edge_id": "edge:5f6f9cdbf4492d4164ff84dc707a2885b48ffb686d7dc93b92a414a38d33b931",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "controls": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:peter-read",
+     "name": "Peter Read",
+     "path": "graph/person/5b/person-peter-read-5b84cbf2.json",
+     "edge_id": "edge:9bac2c7909165f74f8f856c7b87329930ba9c5d65043a433671f705178139312",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:peter-read",
+     "name": "Peter Read",
+     "path": "graph/person/5b/person-peter-read-5b84cbf2.json",
+     "edge_id": "edge:d681c787c1da768b08eb2e7be6ab83adb17fa1f2c80f9fbc5c0d7687f0d69d77",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "names_item": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "instrument:winery-subpoena-2023-12-14",
+     "name": "instrument:winery-subpoena-2023-12-14",
+     "path": "graph/instrument/instrument-winery-subpoena-2023-12-14-f8cf4952.json",
+     "edge_id": "edge:6f73598a932571a7b5476e10f54a0417e1f3348e95163f5367fc63c88936fff1",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "winery-subpoena",
+     "name": "winery-subpoena",
+     "path": "graph/entity/winery-subpoena-9ca01006.json",
+     "edge_id": "edge:bdd0139b6ea1f2b143ed322cdf0648655f67e2851a23a73fc5de12c1d128cff8",
+     "evidence_status": "primary-instrument"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:brian-k-grim",
+     "name": "Brian K Grim",
+     "path": "graph/person/f1/person-brian-k-grim-f15e0929.json",
+     "edge_id": "edge:5091f996abb3aaa644623277cffd90aca230ad0fe9e0f948a421ae1c3c7796ae",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "person:kenneth-john-mertz-jr",
+     "name": "Kenneth John Mertz Jr",
+     "path": "graph/person/93/person-kenneth-john-mertz-jr-938e4baa.json",
+     "edge_id": "edge:de27ba5b48b79d84b00a18404ff158da291a03a338f382edfaa128ad2ebb36c1",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:peter-read",
+     "name": "Peter Read",
+     "path": "graph/person/5b/person-peter-read-5b84cbf2.json",
+     "edge_id": "edge:6630f81720af54c96b7b53e9b24eb2727a6cb697bab433151caf02c1ca9fc223",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

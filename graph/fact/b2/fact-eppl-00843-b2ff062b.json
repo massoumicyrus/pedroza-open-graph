@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00843",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/b2/fact-eppl-00843-b2ff062b.md",
+ "json": "graph/fact/b2/fact-eppl-00843-b2ff062b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b2/fact-eppl-00843-b2ff062b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00843",
+  "name": "officer_of",
+  "observed_at": "1947-01-02",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9204",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:raley-s",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0786 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/raleys.html",
+  "subject": "person:jennifer-warner",
+  "text": "company:raley-s",
+  "type": "fact",
+  "value": {
+   "date": "1947-01-02",
+   "grade": "SOURCED",
+   "id": "EPPL-00843",
+   "object": "company:raley-s",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0786 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/raleys.html",
+   "subject": "person:jennifer-warner"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:jennifer-warner",
+     "name": "Jennifer Warner",
+     "path": "graph/person/38/person-jennifer-warner-38e479aa.json",
+     "edge_id": "edge:76fa1f8f0ab163fb860279ec7bc1131bbca3872a1fd810d0108c0846fc2e96a1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

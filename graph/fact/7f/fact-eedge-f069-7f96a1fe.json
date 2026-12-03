@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EEDGE-F069",
+ "type": "fact",
+ "name": "traversal_degree_2_count",
+ "md": "graph/fact/7f/fact-eedge-f069-7f96a1fe.md",
+ "json": "graph/fact/7f/fact-eedge-f069-7f96a1fe.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7f/fact-eedge-f069-7f96a1fe.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED (corpus counts)",
+  "id": "fact:EEDGE-F069",
+  "name": "traversal_degree_2_count",
+  "observed_at": "",
+  "predicate": "traversal_degree_2_count",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2193",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "4077 objects carry degree=2; 5 carry degree=3; 2138 objects have no edge in edges.jsonl at all and cannot be join-traversed until an edge or record links them",
+  "src": "graph/objects.jsonl; graph/edges.jsonl | stats.json objects_by_degree; adjacency pass this lane",
+  "subject": "graph:pedroza",
+  "text": "4077 objects carry degree=2; 5 carry degree=3; 2138 objects have no edge in edges.jsonl at all and cannot be join-traversed until an edge or record links them",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED (corpus counts)",
+   "id": "EEDGE-F069",
+   "object": "4077 objects carry degree=2; 5 carry degree=3; 2138 objects have no edge in edges.jsonl at all and cannot be join-traversed until an edge or record links them",
+   "predicate": "traversal_degree_2_count",
+   "source": "graph/objects.jsonl; graph/edges.jsonl | stats.json objects_by_degree; adjacency pass this lane",
+   "subject": "graph:pedroza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "graph:pedroza",
+     "name": "Pedroza machine graph v1",
+     "path": "graph/graph/graph-pedroza-deb5c06f.json",
+     "edge_id": "edge:1e6e1292771c69df120fac1a4a0af5157b60762090376411799b7eb6e109761a",
+     "evidence_status": "SOURCED (corpus counts)"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

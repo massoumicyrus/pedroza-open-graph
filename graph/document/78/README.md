@@ -1,0 +1,18 @@
+# document, group 78
+
+14 objects.
+
+- [Official AgendaNet response 008699b7bbd0](document-sha256-008699b7bbd039251777f1c2f9356f525ccaaaee6ae9-78086916.md) `document:sha256:008699b7bbd039251777f1c2f9356f525ccaaaee6ae917d84b65d8845275613b`
+- [Official AgendaNet response 09b60c5bd98a](document-sha256-09b60c5bd98a766cf6798c06db3445bd634f1f3d8e03-78655206.md) `document:sha256:09b60c5bd98a766cf6798c06db3445bd634f1f3d8e0355c99db94f80aa7eb5d1`
+- [Official AgendaNet response 381d6b187c81](document-sha256-381d6b187c81d15afd14e02ae45fb7c4283fdb866702-78c6e316.md) `document:sha256:381d6b187c81d15afd14e02ae45fb7c4283fdb866702188dbf0ac34abdbb3023`
+- [Official AgendaNet response 450176c87aad](document-sha256-450176c87aadd81173153fc8c6ed3eb68f7f094fd710-783d024a.md) `document:sha256:450176c87aadd81173153fc8c6ed3eb68f7f094fd710781476959a885b638880`
+- [Official AgendaNet response 5c13a6a5db88](document-sha256-5c13a6a5db8892932ce1757f78022979f7eda533c5a0-78582188.md) `document:sha256:5c13a6a5db8892932ce1757f78022979f7eda533c5a0958637dd88bca329bbe1`
+- [Official AgendaNet response 674a12c5812d](document-sha256-674a12c5812dce3fb6ca45c473d0c2206135debc29b0-78ce4405.md) `document:sha256:674a12c5812dce3fb6ca45c473d0c2206135debc29b0b9ab138f9f43e091853f`
+- [Official AgendaNet response 6b0998919061](document-sha256-6b0998919061e14cddd4877a0ccf4403159da5c26c9f-78ecce5c.md) `document:sha256:6b0998919061e14cddd4877a0ccf4403159da5c26c9f92dc96d059a7224ed3c2`
+- [Official AgendaNet response ffbacabac88b](document-sha256-ffbacabac88b1c57bafdf1959ae534d800b661b03ea3-7821d6be.md) `document:sha256:ffbacabac88b1c57bafdf1959ae534d800b661b03ea355cf0dc066641f0f112c`
+- [Official Legistar API response 1d24a370c830](document-sha256-1d24a370c8305935223b038d750b9135dbbfa285ccaf-78d96875.md) `document:sha256:1d24a370c8305935223b038d750b9135dbbfa285ccaf72d209d920cc7fee0b84`
+- [Official Legistar API response 3f3140f7831f](document-sha256-3f3140f7831f876055a23246b39b009d4bf3a62ade90-78182f46.md) `document:sha256:3f3140f7831f876055a23246b39b009d4bf3a62ade90f166b716fb178d15b1cc`
+- [Official Legistar API response b1f8a39bc38a](document-sha256-b1f8a39bc38aa6d23b6bb6163cc58164d14e5b321115-78a595e2.md) `document:sha256:b1f8a39bc38aa6d23b6bb6163cc58164d14e5b3211152e5124fa8a9f2c679868`
+- [Official Legistar API response bc0642e9ff09](document-sha256-bc0642e9ff09d4f80a9517b5cecfc722b96f728039bf-78f1eb60.md) `document:sha256:bc0642e9ff09d4f80a9517b5cecfc722b96f728039bfae8472818c056e2cb6b5`
+- [Official Legistar API response beba19caf4e9](document-sha256-beba19caf4e9bf3a729bcddf04f19f4274d29fbbda40-78dc5409.md) `document:sha256:beba19caf4e9bf3a729bcddf04f19f4274d29fbbda4055a8bfa74745b4d4141d`
+- [Official Legistar API response d83bddf7bb83](document-sha256-d83bddf7bb830699ae525547b2b2edc756da4f7d5d79-781ac718.md) `document:sha256:d83bddf7bb830699ae525547b2b2edc756da4f7d5d79324da1477254fda85862`

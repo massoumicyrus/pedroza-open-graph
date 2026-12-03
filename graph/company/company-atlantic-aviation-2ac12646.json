@@ -1,0 +1,144 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:atlantic-aviation",
+ "type": "company",
+ "name": "Atlantic Aviation",
+ "md": "graph/company/company-atlantic-aviation-2ac12646.md",
+ "json": "graph/company/company-atlantic-aviation-2ac12646.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-atlantic-aviation-2ac12646.json",
+ "aliases": [
+  "entity-atlantic-aviation-atlantic-aviation-fbo-inc",
+  "org:atlantic-aviation"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:atlantic-aviation",
+  "kind": "company",
+  "name": "Atlantic Aviation",
+  "props": {
+   "appearances_stories": "2",
+   "benefit_received": "30-year ground lease/license/operating agreement (230232B) + options, Dec 2022; new executive terminal opened 2025–26",
+   "connection_grade": "INDEPENDENT-SECONDARY",
+   "decisions_benefited": "D19 (incumbent leasehold under new ownership)",
+   "entity_type": "FBO operator / guarantor",
+   "merged_alias_ids": [
+    "org:atlantic-aviation",
+    "entity-atlantic-aviation-atlantic-aviation-fbo-inc"
+   ],
+   "note": "Acquired all nine Lynx FBO locations 2021-11-24; at Napa operates as Napa Jet Center, Inc. dba Atlantic Aviation",
+   "notes": "Benefit accrued to an owner that did not exist in the picture when the process began (2019) — the end-state holder differs from every party Pedroza dealt with in D15–D18.",
+   "owner_or_parent": "Acquired the Lynx FBO Network in 2022; guarantor of the Napa Jet Center dba agreement is Atlantic Aviation FBO, Inc.; ultimate parent beyond the guarantor NOT documented in corpus",
+   "ownership_source": "ontology/08 builder §3; Legistar File 22-2044",
+   "pedroza_connection_documented": "Via acquisition: inherited the Campbell relationship (she became Atlantic's GM); no direct Atlantic contribution documented",
+   "props": {
+    "appearances_stories": "2",
+    "merged_alias_ids": [
+     "org:atlantic-aviation"
+    ],
+    "note": "Acquired all nine Lynx FBO locations 2021-11-24; at Napa operates as Napa Jet Center, Inc. dba Atlantic Aviation"
+   },
+   "source": "war_room_beneficiary_owners"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:153",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "acquired": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:lynx-fbo-network",
+     "name": "Lynx FBO Network",
+     "path": "graph/company/company-lynx-fbo-network-2d540c00.json",
+     "edge_id": "edge:0aaf90f30976e6cbd81479d1677a7485c629488af96ce98773baf0282e9b3dab",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 7,
+   "listed": 7,
+   "items": [
+    {
+     "id": "article:all-in-the-pedroza-record",
+     "name": "All In: The Pedroza Record",
+     "path": "graph/article/article-all-in-the-pedroza-record-74ee4d32.json",
+     "edge_id": "edge:d236546ee3fd9fefa8401a55d295aaa1faf1784d5af32de0760b44f1ee585fb3",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "fact:AT01-F113",
+     "name": "alias_of",
+     "path": "graph/fact/7c/fact-at01-f113-7caa5c69.json",
+     "edge_id": "edge:83cb45da35c21f1b291207b03d87cbfc7331e0e58bdf28045157bd775a8e13b8",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT03-F013",
+     "name": "security_interest_status",
+     "path": "graph/fact/5e/fact-at03-f013-5e764423.json",
+     "edge_id": "edge:236b2aaf243c948e17e5fc513962d16b61b36dfc33894c428d6b3008238d41ad",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:AT03-F030",
+     "name": "ucc_affiliate_filings",
+     "path": "graph/fact/02/fact-at03-f030-026c43c1.json",
+     "edge_id": "edge:7be31fd1a9b686c3bf2a47ec9af1dfda719503df05cb07a9155fb112ff356add",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:EAUD-F10",
+     "name": "space_license_amendment",
+     "path": "graph/fact/f2/fact-eaud-f10-f2cb1302.json",
+     "edge_id": "edge:687217ef353794f7b7b57807bb93dd2698ff5145aee24c9dd3eff15462e0135b",
+     "evidence_status": "PRIMARY-MINUTES"
+    },
+    {
+     "id": "fact:F221",
+     "name": "lynx_acquisition",
+     "path": "graph/fact/ab/fact-f221-abfb595a.json",
+     "edge_id": "edge:2449e6a1c1955b1aa3fa5e32afc8bb95d5caf318635bea71aabc6307dd48d4db",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-00033",
+     "name": "abc_license_search",
+     "path": "graph/fact/21/fact-vm16-lanea-00033-2164c4fe.json",
+     "edge_id": "edge:b3923e2a61a0124f0defe1a20df936ea89926c33600ee3afdb5e3d7e17a39760",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "owned_by": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company-napa-jet-center-inc-atlantic",
+     "name": "Napa Jet Center, Inc. dba Atlantic Aviation",
+     "path": "graph/company/company-napa-jet-center-inc-atlantic-c43075ec.json",
+     "edge_id": "edge:ee145402294f2c1951779524980adfa416b3893d97a80077511aeab2b760b9db",
+     "evidence_status": "corpus-documented"
+    },
+    {
+     "id": "company:lynx-fbo-network",
+     "name": "Lynx FBO Network",
+     "path": "graph/company/company-lynx-fbo-network-2d540c00.json",
+     "edge_id": "edge:3fa1ccf9e053e231a2ba9d9f9bbac649d67c89477afda42bd62effc2d8cd6ccc",
+     "evidence_status": "corpus-documented"
+    }
+   ]
+  }
+ }
+}

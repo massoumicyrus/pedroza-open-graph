@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-6p-ca5280d5",
+ "type": "matter",
+ "name": "Director of Housing and Intergovernmental Affairs requests the following regarding the Workforce Proximity Housing Program: 1. Approval of the revised Proximity",
+ "md": "graph/matter/cb/matter-2015-07-14-6p-ca5280d5-cb92a537.md",
+ "json": "graph/matter/cb/matter-2015-07-14-6p-ca5280d5-cb92a537.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/cb/matter-2015-07-14-6p-ca5280d5-cb92a537.json",
+ "aliases": [
+  "matter:2015-07-14-6P"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-6p-ca5280d5",
+  "kind": "matter",
+  "name": "Director of Housing and Intergovernmental Affairs requests the following regarding the Workforce Proximity Housing Program: 1. Approval of the revised Proximity Workforce Housing Program Guidelines; a",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "6P",
+   "merged_alias_ids": [
+    "matter:2015-07-14-6P"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12998",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3d87f12f3e0eaf34bcaef1d882d3ed9202cda69e692db4c3e6c57f979a437b5d",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00245",
+     "name": "board_action_recorded",
+     "path": "graph/fact/fa/fact-r2evote-00245-fa777d55.json",
+     "edge_id": "edge:199e2c44bebd3f9e0d34eedc8bfafed4b8d0bee618ae98c2997e2fc6477e20ee",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00246",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/fa/fact-r2evote-00246-faf65647.json",
+     "edge_id": "edge:bc629af46eb0aba9150a639ce06ee638d9e6db211307f622496e6f4292fd9831",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:c745bc4ed7aae68e253f3eea9fb8f34ac2adbefc11a79059ed1273a2c2527046",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a9e76034a45c7a708baaec437624418e82e181b03c844be0ad4508dadf813199",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

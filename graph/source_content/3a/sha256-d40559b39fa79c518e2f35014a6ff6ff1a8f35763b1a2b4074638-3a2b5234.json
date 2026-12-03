@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:d40559b39fa79c518e2f35014a6ff6ff1a8f35763b1a2b4074638aae61efe2dd",
+ "type": "source_content",
+ "name": "Reconcile State Senate campaign receipts and disbursements",
+ "md": "graph/source_content/3a/sha256-d40559b39fa79c518e2f35014a6ff6ff1a8f35763b1a2b4074638-3a2b5234.md",
+ "json": "graph/source_content/3a/sha256-d40559b39fa79c518e2f35014a6ff6ff1a8f35763b1a2b4074638-3a2b5234.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/3a/sha256-d40559b39fa79c518e2f35014a6ff6ff1a8f35763b1a2b4074638-3a2b5234.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:d40559b39fa79c518e2f35014a6ff6ff1a8f35763b1a2b4074638aae61efe2dd",
+  "name": "Reconcile State Senate campaign receipts and disbursements",
+  "provenance": [
+   {
+    "locator": "content/sha256:d40559b39fa79c518e2f35014a6ff6ff1a8f35763b1a2b4074638aae61efe2dd",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T18:34:00-08:00",
+   "completion_criteria": "Contribution/expenditure totals",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T18:34:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T060",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 3",
+   "source_row": 61,
+   "source_state": "COMPLETED",
+   "source_where": "Cal-Access",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "timestamp_conflict": "source reports completion before its recorded assignment",
+   "title": "Reconcile State Senate campaign receipts and disbursements",
+   "type": "task",
+   "work_id": "T060"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:4236fda3a798ebd702912ea4758a28266d6addc8279134b4dac1749c4bb285c8",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T060",
+     "name": "Reconcile State Senate campaign receipts and disbursements",
+     "path": "graph/protocol_task/protocol-task-task-t060-c8eccccc.json",
+     "edge_id": "edge:b281bb2c7e87956116b1eb0f29afe72c02960d016805e9a2a165aeb742e33508",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

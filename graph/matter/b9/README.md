@@ -1,0 +1,43 @@
+# matter, group b9
+
+39 objects.
+
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (see LBRID Minutes).](matter-2017-01-10-9g-b9e20431-b9372ce1.md) `matter:2017-01-10-9g-b9e20431`
+- [Acting Director of Human Resources and Interim Director of Health and Human Services Agency request the adoption of a resolution amending the Departmental Alloc](matter-2018-07-31-6k-83aebab4-b936f6d3.md) `matter:2018-07-31-6k-83aebab4`
+- [Adopt a Resolution continuing the State of Local Emergency due to pervasive tree mortality in Napa County. (No Fiscal Impact)](matter-2024-06-04-24-683-ca1e0b3d-b97e89c7.md) `matter:2024-06-04-24-683-ca1e0b3d`
+- [Amend the Classification Specification for the Class of Revenue Operations Supervisor](matter-2014-06-03-hist-10941-70bfd2a7-b91d4d05.md) `matter:2014-06-03-hist-10941-70bfd2a7`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-02-07-15a-bc8fc9e2-b988ccc6.md) `matter:2017-02-07-15a-bc8fc9e2`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (One case) Closed ](matter-2016-08-09-15a-aba70e44-b913c4dc.md) `matter:2016-08-09-15a-aba70e44`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2020-01-28-15b-766ddfed-b99c3da3.md) `matter:2020-01-28-15b-766ddfed`
+- [County Executive Officer and County Fire Chief request approval of and authorization for the](matter-2016-12-20-6ff-f475b848-b95b06ea.md) `matter:2016-12-20-6ff-f475b848`
+- [County Executive Officer requests the appointment of Fern Yaffa to the Napa/Solano Area Agency on Aging Advisory Council with the term to commence immediately a](matter-2021-08-10-21-718-4e291f05-b9951eba.md) `matter:2021-08-10-21-718-4e291f05`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-05-24-6m-917a5dac-b91cf171.md) `matter:2016-05-24-6m-917a5dac`
+- [Director of Health and Human Services to provide an update on the redesign of the homeless and housing services system. Deputy](matter-2016-08-09-10a-49028c25-b9c73754.md) `matter:2016-08-09-10a-49028c25`
+- [Director of Public Works requests adoption of a Resolution authorizing the Director of Public Works or designee to sign California Department of Transportation ](matter-2023-01-24-22-2304-8da726d1-b99cba71.md) `matter:2023-01-24-22-2304-8da726d1`
+- [Director of Public Works requests the following actions regarding a grant from the Napa Valley Community Foundation (NVCF) for the Napa County Animal Shelter an](matter-2023-04-18-23-0593-3a86a291-b94e935a.md) `matter:2023-04-18-23-0593-3a86a291`
+- [Implementation of Statewide Water Conservation Efforts](matter-2014-09-16-hist-11289-89583b20-b96609ce.md) `matter:2014-09-16-hist-11289-89583b20`
+- [matter:2015-01-06-10D](matter-2015-01-06-10d-b98a7ba9.md) `matter:2015-01-06-10D`
+- [matter:2015-06-16-9C](matter-2015-06-16-9c-b91a4987.md) `matter:2015-06-16-9C`
+- [matter:2017-02-07-6S](matter-2017-02-07-6s-b91bc03a.md) `matter:2017-02-07-6S`
+- [matter:2017-05-09-6E](matter-2017-05-09-6e-b9c81ba2.md) `matter:2017-05-09-6E`
+- [matter:2017-05-09-6GG](matter-2017-05-09-6gg-b98765bd.md) `matter:2017-05-09-6GG`
+- [matter:2017-06-13-6U](matter-2017-06-13-6u-b967cb1d.md) `matter:2017-06-13-6U`
+- [matter:2017-08-15-6T](matter-2017-08-15-6t-b98ed3eb.md) `matter:2017-08-15-6T`
+- [matter:2017-12-05-6D](matter-2017-12-05-6d-b9224dc9.md) `matter:2017-12-05-6D`
+- [matter:2018-01-30-6F](matter-2018-01-30-6f-b97f6116.md) `matter:2018-01-30-6F`
+- [matter:2018-05-18-6J](matter-2018-05-18-6j-b9470cc8.md) `matter:2018-05-18-6J`
+- [matter:2018-05-22-6P](matter-2018-05-22-6p-b9c68b4b.md) `matter:2018-05-22-6P`
+- [matter:2018-06-12-6M](matter-2018-06-12-6m-b9f74c17.md) `matter:2018-06-12-6M`
+- [matter:2018-08-14-10C](matter-2018-08-14-10c-b9e4fbef.md) `matter:2018-08-14-10C`
+- [matter:2018-08-14-6U](matter-2018-08-14-6u-b9f650b0.md) `matter:2018-08-14-6U`
+- [matter:2018-08-14-9H](matter-2018-08-14-9h-b93d5389.md) `matter:2018-08-14-9H`
+- [matter:2019-01-15-6D](matter-2019-01-15-6d-b9acff22.md) `matter:2019-01-15-6D`
+- [matter:2020-04-14-6c-d7c7da8b](matter-2020-04-14-6c-d7c7da8b-b99cc47e.md) `matter:2020-04-14-6c-d7c7da8b`
+- [matter:2021-06-22-](matter-2021-06-22-b904c5f0.md) `matter:2021-06-22-`
+- [matter:2023-04-04-23-0583](matter-2023-04-04-23-0583-b936bff4.md) `matter:2023-04-04-23-0583`
+- [matter:2023-12-19-23-2035-d1c4b652](matter-2023-12-19-23-2035-d1c4b652-b9e669a3.md) `matter:2023-12-19-23-2035-d1c4b652`
+- [matter:2024-06-25-24-967-376fe418](matter-2024-06-25-24-967-376fe418-b99ccfd2.md) `matter:2024-06-25-24-967-376fe418`
+- [matter:2026-03-10-26-257](matter-2026-03-10-26-257-b95207c2.md) `matter:2026-03-10-26-257`
+- [Presentation of a proclamation to Sarah O'Malley, Deputy Director/Mental Health Director declaring September 2019 "Suicide Prevention Month" in Napa County.](matter-2019-09-10-4c-72bcd306-b91aaff8.md) `matter:2019-09-10-4c-72bcd306`
+- [Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County meeting (See IHSS Minutes).](matter-2015-06-23-9j-d76d21ac-b9c184ad.md) `matter:2015-06-23-9j-d76d21ac`
+- [Sheriff requests the following actions regarding the purchase of a motorcycle for the Off-Highway Vehicle Team: 1. A revision of the Schedule of Approved Capita](matter-2022-09-13-22-1620-ae670479-b9c591e6.md) `matter:2022-09-13-22-1620-ae670479`

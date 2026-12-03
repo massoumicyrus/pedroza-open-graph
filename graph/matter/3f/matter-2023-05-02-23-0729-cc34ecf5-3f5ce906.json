@@ -1,0 +1,121 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2023-05-02-23-0729-cc34ecf5",
+ "type": "matter",
+ "name": "PUBLIC HEARING 9:00 AM - Introduction of Ordinance Interim County Executive Officer requests introduction and intention to adopt an Ordinance amending Section 2",
+ "md": "graph/matter/3f/matter-2023-05-02-23-0729-cc34ecf5-3f5ce906.md",
+ "json": "graph/matter/3f/matter-2023-05-02-23-0729-cc34ecf5-3f5ce906.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/3f/matter-2023-05-02-23-0729-cc34ecf5-3f5ce906.json",
+ "aliases": [
+  "dec-2023-05-02-napa-23-0729",
+  "matter:2023-05-02-23-0729"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2023-05-02-23-0729-cc34ecf5",
+  "kind": "matter",
+  "name": "PUBLIC HEARING 9:00 AM - Introduction of Ordinance Interim County Executive Officer requests introduction and intention to adopt an Ordinance amending Section 2.80.040 (Duties and Responsibilities), S",
+  "props": {
+   "action": "Continue the public hearing to June 6, 2023 Board of Supervisors regular meeting at 9:00 a.m. — Result: Passed",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [
+    "Emergency Services"
+   ],
+   "body": "lane5-bos-2023-2024.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2023-05-02",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "23-0729",
+   "flags": [],
+   "linked_entities": [],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2023-05-02-napa-23-0729",
+    "matter:2023-05-02-23-0729"
+   ],
+   "mover": "",
+   "notes": "Pedroza vote from official minutes: https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=5343",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=6831&GUID=85D393B3-FE30-4172-8D02-90CAF370422C",
+   "vote_tally": "5-0",
+   "why_included": [
+    "aye+decision+counterparty/amount/link"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16983",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:961d76c09fb47b475038faba64fa8ecf16e58446f64cc843c8d2a3e58e18946e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06683",
+     "name": "board_action_recorded",
+     "path": "graph/fact/e6/fact-r2evote-06683-e640affc.json",
+     "edge_id": "edge:5109279abdcec9bfd42129ed9f231389b71fc7edbb4b97ec604077fd8328d6f5",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06684",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/bf/fact-r2evote-06684-bf8055e8.json",
+     "edge_id": "edge:f2f3b6214b96b0846fca06f36a48d0ba943d1f4bd25795bb093bdc61292f2885",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a6e8041f8f7027d1d466452f92a9dea7a4a2c7e175858a0bb5b7de03a618c5ed",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d91e00f0e5eae0ff305ccbe04abeb72fa178dad3fe4d9ab7703f3c7ef592fd54",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

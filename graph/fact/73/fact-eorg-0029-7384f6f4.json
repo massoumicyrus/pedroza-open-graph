@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0029",
+ "type": "fact",
+ "name": "mailing_address",
+ "md": "graph/fact/73/fact-eorg-0029-7384f6f4.md",
+ "json": "graph/fact/73/fact-eorg-0029-7384f6f4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/73/fact-eorg-0029-7384f6f4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0029",
+  "name": "mailing_address",
+  "observed_at": "",
+  "predicate": "mailing_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4639",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1001 SECOND ST SUITE 330, NAPA, CA, 94559, United States",
+  "src": "https://www.bizapedia.com/visit-napa-valley.html | objects.jsonl id=organization:visit-napa-valley props.sos_* (match=FOUND)",
+  "subject": "organization:visit-napa-valley",
+  "text": "1001 SECOND ST SUITE 330, NAPA, CA, 94559, United States",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0029",
+   "object": "1001 SECOND ST SUITE 330, NAPA, CA, 94559, United States",
+   "predicate": "mailing_address",
+   "source": "https://www.bizapedia.com/visit-napa-valley.html | objects.jsonl id=organization:visit-napa-valley props.sos_* (match=FOUND)",
+   "subject": "organization:visit-napa-valley"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:visit-napa-valley",
+     "name": "Visit Napa Valley",
+     "path": "graph/organization/d7/organization-visit-napa-valley-d7317790.json",
+     "edge_id": "edge:e92c84df9c6fbc622cf0641f668f845dbe91ae9ca6c061b9144d5dd3b5821a67",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

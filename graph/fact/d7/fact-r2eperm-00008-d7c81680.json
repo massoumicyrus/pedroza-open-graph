@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00008",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/d7/fact-r2eperm-00008-d7c81680.md",
+ "json": "graph/fact/d7/fact-r2eperm-00008-d7c81680.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/d7/fact-r2eperm-00008-d7c81680.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00008",
+  "name": "calag_site_latest_record",
+  "observed_at": "2023-05-01",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12656",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 2C-2 CLARK VINEYARD; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2023; status Revised; version 3; effective 2023-05-01; expiry 2023-12-31; reported size 75 ACRES; geometry calc_acres 69.66574262; crop GRAPE, WINE; location EAST END OF WATSON LANE; permit_num_site_id 28000452C-2; pk_permit 1171083; pk_site_id 12452510; version rows in service for this site: 12",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='2C-2' (latest of 12 version rows, live fetch 2026-11-16)",
+  "subject": "site:2C-2-CLARK-VINEYARD",
+  "text": "site 2C-2 CLARK VINEYARD; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2023; status Revised; version 3; effective 2023-05-01; expiry 2023-12-31; reported size 75 ACRES; geometry calc_acres 69.66574262; crop GRAPE, WINE; location EAST END OF WATSON LANE; permit_num_site_id 28000452C-2; pk_permit 1171083; pk_site_id 12452510; version rows in service for this site: 12",
+  "type": "fact",
+  "value": {
+   "date": "2023-05-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00008",
+   "object": "site 2C-2 CLARK VINEYARD; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2023; status Revised; version 3; effective 2023-05-01; expiry 2023-12-31; reported size 75 ACRES; geometry calc_acres 69.66574262; crop GRAPE, WINE; location EAST END OF WATSON LANE; permit_num_site_id 28000452C-2; pk_permit 1171083; pk_site_id 12452510; version rows in service for this site: 12",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='2C-2' (latest of 12 version rows, live fetch 2026-11-16)",
+   "subject": "site:2C-2-CLARK-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:2C-2-CLARK-VINEYARD",
+     "name": "site:2C-2-CLARK-VINEYARD",
+     "path": "graph/site/site-2c-2-clark-vineyard-876f126b.json",
+     "edge_id": "edge:40428de604243de8f4b6835d3b9fb3e183f4544063c1bba0dd6651e60a6e47b7",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

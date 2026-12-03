@@ -1,0 +1,128 @@
+{
+ "about_this_file": "Rows read from one spreadsheet tab. Each row is a source_observation (where it was read) joined to its source_value (the cell values). Row ids are the graph ids.",
+ "source_id": "document:sha256:2ecdc0aed889d1ebab6711ec79e699db79a3816501e10fe5750a0e4d997dd254",
+ "source": {
+  "id": "document:sha256:2ecdc0aed889d1ebab6711ec79e699db79a3816501e10fe5750a0e4d997dd254",
+  "observed_at": "2026-11-16T10:46:40.427Z",
+  "original_bytes": 1434,
+  "original_sha256": "2ecdc0aed889d1ebab6711ec79e699db79a3816501e10fe5750a0e4d997dd254",
+  "provenance": [
+   {
+    "observed_at": "2026-11-16T10:46:40.427Z",
+    "sha256": "2ecdc0aed889d1ebab6711ec79e699db79a3816501e10fe5750a0e4d997dd254",
+    "source_url": "https://webapi.legistar.com/v1/napa/Events/1991/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+   }
+  ],
+  "retrieval_state": "verified_original_bytes",
+  "source_system": "Legistar",
+  "source_url": "https://webapi.legistar.com/v1/napa/Events/1991/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+  "src": "https://webapi.legistar.com/v1/napa/Events/1991/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+  "title": "Official Legistar API response 2ecdc0aed889",
+  "type": "document",
+  "visibility": "public"
+ },
+ "rows": [
+  {
+   "row": null,
+   "id": "source_observation:legistar:capture:325c62b1034d92ab613462d4",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "event_id": 1991,
+    "fields": {
+     "client": "napa",
+     "count": 1,
+     "event_id": 1991,
+     "headers": {
+      "cache-control": "no-cache",
+      "content-length": "1434",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Mon, 16 Nov 2026 10:46:40 GMT",
+      "expires": "-1",
+      "granicusserver": "gasmp-legapi1",
+      "pragma": "no-cache",
+      "server": "Microsoft-IIS/10.0",
+      "x-aspnet-version": "4.0.30319",
+      "x-powered-by": "ASP.NET"
+     },
+     "observed_at": "2026-11-16T10:46:40.427Z",
+     "sha256": "2ecdc0aed889d1ebab6711ec79e699db79a3816501e10fe5750a0e4d997dd254",
+     "status": 200,
+     "url": "https://webapi.legistar.com/v1/napa/Events/1991/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+    },
+    "header_capture_status": "captured",
+    "interpretation": "One observed API retrieval and its retained response metadata. The body is the existing source document, not duplicated here. A capture is not a government decision or proof that a referenced record does not exist.",
+    "observed_at": "2026-11-16T10:46:40.427Z",
+    "original_bytes": 1434,
+    "original_sha256": "2ecdc0aed889d1ebab6711ec79e699db79a3816501e10fe5750a0e4d997dd254",
+    "provenance": [
+     {
+      "capture_file_sha256": "bcf16de3875f4187de7350330571787ab6c229bbde8ab6bde113fd172051b059",
+      "capture_locator": "line 648",
+      "capture_source_path": "/var/lib/misc-sheets/napa-decision-items-napa.jsonl",
+      "observed_at": "2026-11-16T10:46:40.427Z",
+      "source_id": "document:sha256:2ecdc0aed889d1ebab6711ec79e699db79a3816501e10fe5750a0e4d997dd254",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/1991/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "raw_document_ref": "document:sha256:2ecdc0aed889d1ebab6711ec79e699db79a3816501e10fe5750a0e4d997dd254",
+    "record_kind": "api_capture",
+    "retrieval_state": "original_body_hash_verified_and_linked",
+    "source_classification": {
+     "capture_source": "event_items_endpoint",
+     "endpoint_kind": "event_items",
+     "jurisdiction": "Napa County"
+    },
+    "source_kind": "event_items",
+    "source_record_id": "325c62b1034d92ab613462d4",
+    "source_system": "Legistar",
+    "source_url": "https://webapi.legistar.com/v1/napa/Events/1991/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "src": "https://webapi.legistar.com/v1/napa/Events/1991/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Legistar retrieval metadata: napa event_items 2026-11-16T10:46:40.427Z"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:459970",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2025-03-05T00:00:00",
+    "event_id": 1991,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaSequence": 1,
+     "EventItemConsent": 0,
+     "EventItemEventId": 1991,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "D06E7AE9-6B73-450A-9351-385321730985",
+     "EventItemId": 459970,
+     "EventItemLastModifiedUtc": "2025-02-20T19:16:38.147",
+     "EventItemMinutesSequence": 1,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAADx6lk=",
+     "EventItemTitle": "I HEREBY CERTIFY THAT THE CANCELLATION FOR THE ABOVE STATED MEETING  WAS POSTED AT A LOCATION FREELY ACCESSIBLE TO MEMBERS OF THE PUBLIC AT THE NAPA COUNTY ADMINISTRATIVE BUILDING, 1195 THIRD STREET, NAPA, CALIFORNIA ON 2/20/2025 BY 12:00P.M. A HARDCOPY SIGNED VERSION OF THE CERTIFICATE IS ON FILE WITH THE CLERK OF THE COMMISSION AND AVAILABLE FOR PUBLIC INSPECTION.\r\nANGIE RAMIREZ VEGA, (By e-signature)\r\nAngie Ramirez Vega, Clerk of the Commission"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "I HEREBY CERTIFY THAT THE CANCELLATION FOR THE ABOVE STATED MEETING  WAS POSTED AT A LOCATION FREELY ACCESSIBLE TO MEMBERS OF THE PUBLIC AT THE NAPA COUNTY ADMINISTRATIVE BUILDING, 1195 THIRD STREET, NAPA, CALIFORNIA ON 2/20/2025 BY 12:00P.M. A HARDCOPY SIGNED VERSION OF THE CERTIFICATE IS ON FILE WITH THE CLERK OF THE COMMISSION AND AVAILABLE FOR PUBLIC INSPECTION.\r\nANGIE RAMIREZ VEGA, (By e-signature)\r\nAngie Ramirez Vega, Clerk of the Commission",
+    "provenance": [
+     {
+      "locator": "EventItemId=459970",
+      "observed_at": "2026-11-16T10:46:40.427Z",
+      "source_id": "document:sha256:2ecdc0aed889d1ebab6711ec79e699db79a3816501e10fe5750a0e4d997dd254",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/1991/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 459970,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/1991/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "I HEREBY CERTIFY THAT THE CANCELLATION FOR THE ABOVE STATED MEETING  WAS POSTED AT A LOCATION FREELY ACCESSIBLE TO MEMBERS OF THE PUBLIC AT THE NAPA COUNTY ADMINISTRATIVE BUILDING, 1195 THIRD STREET, NAPA, CALIFORNIA ON 2/20/2025 BY 12:00P.M. A HARDCOPY SIGNED VERSION OF THE CERTIFICATE IS ON FILE WITH THE CLERK OF THE COMMISSION AND AVAILABLE FOR PUBLIC INSPECTION.\r\nANGIE RAMIREZ VEGA, (By e-signature)\r\nAngie Ramirez Vega, Clerk of the Commission"
+   }
+  }
+ ]
+}

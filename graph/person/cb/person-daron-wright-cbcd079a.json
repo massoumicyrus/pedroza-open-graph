@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:daron-wright",
+ "type": "person",
+ "name": "Daron Wright",
+ "md": "graph/person/cb/person-daron-wright-cbcd079a.md",
+ "json": "graph/person/cb/person-daron-wright-cbcd079a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/cb/person-daron-wright-cbcd079a.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:daron-wright",
+  "kind": "person",
+  "name": "Daron Wright",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10051",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-golden-state-fire",
+     "name": "Golden State Fire Apparatus / Pierce Manufacturing",
+     "path": "graph/organization/e2/org-golden-state-fire-e2df8d6a.json",
+     "edge_id": "edge:ca71cfd46d17b3def84c66ec8f05891bc121b47a43c6412522b9b9493cc35519",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01477",
+     "name": "officer_of",
+     "path": "graph/fact/67/fact-eppl-01477-674fc71e.json",
+     "edge_id": "edge:fc37c8a9ca594bca8d6a8a88f340fb5c74018699b37b0521ca78e9a2b50472c5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01478",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/13/fact-eppl-01478-13fb8f06.json",
+     "edge_id": "edge:d97c979ecf2ec5fa1a7230caa1df9ea652138eeec90fa89c984b190fb69bb8ab",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2294",
+     "name": "officer_of",
+     "path": "graph/fact/82/fact-f-s2294-827a3bbc.json",
+     "edge_id": "edge:e5a5ad8b46bf856a93dd3293f9373969108ad3bfce665776cdb3206d191200e5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2295",
+     "name": "officer_of",
+     "path": "graph/fact/5d/fact-f-s2295-5d2732cd.json",
+     "edge_id": "edge:19e0ccf8dfe454c91951895204487f89033afe6193bcae109716c0685531de19",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

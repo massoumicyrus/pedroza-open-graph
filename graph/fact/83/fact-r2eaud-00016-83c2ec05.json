@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EAUD-00016",
+ "type": "fact",
+ "name": "irs_org_record_fye2025",
+ "md": "graph/fact/83/fact-r2eaud-00016-83c2ec05.md",
+ "json": "graph/fact/83/fact-r2eaud-00016-83c2ec05.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/83/fact-r2eaud-00016-83c2ec05.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY-IRS-RECORD",
+  "id": "fact:R2EAUD-00016",
+  "name": "irs_org_record_fye2025",
+  "observed_at": "2025-06-30",
+  "predicate": "irs_org_record_fye2025",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10852",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "IRS exempt-organization record via ProPublica (data current 2026-10-21): OLE Health, 1141 Pear Tree Ln Ste 100, Napa CA 94558-6485; ruling date 1973-08; tax period 2025-06; asset amount $111,012,597; income amount $124,736,642; revenue amount $107,276,577 (matches round-1 FYE2025 990 summary revenue)",
+  "src": "https://projects.propublica.org/nonprofits/api/v2/organizations/237221695.json | organization record",
+  "subject": "organization:ole-health",
+  "text": "IRS exempt-organization record via ProPublica (data current 2026-10-21): OLE Health, 1141 Pear Tree Ln Ste 100, Napa CA 94558-6485; ruling date 1973-08; tax period 2025-06; asset amount $111,012,597; income amount $124,736,642; revenue amount $107,276,577 (matches round-1 FYE2025 990 summary revenue)",
+  "type": "fact",
+  "value": {
+   "date": "2025-06-30",
+   "grade": "PRIMARY-IRS-RECORD",
+   "id": "R2EAUD-00016",
+   "object": "IRS exempt-organization record via ProPublica (data current 2026-10-21): OLE Health, 1141 Pear Tree Ln Ste 100, Napa CA 94558-6485; ruling date 1973-08; tax period 2025-06; asset amount $111,012,597; income amount $124,736,642; revenue amount $107,276,577 (matches round-1 FYE2025 990 summary revenue)",
+   "predicate": "irs_org_record_fye2025",
+   "source": "https://projects.propublica.org/nonprofits/api/v2/organizations/237221695.json | organization record",
+   "subject": "organization:ole-health"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:72808ee47f316d575698ec0dda0d6a6e75f5390bc0a30d5704ee5dbe01b4c258",
+     "evidence_status": "PRIMARY-IRS-RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

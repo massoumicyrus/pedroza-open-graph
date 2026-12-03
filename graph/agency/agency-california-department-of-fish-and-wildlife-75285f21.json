@@ -1,0 +1,77 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agency:california-department-of-fish-and-wildlife",
+ "type": "agency",
+ "name": "California Department of Fish and Wildlife",
+ "md": "graph/agency/agency-california-department-of-fish-and-wildlife-75285f21.md",
+ "json": "graph/agency/agency-california-department-of-fish-and-wildlife-75285f21.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency/agency-california-department-of-fish-and-wildlife-75285f21.json",
+ "aliases": [
+  "org:ca-dept-fish-and-wildlife"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "agency:california-department-of-fish-and-wildlife",
+  "kind": "agency",
+  "name": "California Department of Fish and Wildlife",
+  "props": {
+   "_sources": [
+    "laneD"
+   ],
+   "appearances_stories": "3",
+   "merged_alias_ids": [
+    "org:ca-dept-fish-and-wildlife"
+   ],
+   "note": "Observed the March-April 2019 discharges; its investigation of the 2019 spill and the road/vegetation conduct produced the DA's civil case settled in 2025.",
+   "props": {
+    "_sources": [
+     "laneD"
+    ],
+    "appearances_stories": "3",
+    "merged_alias_ids": [
+     "org:ca-dept-fish-and-wildlife"
+    ],
+    "note": "Observed the March-April 2019 discharges; its investigation of the 2019 spill and the road/vegetation conduct produced the DA's civil case settled in 2025."
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:119",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agency",
+  "visibility": "public"
+ },
+ "out": {
+  "investigated": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "facility:clover-flat-landfill",
+     "name": "Clover Flat Landfill",
+     "path": "graph/facility/facility-clover-flat-landfill-9291ec23.json",
+     "edge_id": "edge:545b87ca3e6b1253cdc9565e766ef0c9bf6e7c62ff1f7ce88a3b40cbb7858adb",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:AT01-F114",
+     "name": "alias_of",
+     "path": "graph/fact/27/fact-at01-f114-275e1348.json",
+     "edge_id": "edge:657ca62a1dd87d1bc000a196f4eb80a65e3de06333356814412e12b1a9f2323b",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    }
+   ]
+  }
+ }
+}

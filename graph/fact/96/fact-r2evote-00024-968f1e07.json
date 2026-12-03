@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00024",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/96/fact-r2evote-00024-968f1e07.md",
+ "json": "graph/fact/96/fact-r2evote-00024-968f1e07.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/96/fact-r2evote-00024-968f1e07.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00024",
+  "name": "board_action_recorded",
+  "observed_at": "2015-01-27",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13599",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to approve minutes with abstentions as declared above.; motion passed",
+  "src": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=33998 | lane1-bos-2015-2016.jsonl date=2015-01-27 file=3A",
+  "subject": "matter:2015-01-27-3A",
+  "text": "to approve minutes with abstentions as declared above.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2015-01-27",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00024",
+   "object": "to approve minutes with abstentions as declared above.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=33998 | lane1-bos-2015-2016.jsonl date=2015-01-27 file=3A",
+   "subject": "matter:2015-01-27-3A"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2015-01-27-3A",
+     "name": "matter:2015-01-27-3A",
+     "path": "graph/matter/ec/matter-2015-01-27-3a-ec97d381.json",
+     "edge_id": "edge:a238438c6b764ce81484134226087dbc17d6a1e26e3344b8edd6633720877a30",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

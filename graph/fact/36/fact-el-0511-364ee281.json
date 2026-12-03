@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EL-0511",
+ "type": "fact",
+ "name": "conservation_easement_total_cced",
+ "md": "graph/fact/36/fact-el-0511-364ee281.md",
+ "json": "graph/fact/36/fact-el-0511-364ee281.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/36/fact-el-0511-364ee281.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "DATABASE",
+  "id": "fact:EL-0511",
+  "name": "conservation_easement_total_cced",
+  "observed_at": "2017",
+  "predicate": "conservation_easement_total_cced",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2752",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "NCED UID 30675: 552.59 ac total (CCED gis_acres attribute; 552.21 ac recomputed union, EPSG:26910 — variance preserved) over 6 parcels: five Vinedos parcels (238.44 ac on the six-parcel set, current fabric; 249.19 ac on census fabric) + 032-550-024 (313.76 ac)",
+  "src": "California Conservation Easement Database (CCED 2026a) | fleet-easement/easement.md §§1-2, 5",
+  "subject": "property:circle-s-ranch",
+  "text": "NCED UID 30675: 552.59 ac total (CCED gis_acres attribute; 552.21 ac recomputed union, EPSG:26910 — variance preserved) over 6 parcels: five Vinedos parcels (238.44 ac on the six-parcel set, current fabric; 249.19 ac on census fabric) + 032-550-024 (313.76 ac)",
+  "type": "fact",
+  "value": {
+   "date": "2017",
+   "grade": "DATABASE",
+   "id": "EL-0511",
+   "object": "NCED UID 30675: 552.59 ac total (CCED gis_acres attribute; 552.21 ac recomputed union, EPSG:26910 — variance preserved) over 6 parcels: five Vinedos parcels (238.44 ac on the six-parcel set, current fabric; 249.19 ac on census fabric) + 032-550-024 (313.76 ac)",
+   "predicate": "conservation_easement_total_cced",
+   "source": "California Conservation Easement Database (CCED 2026a) | fleet-easement/easement.md §§1-2, 5",
+   "subject": "property:circle-s-ranch"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "property:circle-s-ranch",
+     "name": "property:circle-s-ranch",
+     "path": "graph/property/property-circle-s-ranch-1cae3289.json",
+     "edge_id": "edge:1961bb17cb5b247448c21584d18363dadbfd3f3070c22119214cab61eb5d1b15",
+     "evidence_status": "DATABASE"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

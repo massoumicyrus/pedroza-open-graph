@@ -1,0 +1,149 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:pete-mott",
+ "type": "person",
+ "name": "Pete Mott",
+ "md": "graph/person/7e/person-pete-mott-7e092428.md",
+ "json": "graph/person/7e/person-pete-mott-7e092428.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/7e/person-pete-mott-7e092428.json",
+ "aliases": [
+  "person:peter-pete-mott"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:pete-mott",
+  "kind": "person",
+  "name": "Pete Mott",
+  "props": {
+   "appearances_stories": "5",
+   "cluster": "podcast-successors",
+   "merged_alias_ids": [
+    "person:peter-pete-mott"
+   ],
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B1-057",
+     "B6-020"
+    ],
+    "degree_out": [
+     {
+      "name": "Winegrowers of Napa County",
+      "rel": "endorser_2024_district_4_race",
+      "source_url": "https://sodacanyonroad.org/forum.php?t=2309"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Former Napa city councilman and businessman; 2024 candidate for Napa County Supervisor District 4 against Amber Manfree (lost, roughly 3,900 to 3,385 in late counts); endorsed by Winegrowers of Napa County",
+      "source_url": "https://sodacanyonroad.org/forum.php?t=2309"
+     }
+    ],
+    "links": [
+     {
+      "title": "Soda Canyon Road forum — 2024 District 4 race; Napa County Farm Bureau supporting Pete Mott",
+      "type": "news",
+      "url": "https://sodacanyonroad.org/forum.php?t=2309"
+     },
+     {
+      "title": "League of Women Voters candidate forum announcement (Mott, District 4 supervisor race)",
+      "type": "other",
+      "url": "https://us9.campaign-archive.com/?u=8a352649c966261c1ac899296&id=39b7bb7ab0"
+     }
+    ],
+    "searches": [
+     "Pete Mott Napa District 4 supervisor candidate 2024",
+     "Pete Mott Napa city councilman endorsements"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   },
+   "role_in_network": "Lost District 4 to Manfree in the Mar 5, 2024 primary (3,393 / 46.4%). A Muelrath Public Affairs client per the Phoenix list (single-source) — the same consultant whose list carries Pedroza's aborted re-election vehicle for the same seat. Backed by Winegrowers of Napa County and the Napa County Farm Bureau; no Pedroza endorsement found."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:53",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "endorser_2024_district_4_race": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:winegrowers-of-napa-county",
+     "name": "Winegrowers of Napa County",
+     "path": "graph/organization/4e/organization-winegrowers-of-napa-county-4eaf7fc8.json",
+     "edge_id": "edge:d81856b4af430e1fad38d6ea6efc9c9e3b85d845fe792754433cf66789c1b212",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EPPL-00035",
+     "name": "candidacy",
+     "path": "graph/fact/ca/fact-r2eppl-00035-cad557fd.json",
+     "edge_id": "edge:ffa1c8229abed3ea6224a66949fa83c2b233170c9d589e35f75db55cc72e62b3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:R2EPPL-00036",
+     "name": "campaign_donor",
+     "path": "graph/fact/a8/fact-r2eppl-00036-a8ea63b7.json",
+     "edge_id": "edge:a162e3eb5ad8fd7bd4480cba125538050f722d20a64ec030135e030cb3912fed",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "consultant_to_candidate": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:muelrath-public-affairs",
+     "name": "Muelrath Public Affairs",
+     "path": "graph/organization/92/org-muelrath-public-affairs-927233d7.json",
+     "edge_id": "edge:4390cab0f91b80ad54d722a622126692c87c0ffebcd165c14d3eb387c8e38562",
+     "evidence_status": "single-source"
+    }
+   ]
+  },
+  "defeated_in_district_4_primary": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:amber-manfree",
+     "name": "Amber Manfree",
+     "path": "graph/person/50/person-amber-manfree-5061a600.json",
+     "edge_id": "edge:1909298389f2135911c91e1ef242c1473dab66d04a9abdeb0d20b134932efa8a",
+     "evidence_status": "sourced — certified results"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:peter-read",
+     "name": "Peter Read",
+     "path": "graph/person/5b/person-peter-read-5b84cbf2.json",
+     "edge_id": "edge:1d7ccafeca27e254640ef9865da4e5257cebd3101436255c9f3a54842923e030",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

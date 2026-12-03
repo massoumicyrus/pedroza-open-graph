@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT-15-F010",
+ "type": "fact",
+ "name": "contractors_from_990s",
+ "md": "graph/fact/eb/fact-at-15-f010-ebd567a1.md",
+ "json": "graph/fact/eb/fact-at-15-f010-ebd567a1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/eb/fact-at-15-f010-ebd567a1.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:AT-15-F010",
+  "name": "contractors_from_990s",
+  "observed_at": "2026-11-10",
+  "predicate": "contractors_from_990s",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:30259",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Major-contractor disaggregation: the corpus's 990 XML pulls in ole-health/xml/ are stub/index files (300-320 bytes each), not full returns — the contractor census (Form 990 Part VII Section B, 5 highest independent contractors) must be taken from the full filed returns (PDFs f2023.pdf, audit20/audit22 and the vm09 lanes hold partial money-out analysis in ole-health/f3-money-out.md). No contractor is asserted here beyond what those files state; the full Part VII-B pull is an open queue item, public and not barred",
+  "src": "ole-health/xml/ file sizes verified this session; ole-health/f3-money-out.md",
+  "subject": "organization:ole-health",
+  "text": "Major-contractor disaggregation: the corpus's 990 XML pulls in ole-health/xml/ are stub/index files (300-320 bytes each), not full returns — the contractor census (Form 990 Part VII Section B, 5 highest independent contractors) must be taken from the full filed returns (PDFs f2023.pdf, audit20/audit22 and the vm09 lanes hold partial money-out analysis in ole-health/f3-money-out.md). No contractor is asserted here beyond what those files state; the full Part VII-B pull is an open queue item, public and not barred",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-10",
+   "grade": "",
+   "id": "AT-15-F010",
+   "object": "Major-contractor disaggregation: the corpus's 990 XML pulls in ole-health/xml/ are stub/index files (300-320 bytes each), not full returns — the contractor census (Form 990 Part VII Section B, 5 highest independent contractors) must be taken from the full filed returns (PDFs f2023.pdf, audit20/audit22 and the vm09 lanes hold partial money-out analysis in ole-health/f3-money-out.md). No contractor is asserted here beyond what those files state; the full Part VII-B pull is an open queue item, public and not barred",
+   "predicate": "contractors_from_990s",
+   "source": "ole-health/xml/ file sizes verified this session; ole-health/f3-money-out.md",
+   "subject": "org:ole-health"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:e08f82d734d25bfb39eb04782b8a889be80ca6db4b9d1aea423ac3b8efdc9d3a",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

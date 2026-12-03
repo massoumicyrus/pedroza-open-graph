@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00621",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/58/fact-r2evote-00621-5870ab56.md",
+ "json": "graph/fact/58/fact-r2evote-00621-5870ab56.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/58/fact-r2evote-00621-5870ab56.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00621",
+  "name": "board_action_recorded",
+  "observed_at": "2016-08-30",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:14196",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to approve requested action as amended. No vote taken. Held discussion. Substitute motion moved by Keith Caldwell, seconded by Alfredo Pedroza, to approve requested action.; motion passed",
+  "src": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=40063 | lane1-bos-2015-2016.jsonl date=2016-08-30 file=6BB",
+  "subject": "matter:2016-08-30-6BB",
+  "text": "to approve requested action as amended. No vote taken. Held discussion. Substitute motion moved by Keith Caldwell, seconded by Alfredo Pedroza, to approve requested action.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2016-08-30",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00621",
+   "object": "to approve requested action as amended. No vote taken. Held discussion. Substitute motion moved by Keith Caldwell, seconded by Alfredo Pedroza, to approve requested action.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=40063 | lane1-bos-2015-2016.jsonl date=2016-08-30 file=6BB",
+   "subject": "matter:2016-08-30-6BB"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2016-08-30-6BB",
+     "name": "matter:2016-08-30-6BB",
+     "path": "graph/matter/93/matter-2016-08-30-6bb-935adfcd.json",
+     "edge_id": "edge:b75fc59e8d09a95212efef16ca81497d6bce91b0ecdb3cfa1f4053f3e719a12b",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,68 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "role:person-mike-reynolds~company-hall-wines~president",
+ "type": "role",
+ "name": "President of HALL Wines",
+ "md": "graph/role/role-person-mike-reynolds-company-hall-wines-president-1201c6de.md",
+ "json": "graph/role/role-person-mike-reynolds-company-hall-wines-president-1201c6de.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/role/role-person-mike-reynolds-company-hall-wines-president-1201c6de.json",
+ "aliases": [],
+ "record": {
+  "created_at": "2026-11-15T00:42:05.864Z",
+  "evidence_status": "verified_primary_source",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-15T00:55:03.285Z",
+    "previous_hash": "2d41c73beadfffe75434a99696cceb1021f44890639e8f42a4670ae359a04ca7",
+    "reason": "Include the title required by the existing role contract."
+   }
+  ],
+  "id": "role:person-mike-reynolds~company-hall-wines~president",
+  "name": "President of HALL Wines",
+  "observed_at": "2026-11-15T00:41:59.570Z",
+  "organization": "company-hall-wines",
+  "person": "person-mike-reynolds",
+  "relations": [
+   {
+    "evidence": "https://hallwines.com/pages/our-hall-team",
+    "relation": "role_at",
+    "to": "company-hall-wines"
+   }
+  ],
+  "src": "https://hallwines.com/pages/our-hall-team",
+  "title": "President",
+  "type": "role",
+  "visibility": "public"
+ },
+ "out": {
+  "role_at": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-hall-wines",
+     "name": "Hall Wines",
+     "path": "graph/business/company-hall-wines-9271577d.json",
+     "edge_id": "edge:87dc8cc32e9a1531b46ec82db59a58a1ddc2dbe131eaf01564fa444e07c10f95",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "holds": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-mike-reynolds",
+     "name": "Mike Reynolds",
+     "path": "graph/person/38/person-mike-reynolds-38e11ee4.json",
+     "edge_id": "edge:29e0bdb39a4550685fa5f06130bc5955265223f87dace64432937718a4cfe6ab",
+     "evidence_status": "verified_primary_source"
+    }
+   ]
+  }
+ }
+}

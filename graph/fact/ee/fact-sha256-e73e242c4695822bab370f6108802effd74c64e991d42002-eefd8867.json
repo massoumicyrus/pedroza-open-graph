@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:e73e242c4695822bab370f6108802effd74c64e991d42002dc0cf77444db787d",
+ "type": "fact",
+ "name": "money_flow",
+ "md": "graph/fact/ee/fact-sha256-e73e242c4695822bab370f6108802effd74c64e991d42002-eefd8867.md",
+ "json": "graph/fact/ee/fact-sha256-e73e242c4695822bab370f6108802effd74c64e991d42002-eefd8867.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ee/fact-sha256-e73e242c4695822bab370f6108802effd74c64e991d42002-eefd8867.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:sha256:e73e242c4695822bab370f6108802effd74c64e991d42002dc0cf77444db787d",
+  "name": "money_flow",
+  "observed_at": "FYE2020 -> FYE2025",
+  "predicate": "money_flow",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:32586",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "{\"date\": \"FYE2020 -> FYE2025\", \"payer\": \"OLE Health\", \"payee\": \"Alicia Hardy, CEO (total compensation)\", \"amount\": \"324630 (FYE2020) -> 484654 (FYE2025), +49.3%\", \"instrument_or_source\": \"Form 990 Part VII via f3-money-out.md (167 compensation rows extracted)\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Yes\", \"duplicate_or_overlap\": \"Every director was paid 0 in every year read. Aggregator givefreely attributes the same CEO figures to the Foundation and NMTC as well - echoes of one filing, not separate pay\"}",
+  "src": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+  "subject": "organization:ole-health",
+  "text": "{\"date\": \"FYE2020 -> FYE2025\", \"payer\": \"OLE Health\", \"payee\": \"Alicia Hardy, CEO (total compensation)\", \"amount\": \"324630 (FYE2020) -> 484654 (FYE2025), +49.3%\", \"instrument_or_source\": \"Form 990 Part VII via f3-money-out.md (167 compensation rows extracted)\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Yes\", \"duplicate_or_overlap\": \"Every director was paid 0 in every year read. Aggregator givefreely attributes the same CEO figures to the Foundation and NMTC as well - echoes of one filing, not separate pay\"}",
+  "type": "fact",
+  "value": {
+   "date": "FYE2020 -> FYE2025",
+   "grade": "",
+   "id": "",
+   "object": "{\"date\": \"FYE2020 -> FYE2025\", \"payer\": \"OLE Health\", \"payee\": \"Alicia Hardy, CEO (total compensation)\", \"amount\": \"324630 (FYE2020) -> 484654 (FYE2025), +49.3%\", \"instrument_or_source\": \"Form 990 Part VII via f3-money-out.md (167 compensation rows extracted)\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Yes\", \"duplicate_or_overlap\": \"Every director was paid 0 in every year read. Aggregator givefreely attributes the same CEO figures to the Foundation and NMTC as well - echoes of one filing, not separate pay\"}",
+   "predicate": "money_flow",
+   "source": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+   "subject": "OLE Health"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:a26a0ecafed4bd03f4fb0258734365ed6b6d361688abfae688c06627de3742f5",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00182",
+ "type": "fact",
+ "name": "schedule_A_contribution_received",
+ "md": "graph/fact/7e/fact-emny-00182-7e9d462a.md",
+ "json": "graph/fact/7e/fact-emny-00182-7e9d462a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7e/fact-emny-00182-7e9d462a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00182",
+  "name": "schedule_A_contribution_received",
+  "observed_at": "94574",
+  "predicate": "schedule_A_contribution_received",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2984",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "V. Sattui Winery, Inc | $1000.00 | Tran_ID RC3990 | occ  / emp",
+  "src": "/home/hatch/workspace/napa-graph/round2/04-money/county-schedule-a-lines.tsv | filing A5 period A Sch A Tran_ID RC3990",
+  "subject": "committee:1374964",
+  "text": "V. Sattui Winery, Inc | $1000.00 | Tran_ID RC3990 | occ  / emp",
+  "type": "fact",
+  "value": {
+   "date": "94574",
+   "grade": "PRIMARY",
+   "id": "EMNY-00182",
+   "object": "V. Sattui Winery, Inc | $1000.00 | Tran_ID RC3990 | occ  / emp",
+   "predicate": "schedule_A_contribution_received",
+   "source": "/home/hatch/workspace/napa-graph/round2/04-money/county-schedule-a-lines.tsv | filing A5 period A Sch A Tran_ID RC3990",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:500fc7491ff795636e9a66554eb034151a64a5a118c7f2c3249c59b62ac8f915",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

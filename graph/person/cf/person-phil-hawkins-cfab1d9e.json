@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:phil-hawkins",
+ "type": "person",
+ "name": "Phil Hawkins",
+ "md": "graph/person/cf/person-phil-hawkins-cfab1d9e.md",
+ "json": "graph/person/cf/person-phil-hawkins-cfab1d9e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/cf/person-phil-hawkins-cfab1d9e.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:phil-hawkins",
+  "kind": "person",
+  "name": "Phil Hawkins",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9862",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:california-association-of-realtors",
+     "name": "California Association of Realtors",
+     "path": "graph/organization/a1/organization-california-association-of-realtors-a1f0d6aa.json",
+     "edge_id": "edge:8e6a3486d5f6eb26d6d1da45283b78bb9170b7e0a32770fdee8a167c03b85ec4",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01012",
+     "name": "officer_of",
+     "path": "graph/fact/46/fact-eppl-01012-465282cf.json",
+     "edge_id": "edge:d203f7f458aa22d8d3b3014b2db661129c34bb42da412ad54a8ed39e30465b4c",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01013",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/9c/fact-eppl-01013-9cecd5a4.json",
+     "edge_id": "edge:86a4a58b69514d2883d83b9151ffcef8e4b9974b1f6cfb779be44003dcb5bd80",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1027",
+     "name": "officer_of",
+     "path": "graph/fact/7c/fact-f-s1027-7c766966.json",
+     "edge_id": "edge:093bc2c24d440cb78fe31753969017c3cb214e211eaf5225437cad667077c974",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1028",
+     "name": "officer_of",
+     "path": "graph/fact/46/fact-f-s1028-46e38aa6.json",
+     "edge_id": "edge:6b68cb0bbaed709eb506b83680c7579a13acadaf7fabf80223114033ccdb3486",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,53 @@
+# matter, group c8
+
+49 objects.
+
+- [2:00 PM County Executive Officer requests the Board receive a presentation and project update regarding the Napa County Justice Center (NCJC) which includes the](matter-2018-08-14-9f-0064c063-c860908b.md) `matter:2018-08-14-9f-0064c063`
+- [Acting Director of Human Resources requests adoption of a resolution amending the Table and Index to reflect a salary increase for members of the Board of Super](matter-2018-09-11-6p-44c77cdb-c80394bc.md) `matter:2018-09-11-6p-44c77cdb`
+- [Adopt a Resolution approving and authorizing the Sheriff’s Office to apply for and accept a grant award from the Fiscal Year 2025-26 Boating Safety and Enforcem](matter-2024-12-03-24-1914-2c9baf7d-c8bd0b46.md) `matter:2024-12-03-24-1914-2c9baf7d`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests the following actions related to the United States Department of Agriculture Cooperative Agree](matter-2016-06-21-6v-ffb4bea9-c8013127.md) `matter:2016-06-21-6v-ffb4bea9`
+- [Approval of the City Council Meeting Minutes](matter-2014-07-22-hist-11249-6ff95cd8-c84edeae.md) `matter:2014-07-22-hist-11249-6ff95cd8`
+- [Approve and authorize to declare capital Asset No. 27103, a thermal imaging camera, as surplus, not required for public use, removed from inventory, and dispose](matter-2024-09-10-24-1451-330fc4c4-c870dbe1.md) `matter:2024-09-10-24-1451-330fc4c4`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-07-12-6b-320272f8-c811f654.md) `matter:2016-07-12-6b-320272f8`
+- [CONFERENCE WITH LEGAL COUNSEL-POTENTIAL INITIATION OF LITIGATION (Government Code Section 54956.9 (d)(4)) Potential initiation of litigation pursuant to paragra](matter-2023-08-15-23-1391-7311c00a-c834712d.md) `matter:2023-08-15-23-1391-7311c00a`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2022-05-03-22-967-27bab028-c825ce91.md) `matter:2022-05-03-22-967-27bab028`
+- [County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, for Boar](matter-2022-06-14-22-513-cd3026b1-c8a1f01d.md) `matter:2022-06-14-22-513-cd3026b1`
+- [County Executive Officer requests appointment of Joice M. Beatty to serve on the Board of Directors of the Area Agency on Aging Serving Napa and Solano represen](matter-2015-04-21-6u-eab4c703-c88eb1ba.md) `matter:2015-04-21-6u-eab4c703`
+- [County Executive Officer seeks the following to create a Junior Accessory Dwelling Unit Loan Pilot Program: 1. Approval of the Junior Accessory Dwelling Unit Lo](matter-2018-06-19-6mm-cb6f49d3-c8a39d78.md) `matter:2018-06-19-6mm-cb6f49d3`
+- [Director of Health and Human requests approval of and authorization for the](matter-2016-08-02-6e-b02b1de6-c802a145.md) `matter:2016-08-02-6e-b02b1de6`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-21-6k-2bf4a210-c838972f.md) `matter:2016-06-21-6k-2bf4a210`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Agreement No. 190235B with St. Joseph Health N](matter-2022-03-08-21-1213-0db183b8-c87d8604.md) `matter:2022-03-08-21-1213-0db183b8`
+- [Director of Housing & Homeless Services requests adoption of a Resolution to accept a 2023 Pet Assistance and Support (PAS) Round 3 grant program additional all](matter-2023-04-04-23-0503-49a573a8-c8337be2.md) `matter:2023-04-04-23-0503-49a573a8`
+- [Director of Human Resources and Agricultural Commissioner request adoption of a Resolution amending the Departmental Allocation List for the Agricultural Commis](matter-2021-12-07-21-1306-4243865a-c81224b0.md) `matter:2021-12-07-21-1306-4243865a`
+- [Director of Human Resources request adoption of a Resolution amending the Departmental Allocation List for the Human Resources Division of the County Executive ](matter-2021-10-19-21-1057-daf0e2d0-c8ba3955.md) `matter:2021-10-19-21-1057-daf0e2d0`
+- [Director of Human Resources requests adoption of a Resolution rescinding and replacing Resolution No. 2022-10, adopted January 25, 2022, correcting an administr](matter-2022-03-01-22-424-6d14b814-c857f4c3.md) `matter:2022-03-01-22-424-6d14b814`
+- [Director of Public Works requests adoption of a resolution establishing a 35 mph speed limit on Myrtledale Road just north of the City of Calistoga. R-2015-116](matter-2015-09-15-6w-fce14ce8-c83d3b4e.md) `matter:2015-09-15-6w-fce14ce8`
+- [District Engineer requests approval of and authorization for the Chair to sign Agreement No. 230184B with Miller, Starr Regalia for a maximum of $200,000 for th](matter-2022-12-06-22-2038-e3c846df-c870b994.md) `matter:2022-12-06-22-2038-e3c846df`
+- [District Manager requests adoption of a resolution approving the filing of a grant application for the acquisition phase of the Napa River Estuary Enhancement a](matter-2021-10-05-21-935-43a34072-c899219c.md) `matter:2021-10-05-21-935-43a34072`
+- [Extension of Board/Commission Term Limits](matter-2013-01-15-hist-8226-0499ea39-c840b9e0.md) `matter:2013-01-15-hist-8226-0499ea39`
+- [matter:2015-01-27-9D](matter-2015-01-27-9d-c81e35c2.md) `matter:2015-01-27-9D`
+- [matter:2016-06-21-9p-d54e7111](matter-2016-06-21-9p-d54e7111-c8217f38.md) `matter:2016-06-21-9p-d54e7111`
+- [matter:2017-06-20-9I](matter-2017-06-20-9i-c8cbdd1b.md) `matter:2017-06-20-9I`
+- [matter:2017-09-26-6N](matter-2017-09-26-6n-c872f2c4.md) `matter:2017-09-26-6N`
+- [matter:2017-10-24-6L](matter-2017-10-24-6l-c820abf3.md) `matter:2017-10-24-6L`
+- [matter:2018-02-27-6A](matter-2018-02-27-6a-c8aeface.md) `matter:2018-02-27-6A`
+- [matter:2018-06-12-6O](matter-2018-06-12-6o-c8a319ed.md) `matter:2018-06-12-6O`
+- [matter:2018-06-12-9C](matter-2018-06-12-9c-c888b84c.md) `matter:2018-06-12-9C`
+- [matter:2019-05-07-9A](matter-2019-05-07-9a-c87d67b4.md) `matter:2019-05-07-9A`
+- [matter:2019-06-18-9G](matter-2019-06-18-9g-c80b9632.md) `matter:2019-06-18-9G`
+- [matter:2019-09-24-6S](matter-2019-09-24-6s-c80c8b7c.md) `matter:2019-09-24-6S`
+- [matter:2020-07-21-6O](matter-2020-07-21-6o-c8fc24dc.md) `matter:2020-07-21-6O`
+- [matter:2020-09-22-6F](matter-2020-09-22-6f-c833a8f0.md) `matter:2020-09-22-6F`
+- [matter:2020-12-15-10C](matter-2020-12-15-10c-c8d52655.md) `matter:2020-12-15-10C`
+- [matter:2021-08-24-21-793-e79a22a6](matter-2021-08-24-21-793-e79a22a6-c83f740d.md) `matter:2021-08-24-21-793-e79a22a6`
+- [matter:2023-12-05-23-1845-fc43b2c6](matter-2023-12-05-23-1845-fc43b2c6-c86a5b25.md) `matter:2023-12-05-23-1845-fc43b2c6`
+- [matter:2024-01-09-24-29-9238be06](matter-2024-01-09-24-29-9238be06-c880de2f.md) `matter:2024-01-09-24-29-9238be06`
+- [matter:use-permit-response-2025 (2024-25 Use Permit report)](matter-use-permit-response-2025-2024-25-use-permit-report-c8c708e3.md) `matter:use-permit-response-2025 (2024-25 Use Permit report)`
+- [Ordinance to adopt a Zoning Amendment concerning the keeping of bees in the City of Napa](matter-2014-03-04-hist-10275-c3e9d157-c86371dc.md) `matter:2014-03-04-hist-10275-c3e9d157`
+- [Presentation of a Proclamation to Greg Clark, Agricultural Commissioner, declaring May 2015 as "Glassy-Winged Sharpshooter Awareness Month." Presented proclamat](matter-2015-05-12-4a-93c13fdc-c8d27f45.md) `matter:2015-05-12-4a-93c13fdc`
+- [Proclamation designating July as Parks Make Life Better! Month](matter-2013-06-18-hist-9159-37a4789c-c84cc988.md) `matter:2013-06-18-hist-9159-37a4789c`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Counsel](matter-2024-12-17-24-1956-abeb893d-c8e4f5ee.md) `matter:2024-12-17-24-1956-abeb893d`
+- [PUBLIC HEARING - 9:00 AM District Engineer requests the following for the Fiscal Year 2022-2023 Availability Charge: 1. Open Public Hearing to consider any obje](matter-2022-05-03-22-757-6880c3a7-c8167a47.md) `matter:2022-05-03-22-757-6880c3a7`
+- [Second Reading and Final Adoption of Ordinances Amending the Zoning Map Â§17.04.050 and Amending Section 17.28.040 of the Napa Municipal Code](matter-2013-12-17-hist-9929-a56f52bd-c888c0d7.md) `matter:2013-12-17-hist-9929-a56f52bd`
+- [SET MATTER 9:30 AM County Executive Officer requests the Board receive a presentation on the County Medical Services Program.](matter-2022-04-05-22-553-4580edb3-c80f84de.md) `matter:2022-04-05-22-553-4580edb3`
+- [SUPPLEMENTAL ITEM PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: Interim County Counsel](matter-2021-09-28-21-952-39550ca8-c897a044.md) `matter:2021-09-28-21-952-39550ca8`

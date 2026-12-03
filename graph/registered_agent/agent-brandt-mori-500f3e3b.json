@@ -1,0 +1,54 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agent:brandt-mori",
+ "type": "registered-agent",
+ "name": "Brandt Mori (VGC LLP, 952 School St #101, Napa)",
+ "md": "graph/registered_agent/agent-brandt-mori-500f3e3b.md",
+ "json": "graph/registered_agent/agent-brandt-mori-500f3e3b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/registered_agent/agent-brandt-mori-500f3e3b.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "agent:brandt-mori",
+  "kind": "registered-agent",
+  "name": "Brandt Mori (VGC LLP, 952 School St #101, Napa)",
+  "props": {
+   "props": {
+    "role": "Agent for Taplin Road Associates LLC and Silver Trail Management LLC; USPTO correspondent, Napa Valley Car Club trademark",
+    "task": "AT-02"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12489",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "registered-agent",
+  "visibility": "public"
+ },
+ "out": {
+  "agent_for": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:silver-trail-management-llc",
+     "name": "org:silver-trail-management-llc",
+     "path": "graph/org/org-silver-trail-management-llc-e8b9a29f.json",
+     "edge_id": "edge:fca6bbb2772987103177aae188dff86d30ff41cedf03dafa079521452fdf0361",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "org:taplin-road-associates-llc",
+     "name": "org:taplin-road-associates-llc",
+     "path": "graph/org/org-taplin-road-associates-llc-bce273c3.json",
+     "edge_id": "edge:222ad12f3887ed64597e33e18b3960d122ab65aae153cef748aa1a6e1de5491d",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

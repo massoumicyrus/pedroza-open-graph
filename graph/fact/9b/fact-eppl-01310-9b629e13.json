@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01310",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/9b/fact-eppl-01310-9b629e13.md",
+ "json": "graph/fact/9b/fact-eppl-01310-9b629e13.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/9b/fact-eppl-01310-9b629e13.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01310",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9671",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> O.C. Jones & Sons, Inc.",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:yen-trac rel=officer_of dst=org-oc-jones",
+  "subject": "person:yen-trac",
+  "text": "officer_of -> O.C. Jones & Sons, Inc.",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01310",
+   "object": "officer_of -> O.C. Jones & Sons, Inc.",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:yen-trac rel=officer_of dst=org-oc-jones",
+   "subject": "person:yen-trac"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:yen-trac",
+     "name": "Yen Trac",
+     "path": "graph/person/65/person-yen-trac-659404c5.json",
+     "edge_id": "edge:7e725113c21129f2fdfa14ddc793a68d23fc3995ea0d0fd8a1b024a072f25ec2",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org-communicare-health-centers",
+ "type": "organization",
+ "name": "CommuniCare Health Centers",
+ "md": "graph/organization/01/org-communicare-health-centers-014abc73.md",
+ "json": "graph/organization/01/org-communicare-health-centers-014abc73.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/01/org-communicare-health-centers-014abc73.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_reported_entity",
+  "id": "org-communicare-health-centers",
+  "identity_status": "source_registry_identity",
+  "name": "CommuniCare Health Centers",
+  "ontology": "09 OLE Health",
+  "provenance": [
+   {
+    "locator": "canonical_name and entity_type",
+    "source_id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:17639"
+   }
+  ],
+  "roles_as_reported": "Yolo County health center (Davis / Woodland / West Sacramento sites). Legally merged into OLE Health on 2 Oct 2023; its sites continue as legacy-CommuniCare OLE Health sites. Pre-merger purchaser of [street address omitted], Woodland (2018, $485,000, CHFFA HELP II loan).",
+  "source_entity_type": "nonprofit organization (health center)",
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "classified_as": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ontology:pedroza:7e74babfd156c43e",
+     "name": "09 OLE Health",
+     "path": "graph/ontology/ontology-pedroza-7e74babfd156c43e-ae9c2dc5.json",
+     "edge_id": "edge:51c1559d91f3cc7d87ec47a3fcc0221915b7cb4bb76903ace8e3c8a1487bb6f5",
+     "evidence_status": null
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:b09e9a6136297d5e727bea82ccf765872097cb7a11586a8d1f7f406cbef60f84",
+     "evidence_status": null
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:17639",
+     "name": "WAR ROOM — entity registry",
+     "path": "graph/_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9#row-17639",
+     "edge_id": "edge:b5cf0ccd15323cdd414d6b61e455776bec173302edb87a69b34d376a3ed7bf0d",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "lent_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "thing:pedroza-source-label:35ba23769bf85d9e4766",
+     "name": "California Health Facilities Financing Authority (CHFFA)",
+     "path": "graph/thing/thing-pedroza-source-label-35ba23769bf85d9e4766-adc9e6bd.json",
+     "edge_id": "edge:2c48d8d3c83b32206e4aa819e8d77e637c4fae7c45c84cf9255fed41fa2b3831",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ }
+}

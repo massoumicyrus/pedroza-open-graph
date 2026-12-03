@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:dick-daniels",
+ "type": "person",
+ "name": "Dick Daniels",
+ "md": "graph/person/fc/person-dick-daniels-fca30812.md",
+ "json": "graph/person/fc/person-dick-daniels-fca30812.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/fc/person-dick-daniels-fca30812.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:dick-daniels",
+  "kind": "person",
+  "name": "Dick Daniels",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9739",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:silicon-valley-bank",
+     "name": "Silicon Valley Bank",
+     "path": "graph/company/company-silicon-valley-bank-5f0128fb.json",
+     "edge_id": "edge:25824d263e333033d370b588568f0938c268333d41ebd1f7950843b118224870",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00755",
+     "name": "officer_of",
+     "path": "graph/fact/c7/fact-eppl-00755-c7723a8a.json",
+     "edge_id": "edge:17c9cf871d183e922a268e014c76ae6418d395d08bace0dfca6c72a85c951194",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00756",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/20/fact-eppl-00756-20b5610a.json",
+     "edge_id": "edge:859b263c5c1c7f9a50cc8b5070bc25e8869e39eb73bf479b8f6dcad5b0eab4f3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0657",
+     "name": "officer_of",
+     "path": "graph/fact/29/fact-f-s0657-29b3631a.json",
+     "edge_id": "edge:fca4ee655d9dcf817d66bc13e6c132d22bffe6abd4a4137c174e026ead141e6e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

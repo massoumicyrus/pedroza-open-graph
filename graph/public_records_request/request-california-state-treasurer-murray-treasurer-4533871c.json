@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:california-state-treasurer:Murray-Treasurer",
+ "type": "public_records_request",
+ "name": "Public Records Act Request — Napa and Northern Recycling financing applications 915(SB), 965 and 07-057 [Murray-Treasurer]",
+ "md": "graph/public_records_request/request-california-state-treasurer-murray-treasurer-4533871c.md",
+ "json": "graph/public_records_request/request-california-state-treasurer-murray-treasurer-4533871c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-california-state-treasurer-murray-treasurer-4533871c.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "California State Treasurer",
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-16T07:52:44.619Z",
+  "events": [
+   {
+    "at": "2026-11-13T23:55:37.000Z",
+    "correspondence_id": "correspondence:gmail:1a1d756938712468",
+    "source_id": "gmail:secondary:1a1d756938712468",
+    "type": "outbound_message"
+   }
+  ],
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:40.512Z",
+    "previous_hash": "7abb698024a77db870ffbd2d3d452ea57e852e4dd2d12b4534923d486e7a319b",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:05:49.464Z",
+    "previous_hash": "05f430980e921ab55ab7e16474307348e1698e48109452d1413eab9798676d48",
+    "reason": "Complete the self-explaining owner request and agency request register."
+   }
+  ],
+  "id": "request:california-state-treasurer:Murray-Treasurer",
+  "latest_observed_state": "Sent — provider message observed; agency case number not evidenced",
+  "latest_status_at": "2026-11-13T23:55:37.000Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a1d756938712468",
+  "latest_status_evidence_ids": [],
+  "original_text": [
+   {
+    "correspondence_id": "correspondence:gmail:1a1d756938712468",
+    "source_id": "correspondence:gmail:1a1d756938712468",
+    "verification": "Sent or received CC provider message observed; public_text is a privacy-filtered transcription"
+   }
+  ],
+  "provenance": [
+   {
+    "locator": "Observed sent message or agency receipt; source correspondence linked separately",
+    "source_id": "correspondence:gmail:1a1d756938712468"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1d756938712468",
+    "evidence_status": "source_reported",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "released_document_ids": [],
+  "request_label_kind": "requester_reference_not_agency_number",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_status": "original_sent_text_available",
+  "status_reconciled_at": "2026-11-16T07:53:40.343Z",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1d756938712468"
+  ],
+  "submission_state": "sent_message_verified",
+  "title": "Public Records Act Request — Napa and Northern Recycling financing applications 915(SB), 965 and 07-057 [Murray-Treasurer]",
+  "tracking_id": "Murray-Treasurer",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:01190c3913d4177f9b635d0256cad5d8bbe6a7af50e7fc17005c0d27275ebbc8",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1d756938712468",
+     "name": "Public Records Act Request — Napa and Northern Recycling financing applications 915(SB), 965 and 07-057 [Murray-Treasurer]",
+     "path": "graph/outbound_message/correspondence-gmail-1a1d756938712468-58353c85.json",
+     "edge_id": "edge:3cae71a5274c8bd03f9790fcf5215bdbfcdcf3523c8e1c8b4b8010171743748e",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:38f2b70dd270ee1bee5d87e90d3711ec4724e1a7507f87aca2897af923d99bb9",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

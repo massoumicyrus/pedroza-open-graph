@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G042",
+ "type": "proposed_evidence_acquisition",
+ "name": "Payment recipient vs contract counterparty",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g042-8f209764.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g042-8f209764.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g042-8f209764.json",
+ "aliases": [],
+ "record": {
+  "custodian": "Public agency finance",
+  "domain": "Entity control",
+  "id": "acquisition:G042",
+  "name": "Payment recipient vs contract counterparty",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:4fa40c1ecbad6127691d5cdfd5940a0d2b4198310f091ffdd9d9b90dcfc0585f",
+  "provenance": [
+   {
+    "locator": "acquisitions/G042",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Payment recipient vs contract counterparty",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G042"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:1a51a7e2112fd6990a30601e135d57b467a491a0ea75c15fece5990aaa951ba9",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:4fa40c1ecbad6127691d5cdfd5940a0d2b4198310f091ffdd9d9b90dcfc0585f",
+     "name": "Source content 4fa40c1ecbad",
+     "path": "graph/source_content/35/sha256-4fa40c1ecbad6127691d5cdfd5940a0d2b4198310f091ffdd9d9b-35c88ac7.json",
+     "edge_id": "edge:ab08fbc081a42cc1495faa6f76f36918092b5efc5f697ae585071bd99fc2f4c1",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-05",
+     "name": "City discretionary benefits, recipient and payment indexes, 2012–2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-05-8e6eddeb.json",
+     "edge_id": "edge:763f8a79a2c406412b8470bda7d8e592b7b62ad9b69abe094abe26a870604c7a",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1587",
+     "name": "County award, payment, entitlement and fee registers, 2015–2024",
+     "path": "graph/public_records_request/request-napa-county-26-1587-21c04083.json",
+     "edge_id": "edge:2b9ad3a83287a2eb2aae992268eff12bc61c8a83509ec23a5ed8b6a17078d46c",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1592",
+     "name": "Meyers Nave agreement 170640B actual disbursements and public approvals",
+     "path": "graph/public_records_request/request-napa-county-26-1592-72e4bbcb.json",
+     "edge_id": "edge:582cbfc4e196731f10a8cb5703c75a883ee324bbe4c9b09fcaded78037a71528",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1593",
+     "name": "Crawford settlement public approval and actual payment",
+     "path": "graph/public_records_request/request-napa-county-26-1593-f48159fd.json",
+     "edge_id": "edge:fac563cf77aaf002c4e1b021891ba97810cadb830f79e859d43663644efc40f7",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1597",
+     "name": "Post-tenure County consulting contracts, payments and appointments",
+     "path": "graph/public_records_request/request-napa-county-26-1597-9f1507b2.json",
+     "edge_id": "edge:fa6dbca622606c9bab0440ea949a3f9c963c8926ec83b86d2c15cde323cf9e60",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

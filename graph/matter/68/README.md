@@ -1,0 +1,44 @@
+# matter, group 68
+
+40 objects.
+
+- [1:45 PM Recess to the Napa County Groundwater Sustainability Agency (NCGSA) special meeting (see NCGSA Minutes).](matter-2020-06-09-9h-23c2c937-689f354f.md) `matter:2020-06-09-9h-23c2c937`
+- [8:00 A.M. Special Meeting - Closed Session PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Counsel](matter-2021-08-17-21-627-a42b9915-68813d68.md) `matter:2021-08-17-21-627-a42b9915`
+- [Approve a Budget Amendment to increase the Fire Operations Capital Assets appropriation by $4,000 to make a manufacturing modification to the new Truck 12 appar](matter-2024-03-26-24-434-64d12da7-68b1d9f6.md) `matter:2024-03-26-24-434-64d12da7`
+- [Approve and authorize renewal of Revenue Agreement No. 170682B with the California Department of Food & Agriculture (CDFA) for a maximum of $401,294 for reimbur](matter-2024-03-12-24-376-5d56f299-68a4fe19.md) `matter:2024-03-12-24-376-5d56f299`
+- [Area Agency on Aging Presentation.](matter-2013-03-05-hist-8220-dc7a601f-6817010d.md) `matter:2013-03-05-hist-8220-dc7a601f`
+- [Assessor-Recorder-County Clerk in his capacity as ex-officio Registrar of Voters requests that the Board declare elected those persons and the results of measur](matter-2018-07-10-6p-6e241946-68a39a45.md) `matter:2018-07-10-6p-6e241946`
+- [Auditor-Controller requests acceptance of the internal audit quarterly monitoring report to the Napa County Housing Authority for the quarter ended September 30](matter-2022-01-11-21-1342-f4a7b1ae-680522ea.md) `matter:2022-01-11-21-1342-f4a7b1ae`
+- [Clerk of the Board requests approval of minutes from the June 21, 2022 meetings.](matter-2022-07-12-22-1345-d9a6fa48-683e0f8a.md) `matter:2022-07-12-22-1345-d9a6fa48`
+- [Clerk of the Board requests direction to prepare a comprehensive Request for Proposal (RFP) for a new agenda management system including but not limited to agen](matter-2018-12-04-10c-26c19724-68c9670f.md) `matter:2018-12-04-10c-26c19724`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (One case) Closed session not](matter-2016-04-26-15a-f4a8d27c-680b9d46.md) `matter:2016-04-26-15a-f4a8d27c`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-204-003 Negotiating Party: Richard Thomasser, Flood District Mana](matter-2024-10-22-24-1702-d7ea1f04-6826884c.md) `matter:2024-10-22-24-1702-d7ea1f04`
+- [County Counsel requests approval of and authorization for the](matter-2016-08-30-6aa-3cf2d7e4-68f1f99a.md) `matter:2016-08-30-6aa-3cf2d7e4`
+- [County Executive Officer requests the Board receive a presentation by](matter-2016-12-20-10b-bfcc6227-68d49588.md) `matter:2016-12-20-10b-bfcc6227`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-14-6f-3bfd12c2-68cd65fe.md) `matter:2016-06-14-6f-3bfd12c2`
+- [Director of Human Resources and Director of Planning, Building, and Environmental Services (PBES) request adoption of a Resolution amending the Departmental All](matter-2021-07-20-21-683-d6163dc9-68f94ab3.md) `matter:2021-07-20-21-683-d6163dc9`
+- [Director of Human Resources requests adoption of a Resolution amending Napa County Policy Manual Part I: Section 37F, Bilingual Pay Differential Policy, effecti](matter-2022-05-03-22-790-f8381fdc-6820deb8.md) `matter:2022-05-03-22-790-f8381fdc`
+- [Director of Public Works requests that the Board adopt the following resolutions, authorizing Napa County to join and allow the inclusion of properties within u](matter-2015-09-22-6e-89958dfe-681489ef.md) `matter:2015-09-22-6e-89958dfe`
+- [matter:2015-06-09-6t-49319819](matter-2015-06-09-6t-49319819-688cf2df.md) `matter:2015-06-09-6t-49319819`
+- [matter:2016-01-26-10A](matter-2016-01-26-10a-68c18285.md) `matter:2016-01-26-10A`
+- [matter:2016-08-02-9d-58a7581e](matter-2016-08-02-9d-58a7581e-681a0aef.md) `matter:2016-08-02-9d-58a7581e`
+- [matter:2017-03-21-6F](matter-2017-03-21-6f-68e40b2e.md) `matter:2017-03-21-6F`
+- [matter:2017-05-16-6Q](matter-2017-05-16-6q-681c38c3.md) `matter:2017-05-16-6Q`
+- [matter:2017-08-29-6W](matter-2017-08-29-6w-685477d9.md) `matter:2017-08-29-6W`
+- [matter:2017-09-12-6C](matter-2017-09-12-6c-68ca0cb5.md) `matter:2017-09-12-6C`
+- [matter:2018-02-06-10B](matter-2018-02-06-10b-68895508.md) `matter:2018-02-06-10B`
+- [matter:2018-08-14-6G](matter-2018-08-14-6g-68c62e79.md) `matter:2018-08-14-6G`
+- [matter:2020-05-05-10A](matter-2020-05-05-10a-6821e280.md) `matter:2020-05-05-10A`
+- [matter:2020-06-09-6L](matter-2020-06-09-6l-681250d9.md) `matter:2020-06-09-6L`
+- [matter:2020-06-09-6O](matter-2020-06-09-6o-68003a35.md) `matter:2020-06-09-6O`
+- [matter:2020-08-18-6R](matter-2020-08-18-6r-6866ae0c.md) `matter:2020-08-18-6R`
+- [matter:2020-12-15-11A](matter-2020-12-15-11a-6876dc40.md) `matter:2020-12-15-11A`
+- [matter:2022-05-03-22-662-797e594a](matter-2022-05-03-22-662-797e594a-68cf82f9.md) `matter:2022-05-03-22-662-797e594a`
+- [matter:2022-07-26-22-1391-6f033031](matter-2022-07-26-22-1391-6f033031-6893a678.md) `matter:2022-07-26-22-1391-6f033031`
+- [matter:2024-01-23-24-54-930f96dd](matter-2024-01-23-24-54-930f96dd-68776794.md) `matter:2024-01-23-24-54-930f96dd`
+- [matter:2024-06-18-24-231-00355158](matter-2024-06-18-24-231-00355158-68795d7d.md) `matter:2024-06-18-24-231-00355158`
+- [matter:2026-03-10-26-311](matter-2026-03-10-26-311-680284ca.md) `matter:2026-03-10-26-311`
+- [Presentation of a proclamation to the Chair of the Napa County Mental Health Board, Kristyn Miles, and Sarah O'Malley, Deputy Director/Mental Health Director, d](matter-2021-05-18-21-246-57749104-6851b89b.md) `matter:2021-05-18-21-246-57749104`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Agricultural Commissioner/Sealer of Weights & Measures](matter-2020-12-08-15a-8cc803ee-68ac5f57.md) `matter:2020-12-08-15a-8cc803ee`
+- [PUBLIC HEARING 2:00 PM - Fiscal Year 2024-25 Napa Valley Tourism Improvement District Budget Conduct a Public Hearing to consider testimony on the Fiscal Year 2](matter-2024-06-11-24-632-1e4bb113-6839ba51.md) `matter:2024-06-11-24-632-1e4bb113`
+- [Second reading and adoption of an ordinance amending Chapter 1.08 (Supervisorial Districts) of Title 1 (General Provisions) of the Napa County Code to allow for](matter-2021-11-02-21-1160-9e6c810e-688babd3.md) `matter:2021-11-02-21-1160-9e6c810e`

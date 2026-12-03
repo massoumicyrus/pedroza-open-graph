@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-01-24-6h-922e69a2",
+ "type": "matter",
+ "name": "matter:2017-01-24-6h-922e69a2",
+ "md": "graph/matter/d0/matter-2017-01-24-6h-922e69a2-d010adf9.md",
+ "json": "graph/matter/d0/matter-2017-01-24-6h-922e69a2-d010adf9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/d0/matter-2017-01-24-6h-922e69a2-d010adf9.json",
+ "aliases": [
+  "matter:2017-01-24-6H"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-01-24-6h-922e69a2",
+  "kind": "matter",
+  "name": "matter:2017-01-24-6h-922e69a2",
+  "props": {
+   "body": "lane2-bos-2017-2018.jsonl",
+   "date": "2017-01-24",
+   "file": "6H",
+   "merged_alias_ids": [
+    "matter:2017-01-24-6H"
+   ],
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=41236"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8169",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:tri-signal",
+     "name": "Tri-Signal",
+     "path": "graph/organization/3a/org-tri-signal-3ab89e3a.json",
+     "edge_id": "edge:23aaf55db7c8b74babc6a2e19b579b44c1c77bcbf548e74e2ea68709048b89b1",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "person:tri-signal-integration",
+     "name": "Tri-Signal Integration",
+     "path": "graph/person/d6/person-tri-signal-integration-d6263ddf.json",
+     "edge_id": "edge:c229db1ceb8cb9d04b6b36a9612fe04bd6cdb3cb2fb16e5ef9cd23d9d91b55c1",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:932d39798964948a731c28c07f10b170f26a26248564dd85190724000ebe1756",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00816",
+     "name": "board_action_recorded",
+     "path": "graph/fact/af/fact-r2evote-00816-af913da2.json",
+     "edge_id": "edge:87b14565949e8d4b66fb72f02f05b4c068f99e3a83b744cc6d30bf623990d613",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00817",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/fe/fact-r2evote-00817-fed1012c.json",
+     "edge_id": "edge:6553b97bdd678b606e2c65c544c15b03823d94aa05b26dc74f10500b14cce0d6",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:4f625f843d785feb431c678f489a6dfef41ec1edb8d58b32912b7edfa0b5e537",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:ramos",
+     "name": "person:ramos",
+     "path": "graph/person/cb/person-ramos-cb63936e.json",
+     "edge_id": "edge:8e50b3a54aa5eec7479cc1e02e1564a45f71cc6c0ad633e330cde5011257c3c1",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

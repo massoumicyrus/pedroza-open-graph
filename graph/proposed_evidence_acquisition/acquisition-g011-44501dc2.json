@@ -1,0 +1,100 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G011",
+ "type": "proposed_evidence_acquisition",
+ "name": "All approved vendor awards and amendments",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g011-44501dc2.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g011-44501dc2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g011-44501dc2.json",
+ "aliases": [],
+ "record": {
+  "custodian": "Auditor Controller / Clerk",
+  "domain": "Benefit allocation",
+  "id": "acquisition:G011",
+  "name": "All approved vendor awards and amendments",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:876ddc7fbc0484de6b8dbcc0aead10a9761fa6ba38075e22f5c2a848d30353a6",
+  "provenance": [
+   {
+    "locator": "acquisitions/G011",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "All approved vendor awards and amendments",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G011"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1537",
+     "name": "Original scope unavailable",
+     "path": "graph/public_records_request/request-napa-county-26-1537-85506b18.json",
+     "edge_id": "edge:29c67a4e6de927f2d50bae93fd483540c1a75c3c8209ac1551a99817198ea73f",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:c5cfbe6f2077d646c2d62ef11c19e304a83c517133e24616a1dd80fa9a37c143",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:876ddc7fbc0484de6b8dbcc0aead10a9761fa6ba38075e22f5c2a848d30353a6",
+     "name": "Source content 876ddc7fbc04",
+     "path": "graph/source_content/45/sha256-876ddc7fbc0484de6b8dbcc0aead10a9761fa6ba38075e22f5c2a-45b782b7.json",
+     "edge_id": "edge:de0493d9e7e83f2c55008a0ab33049b7b039b4eae32e0d12b2677ee75cd35bbb",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-05",
+     "name": "City discretionary benefits, recipient and payment indexes, 2012–2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-05-8e6eddeb.json",
+     "edge_id": "edge:bb82008d0b34d97428f608e1f2fef652065a9a8c64e674463e4a8aff20e7aa29",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1587",
+     "name": "County award, payment, entitlement and fee registers, 2015–2024",
+     "path": "graph/public_records_request/request-napa-county-26-1587-21c04083.json",
+     "edge_id": "edge:7b919d54a5e30853cadc136556f6b6ce58d757fa72b340d7769cf4f2f8673a07",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-vallejo-waste-management-authority:PX-02",
+     "name": "Devlin Road project 17810 procurement, financing, and change orders",
+     "path": "graph/public_records_request/request-napa-vallejo-waste-management-authority-px-02-fd83b276.json",
+     "edge_id": "edge:9844275723f2cc817e88a0ec96fb7ae035dbf5b0f39ec18cd84b07d9433e3322",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

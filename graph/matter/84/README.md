@@ -1,0 +1,44 @@
+# matter, group 84
+
+40 objects.
+
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2020-08-18-9d-8bd5287c-8484888b.md) `matter:2020-08-18-9d-8bd5287c`
+- [Accept and file the quarterly report of donations in the amount of $2,000 or less gifted to Library from January 1, 2024 through March 31, 2024, and authorizati](matter-2024-04-23-24-681-f01ff89b-847713de.md) `matter:2024-04-23-24-681-f01ff89b`
+- [Acceptance of donation report for quarter ending September 30, 2024. (Fiscal Impact $75,540 Revenue; Housing Authority Fund; Budgeted; Discretionary)](matter-2024-10-15-24-1677-5050115d-8496a1fb.md) `matter:2024-10-15-24-1677-5050115d`
+- [Adopt a Resolution to amend the Table and Index of Classes to add a new Information Security Analyst classification and amend the Departmental Allocation List f](matter-2024-05-07-24-756-dce9a386-84559191.md) `matter:2024-05-07-24-756-dce9a386`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the July 20, 2021 and January 4, 2022 meetings.](matter-2012-12-04-hist-8185-d8d3fbac-84b7bec1.md) `matter:2012-12-04-hist-8185-d8d3fbac`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (One case) Closed ](matter-2015-10-20-15a-73d15a02-843f710e.md) `matter:2015-10-20-15a-73d15a02`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 1419 Greenwood Avenue, Calistoga, CA 94515 (APN 017-210-021) Agency Negotia](matter-2015-07-14-15b-b8b5755b-84ce87af.md) `matter:2015-07-14-15b-b8b5755b`
+- [County Executive Officer and Director of Human Resources request adoption of a resolution establishing a $1,000 Matching Employer Contribution for Management, C](matter-2016-11-22-6t-7a52b5bb-84c79141.md) `matter:2016-11-22-6t-7a52b5bb`
+- [County Executive Officer requests appointment of the following applicant to the Napa County Mental Health Board, with the term of office to commence immediately](matter-2018-07-31-6p-9561240e-84414564.md) `matter:2018-07-31-6p-9561240e`
+- [County Executive Officer requests approval of and authorization for the](matter-2016-04-19-6ff-d790f23e-84797f1b.md) `matter:2016-04-19-6ff-d790f23e`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Agreements for the term July 1, 2021 through January 31, 2022](matter-2021-07-20-21-569-8c7cbbca-847c2ebf.md) `matter:2021-07-20-21-569-8c7cbbca`
+- [Director of Human Resources and County Executive Officer request adoption of a Resolution amending the Departmental Allocation List for Emergency Services Divis](matter-2021-10-05-21-965-800d7f8d-843efe95.md) `matter:2021-10-05-21-965-800d7f8d`
+- [Director of Human Resources and District Attorney request adoption of a Resolution amending the Departmental Allocation List for the District Attorney’s Office,](matter-2023-06-13-23-1048-2d3d38f9-844c173c.md) `matter:2023-06-13-23-1048-2d3d38f9`
+- [Director of Public Works requests acceptance of the following donations to the Animal Shelter and approval for the](matter-2016-01-12-6i-d549076b-84405488.md) `matter:2016-01-12-6i-d549076b`
+- [Director of Public Works requests the following for the “South Napa Shelter Phase II - HVAC Project,” PW 20-16A: 1. Award of the contract for the South Napa She](matter-2023-03-14-23-0270-c3950436-848b8996.md) `matter:2023-03-14-23-0270-c3950436`
+- [Director of Public Works requests the following regarding the “Historical Courthouse Roof Replacement Project”: 1. Authorization for Director to sign the Cost S](matter-2023-07-25-23-1222-c22dc9a4-84a9138f.md) `matter:2023-07-25-23-1222-c22dc9a4`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance document that authorizes the District ](matter-2021-06-08-21-439-0e427a6c-844430b6.md) `matter:2021-06-08-21-439-0e427a6c`
+- [District Manager requests approval of and authorization for the Chair to sign the First Amendment to and Restated Memorandum of Understanding (MOU) for the Bay ](matter-2022-12-06-22-2001-8d23a5b2-84707aef.md) `matter:2022-12-06-22-2001-8d23a5b2`
+- [matter:2015-03-17-10D](matter-2015-03-17-10d-84c02020.md) `matter:2015-03-17-10D`
+- [matter:2015-05-19-6t-c2d315fc](matter-2015-05-19-6t-c2d315fc-84cddfec.md) `matter:2015-05-19-6t-c2d315fc`
+- [matter:2015-08-25-6k-55861aa1](matter-2015-08-25-6k-55861aa1-841b0e7f.md) `matter:2015-08-25-6k-55861aa1`
+- [matter:2017-02-07-6R](matter-2017-02-07-6r-84aa1473.md) `matter:2017-02-07-6R`
+- [matter:2017-04-04-6I](matter-2017-04-04-6i-84ba60cd.md) `matter:2017-04-04-6I`
+- [matter:2018-04-24-6E](matter-2018-04-24-6e-842ce7ec.md) `matter:2018-04-24-6E`
+- [matter:2020-02-11-11B](matter-2020-02-11-11b-845879da.md) `matter:2020-02-11-11B`
+- [matter:2020-06-09-6I](matter-2020-06-09-6i-8401e09b.md) `matter:2020-06-09-6I`
+- [matter:2020-06-09-6U](matter-2020-06-09-6u-844dca75.md) `matter:2020-06-09-6U`
+- [matter:2020-07-14-6P](matter-2020-07-14-6p-845f69c1.md) `matter:2020-07-14-6P`
+- [matter:2020-11-10-10F](matter-2020-11-10-10f-842a2a74.md) `matter:2020-11-10-10F`
+- [matter:2023-01-24-23-0140](matter-2023-01-24-23-0140-848607d9.md) `matter:2023-01-24-23-0140`
+- [matter:2023-06-06-23-0880-ef0f270b](matter-2023-06-06-23-0880-ef0f270b-84fa3ec1.md) `matter:2023-06-06-23-0880-ef0f270b`
+- [matter:2024-08-20-24-1186](matter-2024-08-20-24-1186-8491cc74.md) `matter:2024-08-20-24-1186`
+- [Presentation of a proclamation to Patrick Band, Executive Director of Napa County Bicycle Coalition, declaring May 2017 as Bike Month and May 11, 2017 as Bike t](matter-2017-04-18-4b-4c260ccc-8474b834.md) `matter:2017-04-18-4b-4c260ccc`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Chief Probation Officer Closed session held. No reportable action.](matter-2016-05-10-15a-0698168c-847c855c.md) `matter:2016-05-10-15a-0698168c`
+- [PUBLIC HEARING 1:30 PM Auditor-Controller requests the following actions related to the Napa County Flood Control and Water Conservation District's (District) F](matter-2022-06-21-22-1239-6dcf2316-8448c0eb.md) `matter:2022-06-21-22-1239-6dcf2316`
+- [Receive a presentation on funding mechanisms to fund Groundwater Sustainability Agency management and Groundwater Sustainability Plan implementation and provide](matter-2024-09-24-24-1616-519e7072-840f2ba6.md) `matter:2024-09-24-24-1616-519e7072`
+- [Recognition of new U.S. citizens in Napa County. (Supervisor Wagenknecht) Presentation made.](matter-2015-07-14-4c-27fb19f3-84776029.md) `matter:2015-07-14-4c-27fb19f3`
+- [Registrar of Voters will update Board on implementation of Voter Choice Act for June 5, 2018 Primary Election. Registrar of Voters John Tuteur made presentation](matter-2018-01-30-10e-5fa94632-84f000ac.md) `matter:2018-01-30-10e-5fa94632`
+- [SET MATTER 1:45 PM Director of Planning, Building and Environmental Services will provide the Water Year 2021 Annual Report on groundwater conditions with a foc](matter-2022-03-22-22-635-884766db-848325bc.md) `matter:2022-03-22-22-635-884766db`
+- [Status Report on the Napa Valley Business Incubator ("Trellis") Feasibility Analysis and Business Plan](matter-2013-03-05-hist-8484-721f1f98-8461f675.md) `matter:2013-03-05-hist-8484-721f1f98`

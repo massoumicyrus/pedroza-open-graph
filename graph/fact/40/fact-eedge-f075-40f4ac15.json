@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EEDGE-F075",
+ "type": "fact",
+ "name": "form700_2023_income_contradiction",
+ "md": "graph/fact/40/fact-eedge-f075-40f4ac15.md",
+ "json": "graph/fact/40/fact-eedge-f075-40f4ac15.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/40/fact-eedge-f075-40f4ac15.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY (filed Form 700s and amendments)",
+  "id": "fact:EEDGE-F075",
+  "name": "form700_2023_income_contradiction",
+  "observed_at": "2024-03-26",
+  "predicate": "form700_2023_income_contradiction",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2199",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Murray's 2023 NRWS Schedule C income was supplied only by amendment, in two conflicting versions: $10,001-$100,000 (filed 2024-03-26) vs OVER $100,000 (filed 2025-01-22, twice); the 2025-01-22 amendments fix his AAB Date Left as 2023-12-31",
+  "src": "murray-sweep/MURRAY-COMPLETE-RECORD.md | §7 table and item 1",
+  "subject": "person:michael-alan-murray",
+  "text": "Murray's 2023 NRWS Schedule C income was supplied only by amendment, in two conflicting versions: $10,001-$100,000 (filed 2024-03-26) vs OVER $100,000 (filed 2025-01-22, twice); the 2025-01-22 amendments fix his AAB Date Left as 2023-12-31",
+  "type": "fact",
+  "value": {
+   "date": "2024-03-26",
+   "grade": "PRIMARY (filed Form 700s and amendments)",
+   "id": "EEDGE-F075",
+   "object": "Murray's 2023 NRWS Schedule C income was supplied only by amendment, in two conflicting versions: $10,001-$100,000 (filed 2024-03-26) vs OVER $100,000 (filed 2025-01-22, twice); the 2025-01-22 amendments fix his AAB Date Left as 2023-12-31",
+   "predicate": "form700_2023_income_contradiction",
+   "source": "murray-sweep/MURRAY-COMPLETE-RECORD.md | §7 table and item 1",
+   "subject": "person:michael-alan-murray"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:michael-alan-murray",
+     "name": "person:michael-alan-murray",
+     "path": "graph/person/ec/person-michael-alan-murray-ec187273.json",
+     "edge_id": "edge:450a9e940ae402b7a9d714ae41c7efa71079aa9cbeb7f647966dbc1713c2ba23",
+     "evidence_status": "PRIMARY (filed Form 700s and amendments)"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

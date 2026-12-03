@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EEDGE-F065",
+ "type": "fact",
+ "name": "permit_operator_on",
+ "md": "graph/fact/ed/fact-eedge-f065-eda8ad0d.md",
+ "json": "graph/fact/ed/fact-eedge-f065-eda8ad0d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ed/fact-eedge-f065-eda8ad0d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY (CalAg permit record in hand)",
+  "id": "fact:EEDGE-F065",
+  "name": "permit_operator_on",
+  "observed_at": "2026-06-08",
+  "predicate": "permit_operator_on",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2189",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "parcel:032-160-084",
+  "src": "totality-harvest/t6-permits/permits.tsv | CalAg permit 2800650, LA FE VINEYARD site 7E-2, APN 032-160-084 (evidence: codex-verify/cv-aglayer/raw/calag_2800650_vinedos_lafe.geojson)",
+  "subject": "company:vinedos-ap-llc",
+  "text": "parcel:032-160-084",
+  "type": "fact",
+  "value": {
+   "date": "2026-06-08",
+   "grade": "PRIMARY (CalAg permit record in hand)",
+   "id": "EEDGE-F065",
+   "object": "parcel:032-160-084",
+   "predicate": "permit_operator_on",
+   "source": "totality-harvest/t6-permits/permits.tsv | CalAg permit 2800650, LA FE VINEYARD site 7E-2, APN 032-160-084 (evidence: codex-verify/cv-aglayer/raw/calag_2800650_vinedos_lafe.geojson)",
+   "subject": "company:vinedos-ap-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:9ef7b65415cdb536efd7ef09463ab9dd003c778600ed1ad7e67c9e8614d3b1bf",
+     "evidence_status": "PRIMARY (CalAg permit record in hand)"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

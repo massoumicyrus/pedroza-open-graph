@@ -1,0 +1,347 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agency:napa-county-department-of-public-works",
+ "type": "agency",
+ "name": "Napa County Department of Public Works",
+ "md": "graph/agency/agency-napa-county-department-of-public-works-cff216d1.md",
+ "json": "graph/agency/agency-napa-county-department-of-public-works-cff216d1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency/agency-napa-county-department-of-public-works-cff216d1.json",
+ "aliases": [
+  "County of Napa Department of Public Works",
+  "agency-napa-pw",
+  "agency:napa-county-public-works",
+  "agency:napa-county-public-works-department",
+  "napa-county-public-works",
+  "org:napa-county-public-works"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "agency:napa-county-department-of-public-works",
+  "kind": "agency",
+  "name": "Napa County Department of Public Works",
+  "props": {
+   "_sources": [
+    "population/05"
+   ],
+   "appearances_stories": "1",
+   "cluster": "waste-antitrust",
+   "confidence": "high",
+   "county_nexus": "",
+   "date": "2023-12-07",
+   "donor_or_financial_note": "—",
+   "evidentiary_status": "primary-instrument-obtained-round2",
+   "lanes": [
+    "d"
+   ],
+   "merged_alias_ids": [
+    "agency-napa-pw",
+    "agency:napa-county-public-works",
+    "agency:napa-county-public-works-department",
+    "napa-county-public-works",
+    "org:napa-county-public-works",
+    "County of Napa Department of Public Works"
+   ],
+   "note": "The county department that administers waste franchises, runs UVWMA's management under its director, and was itself a DOJ subpoena target — the staff layer through which every county waste decision flows",
+   "population_file": "population/05-waste-utilities.jsonl",
+   "props": {
+    "_sources": [
+     "population/05"
+    ],
+    "appearances_stories": "1",
+    "cluster": "waste-antitrust",
+    "confidence": "high",
+    "county_nexus": "",
+    "date": "2023-12-07",
+    "donor_or_financial_note": "—",
+    "evidentiary_status": "primary-instrument-obtained-round2",
+    "lanes": [
+     "d"
+    ],
+    "merged_alias_ids": [
+     "agency-napa-pw",
+     "agency:napa-county-public-works",
+     "agency:napa-county-public-works-department",
+     "napa-county-public-works",
+     "org:napa-county-public-works"
+    ],
+    "note": "The county department that administers waste franchises, runs UVWMA's management under its director, and was itself a DOJ subpoena target — the staff layer through which every county waste decision flows",
+    "population_file": "population/05-waste-utilities.jsonl",
+    "role_in_network": "Recipient (via Director Steven Lederer) of Dec 7 2023 Antitrust Division subpoena; waste bids/proposals since Jan 1 2019",
+    "source": "Waste Dive-hosted PDF (round2 INDEX item 2: Dec 7 instrument, 17pp, redacted); PD Mar 1 2024"
+   },
+   "role_in_network": "Recipient (via Director Steven Lederer) of Dec 7 2023 Antitrust Division subpoena; waste bids/proposals since Jan 1 2019",
+   "source": "Waste Dive-hosted PDF (round2 INDEX item 2: Dec 7 instrument, 17pp, redacted); PD Mar 1 2024"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:272",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agency",
+  "visibility": "public"
+ },
+ "out": {
+  "administered": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision:pestoni-estate-land-donation-2022-05",
+     "name": "decision:pestoni-estate-land-donation-2022-05",
+     "path": "graph/decision/decision-pestoni-estate-land-donation-2022-05-f3429d55.json",
+     "edge_id": "edge:424fe45718d6ba4648899f2875cbb851438be66aff2a21873efbd0c3d27d5498",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "agency administered by the department": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:81d8bda156c5e620183ecc1f645ecb42ef2e267e77b6b0c275fd0b862038b28d",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "antitrust_subpoena_subject_waste_services (Dec 7 2023, name redacted in this copy)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:upper-valley-disposal-service",
+     "name": "Upper Valley Disposal Service",
+     "path": "graph/company/company-upper-valley-disposal-service-e7f8b462.json",
+     "edge_id": "edge:4c8224eccd145aaeddf3fc37cbf3c63f2a5ad1894bcb73532cdd593cb35d2bb1",
+     "evidence_status": "primary instrument obtained"
+    }
+   ]
+  },
+  "directed_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:steven-lederer",
+     "name": "Steven Lederer",
+     "path": "graph/person/c6/person-steven-lederer-c6138013.json",
+     "edge_id": "edge:169da7a0d609b26b8d5096a95b6df8146c22bd01b72a4f3fba2de8cccf8275d1",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "director of public works": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:steven-lederer",
+     "name": "Steven Lederer",
+     "path": "graph/person/c6/person-steven-lederer-c6138013.json",
+     "edge_id": "edge:6a49fd464ae712a2f23beb9fc61761363dd13c9e58f58e245f7d3da7b4e01d81",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "named_in": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "case:doj-antitrust-subpoena-napa-pw-2023-12-07",
+     "name": "case:doj-antitrust-subpoena-napa-pw-2023-12-07",
+     "path": "graph/case/case-doj-antitrust-subpoena-napa-pw-2023-12-07-de91dba6.json",
+     "edge_id": "edge:52c8f6f6ac9204776a2cf54b37125177dc400c25d87fafdb671b9cbb456709b7",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "Director": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:steven-lederer",
+     "name": "Steven Lederer",
+     "path": "graph/person/c6/person-steven-lederer-c6138013.json",
+     "edge_id": "edge:674464edd41befab78c480a775fb491ec33e5d21b88cfe639500808a44d701fd",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "Director (since 2012)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:steven-lederer",
+     "name": "Steven Lederer",
+     "path": "graph/person/c6/person-steven-lederer-c6138013.json",
+     "edge_id": "edge:f2a46c4f5212fa56238f8b58bfc636e65245df0f15e6d4aba7336759daacd57f",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "about": {
+   "count": 10,
+   "listed": 10,
+   "items": [
+    {
+     "id": "fact:AT01-F005",
+     "name": "alias_of",
+     "path": "graph/fact/bd/fact-at01-f005-bdc9ecc2.json",
+     "edge_id": "edge:cd144edf27bcbb385f653ee082ee67034f9163b5b227b4f87b669647d0975711",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT01-F009",
+     "name": "alias_of",
+     "path": "graph/fact/b4/fact-at01-f009-b45c5a6a.json",
+     "edge_id": "edge:fa3a2b597170f80980d4645f519cdbc56a95ddbac29680bdc2614f380fd27cc3",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT01-F010",
+     "name": "alias_of",
+     "path": "graph/fact/18/fact-at01-f010-18c205fc.json",
+     "edge_id": "edge:8e28545e202b568c4861a2ac92314b81dc342fa0a05c8ff884c22785800ed13b",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT01-F103",
+     "name": "alias_of",
+     "path": "graph/fact/07/fact-at01-f103-0752ecb0.json",
+     "edge_id": "edge:99e20599728c5a4bfaf4564b91cabd3ad979bebf16129a74a220ff50f858890e",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT01-F140",
+     "name": "alias_of",
+     "path": "graph/fact/e8/fact-at01-f140-e89e0c9e.json",
+     "edge_id": "edge:bc5cec1b8725061fa548d61df951b2f00e54db1011b5f24cf921cd538dfb90ac",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:sha256:25e47e5df098bd0e9aa14d0349e053134ace3ab7243291ae16c911dce2db01cc",
+     "name": "fact:sha256:25e47e5df098bd0e9aa14d0349e053134ace3ab7243291ae16c911dce2db01cc",
+     "path": "graph/fact/70/fact-sha256-25e47e5df098bd0e9aa14d0349e053134ace3ab7243291ae-7010b4ff.json",
+     "edge_id": "edge:9dfbf39e16ae40352eed0615fb657a786aba5d76021718a90e16945c2707bbe1",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:780d774e0ec3f26911f2d60637d0ec56c88c1cf07f1cca51634743f0be7c420f",
+     "name": "fact:sha256:780d774e0ec3f26911f2d60637d0ec56c88c1cf07f1cca51634743f0be7c420f",
+     "path": "graph/fact/7c/fact-sha256-780d774e0ec3f26911f2d60637d0ec56c88c1cf07f1cca51-7cb888b1.json",
+     "edge_id": "edge:de597f4c6429816d9413c3a8305f422bcf7cb0faab49f3b13dbae829ca5787cf",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:84f914b7a2f4d85a63abe4b44235292b8fb5b2612626f790c6ff20e14aa7d191",
+     "name": "fact:sha256:84f914b7a2f4d85a63abe4b44235292b8fb5b2612626f790c6ff20e14aa7d191",
+     "path": "graph/fact/46/fact-sha256-84f914b7a2f4d85a63abe4b44235292b8fb5b2612626f790-464466c6.json",
+     "edge_id": "edge:1d14cfbf71202381aca6a3017edfc1eb7a2376347504499f7cd0831fa52ca6e5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:d02f28518c5dadd0489b3f994f5bf7db8dae5d8605752d1ead1eed1c066180f3",
+     "name": "subpoena",
+     "path": "graph/fact/21/fact-sha256-d02f28518c5dadd0489b3f994f5bf7db8dae5d8605752d1e-21efa1bd.json",
+     "edge_id": "edge:888e152176cc8e60dd51c5077c644340006fe622459bbd14beeb45e4001cb26c",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:vm16-laneA-00189",
+     "name": "abc_license_search",
+     "path": "graph/fact/99/fact-vm16-lanea-00189-99ea3d7d.json",
+     "edge_id": "edge:296605330684b16e906f9a231f86f6cb3ade816a30db4d1da647a5a3586f4912",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "consultant_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:luhdorff-scalmanini",
+     "name": "Luhdorff & Scalmanini Consulting Engineers (LSCE)",
+     "path": "graph/organization/7a/org-luhdorff-scalmanini-7a0da535.json",
+     "edge_id": "edge:038da58ec8449db84abf23eab575a619544c38d40fa7492d936a9431115ace23",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "contract counterparty": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:illumination-technologies",
+     "name": "Illumination Technologies",
+     "path": "graph/company/company-illumination-technologies-9fdbe3c2.json",
+     "edge_id": "edge:26776dff98329435a54265c9554f03db4d5ba2eb232cb57107dfe55102524dd7",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "director_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:steven-lederer",
+     "name": "Steven Lederer",
+     "path": "graph/person/c6/person-steven-lederer-c6138013.json",
+     "edge_id": "edge:779910dec06b46d4f4387dc0c627b78b3c0619775a29b9887e356c55bfe7a186",
+     "evidence_status": "sourced"
+    }
+   ]
+  },
+  "directs": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:steven-lederer",
+     "name": "Steven Lederer",
+     "path": "graph/person/c6/person-steven-lederer-c6138013.json",
+     "edge_id": "edge:0e714ce25e6ee5a9d177928a8f47332b1476d39ae06f1ba2fd2e336ef940070f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "employed_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:steven-lederer",
+     "name": "Steven Lederer",
+     "path": "graph/person/c6/person-steven-lederer-c6138013.json",
+     "edge_id": "edge:6fe9cce0aee78d1b2c66963c3999422016a7c9c3aafd18245e7b6f93c597ec78",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "subpoenaed": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:doj-antitrust",
+     "name": "agency:doj-antitrust",
+     "path": "graph/agency/agency-doj-antitrust-a36e48f0.json",
+     "edge_id": "edge:eb1e62b692609a183d4e7f90d00ae6bbb11d6a3652a571d1b69303105d6d6ffe",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

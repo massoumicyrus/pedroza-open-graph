@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00690",
+ "type": "fact",
+ "name": "schedule_A_line",
+ "md": "graph/fact/8f/fact-emny-00690-8f02d7c4.md",
+ "json": "graph/fact/8f/fact-emny-00690-8f02d7c4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8f/fact-emny-00690-8f02d7c4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00690",
+  "name": "schedule_A_line",
+  "observed_at": "2021-06-30",
+  "predicate": "schedule_A_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3492",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Amizetta Vineyards Winery LLC(Perry Amizetta) | $1000.0 | Tran_ID INC152 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_460_2021-H1.xlsx period A Sch A Tran_ID INC152",
+  "subject": "committee:1416219",
+  "text": "Amizetta Vineyards Winery LLC(Perry Amizetta) | $1000.0 | Tran_ID INC152 |",
+  "type": "fact",
+  "value": {
+   "date": "2021-06-30",
+   "grade": "PRIMARY",
+   "id": "EMNY-00690",
+   "object": "Amizetta Vineyards Winery LLC(Perry Amizetta) | $1000.0 | Tran_ID INC152 |",
+   "predicate": "schedule_A_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_460_2021-H1.xlsx period A Sch A Tran_ID INC152",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:97e59ead45743af62932d32c731bd24b147d998dd29a36314e273703973aa29e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

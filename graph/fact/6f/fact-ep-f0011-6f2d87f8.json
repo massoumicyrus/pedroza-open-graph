@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0011",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/6f/fact-ep-f0011-6f2d87f8.md",
+ "json": "graph/fact/6f/fact-ep-f0011-6f2d87f8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/6f/fact-ep-f0011-6f2d87f8.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EP-F0011",
+  "name": "press_story_published",
+  "observed_at": "2018-04-06",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10181",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Napa Vision 2050 published 'Press release: No on C campaign throws in towel, agrees to accept court order directing it to correct false/misleading statements in ballot arguments' (2018-04-06)",
+  "src": "https://napavision2050.org/press-release-no-c-campaign-throws-towel-agrees-accept-court-order-directing-correct-false-misleading-statements-ballot-arguments/ | MASTER-stories.tsv S006; Topic: Measure C ballot fight; Pedroza on the yes side (non-probe)",
+  "subject": "ballot measure:measure-c",
+  "text": "Napa Vision 2050 published 'Press release: No on C campaign throws in towel, agrees to accept court order directing it to correct false/misleading statements in ballot arguments' (2018-04-06)",
+  "type": "fact",
+  "value": {
+   "date": "2018-04-06",
+   "grade": "LEAD",
+   "id": "EP-F0011",
+   "object": "Napa Vision 2050 published 'Press release: No on C campaign throws in towel, agrees to accept court order directing it to correct false/misleading statements in ballot arguments' (2018-04-06)",
+   "predicate": "press_story_published",
+   "source": "https://napavision2050.org/press-release-no-c-campaign-throws-towel-agrees-accept-court-order-directing-correct-false-misleading-statements-ballot-arguments/ | MASTER-stories.tsv S006; Topic: Measure C ballot fight; Pedroza on the yes side (non-probe)",
+   "subject": "measure-c"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ballot measure:measure-c",
+     "name": "Measure C",
+     "path": "graph/ballot_measure/ballot-measure-measure-c-d4080e9f.json",
+     "edge_id": "edge:a15e583ed688db84cb87ac1dd248dce59b1202ed3b0a83e9bba478761c5c05d2",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

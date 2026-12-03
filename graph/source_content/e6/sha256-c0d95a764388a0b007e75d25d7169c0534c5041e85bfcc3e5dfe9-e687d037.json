@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:c0d95a764388a0b007e75d25d7169c0534c5041e85bfcc3e5dfe903c3f1fa12a",
+ "type": "source_content",
+ "name": "SAM.gov",
+ "md": "graph/source_content/e6/sha256-c0d95a764388a0b007e75d25d7169c0534c5041e85bfcc3e5dfe9-e687d037.md",
+ "json": "graph/source_content/e6/sha256-c0d95a764388a0b007e75d25d7169c0534c5041e85bfcc3e5dfe9-e687d037.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/e6/sha256-c0d95a764388a0b007e75d25d7169c0534c5041e85bfcc3e5dfe9-e687d037.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:c0d95a764388a0b007e75d25d7169c0534c5041e85bfcc3e5dfe903c3f1fa12a",
+  "name": "SAM.gov",
+  "provenance": [
+   {
+    "locator": "content/sha256:c0d95a764388a0b007e75d25d7169c0534c5041e85bfcc3e5dfe903c3f1fa12a",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "listed_public_source",
+   "id": "page:https://sam.gov",
+   "source_registry_rows": [
+    {
+     "row": 16,
+     "tab": "VM Sources Queries"
+    }
+   ],
+   "title": "SAM.gov",
+   "type": "web_page",
+   "url": "https://sam.gov"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:f3714a15be0df29b728d3fa434e1f89076247b583566fd8ae1ce88c949f0e0aa",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "page:https://sam.gov",
+     "name": "SAM.gov",
+     "path": "graph/web_page/page-https-sam-gov-13db84ce.json",
+     "edge_id": "edge:3f101c0d0e2c6d6e6e3e09243aa278c677a4f69cdb69306bafee413da71cea72",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:101e77ecc410d9301a75ffc0112dec8ebb56d5c85593400e8091cf6df6edac14",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

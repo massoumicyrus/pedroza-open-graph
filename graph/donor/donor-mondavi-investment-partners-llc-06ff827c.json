@@ -1,0 +1,71 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:mondavi-investment-partners-llc",
+ "type": "donor",
+ "name": "Mondavi Investment Partners LLC",
+ "md": "graph/donor/donor-mondavi-investment-partners-llc-06ff827c.md",
+ "json": "graph/donor/donor-mondavi-investment-partners-llc-06ff827c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-mondavi-investment-partners-llc-06ff827c.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:mondavi-investment-partners-llc",
+  "kind": "donor",
+  "name": "Mondavi Investment Partners LLC",
+  "props": {
+   "note": "County committee donor; printed forms: Mondavi Investment Partners LLC"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:836",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:a57bbf21cb0c755d7b80c981d42910c80dc207a2afb3c111be031ab04e3cdcb9",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:8c9abbae63c840d3824086aac9f52ebf65e9f723742da5016d65cb5c6a4f2f46",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:ef951a89f824619f12e98f09961722e5b08c385efa6f40b87881ca479e212b12",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/48/fact-sha256-ef951a89f824619f12e98f09961722e5b08c385efa6f40b8-488f6b01.json",
+     "edge_id": "edge:4c843cb178936f9fdea55483c21976490a6c1b39bbb35d3630a847c93b9f5f54",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

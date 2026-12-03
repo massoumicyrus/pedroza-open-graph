@@ -1,0 +1,80 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G038",
+ "type": "proposed_evidence_acquisition",
+ "name": "Related-party declarations for transaction",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g038-7917776d.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g038-7917776d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g038-7917776d.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / contracting departments",
+  "domain": "Entity control",
+  "id": "acquisition:G038",
+  "name": "Related-party declarations for transaction",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:2ad9bc614241f5de5b9f91421069e997ede0289434b47fcc2b67cd411cece202",
+  "provenance": [
+   {
+    "locator": "acquisitions/G038",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Sent by email — agency IDs pending | Other related-party records require award IDs",
+  "success_not_inferred": true,
+  "title": "Related-party declarations for transaction",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G038"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:5f4fa72dea0ccd15e4b08c9011a0c27fe24cbb72141ce38e60bce2938e0ab082",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:2ad9bc614241f5de5b9f91421069e997ede0289434b47fcc2b67cd411cece202",
+     "name": "Source content 2ad9bc614241",
+     "path": "graph/source_content/69/sha256-2ad9bc614241f5de5b9f91421069e997ede0289434b47fcc2b67c-69ae7173.json",
+     "edge_id": "edge:d81d468eedba461c70af1f483a04ce61b553927dc11ea5989a282140b1666535",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:napa-vallejo-waste-management-authority:PX-02",
+     "name": "Devlin Road project 17810 procurement, financing, and change orders",
+     "path": "graph/public_records_request/request-napa-vallejo-waste-management-authority-px-02-fd83b276.json",
+     "edge_id": "edge:a4b5f36915da07e661cd7ea312c2fd82e747757c505b187fd1a02a5add3e626e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:upper-valley-waste-management-agency:PX-01",
+     "name": "Clover Flat and Upper Valley Disposal executed assignments and closing records",
+     "path": "graph/public_records_request/request-upper-valley-waste-management-agency-px-01-320c01fc.json",
+     "edge_id": "edge:6a9c985974fc7ecde7e991ac73ea66d6daa13978f985a9439b7813da8db524c2",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

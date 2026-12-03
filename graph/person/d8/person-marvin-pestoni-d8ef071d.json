@@ -1,0 +1,102 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:marvin-pestoni",
+ "type": "person",
+ "name": "Marvin Pestoni",
+ "md": "graph/person/d8/person-marvin-pestoni-d8ef071d.md",
+ "json": "graph/person/d8/person-marvin-pestoni-d8ef071d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/d8/person-marvin-pestoni-d8ef071d.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:marvin-pestoni",
+  "kind": "person",
+  "name": "Marvin Pestoni",
+  "props": {
+   "_sources": [
+    "laneA",
+    "laneC"
+   ],
+   "appearances_stories": "1",
+   "note": "NEW (referenced in population/05 edges; no standalone id there). Bob's brother and UVDS co-founder (1963); wife Charlene (obituary); alive at Bob's death (Dec 2021)"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:387",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "co_founded_with": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bob-pestoni",
+     "name": "Bob Pestoni",
+     "path": "graph/person/fe/person-bob-pestoni-fe8be1a8.json",
+     "edge_id": "edge:ef9b68baaf4e3dd2c0d577e278ddbc7a1a552230ec143de0092466baf5a8205e",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "founded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:uvds",
+     "name": "Upper Valley Disposal Service (UVDS) / Upper Valley Disposal & Recycling",
+     "path": "graph/company/company-uvds-ee6856d7.json",
+     "edge_id": "edge:080e85bd2c4439da11a7994e8d7922feb9ec33d17ee525326bdef99f0c6ee7de",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:EPPL-00139",
+     "name": "role_or_description",
+     "path": "graph/fact/e3/fact-eppl-00139-e352da04.json",
+     "edge_id": "edge:0a0c521c1ab3ea4a1e7e308949398e38d24058663b6ca8f7a05e0c0f5d996ce1",
+     "evidence_status": "LEAD"
+    }
+   ]
+  },
+  "family_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bob-pestoni",
+     "name": "Bob Pestoni",
+     "path": "graph/person/fe/person-bob-pestoni-fe8be1a8.json",
+     "edge_id": "edge:3aef1fd286f0cdd270f7a56bee62588b78bf91ae551afbcda93be20b8d77c3c6",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "sibling_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bob-pestoni",
+     "name": "Bob Pestoni",
+     "path": "graph/person/fe/person-bob-pestoni-fe8be1a8.json",
+     "edge_id": "edge:4e63e36d7414c769e38f46dc6097930b29633407206f4afa08cc9032dafa9d54",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

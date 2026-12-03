@@ -1,0 +1,54 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:the-hospital-association-of-southern-california",
+ "type": "organization",
+ "name": "the Hospital Association of Southern California",
+ "md": "graph/organization/0e/org-the-hospital-association-of-southern-california-0efff7db.md",
+ "json": "graph/organization/0e/org-the-hospital-association-of-southern-california-0efff7db.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/0e/org-the-hospital-association-of-southern-california-0efff7db.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "org:the-hospital-association-of-southern-california",
+  "kind": "organization",
+  "name": "the Hospital Association of Southern California",
+  "props": {
+   "props": {
+    "identified_via": "title-extraction",
+    "source": "vm04-beneficiaries"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:7554",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "matter:2020-12-15-6G",
+     "name": "matter:2020-12-15-6G",
+     "path": "graph/matter/da/matter-2020-12-15-6g-dab22f8a.json",
+     "edge_id": "edge:c938eeb1176dcd372571e5ef626f78fbcfd16c04a880a6771d23d16eeeefbc46",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2024-01-23-24-06-1c91dfb5",
+     "name": "matter:2024-01-23-24-06-1c91dfb5",
+     "path": "graph/matter/10/matter-2024-01-23-24-06-1c91dfb5-1031ade5.json",
+     "edge_id": "edge:daecd15718cb9e047cc95b42708beaa6cd86b1789e3474699fb12bf2023b240b",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  }
+ }
+}

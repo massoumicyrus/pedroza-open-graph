@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT03-F011",
+ "type": "fact",
+ "name": "ucc_aggregator_lead",
+ "md": "graph/fact/b6/fact-at03-f011-b69a40e4.md",
+ "json": "graph/fact/b6/fact-at03-f011-b69a40e4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b6/fact-at03-f011-b69a40e4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SINGLE-SOURCE",
+  "id": "fact:AT03-F011",
+  "name": "ucc_aggregator_lead",
+  "observed_at": "",
+  "predicate": "ucc_aggregator_lead",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29947",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "LEAD: a real-estate aggregator (Clustrmaps, 732 Addison St, Berkeley page) states Circle R Ranch LLC and Read Real Estate II LLC are 'linked to this address via UCC filings', with James P Read and Macgregor Read connected to the address. Aggregator grade, single source. Resolving evidence: the CA UCC portal debtor search for 'Circle R Ranch LLC' and 'Read Real Estate II LLC', or the recorder fixture-filing index for the Atlas Peak parcels.",
+  "src": "Web search 2026-11-10: clustrmaps.com/a/3k9uqo (732 Addison St, Berkeley)",
+  "subject": "company:circle-r-ranch",
+  "text": "LEAD: a real-estate aggregator (Clustrmaps, 732 Addison St, Berkeley page) states Circle R Ranch LLC and Read Real Estate II LLC are 'linked to this address via UCC filings', with James P Read and Macgregor Read connected to the address. Aggregator grade, single source. Resolving evidence: the CA UCC portal debtor search for 'Circle R Ranch LLC' and 'Read Real Estate II LLC', or the recorder fixture-filing index for the Atlas Peak parcels.",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SINGLE-SOURCE",
+   "id": "AT03-F011",
+   "object": "LEAD: a real-estate aggregator (Clustrmaps, 732 Addison St, Berkeley page) states Circle R Ranch LLC and Read Real Estate II LLC are 'linked to this address via UCC filings', with James P Read and Macgregor Read connected to the address. Aggregator grade, single source. Resolving evidence: the CA UCC portal debtor search for 'Circle R Ranch LLC' and 'Read Real Estate II LLC', or the recorder fixture-filing index for the Atlas Peak parcels.",
+   "predicate": "ucc_aggregator_lead",
+   "source": "Web search 2026-11-10: clustrmaps.com/a/3k9uqo (732 Addison St, Berkeley)",
+   "subject": "company:circle-r-ranch"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:circle-r-ranch",
+     "name": "Circle R Ranch",
+     "path": "graph/company/company-circle-r-ranch-2706d89b.json",
+     "edge_id": "edge:f51a4cddf52081fc64d75536d884305c6e7398b461b5af8c6b45ee12606bb394",
+     "evidence_status": "SINGLE-SOURCE"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

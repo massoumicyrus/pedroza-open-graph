@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1967",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/5f/fact-eorg-1967-5f10e12a.md",
+ "json": "graph/fact/5f/fact-eorg-1967-5f10e12a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5f/fact-eorg-1967-5f10e12a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1967",
+  "name": "entity_type",
+  "observed_at": "2005-02-07",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6577",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Stock Corporation - Out of State - Stock",
+  "src": "https://www.bizapedia.com/transdev-services-inc.html | objects.jsonl id=company:transdev-services-inc props.sos_* (match=FOUND)",
+  "subject": "company:transdev-services-inc",
+  "text": "Stock Corporation - Out of State - Stock",
+  "type": "fact",
+  "value": {
+   "date": "2005-02-07",
+   "grade": "LEAD",
+   "id": "EORG-1967",
+   "object": "Stock Corporation - Out of State - Stock",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/transdev-services-inc.html | objects.jsonl id=company:transdev-services-inc props.sos_* (match=FOUND)",
+   "subject": "company:transdev-services-inc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:transdev-services-inc",
+     "name": "Transdev Services, Inc.",
+     "path": "graph/company/company-transdev-services-inc-1c377c1b.json",
+     "edge_id": "edge:31b8d56dc4b472eae137246c99b563cac1945634d55d01cf2a67f03f325fdadb",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

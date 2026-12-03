@@ -1,0 +1,62 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "NorthBay Healthcare",
+ "type": "entity",
+ "name": "NorthBay Healthcare",
+ "md": "graph/entity/northbay-healthcare-2cf14213.md",
+ "json": "graph/entity/northbay-healthcare-2cf14213.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/entity/northbay-healthcare-2cf14213.json",
+ "aliases": [
+  "org:northbay-healthcare"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "NorthBay Healthcare",
+  "kind": "entity",
+  "name": "NorthBay Healthcare",
+  "props": {
+   "merged_alias_ids": [
+    "org:northbay-healthcare"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:2368",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "entity",
+  "visibility": "public"
+ },
+ "out": {
+  "lessor to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:69c97e6308c33e273c04bcf7e3d4c06ab1f269d006636b2326101b14778d79f7",
+     "evidence_status": "INDEPENDENT-SECONDARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "lobbies_for": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:dodd-and-chaaban-strategies-llc",
+     "name": "Dodd and Chaaban Strategies LLC",
+     "path": "graph/organization/4d/org-dodd-and-chaaban-strategies-llc-4d597a1e.json",
+     "edge_id": "edge:185ffe6d9f9d6916198316df8a26a6a72451e5703b84af634aeae3e7be55922e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1842",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/6b/fact-eorg-1842-6bce27d4.md",
+ "json": "graph/fact/6b/fact-eorg-1842-6bce27d4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/6b/fact-eorg-1842-6bce27d4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1842",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6452",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "5213 CLAYTON ROAD, FAIRFIELD, CA, 94534",
+  "src": "https://www.bizapedia.com/sn-management-corp.html | objects.jsonl id=org:sn-management-corp props.sos_* (match=FOUND)",
+  "subject": "org:sn-management-corp",
+  "text": "5213 CLAYTON ROAD, FAIRFIELD, CA, 94534",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1842",
+   "object": "5213 CLAYTON ROAD, FAIRFIELD, CA, 94534",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/sn-management-corp.html | objects.jsonl id=org:sn-management-corp props.sos_* (match=FOUND)",
+   "subject": "org:sn-management-corp"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:sn-management-corp",
+     "name": "SN Management Corp",
+     "path": "graph/organization/b6/org-sn-management-corp-b6a6e859.json",
+     "edge_id": "edge:000a8f172d17f5a0ea0fd7aeebea4974c133981b95250012b7a712467ed9e25c",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2021-07-13-21-668-86ee332a",
+ "type": "matter",
+ "name": "County Fire Chief will discuss and seek direction regarding available options for additional fire suppression equipment.",
+ "md": "graph/matter/21/matter-2021-07-13-21-668-86ee332a-215124df.md",
+ "json": "graph/matter/21/matter-2021-07-13-21-668-86ee332a-215124df.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/21/matter-2021-07-13-21-668-86ee332a-215124df.json",
+ "aliases": [
+  "matter:2021-07-13-21-668"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2021-07-13-21-668-86ee332a",
+  "kind": "matter",
+  "name": "County Fire Chief will discuss and seek direction regarding available options for additional fire suppression equipment.",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2021-07-13",
+   "file": "21-668",
+   "merged_alias_ids": [
+    "matter:2021-07-13-21-668"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=2919&GUID=D272522F-749E-4697-9C77-F9D6D613A94A"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15580",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:141692f5b7923435366264c6d879b36f8cb74802769e852c7a7967dad7697b23",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06181",
+     "name": "board_action_recorded",
+     "path": "graph/fact/c4/fact-r2evote-06181-c437704b.json",
+     "edge_id": "edge:cd94a2e6bb8ec351a0b5252d59fc10a430560c69f328eebc8c3863b4d4c8e967",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06182",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/b3/fact-r2evote-06182-b38a0e40.json",
+     "edge_id": "edge:447590735f00fd76a1d639e6cb7c8189a8d58f490e9c441006fd18bd47e54cc7",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:b5546e3c4b05e48f85f3f33a419814506ac2cedfe8fd7ebad1e2353687ba22ae",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:521e0c74c07792cd4be7f455865994fb6c10ba6114783e05d7c01f168b2be772",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

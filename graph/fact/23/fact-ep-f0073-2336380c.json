@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0073",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/23/fact-ep-f0073-2336380c.md",
+ "json": "graph/fact/23/fact-ep-f0073-2336380c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/23/fact-ep-f0073-2336380c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0073",
+  "name": "press_story_published",
+  "observed_at": "2022-02-27",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10243",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "San Francisco Chronicle published 'A wealthy family’s plans for a Napa vineyard have exploded into controversy' (2022-02-27)",
+  "src": "https://www.sfchronicle.com/food/wine/article/Walt-Ranch-Napa-vineyard-16949152.php/ | MASTER-stories.tsv S044; Topic: Walt Ranch",
+  "subject": "project:walt-ranch",
+  "text": "San Francisco Chronicle published 'A wealthy family’s plans for a Napa vineyard have exploded into controversy' (2022-02-27)",
+  "type": "fact",
+  "value": {
+   "date": "2022-02-27",
+   "grade": "SOURCED",
+   "id": "EP-F0073",
+   "object": "San Francisco Chronicle published 'A wealthy family’s plans for a Napa vineyard have exploded into controversy' (2022-02-27)",
+   "predicate": "press_story_published",
+   "source": "https://www.sfchronicle.com/food/wine/article/Walt-Ranch-Napa-vineyard-16949152.php/ | MASTER-stories.tsv S044; Topic: Walt Ranch",
+   "subject": "project:walt-ranch"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "project:walt-ranch",
+     "name": "Walt Ranch",
+     "path": "graph/project/project-walt-ranch-c9d84eef.json",
+     "edge_id": "edge:cd6834ae048b63e19b62dcc96a28da7dfd86217ff4731554d9a004ed7eae3437",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

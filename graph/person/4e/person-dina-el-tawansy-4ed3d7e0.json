@@ -1,0 +1,112 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:dina-el-tawansy",
+ "type": "person",
+ "name": "Dina El-Tawansy",
+ "md": "graph/person/4e/person-dina-el-tawansy-4ed3d7e0.md",
+ "json": "graph/person/4e/person-dina-el-tawansy-4ed3d7e0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/4e/person-dina-el-tawansy-4ed3d7e0.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:dina-el-tawansy",
+  "kind": "person",
+  "name": "Dina El-Tawansy",
+  "props": {
+   "appearances_stories": "3",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B6-011"
+    ],
+    "degree_out": [
+     {
+      "name": "Caltrans",
+      "rel": "director / employer",
+      "source_url": "http://dot.ca.gov/about-caltrans/executive-biographies/director"
+     },
+     {
+      "name": "Caltrans District 4",
+      "rel": "former district director",
+      "source_url": "http://dot.ca.gov/about-caltrans/executive-biographies/director"
+     }
+    ],
+    "interests": [],
+    "links": [
+     {
+      "title": "Caltrans official executive biography: Dina El-Tawansy, 35th Director of Caltrans (appointed by Gov. Newsom, sworn in July 1, 2025); previously the first woman Director of Caltrans District 4 (Bay Area, incl. Napa)",
+      "type": "official_site",
+      "url": "http://dot.ca.gov/about-caltrans/executive-biographies/director"
+     },
+     {
+      "title": "Caltrans news release 2025-009: director appointment",
+      "type": "official_site",
+      "url": "https://dot.ca.gov/news-releases/news-release-2025-009"
+     },
+     {
+      "title": "Mineta Transportation Institute: trustee biography (trustee term 2025-2028)",
+      "type": "other",
+      "url": "https://transweb.sjsu.edu/Dina-El-Tawansy"
+     }
+    ],
+    "searches": [
+     "Dina El-Tawansy Caltrans District 4 director MTC"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:134",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "director / employer": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:caltrans",
+     "name": "Caltrans",
+     "path": "graph/agency/agency-caltrans-44aeff9b.json",
+     "edge_id": "edge:dd6e937a0008a6a92246c3eb6c1ed1c70046f7cde39c70b9c3a41fad29a332a3",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "former district director": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Caltrans District 4",
+     "name": "Caltrans District 4",
+     "path": "graph/entity/caltrans-district-4-ef4a1ab4.json",
+     "edge_id": "edge:1c8adfef838b9dcce38c22fd9d3d1704f2ad0e2152f9adbdd7d040e2f3f39041",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "director": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:caltrans",
+     "name": "Caltrans",
+     "path": "graph/agency/agency-caltrans-44aeff9b.json",
+     "edge_id": "edge:3fffd4a96f9f8e8bf3618b530e11d2e131d51dcdf1f8513dac852661e07fd9e1",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ }
+}

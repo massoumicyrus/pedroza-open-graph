@@ -1,0 +1,88 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-turnberry-airport-holdings-llc",
+ "type": "company",
+ "name": "Turnberry Airport Holdings, LLC",
+ "md": "graph/company/company-turnberry-airport-holdings-llc-ce1d27db.md",
+ "json": "graph/company/company-turnberry-airport-holdings-llc-ce1d27db.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-turnberry-airport-holdings-llc-ce1d27db.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company-turnberry-airport-holdings-llc",
+  "kind": "company",
+  "name": "Turnberry Airport Holdings, LLC",
+  "props": {
+   "note": "Florida LLC, Sunbiz Document# L11000066717, incorporated Jun 7, 2011, active; 2013 annual report: principal place 19501 Biscayne Blvd Ste 400, Aventura, FL; authorized persons Jeffrey Soffer and Jacquelyn Soffer (MGRM); RA NRAI Services, Inc. dba Fontainebleau Aviation (Opa Locka). Operating as an airport landlord in 2025: City of Miami Resolution R-25-0274 (Jul 24, 2025) leases ~1,260 SF of TAH-owned hangar space at Opa Locka (14200 NW 42nd Ave) to the City for Miami PD aircraft storage at $7,500/month. Its Nov 14, 2024 federal disclosure lists affiliates Global Aerospace Inc., SkyserviceUS Florida LLC, ALIS IA Aviation LLC, Fontainebleau Development LLC. Defendant in Ventura Air Services v. TAH (S.D. Fla. 1:2024cv23579, filed Sep 17, 2024) — a ramp parking sub-license dispute.",
+   "sources": [
+    "lanes/laneA-history-ownership.md facts 54, 57"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1550",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "airport_landlord_opa_locka_2025": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-ventura-air-services",
+     "name": "Ventura Air Services, Inc.",
+     "path": "graph/company/company-ventura-air-services-a7561936.json",
+     "edge_id": "edge:f1d25252c68af2039c4cfa8bfc9c69b52901a8430dd41e34d4232c6e1c7dfb69",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00312",
+     "name": "abc_license_search",
+     "path": "graph/fact/68/fact-vm16-lanea-00312-683dc1b6.json",
+     "edge_id": "edge:fe4e61758e27594b490afea41c0e61d4439ae65e7882009b958c5202ae77268c",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "filed_affiliate_of": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "company-alis-ia-aviation-llc",
+     "name": "ALIS IA Aviation, LLC (guarantor, Skyservice lease)",
+     "path": "graph/company/company-alis-ia-aviation-llc-d19c16cd.json",
+     "edge_id": "edge:7935b76ac83d28f8a6ea978b590b13d6a208b0e5471cc5e560a69be0443f35cd",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "company-global-aerospace-inc",
+     "name": "Global Aerospace, Inc.",
+     "path": "graph/company/company-global-aerospace-inc-80b5a9c2.json",
+     "edge_id": "edge:7c066adf863d3685eff2d026be4a620a9acd76fea7719273bcf0f26a80bed61e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "company-skyserviceus-florida-llc",
+     "name": "SkyserviceUS Florida, LLC",
+     "path": "graph/company/company-skyserviceus-florida-llc-5d22f126.json",
+     "edge_id": "edge:fa824441db14f7530c31e8506fecb1bbabe8ad2a78f1b10c1a572d012405aa10",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

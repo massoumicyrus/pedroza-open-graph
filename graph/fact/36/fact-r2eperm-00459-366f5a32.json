@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00459",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/36/fact-r2eperm-00459-366f5a32.md",
+ "json": "graph/fact/36/fact-r2eperm-00459-366f5a32.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/36/fact-r2eperm-00459-366f5a32.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00459",
+  "name": "calag_site_latest_record",
+  "observed_at": "2023-02-09",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13107",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 6C-1 HEITZ QUARTZ CREEK VINEYARD; permit 2800707; permittee JACK NEAL & SON; permit_yr 2023; status Revised; version 3; effective 2023-02-09; expiry 2023-12-31; reported size 50 ACRES; geometry calc_acres 48.25686458; crop GRAPE, WINE; location 5445 SOLANO AVE; permit_num_site_id 28007076C-1; pk_permit 1164458; pk_site_id 12335486; version rows in service for this site: 6",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='6C-1' (latest of 6 version rows, live fetch 2026-11-16)",
+  "subject": "site:6C-1-HEITZ-QUARTZ-CREEK-VINEYARD",
+  "text": "site 6C-1 HEITZ QUARTZ CREEK VINEYARD; permit 2800707; permittee JACK NEAL & SON; permit_yr 2023; status Revised; version 3; effective 2023-02-09; expiry 2023-12-31; reported size 50 ACRES; geometry calc_acres 48.25686458; crop GRAPE, WINE; location 5445 SOLANO AVE; permit_num_site_id 28007076C-1; pk_permit 1164458; pk_site_id 12335486; version rows in service for this site: 6",
+  "type": "fact",
+  "value": {
+   "date": "2023-02-09",
+   "grade": "RECORD",
+   "id": "R2EPERM-00459",
+   "object": "site 6C-1 HEITZ QUARTZ CREEK VINEYARD; permit 2800707; permittee JACK NEAL & SON; permit_yr 2023; status Revised; version 3; effective 2023-02-09; expiry 2023-12-31; reported size 50 ACRES; geometry calc_acres 48.25686458; crop GRAPE, WINE; location 5445 SOLANO AVE; permit_num_site_id 28007076C-1; pk_permit 1164458; pk_site_id 12335486; version rows in service for this site: 6",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='6C-1' (latest of 6 version rows, live fetch 2026-11-16)",
+   "subject": "site:6C-1-HEITZ-QUARTZ-CREEK-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:6C-1-HEITZ-QUARTZ-CREEK-VINEYARD",
+     "name": "site:6C-1-HEITZ-QUARTZ-CREEK-VINEYARD",
+     "path": "graph/site/site-6c-1-heitz-quartz-creek-vineyard-d35bd7a0.json",
+     "edge_id": "edge:8f0eb1f24e6a61ff45cb915c72fc1ed75ea5b1cf3ec4c3903dd0a4ee905f9073",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,121 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G015",
+ "type": "proposed_evidence_acquisition",
+ "name": "Award-to-payment reconciliations",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g015-316787ba.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g015-316787ba.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g015-316787ba.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Auditor",
+  "domain": "Benefit allocation",
+  "id": "acquisition:G015",
+  "name": "Award-to-payment reconciliations",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:b1b509153aa2e9857caf54041a0fb70e8948ee9b80e34887870a78f5f8ec2452",
+  "provenance": [
+   {
+    "locator": "acquisitions/G015",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Award-to-payment reconciliations",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G015"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:napa-county:26-1537",
+     "name": "Original scope unavailable",
+     "path": "graph/public_records_request/request-napa-county-26-1537-85506b18.json",
+     "edge_id": "edge:11ac23fb370dbcff4c5812ea29f6be0afa4766ae0224303595acac8cb44780ad",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1560",
+     "name": "Zone One rates, franchise payments, audits and cross-agency allocation",
+     "path": "graph/public_records_request/request-napa-county-26-1560-a6eeec75.json",
+     "edge_id": "edge:7983bb4ec4dd0f841ad05f2dcdb9c3589c46c37cf48830e3d01968f98081b4a2",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:ab134a49993a814efb768f76582b19fcfbc4a62aa7df92ed01ade63cccd469dd",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:b1b509153aa2e9857caf54041a0fb70e8948ee9b80e34887870a78f5f8ec2452",
+     "name": "Source content b1b509153aa2",
+     "path": "graph/source_content/6f/sha256-b1b509153aa2e9857caf54041a0fb70e8948ee9b80e34887870a7-6fe63f33.json",
+     "edge_id": "edge:6737c5a976b626e35abd9b5ac99ea723f83ab093c49b3a370f4ce086824f3756",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-05",
+     "name": "City discretionary benefits, recipient and payment indexes, 2012–2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-05-8e6eddeb.json",
+     "edge_id": "edge:35781218992214e4b02574447e6519266c664fd0012e22fe46943180356a4857",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:city-of-napa:PX-26",
+     "name": "Napa Pipe City-side assignments, phase approvals and payments",
+     "path": "graph/public_records_request/request-city-of-napa-px-26-1c3397c4.json",
+     "edge_id": "edge:eed0c5e280c1b26f643550ee8053c766d29d858e5801a0e9681e8c703e907587",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1587",
+     "name": "County award, payment, entitlement and fee registers, 2015–2024",
+     "path": "graph/public_records_request/request-napa-county-26-1587-21c04083.json",
+     "edge_id": "edge:97ca431cd96f1f0132afdd1a1b139f2f9b8304802d790992094da32fb5c36eb1",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1591",
+     "name": "Napa Pipe implementation, assignments and actual reimbursements",
+     "path": "graph/public_records_request/request-napa-county-26-1591-bc6c6632.json",
+     "edge_id": "edge:cdca44cfc6efa6631e73ae4b77cc7eeeeeea8d70ac62a21411854781a43b5b1e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1592",
+     "name": "Meyers Nave agreement 170640B actual disbursements and public approvals",
+     "path": "graph/public_records_request/request-napa-county-26-1592-72e4bbcb.json",
+     "edge_id": "edge:ff0c6d9a920c7d790712b5443bd110f34ee8ed2310f2f5d216d02a00d57ce96f",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0920",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/7d/fact-eorg-0920-7df97c6d.md",
+ "json": "graph/fact/7d/fact-eorg-0920-7df97c6d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7d/fact-eorg-0920-7df97c6d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0920",
+  "name": "entity_type",
+  "observed_at": "2017-06-12",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5530",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Limited Liability Company",
+  "src": "https://www.bizapedia.com/eet-napa-llc.html | objects.jsonl id=org:eet-napa-llc props.sos_* (match=FOUND)",
+  "subject": "org:eet-napa-llc",
+  "text": "Limited Liability Company",
+  "type": "fact",
+  "value": {
+   "date": "2017-06-12",
+   "grade": "LEAD",
+   "id": "EORG-0920",
+   "object": "Limited Liability Company",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/eet-napa-llc.html | objects.jsonl id=org:eet-napa-llc props.sos_* (match=FOUND)",
+   "subject": "org:eet-napa-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:eet-napa-llc",
+     "name": "EET Napa, LLC",
+     "path": "graph/organization/5a/org-eet-napa-llc-5ac0d434.json",
+     "edge_id": "edge:6b3dbdcce115d79af43b6c3f957666e4e315c188d8518dd510a312d92d6e1d17",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

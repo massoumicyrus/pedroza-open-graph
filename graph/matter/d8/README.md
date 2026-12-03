@@ -1,0 +1,47 @@
+# matter, group d8
+
+43 objects.
+
+- [9:00 AM Recess to the Monticello Public Cemetery District (MPCD) special meeting (see MPCD Minutes).](matter-2017-11-07-9a-03b6c4e1-d8c8c71a.md) `matter:2017-11-07-9a-03b6c4e1`
+- [9:15 AM Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County special meeting (see IHSS Minutes).](matter-2019-01-08-9e-23f0808b-d83c66b3.md) `matter:2019-01-08-9e-23f0808b`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) special meeting (see NBRID Agenda).](matter-2020-09-22-9d-ee229880-d8219e8e.md) `matter:2020-09-22-9d-ee229880`
+- [Agricultural Commissioner/Sealer of Weights & Measures requests approval of and authorization for the](matter-2016-05-10-6d-f04225fa-d84b8814.md) `matter:2016-05-10-6d-f04225fa`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign renewals for the following revenue agreeme](matter-2018-07-24-6a-888cb66e-d816621f.md) `matter:2018-07-24-6a-888cb66e`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 17014](matter-2018-10-09-6e-73fa944f-d839f8cf.md) `matter:2018-10-09-6e-73fa944f`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 17014](matter-2022-11-08-22-1929-a6398cae-d82380e9.md) `matter:2022-11-08-22-1929-a6398cae`
+- [Approve a Budget Amendment to increase appropriations in Community Grants with use of fund balance to allow the Wildlife Conservation Commission to fund additio](matter-2024-08-20-24-1374-01280761-d8f6475d.md) `matter:2024-08-20-24-1374-01280761`
+- [Approve the Regular Meeting Minutes, the Special Joint Meeting Minutes, and Special Meeting Minutes](matter-2013-05-07-hist-8745-14250ae0-d822c74e.md) `matter:2013-05-07-hist-8745-14250ae0`
+- [California Supplemental Law Enforcement Funding Grant (SLESF Grant) for fiscal year 2012-2013](matter-2013-04-16-hist-8738-112603ae-d8fa86f5.md) `matter:2013-04-16-hist-8738-112603ae`
+- [Chief Information Officer requests the following actions related to Public Safety Radio Simulcast system engineering: 1. A waiver of competitive bidding require](matter-2016-09-20-6g-d0599318-d88ab962.md) `matter:2016-09-20-6g-d0599318`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 Case)](matter-2022-04-05-22-725-d9cb6699-d8dd3a56.md) `matter:2022-04-05-22-725-d9cb6699`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: Napa County v. Klamath Holdings, Inc., Napa County Superior ](matter-2016-06-07-15c-129c48c3-d80401fe.md) `matter:2016-06-07-15c-129c48c3`
+- [CONFERENCE WITH LEGAL COUNSEL - POTENTIAL INITIATION OF LITIGATION Potential initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 matt](matter-2022-01-25-22-230-921d7d32-d8eaebf9.md) `matter:2022-01-25-22-230-921d7d32`
+- [County Executive Officer and County Counsel will provide a report on a pending future agenda item requested by Supervisor Dillon at the Board meeting of March 8](matter-2022-03-22-22-569-b61e1e6c-d839ec31.md) `matter:2022-03-22-22-569-b61e1e6c`
+- [County Executive Officer requests adoption of a resolution appointing Bruce Barge to the Napa County Resource Conservation District (RCD) Board of Directors in ](matter-2021-11-02-21-1184-676e9125-d83ef50d.md) `matter:2021-11-02-21-1184-676e9125`
+- [County Executive Officer requests reappointments of Richard Feldstein, representing the Chair of the Board of Supervisors, and James V. Jones, representing the ](matter-2016-01-05-6k-9fbbd830-d80d3b1d.md) `matter:2016-01-05-6k-9fbbd830`
+- [County Executive Officer requests the reappointment of Kimberly Richard to the Napa County Dangerous Animal Hearing Panel representing Regular Member with the t](matter-2022-04-05-22-671-9d26c75f-d8bb9c98.md) `matter:2022-04-05-22-671-9d26c75f`
+- [County Executive Officer, on behalf of the Sheriff, District Attorney, and Registrar of Voters, requests discussion and possible action regarding AB 759 (McCart](matter-2021-07-13-21-606-4abc69b7-d81992d2.md) `matter:2021-07-13-21-606-4abc69b7`
+- [Designation of Applicant's Agent for Federal and State Financial Assistance](matter-2014-10-07-hist-11413-f194273d-d898da39.md) `matter:2014-10-07-hist-11413-f194273d`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign the following agreements in order to provide ca](matter-2023-06-27-23-1098-9a6e6ed9-d812895c.md) `matter:2023-06-27-23-1098-9a6e6ed9`
+- [Director of Human Resources and Sheriff request adoption of a Resolution amending the Departmental Allocation List for Sheriff’s Office by adding one 1.0 full-t](matter-2022-03-22-22-544-144cb671-d85caca6.md) `matter:2022-03-22-22-544-144cb671`
+- [Director of Library Services and Community Outreach requests the following: 1. Board to accept and instruct the Clerk of the Board to file the quarterly report ](matter-2022-04-19-22-644-503cf60e-d8d4f2f6.md) `matter:2022-04-19-22-644-503cf60e`
+- [Director of Planning, Building and Environmental Services will provide information regarding the Local Agency Formation Commission's (LAFCO) Draft Countywide Wa](matter-2020-09-15-10b-416eaf0f-d833bab9.md) `matter:2020-09-15-10b-416eaf0f`
+- [Director of Public Works requests the following actions regarding repairs to Silverado Trail due to damage caused during the October 24/25, 2021 storm, which we](matter-2021-11-02-21-1183-705fe6af-d81976d6.md) `matter:2021-11-02-21-1183-705fe6af`
+- [Director of Public Works requests the following actions regarding the Juvenile Justice Center Fencing project (4/5 vote required): 1. Creation of a new Capital ](matter-2022-09-27-22-1746-0a4a4806-d886bb89.md) `matter:2022-09-27-22-1746-0a4a4806`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance document that authorizes the District ](matter-2021-12-07-21-1289-dd3ce5e2-d89b76a2.md) `matter:2021-12-07-21-1289-dd3ce5e2`
+- [matter:2017-01-10-6H](matter-2017-01-10-6h-d8e6555a.md) `matter:2017-01-10-6H`
+- [matter:2017-08-01-6S](matter-2017-08-01-6s-d8da8b40.md) `matter:2017-08-01-6S`
+- [matter:2018-06-12-6R](matter-2018-06-12-6r-d8f2abb0.md) `matter:2018-06-12-6R`
+- [matter:2018-09-25-6L](matter-2018-09-25-6l-d8d1b3b5.md) `matter:2018-09-25-6L`
+- [matter:2019-06-18-6JJ](matter-2019-06-18-6jj-d8b3b171.md) `matter:2019-06-18-6JJ`
+- [matter:2023-03-14-23-0399](matter-2023-03-14-23-0399-d84c1ac3.md) `matter:2023-03-14-23-0399`
+- [matter:2023-05-02-23-0695-801dbf6b](matter-2023-05-02-23-0695-801dbf6b-d82de6cc.md) `matter:2023-05-02-23-0695-801dbf6b`
+- [matter:2023-05-16-23-0745](matter-2023-05-16-23-0745-d8ca5fa2.md) `matter:2023-05-16-23-0745`
+- [matter:2024-07-23-24-868-e5bf7be5](matter-2024-07-23-24-868-e5bf7be5-d83b9a4f.md) `matter:2024-07-23-24-868-e5bf7be5`
+- [matter:2024-08-06-24-1284-99923882](matter-2024-08-06-24-1284-99923882-d8d12f0c.md) `matter:2024-08-06-24-1284-99923882`
+- [matter:2024-12-17-24-2048-e9d6c342](matter-2024-12-17-24-2048-e9d6c342-d80116d4.md) `matter:2024-12-17-24-2048-e9d6c342`
+- [MEMORANDUM OF UNDERSTANDING (MOU) FOR FOOD RECOVERY INSPECTIONS REQUESTED ACTION: Approval and authorization for Agency Manager to sign a MOU for Napa County Pl](matter-2024-10-21-24-1815-9cf09692-d8c9a071.md) `matter:2024-10-21-24-1815-9cf09692`
+- [Napa County Advisory Board on Alcohol and Drug Programs to present its annual report. Advisory Board Chair Debbie Peecook and Deputy Director Health and Human S](matter-2015-03-03-9a-d3a22db6-d8a672f9.md) `matter:2015-03-03-9a-d3a22db6`
+- [Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation.](matter-2020-03-10-4b-5906a89e-d826e635.md) `matter:2020-03-10-4b-5906a89e`
+- [Presentation of a retirement proclamation to Napa Police Lt. Debbie Peecook in recognition of her 30 years of service. Presented proclamation.](matter-2016-01-12-4a-91b14531-d893f86f.md) `matter:2016-01-12-4a-91b14531`
+- [Recess to the Silverado Community Services District (SCSD) meeting (See SCSD Minutes).](matter-2016-04-05-9b-c362395d-d86ee719.md) `matter:2016-04-05-9b-c362395d`

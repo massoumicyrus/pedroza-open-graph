@@ -1,0 +1,129 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:louis-m-martini",
+ "type": "organization",
+ "name": "Louis M. Martini Winery",
+ "md": "graph/organization/63/org-louis-m-martini-6316f78e.md",
+ "json": "graph/organization/63/org-louis-m-martini-6316f78e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/63/org-louis-m-martini-6316f78e.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:louis-m-martini",
+  "kind": "organization",
+  "name": "Louis M. Martini Winery",
+  "props": {
+   "note": "St. Helena winery (built 1933); owned by E. & J. Gallo since 2002; large-scale event venue",
+   "props": {
+    "note": "St. Helena winery (built 1933); owned by E. & J. Gallo since 2002; large-scale event venue",
+    "source": "vm-round/vm03-donor-network/objects.jsonl (VM 03 phase 2 supply)"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:900",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00394166",
+     "name": "CA ABC License 00394166 (E. & J. GALLO WINERY)",
+     "path": "graph/license/99/license-abc-00394166-993e456c.json",
+     "edge_id": "edge:6b1107ef8dfb7d8a5c67ccd6c0cc07ba6981c04b83725f0e05d922d1dd8ca6b4",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:AT-11-F040",
+     "name": "accrual_question_resolved",
+     "path": "graph/fact/2d/fact-at-11-f040-2da1166a.json",
+     "edge_id": "edge:bff4ce0a91c5f6efc5df08b96042c4de8306a988bb4d1a8ae421aece89e58dc2",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:AT-11-F052",
+     "name": "schedule_f_mechanics_refined",
+     "path": "graph/fact/d1/fact-at-11-f052-d1da6b8b.json",
+     "edge_id": "edge:0bee15cc57cd2e5f019100d911423539e8b2bf084d8ffef3ecd527aef6a84257",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:F230",
+     "name": "campaign_payment",
+     "path": "graph/fact/dd/fact-f230-dd946186.json",
+     "edge_id": "edge:1642d36b39f4e334b3fa35f5eb9969d98de6766b0e31dc519a80ca883cdbfe8f",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:F265",
+     "name": "accrual_identity_grade",
+     "path": "graph/fact/39/fact-f265-39f66c49.json",
+     "edge_id": "edge:a6f6c6a4d4e0c5937ffbb0db1a2f7f90e531a145bc7f2aa5af16d7c6164d4952",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-01030",
+     "name": "holds_license",
+     "path": "graph/fact/db/fact-vm16-lanea-01030-dbc70d3c.json",
+     "edge_id": "edge:db77493196ee9e31b346bc4580645a34d46c3103b33da5bc4ac4a014e3b4aa07",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "owns": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:e-j-gallo-winery",
+     "name": "E. & J. Gallo Winery",
+     "path": "graph/company/company-e-j-gallo-winery-f572e569.json",
+     "edge_id": "edge:f4ccee8d2cdaee6826d11faf3cf0db778d94eead037c4d977c00e51dd86310e9",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "paid": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:64d663dfd992bb6ddef630dc5445facdeb320f13b0d40f738864ff985654d5a4",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "paid_venue": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:c12171fb38520bbcdc2d94bb067c969a414526dd97103b20ead9061f175beae3",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

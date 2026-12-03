@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0211",
+ "type": "fact",
+ "name": "press_claim_topic",
+ "md": "graph/fact/86/fact-ep-f0211-868aa28b.md",
+ "json": "graph/fact/86/fact-ep-f0211-868aa28b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/86/fact-ep-f0211-868aa28b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0211",
+  "name": "press_claim_topic",
+  "observed_at": "2024-09-25",
+  "predicate": "press_claim_topic",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10381",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Recursive media index",
+  "src": "https://garbageandgreednapavalley.com/press | MASTER-stories.tsv S136 Topic field",
+  "subject": "agency:fbi",
+  "text": "Recursive media index",
+  "type": "fact",
+  "value": {
+   "date": "2024-09-25",
+   "grade": "SOURCED",
+   "id": "EP-F0211",
+   "object": "Recursive media index",
+   "predicate": "press_claim_topic",
+   "source": "https://garbageandgreednapavalley.com/press | MASTER-stories.tsv S136 Topic field",
+   "subject": "agency:fbi"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:fbi",
+     "name": "FBI",
+     "path": "graph/agency/agency-fbi-38422a88.json",
+     "edge_id": "edge:bed76c80b785ec2cb844149a05c44b8b258c317d321bca2a6d32eb6a0a96fa0e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

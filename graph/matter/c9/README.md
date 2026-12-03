@@ -1,0 +1,48 @@
+# matter, group c9
+
+44 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes). .](matter-2017-04-04-9a-2b772ef1-c9decb40.md) `matter:2017-04-04-9a-2b772ef1`
+- [9:00 AM Recess to the Board of Equalization special meeting (see BOE Minutes).](matter-2017-01-10-9a-98bf14f3-c9834454.md) `matter:2017-01-10-9a-98bf14f3`
+- [9:00 AM Recess to the Silverado Community Services District (SCSD) meeting (see SCSD Minutes). I 9:00 AM Recess to the Monticello Public Cemetery District (MPCD](matter-2017-06-13-9h-6608e7bf-c98ad784.md) `matter:2017-06-13-9h-6608e7bf`
+- [9:45 AM](matter-2020-05-19-9c-3020e398-c9dc8e3b.md) `matter:2020-05-19-9c-3020e398`
+- [Accept and instruct Clerk of the Board to file the Napa Valley Tourism Improvement District Annual Report for Fiscal Year 2022-2023. (Fiscal Impact: None, Discr](matter-2024-06-25-24-1134-6753c5bb-c920ecbf.md) `matter:2024-06-25-24-1134-6753c5bb`
+- [Approval of plans and specifications for the “Measure T Yountville Cross Road, Finnell Road Paving Project,” RDS 24-10, and authorization to advertise for seale](matter-2024-03-26-24-433-42f1d43e-c9241dc7.md) `matter:2024-03-26-24-433-42f1d43e`
+- [Approve a Budget Amendment for Fiscal Year 2024-25 Measure A - Unincorporated Sub-Division totaling $2,758,262 to reimburse Public Works Measure A funded projec](matter-2024-12-03-24-1983-c11d42d3-c962f64a.md) `matter:2024-12-03-24-1983-c11d42d3`
+- [Approve and accept funding from the California Library Literacy Services (CLLS) in the amount of $38,887 for Fiscal Year 2024-2025, to continue implementing its](matter-2024-04-09-24-500-171ec20d-c90e7e51.md) `matter:2024-04-09-24-500-171ec20d`
+- [Approve and authorize to declare Asset No. 26901, 27019, 28018, and 28019 Holmatro Rescue Equipment, which are capital assets, as surplus and no longer required](matter-2024-02-06-24-30-16066aa7-c916f1cd.md) `matter:2024-02-06-24-30-16066aa7`
+- [Approve Regular Meeting Minutes](matter-2013-09-17-hist-9442-335fba19-c9e4383b.md) `matter:2013-09-17-hist-9442-335fba19`
+- [Chief Information Officer requests approval of and authorization for the Purchasing Agent to issue a purchase order for PeopleSoft software license fee from Ora](matter-2016-06-07-6s-5eefd49a-c91558d1.md) `matter:2016-06-07-6s-5eefd49a`
+- [Chief Probation Officer requests adoption of a Resolution amending the Napa County Committees, Commissions & Advisory Boards Article III, Section 1, Bylaws of t](matter-2023-04-04-23-0331-1f00ce9a-c9c3ba84.md) `matter:2023-04-04-23-0331-1f00ce9a`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 case)](matter-2018-09-11-15a-182a6820-c918ae4c.md) `matter:2018-09-11-15a-182a6820`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 Case)](matter-2020-01-07-15b-c83b1d33-c9e44af9.md) `matter:2020-01-07-15b-c83b1d33`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (One case) Closed ](matter-2015-09-22-15c-8a1bb289-c90ef5fc.md) `matter:2015-09-22-15c-8a1bb289`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (One case) Closed ](matter-2016-10-04-15b-46fcd131-c9417c0b.md) `matter:2016-10-04-15b-46fcd131`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Revenue Agreement No. 240034B with California D](matter-2023-09-26-23-1525-ac35816a-c92b017a.md) `matter:2023-09-26-23-1525-ac35816a`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-05-24-6l-9f9e2879-c9a2f52b.md) `matter:2016-05-24-6l-9f9e2879`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-05-24-6q-64a3e9c7-c97b1040.md) `matter:2016-05-24-6q-64a3e9c7`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Revenue Agreement No. 210401B with the City and County of San](matter-2021-09-14-21-597-50d2520d-c92c48ae.md) `matter:2021-09-14-21-597-50d2520d`
+- [Director of Library Services and Community Outreach requests the following: 1. Acceptance of a $20,000 donation from Friends of the Napa Library to support gues](matter-2021-08-24-21-801-77d5f163-c9949fb5.md) `matter:2021-08-24-21-801-77d5f163`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 170216B with Johnson Control Fire Protect](matter-2021-05-04-21-158-8a7d912d-c9987cb2.md) `matter:2021-05-04-21-158-8a7d912d`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 5 to Lease Agreement No.](matter-2015-06-23-6v-a48708c6-c9ea5e7f.md) `matter:2015-06-23-6v-a48708c6`
+- [Director of Public Works requests the following actions regarding the 2022 Annual Guardrail Repair, RDS 22-06: 1. Approval to create a new Roads CIP Project for](matter-2022-07-26-22-1315-df67545d-c9bcc9f5.md) `matter:2022-07-26-22-1315-df67545d`
+- [Interim County Executive Officer requests approval of and authorization for the Chair to sign Agreement No. 230385B with Workforce Development Board of Solano C](matter-2023-04-18-23-0595-accf9c60-c973fc24.md) `matter:2023-04-18-23-0595-accf9c60`
+- [matter:2015-08-25-3A](matter-2015-08-25-3a-c981dc95.md) `matter:2015-08-25-3A`
+- [matter:2016-02-02-9A](matter-2016-02-02-9a-c931881d.md) `matter:2016-02-02-9A`
+- [matter:2016-10-18-6y-558de473](matter-2016-10-18-6y-558de473-c99a628d.md) `matter:2016-10-18-6y-558de473`
+- [matter:2017-04-04-6O](matter-2017-04-04-6o-c9436822.md) `matter:2017-04-04-6O`
+- [matter:2017-06-13-6K](matter-2017-06-13-6k-c9ddbc7b.md) `matter:2017-06-13-6K`
+- [matter:2019-02-05-6B](matter-2019-02-05-6b-c98c7fbe.md) `matter:2019-02-05-6B`
+- [matter:2019-05-07-6X](matter-2019-05-07-6x-c926a4c2.md) `matter:2019-05-07-6X`
+- [matter:2019-06-18-6HH](matter-2019-06-18-6hh-c95d09a7.md) `matter:2019-06-18-6HH`
+- [matter:2020-10-06-6I](matter-2020-10-06-6i-c9fe528a.md) `matter:2020-10-06-6I`
+- [matter:2022-06-21-22-1206-eafa0877](matter-2022-06-21-22-1206-eafa0877-c93efb15.md) `matter:2022-06-21-22-1206-eafa0877`
+- [matter:2023-02-07-23-0149-2f94d704](matter-2023-02-07-23-0149-2f94d704-c9beef50.md) `matter:2023-02-07-23-0149-2f94d704`
+- [matter:2023-02-28-23-0244](matter-2023-02-28-23-0244-c95ee2d0.md) `matter:2023-02-28-23-0244`
+- [matter:2023-03-28-23-0518-868db18a](matter-2023-03-28-23-0518-868db18a-c9daef05.md) `matter:2023-03-28-23-0518-868db18a`
+- [matter:2023-06-06-23-0974](matter-2023-06-06-23-0974-c9808396.md) `matter:2023-06-06-23-0974`
+- [matter:2023-06-27-23-1076-ebe5ef8c](matter-2023-06-27-23-1076-ebe5ef8c-c9059ede.md) `matter:2023-06-27-23-1076-ebe5ef8c`
+- [matter:2026-03-24-26-91](matter-2026-03-24-26-91-c9d7c9b0.md) `matter:2026-03-24-26-91`
+- [Presentation of a Proclamation recognizing May 2024 as “Mental Health Awareness Month” in Napa County. (No Fiscal Impact)](matter-2024-05-07-24-396-7f87bfa2-c9f80675.md) `matter:2024-05-07-24-396-7f87bfa2`
+- [Second reading and adoption of Ordinance No. 1438 amending the following sections of Chapter 18.108 (Conservation Regulations) of Title 18 (Zoning) of the Napa ](matter-2019-04-09-6q-b9990607-c9235016.md) `matter:2019-04-09-6q-b9990607`
+- [Summary Abandonment and Sale of a Portion of Permanente Way as Excess Property from the Trancas Street/Highway 29 Interchange Project](matter-2014-07-22-hist-11257-092d8a7f-c9ca82a6.md) `matter:2014-07-22-hist-11257-092d8a7f`

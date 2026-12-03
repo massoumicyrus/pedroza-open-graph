@@ -159,10 +159,13 @@ def write_rows(name, rows):
 
 by_type = collections.defaultdict(list)
 for i in pub: by_type[objs[i].get('type') or 'untyped'].append(i)
+# types whose names differ only in punctuation (e.g. 'government body' / 'government_body') share one file
+by_file = collections.defaultdict(list)
+for t in by_type: by_file[slug(t)].append(t)
 type_files = {}
-for t in sorted(by_type):
-    n, names = write_rows('objects/' + slug(t), (objs[i] for i in by_type[t]))
-    type_files[t] = {'count': n, 'files': names}
+for fslug, ts in sorted(by_file.items()):
+    n, names = write_rows('objects/' + fslug, (objs[i] for i in sorted(i for t in ts for i in by_type[t])))
+    for t in ts: type_files[t] = {'count': len(by_type[t]), 'files': names}
 n_edges, edge_files = write_rows('edges', (edges[k] for k in sorted(edges)))
 n_alias, alias_files = write_rows('aliases', ({'alias_id': i, 'canonical_id': canonical(i),
                                                'identity_evidence': lobj[i].get('identity_evidence')} for i in aliases))

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EEDGE-F055",
+ "type": "fact",
+ "name": "filer_address_and_phone_are_firms",
+ "md": "graph/fact/64/fact-eedge-f055-6445d095.md",
+ "json": "graph/fact/64/fact-eedge-f055-6445d095.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/64/fact-eedge-f055-6445d095.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED (firm's published contact; FEC filings)",
+  "id": "fact:EEDGE-F055",
+  "name": "filer_address_and_phone_are_firms",
+  "observed_at": "2001-2023",
+  "predicate": "filer_address_and_phone_are_firms",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2179",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "org:bell-mcandrews-hiltachk-llp",
+  "src": "graph/objects.jsonl org:bell-mcandrews-hiltachk-llp props.note; FEC statements of organization | Bell firm object note; FEC filings (facts F153 set)",
+  "subject": "committee:1416219",
+  "text": "org:bell-mcandrews-hiltachk-llp",
+  "type": "fact",
+  "value": {
+   "date": "2001-2023",
+   "grade": "SOURCED (firm's published contact; FEC filings)",
+   "id": "EEDGE-F055",
+   "object": "org:bell-mcandrews-hiltachk-llp",
+   "predicate": "filer_address_and_phone_are_firms",
+   "source": "graph/objects.jsonl org:bell-mcandrews-hiltachk-llp props.note; FEC statements of organization | Bell firm object note; FEC filings (facts F153 set)",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:fd65555f763541fcc8783311d6cd093377388f2d7d58f43d9dc7fd318e89e817",
+     "evidence_status": "SOURCED (firm's published contact; FEC filings)"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

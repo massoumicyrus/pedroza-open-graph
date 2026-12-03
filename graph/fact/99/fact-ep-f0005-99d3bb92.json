@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0005",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/99/fact-ep-f0005-99d3bb92.md",
+ "json": "graph/fact/99/fact-ep-f0005-99d3bb92.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/99/fact-ep-f0005-99d3bb92.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0005",
+  "name": "press_story_published",
+  "observed_at": "2017-01-04",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10175",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "NorthBay biz published 'The Worth of Work' (2017-01-04)",
+  "src": "https://www.northbaybiz.com/2017/01/04/the-worth-of-work/ | MASTER-stories.tsv S003; Topic: Pedroza quoted as Board of Supervisors chairman on wages (non-probe)",
+  "subject": "agency-napa-county-board-of-supervisors",
+  "text": "NorthBay biz published 'The Worth of Work' (2017-01-04)",
+  "type": "fact",
+  "value": {
+   "date": "2017-01-04",
+   "grade": "SOURCED",
+   "id": "EP-F0005",
+   "object": "NorthBay biz published 'The Worth of Work' (2017-01-04)",
+   "predicate": "press_story_published",
+   "source": "https://www.northbaybiz.com/2017/01/04/the-worth-of-work/ | MASTER-stories.tsv S003; Topic: Pedroza quoted as Board of Supervisors chairman on wages (non-probe)",
+   "subject": "agency:napa-county-board-of-supervisors"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-board-of-supervisors",
+     "name": "Napa County Board of Supervisors",
+     "path": "graph/organization/3f/agency-napa-county-board-of-supervisors-3f43a9b1.json",
+     "edge_id": "edge:fb805a14208bed89a94a10d63aac2bff3c639d6c352387e884f42484e87e1140",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

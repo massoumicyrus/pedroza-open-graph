@@ -1,0 +1,50 @@
+# matter, group 43
+
+46 objects.
+
+- [8:00 AM](matter-2019-01-29-9a-9395fd47-43ac8e88.md) `matter:2019-01-29-9a-9395fd47`
+- [Acting Director of Human Resources and Director of Public Works request the adoption of a resolution amending the Table and Index of Classes and Departmental Al](matter-2015-09-15-6dd-e9516f99-43fc5505.md) `matter:2015-09-15-6dd-e9516f99`
+- [Approve and authorize Amendment No. 6 to Agreement No. 190183B with the law firm of Downey Brand, LLP to extend the term to June 30, 2026, for legal services an](matter-2024-06-25-24-911-e2891434-43e7bf1f.md) `matter:2024-06-25-24-911-e2891434`
+- [Auditor-Controller requests acceptance of the Financial Audit Report for Fiscal Year 2020-21 performed by Brown Armstrong, CPAs.](matter-2012-12-04-hist-8186-50de38b7-4308cf77.md) `matter:2012-12-04-hist-8186-50de38b7`
+- [Auditor-Controller requests adoption of a resolution establishing the Fiscal Year 2021-22 appropriation limit and revenues subject to the limit for the Lake Ber](matter-2021-09-28-21-829-74498833-4312bb23.md) `matter:2021-09-28-21-829-74498833`
+- [Auditor-Controller requests the Board accept and instruct the Clerk of the Board to file the quarterly report of gifts, bequests and donations received for the ](matter-2015-05-05-6t-dc4fe12b-4331c364.md) `matter:2015-05-05-6t-dc4fe12b`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 2344 Old Sonoma Road, Napa, California](matter-2019-01-29-15b-a5f82eda-43d83a9c.md) `matter:2019-01-29-15b-a5f82eda`
+- [County Executive Officer and Director of Housing and Intergovernmental Affairs requests the Board appoint Reinhard Fritz "Fred" Rijke to the Napa County Arts an](matter-2015-03-03-6p-336cbc0d-43bbade4.md) `matter:2015-03-03-6p-336cbc0d`
+- [County Executive Officer and Risk and Emergency Services Manager request approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 17](matter-2018-10-16-6l-8da380e9-43017db0.md) `matter:2018-10-16-6l-8da380e9`
+- [County Executive Officer requests authorization for out of state travel for Supervisor Diane Dillon to attend the National Association of Counties (NACo) 2022 A](matter-2022-06-07-22-1175-5d326df9-43f376dd.md) `matter:2022-06-07-22-1175-5d326df9`
+- [County Executive Officer requests the Board: 1. Authorize the Chair to sign a letter of designation to apply for the California Office of Small Business Advocat](matter-2022-03-08-22-276-b77d2c8f-43a83c34.md) `matter:2022-03-08-22-276-b77d2c8f`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-10-18-6d-161b6b7f-430f0aca.md) `matter:2016-10-18-6d-161b6b7f`
+- [Director of Housing and Intergovernmental Affairs, on behalf of the Napa Valley Community Foundation, requests that the Board of Supervisors recognize the new U](matter-2016-07-12-4a-f4b13c64-4334680a.md) `matter:2016-07-12-4a-f4b13c64`
+- [Director of Human Resources to introduce new County employees.](matter-2019-01-08-4a-7e465a90-438690d6.md) `matter:2019-01-08-4a-7e465a90`
+- [Director of Human Resources to introduce new County employees.](matter-2021-11-16-21-1212-f96db84a-4324b504.md) `matter:2021-11-16-21-1212-f96db84a`
+- [Director of Public Works requests adoption of a resolution authorizing the posting of performance security for the Incidental Take Permit and authorization for ](matter-2015-03-10-6e-7ca378ac-43a0d87d.md) `matter:2015-03-10-6e-7ca378ac`
+- [District Engineer requests rejection of all bids pursuant to Section 20150.9 of the Public Contract Code for the “Lift Station A - Sewer Collection Tank Replace](matter-2023-08-08-23-1282-08838992-437c1e19.md) `matter:2023-08-08-23-1282-08838992`
+- [District Manager requests approval of a Resolution making findings and declaring its intent to continue remote teleconference meetings pursuant to Government Co](matter-2013-09-17-hist-9441-e07e507b-43bcbd0d.md) `matter:2013-09-17-hist-9441-e07e507b`
+- [District Manager requests approval of and authorization for the Chairperson to sign Amendment No. 7 to Agreement No. 180057B (FC) (formerly 445 (FC)) with Napa ](matter-2021-07-20-21-648-30b44473-43034e21.md) `matter:2021-07-20-21-648-30b44473`
+- [matter:2015-02-10-10E](matter-2015-02-10-10e-43d15eb9.md) `matter:2015-02-10-10E`
+- [matter:2015-06-02-9B](matter-2015-06-02-9b-43580cdf.md) `matter:2015-06-02-9B`
+- [matter:2016-08-30-3A](matter-2016-08-30-3a-43e4d63a.md) `matter:2016-08-30-3A`
+- [matter:2017-01-31-9B](matter-2017-01-31-9b-43b8da39.md) `matter:2017-01-31-9B`
+- [matter:2017-02-07-6H](matter-2017-02-07-6h-431062b2.md) `matter:2017-02-07-6H`
+- [matter:2017-02-28-3A](matter-2017-02-28-3a-43f1d2f0.md) `matter:2017-02-28-3A`
+- [matter:2017-04-18-6N](matter-2017-04-18-6n-4351a49d.md) `matter:2017-04-18-6N`
+- [matter:2018-06-05-6N](matter-2018-06-05-6n-43fdc523.md) `matter:2018-06-05-6N`
+- [matter:2018-09-25-6J](matter-2018-09-25-6j-4380aa45.md) `matter:2018-09-25-6J`
+- [matter:2018-11-13-3A](matter-2018-11-13-3a-43c3dd0f.md) `matter:2018-11-13-3A`
+- [matter:2019-04-09-10A](matter-2019-04-09-10a-4383dd35.md) `matter:2019-04-09-10A`
+- [matter:2019-05-21-9D](matter-2019-05-21-9d-43df42bc.md) `matter:2019-05-21-9D`
+- [matter:2020-01-07-11A](matter-2020-01-07-11a-436fadd2.md) `matter:2020-01-07-11A`
+- [matter:2020-02-11-6CC](matter-2020-02-11-6cc-43276f0c.md) `matter:2020-02-11-6CC`
+- [matter:2020-06-09-6M](matter-2020-06-09-6m-43345e5a.md) `matter:2020-06-09-6M`
+- [matter:2020-08-18-9e-8ebe307c](matter-2020-08-18-9e-8ebe307c-4373ab0c.md) `matter:2020-08-18-9e-8ebe307c`
+- [matter:2020-12-08-6H](matter-2020-12-08-6h-437bdab5.md) `matter:2020-12-08-6H`
+- [matter:2021-10-19-21-953-a562b263](matter-2021-10-19-21-953-a562b263-43327fa7.md) `matter:2021-10-19-21-953-a562b263`
+- [matter:2023-12-05-23-1798-c69a11c8](matter-2023-12-05-23-1798-c69a11c8-43000754.md) `matter:2023-12-05-23-1798-c69a11c8`
+- [matter:2024-05-21-24-798](matter-2024-05-21-24-798-43702a89.md) `matter:2024-05-21-24-798`
+- [matter:2026-03-24-26-313](matter-2026-03-24-26-313-438dc90e.md) `matter:2026-03-24-26-313`
+- [Napa Villas Final Map](matter-2014-11-18-hist-11491-614b2e35-43d07e35.md) `matter:2014-11-18-hist-11491-614b2e35`
+- [PUBLIC HEARING 9:00 AM County Executive Officer requests the Board open the Fiscal Year 2022-23 Recommended Budget Hearings and accept: (See Fiscal Year 2022-23](matter-2022-06-13-22-1019-099a12bf-43b54cb1.md) `matter:2022-06-13-22-1019-099a12bf`
+- [Receive a presentation on the fire resiliency vision for Napa County and an analysis of current fire prevention efforts. (No Fiscal Impact)](matter-2024-05-07-24-763-4106d668-43ee2a3e.md) `matter:2024-05-07-24-763-4106d668`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (See LBRID Minutes).](matter-2016-07-12-9a-4ba0adec-4334e283.md) `matter:2016-07-12-9a-4ba0adec`
+- [Report on the City-County negotiations regarding Napa Pipe.](matter-2013-05-07-hist-8797-86688155-4332c87a.md) `matter:2013-05-07-hist-8797-86688155`
+- [SET MATTER 9:30 AM - Crop Report Agricultural Commissioner/Sealer of Weights and Measures to present the annual Crop Report for 2022.](matter-2023-05-16-23-0672-b2f46915-43a46089.md) `matter:2023-05-16-23-0672-b2f46915`

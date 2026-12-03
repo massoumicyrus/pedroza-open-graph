@@ -1,0 +1,102 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "native-task:T-0372",
+ "type": "native_task",
+ "name": "Pedroza AT-05 | Staff and Consultant Network",
+ "md": "graph/native_task/native-task-t-0372-00b490a4.md",
+ "json": "graph/native_task/native-task-t-0372-00b490a4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/native_task/native-task-t-0372-00b490a4.json",
+ "aliases": [],
+ "record": {
+  "case_snapshot_ref": "sha256:b9aa03ef07d0c3e9b1897f5dccbd0d435310e39a02836827cdc8abfed408350d",
+  "current_state": "open",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:25:41.385Z",
+    "previous_hash": "eca4df2525a87f8978269f54f51e2d0e2c7cab5561596cfc201b77dc324595f0",
+    "reason": "Reconcile current request and task evidence without changing underlying agency or native task states."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:26:38.118Z",
+    "previous_hash": "85060ed8a67ac9ef35e5ba8bd115a4328a2bef9222480a0ae7cf62b1ddb24238",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "native-task:T-0372",
+  "name": "Pedroza AT-05 | Staff and Consultant Network",
+  "native_id": "T-0372",
+  "owning_api": "/api/tasks/T-0372",
+  "owning_api_hash": "sha256:fa3ffb46bbba94ab6bfe11f80f7fe808f60d0d8a1cca3aebef58e495540cbd09",
+  "owning_api_verified_at": "2026-11-21T02:22:20Z",
+  "provenance": [
+   {
+    "locator": "T-0372",
+    "source_id": "source:build:native-tasks"
+   }
+  ],
+  "source": "build native task API",
+  "source_state_note": "Current state and November 20 evidence verified through the owning task API.",
+  "title": "Pedroza AT-05 | Staff and Consultant Network",
+  "type": "native_task",
+  "updated": "2026-11-21T02:22:16.286Z",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:039f0d1853dc789370f921ab76c4194d551b5b61acf971ad4e3b6230eab762d8",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:b9aa03ef07d0c3e9b1897f5dccbd0d435310e39a02836827cdc8abfed408350d",
+     "name": "Pedroza AT-05 | Staff and Consultant Network",
+     "path": "graph/source_content/31/sha256-b9aa03ef07d0c3e9b1897f5dccbd0d435310e39a02836827cdc8a-310364bb.json",
+     "edge_id": "edge:28b152dd1d4ba9bee4c3b8379c2761ce92230253a87565ba02ed02ed80adda4e",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "has_case_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d255466748c6ba0293c5652473c44e74ab31b3e41c3d677ad9df4c72576d1143",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "linked_to_native_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:AT-05",
+     "name": "Staff and Consultant Network",
+     "path": "graph/protocol_task/protocol-task-task-at-05-eaee18e3.json",
+     "edge_id": "edge:5895427c48ecdc1a0c47f7ee4fd284e29afb615376794fb6773e0120122cae48",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

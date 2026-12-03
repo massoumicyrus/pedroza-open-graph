@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2024-06-25-24-1053-506dc715",
+ "type": "matter",
+ "name": "Proclamation recognizing Mike Marcucci for his service and contributions as Fire Chief for Napa County. (No Fiscal Impact)",
+ "md": "graph/matter/89/matter-2024-06-25-24-1053-506dc715-89117e8d.md",
+ "json": "graph/matter/89/matter-2024-06-25-24-1053-506dc715-89117e8d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/89/matter-2024-06-25-24-1053-506dc715-89117e8d.json",
+ "aliases": [
+  "matter:2024-06-25-24-1053"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2024-06-25-24-1053-506dc715",
+  "kind": "matter",
+  "name": "Proclamation recognizing Mike Marcucci for his service and contributions as Fire Chief for Napa County. (No Fiscal Impact)",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2024-06-25",
+   "file": "24-1053",
+   "merged_alias_ids": [
+    "matter:2024-06-25-24-1053"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=9214&GUID=1FBE8939-CE11-4214-AF47-0881D562FBDC"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:17741",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:c96c272a1f3880907e3ab6b23c62d816f4edb6e8f00611298633318167f5f887",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-07000",
+     "name": "board_action_recorded",
+     "path": "graph/fact/11/fact-r2evote-07000-11fa7ade.json",
+     "edge_id": "edge:8b8b5cce3e9c4e0807f362dd468e690e373c2d854e6162304dd354ebe4f6149f",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-07001",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/e4/fact-r2evote-07001-e441ab7b.json",
+     "edge_id": "edge:b205ba73b9a3fca9db14c83d9572de059b3903990ce65a4582f310eca64d96f5",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3acc0f0e8664338e726456f47fef1a0550673a0a4051551cbe02e931d4141fbb",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:2315aa720a1a34548cb1112384353bae8f0a4f6162ce2cf5220fc8801b06f4db",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

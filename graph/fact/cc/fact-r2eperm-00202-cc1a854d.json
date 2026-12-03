@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00202",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/cc/fact-r2eperm-00202-cc1a854d.md",
+ "json": "graph/fact/cc/fact-r2eperm-00202-cc1a854d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/cc/fact-r2eperm-00202-cc1a854d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00202",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12850",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 8C-7S STAR I VINEYARD SCHOOL SITE; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 25 ACRES; geometry calc_acres 23.76403124; crop GRAPE, WINE; location 1101 RUTHERFORD CROSS ROAD; permit_num_site_id 28001918C-7S; pk_permit 1304664; pk_site_id 14866881; version rows in service for this site: 1",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191' AND site_id='8C-7S' (latest of 1 version rows, live fetch 2026-11-16)",
+  "subject": "site:8C-7S-STAR-I-VINEYARD-SCHOOL-SITE",
+  "text": "site 8C-7S STAR I VINEYARD SCHOOL SITE; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 25 ACRES; geometry calc_acres 23.76403124; crop GRAPE, WINE; location 1101 RUTHERFORD CROSS ROAD; permit_num_site_id 28001918C-7S; pk_permit 1304664; pk_site_id 14866881; version rows in service for this site: 1",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00202",
+   "object": "site 8C-7S STAR I VINEYARD SCHOOL SITE; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 25 ACRES; geometry calc_acres 23.76403124; crop GRAPE, WINE; location 1101 RUTHERFORD CROSS ROAD; permit_num_site_id 28001918C-7S; pk_permit 1304664; pk_site_id 14866881; version rows in service for this site: 1",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191' AND site_id='8C-7S' (latest of 1 version rows, live fetch 2026-11-16)",
+   "subject": "site:8C-7S-STAR-I-VINEYARD-SCHOOL-SITE"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:8C-7S-STAR-I-VINEYARD-SCHOOL-SITE",
+     "name": "site:8C-7S-STAR-I-VINEYARD-SCHOOL-SITE",
+     "path": "graph/site/site-8c-7s-star-i-vineyard-school-site-5ffc369b.json",
+     "edge_id": "edge:a8e1a0cbdbf89513acfcb6c9a29d74b5512797fdfb2be590be5e8557b573bedc",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

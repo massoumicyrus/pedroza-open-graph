@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0797",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/9e/fact-eorg-0797-9e42b559.md",
+ "json": "graph/fact/9e/fact-eorg-0797-9e42b559.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/9e/fact-eorg-0797-9e42b559.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0797",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5407",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "3507 WEST SAN JOSE AVE 203, FRESNO, CA, 93711",
+  "src": "https://www.bizapedia.com/rlm-enterprises-llc.html | objects.jsonl id=org:rlm-enterprises props.sos_* (match=AMBIGUOUS)",
+  "subject": "org:rlm-enterprises",
+  "text": "3507 WEST SAN JOSE AVE 203, FRESNO, CA, 93711",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0797",
+   "object": "3507 WEST SAN JOSE AVE 203, FRESNO, CA, 93711",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/rlm-enterprises-llc.html | objects.jsonl id=org:rlm-enterprises props.sos_* (match=AMBIGUOUS)",
+   "subject": "org:rlm-enterprises"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:rlm-enterprises",
+     "name": "RLM Enterprises",
+     "path": "graph/organization/dc/org-rlm-enterprises-dc072b48.json",
+     "edge_id": "edge:5213dca4c62da866d1f15c5a6dc1d9baea277545ec728ddc17aa173c4a76e01a",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

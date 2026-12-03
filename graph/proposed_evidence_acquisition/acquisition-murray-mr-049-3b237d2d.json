@@ -1,0 +1,98 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:murray:MR-049",
+ "type": "proposed_evidence_acquisition",
+ "name": "MR-049 — Entities",
+ "md": "graph/proposed_evidence_acquisition/acquisition-murray-mr-049-3b237d2d.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-murray-mr-049-3b237d2d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-murray-mr-049-3b237d2d.json",
+ "aliases": [],
+ "record": {
+  "case_record_ids": [
+   "correspondence:build:es_b8cb6105e21164b9593e",
+   "request:napa-county:26-1606",
+   "request:city-of-napa:26-641"
+  ],
+  "custodian": "CalRecycle / local enforcement agency",
+  "domain": "Entities",
+  "evidence_status": "workbook_plan_or_cross_reference",
+  "id": "acquisition:murray:MR-049",
+  "name": "MR-049 — Entities",
+  "overlap": "PX-20 already covers Clover Flat 2019–Nov 2026, and 26-1564 local Clover Flat records. Add other verified facilities; exclude water-rights, groundwater and hydrology work.",
+  "period": "2005–2026-11-13",
+  "previous_source_status": "CHECK",
+  "priority": "P2",
+  "provenance": [
+   {
+    "locator": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:1892635401:50",
+    "source_id": "source:sheet:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:1892635401"
+   }
+  ],
+  "purpose": "Original inventory 18/24; facility, landowner and operator remain distinct.",
+  "request_plan_id": "MR-049",
+  "route": "CalRecycle request: https://www2.calrecycle.ca.gov/Forms/ContactUs/PublicRecordsRequest\nNapa County LEA via CPRA: https://countyofnapa.nextrequest.com",
+  "scope": "Use SWIS facility IDs to obtain missing solid-waste permit applications/amendments, operator/ownership and responsible-party changes, closure/financial assurances, final inspection findings and corrective-action closeouts for NRWS/NCRWS and verified related facilities. Begin with existing public facility index; avoid unrelated sites.",
+  "source_row_id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:1892635401:50",
+  "source_status": "TRACKED REQUEST EMAILED; STATE CASE NUMBER PENDING · CalRecycle, 26-1606, 26-641",
+  "title": "MR-049 — Entities",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "correspondence:build:es_b8cb6105e21164b9593e",
+     "name": "Public Records Act Request — Napa Materials Diversion and Devlin Road permits 28-AA-0030 and 28-AA-0027 [Murray-CalRecycle]",
+     "path": "graph/outbound_message/correspondence-build-es-b8cb6105e21164b9593e-4c9521a0.json",
+     "edge_id": "edge:362efeced7d10c3140ee004949b45bfec4a4cb902514df3dd562680045e73de8",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:city-of-napa:26-641",
+     "name": "Named entities and matched affiliates: contracts, ownership, payments, permits and related correspondence",
+     "path": "graph/public_records_request/request-city-of-napa-26-641-1be88673.json",
+     "edge_id": "edge:26e09341c684c8615cf5c46f30964917f90589ad3210f69610157565a5d36cf1",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1606",
+     "name": "Named entities and matched affiliates: contracts, ownership, payments, permits and related correspondence",
+     "path": "graph/public_records_request/request-napa-county-26-1606-e4b8313c.json",
+     "edge_id": "edge:dbf794ea51b14a0035264ce6af5638f79ab75097079e0f0f668a5c379a431d06",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:c4e5ef6520da3d1d2f93ee3ad591b459e5e273365393a1d4a625a4dea2074d2e",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:build:es_b8cb6105e21164b9593e",
+     "name": "Public Records Act Request — Napa Materials Diversion and Devlin Road permits 28-AA-0030 and 28-AA-0027 [Murray-CalRecycle]",
+     "path": "graph/outbound_message/correspondence-build-es-b8cb6105e21164b9593e-4c9521a0.json",
+     "edge_id": "edge:a3acc431dc27313f633b52e9ca845f9cdef6c843de70b298839beb2e66f14964",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

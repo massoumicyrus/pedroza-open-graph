@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:calrecycle:Murray-CalRecycle",
+ "type": "public_records_request",
+ "name": "Public Records Act Request — Napa Materials Diversion and Devlin Road permits 28-AA-0030 and 28-AA-0027 [Murray-CalRecycle]",
+ "md": "graph/public_records_request/request-calrecycle-murray-calrecycle-12cee333.md",
+ "json": "graph/public_records_request/request-calrecycle-murray-calrecycle-12cee333.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-calrecycle-murray-calrecycle-12cee333.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "CalRecycle",
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-16T07:52:42.928Z",
+  "events": [
+   {
+    "at": "2026-11-14T00:03:49.000Z",
+    "correspondence_id": "correspondence:gmail:1a1d75e1748e3124",
+    "source_id": "gmail:secondary:1a1d75e1748e3124",
+    "type": "outbound_message"
+   }
+  ],
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:41.986Z",
+    "previous_hash": "61caad2b5c74d0af4d2ab430ca7cefdd5613b3777970732c74674475e247e04f",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:05:49.924Z",
+    "previous_hash": "b8547de347c9c03314775ba7f436856d459491dfb5546b9521643a1fda261f4b",
+    "reason": "Complete the self-explaining owner request and agency request register."
+   }
+  ],
+  "id": "request:calrecycle:Murray-CalRecycle",
+  "latest_observed_state": "Sent — provider message observed; agency case number not evidenced",
+  "latest_status_at": "2026-11-14T00:03:49.000Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a1d75e1748e3124",
+  "latest_status_evidence_ids": [],
+  "original_text": [
+   {
+    "correspondence_id": "correspondence:gmail:1a1d75e1748e3124",
+    "source_id": "correspondence:gmail:1a1d75e1748e3124",
+    "verification": "Sent or received CC provider message observed; public_text is a privacy-filtered transcription"
+   }
+  ],
+  "provenance": [
+   {
+    "locator": "Observed sent message or agency receipt; source correspondence linked separately",
+    "source_id": "correspondence:gmail:1a1d75e1748e3124"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1d75e1748e3124",
+    "evidence_status": "source_reported",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "released_document_ids": [],
+  "request_label_kind": "requester_reference_not_agency_number",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_status": "original_sent_text_available",
+  "status_reconciled_at": "2026-11-16T07:53:41.809Z",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1d75e1748e3124"
+  ],
+  "submission_state": "sent_message_verified",
+  "title": "Public Records Act Request — Napa Materials Diversion and Devlin Road permits 28-AA-0030 and 28-AA-0027 [Murray-CalRecycle]",
+  "tracking_id": "Murray-CalRecycle",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:779f5d7619faaa85d562837fdf5ba120efad4efedf714472fe238402c1b4a9df",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1d75e1748e3124",
+     "name": "Public Records Act Request — Napa Materials Diversion and Devlin Road permits 28-AA-0030 and 28-AA-0027 [Murray-CalRecycle]",
+     "path": "graph/outbound_message/correspondence-gmail-1a1d75e1748e3124-77c5023b.json",
+     "edge_id": "edge:0d8a64707a085240718aa2c1a194cca39b67c1b41dc2eb1fbb5d1a6a48c8bb3c",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:77d6ecb05788e15f8b20efc6f9d9a3700988f5f305fecacf8555b4e769a5e526",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

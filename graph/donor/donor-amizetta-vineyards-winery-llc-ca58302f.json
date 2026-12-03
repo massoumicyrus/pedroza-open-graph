@@ -1,0 +1,91 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:amizetta-vineyards-winery-llc",
+ "type": "donor",
+ "name": "Amizetta Vineyards Winery LLC",
+ "md": "graph/donor/donor-amizetta-vineyards-winery-llc-ca58302f.md",
+ "json": "graph/donor/donor-amizetta-vineyards-winery-llc-ca58302f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-amizetta-vineyards-winery-llc-ca58302f.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:amizetta-vineyards-winery-llc",
+  "kind": "donor",
+  "name": "Amizetta Vineyards Winery LLC",
+  "props": {
+   "note": "County committee donor; printed forms: Amizetta Vineyards Winery LLC"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:833",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:c5ee59257360f10c853fb4496adfcdab9fb05ab05259493e2a6afa39e68937a1",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:27cd179c105a13b2f9fba6265f7407c39bbc4a0b5557c00c117b46680dfb9fc6",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "temporal_proximity_90d": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "decision:airport-leases-2022-12-06",
+     "name": "Board awards Atlantic + Skyservice FBO leases (Pedroza absent)",
+     "path": "graph/decision/decision-airport-leases-2022-12-06-527be82a.json",
+     "edge_id": "edge:7a7d714884cdcd9a1aba0bca641f610f663a2bd591c0971f004aa53395a003a7",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision:uvwma-2022-10-17",
+     "name": "UVWMA Res. 22-06/22-07 franchise stock-sale consent, Pedroza presiding, AYE",
+     "path": "graph/decision/decision-uvwma-2022-10-17-4536b84a.json",
+     "edge_id": "edge:623a747af36c8e8d30fe4d906782eb3475c121081ee4e8bea2aefc8767af9776",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:aa116b22162ea65a7541e7fb52a5c65846d2a440a048912f8ca33cfc3e400128",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/2a/fact-sha256-aa116b22162ea65a7541e7fb52a5c65846d2a440a048912f-2aa7230f.json",
+     "edge_id": "edge:e658e251d0fba16bd7f938647c3b647dba8a9621940e0c2eb08333a6e887e16f",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

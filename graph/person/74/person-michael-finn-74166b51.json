@@ -1,0 +1,95 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:michael-finn",
+ "type": "person",
+ "name": "Michael Finn",
+ "md": "graph/person/74/person-michael-finn-74166b51.md",
+ "json": "graph/person/74/person-michael-finn-74166b51.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/74/person-michael-finn-74166b51.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:michael-finn",
+  "kind": "person",
+  "name": "Michael Finn",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9582",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company:poppy-bank",
+     "name": "Poppy Bank",
+     "path": "graph/company/company-poppy-bank-3ca43cd3.json",
+     "edge_id": "edge:7efdb3bb0ebf3c997e0d99cc5ba9cf550be0c4c707d5c0f3a06ee3f09eb2f758",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "org:big-poppy-holdings",
+     "name": "Big Poppy Holdings Inc",
+     "path": "graph/organization/49/org-big-poppy-holdings-49106e5e.json",
+     "edge_id": "edge:986f76b9b9fe0cb3246d55d3cf6930746eeabc72ff06f29acd7b6a9a5de34b17",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-00396",
+     "name": "officer_of",
+     "path": "graph/fact/6f/fact-eppl-00396-6f87e774.json",
+     "edge_id": "edge:490966d4edab75a0aabbe7cd440999fd84498533baa9828241ca74a603d05010",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00397",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/0a/fact-eppl-00397-0a099c7f.json",
+     "edge_id": "edge:9b08dd4e8ede8313b5c886f1740db47f23358fd89cfc0efd9950a5430d9ba6ad",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00398",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/39/fact-eppl-00398-399e679a.json",
+     "edge_id": "edge:5f244fa74cd0634a51e8469ab20cb69cc7ff2a05a226353606b41e073c6ad9c3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0063",
+     "name": "officer_of",
+     "path": "graph/fact/66/fact-f-s0063-669610ca.json",
+     "edge_id": "edge:24225c2ab91b1795d84e8f7e03b6cc0044ff0345d185fcc4dcb4e6b53024b107",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1180",
+     "name": "officer_of",
+     "path": "graph/fact/a9/fact-f-s1180-a95d2b46.json",
+     "edge_id": "edge:40c413440a7f6e89e0bdd3c9ddd7c29141cda6e71619c7dd8c8e33dcbe360795",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

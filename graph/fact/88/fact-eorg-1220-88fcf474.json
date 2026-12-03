@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1220",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/88/fact-eorg-1220-88fcf474.md",
+ "json": "graph/fact/88/fact-eorg-1220-88fcf474.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/88/fact-eorg-1220-88fcf474.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1220",
+  "name": "entity_type",
+  "observed_at": "1992-04-23",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5830",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Stock Corporation - General",
+  "src": "https://www.bizapedia.com/ghilotti-construction-company-inc.html | objects.jsonl id=company-ghilotti-construction props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company-ghilotti-construction",
+  "text": "Stock Corporation - General",
+  "type": "fact",
+  "value": {
+   "date": "1992-04-23",
+   "grade": "LEAD",
+   "id": "EORG-1220",
+   "object": "Stock Corporation - General",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/ghilotti-construction-company-inc.html | objects.jsonl id=company-ghilotti-construction props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company-ghilotti-construction"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-ghilotti-construction",
+     "name": "Ghilotti Construction Company",
+     "path": "graph/company/company-ghilotti-construction-d0d32f60.json",
+     "edge_id": "edge:ba11af38132ca30842e4e09a760d1dde13fbd4d5b8ac8e38f783bdb314f674bb",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

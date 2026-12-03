@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:F212",
+ "type": "fact",
+ "name": "nrws_ownership_link",
+ "md": "graph/fact/b1/fact-f212-b1ad8b33.md",
+ "json": "graph/fact/b1/fact-f212-b1ad8b33.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b1/fact-f212-b1ad8b33.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:F212",
+  "name": "nrws_ownership_link",
+  "observed_at": "",
+  "predicate": "nrws_ownership_link",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:308",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "UVDS held a 25% ownership interest in Napa Recycling & Waste Services",
+  "src": "UVWMA minutes, 2015-11-16, recording the City Recycling Manager's presentation (L4 §2.4)",
+  "subject": "company:upper-valley-disposal-service",
+  "text": "UVDS held a 25% ownership interest in Napa Recycling & Waste Services",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "PRIMARY",
+   "id": "F212",
+   "object": "UVDS held a 25% ownership interest in Napa Recycling & Waste Services",
+   "predicate": "nrws_ownership_link",
+   "source": "UVWMA minutes, 2015-11-16, recording the City Recycling Manager's presentation (L4 §2.4)",
+   "subject": "org:uvds"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:upper-valley-disposal-service",
+     "name": "Upper Valley Disposal Service",
+     "path": "graph/company/company-upper-valley-disposal-service-e7f8b462.json",
+     "edge_id": "edge:6dd200a9a8caf7ac4471c04d3c16d809e9f0e2ee068f101b811d728ba733d456",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

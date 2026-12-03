@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00368",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/2a/fact-r2eperm-00368-2a93d259.md",
+ "json": "graph/fact/2a/fact-r2eperm-00368-2a93d259.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2a/fact-r2eperm-00368-2a93d259.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00368",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13016",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 10C-8 MEEK; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 5 ACRES; geometry calc_acres 5.44604997; crop OLIVE, GRAPE, WINE; location 3861 SILVERADO TRAIL; permit_num_site_id 280050110C-8; pk_permit 1303504; pk_site_id 14829191; version rows in service for this site: 35",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='10C-8' (latest of 35 version rows, live fetch 2026-11-16)",
+  "subject": "site:10C-8-MEEK",
+  "text": "site 10C-8 MEEK; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 5 ACRES; geometry calc_acres 5.44604997; crop OLIVE, GRAPE, WINE; location 3861 SILVERADO TRAIL; permit_num_site_id 280050110C-8; pk_permit 1303504; pk_site_id 14829191; version rows in service for this site: 35",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00368",
+   "object": "site 10C-8 MEEK; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 5 ACRES; geometry calc_acres 5.44604997; crop OLIVE, GRAPE, WINE; location 3861 SILVERADO TRAIL; permit_num_site_id 280050110C-8; pk_permit 1303504; pk_site_id 14829191; version rows in service for this site: 35",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='10C-8' (latest of 35 version rows, live fetch 2026-11-16)",
+   "subject": "site:10C-8-MEEK"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:10C-8-MEEK",
+     "name": "site:10C-8-MEEK",
+     "path": "graph/site/site-10c-8-meek-76405a3c.json",
+     "edge_id": "edge:318a7d976ce485a1d456aeb314fc0984f0d0ac1eceb4dd30a07209192cd9ff6e",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

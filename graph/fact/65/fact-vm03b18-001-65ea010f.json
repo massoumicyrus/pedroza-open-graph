@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:vm03b18-001",
+ "type": "fact",
+ "name": "amendment_changes_no_transaction_line",
+ "md": "graph/fact/65/fact-vm03b18-001-65ea010f.md",
+ "json": "graph/fact/65/fact-vm03b18-001-65ea010f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/65/fact-vm03b18-001-65ea010f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:vm03b18-001",
+  "name": "amendment_changes_no_transaction_line",
+  "observed_at": "2026-11-11",
+  "predicate": "amendment_changes_no_transaction_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:21029",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Form 460 vs 460-A transaction grids are identical (74 lines each, 0 differences by Tran_ID on entity/amount/date). Schedule A $101,250.00 and Schedule E $101,200.00 rest on two identical transaction sets",
+  "src": "VM 03 batch 018, 2026-11-11 (batch-018.md; computed from portal-lines.tsv)",
+  "subject": "committee:1454118",
+  "text": "Form 460 vs 460-A transaction grids are identical (74 lines each, 0 differences by Tran_ID on entity/amount/date). Schedule A $101,250.00 and Schedule E $101,200.00 rest on two identical transaction sets",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-11",
+   "grade": "PRIMARY",
+   "id": "vm03b18-001",
+   "object": "Form 460 vs 460-A transaction grids are identical (74 lines each, 0 differences by Tran_ID on entity/amount/date). Schedule A $101,250.00 and Schedule E $101,200.00 rest on two identical transaction sets",
+   "predicate": "amendment_changes_no_transaction_line",
+   "source": "VM 03 batch 018, 2026-11-11 (batch-018.md; computed from portal-lines.tsv)",
+   "subject": "committee:anti-recall"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:ea58b24cd46f9d378bbd6ceea7b16dece45e2db8c0a7ed89b4d80c7aa0fb4c70",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,70 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "OVR-105",
+ "type": "entity",
+ "name": "OVR-105",
+ "md": "graph/entity/ovr-105-3a1c82f9.md",
+ "json": "graph/entity/ovr-105-3a1c82f9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/entity/ovr-105-3a1c82f9.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "OVR-105",
+  "kind": "entity",
+  "name": "OVR-105",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6762",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "entity",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "House Transportation & Infrastructure",
+     "name": "House Transportation & Infrastructure",
+     "path": "graph/entity/house-transportation-infrastructure-7430b8c7.json",
+     "edge_id": "edge:e378f5c3bf14825ba69e7040a7da44a42dfcc0d4ac2e08da4d2c8e1206e5d1c5",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EOVR-F0214",
+     "name": "holds_role",
+     "path": "graph/fact/e5/fact-eovr-f0214-e5160bee.json",
+     "edge_id": "edge:4633bb4713a66cc1e118bd2b47817fa6427bc7bef309cca8062e5b72c7bc7a2b",
+     "evidence_status": "INVENTORY-VERIFIED-2026-11-14"
+    },
+    {
+     "id": "fact:EOVR-F0215",
+     "name": "published_intake_route",
+     "path": "graph/fact/34/fact-eovr-f0215-34460623.json",
+     "edge_id": "edge:126b25ab18426b25a0213df53f5b3ad0b6eca4cd23600f5bc6828d8cdb460d50",
+     "evidence_status": "INVENTORY-VERIFIED-2026-11-14"
+    },
+    {
+     "id": "fact:R2EOVR-00008",
+     "name": "holds_role",
+     "path": "graph/fact/85/fact-r2eovr-00008-851e7c78.json",
+     "edge_id": "edge:547606b635f1304f1c190777b644b6b143af43c21e1c4b9bedcce229f9caa667",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ }
+}

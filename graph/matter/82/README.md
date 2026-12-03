@@ -1,0 +1,47 @@
+# matter, group 82
+
+43 objects.
+
+- [9:30 AM PUBLIC HEARING](matter-2020-06-16-9k-3a2e6557-82e4e6cc.md) `matter:2020-06-16-9k-3a2e6557`
+- [Adopt a Resolution to amend the Departmental Allocation List for the Public Works Department. (Fiscal Impact: $9,616 annual expense; General Fund; Budgeted; Dis](matter-2024-02-06-24-136-e35c988c-827f7f33.md) `matter:2024-02-06-24-136-e35c988c`
+- [Appoint Karen Lustig to the Napa County Commission on Aging to represent District 4 with term of office to commence immediately and expire on September 30, 2025](matter-2024-09-10-24-1338-3f42825c-82928598.md) `matter:2024-09-10-24-1338-3f42825c`
+- [Appropriate funds for the Main Street Boat Dock Project and Napa River Dredging Assessment District Formation Project](matter-2012-12-04-hist-8129-bb83641f-82173895.md) `matter:2012-12-04-hist-8129-bb83641f`
+- [Approve and authorize Amendment No. 3 to Agreement No. 220199B with Stanford Youth Solutions, dba Stanford Sierra Youth & Families for the term upon approval th](matter-2024-11-05-24-1689-db61cc78-820eed14.md) `matter:2024-11-05-24-1689-db61cc78`
+- [Auditor-Controller, Treasurer-Tax Collector and Assessor-Recorder-County Clerk request adoption of a Resolution superseding and replacing Resolution 2013-137, a](matter-2022-05-03-22-867-49991244-8202ba36.md) `matter:2022-05-03-22-867-49991244`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-06-06-15a-4dac5a17-826d2e33.md) `matter:2017-06-06-15a-4dac5a17`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to subdivision (b) of Government Code Section 54956.9: (One c](matter-2018-11-13-15a-d9b8f818-823b91f4.md) `matter:2018-11-13-15a-d9b8f818`
+- [County Executive Office/Director of Emergency Services requests the following actions regarding Homeland Security 2015 grant funding: Adopt a resolution approvi](matter-2016-12-06-6m-5a4a1475-8215e85f.md) `matter:2016-12-06-6m-5a4a1475`
+- [County Executive Officer and Chief Information Officer request the following: 1. Declare certain items of personal property as surplus and no longer required fo](matter-2022-06-21-22-523-851720a8-8219020e.md) `matter:2022-06-21-22-523-851720a8`
+- [County Executive Officer requests the appointment of Anthony Halstead, representing Trustee for the Board of Supervisors, to the Napa County Law Library Board o](matter-2021-06-22-21-571-28dd82d1-82ff9230.md) `matter:2021-06-22-21-571-28dd82d1`
+- [Design Review Permit for a 50 unit apartment complex at 2611 and 2617 First Street.](matter-2014-10-21-hist-11313-be9833fc-82b323de.md) `matter:2014-10-21-hist-11313-be9833fc`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign an Intergovernmental Agreement Regarding Transfer of Public F](matter-2019-07-09-6g-64c8161c-82525718.md) `matter:2019-07-09-6g-64c8161c`
+- [Director of Public Works requests the following actions related to certain Napa County Airport Lease Agreements: 1. Authorization for the Director of Public Wor](matter-2018-12-04-6j-1831d663-82fbe25c.md) `matter:2018-12-04-6j-1831d663`
+- [FRANCHISES' STATUS DISCUSSION AND POSSIBLE ACTION: Agency Manager and Company to provide an update concerning the implementation of franchises' activities.](matter-2024-12-16-24-2100-b2d20bb7-829e2051.md) `matter:2024-12-16-24-2100-b2d20bb7`
+- [Interim County Executive Officer and Director of Human Resources request adoption of a Resolution establishing a $1,600 Matching Employer Contribution for Manag](matter-2022-12-06-22-2107-655b8d66-829c32b1.md) `matter:2022-12-06-22-2107-655b8d66`
+- [matter:2015-08-11-9D](matter-2015-08-11-9d-829b7416.md) `matter:2015-08-11-9D`
+- [matter:2015-10-20-6i-d6c63df8](matter-2015-10-20-6i-d6c63df8-82fae199.md) `matter:2015-10-20-6i-d6c63df8`
+- [matter:2016-05-10-9F](matter-2016-05-10-9f-8266cf3c.md) `matter:2016-05-10-9F`
+- [matter:2017-05-09-6N](matter-2017-05-09-6n-8286cf1a.md) `matter:2017-05-09-6N`
+- [matter:2017-05-23-6E](matter-2017-05-23-6e-82cafcf4.md) `matter:2017-05-23-6E`
+- [matter:2017-08-01-6L](matter-2017-08-01-6l-82efd64d.md) `matter:2017-08-01-6L`
+- [matter:2017-09-26-6EE](matter-2017-09-26-6ee-825daa6b.md) `matter:2017-09-26-6EE`
+- [matter:2017-12-19-6U](matter-2017-12-19-6u-82a53db1.md) `matter:2017-12-19-6U`
+- [matter:2017-12-28-6D](matter-2017-12-28-6d-821d0327.md) `matter:2017-12-28-6D`
+- [matter:2018-03-20-6BB](matter-2018-03-20-6bb-82561629.md) `matter:2018-03-20-6BB`
+- [matter:2018-04-24-11A](matter-2018-04-24-11a-82c2a0f8.md) `matter:2018-04-24-11A`
+- [matter:2018-05-08-10A](matter-2018-05-08-10a-823da833.md) `matter:2018-05-08-10A`
+- [matter:2018-05-08-10D](matter-2018-05-08-10d-823df891.md) `matter:2018-05-08-10D`
+- [matter:2019-02-26-6R](matter-2019-02-26-6r-82318327.md) `matter:2019-02-26-6R`
+- [matter:2019-05-07-6T](matter-2019-05-07-6t-8276ba90.md) `matter:2019-05-07-6T`
+- [matter:2019-07-30-6f-569659e0](matter-2019-07-30-6f-569659e0-82886d5b.md) `matter:2019-07-30-6f-569659e0`
+- [matter:2019-10-15-6J](matter-2019-10-15-6j-82269a23.md) `matter:2019-10-15-6J`
+- [matter:2019-12-17-6Q](matter-2019-12-17-6q-82bd4b27.md) `matter:2019-12-17-6Q`
+- [matter:2020-06-16-6J](matter-2020-06-16-6j-826c7d0a.md) `matter:2020-06-16-6J`
+- [matter:2020-10-20-6Y](matter-2020-10-20-6y-82fe17c1.md) `matter:2020-10-20-6Y`
+- [matter:2021-08-10-21-589-5ab5e8d8](matter-2021-08-10-21-589-5ab5e8d8-82c1adf6.md) `matter:2021-08-10-21-589-5ab5e8d8`
+- [matter:2024-05-21-24-751-1a95b57a](matter-2024-05-21-24-751-1a95b57a-822870b7.md) `matter:2024-05-21-24-751-1a95b57a`
+- [matter:2024-06-25-24-915-80133b80](matter-2024-06-25-24-915-80133b80-82bcc5e6.md) `matter:2024-06-25-24-915-80133b80`
+- [Presentation of a proclamation to Larry Hyde, named the 2020 Grower of the Year by the Napa Valley Grape Growers.](matter-2020-07-14-4a-3153a471-82b0aef7.md) `matter:2020-07-14-4a-3153a471`
+- [PUBLIC HEARING 11:00 A.M. - 10 Minutes (Measure T Approvals) Director of Public Works requests consideration of the following resolutions for adoption related t](matter-2021-12-14-21-1294-47250a1f-82244d08.md) `matter:2021-12-14-21-1294-47250a1f`
+- [Recess to the Monticello Public Cemetery District (MPCD) meeting (See MPCD Minutes).](matter-2015-06-16-9h-ffbdb94e-82ea6f85.md) `matter:2015-06-16-9h-ffbdb94e`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2016-03-08-9c-b6262f06-82b04494.md) `matter:2016-03-08-9c-b6262f06`

@@ -1,0 +1,98 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "task:napa-assessor-response-scope-crosswalk-20261116",
+ "type": "task",
+ "name": "Resolve26-1607 response scope and authorization-form distinction",
+ "md": "graph/task/task-napa-assessor-response-scope-crosswalk-20261116-eb4939d6.md",
+ "json": "graph/task/task-napa-assessor-response-scope-crosswalk-20261116-eb4939d6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/task/task-napa-assessor-response-scope-crosswalk-20261116-eb4939d6.json",
+ "aliases": [],
+ "record": {
+  "as_of": "2026-11-16T11:47:45.804336+00:00",
+  "created_at": "2026-11-16T11:50:20.381Z",
+  "delivery_status": "County records include the 26-1607 response and the ownership-authorization form. The underlying requested building file and the scope mismatch remain outstanding.",
+  "fees_authorized_usd": 0,
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T11:50:27.473Z",
+    "previous_hash": "4575b8ec4b3cee8f3754ba0c26e1aff76eeba2334745f7e99ee5674b95c48a6c",
+    "reason": "Connect prepared coverage, tracker and gap evidence using existing canonical objects and relationship conventions"
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:21:58.812Z",
+    "previous_hash": "23d7bcbe65998978636038cee311e4f90e7f5b6512f86fbce1f790edc1463ed7",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "task:napa-assessor-response-scope-crosswalk-20261116",
+  "provenance": [
+   {
+    "basis": "Reconciled276 canonical request objects,145 prior inventory records,112 Dodd ledger scopes,18 exact portal submissions,tracked Recorder receipt and actual parcel replies",
+    "observed_at": "2026-11-16T11:47:45.804336+00:00",
+    "source_id": "task:napa-countywide-records-acquisition-2026-11-16"
+   }
+  ],
+  "result_ids": [
+   "request:napa-county:26-1607",
+   "document:nextrequest:napa-county:74101542"
+  ],
+  "spec": "Compare exact filed request/amendments/routing and agency reply. Preserve the section408 assertion as the agency position for specified building records, identify segregable public records and appropriate custodians, and keep the returned authorization form separate from substantive production. Do not claim owner consent or authorize fees.",
+  "state": "open",
+  "submissions_authorized": false,
+  "title": "Resolve26-1607 response scope and authorization-form distinction",
+  "type": "task",
+  "visibility": "public"
+ },
+ "out": {
+  "part_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "task:napa-countywide-records-acquisition-2026-11-16",
+     "name": "Napa County historical decision inventory and adversarial records audit",
+     "path": "graph/task/task-napa-countywide-records-acquisition-2026-11-16-faee2f8f.json",
+     "edge_id": "edge:014e80cd35828bf1e71f4847659d8ae92898b8e4bc37bbedef88cb8ac513ed10",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "document:napa-countywide-unsent-gap-supplements-20261116",
+     "name": "Napa precise residual acquisition supplements — submitted and unsent",
+     "path": "graph/document/2d/document-napa-countywide-unsent-gap-supplements-20261116-2db70721.json",
+     "edge_id": "edge:989246e5f1ed907c71c7ad5d96bd4eafb05ecaed35e79683de0ae32ee1cf1565",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "document:nextrequest:napa-county:74101542",
+     "name": "Authorization for agent 114-302c_rev 7-2025.pdf",
+     "path": "graph/document/f2/document-nextrequest-napa-county-74101542-f2838a7d.json",
+     "edge_id": "edge:a3082a6c36a8ffabd120d5f0a218c4bb2cfa1cd4ef86aeb7c5c5dcff0649de75",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "request:napa-county:26-1607",
+     "name": "AAB participation, financial disclosures, campaign filings and agency-held transaction support",
+     "path": "graph/public_records_request/request-napa-county-26-1607-01e0daaf.json",
+     "edge_id": "edge:a971bb9812479fde642568e2bf1e0818b43bf16bc6d9dd09bd5539de14943be4",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "request:napa-county:26-1616",
+     "name": "Vinedos parcel approvals and reported acreage near Walt Ranch",
+     "path": "graph/public_records_request/request-napa-county-26-1616-6077ffdf.json",
+     "edge_id": "edge:1ac217dbf5f6a888900068f93631a5eb4db13aefcf17051aa0f18199c8ef2335",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

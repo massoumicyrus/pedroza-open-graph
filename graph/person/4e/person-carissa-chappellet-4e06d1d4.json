@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:carissa-chappellet",
+ "type": "person",
+ "name": "Carissa Chappellet",
+ "md": "graph/person/4e/person-carissa-chappellet-4e06d1d4.md",
+ "json": "graph/person/4e/person-carissa-chappellet-4e06d1d4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/4e/person-carissa-chappellet-4e06d1d4.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:carissa-chappellet",
+  "kind": "person",
+  "name": "Carissa Chappellet",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9721",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:chappellet-winery",
+     "name": "Chappellet winery",
+     "path": "graph/company/company-chappellet-winery-e86804d4.json",
+     "edge_id": "edge:cb159bf6930a511294ca6fe4efb82f83929f4140c26175d713ffc544f04c9042",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-00722",
+     "name": "officer_of",
+     "path": "graph/fact/af/fact-eppl-00722-af39f22e.json",
+     "edge_id": "edge:f1bccc22e37281034959e3edc5406975c07a79ddd5127a4907bf1b7f8660b739",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00723",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/51/fact-eppl-00723-5193c29c.json",
+     "edge_id": "edge:350183bd7d7d13ee3a91a513ebe2048c95675e80cc74490f00c2e30e7a21e2a8",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0588",
+     "name": "officer_of",
+     "path": "graph/fact/27/fact-f-s0588-27d60c6d.json",
+     "edge_id": "edge:e30a34914eed2c1efd2998becde0f79daadc81da7df73a046fa2f5e02a5e6b1a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0589",
+     "name": "officer_of",
+     "path": "graph/fact/cd/fact-f-s0589-cd2c4f95.json",
+     "edge_id": "edge:9832b4b6b8e02e8af79bad1beb37748e5e9f69dd4bfa849ceefbcd9b2e6103e2",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

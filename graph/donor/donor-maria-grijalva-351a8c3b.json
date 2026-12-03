@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:maria-grijalva",
+ "type": "donor",
+ "name": "Maria Grijalva",
+ "md": "graph/donor/donor-maria-grijalva-351a8c3b.md",
+ "json": "graph/donor/donor-maria-grijalva-351a8c3b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-maria-grijalva-351a8c3b.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:maria-grijalva",
+  "kind": "donor",
+  "name": "Maria Grijalva",
+  "props": {
+   "note": "Senate committee donor (may duplicate a county donor object if name slug differs — reconciled in lanes pass)",
+   "occupation_employer": "PARALEGAL / MARTINEZ LAW GROUP"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:875",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:b566400f41ea8b78cb26016f8eedb6c86c3c7a7f8a902839d0d94de3b9cbe2e2",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:7af95afa89400a277a67252767b20c3293da38d52dd8dac294c75e3d2f013d74",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:fdcdc295b151b18d0fa675a6f616ac80cb039575c5607c718bc635fd3f301599",
+     "name": "gave_to_senate_committee_total",
+     "path": "graph/fact/59/fact-sha256-fdcdc295b151b18d0fa675a6f616ac80cb039575c5607c71-59d73b98.json",
+     "edge_id": "edge:6fb746b6c7bd1191b41859fdca04f9c7cf1a8acea68694f168d8d5ce0a65327b",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

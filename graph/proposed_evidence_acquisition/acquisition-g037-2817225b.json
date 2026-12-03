@@ -1,0 +1,87 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G037",
+ "type": "proposed_evidence_acquisition",
+ "name": "Vendor ID and legal-name resolution",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g037-2817225b.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g037-2817225b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g037-2817225b.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Purchasing",
+  "domain": "Entity control",
+  "id": "acquisition:G037",
+  "name": "Vendor ID and legal-name resolution",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:75f48927db8cf6a06b5cb36e1bd194ce112abb968b16992905113ee8cafff160",
+  "provenance": [
+   {
+    "locator": "acquisitions/G037",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Vendor ID and legal-name resolution",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G037"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:8ac8d7eaefc9e9b1c2241bbef32d9f9962cb6bb375d22b011f00b7b8ec8c998c",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:75f48927db8cf6a06b5cb36e1bd194ce112abb968b16992905113ee8cafff160",
+     "name": "Source content 75f48927db8c",
+     "path": "graph/source_content/26/sha256-75f48927db8cf6a06b5cb36e1bd194ce112abb968b16992905113-2648dd89.json",
+     "edge_id": "edge:9751108cd57931a7a3d44a864afdb14b61b028340dd4aed07af3d4e751b0aec9",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-05",
+     "name": "City discretionary benefits, recipient and payment indexes, 2012–2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-05-8e6eddeb.json",
+     "edge_id": "edge:e002ad72d868e49888b40de534b5c0eb878c2b26a88e8459034caed550231379",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1587",
+     "name": "County award, payment, entitlement and fee registers, 2015–2024",
+     "path": "graph/public_records_request/request-napa-county-26-1587-21c04083.json",
+     "edge_id": "edge:404be75e5eb73ed7d35058801d768c0d0348a96a42ae61d19be5c3d04bfef9ff",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1597",
+     "name": "Post-tenure County consulting contracts, payments and appointments",
+     "path": "graph/public_records_request/request-napa-county-26-1597-9f1507b2.json",
+     "edge_id": "edge:ae187c56d1150bef1dee81077be2554d7ea9b7f160ca536f549d1af2da80a466",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

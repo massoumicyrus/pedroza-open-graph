@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2024-04-09-24-459-5a10872a",
+ "type": "matter",
+ "name": "SET MATTER - 2:00 PM (Facilities Master Plan) Receive the Facilities Master Plan report prepared by Gensler and provide direction to staff. (No fiscal impact)",
+ "md": "graph/matter/bc/matter-2024-04-09-24-459-5a10872a-bcf70a53.md",
+ "json": "graph/matter/bc/matter-2024-04-09-24-459-5a10872a-bcf70a53.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/bc/matter-2024-04-09-24-459-5a10872a-bcf70a53.json",
+ "aliases": [
+  "matter:2024-04-09-24-459"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2024-04-09-24-459-5a10872a",
+  "kind": "matter",
+  "name": "SET MATTER - 2:00 PM (Facilities Master Plan) Receive the Facilities Master Plan report prepared by Gensler and provide direction to staff. (No fiscal impact)",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2024-04-09",
+   "file": "24-459",
+   "merged_alias_ids": [
+    "matter:2024-04-09-24-459"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=8620&GUID=A3C3CD15-DE72-47F4-82BA-04B04BAC6C23"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:17607",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:e9a9f6d04e3fb86aaa774c3c10f2dcc8bfbebcbf4e65011e13b35b16e2079169",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06950",
+     "name": "board_action_recorded",
+     "path": "graph/fact/e3/fact-r2evote-06950-e3b0432a.json",
+     "edge_id": "edge:9cc1a9dfb135303eb8171c228a6e33922d1e0abfc541e21dda0bf2da6d74f1f9",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06951",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/71/fact-r2evote-06951-71a93a80.json",
+     "edge_id": "edge:ccfa94aa7d15d7b3f2a3d02dcd0d8190e59525d02b6a58716d96ea4975178a7f",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:29ea31c8cfd3aa5a1e884e9d8cbdfe6bb9bdfc3f3bb58d80152deb5566e1dd22",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:1246df2362460f67ee4f70f3234e7f76d47296a768b2b9f1490bbc7ddd3ba1f9",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

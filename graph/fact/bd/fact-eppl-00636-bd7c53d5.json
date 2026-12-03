@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00636",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/bd/fact-eppl-00636-bd7c53d5.md",
+ "json": "graph/fact/bd/fact-eppl-00636-bd7c53d5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/bd/fact-eppl-00636-bd7c53d5.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00636",
+  "name": "officer_of",
+  "observed_at": "2005-11-21",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8997",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:zillow",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0433 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/zillow-inc.html",
+  "subject": "person:jeremy-wacksman",
+  "text": "company:zillow",
+  "type": "fact",
+  "value": {
+   "date": "2005-11-21",
+   "grade": "SOURCED",
+   "id": "EPPL-00636",
+   "object": "company:zillow",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0433 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/zillow-inc.html",
+   "subject": "person:jeremy-wacksman"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:jeremy-wacksman",
+     "name": "Jeremy Wacksman",
+     "path": "graph/person/7e/person-jeremy-wacksman-7e0099b1.json",
+     "edge_id": "edge:3678a5b5f79ad325110ec6d2be6944a7c136e0677cb35ac3b0f910741148ee1e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

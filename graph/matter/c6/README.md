@@ -1,0 +1,46 @@
+# matter, group c6
+
+42 objects.
+
+- [9:20 AM](matter-2019-05-14-9c-11e6204a-c60b07f8.md) `matter:2019-05-14-9c-11e6204a`
+- [Acceptance of the Financial Audit Report for Fiscal Year 2022-2023 performed by Brown Armstrong, CPAs. (No Fiscal Impact)](matter-2024-03-19-24-402-47a4841f-c683a8f8.md) `matter:2024-03-19-24-402-47a4841f`
+- [Adopt a Resolution authorizing the Treasurer-Tax Collector to perform, on behalf of the Board of Supervisors, any act required or authorized to be performed by ](matter-2024-10-29-24-1459-3e79e462-c62a9642.md) `matter:2024-10-29-24-1459-3e79e462`
+- [Agricultural Commissioner/Sealer of Weights and Measures to present the Annual Crop Report for 2015. Agricultural Commissioner/Sealer of Weights and Measures Gr](matter-2016-04-19-4d-4124d23c-c6b600aa.md) `matter:2016-04-19-4d-4124d23c`
+- [Approval of minutes from the June 25, 2024 regular meeting. (No Fiscal Impact)](matter-2024-07-09-24-927-07a9facb-c6443dd1.md) `matter:2024-07-09-24-927-07a9facb`
+- [Approve a Budget Amendment to increase appropriations for a new approved project funding of $1,288,815 for Project 20031 FEMA House Elevation Grant to partially](matter-2024-09-24-24-1057-13e4c094-c6d47b2a.md) `matter:2024-09-24-24-1057-13e4c094`
+- [Chief Information Officer, Director of Public Works, and County Executive Officer request the following actions related to the design and installation of upgrad](matter-2023-09-12-23-1256-04876ef6-c63a40ad.md) `matter:2023-09-12-23-1256-04876ef6`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2021-06-22-x-804f98b5-c65aafbe.md) `matter:2021-06-22-x-804f98b5`
+- [Director of Health and Human Services Agency (HHSA) requests adoption of a Resolution approving the County’s Mental Health Service Act (MHSA) Fiscal Year 2022-2](matter-2022-09-13-22-1628-e4a63862-c66f8c31.md) `matter:2022-09-13-22-1628-e4a63862`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-07-12-6h-d8ff28eb-c6ea6747.md) `matter:2016-07-12-6h-d8ff28eb`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the following agreements for the provision of outpatient medi](matter-2019-04-23-6i-ee38c439-c6fcc415.md) `matter:2019-04-23-6i-ee38c439`
+- [Director of Human Resources and County Executive Officer request adoption of two Resolutions for the following changes to the allocation list: 1. Add one (1.0) ](matter-2022-01-11-21-922-21d003d2-c61dddf1.md) `matter:2022-01-11-21-922-21d003d2`
+- [Director of Human Resources and Director of Health and Human Services request adoption of a resolution amending the Departmental Allocation Lists, as follows, e](matter-2015-04-21-6r-d1038e11-c6c7c549.md) `matter:2015-04-21-6r-d1038e11`
+- [Director of Human Resources requests adoption of a resolution amending the Table and Index of Classes, the Departmental Allocation List for PBES, and appropriat](matter-2017-01-24-6r-fde75dcb-c63a75a2.md) `matter:2017-01-24-6r-fde75dcb`
+- [Director of Human Resources requests adoption of a Resolution approving an adjustment for a certain management classifications, effective August 6, 2022.](matter-2022-09-13-22-1686-08ff3914-c6228d12.md) `matter:2022-09-13-22-1686-08ff3914`
+- [Director of Library Services and Community Outreach requests the following: 1. Authorization to accept a donation in the amount of $7,500 from the Victoria Coop](matter-2023-05-16-23-0694-f1e7fe2a-c602820f.md) `matter:2023-05-16-23-0694-f1e7fe2a`
+- [Director of Planning, Building and Environmental Services requests discussion and direction regarding the following as it relates to the 2023-2031 Sixth Cycle H](matter-2021-12-07-21-1292-afcadc5d-c6866334.md) `matter:2021-12-07-21-1292-afcadc5d`
+- [Director of Planning, Building and Environmental Services requests the following: Approval of and authorization for the Chair to sign the following grant agreem](matter-2015-06-23-6u-aace8570-c6678cb3.md) `matter:2015-06-23-6u-aace8570`
+- [Director of Public Works requests approval of a following Budget Transfer related to the design and repair of a carport structure damaged during 2020 LNU Comple](matter-2022-01-25-21-1450-ac8fdd31-c6d1e2f3.md) `matter:2022-01-25-21-1450-ac8fdd31`
+- [matter:2015-02-03-10B](matter-2015-02-03-10b-c667e07d.md) `matter:2015-02-03-10B`
+- [matter:2015-02-10-10A](matter-2015-02-10-10a-c6c5c4e4.md) `matter:2015-02-10-10A`
+- [matter:2016-06-13-15A](matter-2016-06-13-15a-c6ee19be.md) `matter:2016-06-13-15A`
+- [matter:2017-06-06-10D](matter-2017-06-06-10d-c65e8549.md) `matter:2017-06-06-10D`
+- [matter:2017-09-19-3A](matter-2017-09-19-3a-c634eeea.md) `matter:2017-09-19-3A`
+- [matter:2017-10-12-6Q](matter-2017-10-12-6q-c6e4806f.md) `matter:2017-10-12-6Q`
+- [matter:2018-10-23-9B](matter-2018-10-23-9b-c6c1ca23.md) `matter:2018-10-23-9B`
+- [matter:2019-02-26-6L](matter-2019-02-26-6l-c615a74d.md) `matter:2019-02-26-6L`
+- [matter:2019-06-04-6P](matter-2019-06-04-6p-c65d31d5.md) `matter:2019-06-04-6P`
+- [matter:2019-12-17-6P](matter-2019-12-17-6p-c6010a37.md) `matter:2019-12-17-6P`
+- [matter:2020-07-28-6G](matter-2020-07-28-6g-c6bd32b7.md) `matter:2020-07-28-6G`
+- [matter:2020-10-06-6M](matter-2020-10-06-6m-c6ac1bcf.md) `matter:2020-10-06-6M`
+- [matter:2020-11-10-6j-ac5e38ba](matter-2020-11-10-6j-ac5e38ba-c6a36253.md) `matter:2020-11-10-6j-ac5e38ba`
+- [matter:2021-08-17-21-645-1a8c5e8f](matter-2021-08-17-21-645-1a8c5e8f-c62cf155.md) `matter:2021-08-17-21-645-1a8c5e8f`
+- [matter:2022-09-13-22-1634-2f3536f8](matter-2022-09-13-22-1634-2f3536f8-c68ef3ce.md) `matter:2022-09-13-22-1634-2f3536f8`
+- [matter:2022-12-06-22-2122-e8db794e](matter-2022-12-06-22-2122-e8db794e-c662ecfe.md) `matter:2022-12-06-22-2122-e8db794e`
+- [matter:2023-03-14-23-0363](matter-2023-03-14-23-0363-c6ce1102.md) `matter:2023-03-14-23-0363`
+- [matter:2023-10-10-23-1465-24cd8648](matter-2023-10-10-23-1465-24cd8648-c6e44787.md) `matter:2023-10-10-23-1465-24cd8648`
+- [matter:2024-01-09-24-02-5bfe6bc3](matter-2024-01-09-24-02-5bfe6bc3-c64c6ea3.md) `matter:2024-01-09-24-02-5bfe6bc3`
+- [matter:2024-11-12-24-1840](matter-2024-11-12-24-1840-c67b44b5.md) `matter:2024-11-12-24-1840`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2019-09-17-15a-44a707e3-c6169a75.md) `matter:2019-09-17-15a-44a707e3`
+- [Response to 2013-14 Grand Jury Report item "VINE Management and Ridership"](matter-2014-05-20-hist-10661-1b16329e-c6185974.md) `matter:2014-05-20-hist-10661-1b16329e`
+- [Second Reading and Final Adoption of an Ordinance Pertaining to a Portion of Caymus Street](matter-2012-12-04-hist-8171-bad9a4b8-c6b8c3ce.md) `matter:2012-12-04-hist-8171-bad9a4b8`

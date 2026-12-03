@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:daniela-baz-n",
+ "type": "person",
+ "name": "Daniela Bazán",
+ "md": "graph/person/68/person-daniela-baz-n-689c6c61.md",
+ "json": "graph/person/68/person-daniela-baz-n-689c6c61.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/68/person-daniela-baz-n-689c6c61.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:daniela-baz-n",
+  "kind": "person",
+  "name": "Daniela Bazán",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9817",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:puertas-abiertas-community-resource-center",
+     "name": "Puertas Abiertas Community Resource Center",
+     "path": "graph/organization/03/organization-puertas-abiertas-community-resource-center-030409bc.json",
+     "edge_id": "edge:bdff20c3e943136976f4557c86dede360177999520ce811fb2000be9cf6f6ada",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00921",
+     "name": "officer_of",
+     "path": "graph/fact/4d/fact-eppl-00921-4d173421.json",
+     "edge_id": "edge:429b9ab4f2464c93d59777a533afcac5fc30427d2d77bc1aa893c921cf1dc007",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00922",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/ad/fact-eppl-00922-ad915af0.json",
+     "edge_id": "edge:8d2b23fe922dee1d69a59b989dc4b5492dd867adbd1afd5623d39234f9336e6d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0948",
+     "name": "officer_of",
+     "path": "graph/fact/d0/fact-f-s0948-d06dc973.json",
+     "edge_id": "edge:93796732a0f4305820dd53bd60c98ed2d4e73fd2c26764fef9fa89c2644cb239",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

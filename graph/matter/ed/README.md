@@ -1,0 +1,49 @@
+# matter, group ed
+
+45 objects.
+
+- [2013 Annual Report and Budget for the Oxbow Business Improvement Area; Schedule Public Hearing to Levy Assessments](matter-2013-05-21-hist-8786-0f35eda8-edd20498.md) `matter:2013-05-21-hist-8786-0f35eda8`
+- [9:00 AM](matter-2020-05-19-9a-795e6eea-edb139dc.md) `matter:2020-05-19-9a-795e6eea`
+- [Appointment of Arnulfo A. Solorio representing Napa Valley Farmworker Foundation on the Napa County Housing Commission with a term of office to commence immedia](matter-2024-02-06-24-207-a656c1f0-ed8b7df2.md) `matter:2024-02-06-24-207-a656c1f0`
+- [Approval of minutes from the December 2, 2024 special meeting and the December 3, 2024 regular meeting. (No Fiscal Impact)](matter-2024-12-17-24-938-295f18ff-edd1ae7a.md) `matter:2024-12-17-24-938-295f18ff`
+- [Chief Information Officer request the following: 1. Declare certain items of personal property as surplus and no longer required for public use; and 2. Authoriz](matter-2022-12-13-22-2223-715a2c79-ed7bbee9.md) `matter:2022-12-13-22-2223-715a2c79`
+- [Classification Specifications for Engineering Aide, Senior Engineering Aide, and Engineering Assistant](matter-2013-11-05-hist-9663-767b3104-ed5ad014.md) `matter:2013-11-05-hist-9663-767b3104`
+- [CONSENT ITEMS](matter-2021-06-22-x-275e8dd4-ed73af3d.md) `matter:2021-06-22-x-275e8dd4`
+- [County Executive Officer requests adoption of a resolution appointing Heather Ruiz as the](matter-2015-12-08-6j-2d21d5f1-ed78241a.md) `matter:2015-12-08-6j-2d21d5f1`
+- [County Executive Officer requests appointment of the following applicant to serve on the Napa County Child Care and Development Planning Council with the term o](matter-2018-06-19-6nn-71930223-ed855659.md) `matter:2018-06-19-6nn-71930223`
+- [Deputy County Fire Chief will provide information regarding measures taken to prepare for the current fire season and seek Board direction and possible action.](matter-2023-09-12-23-1523-93a8afde-ed6843c4.md) `matter:2023-09-12-23-1523-93a8afde`
+- [Director of Health and Human Services Agency (HHSA) requests approval of a Budget Adjustment increasing appropriations by $250,000 in Salaries and Benefits in t](matter-2022-06-21-22-1249-97087c82-ed90c3f1.md) `matter:2022-06-21-22-1249-97087c82`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 1 to Revenue Agreement No. 200126](matter-2022-11-08-22-1984-a6372ec2-ed1e469b.md) `matter:2022-11-08-22-1984-a6372ec2`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Revenue Agreement No. 230298B with Department o](matter-2023-02-07-22-1990-7d33ceeb-ed6be097.md) `matter:2023-02-07-22-1990-7d33ceeb`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-05-24-6i-1685966c-ed0ebc21.md) `matter:2016-05-24-6i-1685966c`
+- [Director of Human Resources and Director of Planning, Building, and Environmental Services request adoption of a Resolution amending the Table and Index of Clas](matter-2022-01-25-22-165-98b3e0c2-ed56fcb1.md) `matter:2022-01-25-22-165-98b3e0c2`
+- [Director of Human Resources to introduce new County employees.](matter-2019-09-10-4a-fd808efa-ed416cd4.md) `matter:2019-09-10-4a-fd808efa`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2017-12-05-4a-d55fd7f7-ed8d978a.md) `matter:2017-12-05-4a-d55fd7f7`
+- [Director of Public Works requests approval of the following actions related to earthquake repairs at the Historic Courthouse: 1. Authorization for the Chair to ](matter-2018-07-24-6d-e7bdb081-ed976cac.md) `matter:2018-07-24-6d-e7bdb081`
+- [Director of Public Works requests the Board take the following actions related to the "Therapeutic Childcare Center and Crisis Stabilization Services Center," P](matter-2016-09-13-6d-4a01829c-ed5f5af9.md) `matter:2016-09-13-6d-4a01829c`
+- [District Engineer requests adoption of a Resolution authorizing District Engineer to sign a Funding Agreement and related documents under the Small Community Dr](matter-2021-11-16-21-1080-f43e5daf-edd8f7d3.md) `matter:2021-11-16-21-1080-f43e5daf`
+- [District staff to present an update on the Flood Project.](matter-2014-05-06-hist-10304-7e6ff895-ed6282ce.md) `matter:2014-05-06-hist-10304-7e6ff895`
+- [matter:2014-06-17-hist-11005-b883af90](matter-2014-06-17-hist-11005-b883af90-ede1dce8.md) `matter:2014-06-17-hist-11005-b883af90`
+- [matter:2015-06-23-10A](matter-2015-06-23-10a-edd0fdf1.md) `matter:2015-06-23-10A`
+- [matter:2015-10-06-6e-975d6d2e](matter-2015-10-06-6e-975d6d2e-ed598c82.md) `matter:2015-10-06-6e-975d6d2e`
+- [matter:2016-02-02-11A](matter-2016-02-02-11a-edf42e26.md) `matter:2016-02-02-11A`
+- [matter:2016-07-12-3A](matter-2016-07-12-3a-ed179f60.md) `matter:2016-07-12-3A`
+- [matter:2016-09-20-10C](matter-2016-09-20-10c-ed235cf0.md) `matter:2016-09-20-10C`
+- [matter:2017-09-12-6I](matter-2017-09-12-6i-ede8c15e.md) `matter:2017-09-12-6I`
+- [matter:2017-11-07-3A](matter-2017-11-07-3a-edc60b6b.md) `matter:2017-11-07-3A`
+- [matter:2018-07-24-6k-262fde87](matter-2018-07-24-6k-262fde87-ed637f1c.md) `matter:2018-07-24-6k-262fde87`
+- [matter:2018-12-18-6j-dde194c1](matter-2018-12-18-6j-dde194c1-ed3c89f6.md) `matter:2018-12-18-6j-dde194c1`
+- [matter:2019-09-24-9B](matter-2019-09-24-9b-ed75c2af.md) `matter:2019-09-24-9B`
+- [matter:2019-10-22-6B](matter-2019-10-22-6b-edd42c42.md) `matter:2019-10-22-6B`
+- [matter:2020-03-17-9A](matter-2020-03-17-9a-ed599119.md) `matter:2020-03-17-9A`
+- [matter:2022-05-17-22-952-66e8fcb4](matter-2022-05-17-22-952-66e8fcb4-edf896cb.md) `matter:2022-05-17-22-952-66e8fcb4`
+- [matter:2022-06-21-22-1140-f22126dd](matter-2022-06-21-22-1140-f22126dd-edc4792c.md) `matter:2022-06-21-22-1140-f22126dd`
+- [matter:2022-06-21-22-1217-7bec48b7](matter-2022-06-21-22-1217-7bec48b7-ed8f6816.md) `matter:2022-06-21-22-1217-7bec48b7`
+- [matter:2022-09-13-22-1496-f624b66a](matter-2022-09-13-22-1496-f624b66a-ed54e4d2.md) `matter:2022-09-13-22-1496-f624b66a`
+- [matter:2022-11-08-22-1930-bd24fd8b](matter-2022-11-08-22-1930-bd24fd8b-ed052c8e.md) `matter:2022-11-08-22-1930-bd24fd8b`
+- [matter:2023-06-06-23-0973-282f63f0](matter-2023-06-06-23-0973-282f63f0-ed9cba18.md) `matter:2023-06-06-23-0973-282f63f0`
+- [matter:2023-06-06-23-0995-f67da7a6](matter-2023-06-06-23-0995-f67da7a6-ed4be004.md) `matter:2023-06-06-23-0995-f67da7a6`
+- [matter:2023-06-27-23-1066](matter-2023-06-27-23-1066-edd5e689.md) `matter:2023-06-27-23-1066`
+- [Napa County Mental Health Board to present its annual report covering July 1, 2014 through June 30, 2015. Mental Health Board Past Chair Tracey Stuart made pres](matter-2015-10-06-9h-179ba538-edcc3038.md) `matter:2015-10-06-9h-179ba538`
+- [Presentation of a proclamation to Kris Brown, Health and Human Services Agency Deputy Director, Comprehensive Services for Older Adults, declaring the week of S](matter-2016-09-20-4a-3702be10-ed559bdc.md) `matter:2016-09-20-4a-3702be10`
+- [The Interim County Executive Officer requests the Board conduct a Goal Setting Workshop.](matter-2023-03-21-23-0276-e1d9d8ed-ed0c7f3d.md) `matter:2023-03-21-23-0276-e1d9d8ed`

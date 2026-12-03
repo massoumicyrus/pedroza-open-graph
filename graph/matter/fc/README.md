@@ -1,0 +1,56 @@
+# matter, group fc
+
+52 objects.
+
+- [8:00 AM 05/14/2019](matter-2019-05-14-9a-d930e9f0-fcbf084b.md) `matter:2019-05-14-9a-d930e9f0`
+- [Auditor-Controller requests authorization to process an Assessor Division reduction in assessed value in excess of the $10,000,000 limit set forth in Resolution](matter-2021-12-07-21-1234-1607f2dd-fce84fba.md) `matter:2021-12-07-21-1234-1607f2dd`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Amendment No. 6 to Revenue Agreement No. 180023B with the Napa County Offic](matter-2023-06-27-23-0897-f8413427-fc18d3e3.md) `matter:2023-06-27-23-0897-f8413427`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the April 7, June 9, June 23, August 18, and October 6, 2020 meetings.](matter-2022-01-04-21-1416-e2cdb1f8-fc8b2286.md) `matter:2022-01-04-21-1416-e2cdb1f8`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (1 case) Closed se](matter-2015-07-21-15a-6e34a5a9-fcae041a.md) `matter:2015-07-21-15a-6e34a5a9`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (1 case) Closed se](matter-2015-12-18-15a-df39c890-fce4c49b.md) `matter:2015-12-18-15a-df39c890`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(e) (1): (Two cases) 1. Clo](matter-2016-08-30-15a-3f310f47-fcdc4fa7.md) `matter:2016-08-30-15a-3f310f47`
+- [County Counsel requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 170640B with Meyers, Nave, Riback, Silver & Wilson ](matter-2020-04-14-6o-79c910ae-fc182147.md) `matter:2020-04-14-6o-79c910ae`
+- [County Executive Officer and Chief Information Officer request the following: 1. Declare certain items of personal property as surplus and no longer required fo](matter-2022-02-15-22-374-afbd8fd1-fc26891e.md) `matter:2022-02-15-22-374-afbd8fd1`
+- [County Executive Officer, on behalf of the Legislative Subcommittee, requests discussion and possible approval of the 2019 Napa County Federal Legislative & Pol](matter-2018-12-04-11a-f3ca0f0e-fcfe3a5b.md) `matter:2018-12-04-11a-f3ca0f0e`
+- [Deputy County Fire Chief requests the following: 1. Declare Capital Asset No. 26680-1, a 1995 HME Ladder Truck (T18), as surplus and no longer required for publ](matter-2023-11-07-23-1750-dbda4665-fc3c7d2f.md) `matter:2023-11-07-23-1750-dbda4665`
+- [Director of Corrections requests approval of and authorization for the Chair to sign Amendment No. 4 Agreement No. 160106B with Valley Clinical & Consulting Ser](matter-2021-12-14-21-1287-ee90863a-fca5b76f.md) `matter:2021-12-14-21-1287-ee90863a`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-04-05-6b-39cd200e-fc37a394.md) `matter:2016-04-05-6b-39cd200e`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-21-6s-70ca5400-fca89db0.md) `matter:2016-06-21-6s-70ca5400`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-11-08-6d-abc133e9-fc31c3c1.md) `matter:2016-11-08-6d-abc133e9`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the Acceptance of a Special Needs Funds Award from the Califo](matter-2022-05-03-22-851-e03cfc03-fc14ac04.md) `matter:2022-05-03-22-851-e03cfc03`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 170907B with the Departm](matter-2021-07-20-21-575-dd279dfe-fc2150d6.md) `matter:2021-07-20-21-575-dd279dfe`
+- [Director of Human Resources and Chief Probation Officer request the adoption of a Resolution amending the Departmental Allocation List for the Napa County Proba](matter-2021-09-14-21-858-a766ab71-fc49d5bb.md) `matter:2021-09-14-21-858-a766ab71`
+- [Director of Library Services and Community Outreach requests the following: 1. Acceptance of a $7,115 donation toward a bench seat for the remodeled Calistoga L](matter-2016-06-21-6x-59c00e7d-fcf58b54.md) `matter:2016-06-21-6x-59c00e7d`
+- [Director of Public Works and Chief Information Officer request approval of and authorization for the Chair to sign Communications Sublease Agreement No. 230237B](matter-2022-12-13-22-2227-d522e7c2-fcc3683b.md) `matter:2022-12-13-22-2227-d522e7c2`
+- [Director of Public Works requests approval of a Budget Transfer increasing appropriations in the Community Facility District-MST budget by $2,606,000 from its a](matter-2021-12-14-21-1307-95b33f78-fc9d372b.md) `matter:2021-12-14-21-1307-95b33f78`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-12-20-6s-3a92eef8-fc96e2ad.md) `matter:2016-12-20-6s-3a92eef8`
+- [Director of Public Works requests approval of plans and specifications for "East Central Paving Project, Phase Three," RDS 21-25C, authorization to advertise fo](matter-2023-05-16-23-0809-53dfc232-fc205f3c.md) `matter:2023-05-16-23-0809-53dfc232`
+- [matter:2013-11-05-hist-9652-93a4a2eb](matter-2013-11-05-hist-9652-93a4a2eb-fc648475.md) `matter:2013-11-05-hist-9652-93a4a2eb`
+- [matter:2015-11-24-6h-cfefdbc8](matter-2015-11-24-6h-cfefdbc8-fcda9f5f.md) `matter:2015-11-24-6h-cfefdbc8`
+- [matter:2016-07-12-6x-faef19df](matter-2016-07-12-6x-faef19df-fc8c5892.md) `matter:2016-07-12-6x-faef19df`
+- [matter:2017-03-21-6E](matter-2017-03-21-6e-fc910e2f.md) `matter:2017-03-21-6E`
+- [matter:2017-05-23-6K](matter-2017-05-23-6k-fcea8a5f.md) `matter:2017-05-23-6K`
+- [matter:2017-06-06-6E](matter-2017-06-06-6e-fcf4aceb.md) `matter:2017-06-06-6E`
+- [matter:2017-09-26-6AA](matter-2017-09-26-6aa-fc128260.md) `matter:2017-09-26-6AA`
+- [matter:2017-09-26-6Q](matter-2017-09-26-6q-fc923d21.md) `matter:2017-09-26-6Q`
+- [matter:2018-10-30-9A](matter-2018-10-30-9a-fc0f562b.md) `matter:2018-10-30-9A`
+- [matter:2019-05-07-6U](matter-2019-05-07-6u-fc424c86.md) `matter:2019-05-07-6U`
+- [matter:2019-08-20-6O](matter-2019-08-20-6o-fc8f8bd3.md) `matter:2019-08-20-6O`
+- [matter:2019-09-24-10B](matter-2019-09-24-10b-fca4f97f.md) `matter:2019-09-24-10B`
+- [matter:2020-02-11-10B](matter-2020-02-11-10b-fc2e3c43.md) `matter:2020-02-11-10B`
+- [matter:2020-02-11-6H](matter-2020-02-11-6h-fcdeb3ad.md) `matter:2020-02-11-6H`
+- [matter:2020-03-10-6GG](matter-2020-03-10-6gg-fc60e95b.md) `matter:2020-03-10-6GG`
+- [matter:2020-05-19-6m-9589729d](matter-2020-05-19-6m-9589729d-fcca2124.md) `matter:2020-05-19-6m-9589729d`
+- [matter:2020-06-23-6Q](matter-2020-06-23-6q-fcace9be.md) `matter:2020-06-23-6Q`
+- [matter:2020-07-21-9C](matter-2020-07-21-9c-fc99db47.md) `matter:2020-07-21-9C`
+- [matter:2020-07-28-6J](matter-2020-07-28-6j-fc432193.md) `matter:2020-07-28-6J`
+- [matter:2021-08-10-](matter-2021-08-10-fc359b76.md) `matter:2021-08-10-`
+- [matter:2021-12-14-21-1257-057ccc31](matter-2021-12-14-21-1257-057ccc31-fc85b5c2.md) `matter:2021-12-14-21-1257-057ccc31`
+- [matter:2022-06-14-](matter-2022-06-14-fc435ad1.md) `matter:2022-06-14-`
+- [matter:2022-10-17-22-1955-c8824875](matter-2022-10-17-22-1955-c8824875-fc1f953a.md) `matter:2022-10-17-22-1955-c8824875`
+- [matter:2022-12-06-22-2191-8f6def2b](matter-2022-12-06-22-2191-8f6def2b-fc24b013.md) `matter:2022-12-06-22-2191-8f6def2b`
+- [matter:2023-07-18-23-1097](matter-2023-07-18-23-1097-fcbbcdb9.md) `matter:2023-07-18-23-1097`
+- [matter:2024-04-09-24-498-2c404897](matter-2024-04-09-24-498-2c404897-fc828693.md) `matter:2024-04-09-24-498-2c404897`
+- [matter:2024-05-21-24-872-a36927bb](matter-2024-05-21-24-872-a36927bb-fc379108.md) `matter:2024-05-21-24-872-a36927bb`
+- [Sheriff requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 170821B with the Napa County Office of Education for a](matter-2022-08-09-22-1387-19d1e0e5-fc143958.md) `matter:2022-08-09-22-1387-19d1e0e5`
+- [Supervisors Diane Dillon and Belia Ramos to provide a presentation on Napa County's participation in the 2018 Great Wine Capitals General Assembly Conference he](matter-2018-12-18-12a-60ce8766-fc053a05.md) `matter:2018-12-18-12a-60ce8766`

@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-comphealth",
+ "type": "business",
+ "name": "CompHealth",
+ "md": "graph/business/company-comphealth-fc49f0bb.md",
+ "json": "graph/business/company-comphealth-fc49f0bb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/business/company-comphealth-fc49f0bb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_reported_entity",
+  "id": "company-comphealth",
+  "identity_status": "source_registry_identity",
+  "name": "CompHealth",
+  "ontology": "09 OLE Health",
+  "provenance": [
+   {
+    "locator": "canonical_name and entity_type",
+    "source_id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:17642"
+   }
+  ],
+  "roles_as_reported": "OLE Health top-five independent contractor in at least one year FYE2021-FYE2025 (Contracted clinical providers / staffing); see F3 for year-by-year amounts",
+  "source_entity_type": "company (OLE Health contractor)",
+  "type": "business",
+  "visibility": "public"
+ },
+ "out": {
+  "classified_as": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ontology:pedroza:7e74babfd156c43e",
+     "name": "09 OLE Health",
+     "path": "graph/ontology/ontology-pedroza-7e74babfd156c43e-ae9c2dc5.json",
+     "edge_id": "edge:a78c309d337adc04b9a5163bcd66d07f5226874304ffef881bc4cf3d9cb11692",
+     "evidence_status": null
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:a74fb10c19a6688f6f0de74502c005efc4955f935627834491aa2dc89867b018",
+     "evidence_status": null
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:17642",
+     "name": "WAR ROOM — entity registry",
+     "path": "graph/_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9#row-17642",
+     "edge_id": "edge:350a00c106d536dbf222686749456a5e33e2e9f2ca03171555392c4577d647fb",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "paid_contractor": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "thing:pedroza-source-label:964dba9357b14cc90d22",
+     "name": "OLE Health",
+     "path": "graph/thing/thing-pedroza-source-label-964dba9357b14cc90d22-a432c593.json",
+     "edge_id": "edge:0b2471688748b16d691b14b5b833925c8ae83d3fffee51e9c0fecb39d21accc5",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ }
+}

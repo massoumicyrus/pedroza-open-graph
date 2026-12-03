@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:david-cohen",
+ "type": "person",
+ "name": "David Cohen",
+ "md": "graph/person/fc/person-david-cohen-fc426c2f.md",
+ "json": "graph/person/fc/person-david-cohen-fc426c2f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/fc/person-david-cohen-fc426c2f.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:david-cohen",
+  "kind": "person",
+  "name": "David Cohen",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9718",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:garden-city-sanitation",
+     "name": "Garden City Sanitation",
+     "path": "graph/company/company-garden-city-sanitation-d7c9fab6.json",
+     "edge_id": "edge:5c3375a2c9bc243df758d73ecc8b8441762b4925003d6c7acaddbdd3408e5339",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:garden-city-sanitation",
+     "name": "Garden City Sanitation",
+     "path": "graph/company/company-garden-city-sanitation-d7c9fab6.json",
+     "edge_id": "edge:066b3dbf8adab3df9c1ddac7b91914c7167830af095ee7101db9229f32223121",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-00714",
+     "name": "registered_agent_of",
+     "path": "graph/fact/5b/fact-eppl-00714-5b23446c.json",
+     "edge_id": "edge:4b8820aed44cc8959e8eeecfc8ecd235dcb2b410a9003fdee580663c5248e234",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00715",
+     "name": "member_of",
+     "path": "graph/fact/20/fact-eppl-00715-20235872.json",
+     "edge_id": "edge:c3a2d920866fa1b2343115b637a6b2114b607d9d9a7889b6a2ab71ca71ea5284",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00716",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/93/fact-eppl-00716-93c52fc1.json",
+     "edge_id": "edge:35a6e2ea6993f2d945f35c957e586832a96f5c1d28ef901a1467c88007303bd7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0580",
+     "name": "registered_agent_of",
+     "path": "graph/fact/ef/fact-f-s0580-efc1b8ce.json",
+     "edge_id": "edge:f6aa6ddef66716d78fbc2536b287e67d1873041f7d12ab159d38474ff7bc8e99",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0581",
+     "name": "member_of",
+     "path": "graph/fact/ef/fact-f-s0581-ef2d8fd7.json",
+     "edge_id": "edge:776a7d744ae065b2c5a6f1b5d1e4445877db685680e733113737ae0de0e23337",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:b48f0fd9bea862c7",
+ "type": "fact",
+ "name": "The retained AT-06 timeline reports a Title III wiretap window of October 26–December 19, 2023, a Public Works antitrust subpoena dated December 7, a ",
+ "md": "graph/fact/f1/fact-b48f0fd9bea862c7-f111fb0b.md",
+ "json": "graph/fact/f1/fact-b48f0fd9bea862c7-f111fb0b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f1/fact-b48f0fd9bea862c7-f111fb0b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "composite_claim_requires_individual_sources",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:00:31.252Z",
+    "previous_hash": "3b4db363214b66f4a28ca72d8d9af6b641a9ee5c8c117f44baa37ce73a25afad",
+    "reason": "Reconcile canonical statement and evidence scope against original source or retained source limits."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:32:47.959Z",
+    "previous_hash": "9864aaadd401c69c8c65b34a343b13b6fa068f7cf05940683c23ca09d6c6082a",
+    "reason": "Keep the January 2024 subpoena separate from the reported 2023 wiretap window and preserve the requirement for individual supporting instruments."
+   }
+  ],
+  "id": "fact:b48f0fd9bea862c7",
+  "locator": "Instrument face and attachment; wiretap window per Title III notice record",
+  "name": "The retained AT-06 timeline reports a Title III wiretap window of October 26–December 19, 2023, a Public Works antitrust subpoena dated December 7, a ",
+  "observed_at": "2026-11-11T07:20:00.000Z",
+  "predicate": "temporal_alignment",
+  "provenance": [
+   {
+    "locator": "records/fact:b48f0fd9bea862c7",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:b48f0fd9bea862c7",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "quote": "USAO 2021R00859-160",
+  "reconciliation": {
+   "checked_at": "2026-11-16T06:00:30.981Z",
+   "note": "The one linked subpoena cannot by itself establish every subpoena, search and wiretap date in the composite timeline. Preserve each as attributed pending separate original instruments."
+  },
+  "source_date": "2023-12-14",
+  "source_ids": [
+   "doc:e6b941d8484c65edaa3fd580faed3fd3bf62f3ccfd1a8203365b684dac8c8297"
+  ],
+  "source_versions": {
+   "archive-v8": "sha256:beedbaada0ab046f48f92761c081f65756fa2344de2ed47b233e0ef285e27f08",
+   "build-v9": "sha256:beedbaada0ab046f48f92761c081f65756fa2344de2ed47b233e0ef285e27f08"
+  },
+  "src": "https://sodacanyonroad.org/docs/DOJ_Napa_Subponea.pdf",
+  "subject": "ENT-PERSON-PEDROZA",
+  "text": "The retained AT-06 timeline reports a Title III wiretap window of October 26–December 19, 2023, a Public Works antitrust subpoena dated December 7, a winery grand-jury subpoena dated December 14, and a home search dated December 18. It separately lists a UVWMA subpoena dated January 18, 2024, outside that reported wiretap window. The one linked subpoena does not establish all of these events; each requires its own original instrument or attributed source.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:2b5007cb0c56ac646099cbc67fa7bbbd267d4d825054224cc88891c258406a01",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:b25080e55d547ae7c492cf09575d7b4b719165aa09789f357720f087fb75e154",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:beedbaada0ab046f48f92761c081f65756fa2344de2ed47b233e0ef285e27f08",
+     "name": "Source content beedbaada0ab",
+     "path": "graph/source_content/59/sha256-beedbaada0ab046f48f92761c081f65756fa2344de2ed47b233e0-594608db.json",
+     "edge_id": "edge:0a7ba7e5c95e5341da2f2051db5ae65b432709a00751975ec5ffa67f628e484b",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:e6b941d8484c65edaa3fd580faed3fd3bf62f3ccfd1a8203365b684dac8c8297",
+     "name": "DOJ grand jury subpoena to Napa County Counsel, Dec 14, 2023 (AO 110, USAO 2021R00859-160, Wed GJ 22-1)",
+     "path": "graph/document/29/doc-e6b941d8484c65edaa3fd580faed3fd3bf62f3ccfd1a8203365b684d-29f99eda.json",
+     "edge_id": "edge:64bd86f396a4c96ede00ac0d75f5348357adf7c1909d91ccef98fc2e79eaffb4",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:d2e5cc85f598638c5cc59bcbca1349a7a5a416a908c98313d218cb8477437aad",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

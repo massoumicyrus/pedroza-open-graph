@@ -1,0 +1,57 @@
+# matter, group dc
+
+53 objects.
+
+- [9:00 AM](matter-2020-01-07-9c-b6be76b2-dc6a91e7.md) `matter:2020-01-07-9c-b6be76b2`
+- [9:00 AM](matter-2020-04-21-9a-f11ce39b-dc00da4b.md) `matter:2020-04-21-9a-f11ce39b`
+- [9:00 AM Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (see NCFPWIA Minutes).](matter-2018-01-09-9e-5554aeb2-dc08257f.md) `matter:2018-01-09-9e-5554aeb2`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2018-05-08-9b-822d3e1d-dc7b104f.md) `matter:2018-05-08-9b-822d3e1d`
+- [Accept and file the Appropriation Limit agreed-upon procedure report for fiscal year ended June 30, 2024. (No Fiscal Impact; Mandatory)](matter-2024-12-17-24-2115-6a3aa8a2-dc68fbd2.md) `matter:2024-12-17-24-2115-6a3aa8a2`
+- [Adopt a Resolution implementing a 3% cost of living adjustment for members of the Law Enforcement, Law Enforcement Supervisory, Probation, and Probation Supervi](matter-2024-06-11-24-985-11e1256b-dca8068f.md) `matter:2024-06-11-24-985-11e1256b`
+- [Approval of the City Council Meeting Minutes](matter-2014-11-18-hist-11469-1a5c4416-dc41f4c0.md) `matter:2014-11-18-hist-11469-1a5c4416`
+- [Approve and authorize Agreement No. 8681 with the California Department of Social Services for the term July 1, 2024 through June 30, 2027 for the purpose of es](matter-2024-10-15-24-1648-a3e0510a-dcc7b195.md) `matter:2024-10-15-24-1648-a3e0510a`
+- [Assessor-Recorder-County Clerk ex officio Registrar of Voters requests adoption of a resolution: 1. Consolidating the Napa Valley Unified School District bond e](matter-2016-03-22-6j-4f574504-dce432e3.md) `matter:2016-03-22-6j-4f574504`
+- [Auditor-Controller request the Board accept and instruct the Clerk of the Board to file the quarterly report of donations received for the quarter ended Septemb](matter-2017-11-14-6g-eb12bab3-dc918b03.md) `matter:2017-11-14-6g-eb12bab3`
+- [Award a Construction Contract to “E.E. Gilbert Construction, Inc.” for the “Redwood Road 5.76 Slide Repair Project”; and approve a Budget Amendment. (Fiscal Imp](matter-2024-08-20-24-1348-b166e5ea-dc7da721.md) `matter:2024-08-20-24-1348-b166e5ea`
+- [Clerk of the Board requests approval of minutes from the following regular and special meetings: December 7, 2021, December 13, 2021, December 14, 2021, and Dec](matter-2022-01-04-21-1422-aac63630-dc831742.md) `matter:2022-01-04-21-1422-aac63630`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 Case)](matter-2021-06-22-21-515-6fba560a-dcf77427.md) `matter:2021-06-22-21-515-6fba560a`
+- [County Executive Officer and Director of Emergency Services requests adoption of a resolution ratifying the Proclamation of Local Emergency related to the Valle](matter-2015-09-22-6r-68318222-dc739488.md) `matter:2015-09-22-6r-68318222`
+- [County Executive Officer requests the following regarding actions filed by the 2017-2018 Civil Grand Jury which have been dismissed by the Superior Court for la](matter-2018-12-04-6x-9d870b7d-dc979f99.md) `matter:2018-12-04-6x-9d870b7d`
+- [County Executive Officer/Director of Emergency Services requests approval of a Budget Transfer increasing appropriations in the Emergency Services subdivision b](matter-2021-08-24-21-815-8ce0ee33-dc9fd95e.md) `matter:2021-08-24-21-815-8ce0ee33`
+- [Director of Child Support Services requests authorization to sign the annual renewal of the Plan of Cooperation with the California Department of Child Support ](matter-2016-08-09-6b-c07d60d8-dc322340.md) `matter:2016-08-09-6b-c07d60d8`
+- [Director of Health and Human Services requests adoption of a resolution approving the County’s Mental Health Service Act Fiscal Year 2021-2022 Annual Update to ](matter-2021-09-14-21-681-6eca9ff1-dcc24e04.md) `matter:2021-09-14-21-681-6eca9ff1`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-10-04-6g-fc56dfed-dce6e007.md) `matter:2016-10-04-6g-fc56dfed`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a revenue agreement with the California Department of Public ](matter-2015-08-25-6j-ec7a9a67-dca09736.md) `matter:2015-08-25-6j-ec7a9a67`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No.](matter-2015-06-02-6f-175efc7f-dc9d3b12.md) `matter:2015-06-02-6f-175efc7f`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the](matter-2016-06-21-6kk-38f1dc5e-dcc7f45b.md) `matter:2016-06-21-6kk-38f1dc5e`
+- [Director of Human Resources and Sheriff request adoption of a Resolution amending the Departmental Allocation List for Sheriff’s Office by adding one 1.0 full-t](matter-2023-11-28-23-1886-c7e625fb-dc5a5127.md) `matter:2023-11-28-23-1886-c7e625fb`
+- [Director of Library Services and Community Outreach requests the following actions related to receiving project grant funds from the Emergency Connectivity Fund](matter-2022-07-26-22-1313-adc9c02d-dcd1e133.md) `matter:2022-07-26-22-1313-adc9c02d`
+- [Director of Public Works requests the following actions regarding repairs to Steele Park Culvert: 1. Receive and review report of emergency public work actions ](matter-2023-11-28-23-1879-58c815c0-dc051725.md) `matter:2023-11-28-23-1879-58c815c0`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance document that authorizes the District ](matter-2023-09-12-23-1469-320e3629-dc099323.md) `matter:2023-09-12-23-1469-320e3629`
+- [District Manager requests discussion and direction regarding continued membership in the North Bay Watershed Association (NBWA) and possible reassignment of Dis](matter-2013-06-18-hist-9167-b9ce4b91-dcbeb5fa.md) `matter:2013-06-18-hist-9167-b9ce4b91`
+- [ELECTIONS REQUESTED ACTION: Accept nominations and elect officers for Chair and Vice-Chair. These selections will commence in the new calendar year.](matter-2023-02-06-23-0174-85c05c75-dcbd8bf9.md) `matter:2023-02-06-23-0174-85c05c75`
+- [Interim County Executive Officer will provide a report on pending future agenda items requested at the Board meeting of March 28, 2023, and will request discuss](matter-2023-04-18-23-0578-0f2d655c-dc80d850.md) `matter:2023-04-18-23-0578-0f2d655c`
+- [matter:2016-08-09-9C](matter-2016-08-09-9c-dca928e9.md) `matter:2016-08-09-9C`
+- [matter:2017-04-18-6x-f08315a1](matter-2017-04-18-6x-f08315a1-dcb070ca.md) `matter:2017-04-18-6x-f08315a1`
+- [matter:2017-05-23-6O](matter-2017-05-23-6o-dc754b8b.md) `matter:2017-05-23-6O`
+- [matter:2017-08-22-6C](matter-2017-08-22-6c-dcd83e4e.md) `matter:2017-08-22-6C`
+- [matter:2017-09-12-10A](matter-2017-09-12-10a-dc6e3ffb.md) `matter:2017-09-12-10A`
+- [matter:2017-12-28-6E](matter-2017-12-28-6e-dcdced22.md) `matter:2017-12-28-6E`
+- [matter:2018-06-05-6B](matter-2018-06-05-6b-dc924ac0.md) `matter:2018-06-05-6B`
+- [matter:2019-05-07-6S](matter-2019-05-07-6s-dc0c92ed.md) `matter:2019-05-07-6S`
+- [matter:2019-09-24-10A](matter-2019-09-24-10a-dc296ac1.md) `matter:2019-09-24-10A`
+- [matter:2019-11-12-9C](matter-2019-11-12-9c-dc021c7a.md) `matter:2019-11-12-9C`
+- [matter:2020-01-28-6D](matter-2020-01-28-6d-dcc92574.md) `matter:2020-01-28-6D`
+- [matter:2020-03-17-6F](matter-2020-03-17-6f-dca32ffc.md) `matter:2020-03-17-6F`
+- [matter:2020-06-23-6S](matter-2020-06-23-6s-dcef845d.md) `matter:2020-06-23-6S`
+- [matter:2020-09-22-9E](matter-2020-09-22-9e-dcc5f297.md) `matter:2020-09-22-9E`
+- [matter:2021-05-04-21-104-bbd695aa](matter-2021-05-04-21-104-bbd695aa-dc639d81.md) `matter:2021-05-04-21-104-bbd695aa`
+- [matter:2022-06-07-22-1121-8b6e787c](matter-2022-06-07-22-1121-8b6e787c-dc70308c.md) `matter:2022-06-07-22-1121-8b6e787c`
+- [matter:2022-11-08-22-1790-b25a0e3c](matter-2022-11-08-22-1790-b25a0e3c-dc800fb2.md) `matter:2022-11-08-22-1790-b25a0e3c`
+- [matter:2022-12-13-22-1417-2aad02e4](matter-2022-12-13-22-1417-2aad02e4-dcc994ab.md) `matter:2022-12-13-22-1417-2aad02e4`
+- [matter:2023-03-14-23-0401](matter-2023-03-14-23-0401-dc09cc7f.md) `matter:2023-03-14-23-0401`
+- [matter:2025-10-21-25-1743](matter-2025-10-21-25-1743-dc27d5e3.md) `matter:2025-10-21-25-1743`
+- [Notice and Consolidation of the November 4, 2014 General Municipal Election for the Purpose of Submitting Ballot Measures](matter-2014-08-05-hist-11311-114377cc-dc0c28b5.md) `matter:2014-08-05-hist-11311-114377cc`
+- [Presentation of a Proclamation recognizing April 2024 as “Sexual Assault Awareness Month” in Napa County. (No Fiscal Impact)](matter-2024-04-09-24-408-83906e4b-dc2d6823.md) `matter:2024-04-09-24-408-83906e4b`
+- [Presentation of a Retirement Proclamation to Greg Pirie, Solid Waste Manager, in recognition of more than 24 years of service to the people of Napa County. Chai](matter-2018-12-18-4a-261821d9-dc4ed34c.md) `matter:2018-12-18-4a-261821d9`
+- [PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the County of Napa for Fiscal Year 2022-23. (4/5](matter-2022-06-21-22-1163-2f545a90-dc2c13fe.md) `matter:2022-06-21-22-1163-2f545a90`

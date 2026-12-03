@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:treasury-wine-estates-americas-company",
+ "type": "person",
+ "name": "Treasury Wine Estates Americas Company",
+ "md": "graph/person/f9/person-treasury-wine-estates-americas-company-f9d8fde5.md",
+ "json": "graph/person/f9/person-treasury-wine-estates-americas-company-f9d8fde5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/f9/person-treasury-wine-estates-americas-company-f9d8fde5.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:treasury-wine-estates-americas-company",
+  "kind": "person",
+  "name": "Treasury Wine Estates Americas Company",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9652",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:frank-family-vineyards",
+     "name": "Frank Family Vineyards",
+     "path": "graph/company/company-frank-family-vineyards-b4600930.json",
+     "edge_id": "edge:33d302d9e6034293861ad6bbb5cf89cf0e9a42bce2505754f7e59eeea0a903a8",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00571",
+     "name": "member_of",
+     "path": "graph/fact/95/fact-eppl-00571-95f06de8.json",
+     "edge_id": "edge:a79b27adef0211eef574316bb0ea0d39baeb1064237d6968b757d6851162b2cf",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00572",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/89/fact-eppl-00572-89a4b2ea.json",
+     "edge_id": "edge:c583464525043bfad3d472765b84497a655ca0d18d884282910ca4e8c7e5d658",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0319",
+     "name": "member_of",
+     "path": "graph/fact/b4/fact-f-s0319-b47fd8fc.json",
+     "edge_id": "edge:6ef69c39b11bd85701653a9b8390afcef03ede8a2d16f77f5eedae688cb5eaff",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

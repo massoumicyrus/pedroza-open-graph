@@ -1,0 +1,117 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:john-kongsgaard",
+ "type": "person",
+ "name": "John Kongsgaard",
+ "md": "graph/person/2d/person-john-kongsgaard-2da62323.md",
+ "json": "graph/person/2d/person-john-kongsgaard-2da62323.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/2d/person-john-kongsgaard-2da62323.json",
+ "aliases": [
+  "donor:john-kongsgaard"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:john-kongsgaard",
+  "kind": "person",
+  "name": "John Kongsgaard",
+  "props": {
+   "lanes": [
+    "b"
+   ],
+   "merged_alias_ids": [
+    "donor:john-kongsgaard"
+   ],
+   "note": "Senate committee donor (may duplicate a county donor object if name slug differs — reconciled in lanes pass)",
+   "occupation_employer": "WINEMAKER / JOHN KONGSGAARD",
+   "props": {
+    "lanes": [
+     "b"
+    ],
+    "merged_alias_ids": [
+     "donor:john-kongsgaard"
+    ],
+    "note": "Senate committee donor (may duplicate a county donor object if name slug differs — reconciled in lanes pass)",
+    "occupation_employer": "WINEMAKER / JOHN KONGSGAARD"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1862",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:dfff16339cf67d4508baeaeff87ba9f7787358e93c24fd90665c9fbb7959752b",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "contributed_to_state_committee_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:070ae949f7087107c0b72eb5d79991c8d45cb00b33642ea59a15f118c0a8ef13",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:aaaec5be84781f0988f72c384339ff650638ce3809ac7b626a08ac7f6811bd22",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:AT01-F061",
+     "name": "alias_of",
+     "path": "graph/fact/cd/fact-at01-f061-cdfdc243.json",
+     "edge_id": "edge:d00ec89b03c70ca25b0421b91a9a44697a56a6edb97c6b30fcfa9bcaf8080c59",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EPPL-00333",
+     "name": "role_or_description",
+     "path": "graph/fact/4d/fact-eppl-00333-4d429144.json",
+     "edge_id": "edge:3e6b342250b2c3971f13501290022149cb34dbee45cb498e0fd38524cbf4594e",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:sha256:b88d9dc9467ce4f62534955af977cb1421d27f41fc95d05faad8878270e60853",
+     "name": "gave_to_senate_committee_total",
+     "path": "graph/fact/bd/fact-sha256-b88d9dc9467ce4f62534955af977cb1421d27f41fc95d05f-bd0c1d8d.json",
+     "edge_id": "edge:42ee911a533f2670df842b87e83e1d5256b38ca90f4eb40e25a7d766aa7ed43b",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

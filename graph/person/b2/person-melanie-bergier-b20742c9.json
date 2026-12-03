@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:melanie-bergier",
+ "type": "person",
+ "name": "Melanie Bergier",
+ "md": "graph/person/b2/person-melanie-bergier-b20742c9.md",
+ "json": "graph/person/b2/person-melanie-bergier-b20742c9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/b2/person-melanie-bergier-b20742c9.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:melanie-bergier",
+  "kind": "person",
+  "name": "Melanie Bergier",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9975",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-columbia-helicopters",
+     "name": "Columbia Helicopters",
+     "path": "graph/company/company-columbia-helicopters-b0513084.json",
+     "edge_id": "edge:19ad7e46a41e27ea22f75a67a49063dc511b1ba3e2abb4e07bb6c4cf50af3572",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01294",
+     "name": "officer_of",
+     "path": "graph/fact/8f/fact-eppl-01294-8f081b8a.json",
+     "edge_id": "edge:1dc5369c86662af830c48df9fa8a93813b4c6469dba16e5f89a2e465ba937af5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01295",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/59/fact-eppl-01295-59e7902f.json",
+     "edge_id": "edge:4334f931c94c93017c21e176b962ccd06d730346db3bdb47a3cc65154add3a3e",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1859",
+     "name": "officer_of",
+     "path": "graph/fact/5f/fact-f-s1859-5f29776f.json",
+     "edge_id": "edge:210c509a45bd0a920730b8e5384bb207bed0938f3df7018aad8e621c1410a7a3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

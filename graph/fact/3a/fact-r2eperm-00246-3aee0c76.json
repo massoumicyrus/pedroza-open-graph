@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00246",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/3a/fact-r2eperm-00246-3aee0c76.md",
+ "json": "graph/fact/3a/fact-r2eperm-00246-3aee0c76.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/3a/fact-r2eperm-00246-3aee0c76.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00246",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-01-01",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12894",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 7D-2 MEADOWROCK VINEYARD; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2026; status Revised; version 1; effective 2026-01-01; expiry 2026-12-31; reported size 28.75 ACRES; geometry calc_acres 28.69325865; crop GRAPE, WINE; location 3148 SODA CANYON RD; permit_num_site_id 28002017D-2; pk_permit 1277319; pk_site_id 14339674; version rows in service for this site: 5",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800201' AND site_id='7D-2' (latest of 5 version rows, live fetch 2026-11-16)",
+  "subject": "site:7D-2-MEADOWROCK-VINEYARD",
+  "text": "site 7D-2 MEADOWROCK VINEYARD; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2026; status Revised; version 1; effective 2026-01-01; expiry 2026-12-31; reported size 28.75 ACRES; geometry calc_acres 28.69325865; crop GRAPE, WINE; location 3148 SODA CANYON RD; permit_num_site_id 28002017D-2; pk_permit 1277319; pk_site_id 14339674; version rows in service for this site: 5",
+  "type": "fact",
+  "value": {
+   "date": "2026-01-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00246",
+   "object": "site 7D-2 MEADOWROCK VINEYARD; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2026; status Revised; version 1; effective 2026-01-01; expiry 2026-12-31; reported size 28.75 ACRES; geometry calc_acres 28.69325865; crop GRAPE, WINE; location 3148 SODA CANYON RD; permit_num_site_id 28002017D-2; pk_permit 1277319; pk_site_id 14339674; version rows in service for this site: 5",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800201' AND site_id='7D-2' (latest of 5 version rows, live fetch 2026-11-16)",
+   "subject": "site:7D-2-MEADOWROCK-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:7D-2-MEADOWROCK-VINEYARD",
+     "name": "site:7D-2-MEADOWROCK-VINEYARD",
+     "path": "graph/site/site-7d-2-meadowrock-vineyard-eb65c6df.json",
+     "edge_id": "edge:e964db84e6d85b94fb5faf906197d8e8293a363c078b620564f8853d92035f7b",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

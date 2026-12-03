@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01806",
+ "type": "fact",
+ "name": "non_join_basis_spouse",
+ "md": "graph/fact/ea/fact-eppl-01806-eaec24a4.md",
+ "json": "graph/fact/ea/fact-eppl-01806-eaec24a4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ea/fact-eppl-01806-eaec24a4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "CONFIRMED",
+  "id": "fact:EPPL-01806",
+  "name": "non_join_basis_spouse",
+  "observed_at": "2025-05-22",
+  "predicate": "non_join_basis_spouse",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10167",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Subject's wife is Michelle (subject's own Rotary biography / Rotary-related corpus lane murray-05, which surfaced Michelle Murray as his spouse-actor); the Glen Ellen man's wife is Christine",
+  "src": "SRC-MURRAY-RECORD | MURRAY-COMPLETE-RECORD.md S9 Rotary craft-talk biography 2025-05-22; murray-sweep/session-05.jsonl (Michelle Murray actor)",
+  "subject": "person:michael-alan-murray",
+  "text": "Subject's wife is Michelle (subject's own Rotary biography / Rotary-related corpus lane murray-05, which surfaced Michelle Murray as his spouse-actor); the Glen Ellen man's wife is Christine",
+  "type": "fact",
+  "value": {
+   "date": "2025-05-22",
+   "grade": "CONFIRMED",
+   "id": "EPPL-01806",
+   "object": "Subject's wife is Michelle (subject's own Rotary biography / Rotary-related corpus lane murray-05, which surfaced Michelle Murray as his spouse-actor); the Glen Ellen man's wife is Christine",
+   "predicate": "non_join_basis_spouse",
+   "source": "SRC-MURRAY-RECORD | MURRAY-COMPLETE-RECORD.md S9 Rotary craft-talk biography 2025-05-22; murray-sweep/session-05.jsonl (Michelle Murray actor)",
+   "subject": "person:michael-alan-murray"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:michael-alan-murray",
+     "name": "person:michael-alan-murray",
+     "path": "graph/person/ec/person-michael-alan-murray-ec187273.json",
+     "edge_id": "edge:87cc97b87a2332fbfa5edacb6a290b474f69e715e2984e1d0037cb0d67e44d72",
+     "evidence_status": "CONFIRMED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

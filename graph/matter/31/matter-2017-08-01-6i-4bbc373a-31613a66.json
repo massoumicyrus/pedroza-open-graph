@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-08-01-6i-4bbc373a",
+ "type": "matter",
+ "name": "matter:2017-08-01-6i-4bbc373a",
+ "md": "graph/matter/31/matter-2017-08-01-6i-4bbc373a-31613a66.md",
+ "json": "graph/matter/31/matter-2017-08-01-6i-4bbc373a-31613a66.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/31/matter-2017-08-01-6i-4bbc373a-31613a66.json",
+ "aliases": [
+  "matter:2017-08-01-6I"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-08-01-6i-4bbc373a",
+  "kind": "matter",
+  "name": "matter:2017-08-01-6i-4bbc373a",
+  "props": {
+   "body": "lane2-bos-2017-2018.jsonl",
+   "date": "2017-08-01",
+   "file": "6I",
+   "merged_alias_ids": [
+    "matter:2017-08-01-6I"
+   ],
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=43344"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8189",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:the-public-health",
+     "name": "the Public Health",
+     "path": "graph/organization/32/org-the-public-health-32262533.json",
+     "edge_id": "edge:e870cc2712bfb27f72f8f8a44f2d986342a557f77e098268073aeba3d3f0af48",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "org:the-public-health-institute",
+     "name": "the Public Health Institute",
+     "path": "graph/organization/3d/org-the-public-health-institute-3ddfef56.json",
+     "edge_id": "edge:4fa276a995bd3059a99d2024278e164c17346aecba647585b959458d8f106161",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:f64bf1a840ff377a8a3c595ee123d517b3224b33ea31151589c8bf727284850e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-01720",
+     "name": "board_action_recorded",
+     "path": "graph/fact/3b/fact-r2evote-01720-3b9a5928.json",
+     "edge_id": "edge:52e485af9423a8e851dd18a7ed50453611ebf3f027715219d4b5db1fd15ba36d",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-01721",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/fe/fact-r2evote-01721-fe8f7667.json",
+     "edge_id": "edge:61d97af87d0f346c6b74da9cd35399e379cb7e5597159656911e63bae6f75a48",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:245b2ae2cfcd5e6767d3372a6f9f6d0d9d5a0634d687e545052e666e08103ca3",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:bdc6d5cbf2519ee2853269bea5bacb25a4bc2612762ce4825210b672db24e53d",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

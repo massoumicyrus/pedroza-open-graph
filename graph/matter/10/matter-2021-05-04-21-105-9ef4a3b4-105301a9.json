@@ -1,0 +1,121 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2021-05-04-21-105-9ef4a3b4",
+ "type": "matter",
+ "name": "Sheriff requests a revision of the Schedule of Approved Capital Assets in the Final Budget for Fiscal Year 2020-2021 in the amount of $8,366 with no change to t",
+ "md": "graph/matter/10/matter-2021-05-04-21-105-9ef4a3b4-105301a9.md",
+ "json": "graph/matter/10/matter-2021-05-04-21-105-9ef4a3b4-105301a9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/10/matter-2021-05-04-21-105-9ef4a3b4-105301a9.json",
+ "aliases": [
+  "dec-2021-05-04-napa-21-105",
+  "matter:2021-05-04-21-105"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2021-05-04-21-105-9ef4a3b4",
+  "kind": "matter",
+  "name": "Sheriff requests a revision of the Schedule of Approved Capital Assets in the Final Budget for Fiscal Year 2020-2021 in the amount of $8,366 with no change to total appropriations to purchase a Dual S",
+  "props": {
+   "action": "Approved the requested action",
+   "amounts_in_title": [
+    8366
+   ],
+   "beneficiary_candidates": [],
+   "body": "lane4-bos-2021-2022.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2021-05-04",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "21-105",
+   "flags": [],
+   "linked_entities": [],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2021-05-04-napa-21-105",
+    "matter:2021-05-04-21-105"
+   ],
+   "mover": "",
+   "notes": "Result: Pass; Motion: Motion Text: Approve consent items.; Agenda item X.",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=1356&GUID=C6639A85-3CB2-4988-BBA8-A9A9181E1F5A",
+   "vote_tally": "5 Yes (Alfredo Pedroza, Belia Ramos, Diane Dillon, Ryan Gregory, Brad Wagenknecht)",
+   "why_included": [
+    "aye+decision+counterparty/amount/link"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15388",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:90e9f7aeb1679bce899ef75a4f24e048f7cb219e021fdb2b8021ded016115a9d",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06071",
+     "name": "board_action_recorded",
+     "path": "graph/fact/ff/fact-r2evote-06071-fff5548a.json",
+     "edge_id": "edge:dc80da71a4274580c19c20680860a6ded76998b14cd526dfc5cb872e8d20fa81",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06072",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/58/fact-r2evote-06072-58a1b520.json",
+     "edge_id": "edge:e2149d8ed56faa763a507e2cd99deefdc0d763c96d62b11323011ca421d0110b",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a49055bd7769dc6ea91822effe17fc3f2cb6ea4a2fc44d83ce660ffa5ac995d2",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:f3efd9f06db716c84aa110ace3fcb02e353e7918802f0a10506c772e1818dfc7",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,8 @@
+# source_content, group 7b
+
+4 objects.
+
+- [Board minutes: April 19, 2022](sha256-01043b2db716b19bbed35507c10b1d370b2b93072f918b7677ab1-7bcdef67.md) `sha256:01043b2db716b19bbed35507c10b1d370b2b93072f918b7677ab1e8dabf73e35`
+- [Score each possible research path by public record access, materiality and expected novel evidence](sha256-fc8663b3407b7e0df5a17f906726574f52131000463b29868d9be-7b5cbb7e.md) `sha256:fc8663b3407b7e0df5a17f906726574f52131000463b29868d9beb1ec09278ac`
+- [Source content adcbc840abd7](sha256-adcbc840abd7105a5505e1181356db887bb9103c32239a4088967-7b5396e7.md) `sha256:adcbc840abd7105a5505e1181356db887bb9103c32239a408896730fc4257092`
+- [Source content c4ecd8be5c8f](sha256-c4ecd8be5c8f1d6505bc37a4c188873e8e954d19603292174aa18-7b19436c.md) `sha256:c4ecd8be5c8f1d6505bc37a4c188873e8e954d19603292174aa18f9dce16a129`

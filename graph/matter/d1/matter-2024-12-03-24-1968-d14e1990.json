@@ -1,0 +1,157 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2024-12-03-24-1968",
+ "type": "matter",
+ "name": "matter:2024-12-03-24-1968",
+ "md": "graph/matter/d1/matter-2024-12-03-24-1968-d14e1990.md",
+ "json": "graph/matter/d1/matter-2024-12-03-24-1968-d14e1990.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/d1/matter-2024-12-03-24-1968-d14e1990.json",
+ "aliases": [
+  "dec-2024-12-03-napa-24-1968",
+  "matter:2024-12-03-24-1968-c74d8f89"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2024-12-03-24-1968",
+  "kind": "matter",
+  "name": "matter:2024-12-03-24-1968",
+  "props": {
+   "action": "Adopted the Resolution (Pass)",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [
+    "Frank Family Vineyards",
+    "Treasury Wine Estates Americas Company",
+    "Benjamin Ranch Winery"
+   ],
+   "body": "Napa County Board of Supervisors",
+   "competition": "not_stated_in_record",
+   "date": "2024-12-03",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "24-1968",
+   "flags": [],
+   "linked_entities": [],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2024-12-03-napa-24-1968",
+    "matter:2024-12-03-24-1968-c74d8f89"
+   ],
+   "mover": "",
+   "notes": "",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=10128&GUID=BBE75721-8B2D-4B10-9AF3-BC137FA4E639",
+   "vote_tally": "4-0",
+   "why_included": [
+    "aye+decision+counterparty/amount/link"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6619",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a605f739bee4d5711b3408b67e37b5776720d60ab6eeb4de14a448a313b176fe",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-07098",
+     "name": "board_action_recorded",
+     "path": "graph/fact/52/fact-r2evote-07098-5282be6c.json",
+     "edge_id": "edge:73c66009996a79ca7cf8232125a8698cc8d2f32e44ec368c9eb94d539a6f02e7",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-07099",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/78/fact-r2evote-07099-78e0e683.json",
+     "edge_id": "edge:b2a2409e0b8aa5c763595c3f63b9e97d886874243633a97501625eae4807164a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a7d2c69ab3599b1bec87ea159c0e81f6d8d96604238d798bb825a4bed55f9bb8",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person-anne-cottrell",
+     "name": "Anne Cottrell",
+     "path": "graph/person/0b/person-anne-cottrell-0bb1b515.json",
+     "edge_id": "edge:2e21c82660b93fc42dc8b78313544ccac86c6454958822b41a999837fde0f387",
+     "evidence_status": "LEGISTAR-API"
+    },
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:11c399389dced53bc2214c1fbbb7c557a3dc040fd40c264ac280d54908980f62",
+     "evidence_status": "LEGISTAR-API"
+    },
+    {
+     "id": "person:joelle-gallagher",
+     "name": "Joelle Gallagher",
+     "path": "graph/person/4b/person-joelle-gallagher-4bf0cc29.json",
+     "edge_id": "edge:9899b62bfd25f275f7f8ec68a10b0e7bad1d30baf96f3ef893706fa1bae7c875",
+     "evidence_status": "LEGISTAR-API"
+    }
+   ]
+  },
+  "vote_recused": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:ramos",
+     "name": "person:ramos",
+     "path": "graph/person/cb/person-ramos-cb63936e.json",
+     "edge_id": "edge:0dc917984a2e39ed2b050acfbe4405efd4b1800b9b9defbb7075c388d2d2dcc6",
+     "evidence_status": "LEGISTAR-API"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:254c8eee95241a7865e4287978986620afb2350ab3b788f393c21f5dd89465eb",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

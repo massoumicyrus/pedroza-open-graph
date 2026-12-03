@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EAUD-F25",
+ "type": "fact",
+ "name": "compliance_reporting_public",
+ "md": "graph/fact/16/fact-eaud-f25-16a6f9ad.md",
+ "json": "graph/fact/16/fact-eaud-f25-16a6f9ad.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/16/fact-eaud-f25-16a6f9ad.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY-COUNTY",
+  "id": "fact:EAUD-F25",
+  "name": "compliance_reporting_public",
+  "observed_at": "2026-05-19",
+  "predicate": "compliance_reporting_public",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2113",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "County publishes monthly AMR compliance summaries under 220120B (incl Dec 2025) and EMS 2025 Annual Report states AMR met all compliance requirements CY2025; 12,718 AMR ground transports in 2025 presentation",
+  "src": "https://www.napacounty.gov/DocumentCenter/View/40470/December-2025-PDF | Compliance summary Dec 2025; EMS Annual Report slide deck",
+  "subject": "org:amr",
+  "text": "County publishes monthly AMR compliance summaries under 220120B (incl Dec 2025) and EMS 2025 Annual Report states AMR met all compliance requirements CY2025; 12,718 AMR ground transports in 2025 presentation",
+  "type": "fact",
+  "value": {
+   "date": "2026-05-19",
+   "grade": "PRIMARY-COUNTY",
+   "id": "EAUD-F25",
+   "object": "County publishes monthly AMR compliance summaries under 220120B (incl Dec 2025) and EMS 2025 Annual Report states AMR met all compliance requirements CY2025; 12,718 AMR ground transports in 2025 presentation",
+   "predicate": "compliance_reporting_public",
+   "source": "https://www.napacounty.gov/DocumentCenter/View/40470/December-2025-PDF | Compliance summary Dec 2025; EMS Annual Report slide deck",
+   "subject": "org:amr"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:amr",
+     "name": "AMR Holdings, Inc. / American Medical Response West",
+     "path": "graph/organization/e1/org-amr-e1e961e4.json",
+     "edge_id": "edge:868c4fd7c8b7ae4dae0fe7e00fb96233448c245af754cfccfcaca49a5ff64f1d",
+     "evidence_status": "PRIMARY-COUNTY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

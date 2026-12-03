@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01204",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/6a/fact-eppl-01204-6ad3fb4e.md",
+ "json": "graph/fact/6a/fact-eppl-01204-6ad3fb4e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/6a/fact-eppl-01204-6ad3fb4e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01204",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9565",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Bartle Wells Associates",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:alex-handlers rel=officer_of dst=company:bartle-wells-associates",
+  "subject": "person:alex-handlers",
+  "text": "officer_of -> Bartle Wells Associates",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01204",
+   "object": "officer_of -> Bartle Wells Associates",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:alex-handlers rel=officer_of dst=company:bartle-wells-associates",
+   "subject": "person:alex-handlers"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:alex-handlers",
+     "name": "Alex Handlers",
+     "path": "graph/person/59/person-alex-handlers-59de4a02.json",
+     "edge_id": "edge:9f2c3389087ef417ae4dc880f8f52d2e498f7341d3ef6f2225380d6cc4e69675",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

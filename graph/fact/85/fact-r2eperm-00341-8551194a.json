@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00341",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/85/fact-r2eperm-00341-8551194a.md",
+ "json": "graph/fact/85/fact-r2eperm-00341-8551194a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/85/fact-r2eperm-00341-8551194a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00341",
+  "name": "calag_site_latest_record",
+  "observed_at": "2022-08-26",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12989",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 8C-6 SKLAR; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2022; status Revised; version 3; effective 2022-08-26; expiry 2022-12-31; reported size 4 ACRES; geometry calc_acres 3.49379032; crop GRAPE, WINE; location 1789 Skellenger Ln; permit_num_site_id 28004878C-6; pk_permit 1138422; pk_site_id 11923151; version rows in service for this site: 2",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800487' AND site_id='8C-6' (latest of 2 version rows, live fetch 2026-11-16)",
+  "subject": "site:8C-6-SKLAR",
+  "text": "site 8C-6 SKLAR; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2022; status Revised; version 3; effective 2022-08-26; expiry 2022-12-31; reported size 4 ACRES; geometry calc_acres 3.49379032; crop GRAPE, WINE; location 1789 Skellenger Ln; permit_num_site_id 28004878C-6; pk_permit 1138422; pk_site_id 11923151; version rows in service for this site: 2",
+  "type": "fact",
+  "value": {
+   "date": "2022-08-26",
+   "grade": "RECORD",
+   "id": "R2EPERM-00341",
+   "object": "site 8C-6 SKLAR; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2022; status Revised; version 3; effective 2022-08-26; expiry 2022-12-31; reported size 4 ACRES; geometry calc_acres 3.49379032; crop GRAPE, WINE; location 1789 Skellenger Ln; permit_num_site_id 28004878C-6; pk_permit 1138422; pk_site_id 11923151; version rows in service for this site: 2",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800487' AND site_id='8C-6' (latest of 2 version rows, live fetch 2026-11-16)",
+   "subject": "site:8C-6-SKLAR"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:8C-6-SKLAR",
+     "name": "site:8C-6-SKLAR",
+     "path": "graph/site/site-8c-6-sklar-01ed59a5.json",
+     "edge_id": "edge:f7423061f46cd20e2fd6875e642b6074b7111175b1fa533bdf94c71a7557ddef",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

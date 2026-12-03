@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0577",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/80/fact-eorg-0577-80a76034.md",
+ "json": "graph/fact/80/fact-eorg-0577-80a76034.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/80/fact-eorg-0577-80a76034.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0577",
+  "name": "entity_type",
+  "observed_at": "2020-02-25",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5187",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Nonprofit Corporation - Public Benefit",
+  "src": "https://www.bizapedia.com/seamless-bay-area.html | objects.jsonl id=organization:seamless-bay-area props.sos_* (match=FOUND)",
+  "subject": "organization:seamless-bay-area",
+  "text": "Nonprofit Corporation - Public Benefit",
+  "type": "fact",
+  "value": {
+   "date": "2020-02-25",
+   "grade": "LEAD",
+   "id": "EORG-0577",
+   "object": "Nonprofit Corporation - Public Benefit",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/seamless-bay-area.html | objects.jsonl id=organization:seamless-bay-area props.sos_* (match=FOUND)",
+   "subject": "organization:seamless-bay-area"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:seamless-bay-area",
+     "name": "Seamless Bay Area",
+     "path": "graph/organization/9b/organization-seamless-bay-area-9bc0ecb0.json",
+     "edge_id": "edge:e529abfb33b7a58a5c30078ca7dfc455519b15833684711819bc20cf6eff37dd",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

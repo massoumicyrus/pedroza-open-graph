@@ -1,0 +1,112 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-05-19-6i-8b831a83",
+ "type": "matter",
+ "name": "Director of Health and Human Services requests approval of and authorization for the Chair to sign a revenue agreement with the Department of Health Care Servic",
+ "md": "graph/matter/88/matter-2020-05-19-6i-8b831a83-885c08cb.md",
+ "json": "graph/matter/88/matter-2020-05-19-6i-8b831a83-885c08cb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/88/matter-2020-05-19-6i-8b831a83-885c08cb.json",
+ "aliases": [
+  "matter:2020-05-19-6I"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-05-19-6i-8b831a83",
+  "kind": "matter",
+  "name": "Director of Health and Human Services requests approval of and authorization for the Chair to sign a revenue agreement with the Department of Health Care Services (DHCS) for a maximum of $51,147 for t",
+  "props": {
+   "body": "lane3-bos-2019-2020.jsonl",
+   "date": "2020-05-19",
+   "file": "6I",
+   "merged_alias_ids": [
+    "matter:2020-05-19-6I"
+   ],
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4570"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15200",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:2890ad69c311f6573cbbb23870e95fd972f8f483c21b4f8afe1031dc20fc8e92",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05218",
+     "name": "board_action_recorded",
+     "path": "graph/fact/6f/fact-r2evote-05218-6f7ed250.json",
+     "edge_id": "edge:9d2a61aa111fc9822add200210e87f10622d1d01bc22fbd95aa93b02f4529482",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05219",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/48/fact-r2evote-05219-484a24e6.json",
+     "edge_id": "edge:72ae20e2142b03920c48be09eda0973e63aed73cf71654e6d8f0397a62686ba6",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:dbd75ec83f4cfaf22d383aa6a039a66cba970ed114c15e308816dab7d20e0496",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:f29719427ef3420db2382e392fe48571667f13e08e3a47595398ae942a6a8dab",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:c351d5b3b0754a2e9e798b66f1eff4c0a6cfb7fa3ebc5e5ac7dda790506602ea",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

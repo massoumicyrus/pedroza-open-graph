@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2023-09-26-23-1605-0ad68723",
+ "type": "matter",
+ "name": "Presentation of a Proclamation to Deputy Director of Health and Human Services Agency (HHSA) - Behavioral Health, Cassandra Eslami, and Chairs of the Napa Count",
+ "md": "graph/matter/01/matter-2023-09-26-23-1605-0ad68723-01a060c2.md",
+ "json": "graph/matter/01/matter-2023-09-26-23-1605-0ad68723-01a060c2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/01/matter-2023-09-26-23-1605-0ad68723-01a060c2.json",
+ "aliases": [
+  "matter:2023-09-26-23-1605"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2023-09-26-23-1605-0ad68723",
+  "kind": "matter",
+  "name": "Presentation of a Proclamation to Deputy Director of Health and Human Services Agency (HHSA) - Behavioral Health, Cassandra Eslami, and Chairs of the Napa County Alcohol and Drug Board, Catalina Chave",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2023-09-26",
+   "file": "23-1605",
+   "merged_alias_ids": [
+    "matter:2023-09-26-23-1605"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=7706&GUID=0854DA94-2FE2-457E-AC35-045E0DFF976F"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:17273",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3eac80b06ea318d5fa7bded68f7da3b300004b62c1575582cdf47cda976cb392",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06857",
+     "name": "board_action_recorded",
+     "path": "graph/fact/ad/fact-r2evote-06857-ade05c56.json",
+     "edge_id": "edge:917c924c90bd4a31f5bc809e83d039e9637fddc32dcc7b19baff141a2ae3bc68",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06858",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/45/fact-r2evote-06858-454f616b.json",
+     "edge_id": "edge:356780eea26b1e4637c2e245c5aa8453adedde1f898756ccb462bbd9c1c41c4e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:270af1549002277cea1bcef8e0c9eb63cdcb16df5d54a96d8a26a63a0747c2d7",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:933ea474d60a36deb1d6bb685a3deed8d72a3e0ed98447cd210af95d6293dc32",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

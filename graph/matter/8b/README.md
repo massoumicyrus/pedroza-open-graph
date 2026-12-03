@@ -1,0 +1,50 @@
+# matter, group 8b
+
+46 objects.
+
+- [2013 Downtown Business Update](matter-2013-12-17-hist-9888-e71b263a-8bac94ad.md) `matter:2013-12-17-hist-9888-e71b263a`
+- [9:00 AM](matter-2020-05-05-9a-8231e5e0-8b1654dc.md) `matter:2020-05-05-9a-8231e5e0`
+- [9:00 AM Recess to the Silverado Community Services District (SCSD) meeting (see SCSD Minutes).](matter-2018-06-19-9h-391c72b0-8bbd897f.md) `matter:2018-06-19-9h-391c72b0`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Agenda).](matter-2020-11-10-9d-6f258f36-8b9d02ff.md) `matter:2020-11-10-9d-6f258f36`
+- [Acting Director of Human Resources and Assessor-Recorder-County Clerk request the adoption of a resolution amending the Departmental Allocation List for the Ass](matter-2015-06-09-6m-213be5e3-8bb911b3.md) `matter:2015-06-09-6m-213be5e3`
+- [Auditor-Controller requests adoption of a resolution establishing the Fiscal Year 2018-2019 appropriation limit and estimated revenue subject to the limit for t](matter-2018-10-09-6i-c5338717-8be129d4.md) `matter:2018-10-09-6i-c5338717`
+- [Auditor-Controller requests the Board to approve and instruct the Clerk of the Board to file the Internal Audit Plan for Fiscal Year 2016-17.](matter-2016-08-09-6q-7c126289-8b20ad9e.md) `matter:2016-08-09-6q-7c126289`
+- [Chief Probation Officer requests acceptance of the FY 2015-2016 Progress Reports regarding the Juvenile Justice Crime Prevention Act which supports Functional F](matter-2016-10-04-6a-e99f09b8-8be7870a.md) `matter:2016-10-04-6a-e99f09b8`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2). (3 Cases)](matter-2021-11-02-21-1203-ee6ffdc4-8b186488.md) `matter:2021-11-02-21-1203-ee6ffdc4`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d)(2): (One case) Closed s](matter-2015-09-15-15b-f68d6dfd-8b7fa30a.md) `matter:2015-09-15-15b-f68d6dfd`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9)](matter-2019-04-16-15a-488d0c6c-8bb923e2.md) `matter:2019-04-16-15a-488d0c6c`
+- [County Executive Officer and Director of Health and Human Services Agency (HHSA) request the following actions relating to the Tobacco Master Settlement Agreeme](matter-2022-07-26-22-1323-f9fd4c89-8b15d393.md) `matter:2022-07-26-22-1323-f9fd4c89`
+- [County Executive Officer requests authorization for out of state travel for Supervisor Diane Dillon to represent Napa County at National Association of Counties](matter-2021-06-22-21-527-6c88b7a9-8bc59b2a.md) `matter:2021-06-22-21-527-6c88b7a9`
+- [County Executive Officer requests authorization for out-of-state travel to Washington D.C. for](matter-2015-03-24-6r-ff43c9fc-8b2278ea.md) `matter:2015-03-24-6r-ff43c9fc`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-21-6l-e4e726e3-8b1a8626.md) `matter:2016-06-21-6l-e4e726e3`
+- [Director of Housing and Intergovernmental Affairs requests direction on a future hearing regarding Lake Berryessa and the Bureau of Reclamation’s concessionaire](matter-2016-03-08-10a-efc9f905-8b0c13ba.md) `matter:2016-03-08-10a-efc9f905`
+- [Director of Human Resources and Director of Planning, Building, and Environmental Services (PBES) request adoption of a Resolution amending the Departmental All](matter-2021-08-17-21-783-a699f1ad-8bc722b6.md) `matter:2021-08-17-21-783-a699f1ad`
+- [Director of Human Resources and District Attorney request adoption of a resolution amending the Table and Index of Classes and the Department Allocation List fo](matter-2016-05-10-6x-17d2b72d-8bad598b.md) `matter:2016-05-10-6x-17d2b72d`
+- [Director of Human Resources request adoption of a Resolution amending the Table and Index of Classes, appropriate personnel policies, and the Departmental Alloc](matter-2022-12-13-22-2220-7afe3cff-8bc56191.md) `matter:2022-12-13-22-2220-7afe3cff`
+- [Director of Human Resources requests adoption of a resolution changing the effective date of the appointment of Oscar Ortiz as the Napa County Sheriff-Coroner f](matter-2021-06-22-21-581-fac0fc0b-8b1c0f83.md) `matter:2021-06-22-21-581-fac0fc0b`
+- [Director of Human Resources requests adoption of a resolution regarding an application for industrial disability retirement determining that an employee in the ](matter-2018-04-10-6z-4c6e38bc-8b94c04b.md) `matter:2018-04-10-6z-4c6e38bc`
+- [Director of Planning, Building and Environmental Services requests the Board take the following actions: 1. Adopt a Resolution authorizing the Director of the P](matter-2023-09-26-23-1509-13d903ab-8b07d60a.md) `matter:2023-09-26-23-1509-13d903ab`
+- [Director of Public Works requests approval of and authorization for the Chair to sign a Space License Agreement with the Wildlife Rescue Center of Napa County, ](matter-2015-03-10-6b-6b235fdf-8bb74755.md) `matter:2015-03-10-6b-6b235fdf`
+- [Interim County Executive Officer requests the following actions regarding a loan to the Napa Berryessa Resort Improvement District (District) (4/5 Vote Required](matter-2022-10-27-22-1965-69b6522c-8b0fda3d.md) `matter:2022-10-27-22-1965-69b6522c`
+- [matter:2015-06-23-9E](matter-2015-06-23-9e-8ba332b7.md) `matter:2015-06-23-9E`
+- [matter:2015-12-15-6p-dab3affc](matter-2015-12-15-6p-dab3affc-8b6c3d2a.md) `matter:2015-12-15-6p-dab3affc`
+- [matter:2017-02-07-6P](matter-2017-02-07-6p-8b661fec.md) `matter:2017-02-07-6P`
+- [matter:2017-04-04-6L](matter-2017-04-04-6l-8b7a6f57.md) `matter:2017-04-04-6L`
+- [matter:2017-06-20-6F](matter-2017-06-20-6f-8b0650b1.md) `matter:2017-06-20-6F`
+- [matter:2017-07-18-6A](matter-2017-07-18-6a-8bbe7f8d.md) `matter:2017-07-18-6A`
+- [matter:2017-08-29-6J](matter-2017-08-29-6j-8b0d871d.md) `matter:2017-08-29-6J`
+- [matter:2018-01-30-6G](matter-2018-01-30-6g-8bba626b.md) `matter:2018-01-30-6G`
+- [matter:2019-04-16-11C](matter-2019-04-16-11c-8b3ef64d.md) `matter:2019-04-16-11C`
+- [matter:2020-03-17-6N](matter-2020-03-17-6n-8b5b8e0e.md) `matter:2020-03-17-6N`
+- [matter:2020-06-16-6F](matter-2020-06-16-6f-8b34e1bf.md) `matter:2020-06-16-6F`
+- [matter:2020-09-22-10A](matter-2020-09-22-10a-8baf29ee.md) `matter:2020-09-22-10A`
+- [matter:2020-11-10-10E](matter-2020-11-10-10e-8b0ad5e8.md) `matter:2020-11-10-10E`
+- [matter:2021-11-16-21-950-8341feec](matter-2021-11-16-21-950-8341feec-8b92ea56.md) `matter:2021-11-16-21-950-8341feec`
+- [matter:2022-02-01-22-19-ad50569a](matter-2022-02-01-22-19-ad50569a-8b7d5213.md) `matter:2022-02-01-22-19-ad50569a`
+- [matter:2024-03-12-24-220-e5bb44c6](matter-2024-03-12-24-220-e5bb44c6-8bc36d55.md) `matter:2024-03-12-24-220-e5bb44c6`
+- [matter:2024-08-06-24-541](matter-2024-08-06-24-541-8ba40938.md) `matter:2024-08-06-24-541`
+- [matter:2026-03-10-26-308](matter-2026-03-10-26-308-8b868d1d.md) `matter:2026-03-10-26-308`
+- [Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County meeting (See IHSS Minutes).](matter-2016-06-14-9j-df162159-8b25ceff.md) `matter:2016-06-14-9j-df162159`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (See LBRID Minutes).](matter-2015-06-02-9a-2e668094-8ba2cdcb.md) `matter:2015-06-02-9a-2e668094`
+- [SET MATTER 9:30 AM - 15 Minutes Presentation by County Fire Chief and discussion regarding measures taken to prepare for the upcoming fire season, for Board dir](matter-2021-10-05-21-632-f375bad4-8bc90899.md) `matter:2021-10-05-21-632-f375bad4`
+- [WASTE MANAGEMENT COMPANIES' ISSUES DISCUSSION ITEM: This is an opportunity for the franchisee(s) to discuss/raise any items of concern they may wish the UVA to ](matter-2024-02-05-24-186-a74ef991-8bee4f47.md) `matter:2024-02-05-24-186-a74ef991`

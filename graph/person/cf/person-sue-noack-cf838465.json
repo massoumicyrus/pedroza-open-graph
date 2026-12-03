@@ -1,0 +1,114 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:sue-noack",
+ "type": "person",
+ "name": "Sue Noack",
+ "md": "graph/person/cf/person-sue-noack-cf838465.md",
+ "json": "graph/person/cf/person-sue-noack-cf838465.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/cf/person-sue-noack-cf838465.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:sue-noack",
+  "kind": "person",
+  "name": "Sue Noack",
+  "props": {
+   "appearances_stories": "2",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B6-030",
+     "B6-026"
+    ],
+    "degree_out": [
+     {
+      "name": "Metropolitan Transportation Commission",
+      "rel": "Chair (elected Feb 26, 2025)",
+      "source_url": "https://blog.bayareametro.gov/posts/contra-costa-county-representative-sue-noack-elected-mtc-chair"
+     },
+     {
+      "name": "City of Pleasant Hill",
+      "rel": "Mayor",
+      "source_url": "https://blog.bayareametro.gov/posts/contra-costa-county-representative-sue-noack-elected-mtc-chair"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Chair, Metropolitan Transportation Commission (elected Feb 26, 2025; two-year term through Feb 2027); succeeded Alfredo Pedroza as chair; Mayor of Pleasant Hill; on the Pleasant Hill City Council since 2014; appointed to MTC Feb 2023 representing the Cities of Contra Costa County",
+      "source_url": "https://blog.bayareametro.gov/posts/contra-costa-county-representative-sue-noack-elected-mtc-chair"
+     }
+    ],
+    "links": [
+     {
+      "title": "Bay Area Metro blog: Sue Noack elected MTC Chair (Feb 26, 2025)",
+      "type": "news",
+      "url": "https://blog.bayareametro.gov/posts/contra-costa-county-representative-sue-noack-elected-mtc-chair"
+     },
+     {
+      "title": "MTC full commissioner roster",
+      "type": "official_site",
+      "url": "https://es.mtc.ca.gov/about-mtc/commissioners/full-commissioner-roster"
+     }
+    ],
+    "searches": [
+     "Sue Noack MTC chair Pleasant Hill mayor",
+     "Sue Noack Metropolitan Transportation Commission commissioner"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:218",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "Chair (elected Feb 26, 2025)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:metropolitan-transportation-commission",
+     "name": "Metropolitan Transportation Commission",
+     "path": "graph/agency/agency-metropolitan-transportation-commission-2dad28b2.json",
+     "edge_id": "edge:b6f6ad66bb19f6b21639cef9a000a7da32061eebf780ad98c876dba368a42d00",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "Mayor": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "City of Pleasant Hill",
+     "name": "City of Pleasant Hill",
+     "path": "graph/entity/city-of-pleasant-hill-e49ec03e.json",
+     "edge_id": "edge:e5720473b72e75b66418ece144923b1df1db6095703545138f061c424c371ef8",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "chair": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:metropolitan-transportation-commission",
+     "name": "Metropolitan Transportation Commission",
+     "path": "graph/agency/agency-metropolitan-transportation-commission-2dad28b2.json",
+     "edge_id": "edge:005524decb0fa8a98ff491350c99c2ea897f0121ad5404b54c847c601ad32465",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "address:1141-pear-tree-lane-100-napa",
+ "type": "address-cluster",
+ "name": "1141 Pear Tree Lane, Suite 100, Napa, CA 94558",
+ "md": "graph/address_cluster/address-1141-pear-tree-lane-100-napa-17dacada.md",
+ "json": "graph/address_cluster/address-1141-pear-tree-lane-100-napa-17dacada.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/address_cluster/address-1141-pear-tree-lane-100-napa-17dacada.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "address:1141-pear-tree-lane-100-napa",
+  "kind": "address-cluster",
+  "name": "1141 Pear Tree Lane, Suite 100, Napa, CA 94558",
+  "props": {
+   "props": {
+    "note": "Shared principal address of all three OLE entities (OLE Health EIN 23-7221695, OLE Health Foundation EIN 68-0149424, OLE Health NMTC EIN 81-5395044) and the notice address for OLE Health dba CommuniCare OLE in its 2025 Yolo County agreement (Attn: Alicia Hardy, CEO).",
+    "task": "AT-02"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12477",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "address-cluster",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:AT02-F002",
+     "name": "cluster_note",
+     "path": "graph/fact/29/fact-at02-f002-294200a1.json",
+     "edge_id": "edge:22db72c7f201806401a5ad5f768534a9927bc899ea62376bc8b8f283f8a7cd7c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "principal_address_at": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "org:ole-health-foundation",
+     "name": "OLE Health Foundation",
+     "path": "graph/organization/1f/org-ole-health-foundation-1f9de96b.json",
+     "edge_id": "edge:2d8dafc9eb70190df9275033af2fbcd670ab564db9dcb9a1bb2d0589c1d9e952",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "org:ole-health-nmtc",
+     "name": "OLE Health NMTC",
+     "path": "graph/organization/2d/org-ole-health-nmtc-2d34d86a.json",
+     "edge_id": "edge:ffc639401ae855aefb9f2df9196a51077013e162792745fb18f700cac8a1e7d9",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:79dab3352cd8e9b38ddb7c956539b7a397467f29d65ea21dd9e153b688e1c52b",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

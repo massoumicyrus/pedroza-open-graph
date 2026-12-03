@@ -1,0 +1,95 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:david-scott",
+ "type": "person",
+ "name": "David Scott",
+ "md": "graph/person/96/person-david-scott-96fce0c0.md",
+ "json": "graph/person/96/person-david-scott-96fce0c0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/96/person-david-scott-96fce0c0.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:david-scott",
+  "kind": "person",
+  "name": "David Scott",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9595",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company:sierra-club",
+     "name": "Sierra Club",
+     "path": "graph/company/company-sierra-club-2cc7a615.json",
+     "edge_id": "edge:ba07001f54e552430411f418b3541e4ed02a5980a56d9d893c3c84c0088eb33a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "organization:sierra-club-napa-group-redwood-chapter",
+     "name": "Sierra Club (Napa Group / Redwood Chapter)",
+     "path": "graph/organization/ec/organization-sierra-club-napa-group-redwood-chapter-ec771e28.json",
+     "edge_id": "edge:001591652c4aef171c14d085e9c81d2f5e538a2c22261cdfaa38117b5a8242aa",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-00433",
+     "name": "officer_of",
+     "path": "graph/fact/3d/fact-eppl-00433-3dab4a19.json",
+     "edge_id": "edge:ef589fb988dc490058e04c3fd64acd1c5a3b927c4031fad1e4334c4cc70f250b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00434",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/30/fact-eppl-00434-308eda54.json",
+     "edge_id": "edge:5d69d316953d7fef6c8cc8bd3545199b6076db4476fed112031346e183d357c6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00435",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/8b/fact-eppl-00435-8bf45dfd.json",
+     "edge_id": "edge:b8b81b13a85363ccbed9b50b2bad35aa50a947853457f992e4d8c9349df67a3b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0114",
+     "name": "officer_of",
+     "path": "graph/fact/0b/fact-f-s0114-0b07553d.json",
+     "edge_id": "edge:6c1fc5b9c3685b6a56bfb2938cf92dd28d9d6c3f558e63fb859293f0d48ee3d4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0852",
+     "name": "officer_of",
+     "path": "graph/fact/99/fact-f-s0852-996bf490.json",
+     "edge_id": "edge:fecafdf84c70921bf3d8f1e63820e8c3bbe6aad4009df97f614ceff9930dc140",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

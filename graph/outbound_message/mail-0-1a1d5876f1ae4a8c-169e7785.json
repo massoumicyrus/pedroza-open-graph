@@ -1,0 +1,97 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "mail:0:1a1d5876f1ae4a8c",
+ "type": "outbound_message",
+ "name": "mail:0:1a1d5876f1ae4a8c",
+ "md": "graph/outbound_message/mail-0-1a1d5876f1ae4a8c-169e7785.md",
+ "json": "graph/outbound_message/mail-0-1a1d5876f1ae4a8c-169e7785.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/outbound_message/mail-0-1a1d5876f1ae4a8c-169e7785.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-13T15:29:45.000Z",
+  "attachment_metadata": [],
+  "body_ref": "sha256:05073df7d04802a2485d91065f346cdfedd0b21701be93be0d9005a30e7b9035",
+  "cc": "",
+  "date_note": "Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:28.043Z",
+    "previous_hash": "898c75944dc672762a278ae33aa8a7f5593b30ddd51c5e63f542ba40bcf9c933",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:48:56.899Z",
+    "previous_hash": "52991c053ae053eb4c274b8020bfefb570e2e43960771a0c3c970ba6b2b24ab8",
+    "reason": "Reconcile current evidence dates and missing request-return edges."
+   }
+  ],
+  "id": "mail:0:1a1d5876f1ae4a8c",
+  "labels": [
+   "SENT"
+  ],
+  "name": "mail:0:1a1d5876f1ae4a8c",
+  "observed_at": null,
+  "observed_request_state": "Sent — provider message observed",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "source_id": "source:mail:0:1a1d5876f1ae4a8c"
+   }
+  ],
+  "provider_message_id": "1a1d5876f1ae4a8c",
+  "public_text": "To the Napa LAFCO — Commission Clerk records custodian:\n\nFor January 2015 through January 2025, please provide existing appointment, alternate, attendance or appearance records identifying Alfredo Pedroza in an official LAFCO capacity. For any matching item, please provide existing action/roll-call, staff analysis, affected agency/parcel or service boundary, alternatives and disposition records for annexation, sphere or service-extension decisions. If there is no documented capacity or matching item, please identify the existing public roster or index used to search.\n\nPlease acknowledge receipt and provide a tracking number. Please provide existing, reasonably segregable, nonexempt electronic records in the native or routinely exported format where available. Exact links to complete records are welcome. Please identify any withheld categories and the basis for withholding, and refer me to the correct custodian for records you do not hold. No fees are authorized. If a fee might apply, please give an estimate and a free electronic or inspection alternative before incurring any charge. Please omit nonpublic personal information and produce readily available records in batches where practical. This request does not seek a new report or custom programming.\n\nThank you,\nCyrus Massoumi\n[email omitted]",
+  "recipient": "charlie.gray@napa.lafco.ca.gov",
+  "representation": "text/plain",
+  "request_id": "request:napa-lafco:PRR-2026-113",
+  "sender": "Cyrus Massoumi <cc@llmasos.com>",
+  "source_id": "source:mail:0:1a1d5876f1ae4a8c",
+  "subject": "California Public Records Act request PX-14 — Appointment and decision record for documented LAFCO participation",
+  "type": "outbound_message",
+  "verified_at": "2026-11-16T08:48:56.632Z",
+  "visibility": "public"
+ },
+ "out": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-lafco:PRR-2026-113",
+     "name": "Appointment and decision record for documented LAFCO participation",
+     "path": "graph/public_records_request/request-napa-lafco-prr-2026-113-e89ebab1.json",
+     "edge_id": "edge:ab3eed9b070ee341b686e927cb0768232a48a22f195c095b88aa13fa92098830",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:f4657485092fb072f4b33ca52e1888ff721a78a814e493e3fd64280cf6cd77fe",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:05073df7d04802a2485d91065f346cdfedd0b21701be93be0d9005a30e7b9035",
+     "name": "Source content 05073df7d048",
+     "path": "graph/source_content/c5/sha256-05073df7d04802a2485d91065f346cdfedd0b21701be93be0d900-c5cc8667.json",
+     "edge_id": "edge:ab916d8df2e4657baf231861e29286ab7ba3db74f3806f942a3fc4f7aa5c42a4",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

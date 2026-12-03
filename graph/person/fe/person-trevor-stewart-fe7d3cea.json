@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:trevor-stewart",
+ "type": "person",
+ "name": "Trevor Stewart",
+ "md": "graph/person/fe/person-trevor-stewart-fe7d3cea.md",
+ "json": "graph/person/fe/person-trevor-stewart-fe7d3cea.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/fe/person-trevor-stewart-fe7d3cea.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:trevor-stewart",
+  "kind": "person",
+  "name": "Trevor Stewart",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10049",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-argonaut-constructors",
+     "name": "Argonaut Constructors",
+     "path": "graph/organization/76/org-argonaut-constructors-7651272e.json",
+     "edge_id": "edge:74389427457a17e9bb4e5786e37fb36618d15b3c5cc7e95560ae937226cb6f37",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01472",
+     "name": "officer_of",
+     "path": "graph/fact/d7/fact-eppl-01472-d70d49ef.json",
+     "edge_id": "edge:f1635f1c895d7f3cb867d57e1e8dae517f0254fab5862152ac404a3e770a3cc9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01473",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/d0/fact-eppl-01473-d06d49cb.json",
+     "edge_id": "edge:14ab8dff1a254525ac500783c33ae054d7bdf877ffa84bf4cb301d38d37d019b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2262",
+     "name": "officer_of",
+     "path": "graph/fact/6f/fact-f-s2262-6f3434f4.json",
+     "edge_id": "edge:947bb76681df964278941f921ec2a3a23cc22ef80bc59f345555e8e6a0f2d974",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

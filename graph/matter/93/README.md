@@ -1,0 +1,42 @@
+# matter, group 93
+
+38 objects.
+
+- [Acting Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2015-10-06-4c-8d4a8754-93c25489.md) `matter:2015-10-06-4c-8d4a8754`
+- [Approve and authorize Purchase and Sale Agreement No. 250062B (FC) for the acquisition of one Flood Protection Levee Easement, one Slope Easement and one Tempor](matter-2024-11-26-24-2006-11764d18-936cd854.md) `matter:2024-11-26-24-2006-11764d18`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2022-03-08-22-478-82b41d92-93735be5.md) `matter:2022-03-08-22-478-82b41d92`
+- [County Executive Officer and Director of Housing and Intergovernmental Affairs request the Board appoint Reinhard Fritz "Fred" Rijke to the Napa County Arts and](matter-2015-03-10-6n-bc67be59-930baf5e.md) `matter:2015-03-10-6n-bc67be59`
+- [County Executive Officer requests the appointment of Monica Koenig to the First 5 Napa County Children and Families Commission representing County Representativ](matter-2021-07-13-21-649-64b024a9-938673b0.md) `matter:2021-07-13-21-649-64b024a9`
+- [County Executive Officer requests the Board receive reports from: 1. Andrew Brown of Highmark Capital on the 115 Trusts for Pension and OPEB; and 2. John Bartel](matter-2019-08-27-10d-5266d66a-934db65a.md) `matter:2019-08-27-10d-5266d66a`
+- [County Executive Officer/Purchasing Agent, and Purchasing Manager request the following: 1. Declare certain vehicles, which are fixed assets, as surplus and no ](matter-2015-10-13-6j-106276be-939d4d8f.md) `matter:2015-10-13-6j-106276be`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-07-12-6k-46e2f36e-93207f2a.md) `matter:2016-07-12-6k-46e2f36e`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 4 to Agreement No.](matter-2015-04-21-6c-51c2b319-93310330.md) `matter:2015-04-21-6c-51c2b319`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 170823B with the Califor](matter-2020-09-15-6c-27f71513-93e28334.md) `matter:2020-09-15-6c-27f71513`
+- [Director of Human Resources and Director of Health and Human Services request adoption of a resolution amending the Departmental Allocation List for the Fiscal ](matter-2016-04-19-6dd-38c29858-93565b93.md) `matter:2016-04-19-6dd-38c29858`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2018-01-09-4a-41f1d6d9-937e1dc2.md) `matter:2018-01-09-4a-41f1d6d9`
+- [Director of Planning, Building, and Environmental Services requests the Board receive a presentation of key issues related to an ordinance regarding medical mar](matter-2015-11-03-10a-e8abd6af-93f51aa7.md) `matter:2015-11-03-10a-e8abd6af`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-05-10-6m-b47c16f7-93be5a24.md) `matter:2016-05-10-6m-b47c16f7`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Lease Agreement No.](matter-2015-11-24-6i-f1171d58-93d0045d.md) `matter:2015-11-24-6i-f1171d58`
+- [Director of Public Works requests approval of plans and specifications for the "Pope Valley Volunteer Fire Station", PW 14-27A, authorization to advertise for s](matter-2015-08-11-6t-c7c659c0-932def68.md) `matter:2015-08-11-6t-c7c659c0`
+- [Director of Public Works requests the following actions regarding the Redwood Road MPM 5.76, RDS 21-05 Storm Slide Repair project: 1. Approval of and authorizat](matter-2022-01-25-21-1440-236bdcb1-932db98e.md) `matter:2022-01-25-21-1440-236bdcb1`
+- [District Engineer requests the approval of Plans and Specifications for the Tank 3 Replacement and Distribution System Upgrades Project, LB 20-01 and authorizat](matter-2023-05-16-23-0589-096a7cd7-930e6d32.md) `matter:2023-05-16-23-0589-096a7cd7`
+- [Interim County Executive Officer and Risk and Emergency Services Manager request the following: 1. Approval of and authorization for the Chair to sign Agreement](matter-2022-11-08-22-1898-b4c5ae71-93bb99ba.md) `matter:2022-11-08-22-1898-b4c5ae71`
+- [matter:2015-05-05-9D](matter-2015-05-05-9d-931844cb.md) `matter:2015-05-05-9D`
+- [matter:2016-08-09-9A](matter-2016-08-09-9a-93d05540.md) `matter:2016-08-09-9A`
+- [matter:2016-08-30-6BB](matter-2016-08-30-6bb-935adfcd.md) `matter:2016-08-30-6BB`
+- [matter:2016-10-04-11A](matter-2016-10-04-11a-93514fe9.md) `matter:2016-10-04-11A`
+- [matter:2017-06-20-6K](matter-2017-06-20-6k-9387c385.md) `matter:2017-06-20-6K`
+- [matter:2018-01-30-10B](matter-2018-01-30-10b-9358c4ee.md) `matter:2018-01-30-10B`
+- [matter:2018-10-09-6b-bfd18f87](matter-2018-10-09-6b-bfd18f87-93ca8339.md) `matter:2018-10-09-6b-bfd18f87`
+- [matter:2019-06-18-6I](matter-2019-06-18-6i-9345ddd4.md) `matter:2019-06-18-6I`
+- [matter:2020-01-28-6H](matter-2020-01-28-6h-930999ab.md) `matter:2020-01-28-6H`
+- [matter:2020-03-24-6Q](matter-2020-03-24-6q-93d0245d.md) `matter:2020-03-24-6Q`
+- [matter:2023-03-14-23-0316](matter-2023-03-14-23-0316-9392db42.md) `matter:2023-03-14-23-0316`
+- [matter:2023-06-13-23-1021](matter-2023-06-13-23-1021-938797a4.md) `matter:2023-06-13-23-1021`
+- [matter:2024-05-07-24-583-92baa438](matter-2024-05-07-24-583-92baa438-93f0b649.md) `matter:2024-05-07-24-583-92baa438`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Agricultural Commissioner/Sealer of Weights & Measures Closed session held. No rep](matter-2018-04-24-15a-b981356f-93cb3078.md) `matter:2018-04-24-15a-b981356f`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (See LBRID Minutes).](matter-2016-10-18-9c-2f198bc0-930452f4.md) `matter:2016-10-18-9c-2f198bc0`
+- [Recess to the Monticello Public Cemetery District (MPCD) meeting (See MPCD Minutes).](matter-2015-06-23-9i-0435bbb2-93229fb7.md) `matter:2015-06-23-9i-0435bbb2`
+- [Report on Emergency Authorization for Water Storage B-Tank Temporary Repairs to Address Earthquake Damage](matter-2014-10-07-hist-11411-fb4104cb-931fcb68.md) `matter:2014-10-07-hist-11411-fb4104cb`
+- [Second reading and adoption of an ordinance amending the Napa County Floodplain Management Ordinance, Chapter 16.04, to include Flood Insurance Rate Maps issued](matter-2016-06-21-6hh-f0c77441-93cd8126.md) `matter:2016-06-21-6hh-f0c77441`
+- [Update on the progress of the Napa River/Napa Creek Flood Protection Project. (No Fiscal Impact; Discretionary)](matter-2024-12-10-24-1426-cd32494b-9386da25.md) `matter:2024-12-10-24-1426-cd32494b`

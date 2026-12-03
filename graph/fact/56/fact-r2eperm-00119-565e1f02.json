@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00119",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/56/fact-r2eperm-00119-565e1f02.md",
+ "json": "graph/fact/56/fact-r2eperm-00119-565e1f02.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/56/fact-r2eperm-00119-565e1f02.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00119",
+  "name": "calag_site_latest_record",
+  "observed_at": "2023-03-01",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12767",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 4D-1 DUHIG VYD; permit 2800140; permittee PEARLS FARM LABOR INC; permit_yr 2023; status Revised; version 2; effective 2023-03-01; expiry 2023-12-31; reported size 2.5 ACRES; geometry calc_acres 3.12794102; crop GRAPE, WINE; location 2000 THIRD AVE; permit_num_site_id 28001404D-1; pk_permit 1165335; pk_site_id 12348107; version rows in service for this site: 4",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800140' AND site_id='4D-1' (latest of 4 version rows, live fetch 2026-11-16)",
+  "subject": "site:4D-1-DUHIG-VYD",
+  "text": "site 4D-1 DUHIG VYD; permit 2800140; permittee PEARLS FARM LABOR INC; permit_yr 2023; status Revised; version 2; effective 2023-03-01; expiry 2023-12-31; reported size 2.5 ACRES; geometry calc_acres 3.12794102; crop GRAPE, WINE; location 2000 THIRD AVE; permit_num_site_id 28001404D-1; pk_permit 1165335; pk_site_id 12348107; version rows in service for this site: 4",
+  "type": "fact",
+  "value": {
+   "date": "2023-03-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00119",
+   "object": "site 4D-1 DUHIG VYD; permit 2800140; permittee PEARLS FARM LABOR INC; permit_yr 2023; status Revised; version 2; effective 2023-03-01; expiry 2023-12-31; reported size 2.5 ACRES; geometry calc_acres 3.12794102; crop GRAPE, WINE; location 2000 THIRD AVE; permit_num_site_id 28001404D-1; pk_permit 1165335; pk_site_id 12348107; version rows in service for this site: 4",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800140' AND site_id='4D-1' (latest of 4 version rows, live fetch 2026-11-16)",
+   "subject": "site:4D-1-DUHIG-VYD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:4D-1-DUHIG-VYD",
+     "name": "site:4D-1-DUHIG-VYD",
+     "path": "graph/site/site-4d-1-duhig-vyd-ff4a8d2a.json",
+     "edge_id": "edge:4413bfff1cc082c60e5647a5410571d513e240f3fdcda5bd9dbad85cc57e1279",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

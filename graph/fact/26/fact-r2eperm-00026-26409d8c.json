@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00026",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/26/fact-r2eperm-00026-26409d8c.md",
+ "json": "graph/fact/26/fact-r2eperm-00026-26409d8c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/26/fact-r2eperm-00026-26409d8c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00026",
+  "name": "calag_site_latest_record",
+  "observed_at": "",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12674",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 5B-2 MOGAMBO VINEYARDS; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2026; status In Progress; version 9; effective ; expiry 2026-12-31; reported size 6 ACRES; geometry calc_acres 3.8939371; crop GRAPE, WINE; location 4860 LINDA VISTA AVE; permit_num_site_id 28000455B-2; pk_permit 1303607; pk_site_id 14832352; version rows in service for this site: 39",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='5B-2' (latest of 39 version rows, live fetch 2026-11-16)",
+  "subject": "site:5B-2-MOGAMBO-VINEYARDS",
+  "text": "site 5B-2 MOGAMBO VINEYARDS; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2026; status In Progress; version 9; effective ; expiry 2026-12-31; reported size 6 ACRES; geometry calc_acres 3.8939371; crop GRAPE, WINE; location 4860 LINDA VISTA AVE; permit_num_site_id 28000455B-2; pk_permit 1303607; pk_site_id 14832352; version rows in service for this site: 39",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "R2EPERM-00026",
+   "object": "site 5B-2 MOGAMBO VINEYARDS; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2026; status In Progress; version 9; effective ; expiry 2026-12-31; reported size 6 ACRES; geometry calc_acres 3.8939371; crop GRAPE, WINE; location 4860 LINDA VISTA AVE; permit_num_site_id 28000455B-2; pk_permit 1303607; pk_site_id 14832352; version rows in service for this site: 39",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='5B-2' (latest of 39 version rows, live fetch 2026-11-16)",
+   "subject": "site:5B-2-MOGAMBO-VINEYARDS"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:5B-2-MOGAMBO-VINEYARDS",
+     "name": "site:5B-2-MOGAMBO-VINEYARDS",
+     "path": "graph/site/site-5b-2-mogambo-vineyards-45b58e34.json",
+     "edge_id": "edge:2bdca5ca17d82bebd7217c0ce56c6bc4b151dd890c331aea24fe8162329f3f44",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

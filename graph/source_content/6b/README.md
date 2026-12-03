@@ -1,0 +1,11 @@
+# source_content, group 6b
+
+7 objects.
+
+- [Identity Resolution Layer](sha256-f7a070fa2d74817e26bf950f663432848c3a099af80386aadfbc0-6bc3f324.md) `sha256:f7a070fa2d74817e26bf950f663432848c3a099af80386aadfbc08f1fffa81a1`
+- [Reconstruct historic business changes around the date of each major beneficial government action](sha256-1e01b5809a012edeed24b3025c1eeea980c94e7ee2e21092e8e70-6b9c27a5.md) `sha256:1e01b5809a012edeed24b3025c1eeea980c94e7ee2e21092e8e70084424e6a8b`
+- [Source content 3ecde8cf8f8d](sha256-3ecde8cf8f8ddc352872eba15505a502261e64bc31722be992896-6bfaf9a7.md) `sha256:3ecde8cf8f8ddc352872eba15505a502261e64bc31722be9928964b4a610a439`
+- [Source content badbb32efe3b](sha256-badbb32efe3bc951892caf6c9cea676a88bcc47520a5273a2dbdf-6be61674.md) `sha256:badbb32efe3bc951892caf6c9cea676a88bcc47520a5273a2dbdf5c01375d06e`
+- [Source content c0e10c8930d7](sha256-c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be5-6bafdc42.md) `sha256:c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be50d8654f24a2`
+- [Source content f99657204866](sha256-f996572048669aa7d9e80ae54fcc794cf3e716d83261521067585-6b10c8cb.md) `sha256:f996572048669aa7d9e80ae54fcc794cf3e716d83261521067585744f398be45`
+- [Source content fb51dcabbeec](sha256-fb51dcabbeec60c4af9eae15f4ae6571890de9371f512b73f126d-6b3b120b.md) `sha256:fb51dcabbeec60c4af9eae15f4ae6571890de9371f512b73f126d1ffa86b5791`

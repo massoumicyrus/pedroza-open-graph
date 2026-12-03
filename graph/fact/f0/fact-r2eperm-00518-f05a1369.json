@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00518",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/f0/fact-r2eperm-00518-f05a1369.md",
+ "json": "graph/fact/f0/fact-r2eperm-00518-f05a1369.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f0/fact-r2eperm-00518-f05a1369.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00518",
+  "name": "calag_site_latest_record",
+  "observed_at": "2024-06-28",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13166",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 10E-1 LAYNE FAMILY VINEYARD; permit 2800915; permittee GALLEGOS VINEYARDS; permit_yr 2024; status Issued; version 2; effective 2024-06-28; expiry 2024-12-31; reported size 1 ACRES; geometry calc_acres 0.82588339; crop GRAPE, WINE; location 1125 LAS POSADAS RD; permit_num_site_id 280091510E-1; pk_permit 1216162; pk_site_id 13279678; version rows in service for this site: 3",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800915' AND site_id='10E-1' (latest of 3 version rows, live fetch 2026-11-16)",
+  "subject": "site:10E-1-LAYNE-FAMILY-VINEYARD",
+  "text": "site 10E-1 LAYNE FAMILY VINEYARD; permit 2800915; permittee GALLEGOS VINEYARDS; permit_yr 2024; status Issued; version 2; effective 2024-06-28; expiry 2024-12-31; reported size 1 ACRES; geometry calc_acres 0.82588339; crop GRAPE, WINE; location 1125 LAS POSADAS RD; permit_num_site_id 280091510E-1; pk_permit 1216162; pk_site_id 13279678; version rows in service for this site: 3",
+  "type": "fact",
+  "value": {
+   "date": "2024-06-28",
+   "grade": "RECORD",
+   "id": "R2EPERM-00518",
+   "object": "site 10E-1 LAYNE FAMILY VINEYARD; permit 2800915; permittee GALLEGOS VINEYARDS; permit_yr 2024; status Issued; version 2; effective 2024-06-28; expiry 2024-12-31; reported size 1 ACRES; geometry calc_acres 0.82588339; crop GRAPE, WINE; location 1125 LAS POSADAS RD; permit_num_site_id 280091510E-1; pk_permit 1216162; pk_site_id 13279678; version rows in service for this site: 3",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800915' AND site_id='10E-1' (latest of 3 version rows, live fetch 2026-11-16)",
+   "subject": "site:10E-1-LAYNE-FAMILY-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:10E-1-LAYNE-FAMILY-VINEYARD",
+     "name": "site:10E-1-LAYNE-FAMILY-VINEYARD",
+     "path": "graph/site/site-10e-1-layne-family-vineyard-d7a73a08.json",
+     "edge_id": "edge:06b811775ff4e6015ecb836a29fa3bbe29c85e369ed5d31593a1c0d167e6dcf1",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

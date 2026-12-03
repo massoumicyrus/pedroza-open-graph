@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01413",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/61/fact-eppl-01413-61fb3f3b.md",
+ "json": "graph/fact/61/fact-eppl-01413-61fb3f3b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/61/fact-eppl-01413-61fb3f3b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01413",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9774",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> INDE Architecture (San Francisco)",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:scott-peterson rel=officer_of dst=org:inde-architecture",
+  "subject": "person:scott-peterson",
+  "text": "officer_of -> INDE Architecture (San Francisco)",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01413",
+   "object": "officer_of -> INDE Architecture (San Francisco)",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:scott-peterson rel=officer_of dst=org:inde-architecture",
+   "subject": "person:scott-peterson"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:scott-peterson",
+     "name": "Scott Peterson",
+     "path": "graph/person/d7/person-scott-peterson-d7338c82.json",
+     "edge_id": "edge:4c064151ffde3b3271ae9d9ce5e390f3dff4afaddc919485260699bf1cb74469",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

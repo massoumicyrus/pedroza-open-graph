@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01549",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/47/fact-eppl-01549-47a80a9f.md",
+ "json": "graph/fact/47/fact-eppl-01549-47a80a9f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/47/fact-eppl-01549-47a80a9f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01549",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9910",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Piazza Construction",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:jared-piazza rel=officer_of dst=org-piazza-construction",
+  "subject": "person:jared-piazza",
+  "text": "officer_of -> Piazza Construction",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01549",
+   "object": "officer_of -> Piazza Construction",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:jared-piazza rel=officer_of dst=org-piazza-construction",
+   "subject": "person:jared-piazza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:jared-piazza",
+     "name": "Jared Piazza",
+     "path": "graph/person/ac/person-jared-piazza-acd1b5d9.json",
+     "edge_id": "edge:5ae56b2241b61746e1de2ba4f9bb54da6428f38f036882335dc746f1f9e77549",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

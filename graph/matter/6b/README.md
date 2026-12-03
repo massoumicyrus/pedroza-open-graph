@@ -1,0 +1,42 @@
+# matter, group 6b
+
+38 objects.
+
+- [10:15 AM](matter-2020-05-12-9c-731dce88-6bbec700.md) `matter:2020-05-12-9c-731dce88`
+- [1:45 PM Recess to the Napa County Groundwater Sustainability Agency (NCGSA) meeting (see NCGSA Agenda).](matter-2020-06-23-9r-106aa345-6b46f1d4.md) `matter:2020-06-23-9r-106aa345`
+- [9:00 AM Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (see NCFPWIA Minutes).](matter-2019-01-08-9d-07ff1050-6b739a62.md) `matter:2019-01-08-9d-07ff1050`
+- [9:35 AM Presentation by Elaine Clark, Project Manager of the Napa-Solano Area Agency on Aging (AAA) regarding AAA Area Plan goals and objectives for July 1, 202](matter-2020-07-21-9b-0ce14fb5-6b644c6e.md) `matter:2020-07-21-9b-0ce14fb5`
+- [Adopt a Resolution to amend the Departmental Allocation List for the Health & Human Services Agency effective March 2, 2024 and approve a Budget Amendment. (Fis](matter-2024-02-27-24-290-4bf4b649-6b06f2d8.md) `matter:2024-02-27-24-290-4bf4b649`
+- [Auditor-Controller requests the Board to accept and instruct the Clerk of the Board to file the quarterly report of donations received for the quarter ended Jun](matter-2021-08-17-21-745-eb799ca7-6b947bdd.md) `matter:2021-08-17-21-745-eb799ca7`
+- [CALIFORNIA INTEGRATED WASTE MANAGEMENT ACT DISCUSSION AND POSSIBLE ACTION: Staff to provide an update on the status of activities relevant to the Act.](matter-2024-02-05-24-150-686050d1-6b7ef057.md) `matter:2024-02-05-24-150-686050d1`
+- [County Executive Officer requests the Board of Supervisors receive an overview of Napa County’s allocation of American Rescue Plan Act (“ARPA”) monies and its e](matter-2021-05-18-21-384-296aa757-6b99180d.md) `matter:2021-05-18-21-384-296aa757`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of the following agreements for the term July 1, ](matter-2022-04-05-22-608-558b4d43-6b0239ee.md) `matter:2022-04-05-22-608-558b4d43`
+- [Director of Public Works requests the following actions regarding a grant from the Napa Valley Community Foundation (NVCF) for the Napa County Animal Shelter (N](matter-2022-04-19-22-682-5e9fcf50-6bf88cc3.md) `matter:2022-04-19-22-682-5e9fcf50`
+- [District Manager requests review and discussion of a presentation on highlighted projects from the Maintenance and Watershed Management Program in Fiscal Year 2](matter-2021-05-04-21-126-dea966ed-6b5da05d.md) `matter:2021-05-04-21-126-dea966ed`
+- [District Manager requests the following with regards to the Bale Slough-Bear Creek Restoration Project: 1. Approval of a Budget Transfer for the following (4/5 ](matter-2023-01-10-22-2275-f38de046-6b7af798.md) `matter:2023-01-10-22-2275-f38de046`
+- [District Manager will provide an update regarding the State Water Project and recent curtailment actions by the State Water Resources Control Board affecting th](matter-2022-05-03-22-895-40a8726f-6bbfda5c.md) `matter:2022-05-03-22-895-40a8726f`
+- [Family Self Sufficiency Presentation](matter-2014-08-05-hist-11027-314ff1e0-6b3b3311.md) `matter:2014-08-05-hist-11027-314ff1e0`
+- [matter:2014-06-17-hist-10979-1aebbd2f](matter-2014-06-17-hist-10979-1aebbd2f-6b53a7c5.md) `matter:2014-06-17-hist-10979-1aebbd2f`
+- [matter:2015-03-03-6n-dbf58a4f](matter-2015-03-03-6n-dbf58a4f-6b939777.md) `matter:2015-03-03-6n-dbf58a4f`
+- [matter:2015-06-02-11C](matter-2015-06-02-11c-6bdbbe94.md) `matter:2015-06-02-11C`
+- [matter:2016-05-24-11A](matter-2016-05-24-11a-6b84369b.md) `matter:2016-05-24-11A`
+- [matter:2017-01-10-6V](matter-2017-01-10-6v-6bde61fa.md) `matter:2017-01-10-6V`
+- [matter:2017-02-07-6g-b048d0d9](matter-2017-02-07-6g-b048d0d9-6b75e699.md) `matter:2017-02-07-6g-b048d0d9`
+- [matter:2017-02-28-6K](matter-2017-02-28-6k-6bdc3e6c.md) `matter:2017-02-28-6K`
+- [matter:2017-05-09-6BB](matter-2017-05-09-6bb-6b3a89c8.md) `matter:2017-05-09-6BB`
+- [matter:2017-05-23-6D](matter-2017-05-23-6d-6b9533af.md) `matter:2017-05-23-6D`
+- [matter:2018-02-27-6S](matter-2018-02-27-6s-6b2325c3.md) `matter:2018-02-27-6S`
+- [matter:2018-05-08-6B](matter-2018-05-08-6b-6b263715.md) `matter:2018-05-08-6B`
+- [matter:2018-07-31-10a-1150240d](matter-2018-07-31-10a-1150240d-6b5a591e.md) `matter:2018-07-31-10a-1150240d`
+- [matter:2018-08-14-6P](matter-2018-08-14-6p-6b6d5536.md) `matter:2018-08-14-6P`
+- [matter:2018-12-18-6i-1eb2a82c](matter-2018-12-18-6i-1eb2a82c-6bece19b.md) `matter:2018-12-18-6i-1eb2a82c`
+- [matter:2019-09-24-6P](matter-2019-09-24-6p-6bdd233e.md) `matter:2019-09-24-6P`
+- [matter:2020-01-28-11A](matter-2020-01-28-11a-6b34d699.md) `matter:2020-01-28-11A`
+- [matter:2020-04-14-6d-618410d2](matter-2020-04-14-6d-618410d2-6b63e305.md) `matter:2020-04-14-6d-618410d2`
+- [matter:2020-08-18-6M](matter-2020-08-18-6m-6b0d90b0.md) `matter:2020-08-18-6M`
+- [matter:2020-10-20-6X](matter-2020-10-20-6x-6b070a40.md) `matter:2020-10-20-6X`
+- [matter:2022-12-13-22-2212-ef689833](matter-2022-12-13-22-2212-ef689833-6bc3e2bc.md) `matter:2022-12-13-22-2212-ef689833`
+- [matter:2023-06-27-23-1131-5ff6ec66](matter-2023-06-27-23-1131-5ff6ec66-6b353ace.md) `matter:2023-06-27-23-1131-5ff6ec66`
+- [Presentation of a proclamation to the Napa County Chapter of the California Grand Jurors’ Association declaring April 2018 as Napa County Grand Jury Awareness M](matter-2018-04-24-4a-6690d409-6b73a525.md) `matter:2018-04-24-4a-6690d409`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2015-08-25-9a-8a33d368-6bac98d7.md) `matter:2015-08-25-9a-8a33d368`
+- [Second Reading and Final Adoption Ordinance Designating Seventh Street as a One-Way Street](matter-2013-05-21-hist-8803-e64cc27e-6b9d7833.md) `matter:2013-05-21-hist-8803-e64cc27e`

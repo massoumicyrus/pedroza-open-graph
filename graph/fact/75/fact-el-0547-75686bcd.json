@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EL-0547",
+ "type": "fact",
+ "name": "county_ag_layer_vineyard_acres_2024",
+ "md": "graph/fact/75/fact-el-0547-75686bcd.md",
+ "json": "graph/fact/75/fact-el-0547-75686bcd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/75/fact-el-0547-75686bcd.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "COMPUTED",
+  "id": "fact:EL-0547",
+  "name": "county_ag_layer_vineyard_acres_2024",
+  "observed_at": "2024",
+  "predicate": "county_ag_layer_vineyard_acres_2024",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2788",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "10.974 ac classified Vineyard in county Agriculture layer at 2024 epoch (computed intersection); retained-11 total 73.12 ac (2021: 62.453; 2018: 47.255 V + 15.198 UD; 2007-2016: 28.592)",
+  "src": "Napa County Agriculture_Public layer | codex-verify/cv-aglayer/verdicts.md §§2-3",
+  "subject": "parcel:032-550-023",
+  "text": "10.974 ac classified Vineyard in county Agriculture layer at 2024 epoch (computed intersection); retained-11 total 73.12 ac (2021: 62.453; 2018: 47.255 V + 15.198 UD; 2007-2016: 28.592)",
+  "type": "fact",
+  "value": {
+   "date": "2024",
+   "grade": "COMPUTED",
+   "id": "EL-0547",
+   "object": "10.974 ac classified Vineyard in county Agriculture layer at 2024 epoch (computed intersection); retained-11 total 73.12 ac (2021: 62.453; 2018: 47.255 V + 15.198 UD; 2007-2016: 28.592)",
+   "predicate": "county_ag_layer_vineyard_acres_2024",
+   "source": "Napa County Agriculture_Public layer | codex-verify/cv-aglayer/verdicts.md §§2-3",
+   "subject": "parcel:032-550-023"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-550-023",
+     "name": "parcel:032-550-023",
+     "path": "graph/parcel/parcel-032-550-023-b334c88a.json",
+     "edge_id": "edge:fa9e7bb519951439465d10633fd82eba78773912a8966c1fbf28c3334e5d0eed",
+     "evidence_status": "COMPUTED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

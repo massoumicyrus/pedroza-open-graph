@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EEDGES-00006",
+ "type": "fact",
+ "name": "cross_lane_materials_diversion_facility_operator_join",
+ "md": "graph/fact/61/fact-r2eedges-00006-61cd3607.md",
+ "json": "graph/fact/61/fact-r2eedges-00006-61cd3607.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/61/fact-r2eedges-00006-61cd3607.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "DOCUMENTED",
+  "id": "fact:R2EEDGES-00006",
+  "name": "cross_lane_materials_diversion_facility_operator_join",
+  "observed_at": "2026-11-16",
+  "predicate": "cross_lane_materials_diversion_facility_operator_join",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10865",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "The City of Napa Materials Diversion Facility operator record joins the organization and waste lanes on two identifiers: E-WASTE's CalRecycle SWIS summary for 28-AA-0030 (820 Levitin Way, Napa) names operator Napa Recycling & Waste Services LLC with contact Greg Kelley and mailing address P.O. Box 239, Napa, CA 94559; E-ORG records company:nrws mailing address P.O. Box 239, Napa, CA 94559 and main office 598 Lincoln Avenue, Napa. The shared P.O. Box 239 and the operator legal name join the records. No edge is proposed because no graph facility object for the Materials Diversion Facility was verified under a single ID in this pass.",
+  "src": "enrichment-2026-11-16-r2/E-WASTE/facts.tsv R2EWASTE-00007 + enrichment-2026-11-16-r2/E-ORG/facts.tsv R2EORG-00048 | E-WASTE: CalRecycle SWIS Facility/Site Summary 28-AA-0030; E-ORG: naparecycling.com About Us, Mailing Address",
+  "subject": "company:napa-recycling-waste-services",
+  "text": "The City of Napa Materials Diversion Facility operator record joins the organization and waste lanes on two identifiers: E-WASTE's CalRecycle SWIS summary for 28-AA-0030 (820 Levitin Way, Napa) names operator Napa Recycling & Waste Services LLC with contact Greg Kelley and mailing address P.O. Box 239, Napa, CA 94559; E-ORG records company:nrws mailing address P.O. Box 239, Napa, CA 94559 and main office 598 Lincoln Avenue, Napa. The shared P.O. Box 239 and the operator legal name join the records. No edge is proposed because no graph facility object for the Materials Diversion Facility was verified under a single ID in this pass.",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-16",
+   "grade": "DOCUMENTED",
+   "id": "R2EEDGES-00006",
+   "object": "The City of Napa Materials Diversion Facility operator record joins the organization and waste lanes on two identifiers: E-WASTE's CalRecycle SWIS summary for 28-AA-0030 (820 Levitin Way, Napa) names operator Napa Recycling & Waste Services LLC with contact Greg Kelley and mailing address P.O. Box 239, Napa, CA 94559; E-ORG records company:nrws mailing address P.O. Box 239, Napa, CA 94559 and main office 598 Lincoln Avenue, Napa. The shared P.O. Box 239 and the operator legal name join the records. No edge is proposed because no graph facility object for the Materials Diversion Facility was verified under a single ID in this pass.",
+   "predicate": "cross_lane_materials_diversion_facility_operator_join",
+   "source": "enrichment-2026-11-16-r2/E-WASTE/facts.tsv R2EWASTE-00007 + enrichment-2026-11-16-r2/E-ORG/facts.tsv R2EORG-00048 | E-WASTE: CalRecycle SWIS Facility/Site Summary 28-AA-0030; E-ORG: naparecycling.com About Us, Mailing Address",
+   "subject": "company:nrws"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:napa-recycling-waste-services",
+     "name": "Napa Recycling & Waste Services",
+     "path": "graph/company/company-napa-recycling-waste-services-ed55b611.json",
+     "edge_id": "edge:7e1c921e2c226d95338c5824f8db2fd3491bf11c3417fc36fc15fb6a73e51a9c",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

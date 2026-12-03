@@ -1,0 +1,46 @@
+# matter, group b7
+
+42 objects.
+
+- [41:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2018-06-05-9a-52619b67-b70f2e39.md) `matter:2018-06-05-9a-52619b67`
+- [9:15 AM](matter-2019-06-18-9k-004c0d6f-b7b6b3b6.md) `matter:2019-06-18-9k-004c0d6f`
+- [APPROVAL OF MINUTES REQUESTED ACTION: Approval of the June 26, 2023 regular meeting minutes.](matter-2023-10-16-23-1740-e5077888-b7992bfc.md) `matter:2023-10-16-23-1740-e5077888`
+- [Approve and authorize Amendment No. 2 to Agreement No. 190210B with Wine Down Media, LLC for effective emergency services communication. (Fiscal Impact: $36,000](matter-2024-06-25-24-1068-8f5068e9-b71e3876.md) `matter:2024-06-25-24-1068-8f5068e9`
+- [Approve Purchase and Sale Agreement 240286B (FC) for the acquisition of one permanent easement, one temporary easement, and a partial fee title take located at ](matter-2024-02-20-24-211-32ffa85a-b7f63bfa.md) `matter:2024-02-20-24-211-32ffa85a`
+- [Authorize the purchase of a capital asset for a replacement booster water heater within the correctional facility and budget amendment due to the failure of the](matter-2024-08-06-24-1302-c791b866-b7b740df.md) `matter:2024-08-06-24-1302-c791b866`
+- [Chief Information Officer requests approval of and authorization for the](matter-2016-10-04-6v-fc69809f-b7597a8c.md) `matter:2016-10-04-6v-fc69809f`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 200094B with Idemia Identity & Security US](matter-2021-06-22-21-497-249abbf4-b7e197c8.md) `matter:2021-06-22-21-497-249abbf4`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) (Request for amicus support) Name of case: Citizens Against Reservation Sh](matter-2016-11-22-15b-eaed7bc0-b76586f2.md) `matter:2016-11-22-15b-eaed7bc0`
+- [County Executive Officer requests the reappointment of Debbie Peecook to the Napa County Dangerous Animal Hearing Panel representing Second Alternate with the t](matter-2022-03-08-22-435-1dc7fe06-b7feb29d.md) `matter:2022-03-08-22-435-1dc7fe06`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-02-6b-c07aed27-b737099d.md) `matter:2016-08-02-6b-c07aed27`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 6 to Agreement No. 170980B (formerly Agreement ](matter-2018-01-23-6d-d3dd5c63-b74cf6b5.md) `matter:2018-01-23-6d-d3dd5c63`
+- [Director of Housing and Intergovernmental Affairs requests adoption of a resolution supporting the Land Trust of Napa County's easement and funding proposal to ](matter-2015-11-24-6o-bdc3d803-b789fe8c.md) `matter:2015-11-24-6o-bdc3d803`
+- [Director of Human Resources and Director of Health and Human Services Agency (HHSA) request adoption of a Resolution amending the Departmental Allocation List f](matter-2023-03-28-23-0477-df05924e-b7d34ea6.md) `matter:2023-03-28-23-0477-df05924e`
+- [Director of Human Resources requests adoption of a Resolution amending Napa County Policy Manual Part I: Section 37C-2, effective November 29, 2022, to increase](matter-2022-11-29-22-2181-05d372d0-b78f34ab.md) `matter:2022-11-29-22-2181-05d372d0`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the](matter-2016-08-02-6h-cf8314c4-b71e85c6.md) `matter:2016-08-02-6h-cf8314c4`
+- [District Engineer requests approval of and authorization for the Chair to sign Agreement No. 230149B with GHD, Inc. for a maximum of $190,674 for the term Septe](matter-2022-09-27-22-1652-29649e9e-b760a619.md) `matter:2022-09-27-22-1652-29649e9e`
+- [District Engineer requests the approval of a Budget Transfer for the following (4/5 vote required): 1. Increase appropriations by $100,000 in the 2020 Lightning](matter-2023-01-10-22-2268-2170025c-b7424c4b.md) `matter:2023-01-10-22-2268-2170025c`
+- [Intent to Form the Jefferson Street Underground Utility District](matter-2014-04-01-hist-10297-d9a83b14-b745ee71.md) `matter:2014-04-01-hist-10297-d9a83b14`
+- [Interim County Executive Officer and Deputy County Fire Chief request the following action regarding the 2022-23 Grand Jury Final Report: “Napa County Volunteer](matter-2023-07-25-23-1325-dbf223b1-b72d838b.md) `matter:2023-07-25-23-1325-dbf223b1`
+- [JOINT MEETING OF THE GROUNDWATER SUSTAINABILITY AGENCY AND TECHNICAL ADVISORY GROUP UPDATE Receive an update on the Napa Valley Subbasin Groundwater Sustainabil](matter-2024-07-09-24-1082-aa3b2e8a-b7d21ae6.md) `matter:2024-07-09-24-1082-aa3b2e8a`
+- [matter:2016-01-26-6f-c51860ac](matter-2016-01-26-6f-c51860ac-b77350d3.md) `matter:2016-01-26-6f-c51860ac`
+- [matter:2016-03-22-6z-6f484ae2](matter-2016-03-22-6z-6f484ae2-b7fc29cf.md) `matter:2016-03-22-6z-6f484ae2`
+- [matter:2016-04-05-10A](matter-2016-04-05-10a-b7d9665b.md) `matter:2016-04-05-10A`
+- [matter:2016-06-07-9D](matter-2016-06-07-9d-b708ade0.md) `matter:2016-06-07-9D`
+- [matter:2016-10-18-9F](matter-2016-10-18-9f-b710f02e.md) `matter:2016-10-18-9F`
+- [matter:2017-05-09-6U](matter-2017-05-09-6u-b75ad11b.md) `matter:2017-05-09-6U`
+- [matter:2017-09-12-9D](matter-2017-09-12-9d-b79cf5cd.md) `matter:2017-09-12-9D`
+- [matter:2017-09-26-6C](matter-2017-09-26-6c-b769ece5.md) `matter:2017-09-26-6C`
+- [matter:2017-12-05-6P](matter-2017-12-05-6p-b7672c40.md) `matter:2017-12-05-6P`
+- [matter:2019-02-26-6M](matter-2019-02-26-6m-b7c4923b.md) `matter:2019-02-26-6M`
+- [matter:2019-06-18-6CC](matter-2019-06-18-6cc-b7df4177.md) `matter:2019-06-18-6CC`
+- [matter:2019-09-24-6C](matter-2019-09-24-6c-b758ffdb.md) `matter:2019-09-24-6C`
+- [matter:2020-10-06-6F](matter-2020-10-06-6f-b7caf116.md) `matter:2020-10-06-6F`
+- [matter:2023-06-13-23-1026](matter-2023-06-13-23-1026-b7917ded.md) `matter:2023-06-13-23-1026`
+- [matter:2023-06-27-23-1182-a0edeacb](matter-2023-06-27-23-1182-a0edeacb-b725ab5d.md) `matter:2023-06-27-23-1182-a0edeacb`
+- [Presentation by Rich Burns, outgoing Field Manager for the Bureau of Land Management Ukiah Office, to provide a general update and introduce the incoming Field ](matter-2016-04-19-9d-a93ac160-b795cdb3.md) `matter:2016-04-19-9d-a93ac160`
+- [Reappointment of James V. Jones, for a ninth term, as Trustee for the Bar Association and Anthony Halstead, for a third term, as Trustee for the Board of Superv](matter-2024-01-23-24-153-e01c5c89-b73a7ea6.md) `matter:2024-01-23-24-153-e01c5c89`
+- [Receive presentation from Rural County Representatives of California affiliate Golden State Finance Authority regarding the ReCoverCA Housing Program. (No Fisca](matter-2024-09-10-24-1205-9c3f9fc9-b7c2988c.md) `matter:2024-09-10-24-1205-9c3f9fc9`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2016-08-02-9e-10895104-b7d848ec.md) `matter:2016-08-02-9e-10895104`
+- [Risk and Emergency Services Manager requests approval of Budget Transfer No. CEO023 increasing appropriations in the FY 2017-18 General Liability Insurance subd](matter-2018-07-10-6s-cdfc05b9-b7f0f3e6.md) `matter:2018-07-10-6s-cdfc05b9`
+- [Sheriff requests approval of and authorization for the](matter-2016-12-06-6a-1643e061-b7cdd07a.md) `matter:2016-12-06-6a-1643e061`

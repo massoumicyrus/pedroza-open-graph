@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:baf3a7774d805e51368da24ebed1d5fc2722145fb5942d90baedae9c9a1e0bf0",
+ "type": "source_content",
+ "name": "Query beneficiary -> owner -> another beneficiary across two distinct official bodies",
+ "md": "graph/source_content/a7/sha256-baf3a7774d805e51368da24ebed1d5fc2722145fb5942d90baeda-a7d1109a.md",
+ "json": "graph/source_content/a7/sha256-baf3a7774d805e51368da24ebed1d5fc2722145fb5942d90baeda-a7d1109a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/a7/sha256-baf3a7774d805e51368da24ebed1d5fc2722145fb5942d90baeda-a7d1109a.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:baf3a7774d805e51368da24ebed1d5fc2722145fb5942d90baedae9c9a1e0bf0",
+  "name": "Query beneficiary -> owner -> another beneficiary across two distinct official bodies",
+  "provenance": [
+   {
+    "locator": "content/sha256:baf3a7774d805e51368da24ebed1d5fc2722145fb5942d90baedae9c9a1e0bf0",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T20:10:00-08:00",
+   "completion_criteria": "Multi-benefit path list with complete provenance",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T20:10:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T249",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 11",
+   "source_row": 250,
+   "source_state": "COMPLETED",
+   "source_where": "Graph paths with source-backed edges",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Query beneficiary -> owner -> another beneficiary across two distinct official bodies",
+   "type": "task",
+   "work_id": "T249"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:79c24feee982d8de7749cc5661d9ab9b2f96440e3be631f66bbee3fb56df9ff2",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T249",
+     "name": "Query beneficiary -> owner -> another beneficiary across two distinct official bodies",
+     "path": "graph/protocol_task/protocol-task-task-t249-2e8c1910.json",
+     "edge_id": "edge:89b7084643d91c7c68fe35d88921f46ee468e374fa9e640f8b454674edb87dbe",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

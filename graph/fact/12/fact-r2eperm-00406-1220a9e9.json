@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00406",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/12/fact-r2eperm-00406-1220a9e9.md",
+ "json": "graph/fact/12/fact-r2eperm-00406-1220a9e9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/12/fact-r2eperm-00406-1220a9e9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00406",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13054",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 7D-3 BENSON VINEYARD; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 10 ACRES; geometry calc_acres 10.82700713; crop GRAPE, WINE; location 3201 SODA CANYON; permit_num_site_id 28005017D-3; pk_permit 1303504; pk_site_id 14829225; version rows in service for this site: 29",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='7D-3' (latest of 29 version rows, live fetch 2026-11-16)",
+  "subject": "site:7D-3-BENSON-VINEYARD",
+  "text": "site 7D-3 BENSON VINEYARD; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 10 ACRES; geometry calc_acres 10.82700713; crop GRAPE, WINE; location 3201 SODA CANYON; permit_num_site_id 28005017D-3; pk_permit 1303504; pk_site_id 14829225; version rows in service for this site: 29",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00406",
+   "object": "site 7D-3 BENSON VINEYARD; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 10 ACRES; geometry calc_acres 10.82700713; crop GRAPE, WINE; location 3201 SODA CANYON; permit_num_site_id 28005017D-3; pk_permit 1303504; pk_site_id 14829225; version rows in service for this site: 29",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='7D-3' (latest of 29 version rows, live fetch 2026-11-16)",
+   "subject": "site:7D-3-BENSON-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:7D-3-BENSON-VINEYARD",
+     "name": "site:7D-3-BENSON-VINEYARD",
+     "path": "graph/site/site-7d-3-benson-vineyard-03f0ce6c.json",
+     "edge_id": "edge:def74e0d3e02a275450966a086ca372cca0afcbe6573f14231f4a96440f55c59",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0105",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/eb/fact-ep-f0105-eb1b155e.md",
+ "json": "graph/fact/eb/fact-ep-f0105-eb1b155e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/eb/fact-ep-f0105-eb1b155e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "CLAIMED",
+  "id": "fact:EP-F0105",
+  "name": "press_story_published",
+  "observed_at": "2022-09-20",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10275",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Napa Valley Register (letter to the editor) published 'Think before you sign recall petitions (letter, Mike Thompson et al)' (2022-09-20)",
+  "src": "https://napavalleyregister.com/opinion/letters/letter-think-before-you-sign-recall-petitions/article_bbad220a-b44a-11ec-ac44-d37825d4ac05.html | MASTER-stories.tsv S068; Topic: Letter opposing the Pedroza/Ramos recall petitions",
+  "subject": "matter:pedroza-recall-2022-23",
+  "text": "Napa Valley Register (letter to the editor) published 'Think before you sign recall petitions (letter, Mike Thompson et al)' (2022-09-20)",
+  "type": "fact",
+  "value": {
+   "date": "2022-09-20",
+   "grade": "CLAIMED",
+   "id": "EP-F0105",
+   "object": "Napa Valley Register (letter to the editor) published 'Think before you sign recall petitions (letter, Mike Thompson et al)' (2022-09-20)",
+   "predicate": "press_story_published",
+   "source": "https://napavalleyregister.com/opinion/letters/letter-think-before-you-sign-recall-petitions/article_bbad220a-b44a-11ec-ac44-d37825d4ac05.html | MASTER-stories.tsv S068; Topic: Letter opposing the Pedroza/Ramos recall petitions",
+   "subject": "matter:pedroza-recall-2022-23"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:pedroza-recall-2022-23",
+     "name": "Recall of Supervisor Alfredo Pedroza (2022-2023)",
+     "path": "graph/recall_effort/matter-pedroza-recall-2022-23-1f6312db.json",
+     "edge_id": "edge:c35fd575ce7523aab785114d0fa3462c7af25aded2e843bce917eade063cc9d5",
+     "evidence_status": "CLAIMED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

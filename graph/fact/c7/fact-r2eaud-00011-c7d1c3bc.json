@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EAUD-00011",
+ "type": "fact",
+ "name": "bus_sale_to_nvta",
+ "md": "graph/fact/c7/fact-r2eaud-00011-c7d1c3bc.md",
+ "json": "graph/fact/c7/fact-r2eaud-00011-c7d1c3bc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c7/fact-r2eaud-00011-c7d1c3bc.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY-AGENDA-PACKET",
+  "id": "fact:R2EAUD-00011",
+  "name": "bus_sale_to_nvta",
+  "observed_at": "2023-11-15",
+  "predicate": "bus_sale_to_nvta",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10847",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "NVTA Purchase Order 23-P3024 (2023-11-15): NVTA bought six used 2017 El Dorado National Axess 35-ft CNG buses from Transdev Services Inc at $234,129 per unit; subtotal $1,404,774, tax $108,870, total $1,513,644 against an authorized not-to-exceed $1,840,000",
+  "src": "https://nvta.ca.gov/wp-content/uploads/2023/11/NVTA-11-15-23-Agenda-Packet.pdf | Agenda item 11.2 staff report and Attachment 1 PO 23-P3024 (packet pp.126-132)",
+  "subject": "org:transdev",
+  "text": "NVTA Purchase Order 23-P3024 (2023-11-15): NVTA bought six used 2017 El Dorado National Axess 35-ft CNG buses from Transdev Services Inc at $234,129 per unit; subtotal $1,404,774, tax $108,870, total $1,513,644 against an authorized not-to-exceed $1,840,000",
+  "type": "fact",
+  "value": {
+   "date": "2023-11-15",
+   "grade": "PRIMARY-AGENDA-PACKET",
+   "id": "R2EAUD-00011",
+   "object": "NVTA Purchase Order 23-P3024 (2023-11-15): NVTA bought six used 2017 El Dorado National Axess 35-ft CNG buses from Transdev Services Inc at $234,129 per unit; subtotal $1,404,774, tax $108,870, total $1,513,644 against an authorized not-to-exceed $1,840,000",
+   "predicate": "bus_sale_to_nvta",
+   "source": "https://nvta.ca.gov/wp-content/uploads/2023/11/NVTA-11-15-23-Agenda-Packet.pdf | Agenda item 11.2 staff report and Attachment 1 PO 23-P3024 (packet pp.126-132)",
+   "subject": "org:transdev"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:transdev",
+     "name": "org:transdev",
+     "path": "graph/org/org-transdev-ab3f161b.json",
+     "edge_id": "edge:532fe5621ca05468edf292f64d349ee7418487cf2e0f959087a371cbb34a588f",
+     "evidence_status": "PRIMARY-AGENDA-PACKET"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

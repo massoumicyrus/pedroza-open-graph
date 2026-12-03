@@ -1,0 +1,49 @@
+# matter, group 46
+
+45 objects.
+
+- [Adopt a Resolution of the fiscal year 2024-25 recommended budget for County Service Area No. 3 - Street Maintenance Assessment District (CSA No. 3). (Fiscal Imp](matter-2024-06-25-24-1114-b7ef98a7-46a14826.md) `matter:2024-06-25-24-1114-b7ef98a7`
+- [Approve and authorize creation of Project 24021 for the "North County Crossroads Paving Project," RDS 24-08, and appropriation for expenditures from the Measure](matter-2024-02-06-24-163-65c965d9-4686010b.md) `matter:2024-02-06-24-163-65c965d9`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6)](matter-2020-03-26-15a-9fcce33d-460ef7ea.md) `matter:2020-03-26-15a-9fcce33d`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Conference with Legal Counsel - Anticipated Litigation Significant exposure to litigation pursuant to Cal](matter-2024-02-05-24-184-5b55fdb9-46315c1c.md) `matter:2024-02-05-24-184-5b55fdb9`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2). (2 Cases)](matter-2022-05-17-22-997-6b616a97-46a5c1b3.md) `matter:2022-05-17-22-997-6b616a97`
+- [County Executive Officer requests adoption of a resolution amending Policy Manual Section 8B effective December 17, 2021, to clarify that the Board has discreti](matter-2021-12-17-21-1398-0e8e62bc-4654e7de.md) `matter:2021-12-17-21-1398-0e8e62bc`
+- [County Executive Officer requests authorization for out of country travel for Kerry Whitney, Risk Manager, to attend the CSAC Excess Insurance Authority (CSAC E](matter-2016-12-20-6jj-3429b715-46916c1e.md) `matter:2016-12-20-6jj-3429b715`
+- [County Executive Officer, on behalf of the Broadband Taskforce, requests approval to join the Golden State Connect Authority and adoption of a resolution to exe](matter-2021-09-28-21-920-cafb0d1a-461960a7.md) `matter:2021-09-28-21-920-cafb0d1a`
+- [County Executive Officer/Purchasing Agent and](matter-2016-08-09-6v-f3f6f8ed-466dffa1.md) `matter:2016-08-09-6v-f3f6f8ed`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign a revenue agreement with the California Departm](matter-2022-06-21-22-1220-ae4a8645-4654e385.md) `matter:2022-06-21-22-1220-ae4a8645`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-03-01-6c-8bb91f01-46d89ebd.md) `matter:2016-03-01-6c-8bb91f01`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Revenue Agreement No. 200303B with the Cal](matter-2022-03-08-22-385-325ca8b8-468d3e64.md) `matter:2022-03-08-22-385-325ca8b8`
+- [Director of Housing and Homeless Services requests approval of and authorization for the Chair to sign the third and fourth modifications to the regulatory agre](matter-2022-05-17-22-269-40799363-46ba6f87.md) `matter:2022-05-17-22-269-40799363`
+- [Director of Human Resources and Chief Probation Officer request adoption of a Resolution amending the Departmental Allocation List for the Probation Department,](matter-2022-09-13-22-1529-8fc13a14-4686c45d.md) `matter:2022-09-13-22-1529-8fc13a14`
+- [Director of Human Resources and the Assessor-Recorder-County Clerk request the adoption of a resolution establishing a program for County Employees to become vo](matter-2016-05-10-6w-d5826480-4668cf92.md) `matter:2016-05-10-6w-d5826480`
+- [Director of Public Works requests adoption of a resolution establishing a No Parking zone on both sides of the eastern most 50 feet of Conn Valley Road near the](matter-2018-08-28-6o-010132ce-461808d2.md) `matter:2018-08-28-6o-010132ce`
+- [District Manager and District Secretary request approval and adoption of the 2022 meeting calendar for the Board of Directors of the Napa County Flood Control a](matter-2013-12-03-hist-9677-43432110-4602238f.md) `matter:2013-12-03-hist-9677-43432110`
+- [District Manager requests the Board of Trustees approve and authorize the following items for the Chair to sign: 1. Adoption of a Resolution Electing to Become ](matter-2021-10-05-21-877-6635ef73-46e46810.md) `matter:2021-10-05-21-877-6635ef73`
+- [Executive Director of Housing Authority requests the acceptance of Account Receivable and Pre-Paid Write-offs for lodgers who departed county owned farmworker c](matter-2023-07-25-23-0844-b6dfd189-46d2f3cb.md) `matter:2023-07-25-23-0844-b6dfd189`
+- [Interim Director of Health and Human Services requests the Board adopt a resolution: 1. Authorizing the County's participation in the Homeless Mentally Ill Outr](matter-2018-08-28-6h-7e3700a6-46801e1a.md) `matter:2018-08-28-6h-7e3700a6`
+- [MANAGER'S REPORT DISCUSSION AND POSSIBLE ACTION: Manager to provide an update on the status of current activities.](matter-2023-06-26-23-1118-52ec6613-46ea79b5.md) `matter:2023-06-26-23-1118-52ec6613`
+- [matter:2015-02-19-15a-0e712c96](matter-2015-02-19-15a-0e712c96-464e8b21.md) `matter:2015-02-19-15a-0e712c96`
+- [matter:2015-11-03-10D](matter-2015-11-03-10d-4647f6c2.md) `matter:2015-11-03-10D`
+- [matter:2016-06-21-9H](matter-2016-06-21-9h-46e4f96a.md) `matter:2016-06-21-9H`
+- [matter:2017-04-04-6P](matter-2017-04-04-6p-46629495.md) `matter:2017-04-04-6P`
+- [matter:2017-04-04-6Q](matter-2017-04-04-6q-46321894.md) `matter:2017-04-04-6Q`
+- [matter:2017-06-06-6F](matter-2017-06-06-6f-4633011f.md) `matter:2017-06-06-6F`
+- [matter:2017-12-19-6w-58301fbe](matter-2017-12-19-6w-58301fbe-46f04bb1.md) `matter:2017-12-19-6w-58301fbe`
+- [matter:2018-05-08-6E](matter-2018-05-08-6e-46f432f4.md) `matter:2018-05-08-6E`
+- [matter:2018-11-13-6P](matter-2018-11-13-6p-46e73d77.md) `matter:2018-11-13-6P`
+- [matter:2019-01-29-6R](matter-2019-01-29-6r-4698af31.md) `matter:2019-01-29-6R`
+- [matter:2020-11-10-10H](matter-2020-11-10-10h-4649c0e5.md) `matter:2020-11-10-10H`
+- [matter:2020-11-10-6g-fb48ee04](matter-2020-11-10-6g-fb48ee04-4601e369.md) `matter:2020-11-10-6g-fb48ee04`
+- [matter:2021-06-08-21-315-bd89ddb8](matter-2021-06-08-21-315-bd89ddb8-46acb31c.md) `matter:2021-06-08-21-315-bd89ddb8`
+- [matter:2023-11-07-23-1460-080ef503](matter-2023-11-07-23-1460-080ef503-46e0943f.md) `matter:2023-11-07-23-1460-080ef503`
+- [matter:2024-03-26-24-354-ed09c64f](matter-2024-03-26-24-354-ed09c64f-46826a4c.md) `matter:2024-03-26-24-354-ed09c64f`
+- [matter:2024-04-23-24-516-fb987b5e](matter-2024-04-23-24-516-fb987b5e-4615a99c.md) `matter:2024-04-23-24-516-fb987b5e`
+- [matter:2024-06-25-24-1039-4d2b6b21](matter-2024-06-25-24-1039-4d2b6b21-46daaef5.md) `matter:2024-06-25-24-1039-4d2b6b21`
+- [Napa Creekside Apartments (Project # 11-0089), an application to develop a 57 unit apartment complex on a 2.88 acre site at 3700 Valle Verde Drive.](matter-2013-06-18-hist-9160-7ba654e5-46a5037b.md) `matter:2013-06-18-hist-9160-7ba654e5`
+- [Presentation of a Proclamation to Ian Stanley Posadas, Program Director of LGBTQ Connection, declaring June 2019 as LGBTQ Pride Month in Napa County.](matter-2019-06-04-4a-6abec0cf-46d06010.md) `matter:2019-06-04-4a-6abec0cf`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Agricultural Commissioner/Sealer of Weights & Measures Closed session held. No rep](matter-2017-07-18-15a-db00f98d-46afe4ad.md) `matter:2017-07-18-15a-db00f98d`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Public Works](matter-2019-10-15-15a-aea948c4-46ebe4d6.md) `matter:2019-10-15-15a-aea948c4`
+- [Risk/Emergency Services Manager, Sheriff and County Fire Chief will provide an update on activities within the County pertaining to emergency preparedness for t](matter-2020-08-11-10a-9db8c1c3-46ea97e3.md) `matter:2020-08-11-10a-9db8c1c3`
+- [SET MATTER 9:00 AM Auditor-Controller requests authorization to carry forward estimated Fiscal Year 2021-22 remaining budget and related contract encumbrances f](matter-2022-06-21-22-1181-ff01ba2b-4696ca22.md) `matter:2022-06-21-22-1181-ff01ba2b`
+- [SET MATTER 9:15 AM Receive the Napa County Mental Health Board annual report covering Fiscal Year July 1, 2021, through June 30, 2022.](matter-2022-12-06-22-2022-75fdb851-46b53486.md) `matter:2022-12-06-22-2022-75fdb851`

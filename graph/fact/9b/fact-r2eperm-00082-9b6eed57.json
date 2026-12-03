@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00082",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/9b/fact-r2eperm-00082-9b6eed57.md",
+ "json": "graph/fact/9b/fact-r2eperm-00082-9b6eed57.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/9b/fact-r2eperm-00082-9b6eed57.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00082",
+  "name": "calag_site_latest_record",
+  "observed_at": "",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12730",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 7D-8 EDCORA; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2026; status In Progress; version 9; effective ; expiry 2026-12-31; reported size 83.74 ACRES; geometry calc_acres 93.08878318; crop GRAPE, WINE; location 3565 SODA CANYON RD.; permit_num_site_id 28000457D-8; pk_permit 1303607; pk_site_id 14832400; version rows in service for this site: 8",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='7D-8' (latest of 8 version rows, live fetch 2026-11-16)",
+  "subject": "site:7D-8-EDCORA",
+  "text": "site 7D-8 EDCORA; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2026; status In Progress; version 9; effective ; expiry 2026-12-31; reported size 83.74 ACRES; geometry calc_acres 93.08878318; crop GRAPE, WINE; location 3565 SODA CANYON RD.; permit_num_site_id 28000457D-8; pk_permit 1303607; pk_site_id 14832400; version rows in service for this site: 8",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "R2EPERM-00082",
+   "object": "site 7D-8 EDCORA; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2026; status In Progress; version 9; effective ; expiry 2026-12-31; reported size 83.74 ACRES; geometry calc_acres 93.08878318; crop GRAPE, WINE; location 3565 SODA CANYON RD.; permit_num_site_id 28000457D-8; pk_permit 1303607; pk_site_id 14832400; version rows in service for this site: 8",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='7D-8' (latest of 8 version rows, live fetch 2026-11-16)",
+   "subject": "site:7D-8-EDCORA"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:7D-8-EDCORA",
+     "name": "site:7D-8-EDCORA",
+     "path": "graph/site/site-7d-8-edcora-c2414356.json",
+     "edge_id": "edge:499a948a69f2e0982a6702e2bf9de785c334b8fc36219641662b4786957329eb",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

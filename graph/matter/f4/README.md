@@ -1,0 +1,55 @@
+# matter, group f4
+
+51 objects.
+
+- [9:15 AM](matter-2020-03-10-9b-20e650fb-f4da56bb.md) `matter:2020-03-10-9b-20e650fb`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Agenda).](matter-2020-06-23-9k-d9aa5906-f4ced735.md) `matter:2020-06-23-9k-d9aa5906`
+- [Approve and authorize Agreement No. 170682B with the California Department of Food & Agriculture for a maximum of $131,964 for reimbursement of expenditures ass](matter-2024-10-15-24-1753-a39f5a95-f4874926.md) `matter:2024-10-15-24-1753-a39f5a95`
+- [Auditor-Controller requests the Board to accept and instruct the Clerk of the Board to file the quarterly report of donations received for the quarter ended Jun](matter-2022-08-09-22-1499-bc8b5be7-f44ab18d.md) `matter:2022-08-09-22-1499-bc8b5be7`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 2033 Redwood Road, Napa, California Agency Negotiator: Steve Lederer, Direc](matter-2017-02-07-15b-ffadb99c-f4f90e8e.md) `matter:2017-02-07-15b-ffadb99c`
+- [County Counsel requests approval of and authorization for the](matter-2016-06-21-6ii-d3d75579-f4454e9c.md) `matter:2016-06-21-6ii-d3d75579`
+- [County Executive Officer acting as the Director of Emergency Services requests the following actions regarding the 2017 Napa Fire Complex that began on October ](matter-2017-11-14-6l-6bf790ca-f472b400.md) `matter:2017-11-14-6l-6bf790ca`
+- [County Executive Officer requests approval of and authorization for the](matter-2016-12-13-6c-9f51b697-f4ec5d92.md) `matter:2016-12-13-6c-9f51b697`
+- [County Executive Officer requests the appointment of the John Pearson to the Napa Solano Area Agency on Aging Oversight Board representing At-Large Member with ](matter-2022-04-05-22-658-9a99b008-f49554aa.md) `matter:2022-04-05-22-658-9a99b008`
+- [County Executive Officer/Director of Emergency Services requests approval of and authorization for the Chair to sign an Information Sharing Access Agreement (IS](matter-2020-11-10-6o-c8146959-f4882f06.md) `matter:2020-11-10-6o-c8146959`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Revenue Agreement No. 240171B with the San Fran](matter-2023-11-07-23-1700-ff0ab94e-f4faa01d.md) `matter:2023-11-07-23-1700-ff0ab94e`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign the following: 1. Revenue Agreement No. 230341B](matter-2023-06-27-23-0369-4546839e-f4e51a9b.md) `matter:2023-06-27-23-0369-4546839e`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendments No. 1 to each of the following five Agreements, re](matter-2022-01-11-21-1263-2c3856ba-f4dfe03c.md) `matter:2022-01-11-21-1263-2c3856ba`
+- [Director of Housing and Intergovernmental Affairs will present background information on the Napa County Fairgrounds and requests: 1. Discussion and possible di](matter-2016-10-04-4a-4e7fd521-f409bd91.md) `matter:2016-10-04-4a-4e7fd521`
+- [Director of Human Resources to introduce new County employees.](matter-2021-10-19-21-964-3da1216e-f4c5662d.md) `matter:2021-10-19-21-964-3da1216e`
+- [Director of Planning Building and Environmental Services requests adoption of a resolution amending the Bylaws of the Groundwater Sustainability Plan Advisory C](matter-2014-05-06-hist-10442-4881ca0e-f4ed0452.md) `matter:2014-05-06-hist-10442-4881ca0e`
+- [Director of Public Works requests the following approvals related to easements and property necessary for the Dry Creek Road Bridge over Dry Creek Replacement P](matter-2023-11-28-23-1924-9fd3b884-f46939d5.md) `matter:2023-11-28-23-1924-9fd3b884`
+- [District Attorney requests approval of and authorization for the](matter-2016-10-18-6a-3cac84d9-f4c51a7f.md) `matter:2016-10-18-6a-3cac84d9`
+- [Interim County Executive Officer and Clerk of the Board request the appointment of Supervisor Anne Cottrell as Delegate and Supervisor Alfredo Pedroza as Altern](matter-2023-03-28-23-0490-4c4313d9-f4b55096.md) `matter:2023-03-28-23-0490-4c4313d9`
+- [Interim County Executive Officer requests adoption of a Resolution authorizing the Calistoga Joint Unified School District to issue Series 2023 Bonds of the Dis](matter-2023-01-24-23-0109-70e1883d-f43fee7c.md) `matter:2023-01-24-23-0109-70e1883d`
+- [matter:2015-06-23-6ff-20a83d26](matter-2015-06-23-6ff-20a83d26-f4607778.md) `matter:2015-06-23-6ff-20a83d26`
+- [matter:2015-11-24-6u-8e42b80d](matter-2015-11-24-6u-8e42b80d-f4e9f1f6.md) `matter:2015-11-24-6u-8e42b80d`
+- [matter:2016-08-30-9C](matter-2016-08-30-9c-f458db65.md) `matter:2016-08-30-9C`
+- [matter:2017-04-04-6V](matter-2017-04-04-6v-f4c505e6.md) `matter:2017-04-04-6V`
+- [matter:2017-04-18-6H](matter-2017-04-18-6h-f4601b46.md) `matter:2017-04-18-6H`
+- [matter:2017-10-06-6H](matter-2017-10-06-6h-f4074581.md) `matter:2017-10-06-6H`
+- [matter:2017-10-12-6H](matter-2017-10-12-6h-f43a3757.md) `matter:2017-10-12-6H`
+- [matter:2017-12-19-6F](matter-2017-12-19-6f-f4e5e21b.md) `matter:2017-12-19-6F`
+- [matter:2018-06-12-6B](matter-2018-06-12-6b-f4653dda.md) `matter:2018-06-12-6B`
+- [matter:2018-08-14-6W](matter-2018-08-14-6w-f44b4ae8.md) `matter:2018-08-14-6W`
+- [matter:2018-08-28-10B](matter-2018-08-28-10b-f46449dc.md) `matter:2018-08-28-10B`
+- [matter:2018-09-18-6E](matter-2018-09-18-6e-f4018b2e.md) `matter:2018-09-18-6E`
+- [matter:2019-01-08-6G](matter-2019-01-08-6g-f452a5b1.md) `matter:2019-01-08-6G`
+- [matter:2020-07-14-10E](matter-2020-07-14-10e-f48d0040.md) `matter:2020-07-14-10E`
+- [matter:2020-08-11-6A](matter-2020-08-11-6a-f44ec2b7.md) `matter:2020-08-11-6A`
+- [matter:2020-08-18-6E](matter-2020-08-18-6e-f4bd9936.md) `matter:2020-08-18-6E`
+- [matter:2020-08-20-6A](matter-2020-08-20-6a-f491e949.md) `matter:2020-08-20-6A`
+- [matter:2020-10-20-6F](matter-2020-10-20-6f-f4489bc9.md) `matter:2020-10-20-6F`
+- [matter:2020-12-08-10D](matter-2020-12-08-10d-f4cd1fde.md) `matter:2020-12-08-10D`
+- [matter:2022-04-05-22-610-15c99100](matter-2022-04-05-22-610-15c99100-f4a358a5.md) `matter:2022-04-05-22-610-15c99100`
+- [matter:2022-09-13-](matter-2022-09-13-f448b822.md) `matter:2022-09-13-`
+- [matter:2022-12-06-22-2192-f7f99050](matter-2022-12-06-22-2192-f7f99050-f421ff8a.md) `matter:2022-12-06-22-2192-f7f99050`
+- [matter:2024-07-16-24-1090-6f5493b3](matter-2024-07-16-24-1090-6f5493b3-f45bddec.md) `matter:2024-07-16-24-1090-6f5493b3`
+- [matter:2024-09-24-24-1428-19360766](matter-2024-09-24-24-1428-19360766-f4472d48.md) `matter:2024-09-24-24-1428-19360766`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2020-04-07-15a-f2b7d4c5-f499ff63.md) `matter:2020-04-07-15a-f2b7d4c5`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2018-07-10-15a-017cdbd9-f4b2399d.md) `matter:2018-07-10-15a-017cdbd9`
+- [PUBLIC HEARING 9:00 AM District Manager and Auditor-Controller request the following pertaining to the Fiscal Year 2022-23 Silverado Community Services District](matter-2022-06-14-22-1040-94b04906-f42794c4.md) `matter:2022-06-14-22-1040-94b04906`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes District Manager requests the Board of Trustees conduct a public hearing for the first reading and intent to adopt an ordinan](matter-2021-09-28-21-727-b0a28c32-f40bde2f.md) `matter:2021-09-28-21-727-b0a28c32`
+- [REPORTS FROM JURISDICTIONS DISCUSSION ITEM: Reports by the member jurisdictions of current information relevant to the Agency: Napa County Calistoga St. Helena ](matter-2022-06-27-22-1319-d1ff6bff-f4cc35c0.md) `matter:2022-06-27-22-1319-d1ff6bff`
+- [Risk and Emergency Services Manager requests approval of a Budget Transfer increasing appropriations in the Emergency Services Grants subdivision budget by $49,](matter-2022-09-27-22-1739-2f9e9808-f43df63f.md) `matter:2022-09-27-22-1739-2f9e9808`
+- [Supervisor Keith Caldwell will provide a PowerPoint presentation looking back on his accomplishments after eight years serving on the Board of Supervisors.](matter-2016-12-20-10d-f93a3a43-f4023ec9.md) `matter:2016-12-20-10d-f93a3a43`

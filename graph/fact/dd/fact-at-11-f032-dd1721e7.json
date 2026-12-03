@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT-11-F032",
+ "type": "fact",
+ "name": "payees_with_no_later_benefit_found",
+ "md": "graph/fact/dd/fact-at-11-f032-dd1721e7.md",
+ "json": "graph/fact/dd/fact-at-11-f032-dd1721e7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/dd/fact-at-11-f032-dd1721e7.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:AT-11-F032",
+  "name": "payees_with_no_later_benefit_found",
+  "observed_at": "2026-11-10",
+  "predicate": "payees_with_no_later_benefit_found",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:30178",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "For Kaufman Legal Group, River City Business Services, eFundraising Connections, Corazon Media & Print Inc and Louis M. Martini Winery: a search of the built graph (14,277 objects / 15,208 edges) returns no county contract, permit or vote-benefit edge for the payee after payment. Status: LEAD, not a negative finding — the county Schedule E census itself is incomplete (see gap), so recipient->benefit testing is complete only for the Senate committee's 5 payee lines and the 3 county fragments",
+  "src": "graph/objects.jsonl + edges.jsonl search this session; l9-money-out.md §5.3 gap statement",
+  "subject": "committee:1374964",
+  "text": "For Kaufman Legal Group, River City Business Services, eFundraising Connections, Corazon Media & Print Inc and Louis M. Martini Winery: a search of the built graph (14,277 objects / 15,208 edges) returns no county contract, permit or vote-benefit edge for the payee after payment. Status: LEAD, not a negative finding — the county Schedule E census itself is incomplete (see gap), so recipient->benefit testing is complete only for the Senate committee's 5 payee lines and the 3 county fragments",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-10",
+   "grade": "",
+   "id": "AT-11-F032",
+   "object": "For Kaufman Legal Group, River City Business Services, eFundraising Connections, Corazon Media & Print Inc and Louis M. Martini Winery: a search of the built graph (14,277 objects / 15,208 edges) returns no county contract, permit or vote-benefit edge for the payee after payment. Status: LEAD, not a negative finding — the county Schedule E census itself is incomplete (see gap), so recipient->benefit testing is complete only for the Senate committee's 5 payee lines and the 3 county fragments",
+   "predicate": "payees_with_no_later_benefit_found",
+   "source": "graph/objects.jsonl + edges.jsonl search this session; l9-money-out.md §5.3 gap statement",
+   "subject": "committee:friends-of-alfredo-pedroza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:480b4e5cf049fbdc6baedb902484ead0b18be96c67a3b97e3ff8279fcf624f65",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,57 @@
+# matter, group b6
+
+53 objects.
+
+- [9:30 AM](matter-2020-04-21-9b-4254c4d5-b6ac9f4f.md) `matter:2020-04-21-9b-4254c4d5`
+- [9:30 AM Director of Health and Human Services requests approval of the recommended recipients of Fiscal Year 2018-2019 Tobacco Master Settlement Agreement grant](matter-2018-04-10-9c-bb5f6768-b609d1c6.md) `matter:2018-04-10-9c-bb5f6768`
+- [Accept a bequest in the amount of $510,000 from the Ursula Haase Trust of 2008 to the Napa County Animal Shelter and authorize the Chair to sign a letter of app](matter-2024-01-23-24-76-6bd87225-b61b0e81.md) `matter:2024-01-23-24-76-6bd87225`
+- [Approve a Budget Amendment for Fiscal Year 2023-24 Napa Berryessa Resort Improvement (NBRID) Debt Service totaling $356,621 to pay the debt service for the Seri](matter-2024-01-23-23-1589-30454a51-b623bba3.md) `matter:2024-01-23-23-1589-30454a51`
+- [Approve and authorize Agreement No. 240353B with the State of California Department of Transportation for the term July 1, 2023 through June 30, 2024, providing](matter-2024-05-07-24-647-93e2d048-b6ac30bb.md) `matter:2024-05-07-24-647-93e2d048`
+- [Authorize out-of-country travel for Jacqueline Flores, Librarian I, and Breanna Feliciano, Assistant Director of Library Services, to attend the Guadalajara Boo](matter-2024-09-10-24-1452-3fff7d11-b6cb797c.md) `matter:2024-09-10-24-1452-3fff7d11`
+- [Award of Construction Contract for the CDBG Central Avenue Sidewalk Improvements Project](matter-2014-05-06-hist-10394-8c5ce1cf-b6879536.md) `matter:2014-05-06-hist-10394-8c5ce1cf`
+- [Chief Information Officer requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 190318B with Grobstein Teeple, LLP., for](matter-2020-04-21-6g-1f5c24d0-b669f37c.md) `matter:2020-04-21-6g-1f5c24d0`
+- [Clerk of the Board and County Counsel request approval of the amended conflict of interest code for Napa Valley Transportation Authority (NVTA).](matter-2017-03-07-6g-0d019bd8-b6eda9c2.md) `matter:2017-03-07-6g-0d019bd8`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9)](matter-2019-04-16-15b-b3d78b4e-b6a4a680.md) `matter:2019-04-16-15b-b3d78b4e`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-314-023 Negotiation Party: Richard Thomasser, Flood District Mana](matter-2024-08-13-24-1327-dcf6eec0-b6a8f26f.md) `matter:2024-08-13-24-1327-dcf6eec0`
+- [County Deputy Fire Chief requests approval of a Budget Adjustment increasing appropriations $5,700 in Fire Operations Intrafund Transfer Out (2100000-57900) off](matter-2023-04-18-23-0514-aba87a3b-b6a00b7d.md) `matter:2023-04-18-23-0514-aba87a3b`
+- [County Executive Officer requests approval of the following actions regarding the 2019-2020 Grand Jury Final Report: Approval of the responses to the 2019-2020 ](matter-2020-09-15-10d-ec941265-b6fc385c.md) `matter:2020-09-15-10d-ec941265`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 220259B wi](matter-2022-10-18-22-1852-1af8263a-b6249d22.md) `matter:2022-10-18-22-1852-1af8263a`
+- [Director of Human Resources to introduce new County employees.](matter-2021-09-14-21-832-b5752de3-b6a3e003.md) `matter:2021-09-14-21-832-b5752de3`
+- [Director of Public Works requests the approval of plans and specifications and authorization to advertise for sealed bids and opening of the bids at a time, dat](matter-2021-05-18-21-169-249b53be-b65c3374.md) `matter:2021-05-18-21-169-249b53be`
+- [Director of Public Works requests the following actions for the “Silverado Area Paving Project,” RDS 23-08: 1. Award of the construction contract for the “Silve](matter-2023-08-22-23-1441-12920716-b634b491.md) `matter:2023-08-22-23-1441-12920716`
+- [Director of Public Works requests the following actions regarding the Dry Creek Rd MPM 9.48 Storm Slide Repair project: 1. Approval of and authorization for the](matter-2022-01-25-21-1441-88553097-b691bd6b.md) `matter:2022-01-25-21-1441-88553097`
+- [Director of Public Works requests the following actions related to the Bay Area Regional Energy Network (BayREN): 1. Approval of and authorization for the Chair](matter-2020-04-14-6j-191746ef-b66528fa.md) `matter:2020-04-14-6j-191746ef`
+- [Fiscal Year 2013-14 Fourth Quarter Report - Unaudited](matter-2014-10-21-hist-11339-7315b1c7-b6ec7fa2.md) `matter:2014-10-21-hist-11339-7315b1c7`
+- [Interim County Executive Officer requests authorization for out of state travel for Supervisors Ryan Gregory and Anne Cottrell to attend the National Associatio](matter-2023-01-24-23-0071-712679e5-b64fd32f.md) `matter:2023-01-24-23-0071-712679e5`
+- [matter:2013-06-04-hist-8870-a8fde542](matter-2013-06-04-hist-8870-a8fde542-b6ef18aa.md) `matter:2013-06-04-hist-8870-a8fde542`
+- [matter:2015-03-17-11A](matter-2015-03-17-11a-b64920b7.md) `matter:2015-03-17-11A`
+- [matter:2015-09-22-3A](matter-2015-09-22-3a-b61d065c.md) `matter:2015-09-22-3A`
+- [matter:2017-03-21-6Z](matter-2017-03-21-6z-b6c44175.md) `matter:2017-03-21-6Z`
+- [matter:2017-06-13-9C](matter-2017-06-13-9c-b678d23b.md) `matter:2017-06-13-9C`
+- [matter:2017-06-20-6EE](matter-2017-06-20-6ee-b6ecd3f0.md) `matter:2017-06-20-6EE`
+- [matter:2017-06-20-6O](matter-2017-06-20-6o-b609862a.md) `matter:2017-06-20-6O`
+- [matter:2017-08-01-6F](matter-2017-08-01-6f-b6e8c9b3.md) `matter:2017-08-01-6F`
+- [matter:2017-08-15-6D](matter-2017-08-15-6d-b6725c50.md) `matter:2017-08-15-6D`
+- [matter:2018-07-31-6h-ce0c3149](matter-2018-07-31-6h-ce0c3149-b66aaca6.md) `matter:2018-07-31-6h-ce0c3149`
+- [matter:2018-11-13-9C](matter-2018-11-13-9c-b613fa53.md) `matter:2018-11-13-9C`
+- [matter:2019-04-16-11D](matter-2019-04-16-11d-b669b930.md) `matter:2019-04-16-11D`
+- [matter:2019-05-21-6D](matter-2019-05-21-6d-b601066d.md) `matter:2019-05-21-6D`
+- [matter:2019-07-09-6N](matter-2019-07-09-6n-b696e57e.md) `matter:2019-07-09-6N`
+- [matter:2019-07-09-6P](matter-2019-07-09-6p-b6e9e827.md) `matter:2019-07-09-6P`
+- [matter:2019-07-23-6G](matter-2019-07-23-6g-b685a9cc.md) `matter:2019-07-23-6G`
+- [matter:2019-08-20-6I](matter-2019-08-20-6i-b6ad2657.md) `matter:2019-08-20-6I`
+- [matter:2019-11-12-6B](matter-2019-11-12-6b-b6e86354.md) `matter:2019-11-12-6B`
+- [matter:2020-01-07-6G](matter-2020-01-07-6g-b6814600.md) `matter:2020-01-07-6G`
+- [matter:2020-06-09-6X](matter-2020-06-09-6x-b62b619d.md) `matter:2020-06-09-6X`
+- [matter:2022-12-13-22-2111-4f69eb9c](matter-2022-12-13-22-2111-4f69eb9c-b68e4f0b.md) `matter:2022-12-13-22-2111-4f69eb9c`
+- [matter:2023-09-12-23-1473-c5ed97cd](matter-2023-09-12-23-1473-c5ed97cd-b690c3b3.md) `matter:2023-09-12-23-1473-c5ed97cd`
+- [matter:2023-09-12-23-1499-a8c31725](matter-2023-09-12-23-1499-a8c31725-b6731009.md) `matter:2023-09-12-23-1499-a8c31725`
+- [matter:2024-02-27-24-181-f4e37e9f](matter-2024-02-27-24-181-f4e37e9f-b65a4f6f.md) `matter:2024-02-27-24-181-f4e37e9f`
+- [matter:2024-08-06-24-1283-1a71f9dd](matter-2024-08-06-24-1283-1a71f9dd-b6d81d91.md) `matter:2024-08-06-24-1283-1a71f9dd`
+- [matter:2026-03-10-26-388](matter-2026-03-10-26-388-b669a2fe.md) `matter:2026-03-10-26-388`
+- [Proclamation "The Chefs' Market GO GREEN TEAM"](matter-2013-08-20-hist-9317-e7e145a0-b65db1db.md) `matter:2013-08-20-hist-9317-e7e145a0`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer Items 15 A and C: By unanimous vote, 5 – 0.](matter-2017-05-16-15c-2b0735c0-b67646a0.md) `matter:2017-05-16-15c-2b0735c0`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (See LBRID Minutes).](matter-2015-06-23-9k-513a45e0-b60f052b.md) `matter:2015-06-23-9k-513a45e0`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (See LBRID Minutes).](matter-2015-11-24-9d-d8eadd27-b6a3d15f.md) `matter:2015-11-24-9d-d8eadd27`
+- [Resolution Continuing the Proclamation of Local Emergency](matter-2014-12-16-hist-11616-8cb488cc-b601a5c3.md) `matter:2014-12-16-hist-11616-8cb488cc`
+- [SET MATTER 11:00 AM - 1 Hour County Executive Officer requests the Board receive a report from Napa County’s State Advocates on 2021 legislative activities, and](matter-2021-11-02-21-784-38b25a2e-b66c6121.md) `matter:2021-11-02-21-784-38b25a2e`

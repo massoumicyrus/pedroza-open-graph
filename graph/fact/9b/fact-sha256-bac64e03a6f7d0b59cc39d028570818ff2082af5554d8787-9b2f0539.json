@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:bac64e03a6f7d0b59cc39d028570818ff2082af5554d878772888dbfac7ee255",
+ "type": "fact",
+ "name": "money_flow",
+ "md": "graph/fact/9b/fact-sha256-bac64e03a6f7d0b59cc39d028570818ff2082af5554d8787-9b2f0539.md",
+ "json": "graph/fact/9b/fact-sha256-bac64e03a6f7d0b59cc39d028570818ff2082af5554d8787-9b2f0539.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/9b/fact-sha256-bac64e03a6f7d0b59cc39d028570818ff2082af5554d8787-9b2f0539.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:sha256:bac64e03a6f7d0b59cc39d028570818ff2082af5554d878772888dbfac7ee255",
+  "name": "money_flow",
+  "observed_at": "annual (FYE2023-FYE2025 as reported)",
+  "predicate": "money_flow",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:32594",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "{\"date\": \"annual (FYE2023-FYE2025 as reported)\", \"payer\": \"OLE Health NMTC\", \"payee\": \"OLE Health (campus lease, 300 Hartle Court)\", \"amount\": \"534408.00 per year\", \"instrument_or_source\": \"990 related-party records via f3-money-out.md\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Partial\", \"duplicate_or_overlap\": \"Intercompany - ELIMINATED in the consolidated audited statements. Adding 990 entity figures to audited consolidated figures double-counts it. F4 says title remains with OLE Health NMTC and unwind documentation NOT FOUND - contradicts F3's 'unwound in FYE2025'\"}",
+  "src": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+  "subject": "org:ole-health-nmtc",
+  "text": "{\"date\": \"annual (FYE2023-FYE2025 as reported)\", \"payer\": \"OLE Health NMTC\", \"payee\": \"OLE Health (campus lease, 300 Hartle Court)\", \"amount\": \"534408.00 per year\", \"instrument_or_source\": \"990 related-party records via f3-money-out.md\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Partial\", \"duplicate_or_overlap\": \"Intercompany - ELIMINATED in the consolidated audited statements. Adding 990 entity figures to audited consolidated figures double-counts it. F4 says title remains with OLE Health NMTC and unwind documentation NOT FOUND - contradicts F3's 'unwound in FYE2025'\"}",
+  "type": "fact",
+  "value": {
+   "date": "annual (FYE2023-FYE2025 as reported)",
+   "grade": "",
+   "id": "",
+   "object": "{\"date\": \"annual (FYE2023-FYE2025 as reported)\", \"payer\": \"OLE Health NMTC\", \"payee\": \"OLE Health (campus lease, 300 Hartle Court)\", \"amount\": \"534408.00 per year\", \"instrument_or_source\": \"990 related-party records via f3-money-out.md\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Partial\", \"duplicate_or_overlap\": \"Intercompany - ELIMINATED in the consolidated audited statements. Adding 990 entity figures to audited consolidated figures double-counts it. F4 says title remains with OLE Health NMTC and unwind documentation NOT FOUND - contradicts F3's 'unwound in FYE2025'\"}",
+   "predicate": "money_flow",
+   "source": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+   "subject": "OLE Health NMTC"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:ole-health-nmtc",
+     "name": "OLE Health NMTC",
+     "path": "graph/organization/2d/org-ole-health-nmtc-2d34d86a.json",
+     "edge_id": "edge:cd8716bc2086a18f6fe3c251076e828dc2ea4d4158ebff6a5c190527cc84ba81",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

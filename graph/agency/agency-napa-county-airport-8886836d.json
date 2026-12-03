@@ -1,0 +1,265 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agency-napa-county-airport",
+ "type": "agency",
+ "name": "Napa County Airport (KAPC) - Public Works division",
+ "md": "graph/agency/agency-napa-county-airport-8886836d.md",
+ "json": "graph/agency/agency-napa-county-airport-8886836d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency/agency-napa-county-airport-8886836d.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "agency-napa-county-airport",
+  "kind": "agency",
+  "name": "Napa County Airport (KAPC) - Public Works division",
+  "props": {
+   "date": "1946-",
+   "edges": [
+    {
+     "note": "direction: subject of subpoena",
+     "rel": "named_in",
+     "to": "decision-2023-airport-federal-subpoena"
+    }
+   ],
+   "population_file": "population/06-airport-infrastructure.jsonl",
+   "priority_score": 80,
+   "process_basis": "Audit: airport leases/FBO records are not published as a set - they exist only as individual Board agenda items; no lease index exists. Decisions are made by the Board inside regular agendas; the Airport Advisory Commission is advisory only (7 voting members, 6 meetings/yr)",
+   "sources": [
+    "https://www.napa.courts.ca.gov/system/files/under-radar-saga-bring-napas-airport-21st-century.pdf",
+    "~/workspace/napa-graph/source-crawl-audit.md (rows 24, 34)"
+   ],
+   "value_basis": "800-acre county asset ('Skyport to the Wine Country'); enterprise fund; sole-FBO fuel monopoly 1946-2022 at 2.25M gallons/yr; two-FBO program benefits >$130M; subject of a Dec 2023 federal grand jury subpoena",
+   "verification": "sourced"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1534",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agency",
+  "visibility": "public"
+ },
+ "out": {
+  "named_in": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2023-airport-federal-subpoena",
+     "name": "Federal grand jury subpoena covering Napa County Airport records (served Dec 2023-Jan 2024)",
+     "path": "graph/decision/decision-2023-airport-federal-subpoena-86216039.json",
+     "edge_id": "edge:c9579c069e4d722818e11496fe7512798686efd055f5079346b5b9d65c7dc01c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "airport_engineer_sole_rfq_respondent_2015": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-mead-and-hunt",
+     "name": "Mead & Hunt, Inc.",
+     "path": "graph/company/company-mead-and-hunt-b812b63f.json",
+     "edge_id": "edge:ebfa6d04ffeec75dd6cce44279ed9ad1ea5b4a200d3cc37c5b829c8e0b9a1499",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "airport_manager_2008_to_2017": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-martin-pehl",
+     "name": "Martin Pehl",
+     "path": "graph/person/7a/person-martin-pehl-7ae4213d.json",
+     "edge_id": "edge:e5468239834ef943cc9338ecdb6e958298db66dc665631bd5231b24cc21d8bfa",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "airport_manager_2018_to_2022": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-greg-baer",
+     "name": "Greg Baer (Airport Manager, 2019)",
+     "path": "graph/person/7d/person-greg-baer-7d49aaa5.json",
+     "edge_id": "edge:7e563394f43be61a697fcdc4226040a1bbf972c54fe5d3e4b3c524a5cc3d5ba4",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "airport_manager_by_2023-02": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-mark-witsoe",
+     "name": "Mark Witsoe (Airport Manager, 2024)",
+     "path": "graph/person/46/person-mark-witsoe-461851ca.json",
+     "edge_id": "edge:b03a76216eda66e599403e694c9f7177e429b779c67f7e27ab47659c17e018f5",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "charter_services_agreement_250387b": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:skyservice-us",
+     "name": "SkyserviceUS California LLC",
+     "path": "graph/organization/2d/org-skyservice-us-2d45b3af.json",
+     "edge_id": "edge:375154d19ea1ffd4c23008dee8cec9d5f0936fd20bac80b67b2113a81caedcad",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "concerns": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "production-26-1525",
+     "name": "production-26-1525",
+     "path": "graph/entity/production-26-1525-d241491a.json",
+     "edge_id": "edge:5e8c4c80d3a8daa5c391696c7a8d649117784d696fc17928eb0cf851d9c6ec80",
+     "evidence_status": "PRODUCTION-DOCUMENT"
+    }
+   ]
+  },
+  "director_of_public_works_2012_to_2025": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:steven-lederer",
+     "name": "Steven Lederer",
+     "path": "graph/person/c6/person-steven-lederer-c6138013.json",
+     "edge_id": "edge:2d7f7403c048c862ebd85069349233c2767b2cee4691459aa97c468a21353b97",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "employed_by": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "person-greg-baer",
+     "name": "Greg Baer (Airport Manager, 2019)",
+     "path": "graph/person/7d/person-greg-baer-7d49aaa5.json",
+     "edge_id": "edge:b1022b79b593b52294220907ba0adf21afb83881d59dab80894a652fccd211fa",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "person-leigh-sharp",
+     "name": "Leigh Sharp (Deputy Director of Public Works - General Services)",
+     "path": "graph/person/56/person-leigh-sharp-56990f67.json",
+     "edge_id": "edge:58664481e26dfa1fc94bda45cdf633e7445c59b5238a83ad95971c3947d36747",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "person-liz-habkirk",
+     "name": "Liz (Elizabeth) Habkirk (Deputy Director of Public Works - General Services)",
+     "path": "graph/person/99/person-liz-habkirk-990d41e2.json",
+     "edge_id": "edge:3c6095e60608d88c5aba1b571bc70e407171f4f1681e7622added325ace498a9",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "person-mark-witsoe",
+     "name": "Mark Witsoe (Airport Manager, 2024)",
+     "path": "graph/person/46/person-mark-witsoe-461851ca.json",
+     "edge_id": "edge:93d13dd345407aba64b6de0d7d7f718baeddac39f0310f525bc22ca3082ecf24",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "person:steven-lederer",
+     "name": "Steven Lederer",
+     "path": "graph/person/c6/person-steven-lederer-c6138013.json",
+     "edge_id": "edge:4cc999a2051030a6615bf2f90d248ff0993dfa3911d80a8962a0f8e632217e06",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "interim_airport_manager_2022": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-katherine-bales",
+     "name": "Katherine Bales",
+     "path": "graph/person/70/person-katherine-bales-70ed407b.json",
+     "edge_id": "edge:a4ddd51a0328b74ce96909c3f2f4c6654e75b6b976405e4d5a8aa49302dfabc6",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "issued_report_on": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-board-of-supervisors",
+     "name": "Napa County Board of Supervisors",
+     "path": "graph/organization/3f/agency-napa-county-board-of-supervisors-3f43a9b1.json",
+     "edge_id": "edge:8dcee61e1d85c2dbe5188a054bdcc609a3d7ee9f9d3ca8da49d9cbcc1d871ec5",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "lease_at": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "agreement-230232b-atlantic",
+     "name": "Agreement No. 230232B — NJC dba Atlantic Aviation FBO lease (Dec 13, 2022)",
+     "path": "graph/agreement/agreement-230232b-atlantic-697b7b94.json",
+     "edge_id": "edge:80cafee73f135a80595f16475f21cb5c7ca0a0264be172a5a34c1b42e21960d7",
+     "evidence_status": "PRODUCTION-DOCUMENT"
+    },
+    {
+     "id": "agreement-230234b-skyservice",
+     "name": "Agreement No. 230234B — SkyserviceUS California LLC FBO lease (Dec 13, 2022)",
+     "path": "graph/agreement/agreement-230234b-skyservice-54fd999e.json",
+     "edge_id": "edge:21001930b2bf6e0bc35e19f2b8002c9dec5aba1b788a90ac833eb81ef9897709",
+     "evidence_status": "PRODUCTION-DOCUMENT"
+    }
+   ]
+  },
+  "named_in": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2023-airport-federal-subpoena",
+     "name": "Federal grand jury subpoena covering Napa County Airport records (served Dec 2023-Jan 2024)",
+     "path": "graph/decision/decision-2023-airport-federal-subpoena-86216039.json",
+     "edge_id": "edge:67540c2f04a7b389d293772492e422b19763a26817d77f4cd62598dd377a5b3a",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "prepared_pmcds_with": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-amcg",
+     "name": "Aviation Management Consulting Group, Inc. (AMCG)",
+     "path": "graph/company/company-amcg-77e59b95.json",
+     "edge_id": "edge:cb7e0bd3264f2a9815e1c5a0a71cf700e4e0ef581028cc4966aa7efdedf8c2d4",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

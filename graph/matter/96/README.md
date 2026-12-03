@@ -1,0 +1,53 @@
+# matter, group 96
+
+49 objects.
+
+- [11:30 AM County Executive Officer requests the Board receive a report from the County's State legislative lobbyists, Shaw, Yoder, Antwih, Schmelzer, & Lange, on](matter-2020-10-06-9f-b164bf87-9640e7a5.md) `matter:2020-10-06-9f-b164bf87`
+- [Accept and instruct the Clerk of the Board to file the Treasury Oversight Committee Compliance Audit for the year ended June 30, 2023. (No Fiscal Impact)](matter-2024-04-23-24-564-10fa5f4b-960fa969.md) `matter:2024-04-23-24-564-10fa5f4b`
+- [Adopt a Resolution to amend the Table and Index of Classes to update the Local Agency Formation Commission (LAFCO) Executive Officer. (Fiscal Impact: $20,000 an](matter-2024-04-23-24-663-b6349512-9695f1d5.md) `matter:2024-04-23-24-663-b6349512`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 170596B w](matter-2018-12-18-6e-bad525cd-961c8bd3.md) `matter:2018-12-18-6e-bad525cd`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests the following actions related to the Local Food Advisory Council: Accept a report from the Nap](matter-2016-10-18-9e-3717257e-9627167f.md) `matter:2016-10-18-9e-3717257e`
+- [Auditor-Controller requests authorization to deny one (1) State assessed unitary property tax refund claim for return of 2018-19 tax paid on Assessor Parcel Num](matter-2023-05-16-23-0693-c54823a9-96fe0e90.md) `matter:2023-05-16-23-0693-c54823a9`
+- [BOARD MEETING DATES - 2025 REQUESTED ACTION: Approval and Adoption by the Board of the proposed meeting schedule for calendar year 2025.](matter-2024-10-21-24-1811-1d650de0-96e9c4da.md) `matter:2024-10-21-24-1811-1d650de0`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2018-01-23-15c-9e836df5-96e7edf1.md) `matter:2018-01-23-15c-9e836df5`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code section 54956.9(d)(1)) Name of case: Hundred Acre Wine Group, Inc. v. County of Napa Napa C](matter-2022-10-18-22-1927-0c21d9e2-96efb157.md) `matter:2022-10-18-22-1927-0c21d9e2`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Airport, Napa, California (APN 057- 050-009) Agency Negotiator:](matter-2020-09-22-15a-495c7d68-969d39f8.md) `matter:2020-09-22-15a-495c7d68`
+- [County Executive Officer requests two new appointments to the Advisory Board on Alcohol and Drug Programs with the terms of office to commence immediately of Ju](matter-2015-06-09-6q-1bd9668f-96921aaa.md) `matter:2015-06-09-6q-1bd9668f`
+- [Director of Housing and Intergovernmental Affairs and County Counsel request approval of and authorization for County Counsel to sign consent forms waiving pote](matter-2015-12-15-6t-f8a1e47d-96bbfc44.md) `matter:2015-12-15-6t-f8a1e47d`
+- [Director of Housing and Intergovernmental Affairs requests adoption of a resolution accepting the California Home Finance Authority amended Joint Powers Authori](matter-2015-05-12-6h-92bc547b-96075de8.md) `matter:2015-05-12-6h-92bc547b`
+- [Director of Housing and Intergovernmental Affairs requests adoption of a resolution that authorizes the Executive Officer to execute Memoranda of Agreement betw](matter-2015-08-25-6z-e2314584-96a9fd7e.md) `matter:2015-08-25-6z-e2314584`
+- [Director of Human Resources and County Executive Officer request the adoption of a resolution amending the Departmental Allocation List for the County Executive](matter-2016-01-05-6j-2a475af4-96f6dede.md) `matter:2016-01-05-6j-2a475af4`
+- [Director of Planning, Building, and Environmental Services requests that the Board receive a report on the Countywide Climate Action Committee (CAC) and provide](matter-2022-03-08-22-479-d6c11c91-9661e434.md) `matter:2022-03-08-22-479-d6c11c91`
+- [District Engineer requests the following actions as it relates to temporary loan of General Fund moneys to the Napa Berryessa Resort Improvement District (Distr](matter-2021-05-18-21-243-521152f9-9678af9d.md) `matter:2021-05-18-21-243-521152f9`
+- [Downtown Art Bench Program](matter-2013-10-15-hist-9468-d2ec5973-96f6ccda.md) `matter:2013-10-15-hist-9468-d2ec5973`
+- [Grandview Drive Annexation of a 1.06 acre parcel at 1101 Grandview Drive.](matter-2012-12-04-hist-7962-e759760e-96a87aab.md) `matter:2012-12-04-hist-7962-e759760e`
+- [matter:2016-08-09-10B](matter-2016-08-09-10b-96d3aa74.md) `matter:2016-08-09-10B`
+- [matter:2016-10-18-6CC](matter-2016-10-18-6cc-96583540.md) `matter:2016-10-18-6CC`
+- [matter:2017-01-31-3A](matter-2017-01-31-3a-96160797.md) `matter:2017-01-31-3A`
+- [matter:2017-04-18-11B](matter-2017-04-18-11b-96c728fe.md) `matter:2017-04-18-11B`
+- [matter:2017-05-16-6a-b9b4e721](matter-2017-05-16-6a-b9b4e721-9616d69d.md) `matter:2017-05-16-6a-b9b4e721`
+- [matter:2017-06-20-10B](matter-2017-06-20-10b-960f9a76.md) `matter:2017-06-20-10B`
+- [matter:2017-12-05-6C](matter-2017-12-05-6c-96790475.md) `matter:2017-12-05-6C`
+- [matter:2017-12-05-9H](matter-2017-12-05-9h-96c60137.md) `matter:2017-12-05-9H`
+- [matter:2018-03-20-10F](matter-2018-03-20-10f-96f0dbdd.md) `matter:2018-03-20-10F`
+- [matter:2018-05-08-6N](matter-2018-05-08-6n-9611dd8d.md) `matter:2018-05-08-6N`
+- [matter:2019-04-09-6T](matter-2019-04-09-6t-962d2fe5.md) `matter:2019-04-09-6T`
+- [matter:2019-04-23-11B](matter-2019-04-23-11b-9631d23c.md) `matter:2019-04-23-11B`
+- [matter:2019-07-23-6A](matter-2019-07-23-6a-96714369.md) `matter:2019-07-23-6A`
+- [matter:2019-09-24-6B](matter-2019-09-24-6b-9677a925.md) `matter:2019-09-24-6B`
+- [matter:2019-10-08-9D](matter-2019-10-08-9d-9691dff1.md) `matter:2019-10-08-9D`
+- [matter:2019-12-17-6N](matter-2019-12-17-6n-96a2f5d9.md) `matter:2019-12-17-6N`
+- [matter:2020-02-04-6K](matter-2020-02-04-6k-9614bd6a.md) `matter:2020-02-04-6K`
+- [matter:2020-02-04-6L](matter-2020-02-04-6l-9694e964.md) `matter:2020-02-04-6L`
+- [matter:2020-04-07-6d-daa7af9e](matter-2020-04-07-6d-daa7af9e-966f63aa.md) `matter:2020-04-07-6d-daa7af9e`
+- [matter:2020-04-21-6d-bae16fb7](matter-2020-04-21-6d-bae16fb7-968366d6.md) `matter:2020-04-21-6d-bae16fb7`
+- [matter:2020-06-23-6D](matter-2020-06-23-6d-96548b40.md) `matter:2020-06-23-6D`
+- [matter:2020-06-23-9P](matter-2020-06-23-9p-9616939f.md) `matter:2020-06-23-9P`
+- [matter:2020-07-28-10A](matter-2020-07-28-10a-96216db1.md) `matter:2020-07-28-10A`
+- [matter:2020-09-01-6C](matter-2020-09-01-6c-9619ab37.md) `matter:2020-09-01-6C`
+- [matter:2022-07-26-22-893-ab88f8c3](matter-2022-07-26-22-893-ab88f8c3-9610719b.md) `matter:2022-07-26-22-893-ab88f8c3`
+- [matter:2023-06-06-23-0856-d52d57c3](matter-2023-06-06-23-0856-d52d57c3-962eb2cd.md) `matter:2023-06-06-23-0856-d52d57c3`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2017-06-20-15b-871199f7-9644fe48.md) `matter:2017-06-20-15b-871199f7`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Chief Probation Officer](matter-2024-11-12-24-1946-4bb1e65a-96c36f4f.md) `matter:2024-11-12-24-1946-4bb1e65a`
+- [Recess to the Board of Equalization special meeting (See BOE Minutes).](matter-2015-04-21-9b-79b1bdfd-96afa369.md) `matter:2015-04-21-9b-79b1bdfd`
+- [Report on Water Supplies and Conservation Efforts](matter-2014-05-20-hist-10609-a5661865-96b3cda2.md) `matter:2014-05-20-hist-10609-a5661865`

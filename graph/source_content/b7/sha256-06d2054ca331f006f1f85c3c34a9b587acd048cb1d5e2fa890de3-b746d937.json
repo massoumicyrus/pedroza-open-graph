@@ -1,0 +1,67 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:06d2054ca331f006f1f85c3c34a9b587acd048cb1d5e2fa890de3766259642cf",
+ "type": "source_content",
+ "name": "County of Napa",
+ "md": "graph/source_content/b7/sha256-06d2054ca331f006f1f85c3c34a9b587acd048cb1d5e2fa890de3-b746d937.md",
+ "json": "graph/source_content/b7/sha256-06d2054ca331f006f1f85c3c34a9b587acd048cb1d5e2fa890de3-b746d937.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/b7/sha256-06d2054ca331f006f1f85c3c34a9b587acd048cb1d5e2fa890de3-b746d937.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:06d2054ca331f006f1f85c3c34a9b587acd048cb1d5e2fa890de3766259642cf",
+  "name": "County of Napa",
+  "provenance": [
+   {
+    "locator": "content/sha256:06d2054ca331f006f1f85c3c34a9b587acd048cb1d5e2fa890de3766259642cf",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "id": "organization:napacounty.gov",
+   "name": "County of Napa",
+   "source_ids": [
+    "doc:4bfac5cb02e577845e1cf379a3d88a9c2af5248982a7cf940cb80af9b2fa2f58"
+   ],
+   "type": "organization"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:23746be513420eff2191edd6c31b72dc0948d2d0c1be85c2b9d70482e6c9b0e9",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "organization:napacounty.gov",
+     "name": "County of Napa",
+     "path": "graph/organization/8a/organization-napacounty-gov-8adfbcfc.json",
+     "edge_id": "edge:8031ecffe12915f6f597825c3e9eed36fda6e577fb905b898e9e2bedc8df816d",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:9ef051b7d53046651aed0829d90861f1d6905c3088439ec58f55508073e77a32",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

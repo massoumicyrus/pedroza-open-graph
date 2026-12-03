@@ -1,0 +1,88 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2013-07-23-hist-9204-a3b5b4ca",
+ "type": "matter",
+ "name": "Appoint one City Council member to the Napa County Airport Industrial Area Subcommittee (AIASC)",
+ "md": "graph/matter/e8/matter-2013-07-23-hist-9204-a3b5b4ca-e8725d39.md",
+ "json": "graph/matter/e8/matter-2013-07-23-hist-9204-a3b5b4ca-e8725d39.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/e8/matter-2013-07-23-hist-9204-a3b5b4ca-e8725d39.json",
+ "aliases": [
+  "dec-2013-07-23-napa-hist-9204"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2013-07-23-hist-9204-a3b5b4ca",
+  "kind": "matter",
+  "name": "Appoint one City Council member to the Napa County Airport Industrial Area Subcommittee (AIASC)",
+  "props": {
+   "action": "adopted",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [],
+   "body": "lane6-other-bodies.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2013-07-23",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "HIST-9204",
+   "flags": [],
+   "linked_entities": [
+    "Airport (Napa County Airport / FBO process)"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2013-07-23-napa-hist-9204"
+   ],
+   "mover": "",
+   "notes": "matter status: Historical | Pedroza vote from City Council minutes (draft minutes PDF in Legistar), item 6C: Moved, seconded and carried (Inman/Sedgley) to appoint Vice Mayor Mott to the Napa County Airport Industrial A — https://napacity.legistar1.com/napacity/attachments/7306.pdf",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napacity.legistar.com/MeetingDetail.aspx?ID=1416&GUID=babd93ea-98e9-4996-9104-1e068b716901",
+   "vote_tally": "AYES: 5",
+   "why_included": [
+    "aye+decision+counterparty/amount/link",
+    "linked_entity:Airport (Napa County Airport / FBO process)",
+    "non_bos_body_recorded_decision"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:18241",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:e01ab7ecb331aaf4b2163f13d3bdcc3976a7a00f0763dff7fdd22f9ef1b9fb9e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:2b3951b26534666bb60fc8e2c8b3abb879ee7aa5ad384d31b09b3cd0b1612712",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

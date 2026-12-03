@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00422",
+ "type": "fact",
+ "name": "schedule_F_accrued_expense",
+ "md": "graph/fact/d2/fact-emny-00422-d2aeb2c9.md",
+ "json": "graph/fact/d2/fact-emny-00422-d2aeb2c9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/d2/fact-emny-00422-d2aeb2c9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00422",
+  "name": "schedule_F_accrued_expense",
+  "observed_at": "2022-06-30",
+  "predicate": "schedule_F_accrued_expense",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3224",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Pearls Farm Labor Inc | $2500.0 | Tran_ID UB317 | code RFD |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2022-H1.xlsx period Pearls Farm Labor Inc Sch F Tran_ID UB317",
+  "subject": "committee:1374964",
+  "text": "Pearls Farm Labor Inc | $2500.0 | Tran_ID UB317 | code RFD |",
+  "type": "fact",
+  "value": {
+   "date": "2022-06-30",
+   "grade": "PRIMARY",
+   "id": "EMNY-00422",
+   "object": "Pearls Farm Labor Inc | $2500.0 | Tran_ID UB317 | code RFD |",
+   "predicate": "schedule_F_accrued_expense",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2022-H1.xlsx period Pearls Farm Labor Inc Sch F Tran_ID UB317",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:769f371ec2ae6277f6f6b99d08a3fc8a0a79fbc6d0f4197833f70e5ff8aa2780",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

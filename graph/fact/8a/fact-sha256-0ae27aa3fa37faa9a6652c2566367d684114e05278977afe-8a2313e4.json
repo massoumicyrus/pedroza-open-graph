@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:0ae27aa3fa37faa9a6652c2566367d684114e05278977afe6885b0fa28a0945d",
+ "type": "fact",
+ "name": "money_flow",
+ "md": "graph/fact/8a/fact-sha256-0ae27aa3fa37faa9a6652c2566367d684114e05278977afe-8a2313e4.md",
+ "json": "graph/fact/8a/fact-sha256-0ae27aa3fa37faa9a6652c2566367d684114e05278977afe-8a2313e4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8a/fact-sha256-0ae27aa3fa37faa9a6652c2566367d684114e05278977afe-8a2313e4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:sha256:0ae27aa3fa37faa9a6652c2566367d684114e05278977afe6885b0fa28a0945d",
+  "name": "money_flow",
+  "observed_at": "FY2023-2025 (per year)",
+  "predicate": "money_flow",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:32597",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "{\"date\": \"FY2023-2025 (per year)\", \"payer\": \"OLE Health\", \"payee\": \"Sonia Tolbert, Chief Development Officer (the philanthropy function in the parent 990s)\", \"amount\": \"188704 (FYE2022) -> 265546 (FYE2025)\", \"instrument_or_source\": \"Form 990 Part VII via ole-health files and ontology/09 prosecutor\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Yes\", \"duplicate_or_overlap\": \"Material to the Brenda question: the parent entity's philanthropy role in the 990 tables is Tolbert's, not Brenda Pedroza's\"}",
+  "src": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+  "subject": "organization:ole-health",
+  "text": "{\"date\": \"FY2023-2025 (per year)\", \"payer\": \"OLE Health\", \"payee\": \"Sonia Tolbert, Chief Development Officer (the philanthropy function in the parent 990s)\", \"amount\": \"188704 (FYE2022) -> 265546 (FYE2025)\", \"instrument_or_source\": \"Form 990 Part VII via ole-health files and ontology/09 prosecutor\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Yes\", \"duplicate_or_overlap\": \"Material to the Brenda question: the parent entity's philanthropy role in the 990 tables is Tolbert's, not Brenda Pedroza's\"}",
+  "type": "fact",
+  "value": {
+   "date": "FY2023-2025 (per year)",
+   "grade": "",
+   "id": "",
+   "object": "{\"date\": \"FY2023-2025 (per year)\", \"payer\": \"OLE Health\", \"payee\": \"Sonia Tolbert, Chief Development Officer (the philanthropy function in the parent 990s)\", \"amount\": \"188704 (FYE2022) -> 265546 (FYE2025)\", \"instrument_or_source\": \"Form 990 Part VII via ole-health files and ontology/09 prosecutor\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Yes\", \"duplicate_or_overlap\": \"Material to the Brenda question: the parent entity's philanthropy role in the 990 tables is Tolbert's, not Brenda Pedroza's\"}",
+   "predicate": "money_flow",
+   "source": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+   "subject": "OLE Health"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:8b681ddd58d9dc2f71b1409b325751d4f1fe9861d57e8476783e7db4423fb62b",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

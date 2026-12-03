@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:lisa-polanski",
+ "type": "person",
+ "name": "Lisa Polanski",
+ "md": "graph/person/78/person-lisa-polanski-78f0f159.md",
+ "json": "graph/person/78/person-lisa-polanski-78f0f159.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/78/person-lisa-polanski-78f0f159.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:lisa-polanski",
+  "kind": "person",
+  "name": "Lisa Polanski",
+  "props": {
+   "cluster": "martinez",
+   "description": "Signed the Articles of both 1207 Coombs St LLC (2023-02-02) and 65 Sheehy Ct LLC (2023-02-13)",
+   "disposition": "unresolved",
+   "lanes": [
+    4
+   ],
+   "note": "Organizer (electronic signature) on 1207 Coombs St LLC Articles, 2023-02-02. No public identity, employer, or second filing found; all web results are unrelated namesakes. Bare filing signature only.",
+   "role_in_network": "Organizer of BOTH Martinez-cluster LLCs in Feb 2023 (1207 Coombs St LLC, Feb 2; 65 Sheehy Ct LLC, Feb 13) and initial agent of Provecho. Identified by Lane B as a senior corporate paralegal at VGC, LLP (Brandt Mori's firm) whose bio covers entity formation — the recurring intermediary is the firm (identification graded probable: no filing names her employer)."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:805",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "organizer": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:1207-coombs-st-llc",
+     "name": "1207 Coombs St LLC",
+     "path": "graph/organization/b5/org-1207-coombs-st-llc-b57b830b.json",
+     "edge_id": "edge:ee4df33bc8b185daab9f98d3ce0d9e0a2edaec58e59709c9bdf736e9b970bf01",
+     "evidence_status": "sourced — filed Articles"
+    },
+    {
+     "id": "org:65-sheehy-ct-llc",
+     "name": "65 Sheehy Ct LLC",
+     "path": "graph/organization/55/org-65-sheehy-ct-llc-554aa592.json",
+     "edge_id": "edge:c6a2c83ffdb7d8e7753c6a1e90008ca28f2d215876f7702dc9b9d3cf9299fab7",
+     "evidence_status": "sourced — filed Articles"
+    }
+   ]
+  },
+  "senior_corporate_paralegal": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:vgc-llp",
+     "name": "VGC, LLP",
+     "path": "graph/organization/4f/org-vgc-llp-4f8fbc2c.json",
+     "edge_id": "edge:834585941023b642df24d971c229af77624174730bf6c1f3e8a3adc872bc203b",
+     "evidence_status": "probable — no filing names her employer"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00188",
+     "name": "role_or_description",
+     "path": "graph/fact/4c/fact-eppl-00188-4ce8065b.json",
+     "edge_id": "edge:ae3e5c6e76a7667192cfbaaea0e192d85c73ad91abeb8f00c68eeddee73bd9f8",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:sha256:45c9a37f7455f6d42684cf66b4179c97009843c388d2d0aac82bd0eba97c8cd5",
+     "name": "professional_identity",
+     "path": "graph/fact/3f/fact-sha256-45c9a37f7455f6d42684cf66b4179c97009843c388d2d0aa-3f3ee897.json",
+     "edge_id": "edge:721881f05f0b76abb59bf3d1de26b692e1c8e0fce711aac8ad74fae9ef2dd73a",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:f7f4dd00dbf8829f8d30ddd1ac0da251871ea7c240f3b01870d68b3890d00eea",
+     "name": "organizer_recurrence_second_martinez_entity",
+     "path": "graph/fact/6b/fact-sha256-f7f4dd00dbf8829f8d30ddd1ac0da251871ea7c240f3b018-6bcf452d.json",
+     "edge_id": "edge:5ff2a740a9a6b8724fbb756c4102b60c69ae54d0d31e82dadb914ff4cac30f49",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

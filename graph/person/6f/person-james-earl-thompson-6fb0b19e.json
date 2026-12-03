@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:james-earl-thompson",
+ "type": "person",
+ "name": "James Earl Thompson",
+ "md": "graph/person/6f/person-james-earl-thompson-6fb0b19e.md",
+ "json": "graph/person/6f/person-james-earl-thompson-6fb0b19e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/6f/person-james-earl-thompson-6fb0b19e.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:james-earl-thompson",
+  "kind": "person",
+  "name": "James Earl Thompson",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9810",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:urban-habitat",
+     "name": "Urban Habitat",
+     "path": "graph/organization/28/organization-urban-habitat-286c0ef3.json",
+     "edge_id": "edge:a0c3aaff7925154d924614ff84be0ed7c855fd32ec6d01feb9e62ee9ba7397e7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:urban-habitat",
+     "name": "Urban Habitat",
+     "path": "graph/organization/28/organization-urban-habitat-286c0ef3.json",
+     "edge_id": "edge:798b3bf8687572a925459b1d661d58c70fa0690df66bd38d929e538fc7acc5b3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-00905",
+     "name": "registered_agent_of",
+     "path": "graph/fact/a5/fact-eppl-00905-a50c9e7e.json",
+     "edge_id": "edge:bb0a654fdde4173df7c1b271819752d142722fcd913981bd4ac8e50c25a0000d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00906",
+     "name": "officer_of",
+     "path": "graph/fact/bd/fact-eppl-00906-bd252ddb.json",
+     "edge_id": "edge:986bbac6306b5a56d9e3e35b79e746d7588cdc8b6e7d21056400b56321a6838d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00907",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/6a/fact-eppl-00907-6ac6d7b0.json",
+     "edge_id": "edge:454dd7e50bfdd02c597df6b50406ea6f872d486cd638b1d6ea5b87edbd933992",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0915",
+     "name": "registered_agent_of",
+     "path": "graph/fact/e8/fact-f-s0915-e89b4c66.json",
+     "edge_id": "edge:2b6c75def2317b88b8d3b414ddda9434c808faf9d777dcde76b38e9073f0f5a5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0916",
+     "name": "officer_of",
+     "path": "graph/fact/a3/fact-f-s0916-a3aa3066.json",
+     "edge_id": "edge:cbc53996d5195c9c21ace211c7c9ab160f631d2eb37fbed7b27ef1c4d1d83506",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

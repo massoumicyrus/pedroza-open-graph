@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-06-21-22-1158-5dbaddf0",
+ "type": "matter",
+ "name": "PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the Napa County Housing Authority for Fiscal Yea",
+ "md": "graph/matter/ad/matter-2022-06-21-22-1158-5dbaddf0-adcb7921.md",
+ "json": "graph/matter/ad/matter-2022-06-21-22-1158-5dbaddf0-adcb7921.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/ad/matter-2022-06-21-22-1158-5dbaddf0-adcb7921.json",
+ "aliases": [
+  "matter:2022-06-21-22-1158"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-06-21-22-1158-5dbaddf0",
+  "kind": "matter",
+  "name": "PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the Napa County Housing Authority for Fiscal Year 2022-23. (4/5 vote required) (CONTINUE",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-06-21",
+   "file": "22-1158",
+   "merged_alias_ids": [
+    "matter:2022-06-21-22-1158"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=4932&GUID=79449C7C-3828-473D-8681-18A90E729E6E"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16346",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:dc7bb80d206a1337a7e8dac96285cd46740dbc4f0ff7ad751d0ef543c9fe3cb9",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06419",
+     "name": "board_action_recorded",
+     "path": "graph/fact/61/fact-r2evote-06419-61e1c8d3.json",
+     "edge_id": "edge:004a0e4a9aaad1a887a4d54cc6a58d24b25094029ee45c6a5bf1752c04aaa26d",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06420",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/eb/fact-r2evote-06420-ebd16f95.json",
+     "edge_id": "edge:25bab8b4514489b8a4688a7333b76161c63193ab0b82d7bf796f418cf32a6c17",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a34349c294b784111d99ae767d758f5b679f92528e665914535cd608785e8c9c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:de2554abb3275f926563c1ce0801d8355c254b4021d9de9a71b1d1084220c256",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

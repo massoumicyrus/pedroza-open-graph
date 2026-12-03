@@ -1,0 +1,49 @@
+# matter, group cd
+
+45 objects.
+
+- [10:00 AM Director of Health and Human Services to present an update on the In-Home Supportive Services (IHSS) program. Health and Human Services Chief Deputy Di](matter-2017-04-11-9d-84a3005f-cd5b4510.md) `matter:2017-04-11-9d-84a3005f`
+- [2013-14 and 2014-15 Proposed Operating Budget](matter-2013-06-04-hist-9098-85b6f37a-cd891b3f.md) `matter:2013-06-04-hist-9098-85b6f37a`
+- [9:00 AM Recess to the Board of Equalization regular meeting (see BOE Minutes).](matter-2017-09-26-8a-3f50bcab-cd3d24b7.md) `matter:2017-09-26-8a-3f50bcab`
+- [9:00 AM Recess to the Monticello Public Cemetery District (MPCD) meeting (see MPCD Minutes).](matter-2017-06-20-9k-2b8873df-cd72cc40.md) `matter:2017-06-20-9k-2b8873df`
+- [Adopt a Resolution of the fiscal year 2024-25 recommended budget for Napa Valley Tourism Improvement District (NVTID). (Fiscal Impact: Revenues of $8,500,000, E](matter-2024-06-25-24-1108-ac3fd3e5-cdbc3d8d.md) `matter:2024-06-25-24-1108-ac3fd3e5`
+- [Approve and authorize Agreement No. 250158B with the California Department of Health Care Services (DHCS) for the Intergovernmental Agreement Regarding Transfer](matter-2024-09-10-24-1414-a4277b49-cd9ecb60.md) `matter:2024-09-10-24-1414-a4277b49`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-05-23-15a-093ce5c1-cdc8bd28.md) `matter:2017-05-23-15a-093ce5c1`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Potential initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 matter)](matter-2022-10-04-22-1834-85c31dfe-cd46fb40.md) `matter:2022-10-04-22-1834-85c31dfe`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Napa County vs. Caymus Vineyards, et al. Napa County S](matter-2016-10-04-15a-7e485d39-cd5453ad.md) `matter:2016-10-04-15a-7e485d39`
+- [CONSENT ITEMS](matter-2021-05-18-x-0e4b1770-cd90f5bf.md) `matter:2021-05-18-x-0e4b1770`
+- [County Executive Officer requests appointment of the following applicants to the , Napa County Advisory Board on Alcohol and Drug Programs with the terms of off](matter-2018-10-16-6m-870785b0-cd8deda4.md) `matter:2018-10-16-6m-870785b0`
+- [County Executive Officer, on behalf of the Napa County Arts & Culture Advisory Committee (ACAC), seeks discussion and possible action on the Committee’s FY 2022](matter-2022-05-17-22-935-400ea8ef-cd38c6fd.md) `matter:2022-05-17-22-935-400ea8ef`
+- [Deputy County Fire Chief requests adoption of a Resolution to apply for and participate in the 2023 Volunteer Fire Capacity (VFC) Grant Program of the Cooperati](matter-2023-11-28-23-1848-9819ba0c-cd6c4335.md) `matter:2023-11-28-23-1848-9819ba0c`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of the following Agreements/Certifications to ena](matter-2015-08-25-6c-9bdd0a03-cd362185.md) `matter:2015-08-25-6c-9bdd0a03`
+- [Director of Library Services and Community Outreach presents the launch of Explore Napa, a virtual history tour website and app for mobile devices.](matter-2015-06-02-10a-92bddfe7-cd856f73.md) `matter:2015-06-02-10a-92bddfe7`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 7837 with ESA PWA, extending the term of ](matter-2015-04-21-6j-65997ee9-cd4a386a.md) `matter:2015-04-21-6j-65997ee9`
+- [Interim County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, ](matter-2022-12-06-22-1802-1c9ba6c1-cdb5c9b9.md) `matter:2022-12-06-22-1802-1c9ba6c1`
+- [matter:2015-08-25-15A](matter-2015-08-25-15a-cda9355f.md) `matter:2015-08-25-15A`
+- [matter:2017-06-20-6X](matter-2017-06-20-6x-cd0f7e41.md) `matter:2017-06-20-6X`
+- [matter:2018-02-27-9F](matter-2018-02-27-9f-cd1873d8.md) `matter:2018-02-27-9F`
+- [matter:2018-06-05-6V](matter-2018-06-05-6v-cd085572.md) `matter:2018-06-05-6V`
+- [matter:2019-04-16-10C](matter-2019-04-16-10c-cd30d417.md) `matter:2019-04-16-10C`
+- [matter:2019-09-10-6S](matter-2019-09-10-6s-cdf474b7.md) `matter:2019-09-10-6S`
+- [matter:2019-09-17-6G](matter-2019-09-17-6g-cda272d9.md) `matter:2019-09-17-6G`
+- [matter:2019-10-22-6K](matter-2019-10-22-6k-cd3fff95.md) `matter:2019-10-22-6K`
+- [matter:2020-03-10-6BB](matter-2020-03-10-6bb-cdca9ce6.md) `matter:2020-03-10-6BB`
+- [matter:2020-03-10-6W](matter-2020-03-10-6w-cd74cd20.md) `matter:2020-03-10-6W`
+- [matter:2020-05-19-6O](matter-2020-05-19-6o-cd7823b9.md) `matter:2020-05-19-6O`
+- [matter:2020-06-23-6LL](matter-2020-06-23-6ll-cd1d7747.md) `matter:2020-06-23-6LL`
+- [matter:2020-07-14-6H](matter-2020-07-14-6h-cdc23dde.md) `matter:2020-07-14-6H`
+- [matter:2020-10-06-6N](matter-2020-10-06-6n-cd627025.md) `matter:2020-10-06-6N`
+- [matter:2020-10-20-6J](matter-2020-10-20-6j-cd7e546c.md) `matter:2020-10-20-6J`
+- [matter:2021-06-08-21-320-60f520e3](matter-2021-06-08-21-320-60f520e3-cd57a06d.md) `matter:2021-06-08-21-320-60f520e3`
+- [matter:2022-07-12-22-1354-52306a2e](matter-2022-07-12-22-1354-52306a2e-cde0138f.md) `matter:2022-07-12-22-1354-52306a2e`
+- [matter:2022-12-13-22-2259-ba5dfb45](matter-2022-12-13-22-2259-ba5dfb45-cd0e94f4.md) `matter:2022-12-13-22-2259-ba5dfb45`
+- [matter:2024-03-26-24-395-1790d68e](matter-2024-03-26-24-395-1790d68e-cd6b85b3.md) `matter:2024-03-26-24-395-1790d68e`
+- [matter:2024-06-11-24-974-0fd62a83](matter-2024-06-11-24-974-0fd62a83-cd3962f7.md) `matter:2024-06-11-24-974-0fd62a83`
+- [matter:2024-08-20-24-1392-51402be6](matter-2024-08-20-24-1392-51402be6-cd132cca.md) `matter:2024-08-20-24-1392-51402be6`
+- [Presentation of a Proclamation designating the week of April 1 - April 7, 2024, as “National Public Health Week 2024” in Napa County. (No Fiscal Impact).](matter-2024-03-26-24-409-b4899d03-cd0f43be.md) `matter:2024-03-26-24-409-b4899d03`
+- [Presentation of a proclamation to Debbie White, Social Worker Supervisor, Child Welfare Services, declaring November 2015 as "National Adoption Awareness Month"](matter-2015-11-03-4a-2f3cfc38-cd5915e9.md) `matter:2015-11-03-4a-2f3cfc38`
+- [Proclamation "Alcohol Awareness Month"](matter-2014-04-15-hist-10405-c6013128-cd9e3fb5.md) `matter:2014-04-15-hist-10405-c6013128`
+- [Purchasing Agent and District Engineer request waiver of competitive bidding requirements and sole source award pursuant to Napa County Code 2.36.090 for the pu](matter-2023-03-28-23-0481-67bc6a6d-cd07e232.md) `matter:2023-03-28-23-0481-67bc6a6d`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2016-11-08-9c-59dd29d3-cd42b27e.md) `matter:2016-11-08-9c-59dd29d3`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (See LBRID Minutes).](matter-2015-04-07-9c-c4c78857-cd2dafd8.md) `matter:2015-04-07-9c-c4c78857`
+- [| CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011- 14](matter-2018-10-30-15b-2bb8690a-cdc711f3.md) `matter:2018-10-30-15b-2bb8690a`

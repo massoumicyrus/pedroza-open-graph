@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2ELAND-00332",
+ "type": "fact",
+ "name": "ecp_blocks_intersecting_r2",
+ "md": "graph/fact/e9/fact-r2eland-00332-e933c907.md",
+ "json": "graph/fact/e9/fact-r2eland-00332-e933c907.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e9/fact-r2eland-00332-e933c907.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2ELAND-00332",
+  "name": "ecp_blocks_intersecting_r2",
+  "observed_at": "",
+  "predicate": "ecp_blocks_intersecting_r2",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:11276",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "NO Erosion_Control_Plans_public polygon intersects this parcel in live spatial query 2026-11-16",
+  "src": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Erosion_Control_Plans_public/FeatureServer/0 | live spatial query 2026-11-16, esriSpatialRelIntersects against drawn parcel boundary",
+  "subject": "parcel:032-480-020",
+  "text": "NO Erosion_Control_Plans_public polygon intersects this parcel in live spatial query 2026-11-16",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "R2ELAND-00332",
+   "object": "NO Erosion_Control_Plans_public polygon intersects this parcel in live spatial query 2026-11-16",
+   "predicate": "ecp_blocks_intersecting_r2",
+   "source": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Erosion_Control_Plans_public/FeatureServer/0 | live spatial query 2026-11-16, esriSpatialRelIntersects against drawn parcel boundary",
+   "subject": "parcel:032-480-020"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-480-020",
+     "name": "parcel:032-480-020",
+     "path": "graph/parcel/parcel-032-480-020-49d7c1f7.json",
+     "edge_id": "edge:9ea7d9b3b1c68308d945212df1d6f14b7cb8001ed406342fe628b024f0a542f5",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

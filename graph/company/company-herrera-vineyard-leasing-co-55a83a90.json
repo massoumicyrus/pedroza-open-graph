@@ -1,0 +1,75 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:herrera-vineyard-leasing-co",
+ "type": "company",
+ "name": "Herrera Vineyard Leasing Co.",
+ "md": "graph/company/company-herrera-vineyard-leasing-co-55a83a90.md",
+ "json": "graph/company/company-herrera-vineyard-leasing-co-55a83a90.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-herrera-vineyard-leasing-co-55a83a90.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:herrera-vineyard-leasing-co",
+  "kind": "company",
+  "name": "Herrera Vineyard Leasing Co.",
+  "props": {
+   "city": "Napa",
+   "employer": "",
+   "occupation": "",
+   "zip": "94558"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:19039",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:c5f950c45197679924403cc3e0274602a129faf395a990491a479d0005a41b17",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EORG-2140",
+     "name": "legal_name",
+     "path": "graph/fact/28/fact-eorg-2140-286276c8.json",
+     "edge_id": "edge:5f6e718c781f36defb3463933a7a2d531e72b6c012a8fdf2a17cd7f66ef86187",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EORG-2141",
+     "name": "principal_address",
+     "path": "graph/fact/dd/fact-eorg-2141-dd48fbfc.json",
+     "edge_id": "edge:658274381f848315502d637188f7261bab2388ce73aa6e7346bb5bbd0149b254",
+     "evidence_status": "CONFIRMED"
+    },
+    {
+     "id": "fact:EORG-2142",
+     "name": "group_attribution",
+     "path": "graph/fact/a2/fact-eorg-2142-a250ae98.json",
+     "edge_id": "edge:9a0a913a4e0a08d6dd09821b6c55d6776f0bd0266a120b52730cf69c02516bae",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EL-0560",
+ "type": "fact",
+ "name": "calag_permit_stagecoach",
+ "md": "graph/fact/66/fact-el-0560-66341ece.md",
+ "json": "graph/fact/66/fact-el-0560-66341ece.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/66/fact-el-0560-66341ece.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "COMPUTED",
+  "id": "fact:EL-0560",
+  "name": "calag_permit_stagecoach",
+  "observed_at": "2026",
+  "predicate": "calag_permit_stagecoach",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2801",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "CalAg permit 2800873 (GALLO STAGECOACH VINEYARD, site 8E-1, 3555 Soda Canyon Rd; reported 604 ac ranch-wide 2022-2026): computed 115.64 ac of permit geometry on this APN",
+  "src": "Napa County CalAgPermits_Field_Boundaries layer | codex-verify/cv-aglayer/verdicts.md §7",
+  "subject": "parcel:032-540-001",
+  "text": "CalAg permit 2800873 (GALLO STAGECOACH VINEYARD, site 8E-1, 3555 Soda Canyon Rd; reported 604 ac ranch-wide 2022-2026): computed 115.64 ac of permit geometry on this APN",
+  "type": "fact",
+  "value": {
+   "date": "2026",
+   "grade": "COMPUTED",
+   "id": "EL-0560",
+   "object": "CalAg permit 2800873 (GALLO STAGECOACH VINEYARD, site 8E-1, 3555 Soda Canyon Rd; reported 604 ac ranch-wide 2022-2026): computed 115.64 ac of permit geometry on this APN",
+   "predicate": "calag_permit_stagecoach",
+   "source": "Napa County CalAgPermits_Field_Boundaries layer | codex-verify/cv-aglayer/verdicts.md §7",
+   "subject": "parcel:032-540-001"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-540-001",
+     "name": "parcel:032-540-001",
+     "path": "graph/parcel/parcel-032-540-001-9166916b.json",
+     "edge_id": "edge:6ece5423867ea77914b8a17a0f8790f5cd3dec53f5acbc5d9d62feb5e057674c",
+     "evidence_status": "COMPUTED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,126 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:napa-county:Murray-FilingIndex",
+ "type": "public_records_request",
+ "name": "Public Records Act Request — County campaign filing index for Michael A. Murray and Mark Luce for Supervisor 2016 [Murray-FilingIndex]",
+ "md": "graph/public_records_request/request-napa-county-murray-filingindex-94f2e5ed.md",
+ "json": "graph/public_records_request/request-napa-county-murray-filingindex-94f2e5ed.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-napa-county-murray-filingindex-94f2e5ed.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "Napa County",
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-16T07:52:43.565Z",
+  "events": [
+   {
+    "at": "2026-11-13T23:59:10.000Z",
+    "correspondence_id": "correspondence:gmail:1a1d759d331cd241",
+    "source_id": "gmail:secondary:1a1d759d331cd241",
+    "type": "outbound_message"
+   }
+  ],
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:54:47.176Z",
+    "previous_hash": "52a68db530c9e04f39d33cbcc0805067cdd5bc7cefc5abe8a2246b9c01ef8170",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:05:59.058Z",
+    "previous_hash": "cbe5c289619170fbd99d074f24de9ae0536720433796beec733df5f03a88694f",
+    "reason": "Complete the self-explaining owner request and agency request register."
+   }
+  ],
+  "id": "request:napa-county:Murray-FilingIndex",
+  "latest_observed_state": "Sent — provider message observed; agency case number not evidenced",
+  "latest_status_at": "2026-11-13T23:59:10.000Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a1d759d331cd241",
+  "latest_status_evidence_ids": [],
+  "original_text": [
+   {
+    "correspondence_id": "correspondence:gmail:1a1d759d331cd241",
+    "source_id": "correspondence:gmail:1a1d759d331cd241",
+    "verification": "Sent or received CC provider message observed; public_text is a privacy-filtered transcription"
+   }
+  ],
+  "provenance": [
+   {
+    "locator": "Observed sent message or agency receipt; source correspondence linked separately",
+    "source_id": "correspondence:gmail:1a1d759d331cd241"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1d759d331cd241",
+    "evidence_status": "source_reported",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "released_document_ids": [],
+  "request_label_kind": "requester_reference_not_agency_number",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_status": "original_sent_text_available",
+  "status_reconciled_at": "2026-11-16T07:54:46.911Z",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1d759d331cd241"
+  ],
+  "submission_state": "sent_message_verified",
+  "title": "Public Records Act Request — County campaign filing index for Michael A. Murray and Mark Luce for Supervisor 2016 [Murray-FilingIndex]",
+  "tracking_id": "Murray-FilingIndex",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:545e0579ae18f5fbf05c37537cd7040b3a02a7a03cc6c75cd6c6e84fa2ec2945",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {
+  "correspondence_for_request": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1d759d331cd241",
+     "name": "Public Records Act Request — County campaign filing index for Michael A. Murray and Mark Luce for Supervisor 2016 [Murray-FilingIndex]",
+     "path": "graph/outbound_message/correspondence-gmail-1a1d759d331cd241-b9071d22.json",
+     "edge_id": "edge:387e5366153fba64892ddf46c5dd305097e19183acb6b8b91072b1230692a750",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "correspondence:gmail:1a1d75ab29d08e9e",
+     "name": "Napa County Clerk generic acknowledgment of Murray filing-index email",
+     "path": "graph/agency_generic_auto_acknowledgment/correspondence-gmail-1a1d75ab29d08e9e-5eeebb74.json",
+     "edge_id": "edge:95c87c1b6fe19bcb1473a3501bf4bd71ef2accd83d4588429a087acbc87beba1",
+     "evidence_status": "source_supported"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:035204c0f5c0878ad70b9a4a8c9c51b92dc7cdf3cb833bc0ca6b5af0d00510dd",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01111",
+ "type": "fact",
+ "name": "schedule_G_line",
+ "md": "graph/fact/90/fact-emny-01111-90f4ac6b.md",
+ "json": "graph/fact/90/fact-emny-01111-90f4ac6b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/90/fact-emny-01111-90f4ac6b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01111",
+  "name": "schedule_G_line",
+  "observed_at": "2022-11-03",
+  "predicate": "schedule_G_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3913",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "US Postal Service | $1941.5 | Tran_ID PDT2 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | napa-residents_460-A_2022.xlsx period G Sch G Tran_ID PDT2",
+  "subject": "committee:1454118",
+  "text": "US Postal Service | $1941.5 | Tran_ID PDT2 |",
+  "type": "fact",
+  "value": {
+   "date": "2022-11-03",
+   "grade": "PRIMARY",
+   "id": "EMNY-01111",
+   "object": "US Postal Service | $1941.5 | Tran_ID PDT2 |",
+   "predicate": "schedule_G_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | napa-residents_460-A_2022.xlsx period G Sch G Tran_ID PDT2",
+   "subject": "committee:1454118"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:28e1dbfbaffb06c401b9352203771a636438573525f7e1af5b08542ca20313fb",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

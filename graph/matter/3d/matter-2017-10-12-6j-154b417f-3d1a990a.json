@@ -1,0 +1,153 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-10-12-6j-154b417f",
+ "type": "matter",
+ "name": "matter:2017-10-12-6j-154b417f",
+ "md": "graph/matter/3d/matter-2017-10-12-6j-154b417f-3d1a990a.md",
+ "json": "graph/matter/3d/matter-2017-10-12-6j-154b417f-3d1a990a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/3d/matter-2017-10-12-6j-154b417f-3d1a990a.json",
+ "aliases": [
+  "dec-2017-10-12-napa-6j",
+  "matter:2017-10-12-6J"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-10-12-6j-154b417f",
+  "kind": "matter",
+  "name": "matter:2017-10-12-6j-154b417f",
+  "props": {
+   "action": "consent calendar, passed as block, no individual vote recorded",
+   "amounts_in_title": [
+    85000
+   ],
+   "beneficiary_candidates": [
+    "Napa Jet Center"
+   ],
+   "body": "lane2-bos-2017-2018.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2017-10-12",
+   "disposition_basis": "no individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6J",
+   "flags": [],
+   "linked_entities": [
+    "Lynx FBO / Napa Jet Center / Atlantic Aviation",
+    "Airport (Napa County Airport / FBO process)"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2017-10-12-napa-6j",
+    "matter:2017-10-12-6J"
+   ],
+   "mover": "",
+   "notes": "document no(s): A-180154B | block motion: moved by Brad Wagenknecht, seconded by Alfredo Pedroza, to approve consent items as amended — passed 5-0",
+   "pedroza_disposition": "not_recorded",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=43911",
+   "vote_tally": "5-0",
+   "why_included": [
+    "linked_entity:Lynx FBO / Napa Jet Center / Atlantic Aviation;Airport (Napa County Airport / FBO process)"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8204",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "company:lynx-fbo-network",
+     "name": "Lynx FBO Network",
+     "path": "graph/company/company-lynx-fbo-network-2d540c00.json",
+     "edge_id": "edge:7cf048f7b268748a045b28b9366bd2a5b4036c3764ac32ab21b3dfded581e1f7",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "org:airport-napa-county-airport-fbo-process",
+     "name": "Airport (Napa County Airport / FBO process)",
+     "path": "graph/organization/28/org-airport-napa-county-airport-fbo-process-28f6c8a9.json",
+     "edge_id": "edge:4b7ebc3726b05aa9837504af28e7e59e9dcecb4f8110a0c0aac7d670bfef49e2",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "org:lynx-fbo-napa-jet-center-atlantic-aviation",
+     "name": "Lynx FBO / Napa Jet Center / Atlantic Aviation",
+     "path": "graph/organization/96/org-lynx-fbo-napa-jet-center-atlantic-aviation-96a4c20f.json",
+     "edge_id": "edge:74cd0a82d5a0bb41adc8aa775b85415c86befb192cfd1da7d8ec82f4be347ec9",
+     "evidence_status": "title-verified"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:060357a59ae5ad7fd5c697bc8ce3ff1358f9032f294c020342fd0af20d65dd24",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-02050",
+     "name": "board_action_recorded",
+     "path": "graph/fact/0e/fact-r2evote-02050-0e3d5212.json",
+     "edge_id": "edge:aa6d311cccb637e59e1773323a423a19480eb6b86879845ecc68b0e68922d437",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-02051",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/e1/fact-r2evote-02051-e1eb728c.json",
+     "edge_id": "edge:fb32674eb9411b11a73a0467ad71bbc3d685c8ebe1502c8ea0944c5c988d9cd9",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:ba2436b03dbb93038c73155230e163895cb37772e0f7624b11b78fc331afe876",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:1b2de99c18553b7de0e047577852a1fc61168ac7ff9c7a73d22155f4d2fa67d5",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

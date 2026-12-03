@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0943",
+ "type": "fact",
+ "name": "sos_status",
+ "md": "graph/fact/6a/fact-eorg-0943-6a5bfbba.md",
+ "json": "graph/fact/6a/fact-eorg-0943-6a5bfbba.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/6a/fact-eorg-0943-6a5bfbba.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0943",
+  "name": "sos_status",
+  "observed_at": "",
+  "predicate": "sos_status",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5553",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Active",
+  "src": "https://www.bizapedia.com/upper-valley-disposal-holdings-inc.html | objects.jsonl id=company:upper-valley-disposal-holdings props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:upper-valley-disposal-holdings",
+  "text": "Active",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0943",
+   "object": "Active",
+   "predicate": "sos_status",
+   "source": "https://www.bizapedia.com/upper-valley-disposal-holdings-inc.html | objects.jsonl id=company:upper-valley-disposal-holdings props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:upper-valley-disposal-holdings"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:upper-valley-disposal-holdings",
+     "name": "Upper Valley Disposal Holdings, Inc. (Delaware)",
+     "path": "graph/company/company-upper-valley-disposal-holdings-88a4476d.json",
+     "edge_id": "edge:e4048d7d8f432d613aae974d6f15d54072d430ad8d4d5a11588006a7caaaf275",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

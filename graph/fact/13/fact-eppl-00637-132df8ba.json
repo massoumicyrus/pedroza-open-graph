@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00637",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/13/fact-eppl-00637-132df8ba.md",
+ "json": "graph/fact/13/fact-eppl-00637-132df8ba.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/13/fact-eppl-00637-132df8ba.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00637",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8998",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Zillow",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:jeremy-wacksman rel=officer_of dst=company:zillow",
+  "subject": "person:jeremy-wacksman",
+  "text": "officer_of -> Zillow",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00637",
+   "object": "officer_of -> Zillow",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:jeremy-wacksman rel=officer_of dst=company:zillow",
+   "subject": "person:jeremy-wacksman"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:jeremy-wacksman",
+     "name": "Jeremy Wacksman",
+     "path": "graph/person/7e/person-jeremy-wacksman-7e0099b1.json",
+     "edge_id": "edge:b40ab3ebf0c8d802beab8ae66b113da17e2606d2ceeb90983d6b3e931a27b57f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

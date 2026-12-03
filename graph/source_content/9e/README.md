@@ -1,0 +1,11 @@
+# source_content, group 9e
+
+7 objects.
+
+- [Audit influence hypotheses against policy consistency and administrative precedent](sha256-758fd96513199d3fda1a3fc104dd1f712ca5ed0cbc6541f51fc7f-9eb7a52f.md) `sha256:758fd96513199d3fda1a3fc104dd1f712ca5ed0cbc6541f51fc7f417a349ce62`
+- [Map public procurement complaints or bid protests to resulting decisions](sha256-facd92d0b21025086bfd7630c1d6baa4e3691933215ba3a3c8860-9e95d15c.md) `sha256:facd92d0b21025086bfd7630c1d6baa4e3691933215ba3a3c886095bdd6e5bac`
+- [Require all suspicious-path outputs to include underlying eligible comparison population](sha256-16e29c9900b5b1a64fb507b8f19d9e9207a1ab334c60064962c88-9e025381.md) `sha256:16e29c9900b5b1a64fb507b8f19d9e9207a1ab334c60064962c88f386b529002`
+- [Source content 28c7ed046701](sha256-28c7ed046701570a70d0c5e09d67d8496710749be493016306555-9e463f61.md) `sha256:28c7ed046701570a70d0c5e09d67d8496710749be4930163065552d5640d1043`
+- [Source content 6d7941d09146](sha256-6d7941d0914602f4c1e26b3371de24227be5d16926005a269c023-9e8f1344.md) `sha256:6d7941d0914602f4c1e26b3371de24227be5d16926005a269c02371705bb1ac0`
+- [Source content a12f743bd038](sha256-a12f743bd038b4b76435a0b590783e3cd552e57da9ac3e411746c-9e2bef83.md) `sha256:a12f743bd038b4b76435a0b590783e3cd552e57da9ac3e411746c7cb7708bc51`
+- [Source content cbf867b6ad63](sha256-cbf867b6ad638c2e25c964aa2199d987ada5a6dc667faef9fb47f-9e81ffa7.md) `sha256:cbf867b6ad638c2e25c964aa2199d987ada5a6dc667faef9fb47f699b4c3d7e4`

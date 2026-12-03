@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0176",
+ "type": "fact",
+ "name": "press_claim_topic",
+ "md": "graph/fact/10/fact-ep-f0176-102a5690.md",
+ "json": "graph/fact/10/fact-ep-f0176-102a5690.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/10/fact-ep-f0176-102a5690.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0176",
+  "name": "press_claim_topic",
+  "observed_at": "2024-03-20",
+  "predicate": "press_claim_topic",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10346",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Federal subpoenas",
+  "src": "https://www.latimes.com/california/story/2024-03-20/secretive-fbi-probe-seeks-records-on-premier-napa-valley-wineries | MASTER-stories.tsv S116 Topic field",
+  "subject": "agency:fbi",
+  "text": "Federal subpoenas",
+  "type": "fact",
+  "value": {
+   "date": "2024-03-20",
+   "grade": "SOURCED",
+   "id": "EP-F0176",
+   "object": "Federal subpoenas",
+   "predicate": "press_claim_topic",
+   "source": "https://www.latimes.com/california/story/2024-03-20/secretive-fbi-probe-seeks-records-on-premier-napa-valley-wineries | MASTER-stories.tsv S116 Topic field",
+   "subject": "agency:fbi"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:fbi",
+     "name": "FBI",
+     "path": "graph/agency/agency-fbi-38422a88.json",
+     "edge_id": "edge:5bad3851107ebf6f99847f3e91825b48f140ec1452bc57f1ff810c821fbb696c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

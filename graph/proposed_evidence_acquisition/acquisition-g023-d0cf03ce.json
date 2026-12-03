@@ -1,0 +1,114 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G023",
+ "type": "proposed_evidence_acquisition",
+ "name": "Land-use approvals and named applicants",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g023-d0cf03ce.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g023-d0cf03ce.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g023-d0cf03ce.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County PBES",
+  "domain": "Land scarcity",
+  "id": "acquisition:G023",
+  "name": "Land-use approvals and named applicants",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:c0add1685bfbcca002f6ede3c0fa2b12033353d730b7fa9c353c313665457cdf",
+  "provenance": [
+   {
+    "locator": "acquisitions/G023",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Land-use approvals and named applicants",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G023"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:napa-county:26-1536",
+     "name": "Original scope unavailable",
+     "path": "graph/public_records_request/request-napa-county-26-1536-94f486f1.json",
+     "edge_id": "edge:8583078f0121910bab38ee112caf38788342045151516de7c4a64bb75e8a2866",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1570",
+     "name": "Walt Ranch appeal administrative record and Pedroza communications",
+     "path": "graph/public_records_request/request-napa-county-26-1570-d23b5fa5.json",
+     "edge_id": "edge:2192833f4dc080a0a02b6fa5846b2d5662759b3278f3b022485cbf6eaf19cdd5",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:d7dc2d51ac373b285b0fa8d7369b7029c1d349ec57da2bcfc4366b67f3802ecb",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:c0add1685bfbcca002f6ede3c0fa2b12033353d730b7fa9c353c313665457cdf",
+     "name": "Source content c0add1685bfb",
+     "path": "graph/source_content/04/sha256-c0add1685bfbcca002f6ede3c0fa2b12033353d730b7fa9c353c3-04323e6d.json",
+     "edge_id": "edge:fabe5f303734fc35f5b4f1cf85d53a93fafe358c8fd448bb8e59e22c3f0e96a1",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-05",
+     "name": "City discretionary benefits, recipient and payment indexes, 2012–2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-05-8e6eddeb.json",
+     "edge_id": "edge:f173f4e9acbff278fec2062a503d0b34c883d97dfd3d206ef9beffb3b6b16344",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1587",
+     "name": "County award, payment, entitlement and fee registers, 2015–2024",
+     "path": "graph/public_records_request/request-napa-county-26-1587-21c04083.json",
+     "edge_id": "edge:5d09f83c57a68c38ece634fa8ccdcdc2286d8537eab4a20a4a75473854f6cc63",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1589",
+     "name": "Prior request scope and release-index reconciliation",
+     "path": "graph/public_records_request/request-napa-county-26-1589-3f88ae1b.json",
+     "edge_id": "edge:e3e18a9c58bccb5b6cf005094966a5bb7c482a28d80f650642239369f34c3571",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-lafco:PRR-2026-113",
+     "name": "Appointment and decision record for documented LAFCO participation",
+     "path": "graph/public_records_request/request-napa-lafco-prr-2026-113-e89ebab1.json",
+     "edge_id": "edge:961b2120a3e46677203383f9099d1c2c38381394944c454c56b19889f3c9b673",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

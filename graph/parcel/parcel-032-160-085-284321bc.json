@@ -1,0 +1,356 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "parcel:032-160-085",
+ "type": "parcel",
+ "name": "APN 032-160-085",
+ "md": "graph/parcel/parcel-032-160-085-284321bc.md",
+ "json": "graph/parcel/parcel-032-160-085-284321bc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/parcel/parcel-032-160-085-284321bc.json",
+ "aliases": [
+  "parcel:032-160-085-000"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "parcel:032-160-085",
+  "kind": "parcel",
+  "name": "APN 032-160-085",
+  "props": {
+   "description": "25.76 ac; 2015 holder Rocking R Ranch LLC; allocated 2015 basis $325,682.34",
+   "merged_alias_ids": [
+    "parcel:032-160-085-000"
+   ],
+   "props": {
+    "acres": 25.76,
+    "allocated_2015_basis_usd": 325682.34,
+    "holder_2015_2021": "Rocking R Ranch LLC"
+   },
+   "source": "round2/01-vinedos/lane-allocation.md (2015 instruments $3,838,000 Foss Valley / $12,296,500 Circle R / $6,666,500 Rocking R; per-acre allocation within instrument)"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:763",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "parcel",
+  "visibility": "public"
+ },
+ "out": {
+  "adjacent_to_gis_touches": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-160-086",
+     "name": "APN 032-160-086",
+     "path": "graph/parcel/parcel-032-160-086-75c57271.json",
+     "edge_id": "edge:6f6819d63ea98abe1db51ae91777fec85e93389fde98cec32932eb0f12515669",
+     "evidence_status": "RECORD"
+    }
+   ]
+  },
+  "member_of_census_set": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "property:vinedos-six-parcels",
+     "name": "property:vinedos-six-parcels",
+     "path": "graph/property/property-vinedos-six-parcels-10deeea3.json",
+     "edge_id": "edge:6aff9e202abe98a26c801bedf8cb9666deaa77cf9e2b53e61d64eee932648c92",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 29,
+   "listed": 29,
+   "items": [
+    {
+     "id": "fact:AT10-F003",
+     "name": "title_chain",
+     "path": "graph/fact/6f/fact-at10-f003-6f429108.json",
+     "edge_id": "edge:c4c17e474f99825133f84f0ff15ebe3ed2e34f46924d43d13f45afa2eff19fc5",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:EL-0163",
+     "name": "parcel_set",
+     "path": "graph/fact/9c/fact-el-0163-9cd8b95c.json",
+     "edge_id": "edge:ee50c56e2626c1462e26c1ba2bd7b66f4bc5bc0b0b6542e32f127dd33751d5f1",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:EL-0164",
+     "name": "gis_acres_current_fabric",
+     "path": "graph/fact/b3/fact-el-0164-b38483d1.json",
+     "edge_id": "edge:827138f8ae3051027e340202c93da55e27deedcd6d9d64343863dc49725e4ef9",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:EL-0165",
+     "name": "assessor_acres",
+     "path": "graph/fact/33/fact-el-0165-332e4d42.json",
+     "edge_id": "edge:8585b21df9ef102e1134acfa4107853165931eca21d5287b3d2d23d6449c2c03",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:EL-0166",
+     "name": "assessor_land_use_description",
+     "path": "graph/fact/0c/fact-el-0166-0c9828df.json",
+     "edge_id": "edge:0114ea90ab3e650475d032ba3edb07407181ca34eab3d75c8914405dcfb1d031",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:EL-0363",
+     "name": "holder_2015_baseline",
+     "path": "graph/fact/45/fact-el-0363-45767f7f.json",
+     "edge_id": "edge:b653ee83c2f80ee6f6c15964c4a592a0289b2e48809d34f900c97dc461f2940e",
+     "evidence_status": "DOCUMENT"
+    },
+    {
+     "id": "fact:EL-0364",
+     "name": "current_holder_last_documented",
+     "path": "graph/fact/19/fact-el-0364-19a03be8.json",
+     "edge_id": "edge:e4c5d93eb4841eeb6e76736849e1b8be53cdd4ded2cef3d0fdc6f30c6406e6e1",
+     "evidence_status": "DOCUMENT"
+    },
+    {
+     "id": "fact:EL-0475",
+     "name": "lot_line_adjustment_lineage",
+     "path": "graph/fact/34/fact-el-0475-34fe87c4.json",
+     "edge_id": "edge:db670f87f6c53d7993795cf83f523eeb3cb1f50d0b355ce968995c5946ad4031",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:EL-0483",
+     "name": "assessed_value_enrolled_2021_roll",
+     "path": "graph/fact/25/fact-el-0483-25483b58.json",
+     "edge_id": "edge:02f80b8ced9a7dc253549dbdbbf85bbc60de6fdb5aaa0010cfbb19dedc65e774",
+     "evidence_status": "DOCUMENT"
+    },
+    {
+     "id": "fact:EL-0489",
+     "name": "assessed_value_enrolled_current_roll",
+     "path": "graph/fact/21/fact-el-0489-21f47148.json",
+     "edge_id": "edge:d23ba5d0e27053d98bbcb4650f1f4151b9147a663c55b9157763b8746ff905cb",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:EL-0506",
+     "name": "conservation_easement_overlay_cced",
+     "path": "graph/fact/44/fact-el-0506-444f1ac1.json",
+     "edge_id": "edge:7d4df5a2eb8b40fdea8e98e17938bd9d2c83943e3742f9d75f7b75e5afd41b06",
+     "evidence_status": "DATABASE"
+    },
+    {
+     "id": "fact:EL-0516",
+     "name": "gis_notation_encumbrances",
+     "path": "graph/fact/4b/fact-el-0516-4ba4db5b.json",
+     "edge_id": "edge:8c2f39ca6abb48b7ea08b6936c9e72866dd543de1aaafef687f9f67adc161d16",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:EL-0531",
+     "name": "williamson_act_contract",
+     "path": "graph/fact/4c/fact-el-0531-4cba7c6f.json",
+     "edge_id": "edge:c2e3d0c26e7a0543ecc3e6d15d0a6d116d5b31ad0e2099e37a154572005e566e",
+     "evidence_status": "DOCUMENT"
+    },
+    {
+     "id": "fact:EL-0541",
+     "name": "ecp_mapped_block_acres",
+     "path": "graph/fact/62/fact-el-0541-627d984c.json",
+     "edge_id": "edge:1bdb20d2f9699e62e4a2b65a99cbaebc5def6cea9373cb2f2f5fbdcaf1874992",
+     "evidence_status": "COMPUTED"
+    },
+    {
+     "id": "fact:EPERM-0787",
+     "name": "ecp_P06-01508_mapped_intersection_acres",
+     "path": "graph/fact/db/fact-eperm-0787-dbc54184.json",
+     "edge_id": "edge:5bba71df40905333cd7be537206ab45cf2b45a66c912989f9aaf5423267a43fb",
+     "evidence_status": "COMPUTED"
+    },
+    {
+     "id": "fact:EPERM-0842",
+     "name": "ag_layer_mapped_vineyard_intersection_2024_acres",
+     "path": "graph/fact/22/fact-eperm-0842-22d6ae13.json",
+     "edge_id": "edge:ab4e3ac6d00fa4d0e8d19405579e8e07684a88e67c5b6d7bc8671b2f33e41639",
+     "evidence_status": "COMPUTED"
+    },
+    {
+     "id": "fact:R2ELAND-00156",
+     "name": "census_set_membership_r2",
+     "path": "graph/fact/66/fact-r2eland-00156-66f019f2.json",
+     "edge_id": "edge:70b7fc632978b824fa9b22accb5af0094d93844ae48f0aeca73222d6165923f7",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:R2ELAND-00157",
+     "name": "gis_acres_live_r2",
+     "path": "graph/fact/c3/fact-r2eland-00157-c3d1ac57.json",
+     "edge_id": "edge:51fcb23de92e8315ee0b7d85ba7329e74bb63b20e30c25a0d28d9eaa77b92ea6",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:R2ELAND-00158",
+     "name": "assessor_acres_live_r2",
+     "path": "graph/fact/be/fact-r2eland-00158-be23a55a.json",
+     "edge_id": "edge:2904ed95ddbd2b446423b62db70f04f6bf20341d74b5796c86f9d779ad118a0f",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:R2ELAND-00159",
+     "name": "assessor_land_use_description_live_r2",
+     "path": "graph/fact/4f/fact-r2eland-00159-4fd8a067.json",
+     "edge_id": "edge:2bd8c0eb3f0a0c99b0b8737257a30d3f43f69f1c9686648fb43b1169a4be831d",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:R2ELAND-00160",
+     "name": "gis_notes_lineage_live_r2",
+     "path": "graph/fact/b0/fact-r2eland-00160-b017cc59.json",
+     "edge_id": "edge:793201271e282825a5f76dfaef10ca4c2711da1cfaf4dc70c6d76e4a495a7217",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:R2ELAND-00161",
+     "name": "tax_rate_area_live_r2",
+     "path": "graph/fact/b8/fact-r2eland-00161-b8403264.json",
+     "edge_id": "edge:fd77e534edc050fd3aa674e669a4f5becc8069ad0b24cc21c1e539ee1007b851",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:R2ELAND-00162",
+     "name": "williamson_act_status_live_r2",
+     "path": "graph/fact/90/fact-r2eland-00162-90d10349.json",
+     "edge_id": "edge:47b6525fe2cc825d0d040decdf49a08593d9ee486ddc8869d2a5a044fee44ff3",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:R2ELAND-00163",
+     "name": "ag_layer_intersect_acres_r2",
+     "path": "graph/fact/2f/fact-r2eland-00163-2f9cbfe0.json",
+     "edge_id": "edge:268b4adff8f0626eb1cc6044c5a801932b7bcf6648de0a41fb5f7b462a47f87d",
+     "evidence_status": "COMPUTED"
+    },
+    {
+     "id": "fact:R2ELAND-00164",
+     "name": "ag_layer_vineyard_acres_by_epoch_r2",
+     "path": "graph/fact/db/fact-r2eland-00164-db204f25.json",
+     "edge_id": "edge:690e2b44e9825cd9c97f242da8f339e8e07613faa352e3dbdfe6addbdbdd138a",
+     "evidence_status": "COMPUTED"
+    },
+    {
+     "id": "fact:R2ELAND-00165",
+     "name": "ag_layer_class_2024_r2",
+     "path": "graph/fact/96/fact-r2eland-00165-96beb0dd.json",
+     "edge_id": "edge:13a1026cfa09091e7d5167f47b67493d2dc758ccb27a1cc20cbe0b9744b27524",
+     "evidence_status": "COMPUTED"
+    },
+    {
+     "id": "fact:R2ELAND-00166",
+     "name": "ecp_blocks_intersecting_r2",
+     "path": "graph/fact/29/fact-r2eland-00166-294b8db2.json",
+     "edge_id": "edge:826075876fb716f122d7b178fd1c695e32d56edf49c6edb449ccb7592ec899b9",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:R2ELAND-00167",
+     "name": "adjacent_parcels_gis_touches_r2",
+     "path": "graph/fact/15/fact-r2eland-00167-158be502.json",
+     "edge_id": "edge:451f7708777d22f8496f340c448d67191f426567a60cc3acb1b003c760386c75",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:R2ELAND-00761",
+     "name": "lla_1002_lineage_r2",
+     "path": "graph/fact/ad/fact-r2eland-00761-ad31c4c3.json",
+     "edge_id": "edge:59ab71da9081c69fb0bb7cad0e444f11bf2b762fb23a87419db07ed102fb96c2",
+     "evidence_status": "RECORD"
+    }
+   ]
+  },
+  "adjacent_to_gis_touches": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-160-084",
+     "name": "APN 032-160-084",
+     "path": "graph/parcel/parcel-032-160-084-8e2a88d3.json",
+     "edge_id": "edge:25abd828140fa21f4ebc8294a2dc5b20fc04fa0eaf301989b172c3ca50a8f022",
+     "evidence_status": "RECORD"
+    }
+   ]
+  },
+  "comprised": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "property:circle-s-ranch",
+     "name": "property:circle-s-ranch",
+     "path": "graph/property/property-circle-s-ranch-1cae3289.json",
+     "edge_id": "edge:27edec19867d9d1945158ba51c551ea5ba271f49bcc9914cc243d46e11649fca",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "conservation_easement_holder_on": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:land-trust-of-napa-county",
+     "name": "Land Trust of Napa County",
+     "path": "graph/organization/5e/organization-land-trust-of-napa-county-5e19fea3.json",
+     "edge_id": "edge:27adce88c2a5d5339759a6fd813010cec9f353f13b01e198c197de3d9f97e70d",
+     "evidence_status": "DATABASE"
+    }
+   ]
+  },
+  "grantee_of_2021_deed": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:edc3c3cdf6a24da906c6783b90fdd98aab82f2de3cc8d5e3e767f8f164dccc0a",
+     "evidence_status": "INDEX"
+    }
+   ]
+  },
+  "held_2015_to_2021": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:rocking-r-ranch",
+     "name": "Rocking R Ranch",
+     "path": "graph/company/company-rocking-r-ranch-9ae69f9c.json",
+     "edge_id": "edge:0c62c57c6875cc02f4db70376af02e1ac580b9902b54472bd36eb602ee9aa603",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "holder_2015_buyer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:rocking-r-ranch",
+     "name": "Rocking R Ranch",
+     "path": "graph/company/company-rocking-r-ranch-9ae69f9c.json",
+     "edge_id": "edge:e3aef97742712aadda571157ce515d8b857f0eb6c50a6e546572c1ea1ef26994",
+     "evidence_status": "INDEX"
+    }
+   ]
+  }
+ }
+}

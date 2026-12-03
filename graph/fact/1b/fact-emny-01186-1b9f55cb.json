@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01186",
+ "type": "fact",
+ "name": "schedule_E_line",
+ "md": "graph/fact/1b/fact-emny-01186-1b9f55cb.md",
+ "json": "graph/fact/1b/fact-emny-01186-1b9f55cb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/1b/fact-emny-01186-1b9f55cb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01186",
+  "name": "schedule_E_line",
+  "observed_at": "2024-02-13",
+  "predicate": "schedule_E_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3988",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "The Wickers Group, LLC | $6260.91 | Tran_ID EXP336 | LIT; Support; Pete Mott; Supervisor D04",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | farm-bureau_460-A_2024-0101-0217.xlsx period The Wickers Group, LLC Sch E Tran_ID EXP336",
+  "subject": "committee:1416219",
+  "text": "The Wickers Group, LLC | $6260.91 | Tran_ID EXP336 | LIT; Support; Pete Mott; Supervisor D04",
+  "type": "fact",
+  "value": {
+   "date": "2024-02-13",
+   "grade": "PRIMARY",
+   "id": "EMNY-01186",
+   "object": "The Wickers Group, LLC | $6260.91 | Tran_ID EXP336 | LIT; Support; Pete Mott; Supervisor D04",
+   "predicate": "schedule_E_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | farm-bureau_460-A_2024-0101-0217.xlsx period The Wickers Group, LLC Sch E Tran_ID EXP336",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:f3d36f1cce4f5717cc322e71221025cf577f5a429326b38c771aeb3d42880a96",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

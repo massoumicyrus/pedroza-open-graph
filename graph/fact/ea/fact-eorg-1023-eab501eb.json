@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1023",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/ea/fact-eorg-1023-eab501eb.md",
+ "json": "graph/fact/ea/fact-eorg-1023-eab501eb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ea/fact-eorg-1023-eab501eb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1023",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5633",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1340 WHITEHALL LANE, ST HELENA, CA, 94574",
+  "src": "https://www.bizapedia.com/pestoni-ranch-llc.html | objects.jsonl id=company:pestoni-ranch-llc props.sos_* (match=FOUND)",
+  "subject": "company:pestoni-ranch-llc",
+  "text": "1340 WHITEHALL LANE, ST HELENA, CA, 94574",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1023",
+   "object": "1340 WHITEHALL LANE, ST HELENA, CA, 94574",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/pestoni-ranch-llc.html | objects.jsonl id=company:pestoni-ranch-llc props.sos_* (match=FOUND)",
+   "subject": "company:pestoni-ranch-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:pestoni-ranch-llc",
+     "name": "Pestoni Ranch, LLC",
+     "path": "graph/company/company-pestoni-ranch-llc-50d3eeb9.json",
+     "edge_id": "edge:3bc6a667a3eb9c781a392ad38e4e8953a852bf3e08ff56f03814b7c3b02de2df",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

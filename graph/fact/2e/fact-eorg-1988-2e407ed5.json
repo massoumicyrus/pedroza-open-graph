@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1988",
+ "type": "fact",
+ "name": "agent_address",
+ "md": "graph/fact/2e/fact-eorg-1988-2e407ed5.md",
+ "json": "graph/fact/2e/fact-eorg-1988-2e407ed5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2e/fact-eorg-1988-2e407ed5.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1988",
+  "name": "agent_address",
+  "observed_at": "",
+  "predicate": "agent_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6598",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "221 DEVLIN ROAD, NAPA, CA, 94558",
+  "src": "https://www.bizapedia.com/grr-vineyard-llc.html | objects.jsonl id=company:grr-vineyard-llc props.sos_* (match=FOUND)",
+  "subject": "company:grr-vineyard-llc",
+  "text": "221 DEVLIN ROAD, NAPA, CA, 94558",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1988",
+   "object": "221 DEVLIN ROAD, NAPA, CA, 94558",
+   "predicate": "agent_address",
+   "source": "https://www.bizapedia.com/grr-vineyard-llc.html | objects.jsonl id=company:grr-vineyard-llc props.sos_* (match=FOUND)",
+   "subject": "company:grr-vineyard-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:grr-vineyard-llc",
+     "name": "GRR Vineyard, LLC",
+     "path": "graph/company/company-grr-vineyard-llc-a27eff8d.json",
+     "edge_id": "edge:e4a466ba7208337262ca56b28a625a7bdd905f5b04ca6486efdedfe54e3938a8",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,158 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-05-12-6c-543b5d24",
+ "type": "matter",
+ "name": "matter:2020-05-12-6c-543b5d24",
+ "md": "graph/matter/74/matter-2020-05-12-6c-543b5d24-7403f570.md",
+ "json": "graph/matter/74/matter-2020-05-12-6c-543b5d24-7403f570.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/74/matter-2020-05-12-6c-543b5d24-7403f570.json",
+ "aliases": [
+  "dec-2020-05-12-napa-6c",
+  "matter:2020-05-12-6C"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-05-12-6c-543b5d24",
+  "kind": "matter",
+  "name": "matter:2020-05-12-6c-543b5d24",
+  "props": {
+   "action": "Consent calendar approved as a block. Motion: Approval of Consent Calendar as presented with corrections. Motion by Alfredo Pedroza, second by Ryan Gregory. Result: motion passed 5-0 by roll call vote (voting yes: Dillon, Pedroza, Gregory, Ramos, and Wagenknecht.; voting no: None.; recusals: None).",
+   "amounts_in_title": [
+    114237,
+    119302,
+    188092,
+    222625,
+    222625
+   ],
+   "beneficiary_candidates": [
+    "California Northern Railroad Company",
+    "Wyoming Company"
+   ],
+   "body": "lane3-bos-2019-2020.jsonl",
+   "competition": "amendment_or_extension_of_prior_award",
+   "date": "2020-05-12",
+   "disposition_basis": "consent block — passed as block, no individual vote recorded",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6C",
+   "flags": [
+    "amendment_or_extension"
+   ],
+   "linked_entities": [
+    "Airport (Napa County Airport / FBO process)"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2020-05-12-napa-6c",
+    "matter:2020-05-12-6C"
+   ],
+   "mover": "",
+   "notes": "Consent calendar item approved in block motion for the meeting (structured roll-call minutes format). References in minutes text: A-200227B, A-200334B, BT-DPW040",
+   "pedroza_disposition": "consent_block",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4567",
+   "vote_tally": "passed 5-0",
+   "why_included": [
+    "linked_entity:Airport (Napa County Airport / FBO process)"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8366",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:the-california-northern-railroad-company",
+     "name": "the California Northern Railroad Company",
+     "path": "graph/organization/b8/org-the-california-northern-railroad-company-b88a0578.json",
+     "edge_id": "edge:c637473a693c98f94a843c4b91fe1c4322e0c0470cf97318aa181749deddfa32",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:4ae63ea9ede22fe4fcebe1f51327144cf03e5bfcb2073fd2af50a3f2e08eaebe",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05190",
+     "name": "board_action_recorded",
+     "path": "graph/fact/49/fact-r2evote-05190-49f9c9dc.json",
+     "edge_id": "edge:d74ae0af0fb4d6e42ab70098cc49da2c108aebad98eb7c8b46319aec29f4365b",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05191",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/80/fact-r2evote-05191-80eb7006.json",
+     "edge_id": "edge:f7a0a11bb04195a4410b059af3a3b542f3ca01b309b251cb726a245cfe018281",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d526c61089608577cf0cc61a760d22e6922276fdb25b3acdb5f9590e2e3d6c60",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:96a9ed1ea0d417bca1e80ef50372fe89554a07150495d155d87f31c6a6eddc73",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:e93bd99962a0af409dd60c775a8e1dcfad281d76dabfba547fac76a74cdac5bf",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

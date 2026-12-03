@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:ab79ee2ebefd8f60da0f225767e7531d8a37df49314f247a872d516e979e7ac0",
+ "type": "source_content",
+ "name": "Query campaign vendor -> other campaign clients -> public award counterparties",
+ "md": "graph/source_content/99/sha256-ab79ee2ebefd8f60da0f225767e7531d8a37df49314f247a872d5-990ef551.md",
+ "json": "graph/source_content/99/sha256-ab79ee2ebefd8f60da0f225767e7531d8a37df49314f247a872d5-990ef551.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/99/sha256-ab79ee2ebefd8f60da0f225767e7531d8a37df49314f247a872d5-990ef551.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:ab79ee2ebefd8f60da0f225767e7531d8a37df49314f247a872d516e979e7ac0",
+  "name": "Query campaign vendor -> other campaign clients -> public award counterparties",
+  "provenance": [
+   {
+    "locator": "content/sha256:ab79ee2ebefd8f60da0f225767e7531d8a37df49314f247a872d516e979e7ac0",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T20:10:00-08:00",
+   "completion_criteria": "Documented client overlaps",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T20:10:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T254",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 11",
+   "source_row": 255,
+   "source_state": "COMPLETED",
+   "source_where": "Campaign filings, relevant project files",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Query campaign vendor -> other campaign clients -> public award counterparties",
+   "type": "task",
+   "work_id": "T254"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:8c870f54eebb3fe429982bc33856d87b734f72e59738c9acadfe7eedb82b1be1",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T254",
+     "name": "Query campaign vendor -> other campaign clients -> public award counterparties",
+     "path": "graph/protocol_task/protocol-task-task-t254-9a26c39f.json",
+     "edge_id": "edge:0c28f85c7769064b4c8739b1f4404ea1c08412da5cb7c9cdc4f8650423864498",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

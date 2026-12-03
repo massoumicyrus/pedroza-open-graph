@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2014-10-07-hist-11400-f1a995be",
+ "type": "matter",
+ "name": "Approval of the City Council Meeting Minutes",
+ "md": "graph/matter/0f/matter-2014-10-07-hist-11400-f1a995be-0f776a48.md",
+ "json": "graph/matter/0f/matter-2014-10-07-hist-11400-f1a995be-0f776a48.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/0f/matter-2014-10-07-hist-11400-f1a995be-0f776a48.json",
+ "aliases": [
+  "dec-2014-10-07-napa-hist-11400"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2014-10-07-hist-11400-f1a995be",
+  "kind": "matter",
+  "name": "Approval of the City Council Meeting Minutes",
+  "props": {
+   "action": "adopted",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [],
+   "body": "lane6-other-bodies.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2014-10-07",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "HIST-11400",
+   "flags": [],
+   "linked_entities": [],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2014-10-07-napa-hist-11400"
+   ],
+   "mover": "",
+   "notes": "matter status: Historical | Pedroza vote from City Council minutes (draft minutes PDF in Legistar), item 12A: 2014-format minutes vote block — https://napacity.legistar1.com/napacity/attachments/7689.pdf",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napacity.legistar.com/MeetingDetail.aspx?ID=1376&GUID=d712f681-7f22-4ccc-8c40-9d27d98ae147",
+   "vote_tally": "AYES: 5",
+   "why_included": [
+    "non_bos_body_recorded_decision"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:18616",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9ce32f2f786de4fa7565315e137c0f4832e77f8b852e0e6072eebb7d11cffdf0",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d8fbd8c3102ed3de8eaa337d43276156c3ff9ac5aa296408e361302cc00e42f9",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

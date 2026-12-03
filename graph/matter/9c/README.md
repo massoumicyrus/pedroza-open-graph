@@ -1,0 +1,41 @@
+# matter, group 9c
+
+37 objects.
+
+- [1:00 PM County Executive Officer requests Board receive a brief update on the progress of the data collection efforts and a preliminary review of themes being h](matter-2018-10-16-9e-448e741d-9c64416d.md) `matter:2018-10-16-9e-448e741d`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the](matter-2016-04-05-6j-59c0daf2-9c482e1e.md) `matter:2016-04-05-6j-59c0daf2`
+- [Agricultural Commissioner/Sealer of Weights and Measures to present the Annual Crop Report for 2014. Agricultural Commissioner/Sealer of Weights and Measures Gr](matter-2015-05-12-9a-d4e5890b-9c8e47be.md) `matter:2015-05-12-9a-d4e5890b`
+- [Approve and authorize Amendment No. 1 to Agreement No. 240285B with GHD, Inc., to increase the contract maximum amount to $572,438 to provide additional enginee](matter-2024-06-11-24-1018-1a3bfca7-9cc185b6.md) `matter:2024-06-11-24-1018-1a3bfca7`
+- [Approve and authorize Purchase and Sale Agreement No. 250076B (FC) for the acquisition of one Flood Protection Levee Easement, one Slope Easement and one Tempor](matter-2024-11-26-24-2005-26ff6d4a-9c94a77c.md) `matter:2024-11-26-24-2005-26ff6d4a`
+- [Auditor-Controller requests adoption of a resolution establishing the Napa County tax rates for the Fiscal Year 2021-22 Secured Tax Roll.](matter-2021-09-14-21-837-7c60f0a4-9cf70884.md) `matter:2021-09-14-21-837-7c60f0a4`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-11-21-15d-52312304-9cb188b5.md) `matter:2017-11-21-15d-52312304`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (Two cases) Closed](matter-2015-07-14-15c-0ebd1ea0-9c30c9af.md) `matter:2015-07-14-15c-0ebd1ea0`
+- [County Executive Officer requests discussion and possible direction to staff regarding proposed updates to the Local Agency Formation Commission's (LAFCO) Spher](matter-2018-10-30-10c-4deec2d9-9c7ee207.md) `matter:2018-10-30-10c-4deec2d9`
+- [Director of Health and Human Services Agency (HHSA) requests adoption of a resolution authorizing joint application for and acceptance of the County Allocation ](matter-2023-12-05-23-1834-8a2d4ec6-9cc8b92b.md) `matter:2023-12-05-23-1834-8a2d4ec6`
+- [Director of Human Resources requests adoption of a Resolution implementing a 3.25% cost of living adjustment for members of the Law Enforcement, Law Enforcement](matter-2023-06-06-23-0955-cfc18971-9c136f25.md) `matter:2023-06-06-23-0955-cfc18971`
+- [Director of Planning Building and Environmental Services seeks direction from the Board of Supervisors regarding whether to prepare an ordinance to address comm](matter-2019-08-27-10a-a8486f97-9c49c16d.md) `matter:2019-08-27-10a-a8486f97`
+- [Hennessey Clearwell Improvements Project](matter-2014-12-16-hist-11701-e142ea63-9cc129e2.md) `matter:2014-12-16-hist-11701-e142ea63`
+- [matter:2015-04-21-9G](matter-2015-04-21-9g-9c762192.md) `matter:2015-04-21-9G`
+- [matter:2015-05-19-6s-42aae33a](matter-2015-05-19-6s-42aae33a-9ce921db.md) `matter:2015-05-19-6s-42aae33a`
+- [matter:2016-04-05-10B](matter-2016-04-05-10b-9cc9c068.md) `matter:2016-04-05-10B`
+- [matter:2016-06-07-6aa-903b20ca](matter-2016-06-07-6aa-903b20ca-9ceac628.md) `matter:2016-06-07-6aa-903b20ca`
+- [matter:2017-02-07-9B](matter-2017-02-07-9b-9c6caa14.md) `matter:2017-02-07-9B`
+- [matter:2017-04-18-9C](matter-2017-04-18-9c-9ccf4a47.md) `matter:2017-04-18-9C`
+- [matter:2017-06-06-6M](matter-2017-06-06-6m-9c09ac2d.md) `matter:2017-06-06-6M`
+- [matter:2017-08-01-6e-048fde03](matter-2017-08-01-6e-048fde03-9cc643f0.md) `matter:2017-08-01-6e-048fde03`
+- [matter:2017-08-01-6K](matter-2017-08-01-6k-9cf51940.md) `matter:2017-08-01-6K`
+- [matter:2018-01-09-6C](matter-2018-01-09-6c-9ca1aa89.md) `matter:2018-01-09-6C`
+- [matter:2018-06-19-6s-3a5e2160](matter-2018-06-19-6s-3a5e2160-9cd28358.md) `matter:2018-06-19-6s-3a5e2160`
+- [matter:2018-11-13-10A](matter-2018-11-13-10a-9c0a89d2.md) `matter:2018-11-13-10A`
+- [matter:2019-01-29-6K](matter-2019-01-29-6k-9cae6035.md) `matter:2019-01-29-6K`
+- [matter:2019-02-26-6W](matter-2019-02-26-6w-9cd6b14d.md) `matter:2019-02-26-6W`
+- [matter:2019-04-23-6c-85981601](matter-2019-04-23-6c-85981601-9cf6475d.md) `matter:2019-04-23-6c-85981601`
+- [matter:2019-10-22-10B](matter-2019-10-22-10b-9c30e9d8.md) `matter:2019-10-22-10B`
+- [matter:2019-12-10-6A](matter-2019-12-10-6a-9ce7b0ee.md) `matter:2019-12-10-6A`
+- [matter:2020-01-28-10B](matter-2020-01-28-10b-9c8c0be5.md) `matter:2020-01-28-10B`
+- [matter:2020-07-28-6I](matter-2020-07-28-6i-9ca5657b.md) `matter:2020-07-28-6I`
+- [matter:2022-10-18-22-1939-8f7a86a7](matter-2022-10-18-22-1939-8f7a86a7-9c95c706.md) `matter:2022-10-18-22-1939-8f7a86a7`
+- [matter:2023-10-10-23-1661-6bbaca15](matter-2023-10-10-23-1661-6bbaca15-9ca7545f.md) `matter:2023-10-10-23-1661-6bbaca15`
+- [matter:2026-03-24-26-353](matter-2026-03-24-26-353-9c91684b.md) `matter:2026-03-24-26-353`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Agricultural Commissioner/Sealer of Weights & Measures Closed session held. No rep](matter-2017-12-19-15b-82292a8a-9c1fad9e.md) `matter:2017-12-19-15b-82292a8a`
+- [SET TIME - 2:00 PM Present the 2024 Napa County Employee Recognition Awards. (No Fiscal Impact, Discretionary)](matter-2024-11-05-24-1635-340f8700-9c821110.md) `matter:2024-11-05-24-1635-340f8700`

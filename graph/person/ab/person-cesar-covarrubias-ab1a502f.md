@@ -1,0 +1,50 @@
+# Cesar Covarrubias
+
+`person:cesar-covarrubias` · type `person` · [JSON](person-cesar-covarrubias-ab1a502f.json)
+
+## Record
+
+- **id**: person:cesar-covarrubias
+- **type**: person
+- **name**: Cesar Covarrubias
+- **degree**: `2`
+- **kind**: person
+- **props**: 
+
+```json
+{
+ "props": {
+  "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+ }
+}
+```
+
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "objects.jsonl:10102",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+ }
+]
+```
+
+- **visibility**: public
+
+## Links out (this → other)
+
+**officer_of** (1)
+
+- [Jamboree Housing Corporation](../../organization/50/org-jamboree-housing-corporation-50b4ccef.md) `org:jamboree-housing-corporation`
+
+
+## Links in (other → this)
+
+**about** (3)
+
+- [officer_of](../../fact/ed/fact-eppl-01597-edbd32c0.md) `fact:EPPL-01597`
+- [affiliation_via_edge](../../fact/bb/fact-eppl-01598-bb09e8e7.md) `fact:EPPL-01598`
+- [officer_of](../../fact/09/fact-f-s2462-09f49bef.md) `fact:F-S2462`
+

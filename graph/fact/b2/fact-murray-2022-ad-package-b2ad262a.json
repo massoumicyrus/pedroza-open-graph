@@ -1,0 +1,192 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:murray:2022-ad-package",
+ "type": "fact",
+ "name": "Matching committee reports show one $13,639.67 package of noncash advertising",
+ "md": "graph/fact/b2/fact-murray-2022-ad-package-b2ad262a.md",
+ "json": "graph/fact/b2/fact-murray-2022-ad-package-b2ad262a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b2/fact-murray-2022-ad-package-b2ad262a.json",
+ "aliases": [],
+ "record": {
+  "aggregate_reported_amount": 13639.67,
+  "amounts": [
+   {
+    "amount_usd": 4900,
+    "local_people_receipt": "RC5075",
+    "local_people_schedule_d": "DEX3312",
+    "name": "Charles F. Wagner",
+    "pedroza_receipt": "RC5071"
+   },
+   {
+    "amount_usd": 3739.67,
+    "local_people_receipt": "RC5077",
+    "local_people_schedule_d": "DEX3314",
+    "name": "Matt Reilly Consulting",
+    "pedroza_receipt": "RC5073"
+   },
+   {
+    "amount_usd": 2500,
+    "local_people_receipt": "RC5074",
+    "local_people_schedule_d": [
+     "DEX3311",
+     "DEX3313"
+    ],
+    "name": "Pearls Farm Labor, Inc.",
+    "pedroza_receipt": "RC5078"
+   },
+   {
+    "amount_usd": 2500,
+    "local_people_receipt": "RC5076",
+    "local_people_schedule_d": [
+     "DEX3311",
+     "DEX3313"
+    ],
+    "name": "Herrera Vineyard Leasing Co.",
+    "pedroza_receipt": "RC5072"
+   }
+  ],
+  "counting_rule": "Count the matching entries as one advertising package. Keep the later refund as a separate disposition.",
+  "currency": "USD",
+  "id": "fact:murray:2022-ad-package",
+  "name": "Matching committee reports show one $13,639.67 package of noncash advertising",
+  "outgoing_two_equal_items": "The two $2,500 Schedule D IDs are amount-matched to the pair as a whole. Individual assignment is unresolved.",
+  "provenance": [
+   {
+    "locator": "Schedule D pp. 4–5 and Schedule D Notes p. 6",
+    "source_id": "source:napa-county-elections:pdf:b96164c4bb04955e8093d14561043c5e213ebe741f1f2cf266f4469233f4ad18"
+   },
+   {
+    "locator": "amendment pp. 5–7",
+    "source_id": "source:napa-county-elections:pdf:425a5a424fe18f0acb63c5fd3f8d5c6f25e1e9c65a556eb8100e36758f662741"
+   },
+   {
+    "locator": "Schedule C pp. 5–7",
+    "source_id": "source:napa-county-elections:pdf:6323b430ad08270f1c64652fb4d429c2e669eafb0b7568f703eb1367c014d5f9"
+   }
+  ],
+  "reported_status": "nonmonetary contributions; Local People reported itself as intermediary",
+  "status": "verified_as_reported_in_primary_filings",
+  "title": "Matching committee reports show one $13,639.67 package of noncash advertising",
+  "transaction_date_as_reported": "2022-06-30",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "ENT-PERSON-MICHAEL-ALAN-MURRAY",
+     "name": "Michael A. Murray",
+     "path": "graph/person/3a/ent-person-michael-alan-murray-3ad58db1.json",
+     "edge_id": "edge:1f963a3b038be28a808282533038f4b659204fdcfc59379b75ff01582600828f",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:826df418e11bfd900a39a4106cc6d47cfe0955afa0d914a60320ffa87c189b36",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "committee:fppc:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor",
+     "path": "graph/organization/23/committee-fppc-1374964-23221933.json",
+     "edge_id": "edge:81c8cfc90e07e5beab4685e14fe6e03a67fcb8789db88081772a1dc32cf64f89",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "committee:fppc:1449337",
+     "name": "Local People for Balanced Leadership",
+     "path": "graph/organization/0b/committee-fppc-1449337-0b55e308.json",
+     "edge_id": "edge:5985ad187838b1d6c7b7f5139e51cbcc5196a07a4ac3fbbc6447e868649d27e9",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:651ccba84215bad738eb2ede426cc042bd3b3bc0eb66b5426c5b7097a4d8d71e",
+     "evidence_status": null
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "doc:425a5a424fe18f0acb63c5fd3f8d5c6f25e1e9c65a556eb8100e36758f662741",
+     "name": "Local People for Balanced Leadership — 460-A Recipient Committee Campaign Statement - Amendment 8/1/2022 1/1/2022 - 6/30/2022",
+     "path": "graph/document/36/doc-425a5a424fe18f0acb63c5fd3f8d5c6f25e1e9c65a556eb8100e3675-36a0e1d2.json",
+     "edge_id": "edge:55285714a692c7f2029863c68beeb30b941c64c834fb7136aff7928f6bdad49e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "doc:6323b430ad08270f1c64652fb4d429c2e669eafb0b7568f703eb1367c014d5f9",
+     "name": "Friends of Alfredo Pedroza for Supervisor 2024 — 460 Recipient Committee Campaign Statement 8/1/2022 1/1/2022 - 6/30/2022",
+     "path": "graph/document/f2/doc-6323b430ad08270f1c64652fb4d429c2e669eafb0b7568f703eb1367-f24dd3e1.json",
+     "edge_id": "edge:3a33b76368135a7fabdd6d662bf873182fec242b118e548904d3c132961aab0f",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "doc:b96164c4bb04955e8093d14561043c5e213ebe741f1f2cf266f4469233f4ad18",
+     "name": "Local People for Balanced Leadership — 460 Recipient Committee Campaign Statement 8/1/2022 1/1/2022 - 6/30/2022",
+     "path": "graph/document/b2/doc-b96164c4bb04955e8093d14561043c5e213ebe741f1f2cf266f44692-b2850718.json",
+     "edge_id": "edge:9f047b58e5136650498fc03d1a926ae451d8aab1a483d2ec5f3b6b8cf8882c48",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:c46f78bbace14f0819583223f4c04c92ba7fee5999d945b0114d6430b9975166",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "article:murray-local-people-advertising",
+     "name": "Four contributors, two committees, one $13,639.67 advertising package",
+     "path": "graph/article/article-murray-local-people-advertising-a585161c.json",
+     "edge_id": "edge:891e92f2cb25c06cac211163505a97117a81654c94bd2c4f559b5445485ceef2",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "article:murray-pearls-refund",
+     "name": "The $2,500 Pearls refund appears on Pedroza’s campaign books",
+     "path": "graph/article/article-murray-pearls-refund-91085359.json",
+     "edge_id": "edge:a760c2e5dcc432a761b6eeed5cda6746a98a421fbdfdb551b41699ce8d832e4b",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "article:murray-pedroza",
+     "name": "Pedroza’s campaign treasurer also presented Napa’s garbage rate increase",
+     "path": "graph/article/article-murray-pedroza-eb7d4e4c.json",
+     "edge_id": "edge:e9f3500e76135da54e8b9f9fd857163edd846e4118487942adadf9dfcfa19238",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

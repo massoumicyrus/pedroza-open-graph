@@ -1,0 +1,66 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "hypothesis:airport-lease-disclosed-interest",
+ "type": "hypothesis",
+ "name": "Airport FBO lease path — disclosed-interest",
+ "md": "graph/hypothesis/hypothesis-airport-lease-disclosed-interest-af60f7c0.md",
+ "json": "graph/hypothesis/hypothesis-airport-lease-disclosed-interest-af60f7c0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/hypothesis/hypothesis-airport-lease-disclosed-interest-af60f7c0.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "hypothesis:airport-lease-disclosed-interest",
+  "kind": "hypothesis",
+  "name": "Airport FBO lease path — disclosed-interest",
+  "props": {
+   "source": "AT-07",
+   "statement": "The process record is public end to end: grand jury report (2022-06-21), county Sec. 933 response, executed leases and guaranties retrieved from Legistar."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12566",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "hypothesis",
+  "visibility": "public"
+ },
+ "out": {
+  "alternative_explanation_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "path:airport-lease",
+     "name": "Airport FBO lease path",
+     "path": "graph/material_path/path-airport-lease-e3450f5b.json",
+     "edge_id": "edge:68eedc3ced5e8229878888e79351d641cb6e5929ba22817dc4e7d75d009f6c8e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:AT07-F022",
+     "name": "supporting_evidence",
+     "path": "graph/fact/40/fact-at07-f022-40f3f124.json",
+     "edge_id": "edge:4ca251a3b2f6a001b276094658c42a43bcb87020188fa1cdfbb774d06029c010",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:AT07-F023",
+     "name": "contrary_evidence",
+     "path": "graph/fact/b7/fact-at07-f023-b773d59d.json",
+     "edge_id": "edge:3059b5de97003d90cce4513b208b2d6fe036bd0ce09edbad2670233e536f442a",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

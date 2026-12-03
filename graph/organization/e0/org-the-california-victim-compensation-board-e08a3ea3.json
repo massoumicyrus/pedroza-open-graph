@@ -1,0 +1,54 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:the-california-victim-compensation-board",
+ "type": "organization",
+ "name": "the California Victim Compensation Board",
+ "md": "graph/organization/e0/org-the-california-victim-compensation-board-e08a3ea3.md",
+ "json": "graph/organization/e0/org-the-california-victim-compensation-board-e08a3ea3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/e0/org-the-california-victim-compensation-board-e08a3ea3.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "org:the-california-victim-compensation-board",
+  "kind": "organization",
+  "name": "the California Victim Compensation Board",
+  "props": {
+   "props": {
+    "identified_via": "title-extraction",
+    "source": "vm04-beneficiaries"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:7075",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "matter:2016-07-19-6a-cf7b276f",
+     "name": "matter:2016-07-19-6a-cf7b276f",
+     "path": "graph/matter/2d/matter-2016-07-19-6a-cf7b276f-2d375d91.json",
+     "edge_id": "edge:f61edbd8bbd039f578e51a403278c20bce60f43fbc243277b839c399e92c1961",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2023-07-25-23-1315-f554932e",
+     "name": "matter:2023-07-25-23-1315-f554932e",
+     "path": "graph/matter/9d/matter-2023-07-25-23-1315-f554932e-9da80c51.json",
+     "edge_id": "edge:eb642469a4b61d352ffce47789699aa977119d6b54cbe7079db0afceddc8ccc4",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  }
+ }
+}

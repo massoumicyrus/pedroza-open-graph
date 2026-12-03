@@ -1,0 +1,123 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:1f8e89c2ed18ebda",
+ "type": "fact",
+ "name": "Pedroza's public statement on the federal investigation, Press Democrat wording (March 2024, verbatim): 'I believe everyone should cooperate fully with all bran",
+ "md": "graph/fact/74/fact-1f8e89c2ed18ebda-74f686cc.md",
+ "json": "graph/fact/74/fact-1f8e89c2ed18ebda-74f686cc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/74/fact-1f8e89c2ed18ebda-74f686cc.json",
+ "aliases": [],
+ "record": {
+  "about": "ENT-PERSON-PEDROZA",
+  "evidence_status": "reported_statement",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:00:32.468Z",
+    "previous_hash": "458a97d8c444353b8bec557e15d380f8d5828ce349b55827ad3fdff1e61bbf43",
+    "reason": "Reconcile canonical statement and evidence scope against original source or retained source limits."
+   }
+  ],
+  "id": "fact:1f8e89c2ed18ebda",
+  "locator": "pedroza-object.json statement corpus, compiled 2026-11-10",
+  "name": "Pedroza's public statement on the federal investigation, Press Democrat wording (March 2024, verbatim): 'I believe everyone should cooperate fully with all bran",
+  "observed_at": "2026-11-11T07:35:00.000Z",
+  "predicate": "federal_cooperation_statement_pd",
+  "provenance": [
+   {
+    "locator": "records/fact:1f8e89c2ed18ebda",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:1f8e89c2ed18ebda",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "reconciliation": {
+   "checked_at": "2026-11-16T06:00:32.022Z",
+   "note": "Attributed newspaper quotation; a newspaper homepage is not a directly retrievable article or first-hand statement."
+  },
+  "source_date": "2024-03-03",
+  "source_ids": [
+   "page:https://www.pressdemocrat.com/"
+  ],
+  "source_versions": {
+   "archive-v8": "sha256:f70f10290fca48e6cfb8b015be977e8948f8979c2de0062183d6712e75fb901c",
+   "build-v9": "sha256:f70f10290fca48e6cfb8b015be977e8948f8979c2de0062183d6712e75fb901c"
+  },
+  "src": "https://www.pressdemocrat.com/",
+  "subject": "ENT-PERSON-PEDROZA",
+  "text": "Pedroza's public statement on the federal investigation, Press Democrat wording (March 2024, verbatim): 'I believe everyone should cooperate fully with all branches of federal and state government and I have always encouraged citizens in Napa and all Napa public authorities to do so. There is no reason to do otherwise.'",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9f446c37b36a1fab6882c3d80d1d5ad29c6081ce8db947497114823a7341bd9e",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:99a8acf590a82cebe5bada3ec004d6a7daf0056a2888e9b0b98c25000d7547bc",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:f70f10290fca48e6cfb8b015be977e8948f8979c2de0062183d6712e75fb901c",
+     "name": "Source content f70f10290fca",
+     "path": "graph/source_content/c8/sha256-f70f10290fca48e6cfb8b015be977e8948f8979c2de0062183d67-c80c52a7.json",
+     "edge_id": "edge:29b9c57f3b0c6394e3bbc687f30ba6ffec91022dd3425aa716351b7977ef5853",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "page:https://www.pressdemocrat.com/",
+     "name": "The Press Democrat",
+     "path": "graph/web_page/page-https-www-pressdemocrat-com-21353c4d.json",
+     "edge_id": "edge:ef9162af87ea34ed1819407ef9df7ec52e15cb06e63bbb096303b3d612785457",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:07832e2cb920bbcdf2decd8e97ca6a2340719f60d5148841ede8b7955c9abd7f",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

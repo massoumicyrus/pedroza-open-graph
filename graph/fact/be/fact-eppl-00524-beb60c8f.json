@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00524",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/be/fact-eppl-00524-beb60c8f.md",
+ "json": "graph/fact/be/fact-eppl-00524-beb60c8f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/be/fact-eppl-00524-beb60c8f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00524",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8885",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Institute for Conservation Advocacy, Research and Education",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:kent-ruppert rel=officer_of dst=organization:institute-for-conservation-advocacy-research-and-education",
+  "subject": "person:kent-ruppert",
+  "text": "officer_of -> Institute for Conservation Advocacy, Research and Education",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00524",
+   "object": "officer_of -> Institute for Conservation Advocacy, Research and Education",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:kent-ruppert rel=officer_of dst=organization:institute-for-conservation-advocacy-research-and-education",
+   "subject": "person:kent-ruppert"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:kent-ruppert",
+     "name": "Kent Ruppert",
+     "path": "graph/person/f8/person-kent-ruppert-f884db8c.json",
+     "edge_id": "edge:8fe02e7b12a9ea03b8b49a19846973ee7a702f7f9e3c82f08854ec27727f890f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,44 @@
+# matter, group 69
+
+40 objects.
+
+- [Acting County Executive Officer requests authorization for out of state travel for Supervisor Diane Dillon to Washington, D.C. from September 18, 2022 to Septem](matter-2022-09-13-22-1685-b89b83ba-69d6d334.md) `matter:2022-09-13-22-1685-b89b83ba`
+- [Acting County Executive Officer requests the appointment of Kelsey Petithomme to the First 5 Napa County Children and Families Commission to serve as the positi](matter-2022-08-09-22-1454-15d8902e-69457744.md) `matter:2022-08-09-22-1454-15d8902e`
+- [Appointment to the Building and Fire Code Board of Appeals](matter-2013-10-01-hist-9490-5d9cfe7d-691edeeb.md) `matter:2013-10-01-hist-9490-5d9cfe7d`
+- [Approve contract for Public Safety Dispatching Services between the City of Napa and the County of Napa.](matter-2013-06-04-hist-8890-fa234f5d-69d53756.md) `matter:2013-06-04-hist-8890-fa234f5d`
+- [Approve the Plans and Specifications for the “2024 Annual Guardrail Repair, RDS 24-02” and authorization to advertise for sealed bids and opening of the bids at](matter-2024-05-07-24-689-589596d1-6947a77f.md) `matter:2024-05-07-24-689-589596d1`
+- [Chief Probation Officer requests approval of the following: 1. Establishment of a new Non-Operating Special Revenue Fund, Juvenile Justice Realignment; and 2. A](matter-2021-08-17-21-765-31856721-69662308.md) `matter:2021-08-17-21-765-31856721`
+- [CHP 10851 (Theft and Unlawful Taking or Driving of a Vehicle) Award Presentation](matter-2013-05-07-hist-8735-3f383110-6980bfba.md) `matter:2013-05-07-hist-8735-3f383110`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 4 to Agreement No. 170565B with S](matter-2023-01-10-22-2292-22d90b7b-6934754b.md) `matter:2023-01-10-22-2292-22d90b7b`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No.](matter-2015-03-17-6b-0c8664b4-693dcb92.md) `matter:2015-03-17-6b-0c8664b4`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Revenue Agreement No. 180334B with the Cal](matter-2021-06-22-21-444-a2aa5add-690af305.md) `matter:2021-06-22-21-444-a2aa5add`
+- [Director of Housing and Intergovernmental Affairs requests discussion and possible action on the State Senate's "No Place Like Home" proposal to combat homeless](matter-2016-06-07-11a-54921138-6956e855.md) `matter:2016-06-07-11a-54921138`
+- [Director of Human Resources and Director of Health and Human Services Agency request adoption of a Resolution amending the Departmental Allocation List for mult](matter-2022-02-08-22-286-55b64f76-69ebe5f8.md) `matter:2022-02-08-22-286-55b64f76`
+- [Director of Public Works requests adoption of a resolution authorizing the Director to complete the following: Execute all documents necessary for acceptance of](matter-2016-05-24-6bb-9f4ed97a-697fcc91.md) `matter:2016-05-24-6bb-9f4ed97a`
+- [Director of Public Works requests the Board accept a report on Space License Agreements and Lease Agreements executed by the County Executive Officer during the](matter-2022-01-25-21-1392-02747d06-694ddce4.md) `matter:2022-01-25-21-1392-02747d06`
+- [Director of Public Works will provide the 2015 report regarding Greenhouse Gas (GHG) emissions from County Government Operations.](matter-2016-06-07-9b-b36f7e5c-69baffed.md) `matter:2016-06-07-9b-b36f7e5c`
+- [matter:2015-05-05-6m-d5d7bf96](matter-2015-05-05-6m-d5d7bf96-69220d38.md) `matter:2015-05-05-6m-d5d7bf96`
+- [matter:2015-08-25-6T](matter-2015-08-25-6t-6954ed8d.md) `matter:2015-08-25-6T`
+- [matter:2016-09-20-10A](matter-2016-09-20-10a-69902184.md) `matter:2016-09-20-10A`
+- [matter:2017-01-31-6K](matter-2017-01-31-6k-6951619c.md) `matter:2017-01-31-6K`
+- [matter:2017-02-07-10C](matter-2017-02-07-10c-69a3644f.md) `matter:2017-02-07-10C`
+- [matter:2017-11-21-9G](matter-2017-11-21-9g-695460cb.md) `matter:2017-11-21-9G`
+- [matter:2018-05-22-6g-f90e086f](matter-2018-05-22-6g-f90e086f-6902d4f3.md) `matter:2018-05-22-6g-f90e086f`
+- [matter:2018-09-18-9D](matter-2018-09-18-9d-69297691.md) `matter:2018-09-18-9D`
+- [matter:2019-03-19-11B](matter-2019-03-19-11b-696e01d9.md) `matter:2019-03-19-11B`
+- [matter:2019-07-23-6I](matter-2019-07-23-6i-69c3f8d0.md) `matter:2019-07-23-6I`
+- [matter:2019-10-08-6C](matter-2019-10-08-6c-69bae528.md) `matter:2019-10-08-6C`
+- [matter:2019-10-22-6P](matter-2019-10-22-6p-69aad79f.md) `matter:2019-10-22-6P`
+- [matter:2019-12-10-6V](matter-2019-12-10-6v-69227c4d.md) `matter:2019-12-10-6V`
+- [matter:2019-12-17-6K](matter-2019-12-17-6k-6905cac5.md) `matter:2019-12-17-6K`
+- [matter:2020-05-05-9D](matter-2020-05-05-9d-6922b14c.md) `matter:2020-05-05-9D`
+- [matter:2022-06-14-22-1107-a29773b3](matter-2022-06-14-22-1107-a29773b3-6982e730.md) `matter:2022-06-14-22-1107-a29773b3`
+- [matter:2023-08-08-23-1352-7cecde2e](matter-2023-08-08-23-1352-7cecde2e-693c922c.md) `matter:2023-08-08-23-1352-7cecde2e`
+- [matter:2023-10-17-23-1611-cfe96f53](matter-2023-10-17-23-1611-cfe96f53-69a5478b.md) `matter:2023-10-17-23-1611-cfe96f53`
+- [matter:2024-06-25-24-986-b2669450](matter-2024-06-25-24-986-b2669450-69d77033.md) `matter:2024-06-25-24-986-b2669450`
+- [matter:2024-10-15-24-1691-cb665b16](matter-2024-10-15-24-1691-cb665b16-6905af39.md) `matter:2024-10-15-24-1691-cb665b16`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer](matter-2024-09-24-24-1674-656e3e13-6973a349.md) `matter:2024-09-24-24-1674-656e3e13`
+- [Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County special meeting (See IHSS Minutes).](matter-2016-01-05-9f-aa58ce3b-69b6bdf4.md) `matter:2016-01-05-9f-aa58ce3b`
+- [Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County special meeting (see IHSS Minutes).](matter-2016-12-20-9e-99632efc-696b4ad0.md) `matter:2016-12-20-9e-99632efc`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (See LBRID Minutes).](matter-2015-05-05-9c-1416b2f0-69c9392f.md) `matter:2015-05-05-9c-1416b2f0`
+- [Registrar of Voters requests the approval of and authorization for Chair to sign an assignment letter for Agreement No. 190238B between Granicus, LLC., who acqu](matter-2022-08-23-22-1610-8ba5bfcb-69959ae1.md) `matter:2022-08-23-22-1610-8ba5bfcb`

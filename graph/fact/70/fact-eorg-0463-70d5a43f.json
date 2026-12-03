@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0463",
+ "type": "fact",
+ "name": "mailing_address",
+ "md": "graph/fact/70/fact-eorg-0463-70d5a43f.md",
+ "json": "graph/fact/70/fact-eorg-0463-70d5a43f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/70/fact-eorg-0463-70d5a43f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0463",
+  "name": "mailing_address",
+  "observed_at": "",
+  "predicate": "mailing_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5073",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1357 MAIN STREET, ST HELENA, CA, 94574, United States",
+  "src": "https://www.bizapedia.com/the-model-bakery-llc.html | objects.jsonl id=company:model-bakery props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:model-bakery",
+  "text": "1357 MAIN STREET, ST HELENA, CA, 94574, United States",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0463",
+   "object": "1357 MAIN STREET, ST HELENA, CA, 94574, United States",
+   "predicate": "mailing_address",
+   "source": "https://www.bizapedia.com/the-model-bakery-llc.html | objects.jsonl id=company:model-bakery props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:model-bakery"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:model-bakery",
+     "name": "Model Bakery",
+     "path": "graph/company/company-model-bakery-5960e6c2.json",
+     "edge_id": "edge:dca3c427d123cb00333248ffb4891694bb3c99508d85cc8a25ec3a88ae6cdabd",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

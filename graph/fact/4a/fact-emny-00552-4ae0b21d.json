@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00552",
+ "type": "fact",
+ "name": "schedule_E_line",
+ "md": "graph/fact/4a/fact-emny-00552-4ae0b21d.md",
+ "json": "graph/fact/4a/fact-emny-00552-4ae0b21d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4a/fact-emny-00552-4ae0b21d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00552",
+  "name": "schedule_E_line",
+  "observed_at": "2020-01-10",
+  "predicate": "schedule_E_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3354",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Bell, McAndrews & Hiltachk, LLP | $708.0 | Tran_ID EXP64 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_460_2020-0101-0118.xlsx period E Sch E Tran_ID EXP64",
+  "subject": "committee:1416219",
+  "text": "Bell, McAndrews & Hiltachk, LLP | $708.0 | Tran_ID EXP64 |",
+  "type": "fact",
+  "value": {
+   "date": "2020-01-10",
+   "grade": "PRIMARY",
+   "id": "EMNY-00552",
+   "object": "Bell, McAndrews & Hiltachk, LLP | $708.0 | Tran_ID EXP64 |",
+   "predicate": "schedule_E_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_460_2020-0101-0118.xlsx period E Sch E Tran_ID EXP64",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:bb2eb1bacb4c5271472518846e7fc160e5f0634befcef9afa1cb5b37a1cb5492",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

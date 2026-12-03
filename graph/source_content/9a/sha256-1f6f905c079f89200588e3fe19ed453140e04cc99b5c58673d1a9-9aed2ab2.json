@@ -1,0 +1,65 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:1f6f905c079f89200588e3fe19ed453140e04cc99b5c58673d1a9264bbac5091",
+ "type": "source_content",
+ "name": "Pedroza AT-11 | Campaign Expenditure Side",
+ "md": "graph/source_content/9a/sha256-1f6f905c079f89200588e3fe19ed453140e04cc99b5c58673d1a9-9aed2ab2.md",
+ "json": "graph/source_content/9a/sha256-1f6f905c079f89200588e3fe19ed453140e04cc99b5c58673d1a9-9aed2ab2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/9a/sha256-1f6f905c079f89200588e3fe19ed453140e04cc99b5c58673d1a9-9aed2ab2.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:1f6f905c079f89200588e3fe19ed453140e04cc99b5c58673d1a9264bbac5091",
+  "name": "Pedroza AT-11 | Campaign Expenditure Side",
+  "provenance": [
+   {
+    "locator": "content/sha256:1f6f905c079f89200588e3fe19ed453140e04cc99b5c58673d1a9264bbac5091",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "created": "2026-11-11T04:28:02.949Z",
+   "created_by": "Pedroza protocol",
+   "evidence": "",
+   "hash": "sha256:96a01fd840163b99ab8e67b4db93a79a829edc454e471f9484512aa68e0ede63",
+   "history": "[{\"at\":\"2026-11-11T04:28:02.949Z\",\"by\":\"Pedroza protocol\",\"did\":\"created\"},{\"at\":\"2026-11-11T07:17:34.087Z\",\"by\":\"pedroza-tasks-06\",\"did\":{\"state\":\"taken\",\"taken_by\":\"pedroza-tasks-06\"}}]",
+   "id": "T-0378",
+   "spec": "WHAT: Map documented expenditures for the two identified campaign committees and compare material professional recipients with later public contract, grant or other decision records.\nWHERE: Source row https://docs.google.com/spreadsheets/d/1FfnFgmmRznh-IYbePH1oF1Z6eYihf59B1TS3Oa0P1aI/edit#gid=1733895592&range=A17%3AG17 and Original and amended California Forms 460 and schedules, public county filing records and Cal-Access, official contract and payment records, and contributor reconciliation task T-0363. Source marker pedroza/1FfnFgmmRznh-IYbePH1oF1Z6eYihf59B1TS3Oa0P1aI/1733895592/AT-11\nCURRENT STATE: The source worksheet marks expenditures Open. T-0363 owns receipts and major-donor reconciliation. This task starts from the same verified committee IDs and follows outgoing payments without redoing the receipts lane.\nREQUIRED RESULT: An expenditure ledger with committee IDs 1374964 and 1459667, payee legal name, date, amount, stated purpose, reporting-period version, refund or amendment, and separately sourced later commercial transaction or decision link.\nCONSTRAINTS: Use documented public campaign and government transactions. Keep expense, campaign contribution, reimbursement, refund, and independent public payment distinct. Exclude private contact and address fields. Reuse existing reviewed evidence and native tasks. Use bounded public records, preserve source URLs and uncertainty, and keep within the documented Pedroza public-decision scope. Exclude hydrology, private contact data, paid collection, outreach, public-records submissions, schema changes, and automatic dispatch.\nDONE WHEN: Both committees and covered filing periods have a source-linked expenditure ledger, with amendments and duplicate rows reconciled and unmatched possible recipients unresolved.\nVERIFY: Check totals against original schedules, cross-check material recipients against owning public contract or payment records, and confirm same-name matches through independent identifiers.",
+   "state": "taken",
+   "taken_by": "pedroza-tasks-06",
+   "title": "Pedroza AT-11 | Campaign Expenditure Side",
+   "updated": "2026-11-11T07:17:34.087Z"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:6eb71e5f8d38bfda6d4293550739f7ef6d392f16af2899290315f0d817e9204e",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "native-task:T-0378",
+     "name": "Pedroza AT-11 | Campaign Expenditure Side",
+     "path": "graph/native_task/native-task-t-0378-42e11c1d.json",
+     "edge_id": "edge:f77ded0d0ae2e9aba1a7c818ffde5825631d38a0d54cb6e72e2dcd54b1623f91",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

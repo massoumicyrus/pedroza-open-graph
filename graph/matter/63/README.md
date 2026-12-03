@@ -1,0 +1,43 @@
+# matter, group 63
+
+39 objects.
+
+- [9:15 AM](matter-2020-01-07-9d-b6e7d37f-63c63be3.md) `matter:2020-01-07-9d-b6e7d37f`
+- [Acting County Executive Officer requests the following actions regarding the 2021-22 Grand Jury Final Report: 1. Review and provide input of the proposed respon](matter-2022-08-23-22-1568-bc2ea07b-6379bc8f.md) `matter:2022-08-23-22-1568-bc2ea07b`
+- [Approval of minutes from the May 21, 2024 regular meeting. (No Fiscal Impact)](matter-2024-06-04-24-924-422f8ee4-6359abf9.md) `matter:2024-06-04-24-924-422f8ee4`
+- [Approve a Budget Amendment increasing General Fund transfers out appropriations in the amount of $1,500,000 from contingency funds for additional Groundwater Su](matter-2024-02-06-24-200-70927753-6360cfb0.md) `matter:2024-02-06-24-200-70927753`
+- [Approve and authorize Amendment No. 3 to Agreement No. 200094B with Idemia Identity & Security USA, LLC, to provide annual maintenance services for the fingerpr](matter-2024-06-25-24-1132-0710f338-6346baeb.md) `matter:2024-06-25-24-1132-0710f338`
+- [Chief Information Officer requests the following: 1. Declare certain items of personal property as surplus and no longer required for public use; and 2. Authori](matter-2023-03-28-23-0423-c1e8c7af-635ec0be.md) `matter:2023-03-28-23-0423-c1e8c7af`
+- [CONFERENCE REGARDING MATTERS POSING THREAT TO SECURITY OF, OR PUBLIC ACCESS TO, PUBLIC BUILDINGS AND SERVICES Conference with Risk and Emergency Services Manage](matter-2018-02-06-15b-d8f03d2f-632837e1.md) `matter:2018-02-06-15b-d8f03d2f`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (2 cases) Closed s](matter-2017-04-04-15b-ccfaa944-63ea1d8e.md) `matter:2017-04-04-15b-ccfaa944`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Katina Davis, et al. v. Napa County United States Dist](matter-2022-05-17-22-1054-72edb145-639b684a.md) `matter:2022-05-17-22-1054-72edb145`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-04-26-6a-042565b3-6300ae1d.md) `matter:2016-04-26-6a-042565b3`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No.](matter-2015-08-25-6h-e06abeb1-635be2fa.md) `matter:2015-08-25-6h-e06abeb1`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 7086 with the California](matter-2015-10-06-6c-e8daf84f-63d78ae6.md) `matter:2015-10-06-6c-e8daf84f`
+- [Director of Human Resources and Assessor-Recorder-County Clerk request adoption of a Resolution amending the Table and Index of Classes and the Departmental All](matter-2021-08-17-21-782-323eadbb-63fa18b1.md) `matter:2021-08-17-21-782-323eadbb`
+- [Director of Human Resources and Interim Director of Planning, Building, and Environmental Services request adoption of a Resolution amending the Table and Index](matter-2023-08-08-23-1342-beee5924-639834ce.md) `matter:2023-08-08-23-1342-beee5924`
+- [Director of Planning, Building, and Environmental Services (PBES) requests the following actions regarding the code compliance program: Accept the presentation ](matter-2016-09-13-10a-d3d1a1e1-63ce9060.md) `matter:2016-09-13-10a-d3d1a1e1`
+- [Director of Planning, Building, and Environmental Services will provide an update on the Code Compliance program for FY 22/23.](matter-2023-12-05-23-1928-224641c2-631c455d.md) `matter:2023-12-05-23-1928-224641c2`
+- [Director of Public Works requests adoption of a resolution authorizing the following related to the County owned property located at 1407/1435 N. Oak St. in Cal](matter-2019-01-15-10a-6278cfc1-631a8720.md) `matter:2019-01-15-10a-6278cfc1`
+- [matter:2015-01-27-6d-197aa79b](matter-2015-01-27-6d-197aa79b-63bf1d9b.md) `matter:2015-01-27-6d-197aa79b`
+- [matter:2015-07-14-6n-b23b17ae](matter-2015-07-14-6n-b23b17ae-6351b4b3.md) `matter:2015-07-14-6n-b23b17ae`
+- [matter:2017-03-21-6J](matter-2017-03-21-6j-63cac865.md) `matter:2017-03-21-6J`
+- [matter:2018-02-27-6P](matter-2018-02-27-6p-63dea4e5.md) `matter:2018-02-27-6P`
+- [matter:2019-06-04-6L](matter-2019-06-04-6l-638e59af.md) `matter:2019-06-04-6L`
+- [matter:2019-07-30-6j-a83a45af](matter-2019-07-30-6j-a83a45af-6325eee3.md) `matter:2019-07-30-6j-a83a45af`
+- [matter:2020-03-24-10A](matter-2020-03-24-10a-63ee7527.md) `matter:2020-03-24-10A`
+- [matter:2020-06-09-6EE](matter-2020-06-09-6ee-63d1ba52.md) `matter:2020-06-09-6EE`
+- [matter:2020-09-22-6D](matter-2020-09-22-6d-6376f4a1.md) `matter:2020-09-22-6D`
+- [matter:2020-11-10-10C](matter-2020-11-10-10c-63091911.md) `matter:2020-11-10-10C`
+- [matter:2023-05-16-23-0834-e5a292a0](matter-2023-05-16-23-0834-e5a292a0-63380776.md) `matter:2023-05-16-23-0834-e5a292a0`
+- [matter:2023-06-13-23-1025](matter-2023-06-13-23-1025-6355eda9.md) `matter:2023-06-13-23-1025`
+- [matter:2023-08-08-23-1252](matter-2023-08-08-23-1252-639a4f36.md) `matter:2023-08-08-23-1252`
+- [matter:2024-07-09-24-1160-998c12c8](matter-2024-07-09-24-1160-998c12c8-632c94b9.md) `matter:2024-07-09-24-1160-998c12c8`
+- [matter:2024-09-10-24-1388-e40a0c7d](matter-2024-09-10-24-1388-e40a0c7d-638bd0eb.md) `matter:2024-09-10-24-1388-e40a0c7d`
+- [matter:2024-09-24-24-1623-1703a15b](matter-2024-09-24-24-1623-1703a15b-637fe949.md) `matter:2024-09-24-24-1623-1703a15b`
+- [Proclamation "CPR and AED Awareness Week"](matter-2013-06-04-hist-8801-24c7c9bd-63fc03e1.md) `matter:2013-06-04-hist-8801-24c7c9bd`
+- [PUBLIC HEARING 10:00 AM Director of Public Works requests adoption of a Resolution approving amendments to the Measure T five-year work plan for County Roads.](matter-2022-11-29-22-2108-866123a3-63e46a1b.md) `matter:2022-11-29-22-2108-866123a3`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Auditor-Controller requests adoption of a resolution adopting the recommended budget for the Silverado Community Services Dis](matter-2021-06-22-21-539-ebf18664-6382dc0d.md) `matter:2021-06-22-21-539-ebf18664`
+- [Receive presentation from Napa Sanitation District regarding the recent Napa Purified Water Feasibility Study and other District project updates.](matter-2024-11-12-24-1639-4c2acc9b-63ce43ca.md) `matter:2024-11-12-24-1639-4c2acc9b`
+- [REPORTS FROM JURISDICTIONS DISCUSSION ITEM: Reports by the member jurisdictions of current information relevant to the Agency: Napa County Calistoga St. Helena ](matter-2022-10-17-22-1937-386733f7-635445d2.md) `matter:2022-10-17-22-1937-386733f7`
+- [SET MATTER 11:30 AM PUBLIC EMPLOYEE DISCIPLINE/DISMISSAL/RELEASE (Government Code Section 54957)](matter-2023-05-02-23-0762-36e98826-6333a123.md) `matter:2023-05-02-23-0762-36e98826`

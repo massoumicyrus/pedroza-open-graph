@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:reach-medical-holdings-llc",
+ "type": "person",
+ "name": "Reach Medical Holdings, Llc",
+ "md": "graph/person/73/person-reach-medical-holdings-llc-7317a899.md",
+ "json": "graph/person/73/person-reach-medical-holdings-llc-7317a899.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/73/person-reach-medical-holdings-llc-7317a899.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:reach-medical-holdings-llc",
+  "kind": "person",
+  "name": "Reach Medical Holdings, Llc",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9970",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-reach-air-medical-services",
+     "name": "Reach Air Medical Services",
+     "path": "graph/company/company-reach-air-medical-services-325542da.json",
+     "edge_id": "edge:80457bc4326526e2ed3233f25ba7ee3392dcc172ef38faa8850e8f737cd2af85",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01286",
+     "name": "member_of",
+     "path": "graph/fact/a6/fact-eppl-01286-a66bc1ef.json",
+     "edge_id": "edge:f6176aa16c7edcdb132b1de95cfeae39b029d34a749823eb3141bc6b1016c561",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01287",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/47/fact-eppl-01287-47a51ec9.json",
+     "edge_id": "edge:25c44f86810a07d7e4e9a3d4c176b4e02f33dea0bdb9fab258f6b0c827cfec50",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1843",
+     "name": "member_of",
+     "path": "graph/fact/91/fact-f-s1843-9118e7ed.json",
+     "edge_id": "edge:9d96ebd0379efd654ba7e05334d4faa3c7bdfbad25143315f0ba3c5db0ea8731",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

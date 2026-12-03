@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00522",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/9c/fact-eppl-00522-9c7236a4.md",
+ "json": "graph/fact/9c/fact-eppl-00522-9c7236a4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/9c/fact-eppl-00522-9c7236a4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00522",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8883",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Institute for Conservation Advocacy, Research and Education",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:chris-r-malan rel=officer_of dst=organization:institute-for-conservation-advocacy-research-and-education",
+  "subject": "person:chris-r-malan",
+  "text": "officer_of -> Institute for Conservation Advocacy, Research and Education",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00522",
+   "object": "officer_of -> Institute for Conservation Advocacy, Research and Education",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:chris-r-malan rel=officer_of dst=organization:institute-for-conservation-advocacy-research-and-education",
+   "subject": "person:chris-r-malan"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:chris-r-malan",
+     "name": "Chris R Malan",
+     "path": "graph/person/ce/person-chris-r-malan-ce4cd3fb.json",
+     "edge_id": "edge:dab151ff6fe7fff68a9e8c4860e883df6e1940634a8a5ee97d65ef53de86f46d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "correspondence:gmail:1a1d79575cf9120b",
+ "type": "agency_release_notice",
+ "name": "[Document Released to Requester] Napa County public records request #26-1544",
+ "md": "graph/agency_release_notice/correspondence-gmail-1a1d79575cf9120b-7ea09f38.md",
+ "json": "graph/agency_release_notice/correspondence-gmail-1a1d79575cf9120b-7ea09f38.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency_release_notice/correspondence-gmail-1a1d79575cf9120b-7ea09f38.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-14T01:04:18.000Z",
+  "created_at": "2026-11-16T07:52:48.644Z",
+  "date_note": "Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:02:32.188Z",
+    "previous_hash": "644f82e6808c97eddb55646e615811b41b9e582a29b47155566ff174ee8a5609",
+    "reason": "Attach verified agency return bytes and provenance."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:28:10.632Z",
+    "previous_hash": "d640ab022a56ad541ef59d944a915a5eb44952c8101a08738bd2c07e13ba71d7",
+    "reason": "Reconcile current request and task evidence without changing underlying agency or native task states."
+   }
+  ],
+  "id": "correspondence:gmail:1a1d79575cf9120b",
+  "observed_at": null,
+  "observed_request_state": "Agency announced one returned accounts-payable workbook",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "locator": "Exact Gmail message; access-bearing links and private contacts omitted",
+    "source_id": "gmail:primary:1a1d79575cf9120b"
+   }
+  ],
+  "provider_message_id": "1a1d79575cf9120b",
+  "public_text": "Napa County\r\n\r\n************************************************************************\r\n\r\n\r\nA document has been released for record request #26-1544 along with the following message:\r\n\r\nEnclosed, please find a link to download the records responsive to your request.\r\n\r\nThis concludes your Public Records Act request. If you have any other questions or if you have trouble accessing the records, please reply to this email.\r\n\r\n\r\n\r\n* AP_Detail (35).xlsx\r\n\r\n\r\n\r\nDocument links are valid for one month.\r\n                   After December 13, you will need to sign in to view the document(s).\r\n\r\n\r\n************************************************************************                          \r\n<em>Questions about your request?</em> Reply to this email or sign in to contact staff at Napa County.<br><br><em>Technical support:</em> See our <a href=\"[link omitted]\">help page</a>\r\n",
+  "relations": [
+   {
+    "evidence": "gmail:primary:1a1d79575cf9120b",
+    "evidence_status": "source_reported",
+    "relation": "correspondence_for_request",
+    "to": "request:napa-county:26-1544"
+   }
+  ],
+  "request_id": "request:napa-county:26-1544",
+  "subject": "[Document Released to Requester] Napa County public records request #26-1544",
+  "title": "[Document Released to Requester] Napa County public records request #26-1544",
+  "type": "agency_release_notice",
+  "verified_at": "2026-11-16T08:28:08.175Z",
+  "visibility": "public"
+ },
+ "out": {
+  "announces_release_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:nextrequest:napa-county:74098568",
+     "name": "AP_Detail (35).xlsx",
+     "path": "graph/document/c2/document-nextrequest-napa-county-74098568-c22910da.json",
+     "edge_id": "edge:5d9c86fd69146ffc2653f92f4315c4f3f93323c61896ccace279c89cf9407e54",
+     "evidence_status": "verified_return_bytes"
+    }
+   ]
+  },
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1544",
+     "name": "OLE Health disbursements",
+     "path": "graph/public_records_request/request-napa-county-26-1544-d180e94a.json",
+     "edge_id": "edge:718db38054f518f08a7ee8ecf3c980e0e41c4b3ffc174579fc6d1ef459c8e88e",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

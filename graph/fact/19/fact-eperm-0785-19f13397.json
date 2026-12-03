@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPERM-0785",
+ "type": "fact",
+ "name": "ecp_P06-01508_mapped_intersection_acres",
+ "md": "graph/fact/19/fact-eperm-0785-19f13397.md",
+ "json": "graph/fact/19/fact-eperm-0785-19f13397.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/19/fact-eperm-0785-19f13397.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "COMPUTED",
+  "id": "fact:EPERM-0785",
+  "name": "ecp_P06-01508_mapped_intersection_acres",
+  "observed_at": "2011-12-22",
+  "predicate": "ecp_P06-01508_mapped_intersection_acres",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8265",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "15.464",
+  "src": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Erosion_Control_Plans_public/FeatureServer/0 | cv-aglayer/raw/ecp_P06-01508.geojson x parcels_21.geojson, EPSG:2226; cv-aglayer/verdicts.md sec.8; analysis_output.txt",
+  "subject": "parcel:032-160-072",
+  "text": "15.464",
+  "type": "fact",
+  "value": {
+   "date": "2011-12-22",
+   "grade": "COMPUTED",
+   "id": "EPERM-0785",
+   "object": "15.464",
+   "predicate": "ecp_P06-01508_mapped_intersection_acres",
+   "source": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Erosion_Control_Plans_public/FeatureServer/0 | cv-aglayer/raw/ecp_P06-01508.geojson x parcels_21.geojson, EPSG:2226; cv-aglayer/verdicts.md sec.8; analysis_output.txt",
+   "subject": "parcel:032-160-072-000"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-160-072",
+     "name": "APN 032-160-072",
+     "path": "graph/parcel/parcel-032-160-072-0309f392.json",
+     "edge_id": "edge:f829e7d4a4854b17a194a7e96b2a8438e1d1d29e15a1f6040499571b6656743c",
+     "evidence_status": "COMPUTED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

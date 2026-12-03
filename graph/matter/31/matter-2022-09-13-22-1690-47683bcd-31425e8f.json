@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-09-13-22-1690-47683bcd",
+ "type": "matter",
+ "name": "UC Cooperative Extension requests adoption of a Resolution: 1. Declaring a State of Local Emergency due to pervasive tree mortality; 2. Requesting the Governor ",
+ "md": "graph/matter/31/matter-2022-09-13-22-1690-47683bcd-31425e8f.md",
+ "json": "graph/matter/31/matter-2022-09-13-22-1690-47683bcd-31425e8f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/31/matter-2022-09-13-22-1690-47683bcd-31425e8f.json",
+ "aliases": [
+  "matter:2022-09-13-22-1690"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-09-13-22-1690-47683bcd",
+  "kind": "matter",
+  "name": "UC Cooperative Extension requests adoption of a Resolution: 1. Declaring a State of Local Emergency due to pervasive tree mortality; 2. Requesting the Governor to proclaim a State of Emergency in Napa",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-09-13",
+   "file": "22-1690",
+   "merged_alias_ids": [
+    "matter:2022-09-13-22-1690"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=5464&GUID=C0430442-4D06-4C2C-8D3D-5807392F019F"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16535",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:1e4f0dfc8157e4172db51dff29c5a31162ace2b1fa38db2463769471453e2c24",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06485",
+     "name": "board_action_recorded",
+     "path": "graph/fact/75/fact-r2evote-06485-75615ce2.json",
+     "edge_id": "edge:92eee4bcbf01890cc5d00c0ec3be9c2e88b12a62c58d756150553a841273df09",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06486",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/87/fact-r2evote-06486-874a2c15.json",
+     "edge_id": "edge:571abba7fa85863a641b9bd10fa1d77d61a05115e1bdf5e9329f981e8e5cfdb0",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:c07d4a1f07ab1a983414904be62e0befa3b48c0e04e85b8a765db3be1c0e9012",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:97c3ba35901566bf1b687accd2faafb6af2360f7877c039c76a362942cd178ad",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

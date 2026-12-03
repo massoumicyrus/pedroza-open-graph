@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:camille-g-kaijankoski",
+ "type": "person",
+ "name": "Camille G Kaijankoski",
+ "md": "graph/person/72/person-camille-g-kaijankoski-72a36fcf.md",
+ "json": "graph/person/72/person-camille-g-kaijankoski-72a36fcf.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/72/person-camille-g-kaijankoski-72a36fcf.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:camille-g-kaijankoski",
+  "kind": "person",
+  "name": "Camille G Kaijankoski",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9821",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:napa-valley-cando",
+     "name": "Napa Valley CanDo",
+     "path": "graph/organization/ca/organization-napa-valley-cando-ca4c421c.json",
+     "edge_id": "edge:1f1a0ab142d2efd3c70313623e9114bad3151680eca11eb906c8b11fb2161b66",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00930",
+     "name": "officer_of",
+     "path": "graph/fact/c5/fact-eppl-00930-c547b966.json",
+     "edge_id": "edge:a32a1c69ad07cef6ee8f034260f1cc4f26ad7a84660aef4594a88175544984fa",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00931",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/18/fact-eppl-00931-186f22e0.json",
+     "edge_id": "edge:ea3fef8a973fd6b0e17badee0861e4a923d44e949f1ec67e8e01ce83fce7d31f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0956",
+     "name": "officer_of",
+     "path": "graph/fact/b4/fact-f-s0956-b4552680.json",
+     "edge_id": "edge:0d49652cddde778bd752628f48fb623e45b5e4dff99e6105a6fc712ae0e9737f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

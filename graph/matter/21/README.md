@@ -1,0 +1,52 @@
+# matter, group 21
+
+48 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2017-06-06-9a-2343f059-21748083.md) `matter:2017-06-06-9a-2343f059`
+- [9:00 AM](matter-2019-06-18-9h-c3ce5fb9-21471783.md) `matter:2019-06-18-9h-c3ce5fb9`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2018-06-19-9k-cab44d0c-21bda340.md) `matter:2018-06-19-9k-cab44d0c`
+- [Adopt a Resolution reducing the speed limits on Buhman Avenue from Congress Valley Road to Napa City Limit and Cold Springs Road from Las Posadas Road to End. (](matter-2024-02-06-24-140-690ddaa6-2176699d.md) `matter:2024-02-06-24-140-690ddaa6`
+- [Agricultural Commissioner/Sealer of Weights & Measures requests approval of and authorization for the Chair to sign the renewal of the following revenue agreeme](matter-2015-07-14-6f-7d2413ec-212086a8.md) `matter:2015-07-14-6f-7d2413ec`
+- [Approve City Council Minutes for the Regular City Council Meeting](matter-2012-12-04-hist-8184-eb49d88c-21c35a25.md) `matter:2012-12-04-hist-8184-eb49d88c`
+- [Award of Construction Contract to O.C. Jones and Sons, Inc. of Berkeley, California in the amount of $1,779,579 for the “Measure T Yountville Cross Road and Fin](matter-2024-05-07-24-753-751b287d-21c89239.md) `matter:2024-05-07-24-753-751b287d`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2015-11-24-9a-4a12984b-2102e64f.md) `matter:2015-11-24-9a-4a12984b`
+- [Chief Probation Officer requests approval of a Budget Transfer increasing appropriations in the Care of Court Ward (14220) division and reducing the appropriati](matter-2022-06-21-22-1303-15df99f6-21c9b356.md) `matter:2022-06-21-22-1303-15df99f6`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-06-14-6a-b7ae2300-212031b5.md) `matter:2016-06-14-6a-b7ae2300`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (4 cases) Closed s](matter-2015-06-09-15a-1d1ba23b-211fbe48.md) `matter:2015-06-09-15a-1d1ba23b`
+- [County Executive Officer and Agricultural Commissioner/Sealer of Weights and Measures request reappointment of Jeannie Kerr to represent the City of St.](matter-2015-10-20-6t-3db08a00-211df44d.md) `matter:2015-10-20-6t-3db08a00`
+- [County Executive Officer and Director of Planning Building and Environmental Services recommend the following: 1. Accept the results of the "Analysis of the Pla](matter-2018-10-23-9a-26481ddd-21a608bc.md) `matter:2018-10-23-9a-26481ddd`
+- [County Executive Officer and Risk and Emergency Services Manager request approval of and authorization for the](matter-2016-08-30-6ff-ab6a6196-21ed60cd.md) `matter:2016-08-30-6ff-ab6a6196`
+- [County Executive Officer requests adoption of a resolution allocating eight dollars ($8) from civil filing fees to fund the Dispute Resolution Programs Act (DRP](matter-2015-01-06-6l-afd861a0-21a93c3a.md) `matter:2015-01-06-6l-afd861a0`
+- [County Executive Officer requests approval of and authorization for the Chair to sign the following Amendments to existing contracts for services and assistance](matter-2021-06-22-21-426-b8726932-21ae2e77.md) `matter:2021-06-22-21-426-b8726932`
+- [County Fire Chief requests the approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 200348B with American Medical Response exten](matter-2022-01-25-21-1204-69492de3-21ae6c69.md) `matter:2022-01-25-21-1204-69492de3`
+- [County Fire Chief will discuss and seek direction regarding available options for additional fire suppression equipment.](matter-2021-07-13-21-668-86ee332a-215124df.md) `matter:2021-07-13-21-668-86ee332a`
+- [Deputy County Fire Chief will provide information regarding measures taken to prepare for the current fire season and seek Board direction and possible action.](matter-2023-10-10-23-1524-8b2100ea-21bb369a.md) `matter:2023-10-10-23-1524-8b2100ea`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 5 to Agreement No. 170463B with A](matter-2022-06-07-22-1110-0e42d386-21d98384.md) `matter:2022-06-07-22-1110-0e42d386`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 7754 with James Richard Geis](matter-2015-06-16-6c-98f1fe7d-21cde777.md) `matter:2015-06-16-6c-98f1fe7d`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 8 to Agreement No. 170436B with Jackson & Coker](matter-2022-05-17-22-959-17b6e2e8-21079d83.md) `matter:2022-05-17-22-959-17b6e2e8`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Revenue Agreement No. 210309B with the Department of Health C](matter-2021-05-04-21-014-b01f7f86-21692326.md) `matter:2021-05-04-21-014-b01f7f86`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2017-02-07-4a-a91b571c-21ef4e0a.md) `matter:2017-02-07-4a-a91b571c`
+- [Director of Planning, Building, and Environmental Services (PBES) request approval of and authorization for the Chair to sign Amendment No. 3 to](matter-2020-05-05-6n-752db2b7-21085853.md) `matter:2020-05-05-6n-752db2b7`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Napa County Agreement No. 4381 terminating the ground l](matter-2021-09-28-21-813-77c606f8-214bc7f8.md) `matter:2021-09-28-21-813-77c606f8`
+- [Director of Public Works requests the following actions for the “Fifth Street Parking Garage Charging Stations Project,” PW 22-24: 1. Approval of authorization ](matter-2023-08-22-23-1360-e2676318-21f39a52.md) `matter:2023-08-22-23-1360-e2676318`
+- [District Attorney requests authorization for the](matter-2016-05-24-6d-4a66a68f-218e061d.md) `matter:2016-05-24-6d-4a66a68f`
+- [matter:2013-08-06-hist-9181-7c493d86](matter-2013-08-06-hist-9181-7c493d86-2128238d.md) `matter:2013-08-06-hist-9181-7c493d86`
+- [matter:2017-04-04-6H](matter-2017-04-04-6h-2134a216.md) `matter:2017-04-04-6H`
+- [matter:2017-06-13-6N](matter-2017-06-13-6n-215ec18e.md) `matter:2017-06-13-6N`
+- [matter:2017-09-12-6V](matter-2017-09-12-6v-2183f924.md) `matter:2017-09-12-6V`
+- [matter:2019-04-09-6F](matter-2019-04-09-6f-2125e9db.md) `matter:2019-04-09-6F`
+- [matter:2019-04-23-6W](matter-2019-04-23-6w-21d65506.md) `matter:2019-04-23-6W`
+- [matter:2019-06-04-6C](matter-2019-06-04-6c-21e54b57.md) `matter:2019-06-04-6C`
+- [matter:2019-08-20-6FF](matter-2019-08-20-6ff-214ee1d1.md) `matter:2019-08-20-6FF`
+- [matter:2019-08-20-6N](matter-2019-08-20-6n-21661d54.md) `matter:2019-08-20-6N`
+- [matter:2019-11-12-6K](matter-2019-11-12-6k-21f011d5.md) `matter:2019-11-12-6K`
+- [matter:2019-12-10-6K](matter-2019-12-10-6k-210bcef3.md) `matter:2019-12-10-6K`
+- [matter:2020-09-01-10A](matter-2020-09-01-10a-213a333d.md) `matter:2020-09-01-10A`
+- [matter:2021-08-24-21-817-f3d50395](matter-2021-08-24-21-817-f3d50395-21d796d8.md) `matter:2021-08-24-21-817-f3d50395`
+- [matter:2022-06-07-22-1109-35da1abb](matter-2022-06-07-22-1109-35da1abb-21230770.md) `matter:2022-06-07-22-1109-35da1abb`
+- [matter:2022-06-21-22-1211-4e7b5045](matter-2022-06-21-22-1211-4e7b5045-2148ffc4.md) `matter:2022-06-21-22-1211-4e7b5045`
+- [matter:2023-04-17-23-0632-e8916d9f](matter-2023-04-17-23-0632-e8916d9f-21d23a51.md) `matter:2023-04-17-23-0632-e8916d9f`
+- [matter:2023-06-13-23-0797](matter-2023-06-13-23-0797-210e8d9d.md) `matter:2023-06-13-23-0797`
+- [Presentation of a proclamation to Debbie White, Social Worker Supervisor, Child Welfare Services, declaring November 2016 as "National Adoption Awareness Month"](matter-2016-11-08-4b-8ab015de-21fe93bf.md) `matter:2016-11-08-4b-8ab015de`
+- [Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (See NCFPWIA Minutes).](matter-2016-06-14-9n-54e28ec1-215a656e.md) `matter:2016-06-14-9n-54e28ec1`
+- [Recess to the Napa County Public Improvement Corporation (NCPIC) special meeting (See NCPIC Minutes).](matter-2016-01-05-9b-afd076ad-21c5a469.md) `matter:2016-01-05-9b-afd076ad`

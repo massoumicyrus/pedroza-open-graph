@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:sill-family-vineyards",
+ "type": "donor",
+ "name": "Sill Family Vineyards",
+ "md": "graph/donor/donor-sill-family-vineyards-58b1f726.md",
+ "json": "graph/donor/donor-sill-family-vineyards-58b1f726.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-sill-family-vineyards-58b1f726.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:sill-family-vineyards",
+  "kind": "donor",
+  "name": "Sill Family Vineyards",
+  "props": {
+   "note": "County committee donor; printed forms: Sill Family Vineyards"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:844",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:af0c84e85fbeb2ad44b15fcbffb07d5f526998f9dab4abe8b4250d38f0f2fcf3",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:99ae85003615b7fccc279354971ec3e0de9cd726882e61deac1197ddb638ccad",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:dc7fcec3b61340447ec7b7a80cda94f1090f14ce20a2e83310d18c4f386b3d5b",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/a2/fact-sha256-dc7fcec3b61340447ec7b7a80cda94f1090f14ce20a2e833-a20b0d97.json",
+     "edge_id": "edge:3e1114ea924f61311949f25f428d2d4c1ee756db7f1a481122b77c2f7e760fb5",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "founder/vintner (Atlas Peak 24-acre mountain vineyard plus St. Helena vineyard)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "donor:sill-igor-m",
+     "name": "donor:sill-igor-m",
+     "path": "graph/donor/donor-sill-igor-m-145ab0ac.json",
+     "edge_id": "edge:63d52e340d961066b12231568509a0856df8b0c6620da9fee53057d715b85bea",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ }
+}

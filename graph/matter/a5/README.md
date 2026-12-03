@@ -1,0 +1,42 @@
+# matter, group a5
+
+38 objects.
+
+- [9:15 AM](matter-2019-10-08-9b-075bcc86-a507b75f.md) `matter:2019-10-08-9b-075bcc86`
+- [9:15 AM Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Board direction](matter-2020-10-06-9b-320fa812-a5da6291.md) `matter:2020-10-06-9b-320fa812`
+- [Approve and authorize and Amendment No. 1 to Agreement No. 220108B with Mark Clementi, Ph.D. to provide psychological evaluations, return to duty/fitness psycho](matter-2024-06-25-24-1129-1e2226bc-a59bcad4.md) `matter:2024-06-25-24-1129-1e2226bc`
+- [Approve and authorize disposal of eleven (11) County surplus vehicles, a vehicle partition, and one County surplus piece of equipment and its modification and a](matter-2024-07-09-24-1163-eb915741-a56f3985.md) `matter:2024-07-09-24-1163-eb915741`
+- [Approve City Council Minutes for the Regular City Council Meeting](matter-2013-03-19-hist-8575-73c0637a-a5569852.md) `matter:2013-03-19-hist-8575-73c0637a`
+- [Chief Probation Officer requests adoption and approval to change an approved office closure on July 19, 2016 to August 11, 2016 from 10 am - 2 pm for staff trai](matter-2016-07-12-6c-869f8c91-a5952965.md) `matter:2016-07-12-6c-869f8c91`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Agreement No. 220108B with Mark Clementi, Ph.D. for a maximum of $36,000 fo](matter-2021-08-10-21-706-555e8302-a59ec0cc.md) `matter:2021-08-10-21-706-555e8302`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2). (2 Cases)](matter-2021-12-07-21-1349-f810876f-a5087bfb.md) `matter:2021-12-07-21-1349-f810876f`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-301-020 Negotiating Party: Richard Thomasser, Flood District Mana](matter-2024-10-22-24-1756-39175468-a58aa4eb.md) `matter:2024-10-22-24-1756-39175468`
+- [County Executive Officer requests the following related to properties within the Lake Berryessa Resort Improvement District: 1. Adoption of a resolution making ](matter-2015-11-24-6t-d752dd34-a594de0c.md) `matter:2015-11-24-6t-d752dd34`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-02-09-6e-edcd3370-a5f36690.md) `matter:2016-02-09-6e-edcd3370`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No.](matter-2015-06-16-6d-0a8dc8ad-a5910621.md) `matter:2015-06-16-6d-0a8dc8ad`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 12 to Agreement No.](matter-2015-06-23-6f-d4060cc6-a5b592f3.md) `matter:2015-06-23-6f-d4060cc6`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 3 to Revenue Agreement No. 200130B with the Cal](matter-2022-02-08-22-249-bd4a870a-a5693f2d.md) `matter:2022-02-08-22-249-bd4a870a`
+- [Director of Library Services and Community Outreach requests the following: 1. Board to accept and instruct the Clerk of the Board to file the quarterly report ](matter-2023-01-10-22-2302-2f361652-a5ce8862.md) `matter:2023-01-10-22-2302-2f361652`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Certificate of Acceptance of Avigation and Hazard Easement Deeds for Scann](matter-2022-06-21-22-1235-2f0e255e-a579e66a.md) `matter:2022-06-21-22-1235-2f0e255e`
+- [Director of Public Works requests the following (4/5 vote required): 1. Declare certain capital asset vehicles and equipment with its modifications as surplus a](matter-2023-11-07-23-1731-2c7e6aaf-a5909e41.md) `matter:2023-11-07-23-1731-2c7e6aaf`
+- [Interim County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, ](matter-2022-11-08-22-1801-301c6d59-a51fdcc2.md) `matter:2022-11-08-22-1801-301c6d59`
+- [Interim County Executive Officer requests the Board accept the FY 21-22 Annual Report of fees waived by various County departments during the previous fiscal ye](matter-2022-11-08-22-2035-e7a03e02-a576d54f.md) `matter:2022-11-08-22-2035-e7a03e02`
+- [matter:2015-01-06-10C](matter-2015-01-06-10c-a5905bc0.md) `matter:2015-01-06-10C`
+- [matter:2015-12-15-9G](matter-2015-12-15-9g-a5611f49.md) `matter:2015-12-15-9G`
+- [matter:2016-02-02-9B](matter-2016-02-02-9b-a5a7b604.md) `matter:2016-02-02-9B`
+- [matter:2017-02-07-6D](matter-2017-02-07-6d-a56e8b63.md) `matter:2017-02-07-6D`
+- [matter:2017-03-21-6L](matter-2017-03-21-6l-a5084dca.md) `matter:2017-03-21-6L`
+- [matter:2017-05-16-6P](matter-2017-05-16-6p-a52e08be.md) `matter:2017-05-16-6P`
+- [matter:2017-08-01-6J](matter-2017-08-01-6j-a5568a98.md) `matter:2017-08-01-6J`
+- [matter:2018-03-20-6F](matter-2018-03-20-6f-a5d403b0.md) `matter:2018-03-20-6F`
+- [matter:2018-04-10-6aa-c61756ba](matter-2018-04-10-6aa-c61756ba-a559b4ea.md) `matter:2018-04-10-6aa-c61756ba`
+- [matter:2018-09-11-6m-2defb68b](matter-2018-09-11-6m-2defb68b-a51cd073.md) `matter:2018-09-11-6m-2defb68b`
+- [matter:2019-06-18-10C](matter-2019-06-18-10c-a5a2f2f0.md) `matter:2019-06-18-10C`
+- [matter:2019-12-17-6F](matter-2019-12-17-6f-a5b4dc2f.md) `matter:2019-12-17-6F`
+- [matter:2020-01-28-9A](matter-2020-01-28-9a-a53ee0ae.md) `matter:2020-01-28-9A`
+- [matter:2021-06-15-21-402-9a1e6737](matter-2021-06-15-21-402-9a1e6737-a59e52fb.md) `matter:2021-06-15-21-402-9a1e6737`
+- [matter:2023-11-28-23-1864-c2d44530](matter-2023-11-28-23-1864-c2d44530-a563c960.md) `matter:2023-11-28-23-1864-c2d44530`
+- [matter:2024-03-26-24-496](matter-2024-03-26-24-496-a5d2c405.md) `matter:2024-03-26-24-496`
+- [matter:2024-07-23-24-1179-4adc32f8](matter-2024-07-23-24-1179-4adc32f8-a58ccc13.md) `matter:2024-07-23-24-1179-4adc32f8`
+- [October 15, 2013 City Council Meeting Minutes](matter-2013-11-05-hist-9654-1b1c62f5-a5dc69aa.md) `matter:2013-11-05-hist-9654-1b1c62f5`
+- [Presentation of a proclamation to Kris Brown, Health and Human Services Agency Deputy Director, Comprehensive Services for Older Adults, declaring May 2016 as "](matter-2016-05-24-4a-ded54ffe-a562d980.md) `matter:2016-05-24-4a-ded54ffe`

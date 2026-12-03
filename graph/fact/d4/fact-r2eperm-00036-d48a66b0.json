@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00036",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/d4/fact-r2eperm-00036-d48a66b0.md",
+ "json": "graph/fact/d4/fact-r2eperm-00036-d48a66b0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/d4/fact-r2eperm-00036-d48a66b0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00036",
+  "name": "calag_site_latest_record",
+  "observed_at": "2025-04-22",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12684",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 5C-8 KASTEN VYD; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2025; status Revised; version 5; effective 2025-04-22; expiry 2025-12-31; reported size 1.5 ACRES; geometry calc_acres 1.40700831; crop GRAPE, WINE; location 4179 BIG RANCH RD; permit_num_site_id 28000455C-8; pk_permit 1255097; pk_site_id 13900844; version rows in service for this site: 26",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='5C-8' (latest of 26 version rows, live fetch 2026-11-16)",
+  "subject": "site:5C-8-KASTEN-VYD",
+  "text": "site 5C-8 KASTEN VYD; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2025; status Revised; version 5; effective 2025-04-22; expiry 2025-12-31; reported size 1.5 ACRES; geometry calc_acres 1.40700831; crop GRAPE, WINE; location 4179 BIG RANCH RD; permit_num_site_id 28000455C-8; pk_permit 1255097; pk_site_id 13900844; version rows in service for this site: 26",
+  "type": "fact",
+  "value": {
+   "date": "2025-04-22",
+   "grade": "RECORD",
+   "id": "R2EPERM-00036",
+   "object": "site 5C-8 KASTEN VYD; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2025; status Revised; version 5; effective 2025-04-22; expiry 2025-12-31; reported size 1.5 ACRES; geometry calc_acres 1.40700831; crop GRAPE, WINE; location 4179 BIG RANCH RD; permit_num_site_id 28000455C-8; pk_permit 1255097; pk_site_id 13900844; version rows in service for this site: 26",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='5C-8' (latest of 26 version rows, live fetch 2026-11-16)",
+   "subject": "site:5C-8-KASTEN-VYD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:5C-8-KASTEN-VYD",
+     "name": "site:5C-8-KASTEN-VYD",
+     "path": "graph/site/site-5c-8-kasten-vyd-aa7edd77.json",
+     "edge_id": "edge:a651374232dc5b53cc250dc586e0d65b9b5e33c617a920e042711b5fb010e87c",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

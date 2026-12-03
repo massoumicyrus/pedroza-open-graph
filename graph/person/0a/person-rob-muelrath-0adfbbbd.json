@@ -1,0 +1,177 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:rob-muelrath",
+ "type": "person",
+ "name": "Rob Muelrath",
+ "md": "graph/person/0a/person-rob-muelrath-0adfbbbd.md",
+ "json": "graph/person/0a/person-rob-muelrath-0adfbbbd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/0a/person-rob-muelrath-0adfbbbd.json",
+ "aliases": [
+  "person:robert-l-muelrath-ii"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:rob-muelrath",
+  "kind": "person",
+  "name": "Rob Muelrath",
+  "props": {
+   "cluster": "consultants",
+   "merged_alias_ids": [
+    "person:robert-l-muelrath-ii"
+   ],
+   "note": "LEAD ONLY: an opposition-research firm's own page lists him as having worked for \"Friends of Alfredo Pedroza for Supervisor 2024 (ultimately did not run)\" (SINGLE-SOURCE, self-interested). No filing line in hand names him",
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   },
+   "role_in_network": "Founder/principal of Muelrath Public Affairs. The only political consultant publicly tied to Pedroza in 2023–2024 — to the aborted supervisor re-election vehicle (single-source). Also ran Pete Mott's District 4 campaign against Manfree for Pedroza's own seat, per the same source (Lane B)."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:936",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "alleged_consultant_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:83c1c24f20456a7fbc33fd65020ff7c5a22d36b3b9b4dfb4c5751229c1bc65da",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "founder_principal": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:muelrath-public-affairs",
+     "name": "Muelrath Public Affairs",
+     "path": "graph/organization/92/org-muelrath-public-affairs-927233d7.json",
+     "edge_id": "edge:9285280fba0acd247ba92cd684c585f1c97a055d8c53ffbbea55ff3af3f702db",
+     "evidence_status": "sourced"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:muelrath-public-affairs",
+     "name": "Muelrath Public Affairs",
+     "path": "graph/organization/92/org-muelrath-public-affairs-927233d7.json",
+     "edge_id": "edge:88bef854baa60fb4a118267760c989b49a6df6af5c31e64f1c6cfb5a297184c9",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:muelrath-public-affairs",
+     "name": "Muelrath Public Affairs",
+     "path": "graph/organization/92/org-muelrath-public-affairs-927233d7.json",
+     "edge_id": "edge:cc79a8158ae257c06dfc71fbf1226ce719e30f96d6e0270c108ab66468b82257",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 11,
+   "listed": 11,
+   "items": [
+    {
+     "id": "fact:AT-11-F036",
+     "name": "consultant_lead_single_source",
+     "path": "graph/fact/57/fact-at-11-f036-57f7277b.json",
+     "edge_id": "edge:731107f902e06bb960e997273de1339d27ad0d4993596c5514655621a4f0cf85",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:EPPL-00228",
+     "name": "role_or_description",
+     "path": "graph/fact/3e/fact-eppl-00228-3e779bef.json",
+     "edge_id": "edge:813671cea48b90d762c77f67adc3650d24235dfdcb7e958aa249374be211ddca",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-00229",
+     "name": "consultant_lead_single_source",
+     "path": "graph/fact/4f/fact-eppl-00229-4f8f43dd.json",
+     "edge_id": "edge:e05b7760ca881e20d0a2b9f5813615189cd060f4aa1f3801e4625e8aa65aa837",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-01627",
+     "name": "registered_agent_of",
+     "path": "graph/fact/3f/fact-eppl-01627-3f9bb470.json",
+     "edge_id": "edge:ef33ab6e75fbd2d86f3a049999a24930aea79eddbca532abd2ee50cb04ff574f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01628",
+     "name": "officer_of",
+     "path": "graph/fact/bd/fact-eppl-01628-bd42db2b.json",
+     "edge_id": "edge:afa0a0c0d02ce8f4d7fdaa067f899bc227a73c0cda8f1bd32e860b31b0a0ccf9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01629",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/1b/fact-eppl-01629-1bd0b67a.json",
+     "edge_id": "edge:7feef275e4c81ef0851271000e42f33980e4151fd32e6569ae28b5ae5ee1ce14",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2529",
+     "name": "registered_agent_of",
+     "path": "graph/fact/28/fact-f-s2529-287ae6ae.json",
+     "edge_id": "edge:8d82393ef97532fcce172234d1b8644bf5cd6dcd55fb97c5f38743244882ae2b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2530",
+     "name": "officer_of",
+     "path": "graph/fact/d3/fact-f-s2530-d35e9965.json",
+     "edge_id": "edge:c885da629d9d49eea6f1eb33834e9cdd750ebffc4069a62aab2dec9cae577b07",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2531",
+     "name": "officer_of",
+     "path": "graph/fact/c3/fact-f-s2531-c3940fcd.json",
+     "edge_id": "edge:d0e9c422738056062b0077368c786ea963f1bef471a55bae288fe7f93161f4db",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2532",
+     "name": "officer_of",
+     "path": "graph/fact/8c/fact-f-s2532-8cf26cf7.json",
+     "edge_id": "edge:10cf628a712a8fc6810974b611588cd2243fe19f4ac24daabf5ada3dfbbf472b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2533",
+     "name": "officer_of",
+     "path": "graph/fact/0f/fact-f-s2533-0fc5b9bb.json",
+     "edge_id": "edge:61bbac808842f1a00eee5b61e45d5a335b66266eddc9f3d59e823b9ef8e8496c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2ELAND-00685",
+ "type": "fact",
+ "name": "adjacent_parcels_gis_touches_r2",
+ "md": "graph/fact/30/fact-r2eland-00685-30f30a88.md",
+ "json": "graph/fact/30/fact-r2eland-00685-30f30a88.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/30/fact-r2eland-00685-30f30a88.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2ELAND-00685",
+  "name": "adjacent_parcels_gis_touches_r2",
+  "observed_at": "",
+  "predicate": "adjacent_parcels_gis_touches_r2",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:11629",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "032-550-013, 032-550-020, 032-550-022, 032-550-024, 032-550-030, 032-550-031",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Parcels_Public/FeatureServer/0 | live spatial query 2026-11-16, esriSpatialRelTouches on Parcels_Public",
+  "subject": "parcel:032-550-021",
+  "text": "032-550-013, 032-550-020, 032-550-022, 032-550-024, 032-550-030, 032-550-031",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "R2ELAND-00685",
+   "object": "032-550-013, 032-550-020, 032-550-022, 032-550-024, 032-550-030, 032-550-031",
+   "predicate": "adjacent_parcels_gis_touches_r2",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Parcels_Public/FeatureServer/0 | live spatial query 2026-11-16, esriSpatialRelTouches on Parcels_Public",
+   "subject": "parcel:032-550-021"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-550-021",
+     "name": "parcel:032-550-021",
+     "path": "graph/parcel/parcel-032-550-021-59856f6b.json",
+     "edge_id": "edge:4bf1d6a9f287f7dc3f0181b8959f4dd37bcae1d5db17ede3d52e49073e545138",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

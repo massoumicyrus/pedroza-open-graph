@@ -1,0 +1,196 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:model-bakery",
+ "type": "company",
+ "name": "Model Bakery",
+ "md": "graph/company/company-model-bakery-5960e6c2.md",
+ "json": "graph/company/company-model-bakery-5960e6c2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-model-bakery-5960e6c2.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:model-bakery",
+  "kind": "company",
+  "name": "Model Bakery",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "agent_address": "908 SERENDIPITY WAY, NAPA, CA, 94558",
+    "agent_name": "SARAH N HANSEN",
+    "formation_date": "1998-01-01",
+    "mailing_address": "1357 MAIN STREET, ST HELENA, CA, 94574, United States",
+    "managers_members_officers": "SARAH MITCHELL HANSEN; SARAH MITCHELL HANSEN",
+    "principal_address": "1357 MAIN STREET, ST HELENA, CA, 94574",
+    "sos_entity_number": "199800110108",
+    "sos_entity_type": "Limited Liability Company",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND-VARIANT",
+    "sos_source_url": "https://www.bizapedia.com/the-model-bakery-llc.html",
+    "sos_status": "Active"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:530",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "license:abc-00646409",
+     "name": "CA ABC License 00646409 (THE MODEL BAKERY LLC)",
+     "path": "graph/license/2c/license-abc-00646409-2c4f5d51.json",
+     "edge_id": "edge:c07a971e9cc545856b459742bd2e5c79b2c0145ece01524e86463d7c9d44c6b8",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "license:abc-00679009",
+     "name": "CA ABC License 00679009 (THE MODEL BAKERY LLC)",
+     "path": "graph/license/34/license-abc-00679009-34e78656.json",
+     "edge_id": "edge:7904957df0ede2913216f0d1bf9684d2de8f28239d84ec9d2ec098394fcb59f9",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 14,
+   "listed": 14,
+   "items": [
+    {
+     "id": "fact:EORG-0458",
+     "name": "entity_number",
+     "path": "graph/fact/b8/fact-eorg-0458-b8083a42.json",
+     "edge_id": "edge:e248f6c00a686742354e1df29f92c63af09bbb1e3d27e6e5975f45121d476da3",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0459",
+     "name": "sos_status",
+     "path": "graph/fact/3a/fact-eorg-0459-3a2d25ac.json",
+     "edge_id": "edge:721d0990c5437cf2a620b468f56b8499fefe280197492e651bf9bb1d84edb21f",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0460",
+     "name": "entity_type",
+     "path": "graph/fact/e3/fact-eorg-0460-e3cd7207.json",
+     "edge_id": "edge:c375aa1e083521804827c55eb59587bf5ed5c4b049ce78d6d884c7370af10bce",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0461",
+     "name": "formation_date",
+     "path": "graph/fact/0a/fact-eorg-0461-0a9494e1.json",
+     "edge_id": "edge:affa6291f71383d0f12c124a4c75f0fa5794f7d2f169816901fde8444daf42ed",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0462",
+     "name": "principal_address",
+     "path": "graph/fact/df/fact-eorg-0462-df0263b6.json",
+     "edge_id": "edge:85e276230ceda5476d1d9d27356947517d227a9c4a1d407a0d7c49a65b1b1f62",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0463",
+     "name": "mailing_address",
+     "path": "graph/fact/70/fact-eorg-0463-70d5a43f.json",
+     "edge_id": "edge:dca3c427d123cb00333248ffb4891694bb3c99508d85cc8a25ec3a88ae6cdabd",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0464",
+     "name": "agent_for_service",
+     "path": "graph/fact/d0/fact-eorg-0464-d08ab6ba.json",
+     "edge_id": "edge:daa31050ac0e40808e69dba781bef22de3a56a5671e20b03b3eccb5e2b5238f5",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0465",
+     "name": "agent_address",
+     "path": "graph/fact/a1/fact-eorg-0465-a1ce313a.json",
+     "edge_id": "edge:f746cb1f30adbb5f93e24ae64904c14215d3d8d02fe74b6339ba693bb4aa76c5",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S0773",
+     "name": "sos_entity_number",
+     "path": "graph/fact/b8/fact-f-s0773-b82f0690.json",
+     "edge_id": "edge:3b8d41b7145ca863982c447b2fec1ed5c9d069511590fbdbcc45241d6e61f894",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0774",
+     "name": "sos_status",
+     "path": "graph/fact/c8/fact-f-s0774-c8c3c4ee.json",
+     "edge_id": "edge:8aa5e1e6e8804264da7baf7e84a083001980b2ded4a49c214aae910318df1004",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0775",
+     "name": "formation_date",
+     "path": "graph/fact/a8/fact-f-s0775-a8e1aa6d.json",
+     "edge_id": "edge:cff448eae3583d77152b111163f6430f17194001228aef9d8ac261f385f714e0",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0776",
+     "name": "principal_address",
+     "path": "graph/fact/ce/fact-f-s0776-ce348ca4.json",
+     "edge_id": "edge:8992c1d0454bc524e6117638a1fbc7e41bf4390d97b6885a2a68babab70fef0f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-04826",
+     "name": "holds_license",
+     "path": "graph/fact/ac/fact-vm16-lanea-04826-ac09c905.json",
+     "edge_id": "edge:0412bdf7c95f76b4837a23a4795e2c818e599dae4daecb6bd7f5bcb3b7f51a47",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-05067",
+     "name": "holds_license",
+     "path": "graph/fact/15/fact-vm16-lanea-05067-15adff7f.json",
+     "edge_id": "edge:102a982883d6b6ec925395b2d7d2a3489bebdbc2212eef22190e17c10a6a30e4",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:sarah-mitchell-hansen",
+     "name": "Sarah Mitchell Hansen",
+     "path": "graph/person/a2/person-sarah-mitchell-hansen-a20f1028.json",
+     "edge_id": "edge:7a35f7ef877cccc2c575b8812098dc3959a3651af80010be3f4d29c64c534651",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:sarah-mitchell-hansen",
+     "name": "Sarah Mitchell Hansen",
+     "path": "graph/person/a2/person-sarah-mitchell-hansen-a20f1028.json",
+     "edge_id": "edge:ea017206085584b54f6e4d19d6c1a9371338ac2fe9af15f506e8c3af21e8e939",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

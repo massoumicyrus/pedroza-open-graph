@@ -1,0 +1,12 @@
+# Sheet rows: Official Legistar API response aa804c95fc34
+
+`document:sha256:aa804c95fc341cc738764b964721bafaad1cbc0be4aa168ed2122dbcda3c82d1` · 2 rows · [JSON](document-sha256-aa804c95fc341cc738764b964721bafaad1cbc0be4aa-6fa6ed14.json)
+
+Source object: [Official Legistar API response aa804c95fc34](../document/6f/document-sha256-aa804c95fc341cc738764b964721bafaad1cbc0be4aa-6fa6ed14.md)
+
+<a id="row-source_observation:legistar:capture:da34b31c7c686c2a6973313b"></a>**row ** `source_observation:legistar:capture:da34b31c7c686c2a6973313b`  
+Legistar retrieval metadata: napa event_items 2026-11-16T10:46:42.326Z | client: napa | count: 1 | event_id: 2179 | headers: {'cache-control': 'no-cache', 'content-length': '1418', 'content-type': 'application/json; charset=utf-8', 'date': 'Mon, 16 Nov 2026 10:46:42 GMT', 'expires': '-1', 'granicusserver': 'gasmp-legapi2', 'pragma': 'no-cache', 'server': 'Microsoft-IIS/10.0', 'x-aspnet-version': '4.0.30319', 'x-powered-by': 'ASP.NET'} | observed_at: 2026-11-16T10:46:42.326Z | sha256: aa804c95fc341cc738764b964721bafaad1cbc0be4aa168ed2122dbcda3c82d1 | status: 200 | url: https://webapi.legistar.com/v1/napa/Events/2179/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1
+
+<a id="row-source_observation:legistar:napa:event_item:597385"></a>**row ** `source_observation:legistar:napa:event_item:597385`  
+I HEREBY CERTIFY THAT THE AGENDA FOR THE ABOVE STATED MEETING WAS POSTED AT A LOCATION FREELY ACCESSIBLE TO MEMBERS OF THE PUBLIC AT THE NAPA COUNTY ADMINISTRATIVE BUILDING, 1195 THIRD STREET, NAPA, CALIFORNIA ON JULY 13, 2026 AT 3:00 P.M. A HARDCOPY SIGNED VERSION OF THE CERTIFICATE IS ON FILE WITH THE CLERK OF THE COMMISSION AND AVAILABLE FOR PUBLIC INSPECTION.  AIME RAMOS (By e-signature) Aime Ramos, Clerk of the Commission | EventItemAgendaSequence: 1 | EventItemConsent: 0 | EventItemEventId: 2179 | EventItemFlagExtra: 0 | EventItemGuid: 72604D39-5B74-4978-84C1-C4E6B1BD11A6 | EventItemId: 597385 | EventItemLastModifiedUtc: 2026-07-13T21:47:17.203 | EventItemMinutesSequence: 1 | EventItemRollCallFlag: 0 | EventItemRowVersion: AAAAAAFCmSw= | EventItemTitle: I HEREBY CERTIFY THAT THE AGENDA FOR THE ABOVE STATED MEETING WAS POSTED AT A LOCATION FREELY ACCESSIBLE TO MEMBERS OF THE PUBLIC AT THE NAPA COUNTY ADMINISTRATIVE BUILDING, 1195 THIRD STREET, NAPA, CALIFORNIA ON JULY 13, 2026 AT 3:00 P.M. A HARDCOPY SIGNED VERSION OF THE CERTIFICATE IS ON FILE WITH THE CLERK OF THE COMMISSION AND AVAILABLE FOR PUBLIC INSPECTION.  AIME RAMOS (By e-signature) Aime Ramos, Clerk of the Commission
+

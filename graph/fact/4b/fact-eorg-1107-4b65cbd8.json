@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1107",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/4b/fact-eorg-1107-4b65cbd8.md",
+ "json": "graph/fact/4b/fact-eorg-1107-4b65cbd8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4b/fact-eorg-1107-4b65cbd8.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1107",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5717",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "112 FRONT STREET, SAN RAFAEL, CA, 94901",
+  "src": "https://www.bizapedia.com/mill-valley-refuse-service-inc.html | objects.jsonl id=company:mill-valley-refuse props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:mill-valley-refuse",
+  "text": "112 FRONT STREET, SAN RAFAEL, CA, 94901",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1107",
+   "object": "112 FRONT STREET, SAN RAFAEL, CA, 94901",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/mill-valley-refuse-service-inc.html | objects.jsonl id=company:mill-valley-refuse props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:mill-valley-refuse"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:mill-valley-refuse",
+     "name": "Mill Valley Refuse Service",
+     "path": "graph/company/company-mill-valley-refuse-932dc33c.json",
+     "edge_id": "edge:1162027f2b4f8522f583d7ad4600b4e97f0da0230a2b897bd96c9030612f9ed3",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

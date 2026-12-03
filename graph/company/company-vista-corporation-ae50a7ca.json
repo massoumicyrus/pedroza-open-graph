@@ -1,0 +1,686 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:vista-corporation",
+ "type": "company",
+ "name": "Vista Corporation",
+ "md": "graph/company/company-vista-corporation-ae50a7ca.md",
+ "json": "graph/company/company-vista-corporation-ae50a7ca.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-vista-corporation-ae50a7ca.json",
+ "aliases": [
+  "Vista Corporation",
+  "org:vista-corporation",
+  "vista-corporation"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:vista-corporation",
+  "kind": "company",
+  "name": "Vista Corporation",
+  "props": {
+   "_sources": [
+    "laneA",
+    "laneC",
+    "laneD",
+    "laneE"
+   ],
+   "first_seen_story_idx": 131,
+   "merged_alias_ids": [
+    "vista-corporation",
+    "Vista Corporation",
+    "org:vista-corporation"
+   ],
+   "merged_from": [
+    "B4",
+    "B5"
+   ],
+   "note": "NEW. The Clover Flat LAND company. CA SOS C1950055, domestic stock, ACTIVE, registered 1995-10-04, 1285 Whitehall Lane, agent Christin Carol Pestoni; amendment 2006-07-24; restated registration 2021-06-11 (A0930068, consecutive to Whitehall's A0930067). Owns the ~180-acre Clover Flat parcel (APNs 020-120-020/-021) in fee simple — still the fee-simple owner in the Oct 2026 Napa RCD agreement, three years after the sale; pleaded (ALLEGATION) to also own the landfill-gas-to-electricity equipment and to lease land+equipment to the operator. Sylvia Pestoni listed as its President by a defunct aggregator (SINGLE-SOURCE). Defendant, People v. Vista Corp., Napa Sup. Ct. 25CV001855",
+   "owner_vm": "VM05",
+   "props": {
+    "agent_address": "2710 GATEWAY OAKS DRIVE, SACRAMENTO, CA, 95833",
+    "agent_name": "CORPORATION SERVICE COMPANY WHICH WILL DO BUSINESS IN CALIFORNIA AS CSC - LAWYERS INCORPORATING SERV",
+    "formation_date": "1995-10-04",
+    "mailing_address": "3 WATERWAY SQUARE PLACE, SUITE 110, THE WOODLANDS, TX, 77380, United States",
+    "managers_members_officers": "MARY ANNE WHITNEY; PATRICK J. SHEA; RONALD J MITTELSTAEDT; RONALD J MITTELSTAEDT",
+    "principal_address": "3 WATERWAY SQUARE PLACE, SUITE 110, THE WOODLANDS, TX, 77380",
+    "sos_entity_number": "C1950055",
+    "sos_entity_type": "Stock Corporation - General",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND",
+    "sos_source_url": "https://www.bizapedia.com/vista-corporation.html",
+    "sos_status": "Active"
+   },
+   "source_url": "https://www.byteseu.com/1373806/",
+   "why_material": "Co-defendant with Clover Flat Landfill Inc. in the Napa County DA's 2019 leachate-spill settlement (announced Sept 12, 2025, ~$6.6M) surfaced in Hunt 6; a Clover Flat ownership entity absent from the canonical list."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1443",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "administered_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:waste-connections",
+     "name": "Waste Connections, Inc. / Waste Connections US, Inc.",
+     "path": "graph/company/company-waste-connections-318a0cb2.json",
+     "edge_id": "edge:9e0dceb6d6e4951694a9435b78d81513997b3e518558812666e68049b6c26f26",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "co_defendant": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clover-flat-landfill-inc",
+     "name": "Clover Flat Landfill, Inc. (incl. Clover Flat Resource Recovery Park)",
+     "path": "graph/company/company-clover-flat-landfill-inc-361636b6.json",
+     "edge_id": "edge:761e90526372382bcf588c66144030da86d29ab7b3ec863168cc973e33b112e5",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "leases_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clover-flat-landfill-inc",
+     "name": "Clover Flat Landfill, Inc. (incl. Clover Flat Resource Recovery Park)",
+     "path": "graph/company/company-clover-flat-landfill-inc-361636b6.json",
+     "edge_id": "edge:4ae39ca19a2f402545026520557db60a8cb4c126a12fdc91e3f8e41d7c5a5be7",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "liable_under_acl_R2-2022-1018": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "facility:clover-flat-landfill",
+     "name": "Clover Flat Landfill",
+     "path": "graph/facility/facility-clover-flat-landfill-9291ec23.json",
+     "edge_id": "edge:efacd29df86132edbf776c0c467d7b94e376389d1385b47142d30d538c16d1c8",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  },
+  "owns": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company:clover-flat-landfill-inc",
+     "name": "Clover Flat Landfill, Inc. (incl. Clover Flat Resource Recovery Park)",
+     "path": "graph/company/company-clover-flat-landfill-inc-361636b6.json",
+     "edge_id": "edge:a95d50cd0c1778c492abd4aa74b31ad4cb460b1da31f999ef13150640d3ebc81",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "facility:clover-flat-landfill",
+     "name": "Clover Flat Landfill",
+     "path": "graph/facility/facility-clover-flat-landfill-9291ec23.json",
+     "edge_id": "edge:6e71aa0d000fcb2f947a3b31f0d62b64263ff7454e5e18148bf99ea6a90fff51",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "owns in fee simple and leases to operator": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Clover Flat Landfill (site)",
+     "name": "Clover Flat Landfill (site)",
+     "path": "graph/entity/clover-flat-landfill-site-023d01d0.json",
+     "edge_id": "edge:e26b76371c60835248c107499bb643cb0756794ea0cd667c7d93561e13079e8e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "owns_land_for": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clover-flat-landfill-inc",
+     "name": "Clover Flat Landfill, Inc. (incl. Clover Flat Resource Recovery Park)",
+     "path": "graph/company/company-clover-flat-landfill-inc-361636b6.json",
+     "edge_id": "edge:549de7732a37be5f200c00368b99e53442cfcc2312d4519ff253cb266d4a0d8e",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "owns_land_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clover-flat-landfill-inc",
+     "name": "Clover Flat Landfill, Inc. (incl. Clover Flat Resource Recovery Park)",
+     "path": "graph/company/company-clover-flat-landfill-inc-361636b6.json",
+     "edge_id": "edge:a834a250c41e831a62972e366d4457f6f1aa08b2452cc9361ff41a3f7d9d8ce6",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "registered_agent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:christy-pestoni",
+     "name": "Christy Pestoni",
+     "path": "graph/person/9f/person-christy-pestoni-9f5ce7cc.json",
+     "edge_id": "edge:1a484f8b1b67c345d6e8441104f0b3aea59cfa2d698cb872c34d1698896a2ba8",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "restated_registration_same_day": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:whitehall-corporation",
+     "name": "Whitehall Corporation",
+     "path": "graph/company/company-whitehall-corporation-93523f01.json",
+     "edge_id": "edge:67f55079c826827b743ecb1980100f0fdb5a24b2c64a1535d066c2fd492b30d9",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "subsidiary_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:whitehall-corporation",
+     "name": "Whitehall Corporation",
+     "path": "graph/company/company-whitehall-corporation-93523f01.json",
+     "edge_id": "edge:7b9342c42a881070fcef9b8355391a4f9899aadd754475b6cf260901e9a0cde4",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 35,
+   "listed": 35,
+   "items": [
+    {
+     "id": "fact:AT01-F173",
+     "name": "alias_of",
+     "path": "graph/fact/36/fact-at01-f173-364ca640.json",
+     "edge_id": "edge:371c9ee5e1930454cbbaef69e1ab912156e66c4487254c5ba58216fadb2fad33",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:AT01-F338",
+     "name": "alias_of",
+     "path": "graph/fact/19/fact-at01-f338-19e39a9f.json",
+     "edge_id": "edge:9b757be805d0599ec9e20b1803cefcba9af221999917c1354899438c531e8436",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EORG-0972",
+     "name": "entity_number",
+     "path": "graph/fact/42/fact-eorg-0972-42059487.json",
+     "edge_id": "edge:94003a1dba8d9d528347493a5165a8b56cdd313117cd33abc2535f1d623629ba",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0973",
+     "name": "sos_status",
+     "path": "graph/fact/91/fact-eorg-0973-9102e3aa.json",
+     "edge_id": "edge:74463eaa746d597176c56e0d8a4786ea196e2f770c6dfaea8e7664e812499793",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0974",
+     "name": "entity_type",
+     "path": "graph/fact/a6/fact-eorg-0974-a6b11169.json",
+     "edge_id": "edge:08c41e064e10002c72e77b99143771214be2edd5aa58945383827d4446c5253a",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0975",
+     "name": "formation_date",
+     "path": "graph/fact/ba/fact-eorg-0975-ba845f56.json",
+     "edge_id": "edge:61e2f382ae16569920daf931b5e14d15c4dee0717d4a77ae5158094985b2f414",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0976",
+     "name": "principal_address",
+     "path": "graph/fact/10/fact-eorg-0976-109d2caf.json",
+     "edge_id": "edge:9e32bbddb142eb591fdf0c833f553e5d3a537bf0ab93a9be85262f26d1b626b4",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0977",
+     "name": "mailing_address",
+     "path": "graph/fact/2a/fact-eorg-0977-2a3f6bcf.json",
+     "edge_id": "edge:3a4deaadbccfac7354cfa4abbdb271b9815a0ffff362a41890dde987d9c17872",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0978",
+     "name": "agent_for_service",
+     "path": "graph/fact/e7/fact-eorg-0978-e7d81242.json",
+     "edge_id": "edge:8423fb0df28aeed14db8f048f331b56f044b5c64c808b303a6af8dc3482a7888",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0979",
+     "name": "agent_address",
+     "path": "graph/fact/5b/fact-eorg-0979-5b3fbbf5.json",
+     "edge_id": "edge:9fec7f2c23d8d49cb49be20507084ddda265154bfa9317bb7741afe4e2436510",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-2165",
+     "name": "entity_number",
+     "path": "graph/fact/32/fact-eorg-2165-3208868b.json",
+     "edge_id": "edge:8d0e63deb6a45b9ca6c4cefc8dad3f5508ef05b4e60c5c057859d1d99129d1b3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1481",
+     "name": "sos_entity_number",
+     "path": "graph/fact/4b/fact-f-s1481-4bf7afa7.json",
+     "edge_id": "edge:da3546b08f05b2c0a5dac41cbfa753bd1f0617dae085420e3438e9fcecb3df26",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1482",
+     "name": "sos_status",
+     "path": "graph/fact/aa/fact-f-s1482-aa408ec0.json",
+     "edge_id": "edge:1a229e9bd5a78f65812eed35aacad413018dc581bc14629ac1a51b561e7fddd8",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1483",
+     "name": "formation_date",
+     "path": "graph/fact/0c/fact-f-s1483-0cebc254.json",
+     "edge_id": "edge:8504e61d65fe5d4392aba152c056ad6b0d41e583de4de989b47afa2643371b05",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1484",
+     "name": "principal_address",
+     "path": "graph/fact/02/fact-f-s1484-025ca599.json",
+     "edge_id": "edge:f59078a102d2535a730752e359d200a66576cac74b94f1eff89d79e38c9d70e3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:116956121a4fcb0c7c2b0caf3afcc1b55d9fe87f8060974213da4aef42383c79",
+     "name": "fact:sha256:116956121a4fcb0c7c2b0caf3afcc1b55d9fe87f8060974213da4aef42383c79",
+     "path": "graph/fact/2e/fact-sha256-116956121a4fcb0c7c2b0caf3afcc1b55d9fe87f80609742-2e24a0f4.json",
+     "edge_id": "edge:4e58303040599297e877e0d11fa73c3b98384f9fba849219739b6d8a99df0668",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:1300c0b0330c6d5142ceadd684d5f9dd1afb567476fa3f773c0e09e74231df0c",
+     "name": "fact:sha256:1300c0b0330c6d5142ceadd684d5f9dd1afb567476fa3f773c0e09e74231df0c",
+     "path": "graph/fact/9b/fact-sha256-1300c0b0330c6d5142ceadd684d5f9dd1afb567476fa3f77-9b5f5eae.json",
+     "edge_id": "edge:905002c73dc79a8edf45378df055cae72b924208896aee8ccbd09ceefcadd24d",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:16ee7033790d4e021e62d54a553964af4673ca44d492fc8f54d0587035314e88",
+     "name": "fact:sha256:16ee7033790d4e021e62d54a553964af4673ca44d492fc8f54d0587035314e88",
+     "path": "graph/fact/ee/fact-sha256-16ee7033790d4e021e62d54a553964af4673ca44d492fc8f-ee119e5b.json",
+     "edge_id": "edge:f9fc4806f84f249b56d3060bb648cd1b313bafb99441fdb3b47756de161d54a7",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:29f80807ca81d822ca57203d87d23d8a854c2cd153aff7938610f96bb01996bb",
+     "name": "fact:sha256:29f80807ca81d822ca57203d87d23d8a854c2cd153aff7938610f96bb01996bb",
+     "path": "graph/fact/78/fact-sha256-29f80807ca81d822ca57203d87d23d8a854c2cd153aff793-787cd874.json",
+     "edge_id": "edge:d8c8c777e89eda2e174f110f77a4a718c321cec7aa8e1dfe1397a0c6c8eab15f",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:404d99ac852014f858f7bb554b45af61357242198dca44aeca0b8380a44d7c75",
+     "name": "fact:sha256:404d99ac852014f858f7bb554b45af61357242198dca44aeca0b8380a44d7c75",
+     "path": "graph/fact/b9/fact-sha256-404d99ac852014f858f7bb554b45af61357242198dca44ae-b919a260.json",
+     "edge_id": "edge:c1deab0a61d2c07a8785a7f04343192f745f13804bfa2c0bfd12bab1666783af",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:4230c616302cd1a9263407ef24ca7c552268c0a1e9b0db350423b2ccee17915d",
+     "name": "fact:sha256:4230c616302cd1a9263407ef24ca7c552268c0a1e9b0db350423b2ccee17915d",
+     "path": "graph/fact/0e/fact-sha256-4230c616302cd1a9263407ef24ca7c552268c0a1e9b0db35-0e5ca0d3.json",
+     "edge_id": "edge:2a010f4aa202dfcca2a6d468f2275909183147aed5b136b5a7909b05260e9873",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:56852a7183675ae0723e3f103814bab2767634c93c98fe6660a8a0d9c064bf89",
+     "name": "fact:sha256:56852a7183675ae0723e3f103814bab2767634c93c98fe6660a8a0d9c064bf89",
+     "path": "graph/fact/04/fact-sha256-56852a7183675ae0723e3f103814bab2767634c93c98fe66-04ab8d48.json",
+     "edge_id": "edge:c1af2905e3c97a715be2b7303dc575899699b17139483f1a1e1b9e8d2c8ad527",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:5fd9387c0de885ea0627f06fa9ba2116affdaa483a97931d8a0b9cb9e386c902",
+     "name": "fact:sha256:5fd9387c0de885ea0627f06fa9ba2116affdaa483a97931d8a0b9cb9e386c902",
+     "path": "graph/fact/bc/fact-sha256-5fd9387c0de885ea0627f06fa9ba2116affdaa483a97931d-bcb7f3a1.json",
+     "edge_id": "edge:dc37a54580d560acab34805810a14434d843bc3883e644274f0a8c1d5fb1e020",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:65ae298e1d7780030b29badfa1801b8c8f57c797025d52a1e835024c5ea97650",
+     "name": "fact:sha256:65ae298e1d7780030b29badfa1801b8c8f57c797025d52a1e835024c5ea97650",
+     "path": "graph/fact/53/fact-sha256-65ae298e1d7780030b29badfa1801b8c8f57c797025d52a1-53b7c7a1.json",
+     "edge_id": "edge:e58cf1e6417a7b3b5bd3019b75fa6b9b36f9e93a3a42b56dcd2c0dd4d8dac0d6",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:722bfad6f00112c65f4c0ed1061891bf83533ac50e9a19ae28f08b03f1a956d3",
+     "name": "fact:sha256:722bfad6f00112c65f4c0ed1061891bf83533ac50e9a19ae28f08b03f1a956d3",
+     "path": "graph/fact/9f/fact-sha256-722bfad6f00112c65f4c0ed1061891bf83533ac50e9a19ae-9fa0a978.json",
+     "edge_id": "edge:fbd98b8e951ddeb1765d9c2e0541c18b248b01e0831846fc7839a123b26f5870",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:88d36d98aabe5ccea26ed240d0dc9c8e5ceedbc33110ef8942b1d086c7920c1a",
+     "name": "fact:sha256:88d36d98aabe5ccea26ed240d0dc9c8e5ceedbc33110ef8942b1d086c7920c1a",
+     "path": "graph/fact/4c/fact-sha256-88d36d98aabe5ccea26ed240d0dc9c8e5ceedbc33110ef89-4cd7c790.json",
+     "edge_id": "edge:ff83771b364a63e4917e0f141557de30c6793bcc6d458e99d1710895f1c9ec6d",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:8b5a292a93d57ddd6472eaca18bdc9aa73d6b37c2b669d2921981cfa6f8690ea",
+     "name": "fact:sha256:8b5a292a93d57ddd6472eaca18bdc9aa73d6b37c2b669d2921981cfa6f8690ea",
+     "path": "graph/fact/46/fact-sha256-8b5a292a93d57ddd6472eaca18bdc9aa73d6b37c2b669d29-460f5144.json",
+     "edge_id": "edge:91ddc91123e87042e062bbb1e7f32d5f8d7509eaa978f949bc22028637d59b47",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:9d6a3c21116ebad49b462d2a9b3727a8327fa46ef48c363217887e73e0e2eac2",
+     "name": "incorporated",
+     "path": "graph/fact/17/fact-sha256-9d6a3c21116ebad49b462d2a9b3727a8327fa46ef48c3632-175696a8.json",
+     "edge_id": "edge:28083757edd4401883af676629e80fb39f22b97db83810e92aa9ca548cdd1710",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:sha256:a6b2f04a0d2584c2b9ad47ddba97eae4d0d7ec82afb1f9730e20af6d34d6c104",
+     "name": "fact:sha256:a6b2f04a0d2584c2b9ad47ddba97eae4d0d7ec82afb1f9730e20af6d34d6c104",
+     "path": "graph/fact/9d/fact-sha256-a6b2f04a0d2584c2b9ad47ddba97eae4d0d7ec82afb1f973-9d91ed24.json",
+     "edge_id": "edge:06a2c010013cef1102145b204a5eb4a2eff444c095693c5c7642c592bc1be081",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:b94d4ada4ed2523cf796c104fb834e5aaaddae21fe1e12853e9c2183caaf0ac1",
+     "name": "fact:sha256:b94d4ada4ed2523cf796c104fb834e5aaaddae21fe1e12853e9c2183caaf0ac1",
+     "path": "graph/fact/28/fact-sha256-b94d4ada4ed2523cf796c104fb834e5aaaddae21fe1e1285-28dd4c43.json",
+     "edge_id": "edge:bfe2dc9e8220951397a0b1396545cfe62d269641407bcc556af41f2e72be65e4",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:c73b95735500ad73f9ad1bb46cdc938e6fef728b8480a1022f66ea81fbac3a55",
+     "name": "fact:sha256:c73b95735500ad73f9ad1bb46cdc938e6fef728b8480a1022f66ea81fbac3a55",
+     "path": "graph/fact/36/fact-sha256-c73b95735500ad73f9ad1bb46cdc938e6fef728b8480a102-36cc5e3d.json",
+     "edge_id": "edge:384963bbc9c1d378e2998e184d6e1ed13c51c9e45e07e5ffd77c87a543d8da59",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:cf408ead1b54424e56ec6f84a752360303a329f76ac1a96ed5f956461d5d7783",
+     "name": "fact:sha256:cf408ead1b54424e56ec6f84a752360303a329f76ac1a96ed5f956461d5d7783",
+     "path": "graph/fact/4a/fact-sha256-cf408ead1b54424e56ec6f84a752360303a329f76ac1a96e-4a189895.json",
+     "edge_id": "edge:c76b584d77496a502a79d28fa5e5a094edc2d5106c71e31535b8abc22d6957c8",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:e92d303789bbed490361aa645a6261c63657134ead2f43499ad81962ae82be6c",
+     "name": "fact:sha256:e92d303789bbed490361aa645a6261c63657134ead2f43499ad81962ae82be6c",
+     "path": "graph/fact/98/fact-sha256-e92d303789bbed490361aa645a6261c63657134ead2f4349-98096f8f.json",
+     "edge_id": "edge:f51e91679259842346e1377d6d5b100811f9ffcee1fb121b199623768d323f39",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:ea908aaa1f759c81c56080a8ef3deefa9495ff626c4b3bd4dfd8c7c2771f2e71",
+     "name": "fact:sha256:ea908aaa1f759c81c56080a8ef3deefa9495ff626c4b3bd4dfd8c7c2771f2e71",
+     "path": "graph/fact/1b/fact-sha256-ea908aaa1f759c81c56080a8ef3deefa9495ff626c4b3bd4-1b37000e.json",
+     "edge_id": "edge:0c36f33f175091d30ea6c64241c9fdd194721471f3b4a0e21f27e12d4e1da34a",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:vm16-laneA-00249",
+     "name": "abc_license_search",
+     "path": "graph/fact/5e/fact-vm16-lanea-00249-5e137768.json",
+     "edge_id": "edge:bbf5ceefd8621f45c7a3dfe9d11366e79a30f5ee33791304ea119d0eed7cf02b",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "agent_for": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:christy-pestoni",
+     "name": "Christy Pestoni",
+     "path": "graph/person/9f/person-christy-pestoni-9f5ce7cc.json",
+     "edge_id": "edge:a8d105efaec7877b8138e0fa45a5151e40eb1ce42bfda6e45f4e4684cd47febe",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "assessed_liability": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:sf-bay-regional-water-board",
+     "name": "San Francisco Bay Regional Water Quality Control Board (Region 2)",
+     "path": "graph/agency/org-sf-bay-regional-water-board-f7835224.json",
+     "edge_id": "edge:f56a736c5de80cad75aab374f1e6d2f809169f50b76470f12e4c3885bc760409",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "co-respondent / site owner doing business as Clover Flat Land Fill Inc.": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "facility:clover-flat-landfill",
+     "name": "Clover Flat Landfill",
+     "path": "graph/facility/facility-clover-flat-landfill-9291ec23.json",
+     "edge_id": "edge:2c97ff18c6f3b1fd779e969f3d9d76a23bcf83b83f91166ac92114e86dc03d07",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "co_defendant": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clover-flat-landfill-inc",
+     "name": "Clover Flat Landfill, Inc. (incl. Clover Flat Resource Recovery Park)",
+     "path": "graph/company/company-clover-flat-landfill-inc-361636b6.json",
+     "edge_id": "edge:746cacb5573692db0c2c0f06ba51e7caa5ccf58fa6603136a8794cf8d2460f19",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "person:mary-anne-whitney",
+     "name": "Mary Anne Whitney",
+     "path": "graph/person/b0/person-mary-anne-whitney-b047f4ff.json",
+     "edge_id": "edge:28a76ed13a54cab1f8e1a07e6efd88bd3de172a95b51ca0ebdfaaa368a4e4a94",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:patrick-j-shea",
+     "name": "Patrick J. Shea",
+     "path": "graph/person/6a/person-patrick-j-shea-6aee0797.json",
+     "edge_id": "edge:147493790d95e7a48eba51123192959b0e4d4a981e45bc1f07c9dd1673d419e4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:ronald-j-mittelstaedt",
+     "name": "Ronald J. Mittelstaedt",
+     "path": "graph/person/73/person-ronald-j-mittelstaedt-736eea46.json",
+     "edge_id": "edge:ae57738549e5de32bbc273df781d3011e75724f8a62de6fae06d9ce897e298b3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:steve-peterson",
+     "name": "Steve Peterson",
+     "path": "graph/person/fe/person-steve-peterson-fe750cb2.json",
+     "edge_id": "edge:a5f622b6f5a5fd074f8583c598fead2c84bc6ce2431523a97ee74a0bd1b72a77",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "owned_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "facility:clover-flat-landfill",
+     "name": "Clover Flat Landfill",
+     "path": "graph/facility/facility-clover-flat-landfill-9291ec23.json",
+     "edge_id": "edge:7a738c0e38e2f3a91972913e286f84d98fdb739df77e99821a1873abd14da86a",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  },
+  "owns": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:whitehall-corporation",
+     "name": "Whitehall Corporation",
+     "path": "graph/company/company-whitehall-corporation-93523f01.json",
+     "edge_id": "edge:db488a1533e88873b643b7fbcc198ea57358e910e5c83c86e19fdce682af1536",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "parent of (wholly owned)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:whitehall-corporation",
+     "name": "Whitehall Corporation",
+     "path": "graph/company/company-whitehall-corporation-93523f01.json",
+     "edge_id": "edge:b09285cf4469619c01cff7c747f95beed60f9fbd1a33eb80967176a944f5dffc",
+     "evidence_status": "ALLEGATION"
+    }
+   ]
+  },
+  "president_ceo": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:steve-peterson",
+     "name": "Steve Peterson",
+     "path": "graph/person/fe/person-steve-peterson-fe750cb2.json",
+     "edge_id": "edge:11bc5aaf1e53a218719a5684d4b2a7cadfaa861ce7812124d18c286667f59382",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  },
+  "president_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:sylvia-pestoni",
+     "name": "Sylvia Pestoni",
+     "path": "graph/person/c6/person-sylvia-pestoni-c610868e.json",
+     "edge_id": "edge:e0041c6f0eb5b689263d1a06f6f24c173a84ad286f41141332f0f7f6d486fc7c",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:corporation-service-company-which-will-do-business-in-california-as-csc-lawyers-incorporating-serv",
+     "name": "Corporation Service Company Which Will Do Business In California As Csc - Lawyers Incorporating Serv",
+     "path": "graph/company/company-corporation-service-company-which-will-do-business-i-f2e8732a.json",
+     "edge_id": "edge:fd3f28a9f10fe5991d6a2b4dc7f7bc38899d3efc0f8a924fed668984510a6009",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "respondent in Order R2-2022-1018": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:regional-water-quality-control-board",
+     "name": "Regional Water Quality Control Board",
+     "path": "graph/agency/agency-regional-water-quality-control-board-7ccbd5ea.json",
+     "edge_id": "edge:9fe0cbeab5b18a4e613095f275fbea3f26c04391ff13fb2319a3843ccd2160b2",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "settled_with": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "case:napa-da-v-vista-cflf",
+     "name": "Napa County DA v. Vista Corporation and Clover Flat Land Fill Inc. (Napa Superior Court)",
+     "path": "graph/case/case-napa-da-v-vista-cflf-5cc38889.json",
+     "edge_id": "edge:86e3a7b8703ae3fcaa0bdf982016e70844cdf64cb2bc612e88dd4d2721759947",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "sued": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county-district-attorney-s-office",
+     "name": "Napa County District Attorney's Office",
+     "path": "graph/agency/agency-napa-county-district-attorney-s-office-f16f28a7.json",
+     "edge_id": "edge:7549bf8dbce58ae38d3ba20f266fc74e72cefe5a98dfaccc7fdf06d3208398dc",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "sues": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "case:hernandez-v-clover-flat-3-24-cv-07490",
+     "name": "Hernandez et al. v. Clover Flat Land Fill Inc. et al., N.D. Cal. Case 3:24-cv-07490",
+     "path": "graph/case/case-hernandez-v-clover-flat-3-24-cv-07490-364f97a4.json",
+     "edge_id": "edge:8c26fee0f494ab14c76d24aa288ecc5e227e05efcdd60e735fcf3c6ea30fb5b0",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

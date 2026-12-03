@@ -1,0 +1,169 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "entity-community-action-napa-valley",
+ "type": "entity",
+ "name": "Community Action Napa Valley",
+ "md": "graph/entity/entity-community-action-napa-valley-52fd5eb9.md",
+ "json": "graph/entity/entity-community-action-napa-valley-52fd5eb9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/entity/entity-community-action-napa-valley-52fd5eb9.json",
+ "aliases": [
+  "Community Action of Napa Valley (CANV)",
+  "org:community-action-napa-valley",
+  "org:community-action-of-napa-valley"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "entity-community-action-napa-valley",
+  "kind": "entity",
+  "name": "Community Action Napa Valley",
+  "props": {
+   "benefit_received": "CDBG-funded programming proceeded without his vote",
+   "connection_grade": "PRIMARY (city minutes)",
+   "decisions_benefited": "D43 (CDBG funds proceeded over his recusal, 2013)",
+   "entity_type": "Nonprofit",
+   "merged_alias_ids": [
+    "org:community-action-of-napa-valley",
+    "org:community-action-napa-valley",
+    "Community Action of Napa Valley (CANV)"
+   ],
+   "notes": "His nonprofit-board recusal pattern predates the Board of Supervisors by two years.",
+   "owner_or_parent": "Nonprofit; no parent documented",
+   "ownership_source": "pedroza-votes/lane6 (minutes)",
+   "pedroza_connection_documented": "HE was a current board member — the stated basis of both 2013 recusals (CDBG plan; Gasser loan)",
+   "props": {
+    "identified_via": "title-extraction",
+    "source": "vm04-beneficiaries"
+   },
+   "source": "war_room_beneficiary_owners"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:952",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "entity",
+  "visibility": "public"
+ },
+ "out": {
+  "funded_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:city-of-napa + agency:napa-bos",
+     "name": "agency:city-of-napa + agency:napa-bos",
+     "path": "graph/agency/agency-city-of-napa-agency-napa-bos-defbbbc6.json",
+     "edge_id": "edge:b80cee75a1663818150c7ecc6b0f313cfb07d01cf22edbd1eca5c65ba117bbf5",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "benefited_from": {
+   "count": 12,
+   "listed": 12,
+   "items": [
+    {
+     "id": "matter:2013-08-06-hist-9181-7c493d86",
+     "name": "matter:2013-08-06-hist-9181-7c493d86",
+     "path": "graph/matter/21/matter-2013-08-06-hist-9181-7c493d86-2128238d.json",
+     "edge_id": "edge:e289c6de95409fbe11f72c589cebb21c7e2fdc1f0b2437f2528a03db8c108dd2",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "matter:2013-11-05-hist-9674-769bde95",
+     "name": "matter:2013-11-05-hist-9674-769bde95",
+     "path": "graph/matter/14/matter-2013-11-05-hist-9674-769bde95-14b8e9d7.json",
+     "edge_id": "edge:2695415cf9fdc04f7e0d900c97a425ab3a776c8459e2f03055057e5e8a636021",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "matter:2014-08-05-hist-10934-33b140e5",
+     "name": "matter:2014-08-05-hist-10934-33b140e5",
+     "path": "graph/matter/04/matter-2014-08-05-hist-10934-33b140e5-0432125d.json",
+     "edge_id": "edge:8b7f88708042e0ed876df39beae0b1048981b872915b230a727262b08d8e2a40",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "matter:2015-02-10-6b-f82100cc",
+     "name": "matter:2015-02-10-6b-f82100cc",
+     "path": "graph/matter/35/matter-2015-02-10-6b-f82100cc-35a4e79a.json",
+     "edge_id": "edge:0aa666121cbd2d11966ac6848e78fcc3e4d3e416f368ceb19ba36dff94aca5fa",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2015-06-02-6e-fde5bc39",
+     "name": "matter:2015-06-02-6e-fde5bc39",
+     "path": "graph/matter/12/matter-2015-06-02-6e-fde5bc39-12e28bbd.json",
+     "edge_id": "edge:3e3b7ebdc001e00b3670c584ae81b2350bdeae05608d099fa055a2667486b66d",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2017-06-20-6s-3efe4369",
+     "name": "matter:2017-06-20-6s-3efe4369",
+     "path": "graph/matter/99/matter-2017-06-20-6s-3efe4369-9928cb5c.json",
+     "edge_id": "edge:973225896b6b995208d197fdc3f5f0e7850c5fe5ec99c890683977bcd323e7fd",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "matter:2017-08-01-6G",
+     "name": "matter:2017-08-01-6G",
+     "path": "graph/matter/1f/matter-2017-08-01-6g-1f76a403.json",
+     "edge_id": "edge:f6610aa5fa1332fdb504c08956eb3ff4f6636cf91f1ee841879177eaadecdb38",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "matter:2018-04-10-6j-dc49a554",
+     "name": "matter:2018-04-10-6j-dc49a554",
+     "path": "graph/matter/0c/matter-2018-04-10-6j-dc49a554-0c5b8f9f.json",
+     "edge_id": "edge:0ab9aaa9aacfd71b4fa5b5f04bc7a887479e79f5f4c58399d29bedde361c95c1",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "matter:2018-08-14-6H",
+     "name": "matter:2018-08-14-6H",
+     "path": "graph/matter/2a/matter-2018-08-14-6h-2ac3174c.json",
+     "edge_id": "edge:11859a6ccfa0f0093c874a0109cb69c60a92258a55d5f1687c9a23326ee54679",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "matter:2019-06-04-6J",
+     "name": "matter:2019-06-04-6J",
+     "path": "graph/matter/1b/matter-2019-06-04-6j-1b7d7655.json",
+     "edge_id": "edge:db12aa5d85b3a6a023a945c4b66dcf161532b896a81b2bef52bd3c41dc7540c7",
+     "evidence_status": "title-hit"
+    },
+    {
+     "id": "matter:2020-06-23-10D",
+     "name": "matter:2020-06-23-10D",
+     "path": "graph/matter/22/matter-2020-06-23-10d-225768eb.json",
+     "edge_id": "edge:2053e1743c80d69ba9dcd46a90e7e663bfcc6b53cee8c01fd8f635fe18b6192c",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "matter:2020-10-20-6Y",
+     "name": "matter:2020-10-20-6Y",
+     "path": "graph/matter/82/matter-2020-10-20-6y-82fe17c1.json",
+     "edge_id": "edge:13814f851c7f917deb9396876649f44735be4f09e0ade7ee47b7abf633923a5c",
+     "evidence_status": "title-verified"
+    }
+   ]
+  },
+  "parent organization": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:napa-valley-food-bank",
+     "name": "Napa Valley Food Bank",
+     "path": "graph/organization/24/organization-napa-valley-food-bank-2435fc0e.json",
+     "edge_id": "edge:00c9b3cbefaef0d9ba7f53c98e99530eca1565459d0a3cfad9a0320566d2cf68",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ }
+}

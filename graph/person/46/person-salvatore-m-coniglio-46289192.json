@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:salvatore-m-coniglio",
+ "type": "person",
+ "name": "Salvatore M Coniglio",
+ "md": "graph/person/46/person-salvatore-m-coniglio-46289192.md",
+ "json": "graph/person/46/person-salvatore-m-coniglio-46289192.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/46/person-salvatore-m-coniglio-46289192.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:salvatore-m-coniglio",
+  "kind": "person",
+  "name": "Salvatore M Coniglio",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9917",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:recology-sonoma-marin",
+     "name": "Recology Sonoma Marin",
+     "path": "graph/company/company-recology-sonoma-marin-38b2716a.json",
+     "edge_id": "edge:607f7a4ccb0469fe3559ee43a446f2f3a1bb4ebc3ccb6c875718f21acae9784b",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01165",
+     "name": "officer_of",
+     "path": "graph/fact/dc/fact-eppl-01165-dc839991.json",
+     "edge_id": "edge:29f4397b6002da862001b700469fa8506d6f4d114c61d4ef17b93840f1ad0ad6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01166",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/97/fact-eppl-01166-97ca95ce.json",
+     "edge_id": "edge:1bc216b3490c9c6792556def353b61aad5ff15fea5041dc3a8ad7ccfe2ed0ce8",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1622",
+     "name": "officer_of",
+     "path": "graph/fact/d4/fact-f-s1622-d4fe7230.json",
+     "edge_id": "edge:650b2ca5886574b159d4b429cc5a6f33fba36a2c57defe4a4a8ca41647acd6ba",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1623",
+     "name": "officer_of",
+     "path": "graph/fact/84/fact-f-s1623-847cb819.json",
+     "edge_id": "edge:316ded622e0a3c1acceeea77591745e1a5f080fe185545f82dab605d93bc4e4c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

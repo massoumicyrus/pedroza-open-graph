@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00785",
+ "type": "fact",
+ "name": "calag_field_record_version",
+ "md": "graph/fact/fb/fact-r2eperm-00785-fb8a2433.md",
+ "json": "graph/fact/fb/fact-r2eperm-00785-fb8a2433.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/fb/fact-r2eperm-00785-fb8a2433.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00785",
+  "name": "calag_field_record_version",
+  "observed_at": "2023-09-01",
+  "predicate": "calag_field_record_version",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13433",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 7E-1 CIRCLE R RANCH; permit 2800981; permittee MICHAEL WOLF VINEYARD SER.; permit_yr 2023; status Revised; version 4; effective 2023-09-01; expiry 2023-12-31; reported size 53 ACRES; geometry calc_acres 52.87248534; crop GRAPE, WINE; location 3683 ATLAS PEAK RD; permit_num_site_id 28009817E-1; pk_permit 1178205; pk_site_id 12630184",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800981' AND site_id='7E-1'; pk_permit 1178205 (live fetch 2026-11-16)",
+  "subject": "site:7E-1-CIRCLE-R-RANCH",
+  "text": "site 7E-1 CIRCLE R RANCH; permit 2800981; permittee MICHAEL WOLF VINEYARD SER.; permit_yr 2023; status Revised; version 4; effective 2023-09-01; expiry 2023-12-31; reported size 53 ACRES; geometry calc_acres 52.87248534; crop GRAPE, WINE; location 3683 ATLAS PEAK RD; permit_num_site_id 28009817E-1; pk_permit 1178205; pk_site_id 12630184",
+  "type": "fact",
+  "value": {
+   "date": "2023-09-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00785",
+   "object": "site 7E-1 CIRCLE R RANCH; permit 2800981; permittee MICHAEL WOLF VINEYARD SER.; permit_yr 2023; status Revised; version 4; effective 2023-09-01; expiry 2023-12-31; reported size 53 ACRES; geometry calc_acres 52.87248534; crop GRAPE, WINE; location 3683 ATLAS PEAK RD; permit_num_site_id 28009817E-1; pk_permit 1178205; pk_site_id 12630184",
+   "predicate": "calag_field_record_version",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800981' AND site_id='7E-1'; pk_permit 1178205 (live fetch 2026-11-16)",
+   "subject": "site:7E-1-CIRCLE-R-RANCH"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:7E-1-CIRCLE-R-RANCH",
+     "name": "site:7E-1-CIRCLE-R-RANCH",
+     "path": "graph/site/site-7e-1-circle-r-ranch-a974b886.json",
+     "edge_id": "edge:891dc615df76d2fdf46f72fd31451e435503fc0779392c900969e58078b325f1",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

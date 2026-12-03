@@ -1,0 +1,48 @@
+# matter, group 60
+
+44 objects.
+
+- [Adopt a Resolution to amend Napa County Policy Manual Part I: Section 37C-2, Management Compensation Plan - Management Non-Classified, effective October 28, 202](matter-2024-02-06-24-160-d3906928-6026c931.md) `matter:2024-02-06-24-160-d3906928`
+- [Amend the Classification Specification and Title for the Class of Purchasing Agent](matter-2014-06-03-hist-10942-95a291de-60f7bd2d.md) `matter:2014-06-03-hist-10942-95a291de`
+- [Auditor-Controller requests adoption of a resolution authorizing the implementation of the Teeter Plan as follows: 1. Authorize the issuance of a promissory not](matter-2022-08-23-22-1560-5afce841-602868ee.md) `matter:2022-08-23-22-1560-5afce841`
+- [Auditor-Controller requests authorization to accept a reimbursement grant from Innovate Your State, in the amount of $18,000 to offset the purchase and implemen](matter-2015-08-11-6u-0a025a95-605b514e.md) `matter:2015-08-11-6u-0a025a95`
+- [CALIFORNIA INTEGRATED WASTE MANAGEMENT ACT DISCUSSION AND POSSIBLE ACTION: Staff to provide an update on the status of activities relevant to the Act.](matter-2023-02-06-23-0154-54123440-60b81e46.md) `matter:2023-02-06-23-0154-54123440`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 210194B with Lexipol, LLC to increase the ](matter-2023-06-27-23-1164-c961d4a5-603e1ab5.md) `matter:2023-06-27-23-1164-c961d4a5`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Amendment No. 3 to revenue Agreement No. 180023B with the Napa County Offic](matter-2020-05-19-6a-60e889a8-6042a6ad.md) `matter:2020-05-19-6a-60e889a8`
+- [Clerk of the Board and County Counsel request approval of recently amended conflict of interest codes for various local agencies.](matter-2016-12-20-6z-71fc530f-6059598a.md) `matter:2016-12-20-6z-71fc530f`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the July 20, 2021 and January 4, 2022 meetings.](matter-2022-02-01-22-22-aa7f15ea-6044c2a5.md) `matter:2022-02-01-22-22-aa7f15ea`
+- [Commissioner Appreciation for Cindy Watter](matter-2014-08-05-hist-11267-c6a172e2-60736c4f.md) `matter:2014-08-05-hist-11267-c6a172e2`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: Francisco Guerreravega, et al. v. City of Napa, et al., (Nap](matter-2015-02-03-15a-561e9368-603fd60a.md) `matter:2015-02-03-15a-561e9368`
+- [County Executive Officer requests appointment of the following applicants to the First 5 Napa County Children and Families Commission with the terms of office t](matter-2018-08-28-6y-a44ece78-600ebf39.md) `matter:2018-08-28-6y-a44ece78`
+- [County Executive Officer/Purchasing Agent and County Fire Chief request the following: 1. Declare safety equipment, none which are fixed assets, as surplus and ](matter-2015-03-03-6o-14764af5-60b15bf8.md) `matter:2015-03-03-6o-14764af5`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-14-6e-c33ff069-60e37932.md) `matter:2016-06-14-6e-c33ff069`
+- [Director of Health and Human Services requests the following actions: Authorization for the](matter-2016-04-19-6i-b0f6bcae-60d28a96.md) `matter:2016-04-19-6i-b0f6bcae`
+- [Director of Human Resources and Director of Health and Human Services request adoption of a resolution amending the Table and Index of Classes, Departmental All](matter-2015-03-24-6n-89c70722-60191950.md) `matter:2015-03-24-6n-89c70722`
+- [Director of Public Works requests adoption of a resolution authorizing the filing of an application for $1,400 of funding from the Bicycle Rack Voucher Program,](matter-2015-02-03-6c-c75f447d-6023e83a.md) `matter:2015-02-03-6c-c75f447d`
+- [Director of Public Works requests adoption of a Resolution authorizing the filing of an application, acceptance of allocation of funds, and execution of a grant](matter-2022-08-09-22-1548-bfe7e72e-6000a457.md) `matter:2022-08-09-22-1548-bfe7e72e`
+- [District staff to present an update on the Flood Project.](matter-2022-10-04-22-1804-5200854a-6090fe2b.md) `matter:2022-10-04-22-1804-5200854a`
+- [matter:2015-04-21-6o-30d0ca3c](matter-2015-04-21-6o-30d0ca3c-60379161.md) `matter:2015-04-21-6o-30d0ca3c`
+- [matter:2016-11-08-3A](matter-2016-11-08-3a-600cd03b.md) `matter:2016-11-08-3A`
+- [matter:2016-12-13-9A](matter-2016-12-13-9a-60687f92.md) `matter:2016-12-13-9A`
+- [matter:2017-09-26-6G](matter-2017-09-26-6g-60d1ac82.md) `matter:2017-09-26-6G`
+- [matter:2017-12-19-6R](matter-2017-12-19-6r-60164e7b.md) `matter:2017-12-19-6R`
+- [matter:2018-03-20-10G](matter-2018-03-20-10g-6073e562.md) `matter:2018-03-20-10G`
+- [matter:2018-04-10-6p-126e7c5c](matter-2018-04-10-6p-126e7c5c-605ac319.md) `matter:2018-04-10-6p-126e7c5c`
+- [matter:2018-05-22-6F](matter-2018-05-22-6f-60ea8a45.md) `matter:2018-05-22-6F`
+- [matter:2019-01-08-6I](matter-2019-01-08-6i-6086e5c7.md) `matter:2019-01-08-6I`
+- [matter:2019-05-14-6J](matter-2019-05-14-6j-60034a1b.md) `matter:2019-05-14-6J`
+- [matter:2019-06-18-6J](matter-2019-06-18-6j-60ce327d.md) `matter:2019-06-18-6J`
+- [matter:2019-08-27-9B](matter-2019-08-27-9b-604c5ad9.md) `matter:2019-08-27-9B`
+- [matter:2019-09-24-6R](matter-2019-09-24-6r-60a7ec6a.md) `matter:2019-09-24-6R`
+- [matter:2020-07-14-6R](matter-2020-07-14-6r-602b65c1.md) `matter:2020-07-14-6R`
+- [matter:2023-01-24-22-2325](matter-2023-01-24-22-2325-6088fdfa.md) `matter:2023-01-24-22-2325`
+- [matter:2024-05-07-24-731-34dba62a](matter-2024-05-07-24-731-34dba62a-6040c74c.md) `matter:2024-05-07-24-731-34dba62a`
+- [matter:2024-07-23-24-1177](matter-2024-07-23-24-1177-6043cdad.md) `matter:2024-07-23-24-1177`
+- [matter:2026-03-10-26-282](matter-2026-03-10-26-282-60b60689.md) `matter:2026-03-10-26-282`
+- [Medical Marijuana Dispensary Ordinance Moratorium Expiration](matter-2013-08-20-hist-9322-1f0087e6-60eb4fa5.md) `matter:2013-08-20-hist-9322-1f0087e6`
+- [Presentation of a proclamation to Jon Gjestvang, Chief Information Officer, declaring October 2023 as “Cybersecurity Awareness Month” in Napa County.](matter-2023-10-10-23-1621-4748c077-60149d4c.md) `matter:2023-10-10-23-1621-4748c077`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer](matter-2024-04-09-24-547-11949efb-60124067.md) `matter:2024-04-09-24-547-11949efb`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Fire Administrator](matter-2024-12-03-24-1952-fb7f3d16-60e247d5.md) `matter:2024-12-03-24-1952-fb7f3d16`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Auditor-Controller requests adoption of the resolution adopting the recommended budget for the Napa County In-Home Supportive](matter-2021-06-22-21-541-da52596a-6025bb2c.md) `matter:2021-06-22-21-541-da52596a`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2015-08-11-9f-85c1d1d7-6088799a.md) `matter:2015-08-11-9f-85c1d1d7`
+- [SET MATTER 8:00 AM CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Katina Davis, et al. v. Napa County](matter-2023-01-24-23-0130-c8478fa5-60b33ab5.md) `matter:2023-01-24-23-0130-c8478fa5`

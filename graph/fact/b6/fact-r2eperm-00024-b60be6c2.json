@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00024",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/b6/fact-r2eperm-00024-b60be6c2.md",
+ "json": "graph/fact/b6/fact-r2eperm-00024-b60be6c2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b6/fact-r2eperm-00024-b60be6c2.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00024",
+  "name": "calag_site_latest_record",
+  "observed_at": "2025-12-02",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12672",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 5A-1 STRAUSS VINEYARDS; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2025; status Revised; version 8; effective 2025-12-02; expiry 2025-12-31; reported size 11 ACRES; geometry calc_acres 13.92463709; crop GRAPE, WINE; location 1881 MT VEEDER ROAD; permit_num_site_id 28000455A-1; pk_permit 1268415; pk_site_id 14219373; version rows in service for this site: 29",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='5A-1' (latest of 29 version rows, live fetch 2026-11-16)",
+  "subject": "site:5A-1-STRAUSS-VINEYARDS",
+  "text": "site 5A-1 STRAUSS VINEYARDS; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2025; status Revised; version 8; effective 2025-12-02; expiry 2025-12-31; reported size 11 ACRES; geometry calc_acres 13.92463709; crop GRAPE, WINE; location 1881 MT VEEDER ROAD; permit_num_site_id 28000455A-1; pk_permit 1268415; pk_site_id 14219373; version rows in service for this site: 29",
+  "type": "fact",
+  "value": {
+   "date": "2025-12-02",
+   "grade": "RECORD",
+   "id": "R2EPERM-00024",
+   "object": "site 5A-1 STRAUSS VINEYARDS; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2025; status Revised; version 8; effective 2025-12-02; expiry 2025-12-31; reported size 11 ACRES; geometry calc_acres 13.92463709; crop GRAPE, WINE; location 1881 MT VEEDER ROAD; permit_num_site_id 28000455A-1; pk_permit 1268415; pk_site_id 14219373; version rows in service for this site: 29",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='5A-1' (latest of 29 version rows, live fetch 2026-11-16)",
+   "subject": "site:5A-1-STRAUSS-VINEYARDS"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:5A-1-STRAUSS-VINEYARDS",
+     "name": "site:5A-1-STRAUSS-VINEYARDS",
+     "path": "graph/site/site-5a-1-strauss-vineyards-3a3b45b4.json",
+     "edge_id": "edge:d3cbfcff1bf1ad6aa7a4e02a8690c3c55c690a6cc95877715d1bd2392cd5d531",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

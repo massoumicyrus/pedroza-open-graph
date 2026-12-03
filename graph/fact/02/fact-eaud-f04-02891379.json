@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EAUD-F04",
+ "type": "fact",
+ "name": "city_sb1383_amendment",
+ "md": "graph/fact/02/fact-eaud-f04-02891379.md",
+ "json": "graph/fact/02/fact-eaud-f04-02891379.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/02/fact-eaud-f04-02891379.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY-CITY",
+  "id": "fact:EAUD-F04",
+  "name": "city_sb1383_amendment",
+  "observed_at": "2023-04-18",
+  "predicate": "city_sb1383_amendment",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2092",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "City Council 2023-04-18 adopted SB 1383 amendment; city term through 2031-12-31",
+  "src": "http://www.CityofNapa.org/CivicSend/ViewMessage/message/200779 | City news item",
+  "subject": "company:napa-recycling-waste-services",
+  "text": "City Council 2023-04-18 adopted SB 1383 amendment; city term through 2031-12-31",
+  "type": "fact",
+  "value": {
+   "date": "2023-04-18",
+   "grade": "PRIMARY-CITY",
+   "id": "EAUD-F04",
+   "object": "City Council 2023-04-18 adopted SB 1383 amendment; city term through 2031-12-31",
+   "predicate": "city_sb1383_amendment",
+   "source": "http://www.CityofNapa.org/CivicSend/ViewMessage/message/200779 | City news item",
+   "subject": "company:nrws"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:napa-recycling-waste-services",
+     "name": "Napa Recycling & Waste Services",
+     "path": "graph/company/company-napa-recycling-waste-services-ed55b611.json",
+     "edge_id": "edge:312b0f308176a796ef3a218092398cb4c9d1e18e8361007e90da1509d31bd09f",
+     "evidence_status": "PRIMARY-CITY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

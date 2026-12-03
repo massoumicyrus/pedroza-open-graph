@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01066",
+ "type": "fact",
+ "name": "schedule_A_line",
+ "md": "graph/fact/8c/fact-emny-01066-8c1972a4.md",
+ "json": "graph/fact/8c/fact-emny-01066-8c1972a4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8c/fact-emny-01066-8c1972a4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01066",
+  "name": "schedule_A_line",
+  "observed_at": "2022-10-04",
+  "predicate": "schedule_A_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3868",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Murray, Michael | $500.0 | Tran_ID INC47 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | napa-residents_460-A_2022.xlsx period A Sch A Tran_ID INC47",
+  "subject": "committee:1454118",
+  "text": "Murray, Michael | $500.0 | Tran_ID INC47 |",
+  "type": "fact",
+  "value": {
+   "date": "2022-10-04",
+   "grade": "PRIMARY",
+   "id": "EMNY-01066",
+   "object": "Murray, Michael | $500.0 | Tran_ID INC47 |",
+   "predicate": "schedule_A_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | napa-residents_460-A_2022.xlsx period A Sch A Tran_ID INC47",
+   "subject": "committee:1454118"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:bb2303578375093aeeda26bba8e36ec5c8c584d2fa19a73b80e96ba48f418e1e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

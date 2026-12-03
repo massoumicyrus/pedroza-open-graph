@@ -1,0 +1,45 @@
+# matter, group a2
+
+41 objects.
+
+- [10:00AM County Executive Officer requests that the Board receive a report from the County's federal legislative advocate, Steven Palmer, Vice President of Van S](matter-2017-01-24-9e-f05183d8-a257282b.md) `matter:2017-01-24-9e-f05183d8`
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2020-12-15-9g-aa49936c-a261fe52.md) `matter:2020-12-15-9g-aa49936c`
+- [Adopt a Resolution to amend the Departmental Allocation List for the Probation Department with net decrease to full-time equivalents, effective November 12, 202](matter-2024-11-12-24-1842-68c7d44d-a2d6e065.md) `matter:2024-11-12-24-1842-68c7d44d`
+- [Adopt and approve a temporary office closure on Thursday, September 19, 2024, from 11:00 a.m. to 2:00 p.m. for a department-wide team building, professional dev](matter-2024-08-20-24-1394-1906f177-a24a53e6.md) `matter:2024-08-20-24-1394-1906f177`
+- [Approve and authorize Agreement No. 250152B with the City of St. Helena through June 30, 2025 with four additional one year extensions to provide prevention and](matter-2024-09-10-24-1383-44e3ddf3-a2b05e50.md) `matter:2024-09-10-24-1383-44e3ddf3`
+- [Approve and authorize Amendment No. 1 to Agreement No. 240306B (LBRID) with GHD, Inc. for a new maximum of $186,071 to finalize design of the Lake Berryessa Res](matter-2024-07-23-24-1254-d1cf51bb-a20273d5.md) `matter:2024-07-23-24-1254-d1cf51bb`
+- [Assessor-Recorder-County Clerk in his capacity as ex-officio Registrar of Voters requests that the Board declare elected those persons under its jurisdiction ba](matter-2022-12-13-22-2174-0a0bf687-a20ca3fc.md) `matter:2022-12-13-22-2174-0a0bf687`
+- [Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the Napa Valley Tourism Improvement District Annual Report for the fi](matter-2021-06-08-21-408-692c50b7-a2118498.md) `matter:2021-06-08-21-408-692c50b7`
+- [Chief Information Officer and Director of Library Services and Community Outreach request the following actions related to the implementation of broadband solut](matter-2021-05-04-21-154-bcc3691f-a23b20ec.md) `matter:2021-05-04-21-154-bcc3691f`
+- [City of Napa 2014 Biennial Conflict of Interest Code Update,,,,,,,,,](matter-2014-11-18-hist-11456-782fcfa5-a219e0d5.md) `matter:2014-11-18-hist-11456-782fcfa5`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the October 10, 2023 meeting.](matter-2023-11-07-23-1751-888c1801-a297bf64.md) `matter:2023-11-07-23-1751-888c1801`
+- [Closeout of Napa Valley Corporate Park Reassessment District No. 1997-1.](matter-2014-05-20-hist-10554-aee1fda0-a2a05c23.md) `matter:2014-05-20-hist-10554-aee1fda0`
+- [County Counsel and the Napa County Deferred Compensation Board of Control recommend adoption of a resolution amending and restating the Napa County 457 Deferred](matter-2016-12-20-6aa-d9c16529-a260d65e.md) `matter:2016-12-20-6aa-d9c16529`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign certification statements with Department of Hea](matter-2023-10-10-23-1568-ab1bec55-a296e458.md) `matter:2023-10-10-23-1568-ab1bec55`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Agreement No. 220326B for the Acceptance of a Real-time Allot](matter-2022-05-17-22-939-afb8425d-a2e94cfc.md) `matter:2022-05-17-22-939-afb8425d`
+- [Director of Housing and Intergovernmental Affairs requests authorization for the Chair to sign a petition endorsing the Downtown Napa Property Business Improvem](matter-2015-03-24-6m-8c5b1094-a286b11a.md) `matter:2015-03-24-6m-8c5b1094`
+- [Director of Human Resources and Director of Health and Human Services request adoption of a resolution amending the Departmental Allocation List for the Operati](matter-2016-11-22-6r-e0729630-a2c114a4.md) `matter:2016-11-22-6r-e0729630`
+- [Director of Human Resources to recognize County employees with 30 or more years of service.](matter-2023-01-24-23-0129-273a4b5d-a23edd7e.md) `matter:2023-01-24-23-0129-273a4b5d`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the Chair to sign an agreement with the Napa County Resourc](matter-2018-07-24-6b-bc577a9d-a28ec70d.md) `matter:2018-07-24-6b-bc577a9d`
+- [Director of Public Works requests discussion and possible direction on the status of Old Howell Mountain Road.](matter-2020-11-17-10a-683f534c-a29ab507.md) `matter:2020-11-17-10a-683f534c`
+- [Director of Public Works requests the approval of plans and specifications for the “Napa County Airport Terminal Area Redevelopment Phase One Project,” PW 23-29](matter-2023-06-06-23-0902-f072c62a-a2083308.md) `matter:2023-06-06-23-0902-f072c62a`
+- [Director of Public Works requests the following: 1. Award of the contract for the Silverado Trail Paving Phase K Project, RDS 20-03A to O.C. Jones & Sons, Inc. ](matter-2021-07-20-21-617-42b6e64d-a2cab72e.md) `matter:2021-07-20-21-617-42b6e64d`
+- [DirectorofPublicWorksrequeststhefollowingactionsforthe2017NapaFire Complex Tree Debris Removal - East, North, and West respectively (Activities): 1 . Award of t](matter-2018-04-10-6t-e174294e-a25af426.md) `matter:2018-04-10-6t-e174294e`
+- [District Manager requests approval of an authorization for the Chair to sign a Certificate of Burial Right to an Interment Plot for Stephanie Scribner in Block ](matter-2022-10-18-22-1850-c24eedd6-a2271517.md) `matter:2022-10-18-22-1850-c24eedd6`
+- [Fiscal Year 2013-14 Second Quarter Report](matter-2014-02-18-hist-10028-07987872-a224f29c.md) `matter:2014-02-18-hist-10028-07987872`
+- [FUTURE AGENDA ITEMS DISCUSSION ITEM: Discussion of any items Board members wish to have addressed at a future meeting date.](matter-2024-12-16-24-2104-f784f5fd-a2839136.md) `matter:2024-12-16-24-2104-f784f5fd`
+- [Levy Assessments for 2014/2015 in the Napa Parking & Business Improvement Area 1, Benefit Zone 1 (2005)](matter-2014-06-17-hist-10665-29f58deb-a22c2970.md) `matter:2014-06-17-hist-10665-29f58deb`
+- [matter:2017-05-09-6A](matter-2017-05-09-6a-a2bad562.md) `matter:2017-05-09-6A`
+- [matter:2017-05-16-6C](matter-2017-05-16-6c-a2d4f8ae.md) `matter:2017-05-16-6C`
+- [matter:2018-01-23-6C](matter-2018-01-23-6c-a24a4326.md) `matter:2018-01-23-6C`
+- [matter:2018-05-22-11B](matter-2018-05-22-11b-a2dd1bcc.md) `matter:2018-05-22-11B`
+- [matter:2018-05-22-6I](matter-2018-05-22-6i-a2ea34b4.md) `matter:2018-05-22-6I`
+- [matter:2019-02-26-6N](matter-2019-02-26-6n-a2873649.md) `matter:2019-02-26-6N`
+- [matter:2019-10-22-6V](matter-2019-10-22-6v-a2fbd42a.md) `matter:2019-10-22-6V`
+- [matter:2019-11-12-6V](matter-2019-11-12-6v-a237c4a5.md) `matter:2019-11-12-6V`
+- [matter:2023-02-28-23-0251](matter-2023-02-28-23-0251-a2b1dcda.md) `matter:2023-02-28-23-0251`
+- [Proclamation honoring American Canyon Mayor Leon Garcia for his years of service. (No Fiscal Impact)](matter-2024-12-03-24-2058-0edaf38c-a25e7d8b.md) `matter:2024-12-03-24-2058-0edaf38c`
+- [PUBLIC HEARING - Napa River/Napa Creek Flood Control Project, Flood Walls North of the Bypass Conduct a Public Hearing to adopt a Resolution of Necessity with r](matter-2024-10-22-24-1731-331ce0f2-a291fc47.md) `matter:2024-10-22-24-1731-331ce0f2`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Auditor-Controller requests adoption of a resolution adopting the recommended budget for the Napa Berryessa Resort Improvemen](matter-2021-06-22-21-543-7204974b-a2f3c830.md) `matter:2021-06-22-21-543-7204974b`
+- [Recess to the Board of Equalization special meeting (See BOE Minutes).](matter-2015-01-06-9a-1ca443ee-a2349492.md) `matter:2015-01-06-9a-1ca443ee`
+- [Report on Actions Taken Regarding Properties in Foreclosure and Release of Option to Purchase](matter-2013-06-04-hist-9093-8f8ee7d0-a2eefa6b.md) `matter:2013-06-04-hist-9093-8f8ee7d0`

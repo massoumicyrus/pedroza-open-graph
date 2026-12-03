@@ -1,0 +1,163 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "task:pedroza-owner-request:plain-and-reconciliation",
+ "type": "task",
+ "name": "Deliver complete plain text and reconcile canonical facts with the site",
+ "md": "graph/task/task-pedroza-owner-request-plain-and-reconciliation-81e361b8.md",
+ "json": "graph/task/task-pedroza-owner-request-plain-and-reconciliation-81e361b8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/task/task-pedroza-owner-request-plain-and-reconciliation-81e361b8.json",
+ "aliases": [],
+ "record": {
+  "acceptance_results": [
+   {
+    "evidence": "document:pedroza-request-verification-2026-11-16",
+    "scope": "All 95 canonical fact dispositions and 15 article objects; complete owner-authorized plain-text traversal.",
+    "state": "verified"
+   }
+  ],
+  "created_at": "2026-11-16T08:06:08.081Z",
+  "delivery_status": "Implemented and verified; completion receipt linked.",
+  "history": [
+   {
+    "action": "take",
+    "at": "2026-11-16T08:06:08.818Z",
+    "evidence": [],
+    "worker": "pedroza-graph-reconciliation"
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T09:00:04.862Z",
+    "previous_hash": "d264467e3e6d796d71a1b0befdb81a6982d5c75487b9c528f076838869479d29",
+    "reason": "Record verified request coverage, self-description and execution results."
+   },
+   {
+    "action": "complete",
+    "at": "2026-11-16T09:02:37.473Z",
+    "evidence": [
+     "document:pedroza-request-verification-2026-11-16",
+     "https://miscsubjects.com/graph/pedroza.json"
+    ],
+    "worker": "pedroza-graph-reconciliation"
+   }
+  ],
+  "id": "task:pedroza-owner-request:plain-and-reconciliation",
+  "provenance": [
+   {
+    "locator": "Literal owner work request; display line breaks normalized",
+    "source_id": "owner:current-chat"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "owner:current-chat",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   },
+   {
+    "evidence": "Delivered result; inspect linked verification",
+    "relation": "about",
+    "to": "document:pedroza-reconciliation-2026-11-15"
+   }
+  ],
+  "request_class": "owner_instruction",
+  "result_ids": [
+   "document:pedroza-reconciliation-2026-11-15",
+   "document:pedroza-request-verification-2026-11-16"
+  ],
+  "result_urls": [
+   "https://miscsubjects.com/graph/pedroza.txt",
+   "https://miscsubjects.com/graph/pedroza.txt?view=reconciliation",
+   "https://miscsubjects.com/a/pedroza-protocol"
+  ],
+  "spec": "i want the totality of it in plain text as a separate issue from your abbreviated thing above.... also, can you take the totality of new facts which have been added and ensure they are reconciled against the site ~ end to end ~ canonical ~ and, if there are any other articles which ought to be written as such ~ be truly exhaustive",
+  "state": "done",
+  "title": "Deliver complete plain text and reconcile canonical facts with the site",
+  "type": "task",
+  "verification_ref": "document:pedroza-request-verification-2026-11-16",
+  "visibility": "public",
+  "worker": "pedroza-graph-reconciliation"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:cddf216cb1f0c538df8ae2a352b6348e043933b3f833538e6debef9d7b387d90",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:a04ba6f756f1c2a1d011a7a8c29edabfbeeea0365138f8391f99e94ecf5ee442",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "document:napa-investigation-delivery-20261116",
+     "name": "Napa investigation — complete delivery register and remaining evidence requirements",
+     "path": "graph/document/bc/document-napa-investigation-delivery-20261116-bc940b6c.json",
+     "edge_id": "edge:3212e3a277473da09063206e086f1d18b65409b2b1c9f4d12dcdc8d58c474914",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "document:pedroza-request-register-2026-11-15",
+     "name": "Pedroza requests, statuses, returns and object graph explanation",
+     "path": "graph/document/52/document-pedroza-request-register-2026-11-15-52c04556.json",
+     "edge_id": "edge:3441e8211c75b46fd423d76081dc0a38814626050dfbacd7ba8c828690f06023",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:68f373f1e4c1b4a8fae6a9476893680b24ea86b180bfa4043b3dc3b72ee0f5fe",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "has_case_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:5de55fca054eecade180467f0d1af0d90abbe24da52ae3eb2e84e859043c0317",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "receipt_for_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-request-verification-2026-11-16",
+     "name": "Pedroza graph request, status and return verification",
+     "path": "graph/document/72/document-pedroza-request-verification-2026-11-16-72958009.json",
+     "edge_id": "edge:a51062479083d8949371c5f0a1e8df56ce0def545f1aa1e8bc220fe3a213c78a",
+     "evidence_status": "executed_and_observed"
+    }
+   ]
+  }
+ }
+}

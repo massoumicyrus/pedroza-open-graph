@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:1bab07beefd7b6a6abc707eba11e6d7c86dd6a5eb5f1623b63c558d07ca8866f",
+ "type": "source_content",
+ "name": "Query corporate restructuring -> contract assignment -> public payment",
+ "md": "graph/source_content/f3/sha256-1bab07beefd7b6a6abc707eba11e6d7c86dd6a5eb5f1623b63c55-f335ff6b.md",
+ "json": "graph/source_content/f3/sha256-1bab07beefd7b6a6abc707eba11e6d7c86dd6a5eb5f1623b63c55-f335ff6b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/f3/sha256-1bab07beefd7b6a6abc707eba11e6d7c86dd6a5eb5f1623b63c55-f335ff6b.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:1bab07beefd7b6a6abc707eba11e6d7c86dd6a5eb5f1623b63c558d07ca8866f",
+  "name": "Query corporate restructuring -> contract assignment -> public payment",
+  "provenance": [
+   {
+    "locator": "content/sha256:1bab07beefd7b6a6abc707eba11e6d7c86dd6a5eb5f1623b63c558d07ca8866f",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T20:15:00-08:00",
+   "completion_criteria": "Control-change-and-payment graph",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T20:15:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T253",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 11",
+   "source_row": 254,
+   "source_state": "COMPLETED",
+   "source_where": "SOS, novations, AP",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Query corporate restructuring -> contract assignment -> public payment",
+   "type": "task",
+   "work_id": "T253"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:3f49d8aed279ccc7511c58f8e4a4ba6464b9c27c43c27c5eee2254202d075959",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T253",
+     "name": "Query corporate restructuring -> contract assignment -> public payment",
+     "path": "graph/protocol_task/protocol-task-task-t253-b732f864.json",
+     "edge_id": "edge:3d51a28f10ec70077e80edb23aca73d1fe392198e8275d5bb028c9f949b973b9",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

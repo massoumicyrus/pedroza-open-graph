@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00374",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/47/fact-r2evote-00374-47d304e0.md",
+ "json": "graph/fact/47/fact-r2evote-00374-47d304e0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/47/fact-r2evote-00374-47d304e0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00374",
+  "name": "board_action_recorded",
+  "observed_at": "2015-12-15",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13949",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to continue public hearing to February 2, 2016 at 9:15 a.m.; motion passed",
+  "src": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=37273 | lane1-bos-2015-2016.jsonl date=2015-12-15 file=9H",
+  "subject": "matter:2015-12-15-9H",
+  "text": "to continue public hearing to February 2, 2016 at 9:15 a.m.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2015-12-15",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00374",
+   "object": "to continue public hearing to February 2, 2016 at 9:15 a.m.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=37273 | lane1-bos-2015-2016.jsonl date=2015-12-15 file=9H",
+   "subject": "matter:2015-12-15-9H"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2015-12-15-9H",
+     "name": "matter:2015-12-15-9H",
+     "path": "graph/matter/6a/matter-2015-12-15-9h-6aa5ae2a.json",
+     "edge_id": "edge:57bd2d504e17240369d0a93553cac9db7b9667464c2d636d87ba73c533df2831",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

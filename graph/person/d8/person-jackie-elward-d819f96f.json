@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:jackie-elward",
+ "type": "person",
+ "name": "Jackie Elward",
+ "md": "graph/person/d8/person-jackie-elward-d819f96f.md",
+ "json": "graph/person/d8/person-jackie-elward-d819f96f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/d8/person-jackie-elward-d819f96f.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:jackie-elward",
+  "kind": "person",
+  "name": "Jackie Elward",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9752",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:north-bay-jobs-with-justice",
+     "name": "North Bay Jobs with Justice",
+     "path": "graph/organization/71/organization-north-bay-jobs-with-justice-71981f13.json",
+     "edge_id": "edge:4c8d58a517f7676a6519a5c31de89a522e6fb3753f717bc64882f151f812b4e7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00782",
+     "name": "officer_of",
+     "path": "graph/fact/62/fact-eppl-00782-62c396ae.json",
+     "edge_id": "edge:1aacf476a973a1e62579101689266e592d9dac88c8694b6ec07eb030533248f4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00783",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/0c/fact-eppl-00783-0c45bf39.json",
+     "edge_id": "edge:7b6ebabe950fdebab55f05bb1618f075b32c474f0ddc99a565d61732e95cfeec",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0674",
+     "name": "officer_of",
+     "path": "graph/fact/16/fact-f-s0674-1610828c.json",
+     "edge_id": "edge:b0f05cec5f94b8f393596a3fec622783edd5e887fedda5b9b8228d44434e4e31",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:spottswoode-winery",
+ "type": "company",
+ "name": "Spottswoode Winery",
+ "md": "graph/company/company-spottswoode-winery-17710984.md",
+ "json": "graph/company/company-spottswoode-winery-17710984.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-spottswoode-winery-17710984.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:spottswoode-winery",
+  "kind": "company",
+  "name": "Spottswoode Winery",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "agent_address": "1902 MADRONA AVENUE, ST HELENA, CA, 94574",
+    "agent_name": "TIFFANY MINNICK",
+    "formation_date": "1982-10-14",
+    "mailing_address": "1902 MADRONA AVE., ST HELENA, CA, 94574, United States",
+    "managers_members_officers": "ELIZABETH NOVAK; ELIZABETH NOVAK; JOHN PAUL HOFFMAN; JOHN PAUL HOFFMAN; KENT SHOEMAKER; MATTHEW THOMAS NOVAK; MELINDA ANNE NOVAK; MELINDA ANNE NOVAK",
+    "principal_address": "1902 MADRONA AVE., ST HELENA, CA, 94574",
+    "sos_entity_number": "C1125384",
+    "sos_entity_type": "Stock Corporation - General",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND-VARIANT",
+    "sos_source_url": "https://www.bizapedia.com/spottswoode-winery-inc.html",
+    "sos_status": "Active"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:240",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "license:abc-00252585",
+     "name": "CA ABC License 00252585 (SPOTTSWOODE WINERY INC.)",
+     "path": "graph/license/bc/license-abc-00252585-bc342a4c.json",
+     "edge_id": "edge:1adc9afe388ef83e06a049422b47144306a454855460eec444c649ee9a4d34be",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "license:abc-00375991",
+     "name": "CA ABC License 00375991 (SPOTTSWOODE WINERY INC.)",
+     "path": "graph/license/bf/license-abc-00375991-bfc348c8.json",
+     "edge_id": "edge:c4862d70444bb4ac6b2b9fece9308ab05b3bd2041e14ebba60348e31744f8038",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 14,
+   "listed": 14,
+   "items": [
+    {
+     "id": "fact:EORG-0127",
+     "name": "entity_number",
+     "path": "graph/fact/81/fact-eorg-0127-81a684fd.json",
+     "edge_id": "edge:26d11f5eec36755f0e91141d15474a3cb4b4d6c8ba2ddb5b05c8fb007306c0a9",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0128",
+     "name": "sos_status",
+     "path": "graph/fact/c5/fact-eorg-0128-c530be48.json",
+     "edge_id": "edge:b43d08ff0b7f792d31134e63f1aecfdd12a71c6e73a6d89e7a84a120316a21e8",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0129",
+     "name": "entity_type",
+     "path": "graph/fact/72/fact-eorg-0129-72732fb1.json",
+     "edge_id": "edge:7806bb6c627b390427a94b2417d8d00a2e42d3371894e5ef908b8d0b2df43b95",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0130",
+     "name": "formation_date",
+     "path": "graph/fact/d9/fact-eorg-0130-d9ff07da.json",
+     "edge_id": "edge:604c73dfd57269cd3e5a9b1392a07f7dea788fc991c6d3886dc3ba805689c254",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0131",
+     "name": "principal_address",
+     "path": "graph/fact/b7/fact-eorg-0131-b7961983.json",
+     "edge_id": "edge:3ee8b364f98528054f299dd00462b8994accffec6a2d33681fabe3e040e3419a",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0132",
+     "name": "mailing_address",
+     "path": "graph/fact/18/fact-eorg-0132-1827170d.json",
+     "edge_id": "edge:30dbfc76af7a671a2c075b099f3cf1b53bfecf7dcee11f9d5c81d17fba56fecc",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0133",
+     "name": "agent_for_service",
+     "path": "graph/fact/c0/fact-eorg-0133-c0660ab1.json",
+     "edge_id": "edge:022e22606f9eb89ab383c163b27eff79fe1afd054bf0b8368c91561a8b69d524",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0134",
+     "name": "agent_address",
+     "path": "graph/fact/60/fact-eorg-0134-60761cf1.json",
+     "edge_id": "edge:efaa035f3a4ad8b9f81914ef77e15580dc9f2e4de33d34059a8c70a5a9101a34",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S0348",
+     "name": "sos_entity_number",
+     "path": "graph/fact/ff/fact-f-s0348-ffe53553.json",
+     "edge_id": "edge:2406bd59f657a60bed1bf3d13fc67f21743f8fb5583a8d5bc114adf27d4e89ca",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0349",
+     "name": "sos_status",
+     "path": "graph/fact/06/fact-f-s0349-06046c64.json",
+     "edge_id": "edge:ed663746b2528104452934839310c2086e33361946d3edb1bcde302804b57bbb",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0350",
+     "name": "formation_date",
+     "path": "graph/fact/1b/fact-f-s0350-1b394c86.json",
+     "edge_id": "edge:befa4d2ec701db659b75c1a0e04e24d6be2ab3a4d1d03750605b00f70d0ede87",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0351",
+     "name": "principal_address",
+     "path": "graph/fact/37/fact-f-s0351-37f3a747.json",
+     "edge_id": "edge:b94d8d42bd40c1ed28de4bb4793c3ad6f8bce28e63d1c78febf580a621c7d9bd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00747",
+     "name": "holds_license",
+     "path": "graph/fact/72/fact-vm16-lanea-00747-7203d9b2.json",
+     "edge_id": "edge:abb11c261c6f00982075b6ddeaba6e928737154d29b5fb2ff519797f1da75608",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-00934",
+     "name": "holds_license",
+     "path": "graph/fact/f9/fact-vm16-lanea-00934-f99fe4d5.json",
+     "edge_id": "edge:4b258970a9ce9e7f903f82712288a95f5115af8f22553d3202f690827d500171",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "person:elizabeth-novak",
+     "name": "Elizabeth Novak",
+     "path": "graph/person/e5/person-elizabeth-novak-e55289af.json",
+     "edge_id": "edge:36fee42e020a67cbb0c29445bb092628c671b890eeaa7caf8d4db9060563d72b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:john-paul-hoffman",
+     "name": "John Paul Hoffman",
+     "path": "graph/person/ca/person-john-paul-hoffman-ca3ac853.json",
+     "edge_id": "edge:64ada5fc00364c0a92a9437601b615844b24db01e0a642e16fa8d06a4c1ce175",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:kent-shoemaker",
+     "name": "Kent Shoemaker",
+     "path": "graph/person/5f/person-kent-shoemaker-5f26654a.json",
+     "edge_id": "edge:4d2a509c7dc4b4a1c2f1246c3783a621c2fee03f568439907c21c397f2bdbbb5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:matthew-thomas-novak",
+     "name": "Matthew Thomas Novak",
+     "path": "graph/person/3b/person-matthew-thomas-novak-3b122dcc.json",
+     "edge_id": "edge:94209b6c5fbd1eff6c326725978b29f711a39d5e979ea627921704e56dec412d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:melinda-anne-novak",
+     "name": "Melinda Anne Novak",
+     "path": "graph/person/0b/person-melinda-anne-novak-0bca4101.json",
+     "edge_id": "edge:689942e4da6a863630ee5396ed9feda522e215e73b79e04f480ec9024436dcd0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:tiffany-minnick",
+     "name": "Tiffany Minnick",
+     "path": "graph/person/f6/person-tiffany-minnick-f6092c12.json",
+     "edge_id": "edge:2e3ed77b835deb83de0e4b78974824d23323d16c12a261900404e507c392e309",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

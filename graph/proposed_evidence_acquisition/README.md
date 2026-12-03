@@ -1,0 +1,187 @@
+# Type: proposed_evidence_acquisition
+
+183 objects.
+
+- [Airport grant recipient obligations](acquisition-g067-b2af89d2.md) `acquisition:G067`
+- [Airport lease forecast methodology](acquisition-g072-eaf6ff4d.md) `acquisition:G072`
+- [All approved vendor awards and amendments](acquisition-g011-44501dc2.md) `acquisition:G011`
+- [All public political contributions](acquisition-g043-9b093c4b.md) `acquisition:G043`
+- [Amended, rescinded and superseded decisions](acquisition-g004-1ab24c1d.md) `acquisition:G004`
+- [Appointments and delegations](acquisition-g006-5e46de8e.md) `acquisition:G006`
+- [Assessment appeal reductions after entitlement](acquisition-g033-b36673a0.md) `acquisition:G033`
+- [Assignment / substitution / novation approval](acquisition-g041-1bf41b3e.md) `acquisition:G041`
+- [Audit remediation and compliance](acquisition-g086-9807cbfa.md) `acquisition:G086`
+- [Authority contracts and ownership disclosures](acquisition-g064-dee4fc37.md) `acquisition:G064`
+- [Award-to-payment reconciliations](acquisition-g015-316787ba.md) `acquisition:G015`
+- [Behested payments and amendments](acquisition-g046-622f6f7f.md) `acquisition:G046`
+- [Business-owned parcels tied to decisions](acquisition-g039-f3e4820e.md) `acquisition:G039`
+- [Campaign debt and outstanding loans](acquisition-g052-8483cf36.md) `acquisition:G052`
+- [Change orders and scope increases](acquisition-g016-ffddc2c3.md) `acquisition:G016`
+- [City Council actions while Pedroza served](acquisition-g002-e0c5974d.md) `acquisition:G002`
+- [City-County joint decisions](acquisition-g061-3f4c2998.md) `acquisition:G061`
+- [Closed-session public reporting](acquisition-g005-2e56c373.md) `acquisition:G005`
+- [Comparable permitted and denied applications](acquisition-g055-4208957d.md) `acquisition:G055`
+- [Complete indexed BOS item and action register](acquisition-g001-f9e31fdc.md) `acquisition:G001`
+- [Conflict and abstention records](acquisition-g010-2d36cb4e.md) `acquisition:G010`
+- [Consent calendar underlying member votes](acquisition-g003-6f65619d.md) `acquisition:G003`
+- [Debt forgiveness and enforcement settlements](acquisition-g021-4d926be0.md) `acquisition:G021`
+- [Decision-date parcel ownership history](acquisition-g027-d5044a66.md) `acquisition:G027`
+- [Decision-specific public conflicts counterevidence](acquisition-g085-78f84f3c.md) `acquisition:G085`
+- [Entity predecessor/successor continuity](acquisition-g040-bbab78ed.md) `acquisition:G040`
+- [Evaluation and unsuccessful-bidder evidence](acquisition-g012-50e8cc76.md) `acquisition:G012`
+- [Exceptions to zoning / variance comparators](acquisition-g024-59dfc696.md) `acquisition:G024`
+- [Existing cross-reference tables](acquisition-g083-6d09e103.md) `acquisition:G083`
+- [Existing record retention and custodianship maps](acquisition-g079-9fb530e4.md) `acquisition:G079`
+- [FBO amendments by delegated signatories](acquisition-g071-f3ecbfec.md) `acquisition:G071`
+- [FBO awarded and unsuccessful bidder chains](acquisition-g069-fbf3e64f.md) `acquisition:G069`
+- [FBO tenant improvements and actual payments](acquisition-g070-f039887e.md) `acquisition:G070`
+- [Franchise revenue versus ratepayer collections](acquisition-g073-0fcbd9ab.md) `acquisition:G073`
+- [Funding earmarks and transfers](acquisition-g019-21f5149c.md) `acquisition:G019`
+- [Government-held public-interest correspondence by decision](acquisition-g081-368e4b29.md) `acquisition:G081`
+- [Grant award and downstream recipients](acquisition-g022-5e667caa.md) `acquisition:G022`
+- [Independent expenditures supporting/opposing official](acquisition-g051-1bbca02a.md) `acquisition:G051`
+- [Land-use approvals and named applicants](acquisition-g023-d0cf03ce.md) `acquisition:G023`
+- [Legal entity historical officers/managers](acquisition-g035-7c455d83.md) `acquisition:G035`
+- [Loans, guarantees and credit support](acquisition-g018-2456d61b.md) `acquisition:G018`
+- [Machine-usable agenda metadata and attachment linkage](acquisition-g008-38a5990a.md) `acquisition:G008`
+- [Market comparables and appraisals](acquisition-g058-5642d85e.md) `acquisition:G058`
+- [Meeting corrections and supplemental exhibits](acquisition-g009-09ef8472.md) `acquisition:G009`
+- [Meyers Nave and investigation counsel spending](acquisition-g077-bc6e4f7e.md) `acquisition:G077`
+- [Mitigation conditions and releases](acquisition-g026-e5878050.md) `acquisition:G026`
+- [MR-001 — Local People](acquisition-murray-mr-001-11d0a6a5.md) `acquisition:murray:MR-001`
+- [MR-002 — Local People](acquisition-murray-mr-002-1f26eab5.md) `acquisition:murray:MR-002`
+- [MR-003 — Local People](acquisition-murray-mr-003-6612efb2.md) `acquisition:murray:MR-003`
+- [MR-004 — Local People](acquisition-murray-mr-004-8e1b1577.md) `acquisition:murray:MR-004`
+- [MR-005 — Local People](acquisition-murray-mr-005-ce35ac42.md) `acquisition:murray:MR-005`
+- [MR-006 — Local People](acquisition-murray-mr-006-d62c4eda.md) `acquisition:murray:MR-006`
+- [MR-007 — Local People](acquisition-murray-mr-007-1aa9235e.md) `acquisition:murray:MR-007`
+- [MR-008 — Local People](acquisition-murray-mr-008-d3efc0e5.md) `acquisition:murray:MR-008`
+- [MR-009 — Local People](acquisition-murray-mr-009-4efd3cca.md) `acquisition:murray:MR-009`
+- [MR-010 — Local People](acquisition-murray-mr-010-a370165b.md) `acquisition:murray:MR-010`
+- [MR-011 — Local People](acquisition-murray-mr-011-344489cf.md) `acquisition:murray:MR-011`
+- [MR-012 — Local People](acquisition-murray-mr-012-4f9cf947.md) `acquisition:murray:MR-012`
+- [MR-013 — Campaign](acquisition-murray-mr-013-bc4ac67f.md) `acquisition:murray:MR-013`
+- [MR-014 — Campaign](acquisition-murray-mr-014-869a1833.md) `acquisition:murray:MR-014`
+- [MR-015 — Campaign](acquisition-murray-mr-015-b76f1de6.md) `acquisition:murray:MR-015`
+- [MR-016 — Campaign](acquisition-murray-mr-016-b47e2d40.md) `acquisition:murray:MR-016`
+- [MR-017 — Campaign](acquisition-murray-mr-017-1ee3dadb.md) `acquisition:murray:MR-017`
+- [MR-018 — Campaign](acquisition-murray-mr-018-daf8b480.md) `acquisition:murray:MR-018`
+- [MR-019 — Campaign](acquisition-murray-mr-019-5d184749.md) `acquisition:murray:MR-019`
+- [MR-020 — County franchise](acquisition-murray-mr-020-4a9c9df2.md) `acquisition:murray:MR-020`
+- [MR-021 — County franchise](acquisition-murray-mr-021-ed1d2d3e.md) `acquisition:murray:MR-021`
+- [MR-022 — County franchise](acquisition-murray-mr-022-a5137b3b.md) `acquisition:murray:MR-022`
+- [MR-023 — County franchise](acquisition-murray-mr-023-bad18da4.md) `acquisition:murray:MR-023`
+- [MR-024 — County franchise](acquisition-murray-mr-024-1ec4e294.md) `acquisition:murray:MR-024`
+- [MR-025 — County franchise](acquisition-murray-mr-025-e458bff7.md) `acquisition:murray:MR-025`
+- [MR-026 — County franchise](acquisition-murray-mr-026-98177e0a.md) `acquisition:murray:MR-026`
+- [MR-027 — County franchise](acquisition-murray-mr-027-6f556dc8.md) `acquisition:murray:MR-027`
+- [MR-028 — County franchise](acquisition-murray-mr-028-d3ea3c3b.md) `acquisition:murray:MR-028`
+- [MR-029 — County franchise](acquisition-murray-mr-029-5d619151.md) `acquisition:murray:MR-029`
+- [MR-030 — City franchise](acquisition-murray-mr-030-6710e86f.md) `acquisition:murray:MR-030`
+- [MR-031 — City franchise](acquisition-murray-mr-031-e6f39803.md) `acquisition:murray:MR-031`
+- [MR-032 — City franchise](acquisition-murray-mr-032-df40da9f.md) `acquisition:murray:MR-032`
+- [MR-033 — City franchise](acquisition-murray-mr-033-a286a76c.md) `acquisition:murray:MR-033`
+- [MR-034 — City franchise](acquisition-murray-mr-034-8a5debc1.md) `acquisition:murray:MR-034`
+- [MR-035 — City franchise](acquisition-murray-mr-035-73351579.md) `acquisition:murray:MR-035`
+- [MR-036 — City franchise](acquisition-murray-mr-036-da09e7bd.md) `acquisition:murray:MR-036`
+- [MR-037 — Public roles](acquisition-murray-mr-037-9e935d70.md) `acquisition:murray:MR-037`
+- [MR-038 — Public roles](acquisition-murray-mr-038-8a452422.md) `acquisition:murray:MR-038`
+- [MR-039 — Public roles](acquisition-murray-mr-039-0de1a5b7.md) `acquisition:murray:MR-039`
+- [MR-040 — Public roles](acquisition-murray-mr-040-37589696.md) `acquisition:murray:MR-040`
+- [MR-041 — Public roles](acquisition-murray-mr-041-8ccce9e0.md) `acquisition:murray:MR-041`
+- [MR-042 — Public roles](acquisition-murray-mr-042-2cc551ab.md) `acquisition:murray:MR-042`
+- [MR-043 — Public roles](acquisition-murray-mr-043-f0512bdb.md) `acquisition:murray:MR-043`
+- [MR-044 — Entities](acquisition-murray-mr-044-7ad032c7.md) `acquisition:murray:MR-044`
+- [MR-045 — Entities](acquisition-murray-mr-045-cf87d04a.md) `acquisition:murray:MR-045`
+- [MR-046 — Entities](acquisition-murray-mr-046-d9dec1c1.md) `acquisition:murray:MR-046`
+- [MR-047 — Entities](acquisition-murray-mr-047-96c89cc3.md) `acquisition:murray:MR-047`
+- [MR-048 — Entities](acquisition-murray-mr-048-e4d0824a.md) `acquisition:murray:MR-048`
+- [MR-049 — Entities](acquisition-murray-mr-049-3b237d2d.md) `acquisition:murray:MR-049`
+- [MR-050 — Entities](acquisition-murray-mr-050-5732550e.md) `acquisition:murray:MR-050`
+- [MR-051 — Other agencies](acquisition-murray-mr-051-467c0a58.md) `acquisition:murray:MR-051`
+- [MR-052 — Other agencies](acquisition-murray-mr-052-65f66e68.md) `acquisition:murray:MR-052`
+- [MR-053 — Other agencies](acquisition-murray-mr-053-cfb8e206.md) `acquisition:murray:MR-053`
+- [MR-054 — Other agencies](acquisition-murray-mr-054-88cead59.md) `acquisition:murray:MR-054`
+- [MR-055 — Other agencies](acquisition-murray-mr-055-678a4e82.md) `acquisition:murray:MR-055`
+- [MR-056 — Other agencies](acquisition-murray-mr-056-c6ed2025.md) `acquisition:murray:MR-056`
+- [MR-057 — Other agencies](acquisition-murray-mr-057-409d79e9.md) `acquisition:murray:MR-057`
+- [MR-058 — Other agencies](acquisition-murray-mr-058-c480c487.md) `acquisition:murray:MR-058`
+- [MR-059 — Process](acquisition-murray-mr-059-cba8c817.md) `acquisition:murray:MR-059`
+- [MR-060 — Process](acquisition-murray-mr-060-fb46df09.md) `acquisition:murray:MR-060`
+- [MR-061 — Process](acquisition-murray-mr-061-20dc7a91.md) `acquisition:murray:MR-061`
+- [MR-062 — Process](acquisition-murray-mr-062-dadd9881.md) `acquisition:murray:MR-062`
+- [MR-063 — County audit](acquisition-murray-mr-063-e1924c92.md) `acquisition:murray:MR-063`
+- [MR-064 — Campaign rules](acquisition-murray-mr-064-9c31e03f.md) `acquisition:murray:MR-064`
+- [MR-065 — Murray disclosures](acquisition-murray-mr-065-92c986e4.md) `acquisition:murray:MR-065`
+- [MR-066 — Murray disclosures](acquisition-murray-mr-066-f36d1c4c.md) `acquisition:murray:MR-066`
+- [MR-067 — Conflict codes](acquisition-murray-mr-067-b8058698.md) `acquisition:murray:MR-067`
+- [MR-068 — Public appointment](acquisition-murray-mr-068-a4714cf5.md) `acquisition:murray:MR-068`
+- [MR-069 — Ownership disclosures](acquisition-murray-mr-069-8cad25e8.md) `acquisition:murray:MR-069`
+- [MR-070 — Bond financing](acquisition-murray-mr-070-2d642f9d.md) `acquisition:murray:MR-070`
+- [MR-071 — Bond financing](acquisition-murray-mr-071-7f115cab.md) `acquisition:murray:MR-071`
+- [MR-072 — UVWMA ownership](acquisition-murray-mr-072-2fdf5104.md) `acquisition:murray:MR-072`
+- [MR-073 — NVWMA operations](acquisition-murray-mr-073-b431f602.md) `acquisition:murray:MR-073`
+- [MR-074 — Northern RWS](acquisition-murray-mr-074-7b9a7091.md) `acquisition:murray:MR-074`
+- [MR-075 — Northern financing](acquisition-murray-mr-075-154679ca.md) `acquisition:murray:MR-075`
+- [MR-076 — Business permits](acquisition-murray-mr-076-c395d460.md) `acquisition:murray:MR-076`
+- [MR-077 — Planning / public roll](acquisition-murray-mr-077-b3036e6b.md) `acquisition:murray:MR-077`
+- [MR-078 — Napa On Ice](acquisition-murray-mr-078-eae58734.md) `acquisition:murray:MR-078`
+- [MR-079 — Business names](acquisition-murray-mr-079-2517c726.md) `acquisition:murray:MR-079`
+- [MR-080 — Contractor licensing](acquisition-murray-mr-080-6b76ae73.md) `acquisition:murray:MR-080`
+- [MR-081 — Employer filings](acquisition-murray-mr-081-c1713696.md) `acquisition:murray:MR-081`
+- [MR-082 — Adviser history](acquisition-murray-mr-082-c77c5659.md) `acquisition:murray:MR-082`
+- [MR-083 — Disclosed CPA client](acquisition-murray-mr-083-5b0cb23b.md) `acquisition:murray:MR-083`
+- [MR-084 — Civic organizations](acquisition-murray-mr-084-00bab8c4.md) `acquisition:murray:MR-084`
+- [MR-085 — Civic public contracts](acquisition-murray-mr-085-9a547038.md) `acquisition:murray:MR-085`
+- [MR-086 — Court records](acquisition-murray-mr-086-7c4862a4.md) `acquisition:murray:MR-086`
+- [MR-087 — Service boundaries](acquisition-murray-mr-087-9c3791fc.md) `acquisition:murray:MR-087`
+- [MR-088 — City 2025 rates](acquisition-murray-mr-088-aae4c978.md) `acquisition:murray:MR-088`
+- [MR-089 — Private campaign books](acquisition-murray-mr-089-cc579348.md) `acquisition:murray:MR-089`
+- [MR-090 — Private ownership](acquisition-murray-mr-090-d3e4f03b.md) `acquisition:murray:MR-090`
+- [MR-091 — Campaign bookkeeper](acquisition-murray-mr-091-5b07a88e.md) `acquisition:murray:MR-091`
+- [MR-092 — Civic source records](acquisition-murray-mr-092-31cb3b46.md) `acquisition:murray:MR-092`
+- [MR-093 — Public-business campaign correspondence](acquisition-murray-mr-093-0bfa4b17.md) `acquisition:murray:MR-093`
+- [MR-094 — State campaign filings](acquisition-murray-mr-094-232ecd55.md) `acquisition:murray:MR-094`
+- [MR-095 — Recall administration](acquisition-murray-mr-095-00c080d1.md) `acquisition:murray:MR-095`
+- [MR-096 — UVWMA franchise oversight](acquisition-murray-mr-096-33c2cc7e.md) `acquisition:murray:MR-096`
+- [MTC/NVTA/BAHFA/UVWMA/NVWMA participation](acquisition-g007-52df4b7c.md) `acquisition:G007`
+- [Multiagency transmittal packets](acquisition-g060-8c79a14d.md) `acquisition:G060`
+- [Noncompetitive awards and exceptions](acquisition-g013-76fa1b5f.md) `acquisition:G013`
+- [Official calendar meetings with decision parties](acquisition-g048-7ab1fb79.md) `acquisition:G048`
+- [Official registered lobbying disclosures](acquisition-g053-302f9b0a.md) `acquisition:G053`
+- [OLE award approval vs payment and recusal](acquisition-g075-53386490.md) `acquisition:G075`
+- [Opportunity cost and alternatives](acquisition-g056-d9ab7bcb.md) `acquisition:G056`
+- [Parcel-specific acquisition and funding actions](acquisition-g068-bfec4ef9.md) `acquisition:G068`
+- [Payment exceptions, retainage and credits](acquisition-g017-1c0f24d3.md) `acquisition:G017`
+- [Payment recipient vs contract counterparty](acquisition-g042-8f209764.md) `acquisition:G042`
+- [Peer officials conflict disclosures](acquisition-g045-9c844a2a.md) `acquisition:G045`
+- [Permit noncompliance outcomes](acquisition-g032-a3f50c19.md) `acquisition:G032`
+- [Political committee treasurer/vendor crosswalk](acquisition-g050-2baa1827.md) `acquisition:G050`
+- [Preapplication and appeal communications](acquisition-g031-bf93e0c5.md) `acquisition:G031`
+- [Prior exact public releases / duplicates](acquisition-g084-b2e19756.md) `acquisition:G084`
+- [Production logs for past already-assembled records](acquisition-g082-b29445a5.md) `acquisition:G082`
+- [Project agents and applicant representatives](acquisition-g030-d8ef38c3.md) `acquisition:G030`
+- [Public document identifiers and version history](acquisition-g080-96488369.md) `acquisition:G080`
+- [Public easements / access rights](acquisition-g029-8f1a8b28.md) `acquisition:G029`
+- [Public economic interests declarations](acquisition-g044-f09e0c0b.md) `acquisition:G044`
+- [Public gift/travel reimbursement records](acquisition-g047-389533f3.md) `acquisition:G047`
+- [Public recusal advisory determinations](acquisition-g049-b8bf80dc.md) `acquisition:G049`
+- [Publicly filed officeholder committees and controlled committees](acquisition-g087-6724fa94.md) `acquisition:G087`
+- [Recommendations carried into BOS action](acquisition-g066-12299604.md) `acquisition:G066`
+- [Recorded beneficial/financing interest instruments](acquisition-g028-11a4fece.md) `acquisition:G028`
+- [Regional allocation beneficiaries](acquisition-g062-706fbce5.md) `acquisition:G062`
+- [Related-party declarations for transaction](acquisition-g038-7917776d.md) `acquisition:G038`
+- [Reversals / judicial mandates](acquisition-g059-3a563d0e.md) `acquisition:G059`
+- [Runner-up / exclusion criteria](acquisition-g054-0d4ab45b.md) `acquisition:G054`
+- [Settlements and consequential disposition](acquisition-g078-7beb9b26.md) `acquisition:G078`
+- [Sole bidder / restrictive specs](acquisition-g057-e174132a.md) `acquisition:G057`
+- [Specific authority contracts and waste-sector bids](acquisition-g065-8bb1359c.md) `acquisition:G065`
+- [Subcontractors and assignees](acquisition-g014-76c6954c.md) `acquisition:G014`
+- [Subdivision and development-right changes](acquisition-g025-a3a44461.md) `acquisition:G025`
+- [Tax rebates, incentives, fee deferrals](acquisition-g020-3feaaab1.md) `acquisition:G020`
+- [Transportation contractors and beneficiaries](acquisition-g063-67a48ab8.md) `acquisition:G063`
+- [Vendor beneficial/control disclosures held](acquisition-g036-b74cbb84.md) `acquisition:G036`
+- [Vendor ID and legal-name resolution](acquisition-g037-2817225b.md) `acquisition:G037`
+- [Vinedos AP parcel and financing chronology](acquisition-g076-ff1ac21f.md) `acquisition:G076`
+- [Vineyard-related discretionary permits](acquisition-g034-9cc34f3a.md) `acquisition:G034`
+- [Walt Ranch applicant/agent/owner chain](acquisition-g074-dd9f892e.md) `acquisition:G074`

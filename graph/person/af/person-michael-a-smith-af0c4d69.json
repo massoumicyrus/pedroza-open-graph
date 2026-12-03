@@ -1,0 +1,108 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:michael-a-smith",
+ "type": "person",
+ "name": "Michael A. Smith",
+ "md": "graph/person/af/person-michael-a-smith-af0c4d69.md",
+ "json": "graph/person/af/person-michael-a-smith-af0c4d69.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/af/person-michael-a-smith-af0c4d69.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:michael-a-smith",
+  "kind": "person",
+  "name": "Michael A. Smith",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10043",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-argonaut-constructors",
+     "name": "Argonaut Constructors",
+     "path": "graph/organization/76/org-argonaut-constructors-7651272e.json",
+     "edge_id": "edge:532fc1c08a3955920a1f7e423888bdb7acbf63274151d2cd07391d2d36d975c9",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-argonaut-constructors",
+     "name": "Argonaut Constructors",
+     "path": "graph/organization/76/org-argonaut-constructors-7651272e.json",
+     "edge_id": "edge:4ba7580be67de8544548a91f6b63039209a42117d218ff5ecb32bfdf2cab0394",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 6,
+   "listed": 6,
+   "items": [
+    {
+     "id": "fact:EPPL-01459",
+     "name": "registered_agent_of",
+     "path": "graph/fact/8b/fact-eppl-01459-8b26219d.json",
+     "edge_id": "edge:e492210d6ada13a81124a2fd610cab45f6c9ff70ab8faa01eceb4a5a89552d77",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01460",
+     "name": "officer_of",
+     "path": "graph/fact/1e/fact-eppl-01460-1e2e4813.json",
+     "edge_id": "edge:da87748c27472ce0a705a938d9e889486c4495d900cc12fb4f7ef0215980df32",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01461",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/1f/fact-eppl-01461-1fb0f2f5.json",
+     "edge_id": "edge:fafee06804d73b2fb8dcc212a88afc82cc02a221a9991464ed589264c121fd9e",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2253",
+     "name": "registered_agent_of",
+     "path": "graph/fact/d8/fact-f-s2253-d85f0cca.json",
+     "edge_id": "edge:13b345cbca80d5026a427493aa8c990aca56ac2146bc783ed90e775bd59e9b2f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2259",
+     "name": "officer_of",
+     "path": "graph/fact/a7/fact-f-s2259-a7b39367.json",
+     "edge_id": "edge:4826a054ed50690ae477a0ae62160776fc2a717e39f80f2802b8bb1a158f28bd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2260",
+     "name": "officer_of",
+     "path": "graph/fact/53/fact-f-s2260-53af92ca.json",
+     "edge_id": "edge:7ffa6c5043fd261d81dd00658b26838874a053bdc06accebb6330dbc0bb0bc0e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

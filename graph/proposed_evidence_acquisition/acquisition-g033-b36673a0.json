@@ -1,0 +1,73 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G033",
+ "type": "proposed_evidence_acquisition",
+ "name": "Assessment appeal reductions after entitlement",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g033-b36673a0.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g033-b36673a0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g033-b36673a0.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Assessor",
+  "domain": "Land scarcity",
+  "id": "acquisition:G033",
+  "name": "Assessment appeal reductions after entitlement",
+  "priority_as_reported": "P3",
+  "proposal_ref": "sha256:a454cf7b596d37090087b153bbdb302d13a0e7b179b57d48eabd6aad26dbd4bb",
+  "provenance": [
+   {
+    "locator": "acquisitions/G033",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Assessment appeals require APNs",
+  "success_not_inferred": true,
+  "title": "Assessment appeal reductions after entitlement",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G033"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:d38adaf8cf8ed803d345582ca99c8948c379d91ef143603541113dc388dee2ad",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:a454cf7b596d37090087b153bbdb302d13a0e7b179b57d48eabd6aad26dbd4bb",
+     "name": "Source content a454cf7b596d",
+     "path": "graph/source_content/e8/sha256-a454cf7b596d37090087b153bbdb302d13a0e7b179b57d48eabd6-e8dff5af.json",
+     "edge_id": "edge:d5615247a389a316e0e0a79a80aae97732caf1356b1bd40db7fb7c1623ed13f6",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1594",
+     "name": "Walt Ranch public assessment appeal and recorded instrument indexes",
+     "path": "graph/public_records_request/request-napa-county-26-1594-e0367a78.json",
+     "edge_id": "edge:8cc81df7d1ddfd898d8ac77e4e94df73a6582f0e6517602996adf5bfd2799a0c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

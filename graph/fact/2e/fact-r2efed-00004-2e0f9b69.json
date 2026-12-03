@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EFED-00004",
+ "type": "fact",
+ "name": "removal_and_docket_state",
+ "md": "graph/fact/2e/fact-r2efed-00004-2e0f9b69.md",
+ "json": "graph/fact/2e/fact-r2efed-00004-2e0f9b69.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2e/fact-r2efed-00004-2e0f9b69.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:R2EFED-00004",
+  "name": "removal_and_docket_state",
+  "observed_at": "2026-11-09",
+  "predicate": "removal_and_docket_state",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10899",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Removed Nov 9, 2026 by Woodbridge and five companies to U.S. District Court for the Northern District of California (Oakland) as a diversity case; assigned to Magistrate Judge Kandis A. Westmore; scheduling order entered Nov 12, 2026; free-record caption on CourtListener: Calistoga Wine LLC v. One True Vine LLC, docket 75093528; the removal notice itself is not posted in the free record and no federal case number is stated in any source retrieved; direct CourtListener fetch returned HTTP 403 on 2026-11-16",
+  "src": "https://winecountrygazette.com/napa-growers-pickett-fire-suit-hundred-acre-federal-court/ ; CourtListener docket 75093528 (link target in Gazette article) | removal paragraphs; docket link target https://www.courtlistener.com/docket/75093528/calistoga-wine-llc-v-one-true-vine-llc/",
+  "subject": "case:pickett-fire-suit-nov2026",
+  "text": "Removed Nov 9, 2026 by Woodbridge and five companies to U.S. District Court for the Northern District of California (Oakland) as a diversity case; assigned to Magistrate Judge Kandis A. Westmore; scheduling order entered Nov 12, 2026; free-record caption on CourtListener: Calistoga Wine LLC v. One True Vine LLC, docket 75093528; the removal notice itself is not posted in the free record and no federal case number is stated in any source retrieved; direct CourtListener fetch returned HTTP 403 on 2026-11-16",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-09",
+   "grade": "SOURCED",
+   "id": "R2EFED-00004",
+   "object": "Removed Nov 9, 2026 by Woodbridge and five companies to U.S. District Court for the Northern District of California (Oakland) as a diversity case; assigned to Magistrate Judge Kandis A. Westmore; scheduling order entered Nov 12, 2026; free-record caption on CourtListener: Calistoga Wine LLC v. One True Vine LLC, docket 75093528; the removal notice itself is not posted in the free record and no federal case number is stated in any source retrieved; direct CourtListener fetch returned HTTP 403 on 2026-11-16",
+   "predicate": "removal_and_docket_state",
+   "source": "https://winecountrygazette.com/napa-growers-pickett-fire-suit-hundred-acre-federal-court/ ; CourtListener docket 75093528 (link target in Gazette article) | removal paragraphs; docket link target https://www.courtlistener.com/docket/75093528/calistoga-wine-llc-v-one-true-vine-llc/",
+   "subject": "case:pickett-fire-suit-nov2026"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "case:pickett-fire-suit-nov2026",
+     "name": "case:pickett-fire-suit-nov2026",
+     "path": "graph/case/case-pickett-fire-suit-nov2026-6e74b573.json",
+     "edge_id": "edge:10a19167ded4d53b67620a45ca6ba6bb3fcebc7ac19616e222acbf5926bcd03c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

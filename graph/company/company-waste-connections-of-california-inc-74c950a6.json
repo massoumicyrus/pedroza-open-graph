@@ -1,0 +1,233 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:waste-connections-of-california-inc",
+ "type": "company",
+ "name": "Waste Connections of California, Inc.",
+ "md": "graph/company/company-waste-connections-of-california-inc-74c950a6.md",
+ "json": "graph/company/company-waste-connections-of-california-inc-74c950a6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-waste-connections-of-california-inc-74c950a6.json",
+ "aliases": [
+  "Waste Connections of California, Inc."
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:waste-connections-of-california-inc",
+  "kind": "company",
+  "name": "Waste Connections of California, Inc.",
+  "props": {
+   "_sources": [
+    "laneA",
+    "laneB",
+    "laneD"
+   ],
+   "merged_alias_ids": [
+    "Waste Connections of California, Inc."
+   ],
+   "note": "California operating subsidiary: d/b/a El Dorado Disposal Service (El Dorado County, Placerville, Cameron Park, El Dorado Hills) and d/b/a Green Waste of Tehama (Red Bluff, Tehama County) per WCN's Oct 2022 UVWMA packet filing. Named defendant in Case 3:24-cv-07490.",
+   "props": {
+    "agent_address": "251 LITTLE FALLS DRIVE, WILMINGTON, DE, 19808",
+    "agent_name": "CSC - LAWYERS INCORPORATING SERVICE",
+    "formation_date": "1976-10-13",
+    "mailing_address": "3 WATERWAY SQUARE PLACE, SUITE 110, THE WOODLANDS, TX, 77380, United States",
+    "managers_members_officers": "MARY ANNE WHITNEY; PATRICK SHEA; RONALD J MITTELSTAEDT; RONALD J MITTELSTAEDT",
+    "principal_address": "3 WATERWAY SQUARE PLACE SUITE 110, THE WOODLANDS, TX, 77380",
+    "sos_entity_number": "C0800487",
+    "sos_entity_type": "Stock Corporation - General",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND",
+    "sos_source_url": "https://www.bizapedia.com/waste-connections-of-california-inc.html",
+    "sos_status": "Active"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1445",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "subsidiary_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:waste-connections",
+     "name": "Waste Connections, Inc. / Waste Connections US, Inc.",
+     "path": "graph/company/company-waste-connections-318a0cb2.json",
+     "edge_id": "edge:369a92844677d14aad1370f71a8694df424dee1f254fb1529930ac024d18c5fc",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 15,
+   "listed": 15,
+   "items": [
+    {
+     "id": "fact:AT01-F339",
+     "name": "alias_of",
+     "path": "graph/fact/54/fact-at01-f339-542fdea3.json",
+     "edge_id": "edge:1aff9bc2ef82a6ae68e351beca9a613ec1824dcd81f6283af6054ad564adc5b3",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EORG-0987",
+     "name": "entity_number",
+     "path": "graph/fact/06/fact-eorg-0987-061fe07f.json",
+     "edge_id": "edge:f3bdb2e6b06bb5cdbaf4dfc4c32925d95bc8347b8d4e771a289b045ec546d435",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0988",
+     "name": "sos_status",
+     "path": "graph/fact/85/fact-eorg-0988-853daa79.json",
+     "edge_id": "edge:804555082ae2593b1e57119527a9ee17cd025298c8a44bdac2a7b8123ecad7ca",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0989",
+     "name": "entity_type",
+     "path": "graph/fact/fd/fact-eorg-0989-fde86e41.json",
+     "edge_id": "edge:80b5d31d359d488734f5e8ed604770a4108d89141308fdc411a1d5da692b78ed",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0990",
+     "name": "formation_date",
+     "path": "graph/fact/3d/fact-eorg-0990-3dad7154.json",
+     "edge_id": "edge:dd4ecaf5dc7779a84c98543accb226354ee79ca33420c7a156d3b69fbdb17c81",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0991",
+     "name": "principal_address",
+     "path": "graph/fact/ba/fact-eorg-0991-ba2ce6c9.json",
+     "edge_id": "edge:9ae693f0011cabae6cf34aebae6f3435d7f57b68f6d59425643fd0c9ab564cc6",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0992",
+     "name": "mailing_address",
+     "path": "graph/fact/38/fact-eorg-0992-3892e32c.json",
+     "edge_id": "edge:046ace69f987467887c214ad7536f6c6ecd754752ca41aeb0238b5f1ca63cf0e",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0993",
+     "name": "agent_for_service",
+     "path": "graph/fact/e8/fact-eorg-0993-e845f86d.json",
+     "edge_id": "edge:7ba5aac64de9d5bd9f9efb7256576823edbcf1faa4defbbca633a716a0b25031",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0994",
+     "name": "agent_address",
+     "path": "graph/fact/18/fact-eorg-0994-18878477.json",
+     "edge_id": "edge:cdb0d95a1d187c425a41bca972bafaa7c394dcbed13e57fdad8957ddb6bdd395",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1499",
+     "name": "sos_entity_number",
+     "path": "graph/fact/7e/fact-f-s1499-7eb4a581.json",
+     "edge_id": "edge:f578322af3e03a5d0410c7a3b0776c41a47d3cf47d44fc47bdefd9875e5d86c4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1500",
+     "name": "sos_status",
+     "path": "graph/fact/11/fact-f-s1500-11b84b19.json",
+     "edge_id": "edge:d5ed1c882146f9b7668e9854230cbe7af3f2e4af96f59f3d25b3bd578d9d57ce",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1501",
+     "name": "formation_date",
+     "path": "graph/fact/e1/fact-f-s1501-e105d5d5.json",
+     "edge_id": "edge:e2faf6d836c51ddc6dbf5cca40d75d9cbc4a44cfe68b2abb006c1c3b4abdc410",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1502",
+     "name": "principal_address",
+     "path": "graph/fact/85/fact-f-s1502-85dcfb17.json",
+     "edge_id": "edge:a1fbc20c15ba4eb26936a8b4e22f1af0ef8fec777eea075f2d6d095692a31bb6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:f0685c34ffad50fe3ab428d52958bb1a752c7a670f6bc51f51f60fdf5b6e9da1",
+     "name": "fact:sha256:f0685c34ffad50fe3ab428d52958bb1a752c7a670f6bc51f51f60fdf5b6e9da1",
+     "path": "graph/fact/3c/fact-sha256-f0685c34ffad50fe3ab428d52958bb1a752c7a670f6bc51f-3c76dca7.json",
+     "edge_id": "edge:db675ce0d7e96e4eb60c93eb859504111ac9be40a0f0ebf03cdfef79d2d00b19",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:vm16-laneA-00251",
+     "name": "abc_license_search",
+     "path": "graph/fact/f4/fact-vm16-lanea-00251-f47c119c.json",
+     "edge_id": "edge:077305ca749875bdb5bf91bc99dda168ffa6e70a30895ae9297614fb30c9edcf",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "person:mary-anne-whitney",
+     "name": "Mary Anne Whitney",
+     "path": "graph/person/b0/person-mary-anne-whitney-b047f4ff.json",
+     "edge_id": "edge:2b7054369da51d30fb9e5f3d92eb95f8d3a2eb27d70533a497cf32dbc9c073b4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:patrick-j-shea",
+     "name": "Patrick J. Shea",
+     "path": "graph/person/6a/person-patrick-j-shea-6aee0797.json",
+     "edge_id": "edge:6257bb046da137649938cbe59e33bc05d0db9df83d281ebb2a692d376573e806",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:ronald-j-mittelstaedt",
+     "name": "Ronald J. Mittelstaedt",
+     "path": "graph/person/73/person-ronald-j-mittelstaedt-736eea46.json",
+     "edge_id": "edge:5600dfb3dc72f7de6e5c029f08b6d6bcd9c1b3801101696b39dcfd838124bd61",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "parent of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:waste-connections-us-inc",
+     "name": "Waste Connections US, Inc.",
+     "path": "graph/company/company-waste-connections-us-inc-f8da5bf1.json",
+     "edge_id": "edge:b5a06a74abf3fc14f00127ba63f816131bb50c8e9ab6abf23b1303412153110a",
+     "evidence_status": "INDEPENDENT-SECONDARY"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:csc-lawyers-incorporating-service",
+     "name": "Csc - Lawyers Incorporating Service",
+     "path": "graph/company/company-csc-lawyers-incorporating-service-72ae7ca9.json",
+     "edge_id": "edge:4e8a6a9ef379b50d91a4f6824768a2b6947e56536e1bf5a0d3df74d27510783a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

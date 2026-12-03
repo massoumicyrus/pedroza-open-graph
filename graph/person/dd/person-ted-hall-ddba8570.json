@@ -1,0 +1,112 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:ted-hall",
+ "type": "person",
+ "name": "Ted Hall",
+ "md": "graph/person/dd/person-ted-hall-ddba8570.md",
+ "json": "graph/person/dd/person-ted-hall-ddba8570.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/dd/person-ted-hall-ddba8570.json",
+ "aliases": [
+  "donor:ted-hall"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:ted-hall",
+  "kind": "person",
+  "name": "Ted Hall",
+  "props": {
+   "appearances_stories": "1",
+   "merged_alias_ids": [
+    "donor:ted-hall"
+   ],
+   "note": "Co-founder of Long Meadow Ranch; NO relation to Craig/Kathryn Hall — collision documented and avoided (L1 §6)",
+   "props": {
+    "appearances_stories": "1",
+    "merged_alias_ids": [
+     "donor:ted-hall"
+    ],
+    "note": "Co-founder of Long Meadow Ranch; NO relation to Craig/Kathryn Hall — collision documented and avoided (L1 §6)"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:706",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:aa4a24444c064888e4ad7891fb53902c217b7dbe634d5fc63e53c90d9b1247d5",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:c59c6e593527e0876fa2f3575c6577c256004e2efe6fbd1dd0c041a61cb0578b",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:AT01-F067",
+     "name": "alias_of",
+     "path": "graph/fact/47/fact-at01-f067-47e8ddf5.json",
+     "edge_id": "edge:6e2be615bfba544cffcda8a46b0571cbb593160592ad7adbc40d42c6845eae05",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EPPL-00158",
+     "name": "role_or_description",
+     "path": "graph/fact/ff/fact-eppl-00158-ff01cd12.json",
+     "edge_id": "edge:099fbc8a2e4037f756d9694e8b761ffe653e5ede775e58e48638de6d4ab67ee0",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-00159",
+     "name": "identity_collision_closed",
+     "path": "graph/fact/21/fact-eppl-00159-217cf850.json",
+     "edge_id": "edge:db48bb1c1bd259c82236565360310332ae29531ce117fb239467d5e7d0e37388",
+     "evidence_status": "INDEPENDENT-SECONDARY"
+    },
+    {
+     "id": "fact:F199",
+     "name": "identity_collision_closed",
+     "path": "graph/fact/ff/fact-f199-ffb4106e.json",
+     "edge_id": "edge:69c5d200f932ccdb8f2e6695b62a103bce7dfdb04819dc59c941c14b2431c96a",
+     "evidence_status": "INDEPENDENT-SECONDARY"
+    },
+    {
+     "id": "fact:sha256:ba3a1c97f0bc42e95bc1e5ce95105d99360303fbffcead836a056c0d57cec9e1",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/f1/fact-sha256-ba3a1c97f0bc42e95bc1e5ce95105d99360303fbffcead83-f1bd9f9d.json",
+     "edge_id": "edge:bf28f85b7b9715caf26c3d0165e3501f185aa7556d676c58f41aa5eaecf0eb38",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

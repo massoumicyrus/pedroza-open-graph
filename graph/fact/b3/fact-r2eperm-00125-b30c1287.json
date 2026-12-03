@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00125",
+ "type": "fact",
+ "name": "calag_operator_history_summary",
+ "md": "graph/fact/b3/fact-r2eperm-00125-b30c1287.md",
+ "json": "graph/fact/b3/fact-r2eperm-00125-b30c1287.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b3/fact-r2eperm-00125-b30c1287.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00125",
+  "name": "calag_operator_history_summary",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_operator_history_summary",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12773",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "permit 2800191; permittee: PINA VINEYARD MANAGEMENT, L; CalAg records 1646; distinct sites 94; permit years 2022-2026; latest record: site 10B-1 PAOLETTI WINERY, status Issued, effective 2026-12-30, expiry 2026-12-31",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191'&returnGeometry=false (live fetch 2026-11-16, 1646 records)",
+  "subject": "operator:2800191",
+  "text": "permit 2800191; permittee: PINA VINEYARD MANAGEMENT, L; CalAg records 1646; distinct sites 94; permit years 2022-2026; latest record: site 10B-1 PAOLETTI WINERY, status Issued, effective 2026-12-30, expiry 2026-12-31",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00125",
+   "object": "permit 2800191; permittee: PINA VINEYARD MANAGEMENT, L; CalAg records 1646; distinct sites 94; permit years 2022-2026; latest record: site 10B-1 PAOLETTI WINERY, status Issued, effective 2026-12-30, expiry 2026-12-31",
+   "predicate": "calag_operator_history_summary",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191'&returnGeometry=false (live fetch 2026-11-16, 1646 records)",
+   "subject": "operator:2800191"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "operator:2800191",
+     "name": "operator:2800191",
+     "path": "graph/operator/operator-2800191-f38ca05b.json",
+     "edge_id": "edge:63bf4491b4c53150bcaee9b7dbf40f5ec4ceb243feea38d4ccb3a64883a1d03c",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,162 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "task:pedroza-owner-request:requests",
+ "type": "task",
+ "name": "Make requests, statuses and returns independently queryable",
+ "md": "graph/task/task-pedroza-owner-request-requests-9f7cfdc5.md",
+ "json": "graph/task/task-pedroza-owner-request-requests-9f7cfdc5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/task/task-pedroza-owner-request-requests-9f7cfdc5.json",
+ "aliases": [],
+ "record": {
+  "acceptance_results": [
+   {
+    "evidence": "document:pedroza-request-verification-2026-11-16",
+    "scope": "145 agency request objects, 75 linked returns, current native task states, and actual return byte checks.",
+    "state": "verified"
+   }
+  ],
+  "created_at": "2026-11-16T08:06:09.597Z",
+  "delivery_status": "Implemented and verified; completion receipt linked.",
+  "history": [
+   {
+    "action": "take",
+    "at": "2026-11-16T08:06:10.033Z",
+    "evidence": [],
+    "worker": "pedroza-graph-reconciliation"
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T09:00:06.036Z",
+    "previous_hash": "7f09ba27f1ed00544c3e38b24c699825fb69113d3c57cadbcb421df5885fe8b5",
+    "reason": "Record verified request coverage, self-description and execution results."
+   },
+   {
+    "action": "complete",
+    "at": "2026-11-16T09:02:38.126Z",
+    "evidence": [
+     "document:pedroza-request-verification-2026-11-16",
+     "https://miscsubjects.com/graph/pedroza.json"
+    ],
+    "worker": "pedroza-graph-reconciliation"
+   }
+  ],
+  "id": "task:pedroza-owner-request:requests",
+  "provenance": [
+   {
+    "locator": "Literal owner work request; display line breaks normalized",
+    "source_id": "owner:current-chat"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "owner:current-chat",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   },
+   {
+    "evidence": "Delivered result; inspect linked verification",
+    "relation": "about",
+    "to": "document:pedroza-request-register-2026-11-15"
+   }
+  ],
+  "request_class": "owner_instruction",
+  "result_ids": [
+   "document:pedroza-request-register-2026-11-15",
+   "document:pedroza-request-verification-2026-11-16"
+  ],
+  "result_urls": [
+   "https://miscsubjects.com/graph/pedroza.txt?view=requests",
+   "https://miscsubjects.com/graph/canvas?root=document%3Apedroza-request-register-2026-11-15"
+  ],
+  "spec": "i want all of the requests which have been made, their statuses, and the returns, where applicable, to also be queryable & on it",
+  "state": "done",
+  "title": "Make requests, statuses and returns independently queryable",
+  "type": "task",
+  "verification_ref": "document:pedroza-request-verification-2026-11-16",
+  "visibility": "public",
+  "worker": "pedroza-graph-reconciliation"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-request-register-2026-11-15",
+     "name": "Pedroza requests, statuses, returns and object graph explanation",
+     "path": "graph/document/52/document-pedroza-request-register-2026-11-15-52c04556.json",
+     "edge_id": "edge:ae46c4986f429744d459fb1ec45e2f6ea71b61bb6580a3475516dda53dbb5fba",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:7e43789c1054979d995a8f7fc7be3ea023852bed1d2d7d664a0ba82a3a7fcb00",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "document:napa-investigation-delivery-20261116",
+     "name": "Napa investigation — complete delivery register and remaining evidence requirements",
+     "path": "graph/document/bc/document-napa-investigation-delivery-20261116-bc940b6c.json",
+     "edge_id": "edge:fcdc53cc2efb2b781c59d008e1d2e9f8db4c83062a39fc09c39877bbe66c6d9c",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "document:pedroza-request-register-2026-11-15",
+     "name": "Pedroza requests, statuses, returns and object graph explanation",
+     "path": "graph/document/52/document-pedroza-request-register-2026-11-15-52c04556.json",
+     "edge_id": "edge:2fe3b8e3771b76a23617f721205bc4ebeecf4b2da2147bcbd730b5b388ffa16d",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:c6b004b435151c41eb9cf78138b94cee0cc3dd4fa010a51bc9136450f39aeee0",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "has_case_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:f724fda625408bf2d7b9a682370429c2b47c3c2cda665fc18be7ba9836de4079",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "receipt_for_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-request-verification-2026-11-16",
+     "name": "Pedroza graph request, status and return verification",
+     "path": "graph/document/72/document-pedroza-request-verification-2026-11-16-72958009.json",
+     "edge_id": "edge:a03a7480fe3223f9e53f11cdce6f2ed40948fbe76c3903f7b956d8ac971022bc",
+     "evidence_status": "executed_and_observed"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-06-20-6dd-ac28ec58",
+ "type": "matter",
+ "name": "matter:2017-06-20-6dd-ac28ec58",
+ "md": "graph/matter/d7/matter-2017-06-20-6dd-ac28ec58-d783c54d.md",
+ "json": "graph/matter/d7/matter-2017-06-20-6dd-ac28ec58-d783c54d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/d7/matter-2017-06-20-6dd-ac28ec58-d783c54d.json",
+ "aliases": [
+  "dec-2017-06-20-napa-6dd",
+  "matter:2017-06-20-6DD"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-06-20-6dd-ac28ec58",
+  "kind": "matter",
+  "name": "matter:2017-06-20-6dd-ac28ec58",
+  "props": {
+   "action": "consent calendar, passed as block, no individual vote recorded",
+   "amounts_in_title": [
+    2500
+   ],
+   "beneficiary_candidates": [],
+   "body": "lane2-bos-2017-2018.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2017-06-20",
+   "disposition_basis": "no individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6DD",
+   "flags": [],
+   "linked_entities": [
+    "Airport (Napa County Airport / FBO process)"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2017-06-20-napa-6dd",
+    "matter:2017-06-20-6DD"
+   ],
+   "mover": "",
+   "notes": "document no(s): A-170962B-17 | block motion: moved by Alfredo Pedroza, seconded by Ryan Gregory, to approve consent items as amended — passed 4-0",
+   "pedroza_disposition": "not_recorded",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=42907",
+   "vote_tally": "4-0",
+   "why_included": [
+    "linked_entity:Airport (Napa County Airport / FBO process)"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8182",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:napa-valley-ford-lincoln-mercury",
+     "name": "Napa Valley Ford Lincoln Mercury",
+     "path": "graph/organization/60/org-napa-valley-ford-lincoln-mercury-6006ed68.json",
+     "edge_id": "edge:8db0cee9f5e120464a570ceeea26f253fffc66ba642c7bc845df9e538ab6a903",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "person:napa-valley",
+     "name": "Napa Valley",
+     "path": "graph/person/d8/person-napa-valley-d84b8b46.json",
+     "edge_id": "edge:a338dfcc2fc7a3e9b721d729facb600ac02fd5ec36785f9f60a95f65545e97e5",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:1fa04f8c20f6f7b458f0d55d56c2115cb4ae9052e98f12dc62e4eb4d2260c8cc",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-01488",
+     "name": "board_action_recorded",
+     "path": "graph/fact/f9/fact-r2evote-01488-f94713fd.json",
+     "edge_id": "edge:bff73f301797532179d2e85b2c37b3fd4114b7ccd1eebab5e51befdca8f46b72",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-01489",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/c7/fact-r2evote-01489-c7d95766.json",
+     "edge_id": "edge:49658c8cd08fe22ce68b67d0a11437cadce5225e2f46ff41abf042b05ec9ba80",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:ccd5ea7aa57b36ce794b2084d07a507f6cc64ed88622d1f24904004d8162a085",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:98af1b4198368b41f88dbbbc28135e0bcc5db75c349d4a16ca6626f73e17ee01",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-2155",
+ "type": "fact",
+ "name": "distinct_from",
+ "md": "graph/fact/89/fact-eorg-2155-8956c86e.md",
+ "json": "graph/fact/89/fact-eorg-2155-8956c86e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/89/fact-eorg-2155-8956c86e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "CLAIMED",
+  "id": "fact:EORG-2155",
+  "name": "distinct_from",
+  "observed_at": "",
+  "predicate": "distinct_from",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6765",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Separate LLC from Napa Recycling & Waste Services LLC; the two are sister companies (NRWS own About page)",
+  "src": "https://naparecycling.com/about-us/ | About Us — 'Our Sister Companies'",
+  "subject": "company:ncrws",
+  "text": "Separate LLC from Napa Recycling & Waste Services LLC; the two are sister companies (NRWS own About page)",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "CLAIMED",
+   "id": "EORG-2155",
+   "object": "Separate LLC from Napa Recycling & Waste Services LLC; the two are sister companies (NRWS own About page)",
+   "predicate": "distinct_from",
+   "source": "https://naparecycling.com/about-us/ | About Us — 'Our Sister Companies'",
+   "subject": "company:napa-county-recycling-waste-services-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:ncrws",
+     "name": "Napa County Recycling & Waste Services LLC (NCRWS)",
+     "path": "graph/company/company-ncrws-1e1d954e.json",
+     "edge_id": "edge:71be39653674292a29f2eed3b2f96efdae61b096688fa04016fc82e237aa4f65",
+     "evidence_status": "CLAIMED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

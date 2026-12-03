@@ -1,0 +1,73 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "hypothesis:vinedos-financing-disclosed-interest",
+ "type": "hypothesis",
+ "name": "Vinedos financing path — disclosed-interest",
+ "md": "graph/hypothesis/hypothesis-vinedos-financing-disclosed-interest-e98b0f77.md",
+ "json": "graph/hypothesis/hypothesis-vinedos-financing-disclosed-interest-e98b0f77.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/hypothesis/hypothesis-vinedos-financing-disclosed-interest-e98b0f77.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "hypothesis:vinedos-financing-disclosed-interest",
+  "kind": "hypothesis",
+  "name": "Vinedos financing path — disclosed-interest",
+  "props": {
+   "source": "AT-07",
+   "statement": "Pedroza's interest was disclosed: he stated he and Brenda were Vinedos members 2021-01-29 to 2021-11-01 'to help with financing,' and his 2021 Form 700 carries Vinedos as a Schedule A-2 block."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12558",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "hypothesis",
+  "visibility": "public"
+ },
+ "out": {
+  "alternative_explanation_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "path:vinedos-financing",
+     "name": "Vinedos financing path",
+     "path": "graph/material_path/path-vinedos-financing-0b1b2375.json",
+     "edge_id": "edge:eba5f9d3293d09d2223b2d1d4fdd5661757b36f1bfe199f850b75428abe70fc6",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:AT07-F004",
+     "name": "supporting_evidence",
+     "path": "graph/fact/31/fact-at07-f004-314c83a3.json",
+     "edge_id": "edge:050e423f04ea502e606b3f58fc521c37228a5c26a6ba0e62b5107194fa2c6956",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:AT07-F005",
+     "name": "supporting_evidence",
+     "path": "graph/fact/11/fact-at07-f005-116d6035.json",
+     "edge_id": "edge:0ba5999bcafc885947b22f4ddfb49053b536fd120a338e2f0876b19ec9e0db20",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:AT07-F006",
+     "name": "contrary_evidence",
+     "path": "graph/fact/10/fact-at07-f006-103ed513.json",
+     "edge_id": "edge:7117c2a84c43a013e5850c92c04d30a035c87741068691a481031984a33a41e0",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

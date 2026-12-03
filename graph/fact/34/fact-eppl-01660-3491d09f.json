@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01660",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/34/fact-eppl-01660-3491d09f.md",
+ "json": "graph/fact/34/fact-eppl-01660-3491d09f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/34/fact-eppl-01660-3491d09f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01660",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10021",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> company:crestwood-behavioral-health-inc",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:laurie-bell-schrum rel=officer_of dst=company:crestwood-behavioral-health-inc",
+  "subject": "person:laurie-bell-schrum",
+  "text": "officer_of -> company:crestwood-behavioral-health-inc",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01660",
+   "object": "officer_of -> company:crestwood-behavioral-health-inc",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:laurie-bell-schrum rel=officer_of dst=company:crestwood-behavioral-health-inc",
+   "subject": "person:laurie-bell-schrum"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:laurie-bell-schrum",
+     "name": "Laurie Bell Schrum",
+     "path": "graph/person/fd/person-laurie-bell-schrum-fde19012.json",
+     "edge_id": "edge:bc8c617b25968e8f593276c44257634c4f5d0d5c2d3faa746b9e1887504b1d48",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

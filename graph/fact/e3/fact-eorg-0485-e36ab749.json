@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0485",
+ "type": "fact",
+ "name": "formation_date",
+ "md": "graph/fact/e3/fact-eorg-0485-e36ab749.md",
+ "json": "graph/fact/e3/fact-eorg-0485-e36ab749.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e3/fact-eorg-0485-e36ab749.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0485",
+  "name": "formation_date",
+  "observed_at": "2021-07-08",
+  "predicate": "formation_date",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5095",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "2021-07-08",
+  "src": "https://www.bizapedia.com/verizon-llc.html | objects.jsonl id=company:verizon props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:verizon",
+  "text": "2021-07-08",
+  "type": "fact",
+  "value": {
+   "date": "2021-07-08",
+   "grade": "LEAD",
+   "id": "EORG-0485",
+   "object": "2021-07-08",
+   "predicate": "formation_date",
+   "source": "https://www.bizapedia.com/verizon-llc.html | objects.jsonl id=company:verizon props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:verizon"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:verizon",
+     "name": "Verizon",
+     "path": "graph/company/company-verizon-b2ab15ce.json",
+     "edge_id": "edge:0570b383e60ba507f9aaf56fc1b37876e3be9d8595e5a016d2a40e58aa79aa01",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

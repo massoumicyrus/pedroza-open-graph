@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06534",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/8b/fact-r2evote-06534-8be45efb.md",
+ "json": "graph/fact/8b/fact-r2evote-06534-8be45efb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8b/fact-r2evote-06534-8be45efb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06534",
+  "name": "vote_tally_recorded",
+  "observed_at": "2022-11-29",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20109",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "5 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos)",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=5882&GUID=40AEAF53-4551-476D-97C5-12C29DDD7252 | lane4-bos-2021-2022.jsonl date=2022-11-29 file=22-2108",
+  "subject": "matter:2022-11-29-22-2108-866123a3",
+  "text": "5 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos)",
+  "type": "fact",
+  "value": {
+   "date": "2022-11-29",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06534",
+   "object": "5 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=5882&GUID=40AEAF53-4551-476D-97C5-12C29DDD7252 | lane4-bos-2021-2022.jsonl date=2022-11-29 file=22-2108",
+   "subject": "matter:2022-11-29-22-2108"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2022-11-29-22-2108-866123a3",
+     "name": "PUBLIC HEARING 10:00 AM Director of Public Works requests adoption of a Resolution approving amendments to the Measure T five-year work plan for County Roads.",
+     "path": "graph/matter/63/matter-2022-11-29-22-2108-866123a3-63e46a1b.json",
+     "edge_id": "edge:b3c42dc8c4bf8922d4a4d90220ae4e1e96b8129f8a754931610466732736a82f",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

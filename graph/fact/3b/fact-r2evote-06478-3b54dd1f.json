@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06478",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/3b/fact-r2evote-06478-3b54dd1f.md",
+ "json": "graph/fact/3b/fact-r2evote-06478-3b54dd1f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/3b/fact-r2evote-06478-3b54dd1f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06478",
+  "name": "vote_tally_recorded",
+  "observed_at": "2022-09-13",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20053",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "5 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos)",
+  "src": "https://napa.legistar.com/MeetingDetail.aspx?LEGID=1069 | lane4-bos-2021-2022.jsonl date=2022-09-13 file=",
+  "subject": "matter:2022-09-13-",
+  "text": "5 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos)",
+  "type": "fact",
+  "value": {
+   "date": "2022-09-13",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06478",
+   "object": "5 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/MeetingDetail.aspx?LEGID=1069 | lane4-bos-2021-2022.jsonl date=2022-09-13 file=",
+   "subject": "matter:2022-09-13-"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2022-09-13-",
+     "name": "matter:2022-09-13-",
+     "path": "graph/matter/f4/matter-2022-09-13-f448b822.json",
+     "edge_id": "edge:bec8e7acd3bf3b59dde55f72995a86aba82f216e4670e5a9eb41da6938c7e533",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

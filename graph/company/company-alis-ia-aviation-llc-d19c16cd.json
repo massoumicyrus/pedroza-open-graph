@@ -1,0 +1,122 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-alis-ia-aviation-llc",
+ "type": "company",
+ "name": "ALIS IA Aviation, LLC (guarantor, Skyservice lease)",
+ "md": "graph/company/company-alis-ia-aviation-llc-d19c16cd.md",
+ "json": "graph/company/company-alis-ia-aviation-llc-d19c16cd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-alis-ia-aviation-llc-d19c16cd.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company-alis-ia-aviation-llc",
+  "kind": "company",
+  "name": "ALIS IA Aviation, LLC (guarantor, Skyservice lease)",
+  "props": {
+   "date": "2022-12-06",
+   "edges": [
+    {
+     "rel": "guarantees",
+     "to": "company-leading-edge-california-llc"
+    },
+    {
+     "rel": "guarantees",
+     "to": "decision-2022-skyservice-fbo-lease"
+    }
+   ],
+   "population_file": "population/06-airport-infrastructure.jsonl",
+   "priority_score": 78,
+   "process_basis": "An otherwise publicly invisible LLC standing behind a 30-year public lease. The guaranty text in the Board letter guarantees the obligations of 'Leading Edge California, LLC' - not the named lessee, SkyserviceUS California LLC - a naming discontinuity in the County's own approving document. Ownership/membership: UNVERIFIED (no public source fetched identifies its members)",
+   "sources": [
+    "https://napa.legistar.com/LegislationDetail.aspx?ID=6349207&GUID=1E004EFB-F9DC-4FAC-8F34-74B18243BDD9&Options=&Search=&FullText=1"
+   ],
+   "value_basis": "Guaranty Agreement No. 230235B: 'unconditionally guarantees full and prompt performance and payment for each and every obligation' under the $130M-program Skyservice lease",
+   "verification": "partially_verified"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1519",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "filed_affiliate_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-turnberry-airport-holdings-llc",
+     "name": "Turnberry Airport Holdings, LLC",
+     "path": "graph/company/company-turnberry-airport-holdings-llc-ce1d27db.json",
+     "edge_id": "edge:7935b76ac83d28f8a6ea978b590b13d6a208b0e5471cc5e560a69be0443f35cd",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "guarantees": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company-leading-edge-california-llc",
+     "name": "Leading Edge California, LLC",
+     "path": "graph/business/company-leading-edge-california-llc-46f64b6a.json",
+     "edge_id": "edge:7cc6bbeb89ab73e198fcde7ed35e53af7a6108d51211b1cb38454c3b8aa3d0cf",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision-2022-skyservice-fbo-lease",
+     "name": "Skyservice FBO ground lease, license and operating agreement No. 230234B (30 yrs + 2x5 options)",
+     "path": "graph/decision/decision-2022-skyservice-fbo-lease-01e56d0d.json",
+     "edge_id": "edge:3ca1e6c9f43f5641bc2567767d9079d9bce8c00ae51393d1bc51aa2f191ca6b8",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "guarantor_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agreement-230234b-skyservice",
+     "name": "Agreement No. 230234B — SkyserviceUS California LLC FBO lease (Dec 13, 2022)",
+     "path": "graph/agreement/agreement-230234b-skyservice-54fd999e.json",
+     "edge_id": "edge:dad6cbdc65e493c6c7d64bb641d5acc5ae4ffb1cd7a0f27056b794e1dc8650fa",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00289",
+     "name": "abc_license_search",
+     "path": "graph/fact/66/fact-vm16-lanea-00289-66a75543.json",
+     "edge_id": "edge:4a4149aad31bc4396d099653285e1aa3b6dc65a9d5def88a1685299d80d61783",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "guaranteed_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-leading-edge-california-llc",
+     "name": "Leading Edge California, LLC",
+     "path": "graph/business/company-leading-edge-california-llc-46f64b6a.json",
+     "edge_id": "edge:0f7b90c5707c4f4b68fb304ca95df63d79410a076034c7c2677b1658c3abc926",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

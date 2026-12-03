@@ -1,0 +1,94 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G020",
+ "type": "proposed_evidence_acquisition",
+ "name": "Tax rebates, incentives, fee deferrals",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g020-3feaaab1.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g020-3feaaab1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g020-3feaaab1.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County economic development / finance",
+  "domain": "Benefit allocation",
+  "id": "acquisition:G020",
+  "name": "Tax rebates, incentives, fee deferrals",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:768ae421de5718aaeae448e539d952cfadfd0c580d82f40f2891eec62b872fc9",
+  "provenance": [
+   {
+    "locator": "acquisitions/G020",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Tax rebates, incentives, fee deferrals",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G020"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:ffe54c4728cd2fe2c7f263058f53ab50d0a95df4a3ffc6d1296e34aa3bc85257",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:768ae421de5718aaeae448e539d952cfadfd0c580d82f40f2891eec62b872fc9",
+     "name": "Source content 768ae421de57",
+     "path": "graph/source_content/04/sha256-768ae421de5718aaeae448e539d952cfadfd0c580d82f40f2891e-04f972c5.json",
+     "edge_id": "edge:a3215f75fa58ae4574144d232550233e5d01f8d6743b05cff483b80714355daa",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-05",
+     "name": "City discretionary benefits, recipient and payment indexes, 2012–2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-05-8e6eddeb.json",
+     "edge_id": "edge:4f362cc482071cb686fd8793489a1cbbb5879e49cf097853176cb54564314cc7",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:city-of-napa:PX-26",
+     "name": "Napa Pipe City-side assignments, phase approvals and payments",
+     "path": "graph/public_records_request/request-city-of-napa-px-26-1c3397c4.json",
+     "edge_id": "edge:c9c423bbcc5f21e6ca1530c34c45a3b9007039b6e9caa1ec6fb925ade934333f",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1587",
+     "name": "County award, payment, entitlement and fee registers, 2015–2024",
+     "path": "graph/public_records_request/request-napa-county-26-1587-21c04083.json",
+     "edge_id": "edge:dad2aca766e75ed6fe403fc13eb91c88557b3e68bb702ff760d6cb2e22d5df6a",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1591",
+     "name": "Napa Pipe implementation, assignments and actual reimbursements",
+     "path": "graph/public_records_request/request-napa-county-26-1591-bc6c6632.json",
+     "edge_id": "edge:e2d108927f3cfdd35f04fa3cbfb613aeeb9d54b01926a71cc52d8972086a166f",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

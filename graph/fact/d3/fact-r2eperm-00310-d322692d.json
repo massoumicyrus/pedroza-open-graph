@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00310",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/d3/fact-r2eperm-00310-d322692d.md",
+ "json": "graph/fact/d3/fact-r2eperm-00310-d322692d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/d3/fact-r2eperm-00310-d322692d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00310",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12958",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 4C-1S FAUST SCHOOL SITE; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 60 ACRES; geometry calc_acres 54.62808578; crop GRAPE, WINE; location E/S SILVERADO MIDDLE SCHOOL; permit_num_site_id 28004874C-1S; pk_permit 1303003; pk_site_id 14809438; version rows in service for this site: 1",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800487' AND site_id='4C-1S' (latest of 1 version rows, live fetch 2026-11-16)",
+  "subject": "site:4C-1S-FAUST-SCHOOL-SITE",
+  "text": "site 4C-1S FAUST SCHOOL SITE; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 60 ACRES; geometry calc_acres 54.62808578; crop GRAPE, WINE; location E/S SILVERADO MIDDLE SCHOOL; permit_num_site_id 28004874C-1S; pk_permit 1303003; pk_site_id 14809438; version rows in service for this site: 1",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00310",
+   "object": "site 4C-1S FAUST SCHOOL SITE; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 60 ACRES; geometry calc_acres 54.62808578; crop GRAPE, WINE; location E/S SILVERADO MIDDLE SCHOOL; permit_num_site_id 28004874C-1S; pk_permit 1303003; pk_site_id 14809438; version rows in service for this site: 1",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800487' AND site_id='4C-1S' (latest of 1 version rows, live fetch 2026-11-16)",
+   "subject": "site:4C-1S-FAUST-SCHOOL-SITE"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:4C-1S-FAUST-SCHOOL-SITE",
+     "name": "site:4C-1S-FAUST-SCHOOL-SITE",
+     "path": "graph/site/site-4c-1s-faust-school-site-64e3f401.json",
+     "edge_id": "edge:3fbf0f765e8552b927380eb9f4033e34b8d7c76268c4393262d51557922c58be",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

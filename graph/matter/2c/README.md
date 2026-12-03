@@ -1,0 +1,48 @@
+# matter, group 2c
+
+44 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2017-06-20-9a-bb8e610e-2cd48d36.md) `matter:2017-06-20-9a-bb8e610e`
+- [8:00 AM CLOSED SESSION PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Chief Probation Officer](matter-2022-01-25-21-1445-c412c305-2c8b3952.md) `matter:2022-01-25-21-1445-c412c305`
+- [9:15 AM](matter-2020-02-04-9a-fec5732f-2c4c48ec.md) `matter:2020-02-04-9a-fec5732f`
+- [Acting County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, f](matter-2022-08-09-22-515-99ca8e5f-2c0a8f0d.md) `matter:2022-08-09-22-515-99ca8e5f`
+- [Amendment to Agreement for On-Call Engineering Services](matter-2014-10-21-hist-11425-5cf9a071-2c97b9c5.md) `matter:2014-10-21-hist-11425-5cf9a071`
+- [Appointment of Julia M. Hagen to represent the position of At Large to the Napa County Veterans Commission with a term of office to commence immediately and exp](matter-2024-03-12-24-209-d85949d8-2c447016.md) `matter:2024-03-12-24-209-d85949d8`
+- [Auditor-Controller requests approval of and authorization for the Chair to sign a revenue agreement with the Napa County Children and Families First Commission ](matter-2018-04-10-6w-becf1691-2c3a901d.md) `matter:2018-04-10-6w-becf1691`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: John and Judy Ahmann, as individuals and Trustees of the Ahm](matter-2016-11-08-15a-0d233c0d-2cc872ff.md) `matter:2016-11-08-15a-0d233c0d`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2021-06-15-x-18ba4ebb-2cfdabaf.md) `matter:2021-06-15-x-18ba4ebb`
+- [County Counsel requests approval and authorization for the Chair to sign the following agreements: 1. Amendment No. 2 to Agreement No. 200114B with the law firm](matter-2023-09-26-23-1591-9be3a4c6-2cf71c82.md) `matter:2023-09-26-23-1591-9be3a4c6`
+- [County Executive Officer, on behalf of the Legislative Subcommittee, requests approval of and authorization for the Chair to communicate to the State Legislatur](matter-2018-05-22-11a-2307938f-2cd19868.md) `matter:2018-05-22-11a-2307938f`
+- [County Executive Officer/Purchasing Agent and County Fire Chief requests a waiver of competitive bidding requirements and sole source award for the purchase of ](matter-2017-11-27-6a-e43cafb6-2c1c530f.md) `matter:2017-11-27-6a-e43cafb6`
+- [Designation of Voting Delegate and Alternates to the League of California Cities Annual Conference](matter-2014-08-05-hist-10944-254a81b4-2c1e4a38.md) `matter:2014-08-05-hist-10944-254a81b4`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Revenue Agreement No. 230304B with the Californ](matter-2023-02-07-23-0139-11e9401b-2c89d667.md) `matter:2023-02-07-23-0139-11e9401b`
+- [Director of Housing and Homeless Services requests adoption of a Resolution rescinding and replacing Resolution No. 2021-121, consenting to, adopting and ratify](matter-2022-01-25-22-162-6519f00a-2c8dd47a.md) `matter:2022-01-25-22-162-6519f00a`
+- [Director of Housing and Homeless Services requests the following regarding five (5) Permanent Supportive Housing Units at 1219 Jefferson Street in Napa: 1. Adop](matter-2020-04-14-6p-6040b16f-2cf97225.md) `matter:2020-04-14-6p-6040b16f`
+- [Director of Human Resources requests adoption of a resolution amending the Table and Index to reflect a salary increase for members of the Board of Supervisors,](matter-2018-12-04-6r-17db7acf-2c5d381b.md) `matter:2018-12-04-6r-17db7acf`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 170216B with Johnson Control Fire Protect](matter-2020-11-10-6i-4be6c61a-2cd1e377.md) `matter:2020-11-10-6i-4be6c61a`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No.1 to Agreement No. 230367B with Vector Airport Systems, LLC i](matter-2023-08-22-23-1429-01f4b816-2c557968.md) `matter:2023-08-22-23-1429-01f4b816`
+- [Director of Public Works requests approval of and authorization to advertise for sealed bids and opening of the bids at a time, date, and location to be publish](matter-2021-08-24-21-722-c6a1ff3f-2cf05b37.md) `matter:2021-08-24-21-722-c6a1ff3f`
+- [Director of Public Works requests approval of plans and specifications for the "Napa County Hall of Justice Basement Upgrades Project", PW 14-11 and authorizati](matter-2016-04-19-6u-f9b26b4f-2cafb985.md) `matter:2016-04-19-6u-f9b26b4f`
+- [Director of Public Works requests the following actions for the “Angwin Area Paving Project”, RDS 22-25: 1. Award of the construction contract for the “Angwin A](matter-2023-07-18-23-1237-3efacca4-2c835f1b.md) `matter:2023-07-18-23-1237-3efacca4`
+- [Director of Public Works requests the following actions for the “East Central Paving Project, Phase Three”, RDS 21-25C: 1. Award of the construction contract fo](matter-2023-06-27-23-1135-60a7fae8-2c39dc93.md) `matter:2023-06-27-23-1135-60a7fae8`
+- [District Engineer requests the approval of Plans and Specifications for the Woodhaven Court - Sewer Lift Station Replacement Project, NB 22-03 and authorization](matter-2023-06-06-23-0828-c27fab34-2cd71d6d.md) `matter:2023-06-06-23-0828-c27fab34`
+- [matter:2015-11-03-10B](matter-2015-11-03-10b-2c2eff82.md) `matter:2015-11-03-10B`
+- [matter:2016-02-09-9G](matter-2016-02-09-9g-2c132826.md) `matter:2016-02-09-9G`
+- [matter:2016-06-07-3A](matter-2016-06-07-3a-2ce562ae.md) `matter:2016-06-07-3A`
+- [matter:2017-01-10-6A](matter-2017-01-10-6a-2c9dece5.md) `matter:2017-01-10-6A`
+- [matter:2017-09-26-6J](matter-2017-09-26-6j-2c9e47d3.md) `matter:2017-09-26-6J`
+- [matter:2017-11-21-6F](matter-2017-11-21-6f-2c488682.md) `matter:2017-11-21-6F`
+- [matter:2018-01-09-6P](matter-2018-01-09-6p-2cd17843.md) `matter:2018-01-09-6P`
+- [matter:2018-04-10-6g-ffdb9b8d](matter-2018-04-10-6g-ffdb9b8d-2cd37c90.md) `matter:2018-04-10-6g-ffdb9b8d`
+- [matter:2018-05-22-6B](matter-2018-05-22-6b-2c35b346.md) `matter:2018-05-22-6B`
+- [matter:2019-03-19-10B](matter-2019-03-19-10b-2c41f9b0.md) `matter:2019-03-19-10B`
+- [matter:2020-06-16-6D](matter-2020-06-16-6d-2c2aa609.md) `matter:2020-06-16-6D`
+- [matter:2020-09-22-11A](matter-2020-09-22-11a-2c26b995.md) `matter:2020-09-22-11A`
+- [matter:2021-06-08-21-196-4ce64b66](matter-2021-06-08-21-196-4ce64b66-2c2f411b.md) `matter:2021-06-08-21-196-4ce64b66`
+- [matter:2022-09-13-22-1710-4e2a80c4](matter-2022-09-13-22-1710-4e2a80c4-2c057162.md) `matter:2022-09-13-22-1710-4e2a80c4`
+- [matter:2023-07-25-23-1221](matter-2023-07-25-23-1221-2cc6664e.md) `matter:2023-07-25-23-1221`
+- [matter:2024-06-25-24-1014-21aae07c](matter-2024-06-25-24-1014-21aae07c-2ccbc4ec.md) `matter:2024-06-25-24-1014-21aae07c`
+- [matter:2026-03-24-26-389](matter-2026-03-24-26-389-2c0e85bf.md) `matter:2026-03-24-26-389`
+- [Presentation of a proclamation to Patrick Band, Executive Director of Napa County Bicycle Coalition, declaring May 2018 as Bike Month and May 10, 2018 as Bike t](matter-2018-05-08-4a-118474b4-2ca1ffd9.md) `matter:2018-05-08-4a-118474b4`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Auditor-Controller requests adoption of a resolution adopting the recommended budget for the County Service Area No. 4 (CSA N](matter-2021-06-22-21-536-b5e993ab-2ca9af6f.md) `matter:2021-06-22-21-536-b5e993ab`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2016-01-26-9c-1a2188f6-2c42fe22.md) `matter:2016-01-26-9c-1a2188f6`

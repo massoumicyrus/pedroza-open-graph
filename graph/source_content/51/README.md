@@ -1,0 +1,8 @@
+# source_content, group 51
+
+4 objects.
+
+- [Review public franchise rate adjustments and approval votes by period](sha256-c566e291d0793fcb0ff2286e1c0d7988180b53df064b7b147c1a2-51cc91ad.md) `sha256:c566e291d0793fcb0ff2286e1c0d7988180b53df064b7b147c1a2c770736ed83`
+- [Source content 0a5a71d9abbf](sha256-0a5a71d9abbf820434cda8014fdc2f89fea6df3e482b62c765a8c-518d3c5a.md) `sha256:0a5a71d9abbf820434cda8014fdc2f89fea6df3e482b62c765a8c236a489f04c`
+- [Source content 2c5122de05c4](sha256-2c5122de05c4aac1700590d36d282c6a074827d1d2bf536a68950-51e9cc1b.md) `sha256:2c5122de05c4aac1700590d36d282c6a074827d1d2bf536a689509c2df81837b`
+- [Source content c3065c3598b6](sha256-c3065c3598b6d073bfc88c9524396de8818fd3e23dd7cebfb19e1-51960c8f.md) `sha256:c3065c3598b6d073bfc88c9524396de8818fd3e23dd7cebfb19e17e97fa8a32d`

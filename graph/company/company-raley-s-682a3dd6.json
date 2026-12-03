@@ -1,0 +1,231 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:raley-s",
+ "type": "company",
+ "name": "Raley's",
+ "md": "graph/company/company-raley-s-682a3dd6.md",
+ "json": "graph/company/company-raley-s-682a3dd6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-raley-s-682a3dd6.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:raley-s",
+  "kind": "company",
+  "name": "Raley's",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "agent_address": "2170 GATEWAY OAKS DRIVE STE 150N, SACRAMENTO, CA, 95833",
+    "agent_name": "CSC - LAWYERS INCORPORATING SERVICE",
+    "formation_date": "1947-01-02",
+    "mailing_address": "500 WEST CAPITOL AVE., WEST SACRAMENTO, CA, 95605, United States",
+    "managers_members_officers": "HELEN SINGMASTER; JENNIFER WARNER; PAUL GIANETTO; TIFFANIE BURKHALTER; TIFFANIE BURKHALTER",
+    "principal_address": "500 WEST CAPITOL AVE., WEST SACRAMENTO, CA, 95605",
+    "sos_entity_number": "C0212822",
+    "sos_entity_type": "Stock Corporation - General",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND",
+    "sos_source_url": "https://www.bizapedia.com/raleys.html",
+    "sos_status": "Active"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:532",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "license:abc-00576712",
+     "name": "CA ABC License 00576712 (RALEYS)",
+     "path": "graph/license/a5/license-abc-00576712-a5cb11fd.json",
+     "edge_id": "edge:a9b41e4063999b5ec0a2c35490230d56ccb8bf455f5c689be8d627bdb9bd0e62",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "license:abc-00617064",
+     "name": "CA ABC License 00617064 (RALEYS)",
+     "path": "graph/license/db/license-abc-00617064-db5905a1.json",
+     "edge_id": "edge:d0dd234164cdf451e315b2c32b525efd24de45db2b5080722309077d2b9c717c",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "license:abc-00633645",
+     "name": "CA ABC License 00633645 (RALEYS)",
+     "path": "graph/license/28/license-abc-00633645-2895d7ce.json",
+     "edge_id": "edge:3d81eec46ba750cb640586d9db5bf86a8161828b5956f31ce9f31009067ddff8",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 15,
+   "listed": 15,
+   "items": [
+    {
+     "id": "fact:EORG-0466",
+     "name": "entity_number",
+     "path": "graph/fact/ef/fact-eorg-0466-ef8bedae.json",
+     "edge_id": "edge:c13a6a5583226816dd2c6ef6d82a00a4340f03b14cc389bd42bd733e96fe05bc",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0467",
+     "name": "sos_status",
+     "path": "graph/fact/76/fact-eorg-0467-76dbd2f0.json",
+     "edge_id": "edge:e386583941a4feb5eff1b222a4a70c91defbb830ba8d8404e668edbea6cdba96",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0468",
+     "name": "entity_type",
+     "path": "graph/fact/20/fact-eorg-0468-209702dd.json",
+     "edge_id": "edge:5dcf91cab2634de4cba9264c949ae7f2d20461926d746d026cb3037513243a11",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0469",
+     "name": "formation_date",
+     "path": "graph/fact/05/fact-eorg-0469-052489dc.json",
+     "edge_id": "edge:9cba5dfc694a6c3388a34eb723e796770922a5b41d7a5322197eda0c74064d59",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0470",
+     "name": "principal_address",
+     "path": "graph/fact/2a/fact-eorg-0470-2aa0fcc0.json",
+     "edge_id": "edge:882d925fdaff9bf593eb0d12a533ef9104384a6eca8dc9ef5ed1e2fdfb7fb025",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0471",
+     "name": "mailing_address",
+     "path": "graph/fact/c4/fact-eorg-0471-c4eb5e0c.json",
+     "edge_id": "edge:2f38ffc146fb06af78cb6eb7db6973ea950982c013fab6e71351abd8b8f17096",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0472",
+     "name": "agent_for_service",
+     "path": "graph/fact/f4/fact-eorg-0472-f456dd8f.json",
+     "edge_id": "edge:e6efc1a818aa6bd97d28d090e2bda4d4926df1368df2b26b525cc9687f3b45fd",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0473",
+     "name": "agent_address",
+     "path": "graph/fact/df/fact-eorg-0473-dfecc00d.json",
+     "edge_id": "edge:446c8a829344daa3e329c276fc8b057e76495a68e558b48f25a95bc4fdef0647",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S0780",
+     "name": "sos_entity_number",
+     "path": "graph/fact/32/fact-f-s0780-3261a8b7.json",
+     "edge_id": "edge:abd5d35180bde1e3e5062dbe5fafaeb5cc52fdcd9f94310dec6e5f9cae6707a2",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0781",
+     "name": "sos_status",
+     "path": "graph/fact/50/fact-f-s0781-5079c64b.json",
+     "edge_id": "edge:4637ac14374987fef6c7d6a5ef6cadb63ac63342f21b581784fb1fac7dd967fe",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0782",
+     "name": "formation_date",
+     "path": "graph/fact/10/fact-f-s0782-10d452a2.json",
+     "edge_id": "edge:5a458840eee38d32d7419aee34824c3b51f633c77aabaeac484b25b4d803d7db",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0783",
+     "name": "principal_address",
+     "path": "graph/fact/ae/fact-f-s0783-ae8460a3.json",
+     "edge_id": "edge:9ed66662450d97167a5af12fbe2da18ebd50afa7113e86ba3061e86548c7de26",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-04034",
+     "name": "holds_license",
+     "path": "graph/fact/5d/fact-vm16-lanea-04034-5dfedb17.json",
+     "edge_id": "edge:2786285ab8852ddf3cbbc2d353e1d140c9814df290c8225a70f70a0a9c2ebbb7",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-04528",
+     "name": "holds_license",
+     "path": "graph/fact/2d/fact-vm16-lanea-04528-2d6739c7.json",
+     "edge_id": "edge:962dd3d2ccfbd5726df9cb5672b2b2a718991a4ae5d594fbc9de61f85d478483",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-04719",
+     "name": "holds_license",
+     "path": "graph/fact/33/fact-vm16-lanea-04719-33cfb83b.json",
+     "edge_id": "edge:d2f091fb86812a5b2500d576e025ffbf8184bfb152a351f3eca0c02b45fc19c3",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "person:helen-singmaster",
+     "name": "Helen Singmaster",
+     "path": "graph/person/a8/person-helen-singmaster-a8586493.json",
+     "edge_id": "edge:1ba003b08bd22826f81a83a948fea4534abed33802f882bae3f1e2d6de3f2f10",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:jennifer-warner",
+     "name": "Jennifer Warner",
+     "path": "graph/person/38/person-jennifer-warner-38e479aa.json",
+     "edge_id": "edge:c1d5df4d285da57b7112254aae4a57afef402933b0afa5214b6a44f0019e6cef",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:paul-gianetto",
+     "name": "Paul Gianetto",
+     "path": "graph/person/46/person-paul-gianetto-46053451.json",
+     "edge_id": "edge:040fb5b9e39e1e82c30d279f8199c275875ee506065a25d9062eb9a6bfa7b24b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:tiffanie-burkhalter",
+     "name": "Tiffanie Burkhalter",
+     "path": "graph/person/22/person-tiffanie-burkhalter-22df6a95.json",
+     "edge_id": "edge:dbe58ceab7e1ce44c59058b26936e6794528b75174489865a201adf1901a7dde",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:csc-lawyers-incorporating-service",
+     "name": "Csc - Lawyers Incorporating Service",
+     "path": "graph/company/company-csc-lawyers-incorporating-service-72ae7ca9.json",
+     "edge_id": "edge:2cf794a4c804ff534324bc1137d4449fbf48dc1c3beda52dcf983adaf06d0698",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

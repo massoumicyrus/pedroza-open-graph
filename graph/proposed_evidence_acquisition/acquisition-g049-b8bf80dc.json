@@ -1,0 +1,93 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G049",
+ "type": "proposed_evidence_acquisition",
+ "name": "Public recusal advisory determinations",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g049-b8bf80dc.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g049-b8bf80dc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g049-b8bf80dc.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / ethics officer",
+  "domain": "Declared incentives",
+  "id": "acquisition:G049",
+  "name": "Public recusal advisory determinations",
+  "priority_as_reported": "P2",
+  "proposal_ref": "sha256:7edbe1c9e1df8021cb8a738fda0a2b5ca5bb9fa7c3a972d7c9391e573b0af275",
+  "provenance": [
+   {
+    "locator": "acquisitions/G049",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Sent by email — agency IDs pending",
+  "success_not_inferred": true,
+  "title": "Public recusal advisory determinations",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G049"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1571",
+     "name": "Walt Ranch participation and FPPC case 2022-00267",
+     "path": "graph/public_records_request/request-napa-county-26-1571-d90869a7.json",
+     "edge_id": "edge:ab01185dad04190815df738bba96bf029d052f0ed12b6c4f0d9360a0cc06fc73",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:053f8453bc973866a47aa5e53e89afb9d578a13c2ac5f733d61d6018bde2f142",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:7edbe1c9e1df8021cb8a738fda0a2b5ca5bb9fa7c3a972d7c9391e573b0af275",
+     "name": "Source content 7edbe1c9e1df",
+     "path": "graph/source_content/b0/sha256-7edbe1c9e1df8021cb8a738fda0a2b5ca5bb9fa7c3a972d7c9391-b046c9b4.json",
+     "edge_id": "edge:3ea1471630a4dc61d4beb0103254869d16754b29a7cf878e6da2c524697ca3a8",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:california-fair-political-practices-commission:PX-15",
+     "name": "Public records of case 2022-00267 and office-specific disclosures",
+     "path": "graph/public_records_request/request-california-fair-political-practices-commission-px-15-2610241d.json",
+     "edge_id": "edge:956e5ec5237300066651d97ad52bdca6f388147d22ac3bf26a8bc01bab83c2b6",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:metropolitan-transportation-commission-bay-area-housing-finance-authority:PX-10",
+     "name": "MTC and BAHFA action, allocation and grant records",
+     "path": "graph/public_records_request/request-metropolitan-transportation-commission-bay-area-hous-cc770be9.json",
+     "edge_id": "edge:64227f605dcc89c87c49cce12dd92f6790f273615301a65b00e51b8482b42ac4",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

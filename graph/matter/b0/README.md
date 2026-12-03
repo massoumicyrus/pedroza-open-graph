@@ -1,0 +1,51 @@
+# matter, group b0
+
+47 objects.
+
+- [8:00 AM PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Chief Probation Officer](matter-2020-07-21-9a-b3a82bb3-b0ae4612.md) `matter:2020-07-21-9a-b3a82bb3`
+- [_ Director of Planning, Building, and Environmental Services requests discussion and direction regarding commencing potential zoning ordinance changes to the Vi](matter-2018-10-30-10a-0d47c67d-b0a3af7a.md) `matter:2018-10-30-10a-0d47c67d`
+- [Apply for and accept the County allocation of $698,090 for round five (5) of CalICH Homeless Housing, Assistance, and Prevention (HHAP) funding and execute subs](matter-2024-03-26-24-484-54f243b5-b0e5d2a4.md) `matter:2024-03-26-24-484-54f243b5`
+- [Approve the Regular Meeting Minutes of the Housing Authority](matter-2013-05-07-hist-8744-a3af7ae1-b02c672f.md) `matter:2013-05-07-hist-8744-a3af7ae1`
+- [Assessor-Recorder-County Clerk ex officio Registrar of Voters requests approval of a Budget Transfer increasing appropriations in Elections (1000-1141000) by a ](matter-2022-07-12-22-1366-4e91a8c5-b00d68ee.md) `matter:2022-07-12-22-1366-4e91a8c5`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (One case) Closed session hel](matter-2015-06-23-15a-5a0148d6-b0158b0a.md) `matter:2015-06-23-15a-5a0148d6`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Water Audit California v. County of Napa, Napa County ](matter-2021-06-22-21-585-8caf3227-b029cf4b.md) `matter:2021-06-22-21-585-8caf3227`
+- [County Executive Officer requests approval of the following actions regarding the 2021-2022 Grand Jury Final Reports: 1. Accept and file the 2021-2022 Grand Jur](matter-2022-07-12-22-1321-3220308f-b01bdfec.md) `matter:2022-07-12-22-1321-3220308f`
+- [County Executive Officer requests authorization for out of state travel for Supervisor Brad Wagenknecht to attend the Policy Briefing and Tour of the Canadian O](matter-2018-07-31-6n-78fbf865-b087f6af.md) `matter:2018-07-31-6n-78fbf865`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign two Acceptance of Awards from the California De](matter-2023-02-07-23-0142-38582408-b02a5928.md) `matter:2023-02-07-23-0142-38582408`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-30-6c-9f8bb4f0-b096a7e3.md) `matter:2016-08-30-6c-9f8bb4f0`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Agreement No. 220230B, a Data Use and Disclosure Agreement wi](matter-2022-02-08-22-246-0b0aa783-b035197d.md) `matter:2022-02-08-22-246-0b0aa783`
+- [Director of Human Resources and Chief Information Officer request adoption of a resolution, as follows, effective March 11, 2017: 1. Amend the Table and Index o](matter-2017-03-07-6h-c4811ae8-b0823724.md) `matter:2017-03-07-6h-c4811ae8`
+- [Director of Human Resources and Director of Public Works request the adoption of a resolution amending the Departmental Allocation List for the Public Works Dep](matter-2016-03-08-6v-30e5c5cf-b06ab8ea.md) `matter:2016-03-08-6v-30e5c5cf`
+- [Director of Human Resources, Director of Public Works and County Executive Officer request the following actions, effective May 6, 2017: 1. Adoption of a resolu](matter-2017-03-07-6m-fc785a0b-b075f44c.md) `matter:2017-03-07-6m-fc785a0b`
+- [Director of Library Services and Community Outreach requests the following actions: 1. Accept, and the Clerk of the Board to file, the quarterly report of donat](matter-2015-02-10-6i-6f1e270e-b0c5727a.md) `matter:2015-02-10-6i-6f1e270e`
+- [Director of Public Works requests adoption of a resolution temporarily closing a portion of Silverado Trail from Lake Street in Calistoga to Crystal Springs Roa](matter-2016-10-04-6t-08d575bf-b029f0cb.md) `matter:2016-10-04-6t-08d575bf`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 2 to Lease Agreement No.](matter-2015-01-27-6f-3fb31ee0-b05bdcb6.md) `matter:2015-01-27-6f-3fb31ee0`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 8 to Lease Agreement No. 170067B with Rockwater, LLC for 994](matter-2018-07-31-6g-99835bb7-b0638ff1.md) `matter:2018-07-31-6g-99835bb7`
+- [Director of Public Works requests the following actions related to the Napa Pipe Development Project: 1. Find and determine that the conveyance of a public road](matter-2022-01-25-21-1393-3d94931b-b0891f9d.md) `matter:2022-01-25-21-1393-3d94931b`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance that authorizes the District Attorney ](matter-2015-08-25-6a-7e3c9d42-b0ef56b9.md) `matter:2015-08-25-6a-7e3c9d42`
+- [Interim Director of Human Resources requests adoption of a resolution approving the retirement cost sharing contributions for Napa County employees effective Ju](matter-2019-04-23-6p-fe67d9e1-b0553360.md) `matter:2019-04-23-6p-fe67d9e1`
+- [matter:2015-01-13-10C](matter-2015-01-13-10c-b054333d.md) `matter:2015-01-13-10C`
+- [matter:2017-01-24-6U](matter-2017-01-24-6u-b0ee66cd.md) `matter:2017-01-24-6U`
+- [matter:2017-01-31-6A](matter-2017-01-31-6a-b08f5f1c.md) `matter:2017-01-31-6A`
+- [matter:2017-02-28-6F](matter-2017-02-28-6f-b00b9250.md) `matter:2017-02-28-6F`
+- [matter:2017-03-21-6C](matter-2017-03-21-6c-b096f402.md) `matter:2017-03-21-6C`
+- [matter:2017-04-18-6V](matter-2017-04-18-6v-b0503c60.md) `matter:2017-04-18-6V`
+- [matter:2017-07-11-6U](matter-2017-07-11-6u-b0a36a92.md) `matter:2017-07-11-6U`
+- [matter:2017-09-19-6F](matter-2017-09-19-6f-b08cf49c.md) `matter:2017-09-19-6F`
+- [matter:2017-12-05-6N](matter-2017-12-05-6n-b0535775.md) `matter:2017-12-05-6N`
+- [matter:2018-01-09-6H](matter-2018-01-09-6h-b0cf664a.md) `matter:2018-01-09-6H`
+- [matter:2018-07-24-6c-363f4ef5](matter-2018-07-24-6c-363f4ef5-b006d0d9.md) `matter:2018-07-24-6c-363f4ef5`
+- [matter:2018-09-11-10b-2dae6e35](matter-2018-09-11-10b-2dae6e35-b070312f.md) `matter:2018-09-11-10b-2dae6e35`
+- [matter:2019-02-12-6O](matter-2019-02-12-6o-b030c469.md) `matter:2019-02-12-6O`
+- [matter:2019-11-12-6N](matter-2019-11-12-6n-b0ff1354.md) `matter:2019-11-12-6N`
+- [matter:2020-06-09-6A](matter-2020-06-09-6a-b01990d1.md) `matter:2020-06-09-6A`
+- [matter:2020-06-23-10C](matter-2020-06-23-10c-b023fbd0.md) `matter:2020-06-23-10C`
+- [matter:2020-12-15-6BB](matter-2020-12-15-6bb-b03c2a92.md) `matter:2020-12-15-6BB`
+- [matter:2020-12-15-9C](matter-2020-12-15-9c-b084b5b4.md) `matter:2020-12-15-9C`
+- [matter:2021-06-08-21-412-9894d050](matter-2021-06-08-21-412-9894d050-b062d3a7.md) `matter:2021-06-08-21-412-9894d050`
+- [matter:2022-05-17-22-980-91c63615](matter-2022-05-17-22-980-91c63615-b0c32219.md) `matter:2022-05-17-22-980-91c63615`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: County Executive Officer](matter-2023-05-01-23-0318-09b2d0b6-b0d68b00.md) `matter:2023-05-01-23-0318-09b2d0b6`
+- [PUBLIC HEARING 9:00 AM Director of Health and Human Services Agency (HHSA) requests adoption of a Resolution establishing a revised Mental Health fee schedule a](matter-2022-06-21-22-1243-07c231d3-b0e0d908.md) `matter:2022-06-21-22-1243-07c231d3`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (See LBRID Minutes).](matter-2016-03-22-9d-1bde0de3-b07fd3e7.md) `matter:2016-03-22-9d-1bde0de3`
+- [Risk and Emergency Services Manager requests adoption a Resolution authorizing specified County officials to execute applications and related documents required](matter-2022-09-27-22-1764-7414d3e0-b0927580.md) `matter:2022-09-27-22-1764-7414d3e0`
+- [SET MATTER 8:00 A.M. County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Se](matter-2022-01-25-22-169-6e753475-b059be4e.md) `matter:2022-01-25-22-169-6e753475`

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00100",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/49/fact-r2evote-00100-4995f821.md",
+ "json": "graph/fact/49/fact-r2evote-00100-4995f821.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/49/fact-r2evote-00100-4995f821.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00100",
+  "name": "board_action_recorded",
+  "observed_at": "2015-03-24",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13675",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "No motion recorded in minutes",
+  "src": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35408 | lane1-bos-2015-2016.jsonl date=2015-03-24 file=6S",
+  "subject": "matter:2015-03-24-6s-2257bdbf",
+  "text": "No motion recorded in minutes",
+  "type": "fact",
+  "value": {
+   "date": "2015-03-24",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00100",
+   "object": "No motion recorded in minutes",
+   "predicate": "board_action_recorded",
+   "source": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35408 | lane1-bos-2015-2016.jsonl date=2015-03-24 file=6S",
+   "subject": "matter:2015-03-24-6S"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2015-03-24-6s-2257bdbf",
+     "name": "Second reading and adoption of an ordinance making non-substantive, technical changes to various sections of the Napa County Code.",
+     "path": "graph/matter/7b/matter-2015-03-24-6s-2257bdbf-7b48bffd.json",
+     "edge_id": "edge:66bb19caeb4657df1d00c9b03ea4383f369a5be77e0e4b155672d7eeb38db705",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

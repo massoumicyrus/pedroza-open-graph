@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00437",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/2c/fact-r2eperm-00437-2cd6e562.md",
+ "json": "graph/fact/2c/fact-r2eperm-00437-2cd6e562.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2c/fact-r2eperm-00437-2cd6e562.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00437",
+  "name": "calag_site_latest_record",
+  "observed_at": "2023-02-09",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13085",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 10C-1 HEITZ BALE LANE; permit 2800707; permittee JACK NEAL & SON; permit_yr 2023; status Revised; version 3; effective 2023-02-09; expiry 2023-12-31; reported size 24.5 ACRES; geometry calc_acres 5.53339984; crop GRAPE, WINE, UNCULTIVATED AG; location 1090 BALE LN; permit_num_site_id 280070710C-1; pk_permit 1164458; pk_site_id 12335485; version rows in service for this site: 6",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='10C-1' (latest of 6 version rows, live fetch 2026-11-16)",
+  "subject": "site:10C-1-HEITZ-BALE-LANE",
+  "text": "site 10C-1 HEITZ BALE LANE; permit 2800707; permittee JACK NEAL & SON; permit_yr 2023; status Revised; version 3; effective 2023-02-09; expiry 2023-12-31; reported size 24.5 ACRES; geometry calc_acres 5.53339984; crop GRAPE, WINE, UNCULTIVATED AG; location 1090 BALE LN; permit_num_site_id 280070710C-1; pk_permit 1164458; pk_site_id 12335485; version rows in service for this site: 6",
+  "type": "fact",
+  "value": {
+   "date": "2023-02-09",
+   "grade": "RECORD",
+   "id": "R2EPERM-00437",
+   "object": "site 10C-1 HEITZ BALE LANE; permit 2800707; permittee JACK NEAL & SON; permit_yr 2023; status Revised; version 3; effective 2023-02-09; expiry 2023-12-31; reported size 24.5 ACRES; geometry calc_acres 5.53339984; crop GRAPE, WINE, UNCULTIVATED AG; location 1090 BALE LN; permit_num_site_id 280070710C-1; pk_permit 1164458; pk_site_id 12335485; version rows in service for this site: 6",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='10C-1' (latest of 6 version rows, live fetch 2026-11-16)",
+   "subject": "site:10C-1-HEITZ-BALE-LANE"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:10C-1-HEITZ-BALE-LANE",
+     "name": "site:10C-1-HEITZ-BALE-LANE",
+     "path": "graph/site/site-10c-1-heitz-bale-lane-2e1ec6f8.json",
+     "edge_id": "edge:4d93e5a7d47f6d53c90cdff9ef2bf5e07310096edaebc92e8ee529c1006d2a39",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,70 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:heritage-vineyard-management",
+ "type": "org",
+ "name": "org:heritage-vineyard-management",
+ "md": "graph/org/org-heritage-vineyard-management-f52bde38.md",
+ "json": "graph/org/org-heritage-vineyard-management-f52bde38.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/org/org-heritage-vineyard-management-f52bde38.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:heritage-vineyard-management",
+  "kind": "org",
+  "name": "org:heritage-vineyard-management",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:2459",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "org",
+  "visibility": "public"
+ },
+ "out": {
+  "permit_operator_on": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "parcel:032-160-084",
+     "name": "APN 032-160-084",
+     "path": "graph/parcel/parcel-032-160-084-8e2a88d3.json",
+     "edge_id": "edge:0ab96186e55e6fe95ba28af81f41624495255d71b2f25351abe72c8f36a84f9c",
+     "evidence_status": "PRIMARY (CalAg permit record in hand)"
+    },
+    {
+     "id": "parcel:032-160-089",
+     "name": "parcel:032-160-089",
+     "path": "graph/parcel/parcel-032-160-089-770d1285.json",
+     "edge_id": "edge:7cc87ab31768d6fb7e2e4bc4f80c81840751d81ccdd1780a4d41b167f52f82b1",
+     "evidence_status": "PRIMARY (CalAg permit record in hand)"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:EEDGE-F063",
+     "name": "permit_operator_on",
+     "path": "graph/fact/98/fact-eedge-f063-984165ad.json",
+     "edge_id": "edge:99db4dd12ff5c4806725cd057ed7a02d45831a9ddaf0fda3481464cc44673af1",
+     "evidence_status": "PRIMARY (CalAg permit record in hand)"
+    },
+    {
+     "id": "fact:EEDGE-F064",
+     "name": "permit_operator_on",
+     "path": "graph/fact/b3/fact-eedge-f064-b3145b8a.json",
+     "edge_id": "edge:b9d3e4602266ec0402bb3593e6fbeeb88c1f01425bdc7b59dbc8ade53bb29434",
+     "evidence_status": "PRIMARY (CalAg permit record in hand)"
+    }
+   ]
+  }
+ }
+}

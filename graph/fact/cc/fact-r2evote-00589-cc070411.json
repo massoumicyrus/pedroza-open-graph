@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00589",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/cc/fact-r2evote-00589-cc070411.md",
+ "json": "graph/fact/cc/fact-r2evote-00589-cc070411.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/cc/fact-r2evote-00589-cc070411.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00589",
+  "name": "board_action_recorded",
+  "observed_at": "2016-07-12",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:14164",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to appoint Supervisors Alfredo Pedroza and Diane Dillon.; motion passed",
+  "src": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=39272 | lane1-bos-2015-2016.jsonl date=2016-07-12 file=10C",
+  "subject": "matter:2016-07-12-10C",
+  "text": "to appoint Supervisors Alfredo Pedroza and Diane Dillon.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2016-07-12",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00589",
+   "object": "to appoint Supervisors Alfredo Pedroza and Diane Dillon.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=39272 | lane1-bos-2015-2016.jsonl date=2016-07-12 file=10C",
+   "subject": "matter:2016-07-12-10C"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2016-07-12-10C",
+     "name": "matter:2016-07-12-10C",
+     "path": "graph/matter/9a/matter-2016-07-12-10c-9a9f8862.json",
+     "edge_id": "edge:f87e3d17cd6e5fa27765d9cb9d57b2427982c39108e503d3d655ccee7c497752",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

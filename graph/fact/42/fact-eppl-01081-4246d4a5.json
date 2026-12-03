@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01081",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/42/fact-eppl-01081-4246d4a5.md",
+ "json": "graph/fact/42/fact-eppl-01081-4246d4a5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/42/fact-eppl-01081-4246d4a5.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01081",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9442",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Whitehall Corporation / Upper Valley Disposal Holdings, Inc.",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:ronald-j-mittelsteadt rel=officer_of dst=org:whitehall-upper-valley-disposal-holdings",
+  "subject": "person:ronald-j-mittelsteadt",
+  "text": "officer_of -> Whitehall Corporation / Upper Valley Disposal Holdings, Inc.",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01081",
+   "object": "officer_of -> Whitehall Corporation / Upper Valley Disposal Holdings, Inc.",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:ronald-j-mittelsteadt rel=officer_of dst=org:whitehall-upper-valley-disposal-holdings",
+   "subject": "person:ronald-j-mittelsteadt"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:ronald-j-mittelsteadt",
+     "name": "Ronald J Mittelsteadt",
+     "path": "graph/person/27/person-ronald-j-mittelsteadt-27e463eb.json",
+     "edge_id": "edge:7c7a572fdaab61ee7e08c32f5993709fb3285b81641a98184857ca9bbfa67547",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

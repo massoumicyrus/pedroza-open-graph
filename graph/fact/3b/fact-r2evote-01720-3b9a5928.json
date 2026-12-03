@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-01720",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/3b/fact-r2evote-01720-3b9a5928.md",
+ "json": "graph/fact/3b/fact-r2evote-01720-3b9a5928.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/3b/fact-r2evote-01720-3b9a5928.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-01720",
+  "name": "board_action_recorded",
+  "observed_at": "2017-08-01",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:15295",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "consent calendar, passed as block, no individual vote recorded",
+  "src": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=43344 | lane2-bos-2017-2018.jsonl date=2017-08-01 file=6I",
+  "subject": "matter:2017-08-01-6i-4bbc373a",
+  "text": "consent calendar, passed as block, no individual vote recorded",
+  "type": "fact",
+  "value": {
+   "date": "2017-08-01",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-01720",
+   "object": "consent calendar, passed as block, no individual vote recorded",
+   "predicate": "board_action_recorded",
+   "source": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=43344 | lane2-bos-2017-2018.jsonl date=2017-08-01 file=6I",
+   "subject": "matter:2017-08-01-6I"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2017-08-01-6i-4bbc373a",
+     "name": "matter:2017-08-01-6i-4bbc373a",
+     "path": "graph/matter/31/matter-2017-08-01-6i-4bbc373a-31613a66.json",
+     "edge_id": "edge:52e485af9423a8e851dd18a7ed50453611ebf3f027715219d4b5db1fd15ba36d",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

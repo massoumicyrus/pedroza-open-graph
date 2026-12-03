@@ -1,0 +1,67 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:gary-r-king",
+ "type": "person",
+ "name": "Gary R King",
+ "md": "graph/person/ed/person-gary-r-king-ed7a767d.md",
+ "json": "graph/person/ed/person-gary-r-king-ed7a767d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/ed/person-gary-r-king-ed7a767d.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:gary-r-king",
+  "kind": "person",
+  "name": "Gary R King",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9908",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:chiquita-canyon-llc",
+     "name": "Chiquita Canyon, LLC",
+     "path": "graph/company/company-chiquita-canyon-llc-8918d06b.json",
+     "edge_id": "edge:db47316f5ad2c0145b179a4d87ad55d06ced6ac2b66a4baad0fd995f1e35d964",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:EPPL-01150",
+     "name": "registered_agent_of",
+     "path": "graph/fact/c2/fact-eppl-01150-c2e29a21.json",
+     "edge_id": "edge:d9c9bf66065fad6984e8fdef2436af64be7f09ac6bec3c83bb59a0de80f9a762",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1591",
+     "name": "registered_agent_of",
+     "path": "graph/fact/b8/fact-f-s1591-b81d603d.json",
+     "edge_id": "edge:4d552bd8cc496236117317cc8874e539783b4d5d3bee06e11335b33f6eaf1467",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

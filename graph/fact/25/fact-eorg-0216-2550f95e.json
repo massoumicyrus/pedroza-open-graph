@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0216",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/25/fact-eorg-0216-2550f95e.md",
+ "json": "graph/fact/25/fact-eorg-0216-2550f95e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/25/fact-eorg-0216-2550f95e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0216",
+  "name": "entity_type",
+  "observed_at": "1907-08-03",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4826",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Stock Corporation - General",
+  "src": "https://www.bizapedia.com/mechanics-bank.html | objects.jsonl id=company:mechanics-bank props.sos_* (match=FOUND)",
+  "subject": "company:mechanics-bank",
+  "text": "Stock Corporation - General",
+  "type": "fact",
+  "value": {
+   "date": "1907-08-03",
+   "grade": "LEAD",
+   "id": "EORG-0216",
+   "object": "Stock Corporation - General",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/mechanics-bank.html | objects.jsonl id=company:mechanics-bank props.sos_* (match=FOUND)",
+   "subject": "company:mechanics-bank"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:mechanics-bank",
+     "name": "Mechanics Bank",
+     "path": "graph/company/company-mechanics-bank-b1a1037e.json",
+     "edge_id": "edge:3b73d9b0b120bb3be6303413f6ebfdf51846977b39cfa7d5b46026951b0994b0",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

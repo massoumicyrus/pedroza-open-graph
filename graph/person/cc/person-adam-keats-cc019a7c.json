@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:adam-keats",
+ "type": "person",
+ "name": "Adam Keats",
+ "md": "graph/person/cc/person-adam-keats-cc019a7c.md",
+ "json": "graph/person/cc/person-adam-keats-cc019a7c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/cc/person-adam-keats-cc019a7c.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:adam-keats",
+  "kind": "person",
+  "name": "Adam Keats",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9565",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:center-for-biological-diversity",
+     "name": "Center for Biological Diversity",
+     "path": "graph/company/company-center-for-biological-diversity-50741a27.json",
+     "edge_id": "edge:40a65d45a3be39c59afd7f5e331ecafd4b26b64460d9e2c224a898a7c48d0f94",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00346",
+     "name": "registered_agent_of",
+     "path": "graph/fact/08/fact-eppl-00346-084fe43b.json",
+     "edge_id": "edge:711061418869f21bdced2c1835f7f71119bd2cc885d9903a8122c971ede5584d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0018",
+     "name": "registered_agent_of",
+     "path": "graph/fact/bd/fact-f-s0018-bdde27e4.json",
+     "edge_id": "edge:0c1aa7df3f6ac7cf84245ece7f4efa4674222300691bf19c56ee5a0e9d8769b3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0858",
+     "name": "registered_agent_of",
+     "path": "graph/fact/e1/fact-f-s0858-e15ed9a6.json",
+     "edge_id": "edge:a912f0e79897d732b027c65948a3eeed709dc6836defd6becd3b8fbf2a9b32a3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:dodd-archives-01",
+ "type": "public_records_request",
+ "name": "California State Archives — DODD-ARCHIVES-01",
+ "md": "graph/public_records_request/request-dodd-archives-01-6e32b215.md",
+ "json": "graph/public_records_request/request-dodd-archives-01-6e32b215.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-dodd-archives-01-6e32b215.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "California State Archives",
+  "campaign": "dodd-records-2026-11-15",
+  "created_at": "2026-11-16T10:56:15.819Z",
+  "filing_id": "DODD-ARCHIVES-01",
+  "id": "request:dodd-archives-01",
+  "latest_observed_state": "2026-11-15 PT: filed; superseded by expanded all-records request",
+  "production_tracker": {
+   "appeals": [],
+   "coverage_review": "pending_actual_production",
+   "determination": null,
+   "extensions": [],
+   "fees_authorized_usd": 0,
+   "fees_estimate": null,
+   "production_batches": [],
+   "withholdings": []
+  },
+  "provenance": [
+   {
+    "locator": "Receipt audit row 144; exact text row 203",
+    "source_id": "sha256:2b54f62cc82d0501264f99ac0b1178dffab1707647caa6f1ec33070a2ccf5133"
+   },
+   {
+    "locator": "cf:01a1e110-1190-7aac-b92c-d9905654c946",
+    "observed_at": "2026-11-16",
+    "source_id": "https://miscsubjects.com/api/email/box/outbox"
+   }
+  ],
+  "provider_message_id": "01a1e110-1190-7aac-b92c-d9905654c946",
+  "recipient": "Reference@sos.ca.gov",
+  "relations": [
+   {
+    "evidence": "Retained original ledger cells",
+    "relation": "sourced_from",
+    "to": "sha256:2b54f62cc82d0501264f99ac0b1178dffab1707647caa6f1ec33070a2ccf5133"
+   },
+   {
+    "evidence": "sha256:2b54f62cc82d0501264f99ac0b1178dffab1707647caa6f1ec33070a2ccf5133",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   },
+   {
+    "evidence": "Reconciliation of existing requests, not a new send",
+    "relation": "about",
+    "to": "task:napa-countywide-records-acquisition-2026-11-16"
+   }
+  ],
+  "request_label_kind": "requester_reference",
+  "request_text": "Records request — Bill Dodd legislative and public-service archives [DODD-ARCHIVES-01]\n\nDear California State Archives Reference Desk:\n\nI request access to existing public archival records concerning Bill Dodd (William Dodd), former Napa County supervisor, Assembly District 4 member (2014–2016), and Senate District 3 member (2016–2024). Please treat this as a reference/access request and, for agency administrative records, a California Public Records Act request.\n\nPlease provide the existing collection descriptions, accession and transfer registers, finding aids, box/folder lists, catalog entries and access/restriction instruments identifying: (1) Dodd's member and district-office papers; (2) files for bills he authored, coauthored or carried, including bill histories, sponsors, support/opposition, testimony, analyses, amendments and enrolled-bill records; (3) records of committees he chaired or served on, including Governmental Organization, Agriculture, Transportation, Energy/Utilities/Communications, Revenue/Taxation, Business/Professions, Insurance, the wine-industry select committee and Delta Caucus; and (4) transferred Napa County or regional-agency records documenting his service. The period is January 1, 1998 through November 15, 2026, including later accession/retention records about earlier service.\n\nPlease provide copies of already digitized, accessible responsive files and identify the collection, series, accession, box and folder identifiers for undigitized material so specific reproduction orders can follow. Please also provide existing transfer agreements, donor restrictions, access-opening dates, retention schedules, disposition authorizations and inventories concerning Dodd records. If Dodd collections have not been transferred, please identify the originating or successor custodian if known. I am requesting existing records and indexes, not that staff create a new historical study or perform unlimited document-by-document research.\n\nPlease include any indexed or identifiable official-business correspondence or meeting records involving Dodd and Alfredo Pedroza, Michael Alan Murray, or Jesus Llamas, and any records of introductions, appointments, recommendations, shared projects or contracts; these names are search leads, not assertions of wrongdoing or of common identity with similarly named people.\n\nPlease provide electronic records in their existing formats with associated identifiers and dates; exact download links are welcome for material already public. Please identify any withheld portions and the legal or collection restriction relied on, and release accessible portions in stages. Please advise before incurring any charge; I do not authorize paid duplication, certification or research. Please acknowledge this request and provide a reference number.\n\nCyrus Massoumi\ncc@llmasos.com",
+  "request_text_sha256": "422ffeab05008413bf72a0555ec45c214bdd4fd7c61694deb7cd9abd9a391f94",
+  "return_state": "production_not_established_by_ledger",
+  "scope_status": "Exact historical request wording retained; all-records person-specific scope does not establish countywide category coverage",
+  "submission_state": "provider_sent_verified",
+  "submitted_at": "2026-11-15T21:14:33.260Z",
+  "superseded": true,
+  "title": "California State Archives — DODD-ARCHIVES-01",
+  "tracking_id_build": "es_b93c528f1ae2e368c265",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "task:napa-countywide-records-acquisition-2026-11-16",
+     "name": "Napa County historical decision inventory and adversarial records audit",
+     "path": "graph/task/task-napa-countywide-records-acquisition-2026-11-16-faee2f8f.json",
+     "edge_id": "edge:4d4e7383728cd909a6b454813ff7245779c9ad7d16dbeca1a97cf7e341847821",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:3c023e6643b41e60c8965478e3532a18400556f45208d21d6bab31cf590c5bca",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:958a2d2bc8f318aa209c505f6398094857947e16b106bbea99ff767337875552",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

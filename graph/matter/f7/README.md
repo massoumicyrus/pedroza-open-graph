@@ -1,0 +1,49 @@
+# matter, group f7
+
+45 objects.
+
+- [11:05 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) special meeting (see NBRID Minutes).](matter-2020-10-20-9e-16304e99-f77eec15.md) `matter:2020-10-20-9e-16304e99`
+- [8:00 AM CLOSED SESSION: PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Health & Human Services (see Special 8:00 AM B](matter-2020-10-20-9a-9ac352a5-f7429701.md) `matter:2020-10-20-9a-9ac352a5`
+- [9:00 AM County Executive Officer requests the following concerning the Assessment Appeals Board (AAB): 1. Approve minutes of the following Board of Equalization](matter-2018-08-28-9a-efb4c4f0-f7c51dfd.md) `matter:2018-08-28-9a-efb4c4f0`
+- [Adopt a Resolution approving the submission of an In-Home Supportive Services (IHSS) wage rate package requesting an increase in IHSS provider hourly wages effe](matter-2024-02-06-24-125-2b4ec874-f7f58e53.md) `matter:2024-02-06-24-125-2b4ec874`
+- [Agricultural Commissioner/Sealer of Weights and Measures to present the Annual Crop Report for 2016. Agricultural Commissioner-Sealer of Weights and Measures Gr](matter-2017-04-18-4a-24dd529c-f7c00845.md) `matter:2017-04-18-4a-24dd529c`
+- [Amendment to the Master Fee Schedule-Police Department Excessive False Alarm Fee](matter-2014-10-07-hist-11379-5e624857-f7aa7650.md) `matter:2014-10-07-hist-11379-5e624857`
+- [Appeal of Planning Commission denial of appeal of Administrative Design Review Permit for single family home and guesthouse at 10 Pascale Court.](matter-2014-10-07-hist-11415-00feab44-f729bc11.md) `matter:2014-10-07-hist-11415-00feab44`
+- [APPROVAL OF MINUTES REQUESTED ACTION: Approval of the April 18, 2022 regular meeting minutes.](matter-2022-06-27-22-1289-b4c426a0-f7fefdda.md) `matter:2022-06-27-22-1289-b4c426a0`
+- [Approve minutes from the August 13, 2024 meeting.](matter-2024-09-17-24-1430-aa85f45f-f7e830db.md) `matter:2024-09-17-24-1430-aa85f45f`
+- [Auditor-Controller requests acceptance of the Napa County Housing Authority’s financial audit for fiscal year ended June 30, 2021, performed by Brown Armstrong,](matter-2022-01-11-21-1336-b4f2fd7c-f7a4569e.md) `matter:2022-01-11-21-1336-b4f2fd7c`
+- [Commissioner Appreciation for Richard Ybarra](matter-2014-11-18-hist-11487-d21d17d8-f749bfa0.md) `matter:2014-11-18-hist-11487-d21d17d8`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (One case) Closed session hel](matter-2015-09-15-15a-eeab6b68-f7a8e5c6.md) `matter:2015-09-15-15a-eeab6b68`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 1435 North Oak Street, Calistoga, California Agency Negotiator: Elizabeth H](matter-2017-11-21-15b-261fdc70-f78eead8.md) `matter:2017-11-21-15b-261fdc70`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 2344 Old Sonoma Road, Napa, California Agency Negotiator: Steve Lederer, Di](matter-2018-07-10-15a-c5a725a9-f715f76b.md) `matter:2018-07-10-15a-c5a725a9`
+- [County Executive Officer requests the following actions regarding the Special Projects Fund: 1. Approval of and authorization for the Chair to sign an agreement](matter-2017-08-15-6v-8eae6ac8-f7fb7bb6.md) `matter:2017-08-15-6v-8eae6ac8`
+- [County Executive Officer will provide a report on pending future agenda items and seek direction from the Board for each item.](matter-2019-03-19-10c-0e4e41b6-f7250bd8.md) `matter:2019-03-19-10c-0e4e41b6`
+- [County Executive Officer/Director of Emergency Services requests approval of and authorization for the](matter-2016-04-19-6ee-feb479cc-f7e2ab21.md) `matter:2016-04-19-6ee-feb479cc`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 170857B with D](matter-2023-02-07-23-0150-b394e5b7-f7565428.md) `matter:2023-02-07-23-0150-b394e5b7`
+- [Director of Health and Human Services Agency (HHSA) requests approval of Budget Transfer for Fiscal Year 2022-2023 appropriating $45,000 in the In-Home Supporti](matter-2023-06-27-23-1101-1dbec82c-f7638334.md) `matter:2023-06-27-23-1101-1dbec82c`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-05-24-6h-16124ec4-f7d29b2d.md) `matter:2016-05-24-6h-16124ec4`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a revenue agreement with First 5 Napa County Children and Fam](matter-2015-01-06-6g-540b023c-f72297d4.md) `matter:2015-01-06-6g-540b023c`
+- [Director of Human Resources and Director of Health and Human Services Agency request adoption of a Resolution amending the Table and Index of Classes, Departmen](matter-2022-01-04-21-1425-cb665ce6-f7bd57d3.md) `matter:2022-01-04-21-1425-cb665ce6`
+- [Director of Human Resources and District Attorney request adoption of a resolution amending the Departmental Allocation List for the District Attorney’s Office ](matter-2015-03-03-6l-187e7680-f7d433bb.md) `matter:2015-03-03-6l-187e7680`
+- [Director of Human Resources requests adoption of a Resolution establishing a $1,600 Matching Employer Contribution for Management, Confidential, and Non-Classif](matter-2023-12-05-23-1934-d529b406-f72e6678.md) `matter:2023-12-05-23-1934-d529b406`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2015-02-03-4a-5f2dcc6f-f79fb2f5.md) `matter:2015-02-03-4a-5f2dcc6f`
+- [Director of Library Services and Community Outreach requests acceptance of the Fiscal Year 2018/2019 California Library Literacy Services (CLLS) baseline funds ](matter-2018-10-16-6e-967f4de1-f74e6ef9.md) `matter:2018-10-16-6e-967f4de1`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-03-08-6k-ee3a21d9-f7520270.md) `matter:2016-03-08-6k-ee3a21d9`
+- [Director of Public Works requests the following actions regarding Silverado Trail Overlay, Phase G, City of Calistoga (MPM 25.97) to Larkmead Lane (MPM 22.71) P](matter-2016-05-10-6q-53c432b2-f72fe895.md) `matter:2016-05-10-6q-53c432b2`
+- [matter:2015-05-05-6a-977a1c6e](matter-2015-05-05-6a-977a1c6e-f7dcb12f.md) `matter:2015-05-05-6a-977a1c6e`
+- [matter:2017-04-04-9J](matter-2017-04-04-9j-f74d488f.md) `matter:2017-04-04-9J`
+- [matter:2017-06-06-10C](matter-2017-06-06-10c-f71ce0c1.md) `matter:2017-06-06-10C`
+- [matter:2017-06-06-6U](matter-2017-06-06-6u-f70c6bc9.md) `matter:2017-06-06-6U`
+- [matter:2017-06-20-6II](matter-2017-06-20-6ii-f7411cee.md) `matter:2017-06-20-6II`
+- [matter:2017-11-21-6M](matter-2017-11-21-6m-f7e76168.md) `matter:2017-11-21-6M`
+- [matter:2017-12-05-6J](matter-2017-12-05-6j-f7e67073.md) `matter:2017-12-05-6J`
+- [matter:2018-03-20-6R](matter-2018-03-20-6r-f7864cea.md) `matter:2018-03-20-6R`
+- [matter:2018-06-05-6O](matter-2018-06-05-6o-f748eb25.md) `matter:2018-06-05-6O`
+- [matter:2018-10-30-6k-16fa4ae6](matter-2018-10-30-6k-16fa4ae6-f7d2d677.md) `matter:2018-10-30-6k-16fa4ae6`
+- [matter:2019-11-19-6F](matter-2019-11-19-6f-f7b9635f.md) `matter:2019-11-19-6F`
+- [matter:2021-09-28-21-867-2dfb1145](matter-2021-09-28-21-867-2dfb1145-f74cbebb.md) `matter:2021-09-28-21-867-2dfb1145`
+- [matter:2021-12-14-](matter-2021-12-14-f723f67b.md) `matter:2021-12-14-`
+- [matter:2022-05-17-22-986-34083f2a](matter-2022-05-17-22-986-34083f2a-f70e3cb8.md) `matter:2022-05-17-22-986-34083f2a`
+- [Presentation of a Proclamation recognizing April 2024 as “Child Abuse Prevention Month” in Napa County. (No Fiscal Impact)](matter-2024-04-09-24-407-68e98cd6-f791f0f9.md) `matter:2024-04-09-24-407-68e98cd6`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (See LBRID Minutes).](matter-2016-06-14-9k-752be3c5-f7cb5f7a.md) `matter:2016-06-14-9k-752be3c5`
+- [Sheriff requests approval of and authorization for the](matter-2016-06-21-6b-1b28013f-f7383508.md) `matter:2016-06-21-6b-1b28013f`

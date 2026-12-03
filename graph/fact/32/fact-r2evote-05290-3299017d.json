@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-05290",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/32/fact-r2evote-05290-3299017d.md",
+ "json": "graph/fact/32/fact-r2evote-05290-3299017d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/32/fact-r2evote-05290-3299017d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-05290",
+  "name": "vote_tally_recorded",
+  "observed_at": "2020-06-09",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:18865",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "passed 5-0",
+  "src": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4580 | lane3-bos-2019-2020.jsonl date=2020-06-09 file=6HH",
+  "subject": "matter:2020-06-09-6HH",
+  "text": "passed 5-0",
+  "type": "fact",
+  "value": {
+   "date": "2020-06-09",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-05290",
+   "object": "passed 5-0",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4580 | lane3-bos-2019-2020.jsonl date=2020-06-09 file=6HH",
+   "subject": "matter:2020-06-09-6HH"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2020-06-09-6HH",
+     "name": "matter:2020-06-09-6HH",
+     "path": "graph/matter/b8/matter-2020-06-09-6hh-b8da2aa8.json",
+     "edge_id": "edge:4c4fbbe53c005f6b0b69c60658dee7bea13ab50b49b69e80acc03c0e155d5f2c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

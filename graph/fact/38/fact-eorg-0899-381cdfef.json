@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0899",
+ "type": "fact",
+ "name": "mailing_address",
+ "md": "graph/fact/38/fact-eorg-0899-381cdfef.md",
+ "json": "graph/fact/38/fact-eorg-0899-381cdfef.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/38/fact-eorg-0899-381cdfef.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0899",
+  "name": "mailing_address",
+  "observed_at": "",
+  "predicate": "mailing_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5509",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "460 POINT SAN BRUNO BLVD, SOUTH SAN FRANCISCO, CA, 94080, United States",
+  "src": "https://www.bizapedia.com/genentech-inc.html | objects.jsonl id=org:genentech props.sos_* (match=FOUND)",
+  "subject": "org:genentech",
+  "text": "460 POINT SAN BRUNO BLVD, SOUTH SAN FRANCISCO, CA, 94080, United States",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0899",
+   "object": "460 POINT SAN BRUNO BLVD, SOUTH SAN FRANCISCO, CA, 94080, United States",
+   "predicate": "mailing_address",
+   "source": "https://www.bizapedia.com/genentech-inc.html | objects.jsonl id=org:genentech props.sos_* (match=FOUND)",
+   "subject": "org:genentech"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:genentech",
+     "name": "Genentech, Inc.",
+     "path": "graph/organization/f7/org-genentech-f737f26a.json",
+     "edge_id": "edge:3e265842bde238058be0cb90e1220384a6ae0b1e52d7666fff70e9acf90ee2ce",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

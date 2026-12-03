@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EEDGE-F068",
+ "type": "fact",
+ "name": "traversal_degree_1_count",
+ "md": "graph/fact/b8/fact-eedge-f068-b8edb2ee.md",
+ "json": "graph/fact/b8/fact-eedge-f068-b8edb2ee.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b8/fact-eedge-f068-b8edb2ee.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED (corpus counts)",
+  "id": "fact:EEDGE-F068",
+  "name": "traversal_degree_1_count",
+  "observed_at": "",
+  "predicate": "traversal_degree_1_count",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2192",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "14617 objects carry degree=1 in graph/objects.jsonl (one degree from person:alfredo-pedroza); undirected BFS over graph/edges.jsonl from the central object reaches 10883 — the difference is preserved: the build's degree field was assigned from a richer link set than edges.jsonl alone",
+  "src": "graph/objects.jsonl; graph/edges.jsonl; graph/stats.json | stats.json objects_by_degree; BFS cross-check this lane",
+  "subject": "graph:pedroza",
+  "text": "14617 objects carry degree=1 in graph/objects.jsonl (one degree from person:alfredo-pedroza); undirected BFS over graph/edges.jsonl from the central object reaches 10883 — the difference is preserved: the build's degree field was assigned from a richer link set than edges.jsonl alone",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED (corpus counts)",
+   "id": "EEDGE-F068",
+   "object": "14617 objects carry degree=1 in graph/objects.jsonl (one degree from person:alfredo-pedroza); undirected BFS over graph/edges.jsonl from the central object reaches 10883 — the difference is preserved: the build's degree field was assigned from a richer link set than edges.jsonl alone",
+   "predicate": "traversal_degree_1_count",
+   "source": "graph/objects.jsonl; graph/edges.jsonl; graph/stats.json | stats.json objects_by_degree; BFS cross-check this lane",
+   "subject": "graph:pedroza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "graph:pedroza",
+     "name": "Pedroza machine graph v1",
+     "path": "graph/graph/graph-pedroza-deb5c06f.json",
+     "edge_id": "edge:dcc02bd0453034f1878aaa8804009aacea0161946913adc670d2e71eee9e8448",
+     "evidence_status": "SOURCED (corpus counts)"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,54 @@
+# matter, group 07
+
+50 objects.
+
+- [1:30 PM](matter-2019-07-09-9e-3e4dfcd6-07b24267.md) `matter:2019-07-09-9e-3e4dfcd6`
+- [Acceptance of the Staffing for Adequate Fire and Emergency Response (SAFER) Grant in the amount of $850,146.](matter-2014-04-15-hist-10396-0378e99a-07c00dd4.md) `matter:2014-04-15-hist-10396-0378e99a`
+- [Adopt a Resolution to authorize submission of a Program Supplement Agreement to Caltrans and related actions to secure and implement Federal Highway Bridge Prog](matter-2024-12-03-24-1972-e165fc5f-07cb6a64.md) `matter:2024-12-03-24-1972-e165fc5f`
+- [Approval of the City Council Meeting Minutes](matter-2014-08-19-hist-11319-8e37340b-07258409.md) `matter:2014-08-19-hist-11319-8e37340b`
+- [Approve September 16, 2014 Regular Meeting Minutes of the Housing Authority of the City of Napa (HACN)](matter-2014-10-07-hist-11409-549a3b8a-0700f09b.md) `matter:2014-10-07-hist-11409-549a3b8a`
+- [Assessor-Recorder-County Clerk in his capacity as ex-officio Registrar of Voters requests that the Board declare the results of Measure I based on the certified](matter-2018-12-18-6r-707c0bb4-0732b030.md) `matter:2018-12-18-6r-707c0bb4`
+- [Clerk of the Board requests approval of minutes from the following regular and special meetings: June 14, 2021, June 15, 2021, June 22, 2021, July 13, 2021, Jul](matter-2022-03-08-22-444-9ffe056c-07633406.md) `matter:2022-03-08-22-444-9ffe056c`
+- [Clerk of the Board requests approval of minutes from the following regular meeting: March 22, 2022.](matter-2022-04-05-22-683-3b90829b-077edb42.md) `matter:2022-04-05-22-683-3b90829b`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6)](matter-2019-07-09-15a-11049c11-07a3572d.md) `matter:2019-07-09-15a-11049c11`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d)(2): (One case) Closed s](matter-2016-04-19-15b-19e8237d-07bf82a0.md) `matter:2016-04-19-15b-19e8237d`
+- [County Counsel requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 210364B with Renne Public Law Group, revising the s](matter-2021-07-20-21-688-186dde62-074a6439.md) `matter:2021-07-20-21-688-186dde62`
+- [County Executive Officer and Director of Housing and Homeless Services requests approval of the following actions to complete payment on the 20-unit affordable ](matter-2021-12-14-21-1225-90d134f9-079068ca.md) `matter:2021-12-14-21-1225-90d134f9`
+- [County Executive Officer requests adoption of a resolution approving issuance of a Note on funds loaned to the Napa County Fair Association for the purpose of f](matter-2015-12-15-6v-0fc16734-07a2d62c.md) `matter:2015-12-15-6v-0fc16734`
+- [County Executive Officer requests adoption of a Resolution continuing the State of Local Emergency due to pervasive tree mortality in Napa County.](matter-2023-11-07-23-1770-2e8c0962-074ed033.md) `matter:2023-11-07-23-1770-2e8c0962`
+- [County Executive Officer requests authorization for out of state travel for Supervisor Alfredo Pedroza to attend the Metropolitan Transportation Commission’s ad](matter-2022-05-17-22-1035-fe1844e3-07727916.md) `matter:2022-05-17-22-1035-fe1844e3`
+- [County Fire Chief requests approval of and authorization for the Chair to sign Agreement No. 220157B with Air Instrumentation for a maximum of $19,500 for the t](matter-2021-10-19-21-961-ec305b0c-07f3a777.md) `matter:2021-10-19-21-961-ec305b0c`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Revenue Agreement No.](matter-2015-07-14-6d-e5865ca2-078b2201.md) `matter:2015-07-14-6d-e5865ca2`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 190057B with St. Joseph ](matter-2021-07-20-21-603-15ad9179-07a7a243.md) `matter:2021-07-20-21-603-15ad9179`
+- [Director of Health and Human Services requests the Board receive the following presentations regarding Napa County Emergency Medical Services (EMS): 1. Presenta](matter-2018-05-22-10a-07a49058-07e3d33f.md) `matter:2018-05-22-10a-07a49058`
+- [Director of Library Services and Community Outreach requests acceptance of the Fiscal Year 2015/2016 California Library Literacy Services (CLLS) additional fund](matter-2016-01-12-6d-411f4ba8-074ae96a.md) `matter:2016-01-12-6d-411f4ba8`
+- [Director of Public Works requests the following actions for the Dry Creek Road Bridge Replacement Project: 1. Approval of and authorization for the Chair to sig](matter-2022-06-07-22-1122-f07bc365-07624fdd.md) `matter:2022-06-07-22-1122-f07bc365`
+- [Director of Public Works requests the following actions related to the Health and Human Services Agency (HHSA) South Campus Child Welfare Services (CWS) Safety ](matter-2022-03-08-22-05-2bb7175d-0749d9ca.md) `matter:2022-03-08-22-05-2bb7175d`
+- [Interim County Executive Officer requests approval of the following actions regarding the preservation of Napa County Board of Supervisor Meeting Minutes and Or](matter-2023-04-04-23-0515-8354facc-078d1d4c.md) `matter:2023-04-04-23-0515-8354facc`
+- [matter:2015-04-07-6i-86ed9206](matter-2015-04-07-6i-86ed9206-075d3314.md) `matter:2015-04-07-6i-86ed9206`
+- [matter:2015-06-09-10A](matter-2015-06-09-10a-073c71ea.md) `matter:2015-06-09-10A`
+- [matter:2015-08-11-6h-91360e67](matter-2015-08-11-6h-91360e67-07290ba1.md) `matter:2015-08-11-6h-91360e67`
+- [matter:2015-11-24-6g-c07c812a](matter-2015-11-24-6g-c07c812a-073f001e.md) `matter:2015-11-24-6g-c07c812a`
+- [matter:2016-05-24-3A](matter-2016-05-24-3a-0722526d.md) `matter:2016-05-24-3A`
+- [matter:2017-06-06-9F](matter-2017-06-06-9f-07e2a5b8.md) `matter:2017-06-06-9F`
+- [matter:2018-02-06-6g-915b265b](matter-2018-02-06-6g-915b265b-07121498.md) `matter:2018-02-06-6g-915b265b`
+- [matter:2018-02-27-6M](matter-2018-02-27-6m-07685e8a.md) `matter:2018-02-27-6M`
+- [matter:2018-09-25-6E](matter-2018-09-25-6e-073a3b3f.md) `matter:2018-09-25-6E`
+- [matter:2018-10-23-6a-0dae9fd2](matter-2018-10-23-6a-0dae9fd2-07554e45.md) `matter:2018-10-23-6a-0dae9fd2`
+- [matter:2018-10-30-6E](matter-2018-10-30-6e-071c7f2b.md) `matter:2018-10-30-6E`
+- [matter:2019-06-04-6N](matter-2019-06-04-6n-0755f3d1.md) `matter:2019-06-04-6N`
+- [matter:2019-07-09-6EE](matter-2019-07-09-6ee-0796d5e5.md) `matter:2019-07-09-6EE`
+- [matter:2019-12-10-6D](matter-2019-12-10-6d-0723f165.md) `matter:2019-12-10-6D`
+- [matter:2020-01-14-6D](matter-2020-01-14-6d-071adbfc.md) `matter:2020-01-14-6D`
+- [matter:2020-02-04-6I](matter-2020-02-04-6i-07186565.md) `matter:2020-02-04-6I`
+- [matter:2020-03-10-6O](matter-2020-03-10-6o-0797fe61.md) `matter:2020-03-10-6O`
+- [matter:2020-06-09-6B](matter-2020-06-09-6b-07da4918.md) `matter:2020-06-09-6B`
+- [matter:2020-06-23-6GG](matter-2020-06-23-6gg-07ddf92a.md) `matter:2020-06-23-6GG`
+- [matter:2020-07-21-6D](matter-2020-07-21-6d-073f5d26.md) `matter:2020-07-21-6D`
+- [matter:2020-10-20-6M](matter-2020-10-20-6m-0737e79f.md) `matter:2020-10-20-6M`
+- [matter:2020-11-10-10B](matter-2020-11-10-10b-0717ab02.md) `matter:2020-11-10-10B`
+- [matter:2021-06-08-21-366-29f2f7b0](matter-2021-06-08-21-366-29f2f7b0-07a2d919.md) `matter:2021-06-08-21-366-29f2f7b0`
+- [matter:2022-07-26-22-1480-eb1e7977](matter-2022-07-26-22-1480-eb1e7977-0712e26c.md) `matter:2022-07-26-22-1480-eb1e7977`
+- [Presentation of a Proclamation recognizing September 2024 as “Workforce Development Month” in Napa County. (No Fiscal Impact)](matter-2024-09-10-24-1370-d9a7c1b5-079792cc.md) `matter:2024-09-10-24-1370-d9a7c1b5`
+- [Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (See NBRID Minutes).](matter-2015-06-23-9l-fce750cc-07e7e7c7.md) `matter:2015-06-23-9l-fce750cc`
+- [SET TIME 10:30 AM - CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Human ](matter-2022-03-08-22-357-2e351e27-0730f418.md) `matter:2022-03-08-22-357-2e351e27`

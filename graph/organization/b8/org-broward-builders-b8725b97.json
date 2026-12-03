@@ -1,0 +1,395 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org-broward-builders",
+ "type": "organization",
+ "name": "Broward Builders, Inc.",
+ "md": "graph/organization/b8/org-broward-builders-b8725b97.md",
+ "json": "graph/organization/b8/org-broward-builders-b8725b97.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/b8/org-broward-builders-b8725b97.json",
+ "aliases": [
+  "company-broward-builders-inc"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "org-broward-builders",
+  "kind": "organization",
+  "name": "Broward Builders, Inc.",
+  "props": {
+   "date": "2022-10",
+   "edges": [
+    {
+     "note": "direction: received award",
+     "rel": "awarded_to",
+     "to": "decision-2022-jail-construction-award"
+    },
+    {
+     "note": "2020 early site work: Broward $1,872,754 vs Coleman $1,679,000",
+     "rel": "bid_against",
+     "to": "company-coleman-environmental-engineering"
+    }
+   ],
+   "lanes": [
+    "d"
+   ],
+   "merged_alias_ids": [
+    "company-broward-builders-inc"
+   ],
+   "population_file": "population/06-airport-infrastructure.jsonl",
+   "priority_score": 42,
+   "process_basis": "Design-bid-build award (Oct 2022); main-package bidder field UNVERIFIED in fetched sources. Repeat-recipient pattern to test across aspects: lost the small 2020 package competitively, won the $96.6M package two years later",
+   "props": {
+    "agent_address": "20432 COUNTY ROAD 99, WOODLAND, CA, 95695",
+    "agent_name": "DENNIS BROWARD",
+    "formation_date": "1990-05-23",
+    "mailing_address": "1200 EAST KENTUCKY AVE, WOODLAND, CA, 95776, United States",
+    "managers_members_officers": "DENNIS BROWARD; DENNIS BROWARD; HENRY POWELL JR; HENRY POWELL JR; HENRY POWELL JR",
+    "principal_address": "1200 EAST KENTUCKY AVE, WOODLAND, CA, 95776",
+    "sos_entity_number": "C1665233",
+    "sos_entity_type": "Stock Corporation - General",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND",
+    "sos_source_url": "https://www.bizapedia.com/broward-builders-inc.html",
+    "sos_status": "Active"
+   },
+   "sources": [
+    "https://www.napacounty.gov/m/newsflash/Archive/Item/411?arcId=737",
+    "https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/6-16-2020/6I.pdf"
+   ],
+   "value_basis": "$96.6M main construction contract for the Replacement Detention Facility; earlier bid $1,872,754 (3rd of 5) on the jail early site work in 2020",
+   "verification": "sourced"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1803",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "SOLE_SOURCE_ADDON": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "AMS.NET Agreement 250075B $29,800",
+     "name": "AMS.NET Agreement 250075B $29,800",
+     "path": "graph/entity/ams-net-agreement-250075b-29-800-4ce8bda6.json",
+     "edge_id": "edge:24c61e443c944b7ce5d23a57d1958b1d00f0950ffa9a49c28a49cd8a84629efe",
+     "evidence_status": "PROPOSED"
+    }
+   ]
+  },
+  "awarded_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2022-jail-construction-award",
+     "name": "Replacement Detention Facility construction contract awarded to Broward Builders Inc. ($96.6M; $133M total project)",
+     "path": "graph/decision/decision-2022-jail-construction-award-24ca29cb.json",
+     "edge_id": "edge:c346f0c407d61bff60e59167737768c21ffbb982f9bdc216cecfdcdf0d1c0a17",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "bid_against": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-coleman-environmental-engineering",
+     "name": "Coleman Environmental Engineering, Inc. (Upper Lake)",
+     "path": "graph/company/company-coleman-environmental-engineering-b13bc5e6.json",
+     "edge_id": "edge:2da9d3d84e6d71be2c5e5e52871f5760330ae03ba3421e0d5aec5232aa57b1a6",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 29,
+   "listed": 29,
+   "items": [
+    {
+     "id": "fact:EAUD-F14",
+     "name": "sole_source_addon",
+     "path": "graph/fact/3f/fact-eaud-f14-3f004a28.json",
+     "edge_id": "edge:237cb631771e0eac54d3ddb3f93db98aecbd55c7d4dd9b4f047dbf747d2bec0d",
+     "evidence_status": "PRIMARY-LEGISTAR"
+    },
+    {
+     "id": "fact:EAUD-F15",
+     "name": "budget_alignment_action",
+     "path": "graph/fact/03/fact-eaud-f15-03305c9f.json",
+     "edge_id": "edge:745752c76d5dbadf9cad86579f41eee3ef9d55ede4dc755ce94042c2a2f36eef",
+     "evidence_status": "PRIMARY-MINUTES"
+    },
+    {
+     "id": "fact:EAUD-F16",
+     "name": "facility_opened",
+     "path": "graph/fact/9c/fact-eaud-f16-9c920952.json",
+     "edge_id": "edge:d63a81077f79d38d1985ec70044a13983f9eead4fe54b7eecfbea8126b402096",
+     "evidence_status": "PRIMARY-GRAND-JURY"
+    },
+    {
+     "id": "fact:EORG-1210",
+     "name": "entity_number",
+     "path": "graph/fact/7f/fact-eorg-1210-7f5b3d7b.json",
+     "edge_id": "edge:e08122a669662d1e35e0fc4dc78ee7a87013c07b5e3bde23dfbe422e68945bfa",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1211",
+     "name": "sos_status",
+     "path": "graph/fact/6d/fact-eorg-1211-6dfd5d66.json",
+     "edge_id": "edge:4539169309f7f9ecc9289b09a9cc8f237eaa0035fd7e0f3267c887bce5b74398",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1212",
+     "name": "entity_type",
+     "path": "graph/fact/fb/fact-eorg-1212-fbf8e302.json",
+     "edge_id": "edge:177c1379b0828c49b8e2246e878c876d97ac3db356b731e01c7a0233009d45ef",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1213",
+     "name": "formation_date",
+     "path": "graph/fact/f7/fact-eorg-1213-f7e53798.json",
+     "edge_id": "edge:75d7563618b2a4c337c180473cbff3d3147a73ac292e209a25ee933eefe9e831",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1214",
+     "name": "principal_address",
+     "path": "graph/fact/14/fact-eorg-1214-14e50ff4.json",
+     "edge_id": "edge:4356abdce5b3ef659ca8cc129ee222c9724dfbe26d96ba420b7e65adbbec48fb",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1215",
+     "name": "mailing_address",
+     "path": "graph/fact/f5/fact-eorg-1215-f5b06ba3.json",
+     "edge_id": "edge:469f2697c2c4ffb9906a09a1930b06a411c948aad690fb7f0f2bbecdbefdc762",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1216",
+     "name": "agent_for_service",
+     "path": "graph/fact/89/fact-eorg-1216-89743a14.json",
+     "edge_id": "edge:ce4d50e745853654621aab7360e90be5afb7f6059be8ecbb098e54c14665a668",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1217",
+     "name": "agent_address",
+     "path": "graph/fact/58/fact-eorg-1217-58f49df7.json",
+     "edge_id": "edge:e40a6d7675029d9777e16c7dbf0ddc76b2a0b2adb43455d81bc856e991066eb4",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1681",
+     "name": "entity_number",
+     "path": "graph/fact/88/fact-eorg-1681-88af61c3.json",
+     "edge_id": "edge:f8cf1d4883af819ccec7e6593e2c12fb231c44a2ef39292b742820777214085f",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1682",
+     "name": "sos_status",
+     "path": "graph/fact/66/fact-eorg-1682-66ac2f5f.json",
+     "edge_id": "edge:22b5b5b33cd07fd908bd5a9f37d4bfc2dc1d9c721fd709c0afbdfd646fc6c026",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1683",
+     "name": "entity_type",
+     "path": "graph/fact/06/fact-eorg-1683-060bd0fe.json",
+     "edge_id": "edge:a4e8d81391f47796eb8b5bc0ff01841b4519b0af8df33282463f6357a5be2801",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1684",
+     "name": "formation_date",
+     "path": "graph/fact/00/fact-eorg-1684-004a5697.json",
+     "edge_id": "edge:8c8c8aa6ed2a615c74201e23f2fe5662afb2256669256a4554b68cc3ba9da1d0",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1685",
+     "name": "principal_address",
+     "path": "graph/fact/c8/fact-eorg-1685-c8e23837.json",
+     "edge_id": "edge:5537f5f6c91066c1a1f5369f97f4fbae1c4d4f213237751d8cb03612cf873c52",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1686",
+     "name": "mailing_address",
+     "path": "graph/fact/0b/fact-eorg-1686-0b4b9b4f.json",
+     "edge_id": "edge:4e88c061e78f27732cff2f6eab1e1e65a5946c43d0a0a720bcfc443ebb4556e9",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1687",
+     "name": "agent_for_service",
+     "path": "graph/fact/3a/fact-eorg-1687-3aa585f2.json",
+     "edge_id": "edge:9fb6d1ce8b9c0ccdfff7389b6448274d8b89c8b6dcf22342b0bd21913ef4a335",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1688",
+     "name": "agent_address",
+     "path": "graph/fact/60/fact-eorg-1688-6002a528.json",
+     "edge_id": "edge:78c8593c72c3fdf73f163b7b6ff2bb237b8ff848a25686ba7fb12686808dc068",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1758",
+     "name": "sos_entity_number",
+     "path": "graph/fact/c9/fact-f-s1758-c93fc6b9.json",
+     "edge_id": "edge:9fd9bbfec8f01d565aaa27d21f6de257026056a19d583f8defd08339cf9cf185",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1759",
+     "name": "sos_status",
+     "path": "graph/fact/77/fact-f-s1759-77de93a2.json",
+     "edge_id": "edge:fe1886744f3d69d2b7c53fd8725280bba0fcebfed17ba69425a8026f63cd8a5b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1760",
+     "name": "formation_date",
+     "path": "graph/fact/67/fact-f-s1760-67a371be.json",
+     "edge_id": "edge:22070c2bf9cfc22fe400a884de073d076d4e0d593ae863552a4a439a1cb7d587",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1761",
+     "name": "principal_address",
+     "path": "graph/fact/e0/fact-f-s1761-e02c1468.json",
+     "edge_id": "edge:78a0a657e07453588f45d6a9687551cd940bbe0ae283ac9611cdc4947e142935",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2263",
+     "name": "sos_entity_number",
+     "path": "graph/fact/17/fact-f-s2263-171496e7.json",
+     "edge_id": "edge:c4e8ff84e2cd63c6a761ba690c1d7285551ac087b7eeb0429f8c78a8596bfb21",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2264",
+     "name": "sos_status",
+     "path": "graph/fact/de/fact-f-s2264-dec99ca0.json",
+     "edge_id": "edge:641f8ddc28c0fa9377081e237b4e4cd4142a4c1309e376dcb5ece3128f53d8f2",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2265",
+     "name": "formation_date",
+     "path": "graph/fact/50/fact-f-s2265-5036ba5e.json",
+     "edge_id": "edge:7f69d14c4bc63a32092e85cbe7b0bbdcec1e05fdb0ca71900e43a097085711bb",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2266",
+     "name": "principal_address",
+     "path": "graph/fact/32/fact-f-s2266-321258bb.json",
+     "edge_id": "edge:316219300a1bf4ae1077589b3e0f8daa907009dd5fb97dfa981a77bd2e5eb0b4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00294",
+     "name": "abc_license_search",
+     "path": "graph/fact/a5/fact-vm16-lanea-00294-a5aa4948.json",
+     "edge_id": "edge:94dd7180ae3492491eb0a65a7fe9a98da6e73cadce518adf38fa44a34b100757",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-00392",
+     "name": "abc_license_search",
+     "path": "graph/fact/64/fact-vm16-lanea-00392-643ec403.json",
+     "edge_id": "edge:aec35a4b0694b0d63ab4ba2ff7054f57dddf15842323b3d0f64c8674429e7c95",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "awarded_construction_contract_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-board-of-supervisors",
+     "name": "Napa County Board of Supervisors",
+     "path": "graph/organization/3f/agency-napa-county-board-of-supervisors-3f43a9b1.json",
+     "edge_id": "edge:2056d513cb07fcabdfccc2cc5095b28fee2ca15dec36901e570097b0c6926596",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "awarded_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2022-jail-construction-award",
+     "name": "Replacement Detention Facility construction contract awarded to Broward Builders Inc. ($96.6M; $133M total project)",
+     "path": "graph/decision/decision-2022-jail-construction-award-24ca29cb.json",
+     "edge_id": "edge:83b86ba17762060c9d5fb9b1bad3775d0805a289d4425c051f054613c210ba46",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "bid_against": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2020-jail-early-site-work",
+     "name": "Replacement Jail Early Site Work Project PW 20-100A awarded to Coleman Environmental Engineering ($1,679,000 low bid)",
+     "path": "graph/decision/decision-2020-jail-early-site-work-dd4e003a.json",
+     "edge_id": "edge:fbb3c5277410df5726b49fa2e03e63ccaa40382f94ec888d81030187047c4849",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "person:dennis-broward",
+     "name": "Dennis Broward",
+     "path": "graph/person/00/person-dennis-broward-00c26c93.json",
+     "edge_id": "edge:6f5527d505a4f2177e3c50306a0e6ad3e191b4ee10ac4602f0f442959f7c948e",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:henry-powell-jr",
+     "name": "Henry Powell Jr",
+     "path": "graph/person/79/person-henry-powell-jr-79d0ed0a.json",
+     "edge_id": "edge:59a2917686af9009ef339eef1f0ec8db2a1b405e3c4bf4393d865a7ef33a6657",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:dennis-broward",
+     "name": "Dennis Broward",
+     "path": "graph/person/00/person-dennis-broward-00c26c93.json",
+     "edge_id": "edge:b7c020c410549353bac16f63e3eb3000be69be1e725d3fe601b19ce10b230ff7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

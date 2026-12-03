@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00657",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/24/fact-eppl-00657-24e3e2fa.md",
+ "json": "graph/fact/24/fact-eppl-00657-24e3e2fa.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/24/fact-eppl-00657-24e3e2fa.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00657",
+  "name": "officer_of",
+  "observed_at": "1907-08-03",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9018",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:mechanics-bank",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0462 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/mechanics-bank.html",
+  "subject": "person:nathan-duda",
+  "text": "company:mechanics-bank",
+  "type": "fact",
+  "value": {
+   "date": "1907-08-03",
+   "grade": "SOURCED",
+   "id": "EPPL-00657",
+   "object": "company:mechanics-bank",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0462 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/mechanics-bank.html",
+   "subject": "person:nathan-duda"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:nathan-duda",
+     "name": "Nathan Duda",
+     "path": "graph/person/ee/person-nathan-duda-ee490e81.json",
+     "edge_id": "edge:6d9d2a03ccc1aa6c3649053084ee6013ea9c6116bba99fbcc510ff7e6bd79dc3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

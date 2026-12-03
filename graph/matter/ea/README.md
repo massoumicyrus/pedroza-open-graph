@@ -1,0 +1,48 @@
+# matter, group ea
+
+44 objects.
+
+- [8:00 AM SPECIAL MEETING - CLOSED SESSION PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Acting County Executive Officer](matter-2022-08-09-22-1549-c4215d04-eab00f38.md) `matter:2022-08-09-22-1549-c4215d04`
+- [9:30 AM](matter-2019-01-29-9d-d49f3d5d-ea3dcb41.md) `matter:2019-01-29-9d-d49f3d5d`
+- [Acting County Executive Officer and Aging and Disability Program Manager request the reappointment of Kimberly Richard to represent Provider of IHSS to Family M](matter-2022-08-23-22-1552-c3b64f1a-ea6a2491.md) `matter:2022-08-23-22-1552-c3b64f1a`
+- [Adopt the Napa County Drought Resilience Plan (DRP) for domestic wells and state small water systems; and adopt a Resolution revising the bylaws of the Napa Cou](matter-2024-12-17-24-2116-d7b0fc9e-eac65c4d.md) `matter:2024-12-17-24-2116-d7b0fc9e`
+- [Appointment of City Treasurer](matter-2013-04-02-hist-8594-03bd470f-ea0fb507.md) `matter:2013-04-02-hist-8594-03bd470f`
+- [Approve and authorize Amendment No. 2 to Agreement No. 230149B (LBRID) with GHD, Inc. for a new maximum of $468,877 for the Lift Station A - Sewer Collection Ta](matter-2024-10-15-24-1632-baaf756a-ea3eaed6.md) `matter:2024-10-15-24-1632-baaf756a`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes)](matter-2015-04-14-9a-9d9b64ef-eaf54cec.md) `matter:2015-04-14-9a-9d9b64ef`
+- [CONSENT ITEMS](matter-2022-11-08-x-02c5d40a-ea24108f.md) `matter:2022-11-08-x-02c5d40a`
+- [County Executive Officer requests adoption of a Resolution requesting a loan in the amount of $869,000 to the Napa Berryessa Resort Improvement District (Distri](matter-2022-05-17-22-910-d97e07aa-ea9239af.md) `matter:2022-05-17-22-910-d97e07aa`
+- [County Executive Officer requests the adoption of a resolution to apply for and accept the 2021 Emergency Solutions Grant (ESG) Non-Competitive Balance of State](matter-2021-10-05-21-872-c037ef57-ea8bbb40.md) `matter:2021-10-05-21-872-c037ef57`
+- [County Executive Officer, acting as the Director of Emergency Services, requests adoption of a Resolution continuing the State of Local Emergency due to drought](matter-2022-05-03-22-498-da18df22-ea3a3924.md) `matter:2022-05-03-22-498-da18df22`
+- [County Executive Officer/Purchasing Agent and](matter-2015-08-25-6ee-809e13ec-ea17c27b.md) `matter:2015-08-25-6ee-809e13ec`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Revenue](matter-2019-04-23-6d-749b1cf5-eaec70fc.md) `matter:2019-04-23-6d-749b1cf5`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Renewal Agreement No. 8559 with the California Department of ](matter-2021-09-14-21-775-2d5aaae9-eadd59d2.md) `matter:2021-09-14-21-775-2d5aaae9`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-11-22-6n-e48c5453-ea1c604c.md) `matter:2016-11-22-6n-e48c5453`
+- [Director of Public Works requests approval of and authorization for the Chair to sign the following agreements for the term April 14, 2015 through June 30, 2016](matter-2015-04-14-6b-5992d5d1-ea906f14.md) `matter:2015-04-14-6b-5992d5d1`
+- [Director of Public Works requests the following actions regarding the Soscol Ferry Road/Devlin Road Roundabout Project for a total of $400,000: 1. Approval of a](matter-2022-03-22-22-470-dcf79e20-ea96ac89.md) `matter:2022-03-22-22-470-dcf79e20`
+- [DISCUSSION OF ITEMS PULLED FROM CONSENT CALENDARS](matter-2021-09-14-x-0570c08b-eafd3241.md) `matter:2021-09-14-x-0570c08b`
+- [Interim County Executive Officer requests authorization for out of state travel for Supervisor Belia Ramos to represent Napa County in Washington, D.C. from Feb](matter-2023-01-24-23-0097-3d638e29-ea0b78ac.md) `matter:2023-01-24-23-0097-3d638e29`
+- [matter:2015-07-21-6a-a9722c3d](matter-2015-07-21-6a-a9722c3d-eafd9624.md) `matter:2015-07-21-6a-a9722c3d`
+- [matter:2017-03-21-6M](matter-2017-03-21-6m-eacfcfe3.md) `matter:2017-03-21-6M`
+- [matter:2017-04-04-6R](matter-2017-04-04-6r-ea69d312.md) `matter:2017-04-04-6R`
+- [matter:2017-05-09-6C](matter-2017-05-09-6c-ea42ca1b.md) `matter:2017-05-09-6C`
+- [matter:2017-10-06-6I](matter-2017-10-06-6i-ea01682e.md) `matter:2017-10-06-6I`
+- [matter:2017-12-19-6p-8e4bc820](matter-2017-12-19-6p-8e4bc820-ead9dd57.md) `matter:2017-12-19-6p-8e4bc820`
+- [matter:2018-04-10-6k-7db6d33e](matter-2018-04-10-6k-7db6d33e-ea4edcaa.md) `matter:2018-04-10-6k-7db6d33e`
+- [matter:2018-06-19-6f-ee89d4dc](matter-2018-06-19-6f-ee89d4dc-eaf4fb14.md) `matter:2018-06-19-6f-ee89d4dc`
+- [matter:2018-06-19-9C](matter-2018-06-19-9c-eab183c0.md) `matter:2018-06-19-9C`
+- [matter:2018-08-28-6j-d633cf71](matter-2018-08-28-6j-d633cf71-eafbc4a2.md) `matter:2018-08-28-6j-d633cf71`
+- [matter:2018-11-13-6M](matter-2018-11-13-6m-ea539189.md) `matter:2018-11-13-6M`
+- [matter:2019-03-19-6G](matter-2019-03-19-6g-ea9815fc.md) `matter:2019-03-19-6G`
+- [matter:2019-07-09-6R](matter-2019-07-09-6r-ea7bfc4d.md) `matter:2019-07-09-6R`
+- [matter:2019-07-23-6F](matter-2019-07-23-6f-ea937d33.md) `matter:2019-07-23-6F`
+- [matter:2019-08-20-6B](matter-2019-08-20-6b-ea7f393c.md) `matter:2019-08-20-6B`
+- [matter:2020-06-23-6W](matter-2020-06-23-6w-ea5a6902.md) `matter:2020-06-23-6W`
+- [matter:2020-07-28-6H](matter-2020-07-28-6h-ea2fcfdf.md) `matter:2020-07-28-6H`
+- [matter:2022-03-22-22-535-cf486909](matter-2022-03-22-22-535-cf486909-eac69374.md) `matter:2022-03-22-22-535-cf486909`
+- [matter:2024-06-25-24-1065-ae3055a1](matter-2024-06-25-24-1065-ae3055a1-ea30ab4e.md) `matter:2024-06-25-24-1065-ae3055a1`
+- [matter:2024-11-12-24-1778-42db4a5c](matter-2024-11-12-24-1778-42db4a5c-ea3240c1.md) `matter:2024-11-12-24-1778-42db4a5c`
+- [Presentation of a proclamation to Justin Siena Head Coach Allen Rossi for Justin Siena High School Baseball's North Coast Section Division IV Baseball Champions](matter-2015-06-23-4a-d20ef0f5-eae65df0.md) `matter:2015-06-23-4a-d20ef0f5`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title:](matter-2016-10-18-15a-95d7ace7-eaf42c68.md) `matter:2016-10-18-15a-95d7ace7`
+- [PUBLIC HEARING 9:00 AM Director of Planning, Building and Environmental Services requests adoption of a Resolution updating the fees in Part III, Section 117.02](matter-2022-09-13-22-1542-5d47a757-ea631b1c.md) `matter:2022-09-13-22-1542-5d47a757`
+- [Recess to the Napa County Housing Authority (NCHA) meeting (See NCHA Minutes).](matter-2016-01-05-9i-876716cd-ea355f6d.md) `matter:2016-01-05-9i-876716cd`
+- [Update to Fiscal Policies](matter-2013-06-18-hist-9171-45b7c62c-eae5db10.md) `matter:2013-06-18-hist-9171-45b7c62c`

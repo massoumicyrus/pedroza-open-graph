@@ -1,0 +1,46 @@
+# matter, group 4a
+
+42 objects.
+
+- [9:00 AM](matter-2020-01-14-9a-a37e725d-4a20457b.md) `matter:2020-01-14-9a-a37e725d`
+- [Adopt a Resolution to amend the Table and Index of Classes to update the bargaining unit for the Sheriff’s Facilities & Fleet Services Coordinator, effective Ju](matter-2024-06-25-24-1083-18893f5c-4afa05b3.md) `matter:2024-06-25-24-1083-18893f5c`
+- [Approve and authorize Agreement No. 170908B with the California Department of Food & Agriculture for a maximum of $287,031 for reimbursement of expenditures ass](matter-2024-10-29-24-1813-6dc631dd-4a7b0fd6.md) `matter:2024-10-29-24-1813-6dc631dd`
+- [Approve minutes from the June 18, 2024 meeting.](matter-2024-07-16-24-1211-dfd7b81f-4ae4ea29.md) `matter:2024-07-16-24-1211-dfd7b81f`
+- [Auditor-Controller and District Manager to present Audit completed by the California State Controller on subvention funds reimbursed by the State Department of ](matter-2022-03-01-22-159-d3673f45-4ae2ba0b.md) `matter:2022-03-01-22-159-d3673f45`
+- [Clerk of the Board requests approval of minutes from the May 17, 2022 meeting.](matter-2022-06-07-22-1078-938e43b0-4a40f35a.md) `matter:2022-06-07-22-1078-938e43b0`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2021-06-08-x-a3f5ab29-4aa3eb6a.md) `matter:2021-06-08-x-a3f5ab29`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Revenue Agreement No. 240067B with St. Joseph H](matter-2023-08-22-23-1468-d2028813-4a5053e3.md) `matter:2023-08-22-23-1468-d2028813`
+- [Director of Human Resources to introduce new County employees.](matter-2020-01-07-4a-78a66d82-4ad612c1.md) `matter:2020-01-07-4a-78a66d82`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2018-12-04-4a-609a59b4-4a5130db.md) `matter:2018-12-04-4a-609a59b4`
+- [Director of Public Works requests acceptance of a donation in the amount of $2,500 from Patricia Wilde Anderson to the Napa County Animal Shelter and approval f](matter-2023-07-25-23-1292-6d9b42ae-4a2834dd.md) `matter:2023-07-25-23-1292-6d9b42ae`
+- [Director of Public Works requests approval of the following Budget Transfer regarding the 2023 Lake Berryessa Improvements Paving Project, including Steele Cany](matter-2023-02-28-23-0206-d15f8838-4aa5c77e.md) `matter:2023-02-28-23-0206-d15f8838`
+- [Director of Public Works requests award of the contract for the “Mt. Veeder Road Rehabilitation Project, RDS 21-16" to Argonaut Constructors of Santa Rosa, Cali](matter-2021-06-22-21-503-cafc0038-4a607b81.md) `matter:2021-06-22-21-503-cafc0038`
+- [District Attorney and Auditor-Controller request the Board accept and instruct the Clerk of the Board to file the Audit Reports for the Napa County District Att](matter-2023-10-17-23-1701-a82baff8-4ad0479b.md) `matter:2023-10-17-23-1701-a82baff8`
+- [District Manager requests approval of and authorization for the Chair to sign a License Agreement with the City of Napa authorizing the use of a portion of the ](matter-2022-06-21-22-1246-0f1143b6-4a9fbf72.md) `matter:2022-06-21-22-1246-0f1143b6`
+- [matter:2016-01-26-9E](matter-2016-01-26-9e-4aef9aa6.md) `matter:2016-01-26-9E`
+- [matter:2016-05-24-9B](matter-2016-05-24-9b-4a7a550c.md) `matter:2016-05-24-9B`
+- [matter:2016-08-30-9D](matter-2016-08-30-9d-4ab02744.md) `matter:2016-08-30-9D`
+- [matter:2016-10-18-10D](matter-2016-10-18-10d-4a485572.md) `matter:2016-10-18-10D`
+- [matter:2017-05-09-6B](matter-2017-05-09-6b-4a4bd5fb.md) `matter:2017-05-09-6B`
+- [matter:2017-06-13-6P](matter-2017-06-13-6p-4a27a795.md) `matter:2017-06-13-6P`
+- [matter:2017-06-20-6SS](matter-2017-06-20-6ss-4a8d80b9.md) `matter:2017-06-20-6SS`
+- [matter:2017-08-15-6j-019242f7](matter-2017-08-15-6j-019242f7-4a28eb1f.md) `matter:2017-08-15-6j-019242f7`
+- [matter:2018-01-23-6O](matter-2018-01-23-6o-4a5cad39.md) `matter:2018-01-23-6O`
+- [matter:2018-03-20-6DD](matter-2018-03-20-6dd-4ab230f6.md) `matter:2018-03-20-6DD`
+- [matter:2018-08-14-3A](matter-2018-08-14-3a-4ab101ad.md) `matter:2018-08-14-3A`
+- [matter:2018-10-09-9e-686c9391](matter-2018-10-09-9e-686c9391-4a013df4.md) `matter:2018-10-09-9e-686c9391`
+- [matter:2019-07-09-6M](matter-2019-07-09-6m-4a4bd391.md) `matter:2019-07-09-6M`
+- [matter:2019-08-27-6R](matter-2019-08-27-6r-4a7f8620.md) `matter:2019-08-27-6R`
+- [matter:2019-11-19-6B](matter-2019-11-19-6b-4a0cbe42.md) `matter:2019-11-19-6B`
+- [matter:2020-01-14-6G](matter-2020-01-14-6g-4a0c8d66.md) `matter:2020-01-14-6G`
+- [matter:2020-02-04-6A](matter-2020-02-04-6a-4a5c1874.md) `matter:2020-02-04-6A`
+- [matter:2020-08-11-6B](matter-2020-08-11-6b-4ae32504.md) `matter:2020-08-11-6B`
+- [matter:2022-01-25-22-151-676221b3](matter-2022-01-25-22-151-676221b3-4a3ccfe0.md) `matter:2022-01-25-22-151-676221b3`
+- [matter:2022-03-22-22-464-0629c920](matter-2022-03-22-22-464-0629c920-4a45a291.md) `matter:2022-03-22-22-464-0629c920`
+- [matter:2022-10-04-22-1636-17890da9](matter-2022-10-04-22-1636-17890da9-4a3399be.md) `matter:2022-10-04-22-1636-17890da9`
+- [matter:2023-01-24-23-0099](matter-2023-01-24-23-0099-4a5fc687.md) `matter:2023-01-24-23-0099`
+- [matter:2023-06-13-23-1054-d6724238](matter-2023-06-13-23-1054-d6724238-4afee03c.md) `matter:2023-06-13-23-1054-d6724238`
+- [PUBLIC HEARING - Napa River/Napa Creek Flood Control Project, Flood Walls North of the Bypass Open Public Hearing and adopt a Resolution of Necessity with respe](matter-2024-07-16-24-1144-065df174-4ae5e7e5.md) `matter:2024-07-16-24-1144-065df174`
+- [PUBLIC HEARING 9:00 AM Director of Health and Human Services Agency (HHSA) requests adoption of a Resolution establishing a revised Alcohol and Drug Services fe](matter-2022-06-21-22-1244-e5452367-4a492730.md) `matter:2022-06-21-22-1244-e5452367`
+- [Recess to the Napa Berryessa Resort Improvement District (NBRID) special meeting (See NBRID Minutes).](matter-2016-01-05-9h-be3a0711-4a0a10e2.md) `matter:2016-01-05-9h-be3a0711`
+- [Resolution Authorizing a Loan Application on Behalf of Cities of Napa, Calistoga, and St Helena for Construction of the Dwyer Road Pump Station](matter-2014-06-03-hist-10936-4f5d2745-4aa2d7cf.md) `matter:2014-06-03-hist-10936-4f5d2745`

@@ -1,0 +1,155 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person-leigh-sharp",
+ "type": "person",
+ "name": "Leigh Sharp (Deputy Director of Public Works - General Services)",
+ "md": "graph/person/56/person-leigh-sharp-56990f67.md",
+ "json": "graph/person/56/person-leigh-sharp-56990f67.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/56/person-leigh-sharp-56990f67.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person-leigh-sharp",
+  "kind": "person",
+  "name": "Leigh Sharp (Deputy Director of Public Works - General Services)",
+  "props": {
+   "date": "2022-2024",
+   "edges": [
+    {
+     "rel": "employed_by",
+     "to": "agency-napa-county-airport"
+    },
+    {
+     "note": "direction: authored the approving staff report",
+     "rel": "reported_by_staff",
+     "to": "decision-2022-skyservice-fbo-lease"
+    }
+   ],
+   "population_file": "population/06-airport-infrastructure.jsonl",
+   "priority_score": 58,
+   "process_basis": "Staff author of the approving paper for the negotiated FBO outcome; the name on the document that converted a failed competitive process into two 30-year negotiated leases",
+   "props": {
+    "date": "2022-2024",
+    "edges": [
+     {
+      "rel": "employed_by",
+      "to": "agency-napa-county-airport"
+     },
+     {
+      "note": "direction: authored the approving staff report",
+      "rel": "reported_by_staff",
+      "to": "decision-2022-skyservice-fbo-lease"
+     }
+    ],
+    "population_file": "population/06-airport-infrastructure.jsonl",
+    "priority_score": 58,
+    "process_basis": "Staff author of the approving paper for the negotiated FBO outcome; the name on the document that converted a failed competitive process into two 30-year negotiated leases",
+    "sources": [
+     "https://napa.legistar.com/LegislationDetail.aspx?ID=6349207&GUID=1E004EFB-F9DC-4FAC-8F34-74B18243BDD9&Options=&Search=&FullText=1",
+     "https://www.napacounty.gov/AgendaCenter/ViewFile/Minutes/_10072024-1539"
+    ],
+    "value_basis": "Report author of BOS File 22-2044, the item that approved both FBO leases (>$130M program); also listed as Deputy Director attendee at Airport Advisory Commission, Oct 7, 2024",
+    "verification": "sourced"
+   },
+   "sources": [
+    "https://napa.legistar.com/LegislationDetail.aspx?ID=6349207&GUID=1E004EFB-F9DC-4FAC-8F34-74B18243BDD9&Options=&Search=&FullText=1",
+    "https://www.napacounty.gov/AgendaCenter/ViewFile/Minutes/_10072024-1539"
+   ],
+   "value_basis": "Report author of BOS File 22-2044, the item that approved both FBO leases (>$130M program); also listed as Deputy Director attendee at Airport Advisory Commission, Oct 7, 2024",
+   "verification": "sourced"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1529",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "employed_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-airport",
+     "name": "Napa County Airport (KAPC) - Public Works division",
+     "path": "graph/agency/agency-napa-county-airport-8886836d.json",
+     "edge_id": "edge:58664481e26dfa1fc94bda45cdf633e7445c59b5238a83ad95971c3947d36747",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "reported_by_staff": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2022-skyservice-fbo-lease",
+     "name": "Skyservice FBO ground lease, license and operating agreement No. 230234B (30 yrs + 2x5 options)",
+     "path": "graph/decision/decision-2022-skyservice-fbo-lease-01e56d0d.json",
+     "edge_id": "edge:163c5c3b6eadd5d8fbfd8f5f8d1d44bc2e6fe34937222b54cf8c4d1e2fa31c22",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "article:all-in-the-pedroza-record",
+     "name": "All In: The Pedroza Record",
+     "path": "graph/article/article-all-in-the-pedroza-record-74ee4d32.json",
+     "edge_id": "edge:c57e104e012ccc5059e7cbb76c069964e61acefb59a35e588452c0d098dd7ac0",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "fact:AT05-F011",
+     "name": "role_in_network",
+     "path": "graph/fact/cb/fact-at05-f011-cbddb81b.json",
+     "edge_id": "edge:a8fac8f39277799aa98640ac0b3554282b1bdb101b2bb7ac1017e65e81f40be3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00255",
+     "name": "role_in_network",
+     "path": "graph/fact/99/fact-eppl-00255-994efde2.json",
+     "edge_id": "edge:5191bf8e6c6f5ceee10e1b0a21a18bce53ff00696d203dc43e8d0c79f02f101b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00256",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/9e/fact-eppl-00256-9ebb26e5.json",
+     "edge_id": "edge:a9c82d92974637efda0267f5063eae954fce3d44530f981a0618d95fc6ca2fa1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "reported_by_staff": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "decision-2022-atlantic-fbo-lease",
+     "name": "Atlantic Aviation (Napa Jet Center, Inc.) FBO ground lease, license and operating agreement No. 230232B (30 yrs + 2x5 options)",
+     "path": "graph/decision/decision-2022-atlantic-fbo-lease-90ea5aa4.json",
+     "edge_id": "edge:194c6137ee768f73505ebda40ba88e8d26a8ec0c70a2a1f183b815204fc5041a",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision-2022-skyservice-fbo-lease",
+     "name": "Skyservice FBO ground lease, license and operating agreement No. 230234B (30 yrs + 2x5 options)",
+     "path": "graph/decision/decision-2022-skyservice-fbo-lease-01e56d0d.json",
+     "edge_id": "edge:a435aaf061c25e35abe89a895e8ed96ddc6651183121b648d21f6e110987dbd6",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

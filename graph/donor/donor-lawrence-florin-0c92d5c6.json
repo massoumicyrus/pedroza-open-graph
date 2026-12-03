@@ -1,0 +1,103 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:lawrence-florin",
+ "type": "donor",
+ "name": "Lawrence Florin",
+ "md": "graph/donor/donor-lawrence-florin-0c92d5c6.md",
+ "json": "graph/donor/donor-lawrence-florin-0c92d5c6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-lawrence-florin-0c92d5c6.json",
+ "aliases": [
+  "donor:florin-lawrance"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "donor:lawrence-florin",
+  "kind": "donor",
+  "name": "Lawrence Florin",
+  "props": {
+   "merged_alias_ids": [
+    "donor:florin-lawrance"
+   ],
+   "note": "County committee donor; printed forms: Lawrence Florin"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:853",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:f5f3995e89bb6bacd10d81a571adcdfa0ca8a4ddc5649ce7edad17bfdecca8ef",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "contributed_to": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:567316878f899226d4060373ed3c363e10d870df72fc3e5f4547903ebdbe0bda",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:897b16a5859e7e3fafc83ea362a6bb18adffc6426b6b2db1a99129219c489708",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:9cbd7f6a5f4dbdd848699514b019406e530aacc16c9f45d684afc8a6f2789308",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EMNY-00191",
+     "name": "contribution_as_filed",
+     "path": "graph/fact/d9/fact-r2emny-00191-d9590783.json",
+     "edge_id": "edge:0d62a5c546e4a9a80313a96e209671ad8ec26e6f8d99a6f2908c03f4c0dbd8ec",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:sha256:5d56566b5acbb23b884e1a0fe886771e27f6ebcbd04ecacc9b6d817b8bb78d99",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/85/fact-sha256-5d56566b5acbb23b884e1a0fe886771e27f6ebcbd04ecacc-853a515b.json",
+     "edge_id": "edge:0d052f3a03e6ccab139ed978118d5aedf0287502f9cf5b2dfd4ee01eb9a4c055",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

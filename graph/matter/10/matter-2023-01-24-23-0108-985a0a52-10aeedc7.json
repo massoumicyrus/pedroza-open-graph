@@ -1,0 +1,123 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2023-01-24-23-0108-985a0a52",
+ "type": "matter",
+ "name": "Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Lease Agreement No. 210254B with Congressman Mike Thomp",
+ "md": "graph/matter/10/matter-2023-01-24-23-0108-985a0a52-10aeedc7.md",
+ "json": "graph/matter/10/matter-2023-01-24-23-0108-985a0a52-10aeedc7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/10/matter-2023-01-24-23-0108-985a0a52-10aeedc7.json",
+ "aliases": [
+  "dec-2023-01-24-napa-23-0108",
+  "matter:2023-01-24-23-0108"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2023-01-24-23-0108-985a0a52",
+  "kind": "matter",
+  "name": "Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Lease Agreement No. 210254B with Congressman Mike Thompson, United States House of Representati",
+  "props": {
+   "action": "Approve requested actions. — Result: Passed",
+   "amounts_in_title": [
+    796
+   ],
+   "beneficiary_candidates": [],
+   "body": "lane5-bos-2023-2024.jsonl",
+   "competition": "amendment_or_extension_of_prior_award",
+   "date": "2023-01-24",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "23-0108",
+   "flags": [
+    "amendment_or_extension"
+   ],
+   "linked_entities": [],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2023-01-24-napa-23-0108",
+    "matter:2023-01-24-23-0108"
+   ],
+   "mover": "",
+   "notes": "Pedroza vote from official minutes: https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=5303",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=6210&GUID=A76A54F3-4AF9-4A76-ACBE-BC22794BD2AE",
+   "vote_tally": "5-0",
+   "why_included": [
+    "aye+decision+counterparty/amount/link"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16808",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:214ef429d48272378d34600ff66b1fac28b52d63e5574013ae3814d201ffcf3b",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06567",
+     "name": "board_action_recorded",
+     "path": "graph/fact/79/fact-r2evote-06567-792e60c9.json",
+     "edge_id": "edge:cadd8fd8cd0604aa59df4b31db302410b2d958b5aa4c33bdf545a0f748959a11",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06568",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/81/fact-r2evote-06568-81bbb0a3.json",
+     "edge_id": "edge:b53abfcb44cbfbcc493ec4904239627014a0b3c98a3794a4993e26bdd3f2075e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:96f0578cc2a1ef324e7288e3bdc6df076d3d954d9e2b21a2785659221126840e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:404596acb75bc57321d60924fc4d473d40d8ec69a8231c0b64a216df2c8f7911",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

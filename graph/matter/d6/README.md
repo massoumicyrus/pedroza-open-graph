@@ -1,0 +1,48 @@
+# matter, group d6
+
+44 objects.
+
+- [10:00 AM Napa County Office of Education will present the results of the Williams Monitoring visits in Napa County Schools.](matter-2020-11-17-9c-1578d2d9-d6c8310d.md) `matter:2020-11-17-9c-1578d2d9`
+- [Accept and file the fourth quarter report of Friends group donations received under $10,000 gifted to the Library from April 1, 2024, through June 30, 2024, and](matter-2024-07-23-24-1196-4db7c8b6-d62799e1.md) `matter:2024-07-23-24-1196-4db7c8b6`
+- [Amendment to Outside City Water Service Existing Covenants Agreement](matter-2013-08-20-hist-9310-d831dee0-d6dfd933.md) `matter:2013-08-20-hist-9310-d831dee0`
+- [CDBG Consolidated Annual Performance Report](matter-2013-09-17-hist-9328-df73aa6a-d619ea1e.md) `matter:2013-09-17-hist-9328-df73aa6a`
+- [Clerk of the Board requests approval of minutes from the October 04, 2022 regular meeting.](matter-2022-10-18-22-1888-a7ea963f-d6bbb44a.md) `matter:2022-10-18-22-1888-a7ea963f`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (1 case) Closed se](matter-2018-05-08-15b-b2317aee-d6f768ee.md) `matter:2018-05-08-15b-b2317aee`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (One case) Closed ](matter-2016-10-25-15a-5a249717-d63721d6.md) `matter:2016-10-25-15a-5a249717`
+- [County Counsel requests approval of and authorization for the Chair to sign Amendment No. 13 to Agreement No. 3881 with the law firm of Miller, Starr & Regalia ](matter-2015-03-17-6i-77c75790-d6ad83f1.md) `matter:2015-03-17-6i-77c75790`
+- [County Executive Officer requests appointment of Christopher Adams to the Napa County Measure A Financial Oversight Committee (FOC) representing the City of Nap](matter-2016-10-18-6ii-b78882c8-d657e8a7.md) `matter:2016-10-18-6ii-b78882c8`
+- [County Fire Chief requests approval of the following actions regarding funds awarded by CalOES: 1. Authorization for the Chair to sign a Pass Through Grant Suba](matter-2021-11-16-21-1222-15776f31-d6eada5d.md) `matter:2021-11-16-21-1222-15776f31`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-04-05-6e-641d4851-d6ebfd5f.md) `matter:2016-04-05-6e-641d4851`
+- [Director of Housing and Intergovernmental Affairs requests authorization for Chair to sign a subordination agreement for BRIDGE Housing for the Silverado Creek ](matter-2015-12-15-6u-eef62f3c-d67cef5f.md) `matter:2015-12-15-6u-eef62f3c`
+- [Director of Library Services and Community Outreach requests approval of and authorization for the](matter-2016-06-21-6w-d1f180cc-d625355a.md) `matter:2016-06-21-6w-d1f180cc`
+- [Director of Public Works requests acceptance of a donation in the amount of $5,200 to the Animal Shelter and approval for the Chair to sign a letter of apprecia](matter-2015-12-15-6m-c211c0c1-d666083e.md) `matter:2015-12-15-6m-c211c0c1`
+- [Eastview Estates Subdivision Final Map](matter-2014-01-21-hist-9943-2e4af657-d62cbbb3.md) `matter:2014-01-21-hist-9943-2e4af657`
+- [Main Street Boat Dock Use Policy Administrative Report](matter-2013-09-17-hist-9305-62d2c04a-d6830d85.md) `matter:2013-09-17-hist-9305-62d2c04a`
+- [matter:2013-11-05-hist-9667-919125a3](matter-2013-11-05-hist-9667-919125a3-d6108947.md) `matter:2013-11-05-hist-9667-919125a3`
+- [matter:2015-02-10-11A](matter-2015-02-10-11a-d6b17044.md) `matter:2015-02-10-11A`
+- [matter:2015-06-16-9F](matter-2015-06-16-9f-d6949c65.md) `matter:2015-06-16-9F`
+- [matter:2017-01-10-6F](matter-2017-01-10-6f-d600781a.md) `matter:2017-01-10-6F`
+- [matter:2017-01-24-6N](matter-2017-01-24-6n-d61274b4.md) `matter:2017-01-24-6N`
+- [matter:2017-03-21-6H](matter-2017-03-21-6h-d674acbf.md) `matter:2017-03-21-6H`
+- [matter:2017-06-20-6H](matter-2017-06-20-6h-d6649e9f.md) `matter:2017-06-20-6H`
+- [matter:2017-07-11-6e-973285b0](matter-2017-07-11-6e-973285b0-d69226ea.md) `matter:2017-07-11-6e-973285b0`
+- [matter:2017-09-26-6GG](matter-2017-09-26-6gg-d65a9bb7.md) `matter:2017-09-26-6GG`
+- [matter:2018-06-19-9D](matter-2018-06-19-9d-d6b8a5fb.md) `matter:2018-06-19-9D`
+- [matter:2019-07-23-6P](matter-2019-07-23-6p-d63c3d6c.md) `matter:2019-07-23-6P`
+- [matter:2020-07-28-10B](matter-2020-07-28-10b-d6ceac76.md) `matter:2020-07-28-10B`
+- [matter:2020-10-06-6J](matter-2020-10-06-6j-d66fc13d.md) `matter:2020-10-06-6J`
+- [matter:2020-11-10-6b-3c803dee](matter-2020-11-10-6b-3c803dee-d626a07d.md) `matter:2020-11-10-6b-3c803dee`
+- [matter:2022-05-03-](matter-2022-05-03-d67de9b3.md) `matter:2022-05-03-`
+- [matter:2022-09-27-22-1751-4c0454bf](matter-2022-09-27-22-1751-4c0454bf-d6affdf8.md) `matter:2022-09-27-22-1751-4c0454bf`
+- [matter:2022-12-06-22-2140-9ac965ca](matter-2022-12-06-22-2140-9ac965ca-d67e7659.md) `matter:2022-12-06-22-2140-9ac965ca`
+- [matter:2023-06-27-23-0871-d6c22739](matter-2023-06-27-23-0871-d6c22739-d624bbaf.md) `matter:2023-06-27-23-0871-d6c22739`
+- [matter:2023-11-07-23-1817-7574630a](matter-2023-11-07-23-1817-7574630a-d6dad44d.md) `matter:2023-11-07-23-1817-7574630a`
+- [matter:2023-12-19-23-1931-8253baaf](matter-2023-12-19-23-1931-8253baaf-d612d874.md) `matter:2023-12-19-23-1931-8253baaf`
+- [Ordinance amending Chapter 15.04 and adopting by reference the most recent editions of the California Building Standards Codes.](matter-2013-11-05-hist-9656-7dde6dfb-d63c7e3a.md) `matter:2013-11-05-hist-9656-7dde6dfb`
+- [PUBLIC HEARING 1:30 PM District Manager requests the following actions regarding the Rutherford Reach Benefit Zone Assessment District 2008-01: 1. Acceptance of](matter-2022-04-05-22-555-8629296a-d6b53b17.md) `matter:2022-04-05-22-555-8629296a`
+- [Receive a presentation regarding the Community Assistance, Recovery and Empowerment Act, related Court, and implementation in Napa County. (No Fiscal Impact, Ma](matter-2024-10-29-24-1854-1332b612-d6c17f65.md) `matter:2024-10-29-24-1854-1332b612`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (See LBRID Minutes).](matter-2016-05-10-9c-21d31129-d60f0d87.md) `matter:2016-05-10-9c-21d31129`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (See LBRID Minutes).](matter-2015-01-06-9g-fe937045-d6639362.md) `matter:2015-01-06-9g-fe937045`
+- [Second reading and adoption of an ordinance amending Section 2.70.030 (Membership of Commission) in Chapter 2.70 (Solano-Napa Commission on Medical Care) of the](matter-2016-01-26-6p-db9c2d62-d666f5e8.md) `matter:2016-01-26-6p-db9c2d62`
+- [SET MATTER 11:30 AM - 30 Minutes County Executive Officer requests the following actions related to a portion of the American Rescue Plan Act (“ARPA”) funds: 1.](matter-2021-11-16-21-1219-d75d47d6-d6cf7397.md) `matter:2021-11-16-21-1219-d75d47d6`
+- [Statement of Investment Policy](matter-2014-06-17-hist-10325-a39b08c3-d66d5872.md) `matter:2014-06-17-hist-10325-a39b08c3`

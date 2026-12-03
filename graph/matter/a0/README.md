@@ -1,0 +1,51 @@
+# matter, group a0
+
+47 objects.
+
+- [2:00 PM](matter-2019-02-12-9a-5d9b3ae5-a0448ab6.md) `matter:2019-02-12-9a-5d9b3ae5`
+- [9:15 AM](matter-2019-07-09-9b-30081adb-a029db98.md) `matter:2019-07-09-9b-30081adb`
+- [9:30 AM Recess to the Napa County Housing Authority (NCHA) meeting (see NCHA Minutes).](matter-2018-02-27-9c-b4ebf55b-a0b122e8.md) `matter:2018-02-27-9c-b4ebf55b`
+- [Adopt a Resolution temporarily closing portions of Silverado Trail, Oak Knoll Avenue, Big Ranch Road, and El Centro Avenue from 7:00 A.M. to 1:30 P.M. on Sunday](matter-2024-02-27-24-317-5c8131db-a03ff7e9.md) `matter:2024-02-27-24-317-5c8131db`
+- [Adopt an Ordinance approving a minor boundary change between Napa and Sonoma counties proposed by Sheldon Richards. (No Fiscal Impact, Mandatory)](matter-2024-01-23-24-73-8e214931-a0d0332a.md) `matter:2024-01-23-24-73-8e214931`
+- [Amendment to Agreement for On-Call Engineering Services](matter-2012-12-18-hist-8213-d532a589-a04b9466.md) `matter:2012-12-18-hist-8213-d532a589`
+- [Approve the Plans & Specifications for the Jail Transition Project, PW 22-30 and authorize the Director of Public Works to advertise and open sealed bids, at a ](matter-2024-10-15-24-1750-7ec71898-a025a794.md) `matter:2024-10-15-24-1750-7ec71898`
+- [Auditor-Controller requests authorization to prepare the necessary accounting entries to close the financial books for the fiscal year ended June 30, 2023. (4/5](matter-2023-09-12-23-1503-8866316d-a00295ab.md) `matter:2023-09-12-23-1503-8866316d`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (1 case) Closed se](matter-2016-03-01-15a-54a0f235-a0f136c1.md) `matter:2016-03-01-15a-54a0f235`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2022-06-14-22-1262-f718bc19-a085afc5.md) `matter:2022-06-14-22-1262-f718bc19`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Vineland Vista Mobile Home Park, 341 Saint Helena Highway South, Saint Hele](matter-2018-02-06-15c-b2f364cd-a08f6f36.md) `matter:2018-02-06-15c-b2f364cd`
+- [County Executive Officer and Director of Public Works requests that the Board review the status of the "Napa County HOJ Emergency Freight Elevator Repair, PW 16](matter-2016-08-09-6w-60932476-a0d2fa5c.md) `matter:2016-08-09-6w-60932476`
+- [County Executive Officer requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 170601B with Kathryn Johnson, dba Johnson](matter-2022-06-21-22-1234-7778481c-a03bbad7.md) `matter:2022-06-21-22-1234-7778481c`
+- [County Executive Officer/Purchasing Agent and Fire Chief request the following: http://napa.granicus.com/MinutesViewer.php?print=1&clip_id=3503&doc_id=5768dcce-](matter-2016-11-22-6u-8fafeca9-a0f488ab.md) `matter:2016-11-22-6u-8fafeca9`
+- [County Fire Chief will provide a report regarding the submittal of $13.3 million dollars in grant requests through the CAL FIRE Fire Prevention Grant Program an](matter-2021-05-18-21-372-9ee5d6c0-a0d08712.md) `matter:2021-05-18-21-372-9ee5d6c0`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a Revenue Agreement with the California Department of Health ](matter-2017-11-14-6c-cc0eb7e9-a04c2b16.md) `matter:2017-11-14-6c-cc0eb7e9`
+- [Director of Human Resources requests adoption of a Resolution implementing a 1.0% COLA for the Deputy Sheriff Association (DSA) and DSA Supervisory Units, per t](matter-2021-06-08-21-396-56732204-a0b78bf9.md) `matter:2021-06-08-21-396-56732204`
+- [Director of Library Services and Community Outreach requests the Board accept, and instruct the Clerk of the Board to file, the quarterly report of donations in](matter-2021-07-20-21-670-9bf13c17-a02ea4ed.md) `matter:2021-07-20-21-670-9bf13c17`
+- [Director of Public Works requests the first reading and the intention to adopt an ordinance amending Article I of Chapter 12.04 of the Napa County Code regardin](matter-2021-06-22-21-586-4887fe32-a0aa2e9e.md) `matter:2021-06-22-21-586-4887fe32`
+- [matter:2013-11-05-hist-9498-39a0eb6d](matter-2013-11-05-hist-9498-39a0eb6d-a0be7562.md) `matter:2013-11-05-hist-9498-39a0eb6d`
+- [matter:2016-01-05-3A](matter-2016-01-05-3a-a013f4ba.md) `matter:2016-01-05-3A`
+- [matter:2016-04-26-6e-f81354af](matter-2016-04-26-6e-f81354af-a0f7c3c8.md) `matter:2016-04-26-6e-f81354af`
+- [matter:2017-01-24-6M](matter-2017-01-24-6m-a0bd14a1.md) `matter:2017-01-24-6M`
+- [matter:2017-02-07-6E](matter-2017-02-07-6e-a0b6c210.md) `matter:2017-02-07-6E`
+- [matter:2017-04-04-6X](matter-2017-04-04-6x-a0a9762f.md) `matter:2017-04-04-6X`
+- [matter:2017-05-09-6FF](matter-2017-05-09-6ff-a08e08d5.md) `matter:2017-05-09-6FF`
+- [matter:2017-08-15-6M](matter-2017-08-15-6m-a0020767.md) `matter:2017-08-15-6M`
+- [matter:2017-11-14-10a-39399fe2](matter-2017-11-14-10a-39399fe2-a00133f3.md) `matter:2017-11-14-10a-39399fe2`
+- [matter:2017-12-05-6W](matter-2017-12-05-6w-a0d9a102.md) `matter:2017-12-05-6W`
+- [matter:2017-12-19-6B](matter-2017-12-19-6b-a023e872.md) `matter:2017-12-19-6B`
+- [matter:2017-12-19-6m-c356a157](matter-2017-12-19-6m-c356a157-a0d04c33.md) `matter:2017-12-19-6m-c356a157`
+- [matter:2018-02-27-6O](matter-2018-02-27-6o-a0ff9fb0.md) `matter:2018-02-27-6O`
+- [matter:2018-09-11-6a-43d8db69](matter-2018-09-11-6a-43d8db69-a0749c80.md) `matter:2018-09-11-6a-43d8db69`
+- [matter:2018-10-30-6C](matter-2018-10-30-6c-a011a410.md) `matter:2018-10-30-6C`
+- [matter:2019-03-12-6O](matter-2019-03-12-6o-a045a6b3.md) `matter:2019-03-12-6O`
+- [matter:2019-12-10-10B](matter-2019-12-10-10b-a09ef9b0.md) `matter:2019-12-10-10B`
+- [matter:2019-12-17-6A](matter-2019-12-17-6a-a03452a2.md) `matter:2019-12-17-6A`
+- [matter:2020-02-04-9D](matter-2020-02-04-9d-a072c9ef.md) `matter:2020-02-04-9D`
+- [matter:2020-03-17-6L](matter-2020-03-17-6l-a0f84602.md) `matter:2020-03-17-6L`
+- [matter:2020-05-12-10B](matter-2020-05-12-10b-a0d13899.md) `matter:2020-05-12-10B`
+- [matter:2023-05-16-23-0596-c41da20a](matter-2023-05-16-23-0596-c41da20a-a087af8a.md) `matter:2023-05-16-23-0596-c41da20a`
+- [matter:2023-05-16-23-0837-e921916a](matter-2023-05-16-23-0837-e921916a-a0d85976.md) `matter:2023-05-16-23-0837-e921916a`
+- [matter:2023-08-08-23-1323-ef95a8ba](matter-2023-08-08-23-1323-ef95a8ba-a0ff6b77.md) `matter:2023-08-08-23-1323-ef95a8ba`
+- [REPORTS FROM JURISDICTIONS DISCUSSION ITEM: Reports by the member jurisdictions of current information relevant to the Agency: Napa County Calistoga St. Helena ](matter-2022-04-18-22-842-e56c2e9f-a0788aad.md) `matter:2022-04-18-22-842-e56c2e9f`
+- [Second reading and adoption of an ordinance revising Section 3.32 of the Napa County Code, the Uniform Transient Occupancy Tax ordinance, clarifying various def](matter-2016-11-08-6ff-fb745a82-a014a3c0.md) `matter:2016-11-08-6ff-fb745a82`
+- [SET MATTER 9:05 AM - 15 Minutes Presentation by County Fire Chief and discussion regarding measures taken during the current fire season, for Board direction an](matter-2021-11-02-21-633-98884190-a0e1be45.md) `matter:2021-11-02-21-633-98884190`
+- [Special Event Co-Sponsorship Team Report](matter-2013-07-23-hist-9218-1317efea-a0102253.md) `matter:2013-07-23-hist-9218-1317efea`

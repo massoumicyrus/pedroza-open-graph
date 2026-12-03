@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EAUD-00002",
+ "type": "fact",
+ "name": "cfl_rates_2026_continuity",
+ "md": "graph/fact/56/fact-r2eaud-00002-5620d624.md",
+ "json": "graph/fact/56/fact-r2eaud-00002-5620d624.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/56/fact-r2eaud-00002-5620d624.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY-COUNTY-SCHEDULE",
+  "id": "fact:R2EAUD-00002",
+  "name": "cfl_rates_2026_continuity",
+  "observed_at": "2026-07-01",
+  "predicate": "cfl_rates_2026_continuity",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10838",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Clover Flat rates effective 2026-07-01 as published: refuse $148/ton (minimum $145), mixed C&D $148/ton, clean wood $160/ton, clean green $160/ton, treated wood $232/ton, clean concrete/asphalt $117/ton — identical headline rates to the operator-published schedule carried in round 1",
+  "src": "https://www.countyofnapa.org/DocumentCenter/View/3109/CFL-Rates-Eff-07-01-24-PDF | Rates Effective 07/01/26 table (county DocumentCenter copy surfaced 2026-11-16)",
+  "subject": "org:waste-connections",
+  "text": "Clover Flat rates effective 2026-07-01 as published: refuse $148/ton (minimum $145), mixed C&D $148/ton, clean wood $160/ton, clean green $160/ton, treated wood $232/ton, clean concrete/asphalt $117/ton — identical headline rates to the operator-published schedule carried in round 1",
+  "type": "fact",
+  "value": {
+   "date": "2026-07-01",
+   "grade": "PRIMARY-COUNTY-SCHEDULE",
+   "id": "R2EAUD-00002",
+   "object": "Clover Flat rates effective 2026-07-01 as published: refuse $148/ton (minimum $145), mixed C&D $148/ton, clean wood $160/ton, clean green $160/ton, treated wood $232/ton, clean concrete/asphalt $117/ton — identical headline rates to the operator-published schedule carried in round 1",
+   "predicate": "cfl_rates_2026_continuity",
+   "source": "https://www.countyofnapa.org/DocumentCenter/View/3109/CFL-Rates-Eff-07-01-24-PDF | Rates Effective 07/01/26 table (county DocumentCenter copy surfaced 2026-11-16)",
+   "subject": "org:waste-connections"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:waste-connections",
+     "name": "Waste Connections",
+     "path": "graph/company/org-waste-connections-fa3049cc.json",
+     "edge_id": "edge:de7aa2fe56607ce39943dfc8eb70e627ed3291facf9011d77a1541317c2054f8",
+     "evidence_status": "PRIMARY-COUNTY-SCHEDULE"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,117 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "facility:ashes-diamonds",
+ "type": "facility",
+ "name": "Ashes & Diamonds",
+ "md": "graph/facility/facility-ashes-diamonds-2997bea9.md",
+ "json": "graph/facility/facility-ashes-diamonds-2997bea9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/facility/facility-ashes-diamonds-2997bea9.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "facility:ashes-diamonds",
+  "kind": "facility",
+  "name": "Ashes & Diamonds",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B3-012"
+    ],
+    "degree_out": [
+     {
+      "name": "Kashy Khaledi",
+      "rel": "proprietor/owner",
+      "source_url": "https://ashesdiamonds.com/about"
+     },
+     {
+      "name": "Steve Matthiasson",
+      "rel": "winemaker",
+      "source_url": "https://ashesdiamonds.com/about"
+     },
+     {
+      "name": "Darioush Khaledi",
+      "rel": "father of Kashy Khaledi; founder of Darioush Winery",
+      "source_url": "https://www.sonomamag.com/ashes-diamonds-is-still-the-coolest-kid-in-napa/"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Winery at 4130 Howard Lane, Napa, opened 2017",
+      "source_url": "https://ashesdiamonds.com/about"
+     }
+    ],
+    "links": [
+     {
+      "title": "Ashes & Diamonds - About (proprietor Kashy Khaledi, winemaker Steve Matthiasson)",
+      "type": "official_site",
+      "url": "https://ashesdiamonds.com/about"
+     },
+     {
+      "title": "Sonoma Magazine: Ashes & Diamonds profile",
+      "type": "news",
+      "url": "https://www.sonomamag.com/ashes-diamonds-is-still-the-coolest-kid-in-napa/"
+     }
+    ],
+    "searches": [
+     "Ashes & Diamonds winery Napa Kashy Khaledi about",
+     "Ashes Diamonds Napa owner winemaker"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:355",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "facility",
+  "visibility": "public"
+ },
+ "out": {
+  "father of Kashy Khaledi; founder of Darioush Winery": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:darioush-khaledi",
+     "name": "Darioush Khaledi",
+     "path": "graph/person/2d/person-darioush-khaledi-2d043dbd.json",
+     "edge_id": "edge:10aa9c95eae55000a0010199683cfb3d6fe4b7ff0b1920e95c6cf71ce2edaa8b",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "proprietor/owner": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Kashy Khaledi",
+     "name": "Kashy Khaledi",
+     "path": "graph/entity/kashy-khaledi-9524d220.json",
+     "edge_id": "edge:0a32652004de1819a95319ee8498cb69005894dff3d541d1fb008a50107e75fe",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "winemaker": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Steve Matthiasson",
+     "name": "Steve Matthiasson",
+     "path": "graph/entity/steve-matthiasson-ac61dec8.json",
+     "edge_id": "edge:9f75e525e0cdf10f5a6cfd12ed1d6899cc4c9ece0fa9ce078edff9780c26960e",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

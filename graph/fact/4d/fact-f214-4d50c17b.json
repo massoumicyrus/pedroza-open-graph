@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:F214",
+ "type": "fact",
+ "name": "sale",
+ "md": "graph/fact/4d/fact-f214-4d50c17b.md",
+ "json": "graph/fact/4d/fact-f214-4d50c17b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4d/fact-f214-4d50c17b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:F214",
+  "name": "sale",
+  "observed_at": "",
+  "predicate": "sale",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:310",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "All Whitehall stock sold to Upper Valley Disposal Holdings, Inc. (Waste Connections US, Inc. subsidiary); UVWMA consent 2022-10-17 (Res. 22-06/22-07); closed February 2023",
+  "src": "Res. 22-06 text; Press Democrat (L4 §2.3)",
+  "subject": "company:whitehall-corporation",
+  "text": "All Whitehall stock sold to Upper Valley Disposal Holdings, Inc. (Waste Connections US, Inc. subsidiary); UVWMA consent 2022-10-17 (Res. 22-06/22-07); closed February 2023",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "PRIMARY",
+   "id": "F214",
+   "object": "All Whitehall stock sold to Upper Valley Disposal Holdings, Inc. (Waste Connections US, Inc. subsidiary); UVWMA consent 2022-10-17 (Res. 22-06/22-07); closed February 2023",
+   "predicate": "sale",
+   "source": "Res. 22-06 text; Press Democrat (L4 §2.3)",
+   "subject": "org:whitehall-corp"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:whitehall-corporation",
+     "name": "Whitehall Corporation",
+     "path": "graph/company/company-whitehall-corporation-93523f01.json",
+     "edge_id": "edge:8607639b79e88113e7a9c6b67953dadf6245510e26d8506f7efeacd1e00c86c1",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

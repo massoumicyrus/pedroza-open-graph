@@ -1,0 +1,71 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:leon-garcia",
+ "type": "donor",
+ "name": "Leon Garcia",
+ "md": "graph/donor/donor-leon-garcia-ae58ab3b.md",
+ "json": "graph/donor/donor-leon-garcia-ae58ab3b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-leon-garcia-ae58ab3b.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:leon-garcia",
+  "kind": "donor",
+  "name": "Leon Garcia",
+  "props": {
+   "note": "County committee donor; printed forms: Leon Garcia"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:873",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:27bd3656ec96dfa195accf9423d47e127e365580a799411a4b3a4acfd4d039b0",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:a829358079e717554a6e2a394681915e29a6b1d145e87b6825f195fbd4cc1d36",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:8698d8318cda7de3348dbd67722723d46863cdc5d081b79b89bca235fbc285bc",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/2c/fact-sha256-8698d8318cda7de3348dbd67722723d46863cdc5d081b79b-2c986dac.json",
+     "edge_id": "edge:1dc82fd0073e3a2cbc8b6a154d15f651b23a2f816cf7faccb86cd6f38627b754",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

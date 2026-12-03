@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:keith-j-stephan",
+ "type": "person",
+ "name": "Keith J Stephan",
+ "md": "graph/person/33/person-keith-j-stephan-3371a5eb.md",
+ "json": "graph/person/33/person-keith-j-stephan-3371a5eb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/33/person-keith-j-stephan-3371a5eb.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:keith-j-stephan",
+  "kind": "person",
+  "name": "Keith J Stephan",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9857",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:the-infatuation",
+     "name": "The Infatuation",
+     "path": "graph/organization/73/organization-the-infatuation-733fd151.json",
+     "edge_id": "edge:44018693621f9a3fa3eb768a6014aa35d6d4d39953399e1fb6e34838027dbc91",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01001",
+     "name": "officer_of",
+     "path": "graph/fact/a5/fact-eppl-01001-a5b68b20.json",
+     "edge_id": "edge:49d6342ec5f7b6dbb789466e7ee9b68ea38bb77d9fdecbc297c32940d7810beb",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01002",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/32/fact-eppl-01002-320013fd.json",
+     "edge_id": "edge:75368ad661cff8cff4db4d652fe7345f032a640c3b026e6b7673cf9cb40e7e78",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1012",
+     "name": "officer_of",
+     "path": "graph/fact/5b/fact-f-s1012-5b5a4996.json",
+     "edge_id": "edge:ad7ed1ed8c3fb20e4d55faaa0c5f3ac278b2efdc83a8f7f3ac96d3ca68389820",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

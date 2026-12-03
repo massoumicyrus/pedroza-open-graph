@@ -1,0 +1,137 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "organization:the-conservation-fund",
+ "type": "organization",
+ "name": "The Conservation Fund",
+ "md": "graph/organization/5e/organization-the-conservation-fund-5e5968f4.md",
+ "json": "graph/organization/5e/organization-the-conservation-fund-5e5968f4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/5e/organization-the-conservation-fund-5e5968f4.json",
+ "aliases": [
+  "org:the-conservation-fund"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "organization:the-conservation-fund",
+  "kind": "organization",
+  "name": "The Conservation Fund",
+  "props": {
+   "appearances_stories": "1",
+   "description": "Bridge-loan source at the Walt Ranch closing",
+   "merged_alias_ids": [
+    "org:the-conservation-fund"
+   ],
+   "props": {
+    "aliases": [
+     "TCF"
+    ],
+    "branch_ids": [
+     "B1-029"
+    ],
+    "degree_out": [
+     {
+      "name": "Larry Selzer",
+      "rel": "President & CEO (since 2001)",
+      "source_url": "https://en.wikipedia.org/wiki/The_Conservation_Fund"
+     },
+     {
+      "name": "Pat Noonan",
+      "rel": "founder (1985)",
+      "source_url": "https://en.wikipedia.org/wiki/The_Conservation_Fund"
+     }
+    ],
+    "interests": [
+     {
+      "description": "National 501(c)(3) nonprofit, EIN 52-1388917, incorporated in Maryland, HQ Arlington, VA; founded 1985; protected more than 8.5 million acres across all 50 states",
+      "source_url": "https://www.conservationfund.org/get-involved/more-ways-to-give/planned-giving/make-a-will/"
+     }
+    ],
+    "links": [
+     {
+      "title": "The Conservation Fund - planned giving page (HQ 1655 N. Fort Myer Drive, Suite 1300, Arlington, VA 22209; EIN 52-1388917)",
+      "type": "official_site",
+      "url": "https://www.conservationfund.org/get-involved/more-ways-to-give/planned-giving/make-a-will/"
+     },
+     {
+      "title": "The Conservation Fund news item (organization boilerplate)",
+      "type": "official_site",
+      "url": "https://www.conservationfund.org/our-impact/news-insights/partners-launch-strategy-for-selma-to-montgomery/"
+     },
+     {
+      "title": "West Virginia SOS charities registry detail: Conservation Fund (The)",
+      "type": "registry",
+      "url": "https://apps.sos.wv.gov/business/charities/detail.aspx?OrgID=710"
+     },
+     {
+      "title": "Wikipedia: The Conservation Fund (founded 1985 by Pat Noonan; CEO Larry Selzer)",
+      "type": "other",
+      "url": "https://en.wikipedia.org/wiki/The_Conservation_Fund"
+     }
+    ],
+    "searches": [
+     "The Conservation Fund conservationfund.org nonprofit Arlington"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:260",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "President & CEO (since 2001)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Larry Selzer",
+     "name": "Larry Selzer",
+     "path": "graph/entity/larry-selzer-2c583da2.json",
+     "edge_id": "edge:2c9d00e1257d3d533af5614597e2c411a2d02b94cd0d85b53c239ea23434c27b",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "founder (1985)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Pat Noonan",
+     "name": "Pat Noonan",
+     "path": "graph/entity/pat-noonan-b30e3370.json",
+     "edge_id": "edge:53438dbf287506d8c6780c7934f9f480907608b9b2bbf5fed86f19086bbabfdc",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:AT01-F152",
+     "name": "alias_of",
+     "path": "graph/fact/d9/fact-at01-f152-d9894580.json",
+     "edge_id": "edge:2a07a93156064ba502e913dabed9b3af8a704102a971bfb606218af4e26c0f9e",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:vm16-laneA-00051",
+     "name": "abc_license_search",
+     "path": "graph/fact/b9/fact-vm16-lanea-00051-b91349bc.json",
+     "edge_id": "edge:ddd5c59770c0641df28439d1988de0234231c980820cf1e4827986a6c89a97ec",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

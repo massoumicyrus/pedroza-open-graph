@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06448",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/72/fact-r2evote-06448-7207018f.md",
+ "json": "graph/fact/72/fact-r2evote-06448-7207018f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/72/fact-r2evote-06448-7207018f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06448",
+  "name": "vote_tally_recorded",
+  "observed_at": "2022-06-21",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20023",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "4 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza) / 1 Absent (Belia Ramos)",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=4940&GUID=5D5A2D4B-2BDA-43AD-9FB5-6DE25CC3C87E | lane4-bos-2021-2022.jsonl date=2022-06-21 file=22-1166",
+  "subject": "matter:2022-06-21-22-1166-13f159a3",
+  "text": "4 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza) / 1 Absent (Belia Ramos)",
+  "type": "fact",
+  "value": {
+   "date": "2022-06-21",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06448",
+   "object": "4 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza) / 1 Absent (Belia Ramos)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=4940&GUID=5D5A2D4B-2BDA-43AD-9FB5-6DE25CC3C87E | lane4-bos-2021-2022.jsonl date=2022-06-21 file=22-1166",
+   "subject": "matter:2022-06-21-22-1166"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2022-06-21-22-1166-13f159a3",
+     "name": "PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the County Service Area No. 4 (CSA No. 4) - Farm",
+     "path": "graph/matter/2a/matter-2022-06-21-22-1166-13f159a3-2aa136b2.json",
+     "edge_id": "edge:a8ef051a5db437582f9d40188e962ae229096f4d5b32066243b87aaf90e987a9",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

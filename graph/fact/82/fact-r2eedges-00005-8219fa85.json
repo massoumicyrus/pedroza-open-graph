@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EEDGES-00005",
+ "type": "fact",
+ "name": "cross_lane_operator_record_tension_preserved",
+ "md": "graph/fact/82/fact-r2eedges-00005-8219fa85.md",
+ "json": "graph/fact/82/fact-r2eedges-00005-8219fa85.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/82/fact-r2eedges-00005-8219fa85.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "DOCUMENTED",
+  "id": "fact:R2EEDGES-00005",
+  "name": "cross_lane_operator_record_tension_preserved",
+  "observed_at": "2021-08-01",
+  "predicate": "cross_lane_operator_record_tension_preserved",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10864",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Two round-2 records describe the Devlin Road Transfer Station's operator differently and both are preserved: E-ORG carries the company-published statement that Northern Recycling Operations & Waste Services operates the Devlin Road Recycling & Transfer Facility (grade CLAIMED); E-WASTE carries SWFP 28-AA-0027 naming Napa-Vallejo Waste Management Authority, 1195 Third St. Suite B-10, Napa, as owner and operator of record, and the waste lane's own proposed edge carries company:nrows as operator by contract. The facility is joined across lanes on SWFP 28-AA-0027 and the address 889 Devlin Road, American Canyon.",
+  "src": "enrichment-2026-11-16-r2/E-ORG/facts.tsv R2EORG-00050 + enrichment-2026-11-16-r2/E-WASTE/facts.tsv R2EWASTE-00029 | E-ORG: naparecycling.com About Us, Our Sister Companies; E-WASTE: CalRecycle Form 214, SWFP 28-AA-0027, fields 1-12",
+  "subject": "facility:devlin-road-transfer-station",
+  "text": "Two round-2 records describe the Devlin Road Transfer Station's operator differently and both are preserved: E-ORG carries the company-published statement that Northern Recycling Operations & Waste Services operates the Devlin Road Recycling & Transfer Facility (grade CLAIMED); E-WASTE carries SWFP 28-AA-0027 naming Napa-Vallejo Waste Management Authority, 1195 Third St. Suite B-10, Napa, as owner and operator of record, and the waste lane's own proposed edge carries company:nrows as operator by contract. The facility is joined across lanes on SWFP 28-AA-0027 and the address 889 Devlin Road, American Canyon.",
+  "type": "fact",
+  "value": {
+   "date": "2021-08-01",
+   "grade": "DOCUMENTED",
+   "id": "R2EEDGES-00005",
+   "object": "Two round-2 records describe the Devlin Road Transfer Station's operator differently and both are preserved: E-ORG carries the company-published statement that Northern Recycling Operations & Waste Services operates the Devlin Road Recycling & Transfer Facility (grade CLAIMED); E-WASTE carries SWFP 28-AA-0027 naming Napa-Vallejo Waste Management Authority, 1195 Third St. Suite B-10, Napa, as owner and operator of record, and the waste lane's own proposed edge carries company:nrows as operator by contract. The facility is joined across lanes on SWFP 28-AA-0027 and the address 889 Devlin Road, American Canyon.",
+   "predicate": "cross_lane_operator_record_tension_preserved",
+   "source": "enrichment-2026-11-16-r2/E-ORG/facts.tsv R2EORG-00050 + enrichment-2026-11-16-r2/E-WASTE/facts.tsv R2EWASTE-00029 | E-ORG: naparecycling.com About Us, Our Sister Companies; E-WASTE: CalRecycle Form 214, SWFP 28-AA-0027, fields 1-12",
+   "subject": "facility:devlin-road-transfer-station"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "facility:devlin-road-transfer-station",
+     "name": "facility:devlin-road-transfer-station",
+     "path": "graph/facility/facility-devlin-road-transfer-station-2aebf708.json",
+     "edge_id": "edge:2fe0628077cd51053b41a1ec46401d612ed1f329cdd485ff79cbb268e4f2301a",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

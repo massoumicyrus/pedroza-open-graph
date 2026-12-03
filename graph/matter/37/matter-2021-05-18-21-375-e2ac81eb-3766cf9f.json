@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2021-05-18-21-375-e2ac81eb",
+ "type": "matter",
+ "name": "County Executive Officer requests the following: 1. Acceptance of resignation from John Robertson, the duly elected Sheriff of Napa County, effective at the clo",
+ "md": "graph/matter/37/matter-2021-05-18-21-375-e2ac81eb-3766cf9f.md",
+ "json": "graph/matter/37/matter-2021-05-18-21-375-e2ac81eb-3766cf9f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/37/matter-2021-05-18-21-375-e2ac81eb-3766cf9f.json",
+ "aliases": [
+  "matter:2021-05-18-21-375"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2021-05-18-21-375-e2ac81eb",
+  "kind": "matter",
+  "name": "County Executive Officer requests the following: 1. Acceptance of resignation from John Robertson, the duly elected Sheriff of Napa County, effective at the close of business on June 26, 2021 (Vote to",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2021-05-18",
+   "file": "21-375",
+   "merged_alias_ids": [
+    "matter:2021-05-18-21-375"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=1626&GUID=1AAC4097-1D07-4861-8B80-95707D1A987E"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15428",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:555773f71c795f38ded45c628d45e7fe3b256e59f12f60c7f71c35ce828c77a0",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06083",
+     "name": "board_action_recorded",
+     "path": "graph/fact/3e/fact-r2evote-06083-3e5b12e2.json",
+     "edge_id": "edge:1a5f2d43cdd98681513944526fcc4bac57781b32379aab343683d76bdfb9a7fa",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06084",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/ed/fact-r2evote-06084-ed75d783.json",
+     "edge_id": "edge:64dbed31318e6a8284bd679472e03888fa5e3701fb5567847843adac531d24f9",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:1f7bc942e0bc934679ecf3db87e98acfb5a8ddc0e76766ea7adbfe60813b16fa",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:8945e106f1ea0e06ddbe6ac23a0780185afaeaa3d0df638eb1730902a5dcc31b",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

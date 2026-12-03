@@ -1,0 +1,55 @@
+# matter, group 7f
+
+51 objects.
+
+- [1:35 PM Director of Planning, Building and Environmental Services and Local Agency Formation Commission (LAFCO) Executive Director will present information rega](matter-2020-09-22-9g-e47e591e-7f7cd91e.md) `matter:2020-09-22-9g-e47e591e`
+- [9:00 AM Recess to the Board of Equalization meeting (see BOE Minutes).](matter-2017-05-23-9a-e2dabc32-7f47ab17.md) `matter:2017-05-23-9a-e2dabc32`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (see LBRID Agenda).](matter-2020-09-22-9c-9f56f37f-7fe62807.md) `matter:2020-09-22-9c-9f56f37f`
+- [Adopt a Resolution to establish Indigenous Peoples’ Day as an observed Napa County holiday effective October 14, 2024, and every second Monday in October therea](matter-2024-09-24-24-1629-9b05931e-7f6b91fe.md) `matter:2024-09-24-24-1629-9b05931e`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval and authorization for the Chair to sign an agreement with the California Department o](matter-2015-07-21-6d-aadce6b5-7f64d4c2.md) `matter:2015-07-21-6d-aadce6b5`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: Napa County v. John Alex Bremer and Laura Joyce Bremer, Trus](matter-2018-06-19-15b-08cc370b-7f78738b.md) `matter:2018-06-19-15b-08cc370b`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Airport, Napa, California (APN 057-050-009) Agency Negotiator: ](matter-2021-11-02-21-1195-e4b25bff-7f3e33de.md) `matter:2021-11-02-21-1195-e4b25bff`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2021-11-16-x-91ec8707-7fcfdd18.md) `matter:2021-11-16-x-91ec8707`
+- [County Executive Officer and Director of Library Services and Community Outreach request the following actions: 1. Declare certain items of capital asset proper](matter-2022-05-17-22-892-bdf658e9-7fcba289.md) `matter:2022-05-17-22-892-bdf658e9`
+- [County Executive Officer requests appointment of Jean DeLuca to represent the City of Calistoga on the Napa County Library Commission with the term of office to](matter-2016-03-08-6bb-1e11c7e6-7f9620b8.md) `matter:2016-03-08-6bb-1e11c7e6`
+- [County Fire Chief requests approval of and authorization for the](matter-2016-08-09-6c-163a9495-7f19de08.md) `matter:2016-08-09-6c-163a9495`
+- [Designation of Voting Delegates and Alternates to the League of California Cities Annual Conference](matter-2013-06-18-hist-8845-c19938e4-7f7b1726.md) `matter:2013-06-18-hist-8845-c19938e4`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a revenue agreement with the Napa County Superior Court for a](matter-2015-04-07-6f-cee36a0f-7fdd8896.md) `matter:2015-04-07-6f-cee36a0f`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 4 to Agreement No.](matter-2015-03-03-6b-898aac8a-7f87df71.md) `matter:2015-03-03-6b-898aac8a`
+- [Director of Human Resources and Director of Health and Human Services Agency (HHSA) request adoption of a Resolution amending the Departmental Allocation List f](matter-2022-11-29-22-2105-09ea7030-7ff2171f.md) `matter:2022-11-29-22-2105-09ea7030`
+- [Director of Human Resources requests adoption of a resolution approving the retirement cost sharing contributions for Napa County employees effective June 26, 2](matter-2021-06-08-21-259-f33c5839-7fb6fdbd.md) `matter:2021-06-08-21-259-f33c5839`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution: 1. Authorizing the submission of an application to the California D](matter-2016-12-20-6o-1e16db63-7f963961.md) `matter:2016-12-20-6o-1e16db63`
+- [Director of Planning, Building and Environmental Services requests the adoption of the amended Code Compliance Policies and Procedures Manual dated February 7, ](matter-2017-02-07-6m-183e8568-7f10f84c.md) `matter:2017-02-07-6m-183e8568`
+- [Director of Public Works requests approval of Budget Transfer No. DPW010 for the following in connection with sediment removal in Fagan Creek downstream of Napa](matter-2020-09-15-6j-32333bd3-7f72a30a.md) `matter:2020-09-15-6j-32333bd3`
+- [Director of Public Works requests rejection of all bids pursuant to Section 1771.1 of the California Labor Code and Section 20150.9 of the Public Contract Code ](matter-2015-11-24-6j-afcae899-7f5b73ed.md) `matter:2015-11-24-6j-afcae899`
+- [District Engineer requests the following actions regarding the Wastewater Pond No. 2 Slide Repair Project: 1. Approval of a Budget Transfer to increase appropri](matter-2022-05-03-22-927-bd72a664-7fe1de90.md) `matter:2022-05-03-22-927-bd72a664`
+- [matter:2015-02-10-10C](matter-2015-02-10-10c-7f004db6.md) `matter:2015-02-10-10C`
+- [matter:2016-07-12-9B](matter-2016-07-12-9b-7f40fe34.md) `matter:2016-07-12-9B`
+- [matter:2016-12-06-6E](matter-2016-12-06-6e-7fb93109.md) `matter:2016-12-06-6E`
+- [matter:2017-01-24-6G](matter-2017-01-24-6g-7fcef98c.md) `matter:2017-01-24-6G`
+- [matter:2017-06-13-6a-a8fc6388](matter-2017-06-13-6a-a8fc6388-7f0527bf.md) `matter:2017-06-13-6a-a8fc6388`
+- [matter:2017-09-12-6K](matter-2017-09-12-6k-7f81eb8a.md) `matter:2017-09-12-6K`
+- [matter:2018-04-24-6N](matter-2018-04-24-6n-7f75a1e3.md) `matter:2018-04-24-6N`
+- [matter:2018-07-10-10A](matter-2018-07-10-10a-7f7712fd.md) `matter:2018-07-10-10A`
+- [matter:2019-03-12-10B](matter-2019-03-12-10b-7f737169.md) `matter:2019-03-12-10B`
+- [matter:2019-03-19-11C](matter-2019-03-19-11c-7f785075.md) `matter:2019-03-19-11C`
+- [matter:2019-08-20-9F](matter-2019-08-20-9f-7f92cefa.md) `matter:2019-08-20-9F`
+- [matter:2019-08-27-6B](matter-2019-08-27-6b-7f3b3b2e.md) `matter:2019-08-27-6B`
+- [matter:2019-09-24-6T](matter-2019-09-24-6t-7fe60c72.md) `matter:2019-09-24-6T`
+- [matter:2020-01-14-6H](matter-2020-01-14-6h-7fa08395.md) `matter:2020-01-14-6H`
+- [matter:2020-05-05-6j-fb26e75b](matter-2020-05-05-6j-fb26e75b-7f84378f.md) `matter:2020-05-05-6j-fb26e75b`
+- [matter:2020-09-01-6D](matter-2020-09-01-6d-7f4e5377.md) `matter:2020-09-01-6D`
+- [matter:2022-03-22-22-465-438293ae](matter-2022-03-22-22-465-438293ae-7fd9fbc3.md) `matter:2022-03-22-22-465-438293ae`
+- [matter:2022-12-13-](matter-2022-12-13-7fc22ee0.md) `matter:2022-12-13-`
+- [matter:2023-01-24-23-0045-de917f5f](matter-2023-01-24-23-0045-de917f5f-7fe343cb.md) `matter:2023-01-24-23-0045-de917f5f`
+- [matter:2023-05-16-23-0773-7ad4f572](matter-2023-05-16-23-0773-7ad4f572-7fe64000.md) `matter:2023-05-16-23-0773-7ad4f572`
+- [matter:2024-06-04-24-749](matter-2024-06-04-24-749-7f4fdba3.md) `matter:2024-06-04-24-749`
+- [matter:2024-07-09-24-966-89cd5e9a](matter-2024-07-09-24-966-89cd5e9a-7fb1093a.md) `matter:2024-07-09-24-966-89cd5e9a`
+- [matter:2024-12-17-24-1966](matter-2024-12-17-24-1966-7f3b89c4.md) `matter:2024-12-17-24-1966`
+- [Presentation of proclamations recognizing Napa County Green Businesses certified in the past year. (Supervisor Luce) Presented proclamations.](matter-2016-04-19-4a-69fc704b-7f1989e2.md) `matter:2016-04-19-4a-69fc704b`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title:](matter-2016-01-26-15a-31787535-7f7eeed8.md) `matter:2016-01-26-15a-31787535`
+- [PUBLIC HEARING 10:30 AM - 30 Minutes Registrar of Voters requests adoption of a resolution approving the final maps of supervisorial districts based on 2020 Fed](matter-2021-12-07-21-860-169bbad2-7f6c099c.md) `matter:2021-12-07-21-860-169bbad2`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2015-07-21-9c-de3260e2-7f9c4bb6.md) `matter:2015-07-21-9c-de3260e2`
+- [Recess to the Silverado Community Services District (SCSD) special meeting (See SCSD Minutes).](matter-2015-01-06-9c-1fedb6a4-7fd77396.md) `matter:2015-01-06-9c-1fedb6a4`
+- [REPORTS FROM JURISDICTIONS DISCUSSION ITEM: Reports by the member jurisdictions of current information relevant to the Agency: Napa County Calistoga St. Helena ](matter-2024-12-16-24-2103-e02b3b6b-7fb5588a.md) `matter:2024-12-16-24-2103-e02b3b6b`
+- [SET MATTER 10:30 AM Directors of Housing & Homeless Services (HHS) and Planning, Building, and Environmental Services (PBES) request discussion and direction re](matter-2022-04-19-22-762-8bc17b7c-7faa6238.md) `matter:2022-04-19-22-762-8bc17b7c`

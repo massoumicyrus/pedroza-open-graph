@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00381",
+ "type": "fact",
+ "name": "schedule_E_payment_made",
+ "md": "graph/fact/82/fact-emny-00381-826ef945.md",
+ "json": "graph/fact/82/fact-emny-00381-826ef945.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/82/fact-emny-00381-826ef945.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00381",
+  "name": "schedule_E_payment_made",
+  "observed_at": "2020-12-15",
+  "predicate": "schedule_E_payment_made",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3183",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Krupp Brothers, LLC | $950.0 | Tran_ID EX1970 | code MTG |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2020-H2.xlsx period Krupp Brothers, LLC Sch E Tran_ID EX1970",
+  "subject": "committee:1374964",
+  "text": "Krupp Brothers, LLC | $950.0 | Tran_ID EX1970 | code MTG |",
+  "type": "fact",
+  "value": {
+   "date": "2020-12-15",
+   "grade": "PRIMARY",
+   "id": "EMNY-00381",
+   "object": "Krupp Brothers, LLC | $950.0 | Tran_ID EX1970 | code MTG |",
+   "predicate": "schedule_E_payment_made",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2020-H2.xlsx period Krupp Brothers, LLC Sch E Tran_ID EX1970",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:b946a43037c4ff082f6215f4d41f9e9b29b05247852f385d43cc6c4571851fd5",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

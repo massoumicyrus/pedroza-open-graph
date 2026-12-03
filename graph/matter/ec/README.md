@@ -1,0 +1,57 @@
+# matter, group ec
+
+53 objects.
+
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2017-02-07-9d-878972e3-ecb5ff4e.md) `matter:2017-02-07-9d-878972e3`
+- [9:15 AM Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Board direction](matter-2020-08-11-9a-3931552b-ecaf31e9.md) `matter:2020-08-11-9a-3931552b`
+- [9:15AM Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County meeting (see IHSS Minutes).](matter-2017-04-04-9b-d665e222-ec4af5aa.md) `matter:2017-04-04-9b-d665e222`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2018-06-19-9l-58657ac8-ec329880.md) `matter:2018-06-19-9l-58657ac8`
+- [Acting County Executive Officer to provide an update and seek direction on the current Cooperative Fire Protection Agreement No. 170691B which may include autho](matter-2022-08-09-22-1562-57d8032f-ece01d3e.md) `matter:2022-08-09-22-1562-57d8032f`
+- [Approval of the City Council Meeting Minutes](matter-2014-09-16-hist-11362-d8ceb263-ec6b7793.md) `matter:2014-09-16-hist-11362-d8ceb263`
+- [Auditor-Controller requests the Board to accept, and instruct the Clerk of the Board to file, the internal audit report for County of Napa County-Wide Audit of ](matter-2021-06-08-21-413-a5bbf0fa-ec86874d.md) `matter:2021-06-08-21-413-a5bbf0fa`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-04-04-15c-08660a05-ec0cd9a4.md) `matter:2017-04-04-15c-08660a05`
+- [CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Human Resources Deputy She](matter-2022-10-18-22-1940-01bc773f-ecbcc65f.md) `matter:2022-10-18-22-1940-01bc773f`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION](matter-2019-07-30-15b-a0e66f3b-ecdba67f.md) `matter:2019-07-30-15b-a0e66f3b`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (One case) Closed ](matter-2016-07-12-15b-a4cabf1e-ec03b627.md) `matter:2016-07-12-15b-a4cabf1e`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (One case) Closed ](matter-2018-01-30-15b-543fbd1f-ec517c20.md) `matter:2018-01-30-15b-543fbd1f`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 2344 Old Sonoma Road, Napa, California Agency Negotiator: Steve Lederer, Di](matter-2017-11-21-15c-8b2c8e37-ecac1943.md) `matter:2017-11-21-15c-8b2c8e37`
+- [County Counsel requests adoption of an Ordinance amending Chapter 10.04 of the Napa County Code to allow the Board of Supervisors to establish speed limits by r](matter-2023-05-02-23-0696-9d96f5b7-ec42d344.md) `matter:2023-05-02-23-0696-9d96f5b7`
+- [County Executive Officer requests authorization for the Chair to sign a letter transmitting the response to the 2014-2015 Grand Jury Final Report on "Health and](matter-2015-06-09-6r-2270062c-eca61dd9.md) `matter:2015-06-09-6r-2270062c`
+- [County Executive Officer requests the following actions regarding the U. S. American Rescue Plan Act (ARPA) allocating approximately $15.8 million: 1. Provide a](matter-2022-02-08-22-244-8ba114f8-ec86021d.md) `matter:2022-02-08-22-244-8ba114f8`
+- [County Executive Officer requests the nomination of Erin Middleton to the Napa County Transportation Planning Agency (NCTPA) Active Transportation Advisory Comm](matter-2015-06-09-6n-82a5ad4b-ec37ab54.md) `matter:2015-06-09-6n-82a5ad4b`
+- [Director of Corrections requests the Board accept and instruct the Clerk of the Board to file the letter of expenditures of the inmate Welfare Fund for Fiscal Y](matter-2022-10-04-22-1778-085dc3a7-ec7d5fc0.md) `matter:2022-10-04-22-1778-085dc3a7`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 190166B with Ever Well Healt](matter-2020-05-05-6e-acbe9dfa-ec546918.md) `matter:2020-05-05-6e-acbe9dfa`
+- [Director of Housing and Homeless Services to present the results of the 2020 Point in Time (Homeless System) Count.](matter-2020-07-21-10a-ddb06ac2-ec01acda.md) `matter:2020-07-21-10a-ddb06ac2`
+- [Director of Human Resources requests adoption of a Resolution approving equity adjustments for certain classifications in the SEIU Napa Association of Public Em](matter-2022-04-05-22-645-1b1b1a9f-ec3bdd11.md) `matter:2022-04-05-22-645-1b1b1a9f`
+- [Director of Library Services and Community Outreach requests authorization to accept a grant in the amount of $2,500 from the Robert and Ellen Streich Family En](matter-2016-10-18-6n-6ee3be36-ec7b3b86.md) `matter:2016-10-18-6n-6ee3be36`
+- [Director of Public Works requests acceptance of a donation in the amount of $2,680 to the Animal Shelter and authorization for the Chair to sign a letter of app](matter-2015-04-21-6l-ec9b1941-ec6239ae.md) `matter:2015-04-21-6l-ec9b1941`
+- [Director of Public Works requests adoption of a resolution authorizing the filing of an application for $1,260 of funding from the Bicycle Rack Voucher Program,](matter-2016-03-08-6s-dbbcc91d-ec64c0bb.md) `matter:2016-03-08-6s-dbbcc91d`
+- [Director of Public Works requests adoption of a resolution temporarily closing a portion of Berryessa Knoxville Road on Saturday, April 11, 2015 from 7:00 A.M. ](matter-2015-03-10-6c-40fc71d8-ec08abca.md) `matter:2015-03-10-6c-40fc71d8`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 180269B with REACH Air Medical Services, ](matter-2023-10-17-23-1712-63be652b-ec12cc2f.md) `matter:2023-10-17-23-1712-63be652b`
+- [Director of Public Works requests the following actions related to the Airport Terminal Area Redevelopment effort (4/5 vote required): 1. Approval of a Budget T](matter-2023-04-04-23-0508-b058e321-ec00d28f.md) `matter:2023-04-04-23-0508-b058e321`
+- [Directors of Public Works and Planning Building and Environmental Services request the following actions regarding the White/Sobelman Abatement (3435 Redwood Ro](matter-2021-11-16-21-1215-dad34e6a-ec4c11ab.md) `matter:2021-11-16-21-1215-dad34e6a`
+- [DISCUSSION OF ITEMS PULLED FROM CONSENT CALENDARS](matter-2022-06-14-x-217434c5-ec72b1fe.md) `matter:2022-06-14-x-217434c5`
+- [Family Self Sufficiency Presentation](matter-2013-05-07-hist-8752-75b45ef8-ec5364d2.md) `matter:2013-05-07-hist-8752-75b45ef8`
+- [FRANCHISES' STATUS DISCUSSION AND POSSIBLE ACTION: Agency Manager and Company to provide an update concerning the implementation of franchises' activities.](matter-2023-10-16-23-1743-651b9d15-ec808155.md) `matter:2023-10-16-23-1743-651b9d15`
+- [Interim County Executive Officer requests the reappointment of Jose (Manuel) Iniguez representing Probation, Chase Haag representing Law Enforcement, and Catali](matter-2024-09-04-23-0196-4c6b2824-ec1d5f80.md) `matter:2024-09-04-23-0196-4c6b2824`
+- [matter:2015-01-27-3A](matter-2015-01-27-3a-ec97d381.md) `matter:2015-01-27-3A`
+- [matter:2015-12-15-6k-ca1cf09f](matter-2015-12-15-6k-ca1cf09f-eca05430.md) `matter:2015-12-15-6k-ca1cf09f`
+- [matter:2016-08-02-6O](matter-2016-08-02-6o-ec9f11a1.md) `matter:2016-08-02-6O`
+- [matter:2017-05-09-6L](matter-2017-05-09-6l-ec50a1c0.md) `matter:2017-05-09-6L`
+- [matter:2017-06-20-9C](matter-2017-06-20-9c-ecd1ae13.md) `matter:2017-06-20-9C`
+- [matter:2017-07-11-6T](matter-2017-07-11-6t-ece08b6a.md) `matter:2017-07-11-6T`
+- [matter:2018-12-18-6s-4f63f0cc](matter-2018-12-18-6s-4f63f0cc-eca4d59c.md) `matter:2018-12-18-6s-4f63f0cc`
+- [matter:2019-07-09-6FF](matter-2019-07-09-6ff-ec86f7ae.md) `matter:2019-07-09-6FF`
+- [matter:2019-09-24-6A](matter-2019-09-24-6a-ec6751e1.md) `matter:2019-09-24-6A`
+- [matter:2020-02-04-6M](matter-2020-02-04-6m-ec678726.md) `matter:2020-02-04-6M`
+- [matter:2020-03-10-6A](matter-2020-03-10-6a-ec60d67a.md) `matter:2020-03-10-6A`
+- [matter:2020-05-05-6g-ca6b1374](matter-2020-05-05-6g-ca6b1374-ecedf2ff.md) `matter:2020-05-05-6g-ca6b1374`
+- [matter:2021-09-28-21-751-8f989098](matter-2021-09-28-21-751-8f989098-ec145bf3.md) `matter:2021-09-28-21-751-8f989098`
+- [matter:2023-04-04-23-0442-f720b4b5](matter-2023-04-04-23-0442-f720b4b5-ecd29600.md) `matter:2023-04-04-23-0442-f720b4b5`
+- [matter:2024-06-04-24-858-c07f0547](matter-2024-06-04-24-858-c07f0547-ec4e6826.md) `matter:2024-06-04-24-858-c07f0547`
+- [matter:2024-06-11-24-948-89fd4e95](matter-2024-06-11-24-948-89fd4e95-ec4fb27a.md) `matter:2024-06-11-24-948-89fd4e95`
+- [matter:2025-12-09-25-1321](matter-2025-12-09-25-1321-ece5a6ec.md) `matter:2025-12-09-25-1321`
+- [Oak Creek Terrace Loan Interest Rate](matter-2014-07-11-hist-11009-f7222d7a-ec20b83c.md) `matter:2014-07-11-hist-11009-f7222d7a`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Auditor-Controller requests adoption of a resolution adopting the recommended budget for the Napa County Housing Authority fo](matter-2021-06-22-21-544-45a4aa04-ec1e83d8.md) `matter:2021-06-22-21-544-45a4aa04`
+- [Report on Actions Taken Regarding Properties in Foreclosure and Release of Option to Purchase](matter-2014-07-11-hist-10614-343ac330-ec005d4a.md) `matter:2014-07-11-hist-10614-343ac330`
+- [Resolution Authorizing a Loan Application to Division of Boating and Waterways, Harbors and Watercraft Revolving Fund for the Hennessey Boat Launch](matter-2014-03-18-hist-10296-636ae65a-ec256948.md) `matter:2014-03-18-hist-10296-636ae65a`

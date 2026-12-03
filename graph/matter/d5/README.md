@@ -1,0 +1,43 @@
+# matter, group d5
+
+39 objects.
+
+- [9:00 AM Recess to the Board of Equalization meeting (see BOE Minutes).](matter-2018-01-23-9b-7a41c8ee-d5675a9c.md) `matter:2018-01-23-9b-7a41c8ee`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) special meeting (see NBRID Minutes).](matter-2017-01-10-9h-9fe2c7f3-d5aa039e.md) `matter:2017-01-10-9h-9fe2c7f3`
+- [9:30 AM PUBLIC HEARING Consideration and possible action regarding an appeal filed by representatives of Cuvaison Estate Winery (Appellant or Applicant) to a de](matter-2018-05-22-9a-26fda5fb-d5a5848d.md) `matter:2018-05-22-9a-26fda5fb`
+- [Auditor-Controller requests authorization to prepare the necessary accounting entries to close the financial books for the fiscal year ended June 30, 2021. (4/5](matter-2021-08-17-21-719-40dc0386-d54ea68e.md) `matter:2021-08-17-21-719-40dc0386`
+- [Auditor-Controller requests the acceptance of the internal audit quarterly monitoring report for the Napa County Housing Authority for the quarter ended March 3](matter-2021-07-20-21-549-216d150b-d50b5820.md) `matter:2021-07-20-21-549-216d150b`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGAT?ON Significant exposure to litigation pursuant to Government Code Section 54956.9(e) l: (1 case) Closed sess](matter-2017-11-14-15a-8d5685ec-d55e5c34.md) `matter:2017-11-14-15a-8d5685ec`
+- [County Counsel requests adoption of a resolution amending the Napa County Policy Manual in Part 1, effective as of September 2, 2015, to add Section 8J regardin](matter-2015-08-11-6x-8ddb0a41-d50c122a.md) `matter:2015-08-11-6x-8ddb0a41`
+- [County Executive Officer requests appointment of Ashley Taylor Almond to serve on the Napa County Library Commission to represent American Canyon terms to comme](matter-2021-05-18-21-317-dd13b271-d51f94bb.md) `matter:2021-05-18-21-317-dd13b271`
+- [County Executive Officer requests one (1) recommendation to appoint Jennifer Palmer to the newly created Napa Valley Transportation Authority Citizen Advisory C](matter-2016-08-09-6x-984cf830-d5609e62.md) `matter:2016-08-09-6x-984cf830`
+- [Deputy County Fire Chief requests approval of and authorization for the Chair to sign Amendment No. 2 to Revenue Agreement No. 180316B with the Town of Yountvil](matter-2023-06-27-23-1194-391ed4c9-d51c61cb.md) `matter:2023-06-27-23-1194-391ed4c9`
+- [Deputy County Fire Chief requests the following actions regarding purchasing a mechanics service vehicle (4/5 vote required): 1. Approval of a Budget Transfer i](matter-2023-04-04-23-0368-d5ab5bec-d5e31a06.md) `matter:2023-04-04-23-0368-d5ab5bec`
+- [Director of Human Resources and Director of Health and Human Services Agency (HHSA) request adoption of a Resolution amending the Departmental Allocation List f](matter-2023-02-07-23-0164-c7dd723c-d5f26484.md) `matter:2023-02-07-23-0164-c7dd723c`
+- [Director of Human Resources to introduce new County employees.](matter-2022-12-06-22-2198-c1e12cc3-d5676d60.md) `matter:2022-12-06-22-2198-c1e12cc3`
+- [Director of Human Resources to introduce new County employees. New employees introduced themselves to the Board.](matter-2018-07-10-4a-fb237537-d5f09433.md) `matter:2018-07-10-4a-fb237537`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-01-05-6d-30d52830-d51867fe.md) `matter:2016-01-05-6d-30d52830`
+- [Director of Public Works requests that the Board take the following actions relating to "Napa Library Remodel Project," PW 15-17 and "Napa Library Remodel Furni](matter-2016-07-12-6s-e893e255-d5d2a392.md) `matter:2016-07-12-6s-e893e255`
+- [Director of Public Works requests the following actions for the Dry Creek Road Bridge Replacement Project: 1. Approval of and authorization for the Chair to sig](matter-2021-12-14-21-1296-511bf51b-d5ab9eb2.md) `matter:2021-12-14-21-1296-511bf51b`
+- [Director of Public Works requests the following related actions to authorize Napa County Airport to participate in the State and Federal Surplus Property Progra](matter-2023-09-12-23-1504-21e604b8-d520dfad.md) `matter:2023-09-12-23-1504-21e604b8`
+- [Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign a revenue agreement with the United States Department](matter-2018-07-31-6e-d399fb35-d5f6b982.md) `matter:2018-07-31-6e-d399fb35`
+- [Interim Director of Planning, Building and Environmental Services requests adoption of a Resolution in support of an $8,831,790 grant application to the Califor](matter-2023-01-10-22-2305-939abafe-d52534be.md) `matter:2023-01-10-22-2305-939abafe`
+- [matter:2015-05-12-10A](matter-2015-05-12-10a-d5ec4629.md) `matter:2015-05-12-10A`
+- [matter:2015-08-11-6q-0677bab5](matter-2015-08-11-6q-0677bab5-d52da194.md) `matter:2015-08-11-6q-0677bab5`
+- [matter:2017-02-07-6X](matter-2017-02-07-6x-d5dcf42d.md) `matter:2017-02-07-6X`
+- [matter:2017-06-06-6FF](matter-2017-06-06-6ff-d555a38d.md) `matter:2017-06-06-6FF`
+- [matter:2017-07-11-10A](matter-2017-07-11-10a-d5d28a84.md) `matter:2017-07-11-10A`
+- [matter:2017-12-05-6T](matter-2017-12-05-6t-d5fb68fb.md) `matter:2017-12-05-6T`
+- [matter:2018-03-28-6A](matter-2018-03-28-6a-d5d42ad1.md) `matter:2018-03-28-6A`
+- [matter:2018-07-10-6u-dd24e563](matter-2018-07-10-6u-dd24e563-d5e4fae9.md) `matter:2018-07-10-6u-dd24e563`
+- [matter:2018-08-14-6D](matter-2018-08-14-6d-d5c4579d.md) `matter:2018-08-14-6D`
+- [matter:2019-01-29-6Q](matter-2019-01-29-6q-d5fcd83a.md) `matter:2019-01-29-6Q`
+- [matter:2019-07-23-6N](matter-2019-07-23-6n-d52ccbe2.md) `matter:2019-07-23-6N`
+- [matter:2019-08-27-6M](matter-2019-08-27-6m-d546f0b6.md) `matter:2019-08-27-6M`
+- [matter:2019-12-17-6D](matter-2019-12-17-6d-d5bb7922.md) `matter:2019-12-17-6D`
+- [matter:2020-02-11-6G](matter-2020-02-11-6g-d5649158.md) `matter:2020-02-11-6G`
+- [matter:2022-12-13-22-2252-d4e4626f](matter-2022-12-13-22-2252-d4e4626f-d561ff92.md) `matter:2022-12-13-22-2252-d4e4626f`
+- [matter:2024-05-21-24-729-11ee17c2](matter-2024-05-21-24-729-11ee17c2-d5eed7eb.md) `matter:2024-05-21-24-729-11ee17c2`
+- [matter:2024-12-17-24-2055-a96a5fa4](matter-2024-12-17-24-2055-a96a5fa4-d58f2a81.md) `matter:2024-12-17-24-2055-a96a5fa4`
+- [matter:2026-03-10-26-285](matter-2026-03-10-26-285-d522fe26.md) `matter:2026-03-10-26-285`
+- [SET MATTER 9:15 AM - Fire Season Update Deputy County Fire Chief will provide information regarding measures taken to prepare for the current fire season and se](matter-2023-07-25-23-1242-4bb53059-d5bf1135.md) `matter:2023-07-25-23-1242-4bb53059`

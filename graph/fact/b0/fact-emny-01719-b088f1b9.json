@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01719",
+ "type": "fact",
+ "name": "schedule_G_line",
+ "md": "graph/fact/b0/fact-emny-01719-b088f1b9.md",
+ "json": "graph/fact/b0/fact-emny-01719-b088f1b9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b0/fact-emny-01719-b088f1b9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01719",
+  "name": "schedule_G_line",
+  "observed_at": "2022-11-03",
+  "predicate": "schedule_G_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4521",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "US Postal Service | $1941.5 | Tran_ID PDT2 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | napa-residents_460_2022.xlsx period US Postal Service Sch G Tran_ID PDT2",
+  "subject": "committee:1454118",
+  "text": "US Postal Service | $1941.5 | Tran_ID PDT2 |",
+  "type": "fact",
+  "value": {
+   "date": "2022-11-03",
+   "grade": "PRIMARY",
+   "id": "EMNY-01719",
+   "object": "US Postal Service | $1941.5 | Tran_ID PDT2 |",
+   "predicate": "schedule_G_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | napa-residents_460_2022.xlsx period US Postal Service Sch G Tran_ID PDT2",
+   "subject": "committee:1454118"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:a1db5bf9588135d91da780ae33ca5e5ce37bbdaf5414c86dcd99d868ab724d64",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

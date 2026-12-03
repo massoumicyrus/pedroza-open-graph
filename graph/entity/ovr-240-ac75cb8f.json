@@ -1,0 +1,70 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "OVR-240",
+ "type": "entity",
+ "name": "OVR-240",
+ "md": "graph/entity/ovr-240-ac75cb8f.md",
+ "json": "graph/entity/ovr-240-ac75cb8f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/entity/ovr-240-ac75cb8f.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "OVR-240",
+  "kind": "entity",
+  "name": "OVR-240",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6786",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "entity",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Napa LAFCO",
+     "name": "Napa LAFCO",
+     "path": "graph/entity/napa-lafco-4e0093b3.json",
+     "edge_id": "edge:840650e678ebccc76ab21470275f7168a24400270e6f3b59ab00d39b447486fb",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EOVR-F0492",
+     "name": "holds_role",
+     "path": "graph/fact/0b/fact-eovr-f0492-0b4ecde7.json",
+     "edge_id": "edge:9bfc718d572743b671749034ed47fb816f4881a189a7940720b9b0662d03802e",
+     "evidence_status": "INVENTORY-VERIFIED-2026-11-14"
+    },
+    {
+     "id": "fact:EOVR-F0493",
+     "name": "published_intake_route",
+     "path": "graph/fact/73/fact-eovr-f0493-73222d41.json",
+     "edge_id": "edge:c2ddadde7565e150f55a1e4d6f44e01498e28847f972ccbb64977cd8d3736eee",
+     "evidence_status": "INVENTORY-VERIFIED-2026-11-14"
+    },
+    {
+     "id": "fact:R2EOVR-00025",
+     "name": "holds_role",
+     "path": "graph/fact/fc/fact-r2eovr-00025-fcdad6c6.json",
+     "edge_id": "edge:c07cf4d5f213554bf436c48ef60497a028fdde5fe85a3179794e7b7dd129d771",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ }
+}

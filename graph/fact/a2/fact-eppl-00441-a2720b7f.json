@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00441",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/a2/fact-eppl-00441-a2720b7f.md",
+ "json": "graph/fact/a2/fact-eppl-00441-a2720b7f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a2/fact-eppl-00441-a2720b7f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00441",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8802",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> Hundred Acre",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:joshua-wozniak rel=member_of dst=business:hundred-acre",
+  "subject": "person:joshua-wozniak",
+  "text": "member_of -> Hundred Acre",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00441",
+   "object": "member_of -> Hundred Acre",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:joshua-wozniak rel=member_of dst=business:hundred-acre",
+   "subject": "person:joshua-wozniak"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:joshua-wozniak",
+     "name": "Joshua Wozniak",
+     "path": "graph/person/15/person-joshua-wozniak-151e508f.json",
+     "edge_id": "edge:b6d64e6724f4c961b0335c2985109702c2f667d0daca7ddf049453ab96042a3f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

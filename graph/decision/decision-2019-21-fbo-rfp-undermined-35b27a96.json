@@ -1,0 +1,160 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "decision-2019-21-fbo-rfp-undermined",
+ "type": "decision",
+ "name": "Second-FBO RFP process (2019-2021): no award, found 'undermined' by Civil Grand Jury",
+ "md": "graph/decision/decision-2019-21-fbo-rfp-undermined-35b27a96.md",
+ "json": "graph/decision/decision-2019-21-fbo-rfp-undermined-35b27a96.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/decision/decision-2019-21-fbo-rfp-undermined-35b27a96.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "decision-2019-21-fbo-rfp-undermined",
+  "kind": "decision",
+  "name": "Second-FBO RFP process (2019-2021): no award, found 'undermined' by Civil Grand Jury",
+  "props": {
+   "date": "2019-08-29/2021-06-23",
+   "edges": [
+    {
+     "note": "GJ report June 21, 2022, section E: 'An unsuccessful and undermined RFP process'",
+     "rel": "reported_on",
+     "to": "agency-napa-county-civil-grand-jury"
+    },
+    {
+     "rel": "decided_by",
+     "to": "agency-napa-county-board-of-supervisors"
+    },
+    {
+     "rel": "succeeded_by",
+     "to": "decision-2021-22-direct-negotiations"
+    },
+    {
+     "note": "Incumbent participated in parallel lease negotiations during the RFP per Aug 27, 2019 board letter",
+     "rel": "bid_against",
+     "to": "company-lynx-fbo-network"
+    }
+   ],
+   "population_file": "population/06-airport-infrastructure.jsonl",
+   "priority_score": 98,
+   "process_basis": "Grand Jury 2021-22 'Under the Radar' Finding 16: 'Overuse of closed sessions, leaks and a failure of the Board and senior County officials to act in a unified manner, complicated and undercut the RFP process, undermined staff, complicated negotiations, and elongated the process.' Finding 11: failure to coalesce behind two-FBO strategy led FBOs to pursue sole-FBO strategies. Finding 10: unrealistic timelines. County received 3 responses, negotiated with 2, awarded none (June 23, 2021); Grand Jury says only 2 proposals were seriously considered and anonymizes them as Respondent One / Respondent Two. Respondent identities: UNVERIFIED in public record.",
+   "sources": [
+    "https://www.napa.courts.ca.gov/system/files/under-radar-saga-bring-napas-airport-21st-century.pdf",
+    "https://www.cajmentor.com/system/files/general/grand-jury-response-airport.pdf",
+    "https://napa.legistar.com/LegislationDetail.aspx?ID=6349207&GUID=1E004EFB-F9DC-4FAC-8F34-74B18243BDD9&Options=&Search=&FullText=1"
+   ],
+   "value_basis": "Leasehold at stake: two ~10-acre FBO leaseholds, 30-yr terms; program later valued by County at >$130M combined benefits (BOS File 22-2044); Grand Jury: FBO investments typically $30-50M+",
+   "verification": "sourced"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1502",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "decision",
+  "visibility": "public"
+ },
+ "out": {
+  "bid_against": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company-lynx-fbo-network",
+     "name": "Lynx FBO Network",
+     "path": "graph/business/company-lynx-fbo-network-d84baee9.json",
+     "edge_id": "edge:cc75df527b0eda08f66d1c1c2e2bf9c2707a9d46f748e9a32613cd15985798d0",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "company:lynx-fbo-network",
+     "name": "Lynx FBO Network",
+     "path": "graph/company/company-lynx-fbo-network-2d540c00.json",
+     "edge_id": "edge:da27db4bfbb3946bbdd99b401e975263be213035162dbb83b629a3c841ae41ac",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "decided_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-board-of-supervisors",
+     "name": "Napa County Board of Supervisors",
+     "path": "graph/organization/3f/agency-napa-county-board-of-supervisors-3f43a9b1.json",
+     "edge_id": "edge:9ae883f5f1f2e73839320af2ea8eac8b246dbb980145757841fa9b8dda3bfc68",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "reported_on": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-civil-grand-jury",
+     "name": "Napa County Civil Grand Jury",
+     "path": "graph/organization/97/agency-napa-county-civil-grand-jury-97c35890.json",
+     "edge_id": "edge:eaac4db217dde7677362e2c4e056b9819bd04336a57b50a0767ba7de3880e46d",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "succeeded_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2021-22-direct-negotiations",
+     "name": "Post-RFP direct negotiations replace competition for both FBO leases (2021-2022)",
+     "path": "graph/decision/decision-2021-22-direct-negotiations-f2dad7a8.json",
+     "edge_id": "edge:0bdc9c4434f64a1e4c10e2b7831aff25993dda10cef651406c9ffd2d452a01a5",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "decided_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-board-of-supervisors",
+     "name": "Napa County Board of Supervisors",
+     "path": "graph/organization/3f/agency-napa-county-board-of-supervisors-3f43a9b1.json",
+     "edge_id": "edge:4ca0ba95a50bf5df063dbdaf053bcab5d10004241acd93d15f49a2da5a741b02",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "reported_on": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-civil-grand-jury",
+     "name": "Napa County Civil Grand Jury",
+     "path": "graph/organization/97/agency-napa-county-civil-grand-jury-97c35890.json",
+     "edge_id": "edge:8702264fbf96be3d52ee53b815cae2e93bccd48532b98cd6c77f770dde6a1f66",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "succeeded_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2019-fbo-rfp",
+     "name": "Second-FBO RFP released (Aug 29, 2019) for 10-acre, 30-year leasehold",
+     "path": "graph/decision/decision-2019-fbo-rfp-df25757e.json",
+     "edge_id": "edge:ae25c61688bb9601776914c8c69043be6cf4eb68d6b2ca8f8af9a987b5232dbc",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

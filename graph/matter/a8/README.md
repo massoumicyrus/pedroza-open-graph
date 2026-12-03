@@ -1,0 +1,41 @@
+# matter, group a8
+
+37 objects.
+
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) special meeting (see NBRID Minutes).](matter-2018-03-20-9d-83ec0ccd-a8228ccb.md) `matter:2018-03-20-9d-83ec0ccd`
+- [Acting County Executive Officer and Risk/Emergency Services Manager request the following actions regarding Fiscal Year 2019 Public Safety Power Shutoff (PSPS) ](matter-2022-08-09-22-1531-8c62d8c5-a82c6999.md) `matter:2022-08-09-22-1531-8c62d8c5`
+- [Adopt a Resolution and approve appropriation authority to participate in the federally funded Homeland Security Grant Program (HSGP) for three grant years- fede](matter-2024-01-23-24-90-b47672d5-a8b37b30.md) `matter:2024-01-23-24-90-b47672d5`
+- [Adopt a Resolution approving revisions and additions to the Clerk of the Board retention schedule in Section 40 of the County Policy Manual effective April 9, 2](matter-2024-04-09-24-414-3db74a4f-a8910a4b.md) `matter:2024-04-09-24-414-3db74a4f`
+- [Amend the Classification Specification for the Class of Laboratory Technician](matter-2014-05-06-hist-10445-b3b93f2a-a8bbe4c8.md) `matter:2014-05-06-hist-10445-b3b93f2a`
+- [Amending the Classification Specification for the Class of Senior Building Inspector](matter-2014-01-21-hist-9954-4e6e9e04-a843500a.md) `matter:2014-01-21-hist-9954-4e6e9e04`
+- [Big Ranch Road Subdivision Final Map](matter-2014-11-18-hist-11522-d6f7524e-a8657a22.md) `matter:2014-11-18-hist-11522-d6f7524e`
+- [County Executive Officer requests adoption of a Resolution designating Arts Council Napa Valley (ACNV) as the County’s local art agency partner and authorizing ](matter-2022-03-08-22-395-a6c98189-a8d3e95d.md) `matter:2022-03-08-22-395-a6c98189`
+- [County Executive Officer requests the Board to hold a Fiscal Year 2018-19 Budget ‘ Study Session to include: 1. A review of the 2023 Strategic Financial Plan, i](matter-2018-05-18-9c-2616d3c4-a8d41ade.md) `matter:2018-05-18-9c-2616d3c4`
+- [Deputy County Fire Chief requests authorization to declare Asset Nos. 26937, 26999, 27003, 27013, 27110, 27111, 27112, and 27141, Holmatro Rescue Equipment Pump](matter-2023-01-10-22-2257-6c1e9ea7-a8b7813a.md) `matter:2023-01-10-22-2257-6c1e9ea7`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-09-6h-5b285ef1-a8771fcd.md) `matter:2016-08-09-6h-5b285ef1`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-11-22-6f-26fddc06-a8ce4fa4.md) `matter:2016-11-22-6f-26fddc06`
+- [Director of Planning, Building and Environmental Services requests the Napa County Groundwater Sustainability Agency (NCGSA): 1. Consider and provide feedback o](matter-2022-02-08-22-277-8b7721f7-a841470d.md) `matter:2022-02-08-22-277-8b7721f7`
+- [Director of the Planning, Building and Environmental Services requests adoption of a resolution amending the Napa County Policy Manual in Part 1, effective as o](matter-2016-03-08-6g-f00f7d60-a86d7fd0.md) `matter:2016-03-08-6g-f00f7d60`
+- [matter:2015-08-25-6b-9bb9ac7d](matter-2015-08-25-6b-9bb9ac7d-a8c02eeb.md) `matter:2015-08-25-6b-9bb9ac7d`
+- [matter:2015-11-03-6L](matter-2015-11-03-6l-a80f5539.md) `matter:2015-11-03-6L`
+- [matter:2016-04-19-11B](matter-2016-04-19-11b-a8e0e06f.md) `matter:2016-04-19-11B`
+- [matter:2016-11-08-6s-1331fbb9](matter-2016-11-08-6s-1331fbb9-a89d75eb.md) `matter:2016-11-08-6s-1331fbb9`
+- [matter:2017-03-21-6AA](matter-2017-03-21-6aa-a87d626f.md) `matter:2017-03-21-6AA`
+- [matter:2017-03-21-6EE](matter-2017-03-21-6ee-a8e09782.md) `matter:2017-03-21-6EE`
+- [matter:2019-03-12-6N](matter-2019-03-12-6n-a88e3b0e.md) `matter:2019-03-12-6N`
+- [matter:2019-12-17-9D](matter-2019-12-17-9d-a8432ada.md) `matter:2019-12-17-9D`
+- [matter:2020-02-11-10A](matter-2020-02-11-10a-a89333d1.md) `matter:2020-02-11-10A`
+- [matter:2020-07-14-10A](matter-2020-07-14-10a-a8cc1589.md) `matter:2020-07-14-10A`
+- [matter:2020-12-15-6C](matter-2020-12-15-6c-a8f0b5c7.md) `matter:2020-12-15-6C`
+- [matter:2022-04-19-22-720-a2d9cb41](matter-2022-04-19-22-720-a2d9cb41-a82cafeb.md) `matter:2022-04-19-22-720-a2d9cb41`
+- [matter:2022-06-07-22-1062-ce463b01](matter-2022-06-07-22-1062-ce463b01-a8c19508.md) `matter:2022-06-07-22-1062-ce463b01`
+- [matter:2023-06-13-23-0927](matter-2023-06-13-23-0927-a877a75f.md) `matter:2023-06-13-23-0927`
+- [matter:2023-06-13-23-1022](matter-2023-06-13-23-1022-a87025b2.md) `matter:2023-06-13-23-1022`
+- [matter:2023-09-26-23-1540-b1452935](matter-2023-09-26-23-1540-b1452935-a8133b07.md) `matter:2023-09-26-23-1540-b1452935`
+- [matter:2024-04-23-24-608-da2cf1f7](matter-2024-04-23-24-608-da2cf1f7-a8c5f8e3.md) `matter:2024-04-23-24-608-da2cf1f7`
+- [matter:2024-06-25-24-1056-07c5d7fe](matter-2024-06-25-24-1056-07c5d7fe-a8990e60.md) `matter:2024-06-25-24-1056-07c5d7fe`
+- [matter:2026-03-10-26-317](matter-2026-03-10-26-317-a8d8f7dc.md) `matter:2026-03-10-26-317`
+- [PUBLIC HEARING - Fiscal Year 2024-25 Napa County Flood Control and Water Conservation District Budgets Open Public Hearing to accept testimony on the Fiscal Yea](matter-2024-06-11-24-513-761b2a49-a85fae4c.md) `matter:2024-06-11-24-513-761b2a49`
+- [PUBLIC HEARING - Napa River/Napa Creek Flood Protection Project, Flood Walls North of the Bypass Conduct a Public Hearing and adopt a Resolution of Necessity wi](matter-2024-09-17-24-1591-74a970d5-a8292fdf.md) `matter:2024-09-17-24-1591-74a970d5`
+- [Report on Actions Taken Regarding Properties in Foreclosure and Release of Option to Purchase](matter-2014-07-11-hist-10613-0dcdbfa6-a8e6297a.md) `matter:2014-07-11-hist-10613-0dcdbfa6`
+- [Resolution Continuing the Proclamation of Local Emergency](matter-2014-12-02-hist-11580-6321f214-a8379d58.md) `matter:2014-12-02-hist-11580-6321f214`

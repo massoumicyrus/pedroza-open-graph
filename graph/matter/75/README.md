@@ -1,0 +1,49 @@
+# matter, group 75
+
+45 objects.
+
+- [9:15 AM](matter-2019-02-05-9a-57eecea2-75b73d52.md) `matter:2019-02-05-9a-57eecea2`
+- [Acting Director of Human Resources requests adoption of a resolution amending the County Policy Manual Part I, Section 37G, Sick Leave Policy, effective July 1,](matter-2015-06-23-6hh-9caab6b2-75fd9e14.md) `matter:2015-06-23-6hh-9caab6b2`
+- [Adopt a Resolution of the fiscal year 2024-25 recommended budget for In-Home Supportive Services Public Authority (IHSS). (Fiscal Impact: Revenues of $1,405,742](matter-2024-06-25-24-1099-78fc8761-75891873.md) `matter:2024-06-25-24-1099-78fc8761`
+- [Appointment of William Molinari to the Napa County Assessment Appeals Board to represent Certified Public Accountant/Public Accountant with a term of office to ](matter-2024-05-07-24-760-c9055e4f-75641133.md) `matter:2024-05-07-24-760-c9055e4f`
+- [Assessor-Recorder-County Clerk ex officio Registrar of Voters requests adoption of a resolution: 1. Consolidating the Fairfield Suisun Unified School District b](matter-2016-03-22-6k-a71c73a4-75795225.md) `matter:2016-03-22-6k-a71c73a4`
+- [Auditor-Controller requests adoption of a Resolution authorizing the implementation of the Teeter Plan as follows: 1. Authorize the issuance of a promissory not](matter-2023-08-22-23-1446-af9a8ba2-750fe057.md) `matter:2023-08-22-23-1446-af9a8ba2`
+- [Chief Information Officer, Auditor Controller and Director of Human Resources shall provide a status report regarding the implementation of Financial and Human ](matter-2023-05-16-23-0520-870d4b55-753dccfa.md) `matter:2023-05-16-23-0520-870d4b55`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6)](matter-2020-01-07-15a-dfd919ea-75000a4c.md) `matter:2020-01-07-15a-dfd919ea`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6)](matter-2020-04-14-15b-7aa89763-7556c86e.md) `matter:2020-04-14-15b-7aa89763`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2018-01-30-15a-f911c938-75240d27.md) `matter:2018-01-30-15a-f911c938`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: James P. Wilson and Michael Hackett v. County of Napa;](matter-2016-07-19-15c-8e055fce-753bcafa.md) `matter:2016-07-19-15c-8e055fce`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: APN 044-220-008-000 , 505 Lincoln Ave, Napa, CA 94558 Negotiating Party: Ri](matter-2023-11-07-23-1819-23064b76-7500bc5e.md) `matter:2023-11-07-23-1819-23064b76`
+- [County Counsel and County Executive Officer/Director of Emergency Services request the affirmation of Resolution No. 2015-36 extending the Proclamation of Local](matter-2015-07-14-6m-10ff049a-75da464e.md) `matter:2015-07-14-6m-10ff049a`
+- [County Executive Officer requests appointment of eight applicants to the eight vacant positions to represent Napa County on the Area Agency on Aging Advisory Co](matter-2019-04-23-6v-e5ed837c-75b91336.md) `matter:2019-04-23-6v-e5ed837c`
+- [County Executive Officer requests approval of Budget Transfer CEO002 increasing appropriations in Division 10580: Declared Emergency, Sub-Division 1058001: 2014](matter-2015-10-06-6r-b6669215-75347725.md) `matter:2015-10-06-6r-b6669215`
+- [County Executive Officer requests the reappointment of George Goeggel representing Auberge du Soleil Top 5 Revenue to serve on the Unincorporated Napa Valley To](matter-2022-07-26-22-1453-6f9fd776-75ae6d34.md) `matter:2022-07-26-22-1453-6f9fd776`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-07-12-6i-f0eac978-75372830.md) `matter:2016-07-12-6i-f0eac978`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Agreement No.](matter-2015-02-10-6d-01c91006-75e0b8f5.md) `matter:2015-02-10-6d-01c91006`
+- [Director of Housing and Homeless Services requests approval of a Budget Adjustment increasing appropriations in Household Expense for each of the Farmworker Cen](matter-2022-09-13-22-1578-e0d71ef3-7547a2c1.md) `matter:2022-09-13-22-1578-e0d71ef3`
+- [Director of Housing and Intergovernmental Affairs requests adoption of a resolution providing for the following: Acceptance of the Engineer's Report relating to](matter-2016-05-24-6ee-0da5f768-75da0028.md) `matter:2016-05-24-6ee-0da5f768`
+- [Director of Human Resources and Director of Health and Human Services request adoption of a resolution amending the Table and Index of Classes and Departmental ](matter-2016-02-09-6n-397f5f79-7561ad3a.md) `matter:2016-02-09-6n-397f5f79`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2016-03-08-4b-ca430d02-75e8c244.md) `matter:2016-03-08-4b-ca430d02`
+- [Director of Public Works requests authorization for the Chair to sign a Certificate of Acceptance of an Avigation and Hazard Easement Deed from Neal Adams and K](matter-2015-04-07-6o-8502a552-75565716.md) `matter:2015-04-07-6o-8502a552`
+- [District Engineer requests approval of and authorization for the Chair to sign Agreement No. 230208B (LBRID) with GHD, Inc. for a maximum of $72,064 for the ter](matter-2022-12-13-22-2031-c77cd7b2-757c1736.md) `matter:2022-12-13-22-2031-c77cd7b2`
+- [matter:2013-07-23-hist-9207-dc1f1edd](matter-2013-07-23-hist-9207-dc1f1edd-7549a538.md) `matter:2013-07-23-hist-9207-dc1f1edd`
+- [matter:2015-08-25-10B](matter-2015-08-25-10b-75470a0f.md) `matter:2015-08-25-10B`
+- [matter:2016-08-30-6q-f7e167d2](matter-2016-08-30-6q-f7e167d2-75cab7d8.md) `matter:2016-08-30-6q-f7e167d2`
+- [matter:2017-02-07-6L](matter-2017-02-07-6l-75aac59d.md) `matter:2017-02-07-6L`
+- [matter:2017-06-13-9G](matter-2017-06-13-9g-758ab2ff.md) `matter:2017-06-13-9G`
+- [matter:2017-09-19-6C](matter-2017-09-19-6c-75152701.md) `matter:2017-09-19-6C`
+- [matter:2018-03-06-6A](matter-2018-03-06-6a-75f642ed.md) `matter:2018-03-06-6A`
+- [matter:2018-03-28-6C](matter-2018-03-28-6c-7526a1c8.md) `matter:2018-03-28-6C`
+- [matter:2018-04-10-6d-85aace5c](matter-2018-04-10-6d-85aace5c-757daf45.md) `matter:2018-04-10-6d-85aace5c`
+- [matter:2018-04-24-6G](matter-2018-04-24-6g-75236bfd.md) `matter:2018-04-24-6G`
+- [matter:2018-06-19-6y-165e9780](matter-2018-06-19-6y-165e9780-759508ef.md) `matter:2018-06-19-6y-165e9780`
+- [matter:2019-07-09-6D](matter-2019-07-09-6d-75dce409.md) `matter:2019-07-09-6D`
+- [matter:2019-09-17-6A](matter-2019-09-17-6a-754cfe70.md) `matter:2019-09-17-6A`
+- [matter:2020-11-10-6q-8fedd891](matter-2020-11-10-6q-8fedd891-75c51e1f.md) `matter:2020-11-10-6q-8fedd891`
+- [matter:2021-12-14-21-1207-bb529355](matter-2021-12-14-21-1207-bb529355-75a8fe98.md) `matter:2021-12-14-21-1207-bb529355`
+- [matter:2021-12-14-21-1303-ed920462](matter-2021-12-14-21-1303-ed920462-751c92ee.md) `matter:2021-12-14-21-1303-ed920462`
+- [matter:2026-03-10-26-277](matter-2026-03-10-26-277-7577f1f0.md) `matter:2026-03-10-26-277`
+- [Presentation of a Proclamation to be received by Napa County Clerk of the Board Neha Hoskins, recognizing November 27 - December 1, 2023 as “Clerk of the Board ](matter-2023-11-07-23-1855-97dcc97d-755f7e1b.md) `matter:2023-11-07-23-1855-97dcc97d`
+- [PUBLIC HEARING 9:00 AM - 10 Minutes County Executive Officer requests the following actions regarding Napa Valley Transportation Authority (NVTA) construction o](matter-2021-06-22-21-587-21267321-751998ab.md) `matter:2021-06-22-21-587-21267321`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2015-07-14-9d-2869384d-75782423.md) `matter:2015-07-14-9d-2869384d`
+- [Second reading and adoption of an ordinance amending Chapter 3.44 of the Napa County Code (Property Tax Administrative Fee) to remove obsolete procedures and mo](matter-2015-03-03-6q-717d9f60-759cf77a.md) `matter:2015-03-03-6q-717d9f60`

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPERM-0693",
+ "type": "fact",
+ "name": "operator_permit_history_summary",
+ "md": "graph/fact/1b/fact-eperm-0693-1bb1ca4b.md",
+ "json": "graph/fact/1b/fact-eperm-0693-1bb1ca4b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/1b/fact-eperm-0693-1bb1ca4b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:EPERM-0693",
+  "name": "operator_permit_history_summary",
+  "observed_at": "",
+  "predicate": "operator_permit_history_summary",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8173",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "records 2; permit(s) 2800483; years 2025-2026; distinct sites 1: 5B-1 PESCADERO",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | R-PERMITS operator_histories.json (pass2 permittee queries, S0979)",
+  "subject": "operator:2800483",
+  "text": "records 2; permit(s) 2800483; years 2025-2026; distinct sites 1: 5B-1 PESCADERO",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "EPERM-0693",
+   "object": "records 2; permit(s) 2800483; years 2025-2026; distinct sites 1: 5B-1 PESCADERO",
+   "predicate": "operator_permit_history_summary",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | R-PERMITS operator_histories.json (pass2 permittee queries, S0979)",
+   "subject": "operator:2800483"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "operator:2800483",
+     "name": "operator:2800483",
+     "path": "graph/operator/operator-2800483-43f9c4e1.json",
+     "edge_id": "edge:046c7d2b8b6b5db8ad992306d8bea05a3b6bf9cc7a2f59fc8ce44ce2d7cdafac",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

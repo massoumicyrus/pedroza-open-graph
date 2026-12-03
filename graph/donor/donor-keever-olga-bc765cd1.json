@@ -1,0 +1,112 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:keever-olga",
+ "type": "donor",
+ "name": "donor:keever-olga",
+ "md": "graph/donor/donor-keever-olga-bc765cd1.md",
+ "json": "graph/donor/donor-keever-olga-bc765cd1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-keever-olga-bc765cd1.json",
+ "aliases": [
+  "person:olga-keever"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "donor:keever-olga",
+  "kind": "donor",
+  "name": "donor:keever-olga",
+  "props": {
+   "merged_alias_ids": [
+    "person:olga-keever"
+   ],
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:2580",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:97967ea6021bc4e213db0f810d326d985106bc97245759cc7d87a0dcc4e17954",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:d26448fc23af75717275f198fd5580b89111bcef679ae4e9c14ac78ba2951acc",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:keever-vineyards",
+     "name": "Keever Vineyards",
+     "path": "graph/organization/1b/org-keever-vineyards-1b2e0852.json",
+     "edge_id": "edge:30daf1fc65659f0be37b3f8457176dc59c72006674a29661a922b3396348ab8c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01118",
+     "name": "member_of",
+     "path": "graph/fact/75/fact-eppl-01118-756d264d.json",
+     "edge_id": "edge:6d0024527ea46d005719d8c4040240a8346bd60db80b0f5bf361429aa44b0aeb",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01119",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/74/fact-eppl-01119-74f548d8.json",
+     "edge_id": "edge:b996e5c81f370d402c1d216d773b8a9c96e0254deac2b1f08e014ee687efcc1a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1420",
+     "name": "member_of",
+     "path": "graph/fact/de/fact-f-s1420-de67184c.json",
+     "edge_id": "edge:bb633b42c09b1737f0c7822a84ccb2a32e899d16792c3d0edba99fa5ec5cd0a9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:R2EMNY-00026",
+     "name": "contribution_as_filed",
+     "path": "graph/fact/a6/fact-r2emny-00026-a6f99dd4.json",
+     "edge_id": "edge:b7efa59841c77d846d7ebc2ebdfb07ec9af25bddd6c66386bc61d1f2565b5fbc",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

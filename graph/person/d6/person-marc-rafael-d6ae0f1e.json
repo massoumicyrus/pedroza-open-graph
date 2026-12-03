@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:marc-rafael",
+ "type": "person",
+ "name": "Marc Rafael",
+ "md": "graph/person/d6/person-marc-rafael-d6ae0f1e.md",
+ "json": "graph/person/d6/person-marc-rafael-d6ae0f1e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/d6/person-marc-rafael-d6ae0f1e.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:marc-rafael",
+  "kind": "person",
+  "name": "Marc Rafael",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10140",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:grr-vineyard-llc",
+     "name": "GRR Vineyard, LLC",
+     "path": "graph/company/company-grr-vineyard-llc-a27eff8d.json",
+     "edge_id": "edge:dfbb08696ec5cb83b13a1807d78b8ba2d374e869d2fc535645e9d503df394d1d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:grr-vineyard-llc",
+     "name": "GRR Vineyard, LLC",
+     "path": "graph/company/company-grr-vineyard-llc-a27eff8d.json",
+     "edge_id": "edge:bde61e29092c52b590bc6ad17b1c6f9a33981d3bb56020d0ff0e99cfefbecbee",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01673",
+     "name": "registered_agent_of",
+     "path": "graph/fact/68/fact-eppl-01673-6899afe3.json",
+     "edge_id": "edge:4327a21a2b0764d5442e6eb8b94c0597314ac867b63b2827853475dff4c5b7c9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01674",
+     "name": "member_of",
+     "path": "graph/fact/99/fact-eppl-01674-990647cb.json",
+     "edge_id": "edge:aa88afa6f3e7519393b3bd3df46ded35960c0297c6c1f1d7e25127bdcab0c6de",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01675",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/39/fact-eppl-01675-39e81fa3.json",
+     "edge_id": "edge:bacc1d36defce92ddb5c84ab4be354d27404b9481ddfd08776afbdc49fcf3658",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2646",
+     "name": "registered_agent_of",
+     "path": "graph/fact/e2/fact-f-s2646-e2e9cf23.json",
+     "edge_id": "edge:33b140421514a45f23b5e88b7f859e862584beee652e0345caa38427567bd237",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2647",
+     "name": "member_of",
+     "path": "graph/fact/56/fact-f-s2647-5677bf1b.json",
+     "edge_id": "edge:971dc5c294f85581eb302034e826ca3754412b3931b86744803f60827c6403c4",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:jessica-lance",
+ "type": "person",
+ "name": "Jessica Lance",
+ "md": "graph/person/18/person-jessica-lance-183449f6.md",
+ "json": "graph/person/18/person-jessica-lance-183449f6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/18/person-jessica-lance-183449f6.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:jessica-lance",
+  "kind": "person",
+  "name": "Jessica Lance",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10019",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:friends-of-communicare",
+     "name": "Friends of CommuniCare Health Centers",
+     "path": "graph/organization/46/org-friends-of-communicare-46678897.json",
+     "edge_id": "edge:54261d7150ff534eecdf66d8a8ccc58c182a42e9a3a2a3d45321cdc54ced3eb1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:friends-of-communicare",
+     "name": "Friends of CommuniCare Health Centers",
+     "path": "graph/organization/46/org-friends-of-communicare-46678897.json",
+     "edge_id": "edge:9a5f5c85de1fb7e4ae08b873e28fa077ffaa35abff61aa3921c2eb57f9869b52",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01402",
+     "name": "registered_agent_of",
+     "path": "graph/fact/f1/fact-eppl-01402-f191f414.json",
+     "edge_id": "edge:e550c2c6f4f15aff2b42c92fa0cfa9a8bf4c7d054dc90d82ed252d5f4d949972",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01403",
+     "name": "officer_of",
+     "path": "graph/fact/8a/fact-eppl-01403-8ad6939d.json",
+     "edge_id": "edge:23a662d61fda9b95a63ba9a44730d71eb77960ab452a9c10977712c8197c76da",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01404",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/bc/fact-eppl-01404-bc8c7d34.json",
+     "edge_id": "edge:3c6e0858bdb375f97497048aca00e66f080e5cccfc9edc6e99c0d7015a51ec5e",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2117",
+     "name": "registered_agent_of",
+     "path": "graph/fact/da/fact-f-s2117-da7e290f.json",
+     "edge_id": "edge:c1e17707823c1fe91ec1a063451d70aeb24d3d0d882984798dca5df6864637cd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2119",
+     "name": "officer_of",
+     "path": "graph/fact/ff/fact-f-s2119-ffb37400.json",
+     "edge_id": "edge:32171c56b798bab8f85f55e3dfd9d2bcbdc5dd8152f0788236d95306ad02e1f5",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

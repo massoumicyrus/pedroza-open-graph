@@ -1,0 +1,93 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G003",
+ "type": "proposed_evidence_acquisition",
+ "name": "Consent calendar underlying member votes",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g003-6f65619d.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g003-6f65619d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g003-6f65619d.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / BOS",
+  "domain": "Decision universe",
+  "id": "acquisition:G003",
+  "name": "Consent calendar underlying member votes",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:2226e404743ce7e0e7f7c927bbb2a1391a5fc8f0b77f81f9c1db3ddb829d6f7b",
+  "provenance": [
+   {
+    "locator": "acquisitions/G003",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Consent calendar underlying member votes",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G003"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1535",
+     "name": "Original scope unavailable",
+     "path": "graph/public_records_request/request-napa-county-26-1535-cc095612.json",
+     "edge_id": "edge:0bf4b09061a0c512beed075b607fd92b42c2f360ee1cea241c6a27d6deab39da",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:1de381f0cbf4b17e1520d1f6d4f9aa5c47298657639afb086707b9d7d883d6a2",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:2226e404743ce7e0e7f7c927bbb2a1391a5fc8f0b77f81f9c1db3ddb829d6f7b",
+     "name": "Source content 2226e404743c",
+     "path": "graph/source_content/2d/sha256-2226e404743ce7e0e7f7c927bbb2a1391a5fc8f0b77f81f9c1db3-2dc220b3.json",
+     "edge_id": "edge:69efdb61f911a8a98cd8b8c170ded9627922a555966ff61f7899216af4c1fc78",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-03",
+     "name": "City Council actions and appointments, 2012–January 2, 2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-03-4f3c062f.json",
+     "edge_id": "edge:2396a309bf1f26e4109116515848b3b910391d42ce6a215c909e00d8deb13bfd",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1586",
+     "name": "Board action register and official assignments, 2015–January 2025",
+     "path": "graph/public_records_request/request-napa-county-26-1586-f71c7c9d.json",
+     "edge_id": "edge:e4f8c18c50f982622fd3c6e57c2d8ed61718b46fb853d421c11e41706154bd5b",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,53 @@
+# matter, group de
+
+49 objects.
+
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (see LBRID Minutes).](matter-2018-03-20-9c-eea64320-de07430f.md) `matter:2018-03-20-9c-eea64320`
+- [Agreement for Streetscape Improvements Along First Street](matter-2014-04-01-hist-10327-72256975-deaf8324.md) `matter:2014-04-01-hist-10327-72256975`
+- [Approval of City Council Meeting Minutes](matter-2014-03-18-hist-10281-c1685292-de046748.md) `matter:2014-03-18-hist-10281-c1685292`
+- [Approve June 3, 2014 and July 11, 2014 Regular Meeting Minutes of the Housing Authority of the City of Napa (HACN)](matter-2014-08-05-hist-11277-47b67d8d-de01947f.md) `matter:2014-08-05-hist-11277-47b67d8d`
+- [Auditor-Controller requests authorization to prepare the necessary accounting entries to close the financial books for the fiscal year ended June 30, 2023. (4/5](matter-2023-08-22-23-1462-5c19a7b0-de461204.md) `matter:2023-08-22-23-1462-5c19a7b0`
+- [Chief Information Officer requests approval of and authorization for the Chair to sign the following amendments to extend the term through June 30, 2019 for the](matter-2018-08-28-6s-962b723a-de9066b7.md) `matter:2018-08-28-6s-962b723a`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (1 case: Greenwood](matter-2015-04-14-15a-cdc4356f-de6fab70.md) `matter:2015-04-14-15a-cdc4356f`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: John and Judy Ahmann, as individuals and Trustees of the Ahm](matter-2017-12-05-15a-8d3084f1-de153846.md) `matter:2017-12-05-15a-8d3084f1`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2023-11-07-23-1823-036e9739-def0ec7d.md) `matter:2023-11-07-23-1823-036e9739`
+- [County Executive Officer and County Counsel request discussion and direction to staff regarding policy considerations for outdoor personal cultivation of cannab](matter-2018-01-23-10f-b56ea0fb-de31af2f.md) `matter:2018-01-23-10f-b56ea0fb`
+- [County Executive Officer requests approval of the Napa County Arts & Culture Advisory Committee (ACAC) amended grant guidelines, including updates to the sectio](matter-2021-11-16-21-1191-cb7cc6bb-deb60cd4.md) `matter:2021-11-16-21-1191-cb7cc6bb`
+- [County Executive Officer requests the appointment of Edward P. Costa to serve on the Unincorporated Napa Valley Tourism Improvement District (NVTID) Governing C](matter-2022-05-17-22-787-49f6ff62-de972a29.md) `matter:2022-05-17-22-787-49f6ff62`
+- [County Executive Officer, on behalf of the Legislative Subcommittee, seeks approval of and authorization for the Chair to communicate to the Legislature and per](matter-2017-04-18-11a-243aba26-de40527d.md) `matter:2017-04-18-11a-243aba26`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-12-20-6h-37d6974a-de5c97f6.md) `matter:2016-12-20-6h-37d6974a`
+- [Director of Housing & Homeless Services requests the adoption of the following two Resolutions related to the application and acceptance of the 2022 Emergency S](matter-2022-07-26-22-1392-19729a77-de769d95.md) `matter:2022-07-26-22-1392-19729a77`
+- [Director of Housing and Intergovernmental Affairs requests adoption of a resolution designating the Arts Council of Napa Valley (ACNV) as the County's local art](matter-2016-06-07-6v-f63e40ba-de6b0415.md) `matter:2016-06-07-6v-f63e40ba`
+- [Director of Human Resources to introduce new County employees.](matter-2022-07-12-22-1393-19ad92c2-dea60d67.md) `matter:2022-07-12-22-1393-19ad92c2`
+- [Director of Public Works requests authorization for the Chair to sign Certificate of Acceptance of Avigation and Hazard Easement Deed for Mr. Victor Smith (Asse](matter-2023-02-07-23-0213-62598974-de1194c3.md) `matter:2023-02-07-23-0213-62598974`
+- [District Engineer requests rejection of all bids pursuant to Section 20150.9 of the Public Contract Code for the “Woodhaven Sewer Lift Station Replacement Proje](matter-2023-09-12-23-1490-916bad82-de650cf7.md) `matter:2023-09-12-23-1490-916bad82`
+- [matter:2017-03-21-11A](matter-2017-03-21-11a-ded93ce3.md) `matter:2017-03-21-11A`
+- [matter:2017-04-04-6B](matter-2017-04-04-6b-de4e9d21.md) `matter:2017-04-04-6B`
+- [matter:2017-08-01-6T](matter-2017-08-01-6t-de4ce31e.md) `matter:2017-08-01-6T`
+- [matter:2017-12-19-6X](matter-2017-12-19-6x-deaf5c3c.md) `matter:2017-12-19-6X`
+- [matter:2018-02-06-6L](matter-2018-02-06-6l-de8118e5.md) `matter:2018-02-06-6L`
+- [matter:2019-03-26-9B](matter-2019-03-26-9b-de3d1c3e.md) `matter:2019-03-26-9B`
+- [matter:2019-08-20-6Q](matter-2019-08-20-6q-de96cc3c.md) `matter:2019-08-20-6Q`
+- [matter:2019-08-20-6T](matter-2019-08-20-6t-de9d8efe.md) `matter:2019-08-20-6T`
+- [matter:2019-12-17-6M](matter-2019-12-17-6m-de7a21c5.md) `matter:2019-12-17-6M`
+- [matter:2020-01-14-6P](matter-2020-01-14-6p-de9b9ef1.md) `matter:2020-01-14-6P`
+- [matter:2020-01-28-6E](matter-2020-01-28-6e-de57df3b.md) `matter:2020-01-28-6E`
+- [matter:2020-10-06-6C](matter-2020-10-06-6c-de25405f.md) `matter:2020-10-06-6C`
+- [matter:2021-10-05-21-962-42863b09](matter-2021-10-05-21-962-42863b09-de7edd52.md) `matter:2021-10-05-21-962-42863b09`
+- [matter:2021-10-19-21-979-5ab5967d](matter-2021-10-19-21-979-5ab5967d-deef44be.md) `matter:2021-10-19-21-979-5ab5967d`
+- [matter:2022-04-05-22-666-60ea0d5b](matter-2022-04-05-22-666-60ea0d5b-ded22633.md) `matter:2022-04-05-22-666-60ea0d5b`
+- [matter:2022-06-07-22-1101-0f61e06c](matter-2022-06-07-22-1101-0f61e06c-decb8074.md) `matter:2022-06-07-22-1101-0f61e06c`
+- [matter:2022-08-09-22-1397-d9f5613d](matter-2022-08-09-22-1397-d9f5613d-de83c993.md) `matter:2022-08-09-22-1397-d9f5613d`
+- [matter:2022-09-27-](matter-2022-09-27-de559d1e.md) `matter:2022-09-27-`
+- [matter:2022-11-08-22-2032-b81cd895](matter-2022-11-08-22-2032-b81cd895-de0c82be.md) `matter:2022-11-08-22-2032-b81cd895`
+- [matter:2023-02-07-23-0189](matter-2023-02-07-23-0189-de124e6d.md) `matter:2023-02-07-23-0189`
+- [matter:2023-06-27-23-1178](matter-2023-06-27-23-1178-dee7fe16.md) `matter:2023-06-27-23-1178`
+- [matter:2023-08-22-23-1411-427220bb](matter-2023-08-22-23-1411-427220bb-dee768d9.md) `matter:2023-08-22-23-1411-427220bb`
+- [matter:2024-12-17-24-1991-01291a2f](matter-2024-12-17-24-1991-01291a2f-de79f678.md) `matter:2024-12-17-24-1991-01291a2f`
+- [matter:2026-03-10-26-307](matter-2026-03-10-26-307-deb93f32.md) `matter:2026-03-10-26-307`
+- [Proclamation "Latino Heritage Month"](matter-2013-09-03-hist-9414-3e23c376-de440aba.md) `matter:2013-09-03-hist-9414-3e23c376`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Planning, Building and Environmental Services Closed session held. No ](matter-2017-01-24-15b-147d5353-deac65ce.md) `matter:2017-01-24-15b-147d5353`
+- [PUBLIC HEARING 1:30 PM - 10 Minutes PUBLIC HEARING 1:30 PM – 10 Minutes District Manager requests the following actions in connection with Joint Zone Project 96](matter-2021-05-04-21-123-5cebc94f-dede2015.md) `matter:2021-05-04-21-123-5cebc94f`
+- [Recess to the Napa County Public Improvement Corporation (NCPIC) special meeting (See NCPIC Minutes).](matter-2015-01-06-9b-4ef7e4ca-deb07ee3.md) `matter:2015-01-06-9b-4ef7e4ca`
+- [Resolution Approving Revisions to Salaries and Benefits and Amending the PERS Cost Share Methodology for City Executive Staff](matter-2013-12-17-hist-9926-99501ab7-de709507.md) `matter:2013-12-17-hist-9926-99501ab7`
+- [Second reading and adoption of an ordinance adding a new Chapter 5.70 entitled “Single-Use Plastic Carryout Bag Reduction” to Title 5 of the Napa County Code.](matter-2016-01-12-6n-a2a944a1-de76f113.md) `matter:2016-01-12-6n-a2a944a1`

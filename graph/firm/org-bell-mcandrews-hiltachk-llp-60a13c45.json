@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:bell-mcandrews-hiltachk-llp",
+ "type": "firm",
+ "name": "Bell, McAndrews & Hiltachk, LLP",
+ "md": "graph/firm/org-bell-mcandrews-hiltachk-llp-60a13c45.md",
+ "json": "graph/firm/org-bell-mcandrews-hiltachk-llp-60a13c45.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/firm/org-bell-mcandrews-hiltachk-llp-60a13c45.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:bell-mcandrews-hiltachk-llp",
+  "kind": "firm",
+  "name": "Bell, McAndrews & Hiltachk, LLP",
+  "props": {
+   "note": "Sacramento FPPC compliance firm, 455 Capitol Mall. The Bureau's own site names the firm as PAC counsel; the Fund's Cal-Access phone (916) 442-7757 and 95814 address are the firm's published contact (FEC filings). The Fund's treasurer name on its paper Form 410 remains NOT FOUND in public web sources."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1934",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "firm",
+  "visibility": "public"
+ },
+ "out": {
+  "pac_counsel_and_compliance_for": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:fdfe6f0b96466b25ef7d81600f9b57527f101cc373cc266109562364f2e8ac34",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00434",
+     "name": "abc_license_search",
+     "path": "graph/fact/14/fact-vm16-lanea-00434-1443cffc.json",
+     "edge_id": "edge:d47dc48d535246090018a52618141b6709d8ab55820a5cc3e19c102925d884fc",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "filer_address_and_phone_are_firms": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:8fff0db6a0771508a90cb49cbf8cd49c9de2c7805a07d3f986fb911b8ada52c5",
+     "evidence_status": "SOURCED (firm's published contact; FEC filings)"
+    }
+   ]
+  },
+  "legal counsel to the Fund": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:fund-to-protect-napa-valley-agriculture",
+     "name": "Fund to Protect Napa Valley Agriculture (Farm Bureau PAC)",
+     "path": "graph/organization/d0/org-fund-to-protect-napa-valley-agriculture-d012754c.json",
+     "edge_id": "edge:27859aed3702cf57344398404d8be447e324acc78b02d35199d3a409b1a82b98",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ }
+}

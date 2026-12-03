@@ -1,0 +1,122 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "winery project:benjamin-ranch-winery",
+ "type": "winery project",
+ "name": "Benjamin Ranch Winery",
+ "md": "graph/winery_project/winery-project-benjamin-ranch-winery-d0d52588.md",
+ "json": "graph/winery_project/winery-project-benjamin-ranch-winery-d0d52588.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/winery_project/winery-project-benjamin-ranch-winery-d0d52588.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "winery project:benjamin-ranch-winery",
+  "kind": "winery project",
+  "name": "Benjamin Ranch Winery",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B5-043"
+    ],
+    "degree_out": [
+     {
+      "name": "Frank Family Vineyards, LLC",
+      "rel": "original applicant",
+      "source_url": "https://ceqanet.opr.ca.gov/2020080261/2"
+     },
+     {
+      "name": "Treasury Wine Estates Americas Company",
+      "rel": "successor applicant (acquired Frank Family Vineyards December 2021)",
+      "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=7035724&GUID=C554193A-09BE-43AA-B52C-395121C6222C&FullText=1"
+     },
+     {
+      "name": "Michael Honig / Keep Rutherford Rural",
+      "rel": "appellant",
+      "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=7035724&GUID=C554193A-09BE-43AA-B52C-395121C6222C&FullText=1"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Proposed 475,000 gal/yr winery at 8895 Conn Creek Road under Use Permit P13-00371-UP (Mitigated Negative Declaration)",
+      "source_url": "https://ceqanet.opr.ca.gov/2020080261/2"
+     }
+    ],
+    "links": [
+     {
+      "title": "CEQAnet SCH 2020080261: Benjamin Ranch Winery, Use Permit P13-00371-UP",
+      "type": "project_record",
+      "url": "https://ceqanet.opr.ca.gov/2020080261/2"
+     },
+     {
+      "title": "CEQAnet Notice of Determination, SCH 2020080261",
+      "type": "project_record",
+      "url": "https://ceqanet.lci.ca.gov/2020080261/3"
+     },
+     {
+      "title": "Napa County Legistar 24-1968: Benjamin Ranch appeal file",
+      "type": "project_record",
+      "url": "https://napa.legistar.com/LegislationDetail.aspx?ID=7035724&GUID=C554193A-09BE-43AA-B52C-395121C6222C&FullText=1"
+     }
+    ],
+    "searches": [
+     "Benjamin Ranch Winery CEQAnet Frank Family use permit",
+     "Benjamin Ranch Winery Napa appeal Legistar Treasury Wine Estates"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:558",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "winery project",
+  "visibility": "public"
+ },
+ "out": {
+  "appellant": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Michael Honig / Keep Rutherford Rural",
+     "name": "Michael Honig / Keep Rutherford Rural",
+     "path": "graph/entity/michael-honig-keep-rutherford-rural-c2f89ef2.json",
+     "edge_id": "edge:05ea5b82a28b64ab18d038d6a8b8d1cd29a9132d30b62398e19eeb0e8c3cc739",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "original applicant": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:frank-family-vineyards",
+     "name": "Frank Family Vineyards",
+     "path": "graph/company/company-frank-family-vineyards-b4600930.json",
+     "edge_id": "edge:b9a0351016bef84133d44a6a6b3d55acf0ef91916e45175df73654bfcf594991",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "successor applicant (acquired Frank Family Vineyards December 2021)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Treasury Wine Estates Americas Company",
+     "name": "Treasury Wine Estates Americas Company",
+     "path": "graph/entity/treasury-wine-estates-americas-company-011ea62c.json",
+     "edge_id": "edge:984875b9419ca8134fea4651ce9d13618dcbca4feab1a7606dc02078b5afc913",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

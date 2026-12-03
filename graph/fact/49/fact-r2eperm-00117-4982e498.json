@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00117",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/49/fact-r2eperm-00117-4982e498.md",
+ "json": "graph/fact/49/fact-r2eperm-00117-4982e498.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/49/fact-r2eperm-00117-4982e498.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00117",
+  "name": "calag_site_latest_record",
+  "observed_at": "2025-01-01",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12765",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 3B-1 CARNEROS RANCH; permit 2800140; permittee PEARLS FARM LABOR INC; permit_yr 2025; status Revised; version 1; effective 2025-01-01; expiry 2025-12-31; reported size 7 ACRES; geometry calc_acres 7.62584483; crop GRAPE, WINE; location 1190 BAYVIEW AVENUE; permit_num_site_id 28001403B-1; pk_permit 1239247; pk_site_id 13708113; version rows in service for this site: 9",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800140' AND site_id='3B-1' (latest of 9 version rows, live fetch 2026-11-16)",
+  "subject": "site:3B-1-CARNEROS-RANCH",
+  "text": "site 3B-1 CARNEROS RANCH; permit 2800140; permittee PEARLS FARM LABOR INC; permit_yr 2025; status Revised; version 1; effective 2025-01-01; expiry 2025-12-31; reported size 7 ACRES; geometry calc_acres 7.62584483; crop GRAPE, WINE; location 1190 BAYVIEW AVENUE; permit_num_site_id 28001403B-1; pk_permit 1239247; pk_site_id 13708113; version rows in service for this site: 9",
+  "type": "fact",
+  "value": {
+   "date": "2025-01-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00117",
+   "object": "site 3B-1 CARNEROS RANCH; permit 2800140; permittee PEARLS FARM LABOR INC; permit_yr 2025; status Revised; version 1; effective 2025-01-01; expiry 2025-12-31; reported size 7 ACRES; geometry calc_acres 7.62584483; crop GRAPE, WINE; location 1190 BAYVIEW AVENUE; permit_num_site_id 28001403B-1; pk_permit 1239247; pk_site_id 13708113; version rows in service for this site: 9",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800140' AND site_id='3B-1' (latest of 9 version rows, live fetch 2026-11-16)",
+   "subject": "site:3B-1-CARNEROS-RANCH"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:3B-1-CARNEROS-RANCH",
+     "name": "site:3B-1-CARNEROS-RANCH",
+     "path": "graph/site/site-3b-1-carneros-ranch-92c89dda.json",
+     "edge_id": "edge:5551bdcdb23b31074a8e371152ad4e07464360edec27b34160c9665c28394b4b",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

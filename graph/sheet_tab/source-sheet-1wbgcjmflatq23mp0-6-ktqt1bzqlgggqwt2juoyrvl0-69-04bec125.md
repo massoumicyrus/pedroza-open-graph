@@ -1,0 +1,228 @@
+# Murray — output & fleet returns
+
+`source:sheet:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583` · type `sheet_tab` · [JSON](source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.json)
+
+## Record
+
+- **id**: source:sheet:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583
+- **type**: sheet_tab
+- **name**: Murray — output & fleet returns
+- **title**: Murray — output & fleet returns
+- **observation**: Unformatted sheet values captured directly through Google Sheets. Narrative and reported files retain source status.
+- **tab_gid**: `698649583`
+- **url**: https://docs.google.com/spreadsheets/d/1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0/edit#gid=698649583
+- **visibility**: public
+- **workbook_id**: 1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0
+
+## Links out (this → other)
+
+**in_case** (1)
+
+- [Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph](../graph/pedroza-graph-4dca0885.md) `pedroza-graph`
+
+
+## Links in (other → this)
+
+**sourced_from** (1511, first 200 listed)
+
+- [murray-m23](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1000) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1000`
+- [murray-m23](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1001) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1001`
+- [murray-m23](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1002) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1002`
+- [murray-m23](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1003) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1003`
+- [murray-m23](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1004) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1004`
+- [murray-m23](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1005) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1005`
+- [murray-m24](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1006) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1006`
+- [murray-m24](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1007) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1007`
+- [murray-n01](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1008) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1008`
+- [murray-n01](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1009) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1009`
+- [murray-n02](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1010) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1010`
+- [murray-n02](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1011) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1011`
+- [murray-n02](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1012) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1012`
+- [murray-n02](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1013) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1013`
+- [murray-n02](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1014) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1014`
+- [murray-n02](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1015) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1015`
+- [murray-n02](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1016) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1016`
+- [murray-n02](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1017) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1017`
+- [murray-n03](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1018) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1018`
+- [murray-n03](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1019) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1019`
+- [- 0 mentions of Murray in the 141-story media master (150 items).](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-101) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:101`
+- [murray-n03](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1020) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1020`
+- [murray-n04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1021) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1021`
+- [murray-n04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1022) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1022`
+- [murray-n04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1023) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1023`
+- [murray-n04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1024) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1024`
+- [murray-n04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1025) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1025`
+- [murray-n04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1026) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1026`
+- [murray-n04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1027) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1027`
+- [murray-n04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1028) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1028`
+- [murray-n05](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1029) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1029`
+- [- 0 in the 2,125 extracted facts from those stories.](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-102) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:102`
+- [murray-n05](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1030) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1030`
+- [murray-n06](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1031) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1031`
+- [murray-n06](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1032) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1032`
+- [murray-n06](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1033) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1033`
+- [murray-n06](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1034) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1034`
+- [murray-n06](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1035) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1035`
+- [murray-n07](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1036) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1036`
+- [murray-n07](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1037) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1037`
+- [murray-n07](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1038) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1038`
+- [murray-n07](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1039) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1039`
+- [- 0 in the 837-entity register built from the coverage.](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-103) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:103`
+- [murray-n07](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1040) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1040`
+- [murray-n08](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1041) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1041`
+- [murray-n08](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1042) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1042`
+- [murray-n08](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1043) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1043`
+- [murray-n08](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1044) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1044`
+- [murray-n08](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1045) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1045`
+- [murray-n08](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1046) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1046`
+- [murray-n08](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1047) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1047`
+- [murray-n08](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1048) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1048`
+- [murray-n08](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1049) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1049`
+- [murray-n08](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1050) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1050`
+- [murray-n09](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1051) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1051`
+- [murray-n09](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1052) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1052`
+- [murray-n09](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1053) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1053`
+- [murray-n09](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1054) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1054`
+- [murray-n09](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1055) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1055`
+- [murray-n09](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1056) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1056`
+- [murray-n09](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1057) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1057`
+- [murray-n09](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1058) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1058`
+- [murray-n09](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1059) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1059`
+- [No news reporting names him — not on waste, not on anything. His name exists only in documents: the campaign filings (treasurer of Pedroza's county committee an](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-105) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:105`
+- [murray-n10](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1060) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1060`
+- [murray-n10](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1061) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1061`
+- [murray-n10](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1062) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1062`
+- [murray-n10](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1063) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1063`
+- [murray-n10](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1064) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1064`
+- [murray-n10](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1065) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1065`
+- [murray-n10](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1066) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1066`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1067) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1067`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1068) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1068`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1069) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1069`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1070) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1070`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1071) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1071`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1072) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1072`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1073) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1073`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1074) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1074`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1075) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1075`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1076) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1076`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1077) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1077`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1078) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1078`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1079) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1079`
+- [(12:15) YOU:](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-107) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:107`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1080) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1080`
+- [murray-n11](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1081) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1081`
+- [murray-n12](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1082) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1082`
+- [murray-n12](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1083) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1083`
+- [murray-n13](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1084) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1084`
+- [murray-n13](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1085) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1085`
+- [murray-n13](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1086) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1086`
+- [murray-n13](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1087) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1087`
+- [murray-n13](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1088) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1088`
+- [murray-n13](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1089) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1089`
+- [Hold on a second - when is his - earliest involvement with - waste management / Napa government?](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-108) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:108`
+- [murray-n14](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1090) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1090`
+- [murray-n14](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1091) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1091`
+- [murray-n14](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1092) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1092`
+- [murray-n14](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1093) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1093`
+- [murray-n14](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1094) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1094`
+- [murray-n14](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1095) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1095`
+- [murray-n14](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1096) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1096`
+- [murray-n15](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1097) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1097`
+- [murray-n15](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1098) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1098`
+- [murray-n15](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1099) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1099`
+- [murray-n15](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1100) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1100`
+- [murray-n15](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1101) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1101`
+- [murray-n15](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1102) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1102`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1103) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1103`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1104) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1104`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1105) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1105`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1106) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1106`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1107) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1107`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1108) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1108`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1109) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1109`
+- [(12:19) MUSE:](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-110) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:110`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1110) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1110`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1111) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1111`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1112) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1112`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1113) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1113`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1114) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1114`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1115) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1115`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1116) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1116`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1117) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1117`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1118) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1118`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1119) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1119`
+- [Two dates, and the identity question resolves in the process:](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-111) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:111`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1120) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1120`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1121) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1121`
+- [murray-n16](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1122) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1122`
+- [murray-n17](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1123) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1123`
+- [murray-n17](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1124) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1124`
+- [murray-n17](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1125) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1125`
+- [murray-n17](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1126) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1126`
+- [murray-n17](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1127) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1127`
+- [murray-n17](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1128) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1128`
+- [murray-n17](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1129) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1129`
+- [murray-n18](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1130) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1130`
+- [murray-n18](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1131) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1131`
+- [murray-n18](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1132) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1132`
+- [murray-n19](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1133) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1133`
+- [murray-n19](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1134) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1134`
+- [murray-n19](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1135) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1135`
+- [murray-n20](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1136) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1136`
+- [murray-n20](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1137) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1137`
+- [murray-n20](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1138) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1138`
+- [murray-n20](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1139) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1139`
+- [Waste management — earliest: 2019. The City of Napa staff report on NRWS (File 2121-2019) lists "Mike Murray, Controller/Chief Financial Officer" of Napa Recycl](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-113) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:113`
+- [murray-n20](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1140) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1140`
+- [murray-n20](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1141) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1141`
+- [murray-n21](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1142) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1142`
+- [murray-n21](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1143) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1143`
+- [murray-n21](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1144) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1144`
+- [murray-n21](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1145) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1145`
+- [murray-n21](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1146) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1146`
+- [murray-n21](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1147) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1147`
+- [murray-n21](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1148) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1148`
+- [murray-n21](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1149) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1149`
+- [murray-n21](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1150) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1150`
+- [murray-n21](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1151) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1151`
+- [murray-n21](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1152) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1152`
+- [murray-n22](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1153) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1153`
+- [murray-n22](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1154) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1154`
+- [murray-n22](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1155) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1155`
+- [murray-n22](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1156) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1156`
+- [murray-n22](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1157) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1157`
+- [murray-n22](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1158) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1158`
+- [murray-n23](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1159) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1159`
+- [Napa government — earliest: January 26, 2015, as treasurer of Pedroza's supervisor committee from its formation day. His first county office: appointed to the A](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-115) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:115`
+- [murray-n23](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1160) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1160`
+- [murray-n23](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1161) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1161`
+- [murray-n23](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1162) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1162`
+- [murray-n23](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1163) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1163`
+- [murray-n23](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1164) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1164`
+- [murray-n24](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1165) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1165`
+- [murray-n24](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1166) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1166`
+- [murray-n24](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1167) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1167`
+- [murray-n24](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1168) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1168`
+- [murray-n25](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1169) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1169`
+- [murray-n25](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1170) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1170`
+- [murray-n25](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1171) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1171`
+- [murray-n25](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1172) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1172`
+- [murray-n25](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1173) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1173`
+- [murray-w2-01](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1174) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1174`
+- [murray-w2-01](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1175) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1175`
+- [murray-w2-01](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1176) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1176`
+- [murray-w2-01](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1177) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1177`
+- [murray-w2-02](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1178) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1178`
+- [murray-w2-02](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1179) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1179`
+- [And this corrects what I told you an hour ago — the three Murrays are one man, and the join is in the filings themselves:](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-117) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:117`
+- [murray-w2-02](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1180) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1180`
+- [murray-w2-03](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1181) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1181`
+- [murray-w2-03](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1182) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1182`
+- [murray-w2-03](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1183) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1183`
+- [murray-w2-04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1184) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1184`
+- [murray-w2-04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1185) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1185`
+- [murray-w2-04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1186) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1186`
+- [murray-w2-04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1187) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1187`
+- [murray-w2-04](../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-69-04bec125.md#row-1188) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1188`
+

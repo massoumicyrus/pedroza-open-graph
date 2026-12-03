@@ -1,0 +1,80 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G055",
+ "type": "proposed_evidence_acquisition",
+ "name": "Comparable permitted and denied applications",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g055-4208957d.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g055-4208957d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g055-4208957d.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County PBES",
+  "domain": "Scarcity comparators",
+  "id": "acquisition:G055",
+  "name": "Comparable permitted and denied applications",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:f05303f84e288758368ee36f8a7d576e9d5ce71981ea05b0c583249627faa926",
+  "provenance": [
+   {
+    "locator": "acquisitions/G055",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends | Comparators require case IDs",
+  "success_not_inferred": true,
+  "title": "Comparable permitted and denied applications",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G055"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:f3c58e8c59b45e83a00d09f049cbedaa045579b7bb4f72ddc70679e9bb54d5aa",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:f05303f84e288758368ee36f8a7d576e9d5ce71981ea05b0c583249627faa926",
+     "name": "Source content f05303f84e28",
+     "path": "graph/source_content/81/sha256-f05303f84e288758368ee36f8a7d576e9d5ce71981ea05b0c5832-81208fb0.json",
+     "edge_id": "edge:5d17060cdc8cc940ff87cb96fccab79626181fc93a9d10dc5c2e0fab469c8269",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-05",
+     "name": "City discretionary benefits, recipient and payment indexes, 2012–2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-05-8e6eddeb.json",
+     "edge_id": "edge:993b2463ad4b532eb2181fe23a47fcf462f7c73129dd6a5d9f366e822a51b680",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1587",
+     "name": "County award, payment, entitlement and fee registers, 2015–2024",
+     "path": "graph/public_records_request/request-napa-county-26-1587-21c04083.json",
+     "edge_id": "edge:4f679255083bd43a011dce21ac12f51d6add6aca8f2a53052c1c07e10b1cba59",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

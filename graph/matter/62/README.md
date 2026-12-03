@@ -1,0 +1,45 @@
+# matter, group 62
+
+41 objects.
+
+- [1:30 PM](matter-2019-05-07-9e-dd3caeee-62515752.md) `matter:2019-05-07-9e-dd3caeee`
+- [Accept additional funding from the California Library Literacy Services (CLLS) in the amount of $4,786 for the Adult Literacy Program, bringing the total grant ](matter-2024-05-21-24-860-6917d1bb-6224649f.md) `matter:2024-05-21-24-860-6917d1bb`
+- [Accept and file the quarterly report of cash and non-cash donations received for the quarter-ended December 31, 2023 (Fiscal Impact: Increased Revenues, Discret](matter-2024-01-23-24-95-51381db1-62aaa1b7.md) `matter:2024-01-23-24-95-51381db1`
+- [Accept donation in the amount of $177,300 from Cinco de Mayo Golf, Inc. to the Napa County Housing Authority for the farmworker centers, approve a Budget Amendm](matter-2024-03-12-24-302-050a4e41-62cad554.md) `matter:2024-03-12-24-302-050a4e41`
+- [Auditor-Controller requests acceptance of a Financial Audit Report for the Fiscal Year Ended June 30, 2021 performed by Brown Armstrong, Certified Public Accoun](matter-2022-01-25-22-93-44fb7d93-6214dce1.md) `matter:2022-01-25-22-93-44fb7d93`
+- [Authorize preparation of the necessary accounting entries to close the financial books for the fiscal year ended June 30, 2024. (Fiscal Impact: $259,930 Expense](matter-2024-08-20-24-1433-671efae9-6248d231.md) `matter:2024-08-20-24-1433-671efae9`
+- [Class Specification and Salary Range for Senior Water Treatment Facility Operator](matter-2014-01-21-hist-9955-95c4391e-6299a752.md) `matter:2014-01-21-hist-9955-95c4391e`
+- [Clerk of the Board requests approval of minutes from the August 09, 2022 regular meeting.](matter-2022-08-23-22-1617-98a5281a-62728073.md) `matter:2022-08-23-22-1617-98a5281a`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (Two cases) Closed session he](matter-2017-08-22-15b-3e42f2a3-62e96830.md) `matter:2017-08-22-15b-3e42f2a3`
+- [County Executive Officer and Public Works Director request the following: Declare certain items of capital asset property as surplus and no longer required for ](matter-2020-09-15-6k-ac962efc-6270d503.md) `matter:2020-09-15-6k-ac962efc`
+- [County Executive Officer requests appointment of the following applicants to serve on the Napa County Assessment Appeals Board: Name Representing Michael Basayn](matter-2018-07-10-6y-b41242a6-628f3a22.md) `matter:2018-07-10-6y-b41242a6`
+- [County Executive Officer requests the Board present a Retirement Proclamation to Janet Nottley, Director of Napa County Child Support Services, in recognition o](matter-2023-12-19-23-2061-cb9db978-62ebbbac.md) `matter:2023-12-19-23-2061-cb9db978`
+- [County Executive Officer, Risk and Emergency Services Manager, Assessor- Recorder-County Clerk and Auditor-Controller will provide an update regarding recovery ](matter-2017-12-19-10a-c0af2557-62c3e7be.md) `matter:2017-12-19-10a-c0af2557`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign: 1. Revenue Agreement No. 240096B with the Cali](matter-2023-09-26-23-1517-d31f64bc-62fd705c.md) `matter:2023-09-26-23-1517-d31f64bc`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the](matter-2016-06-14-6q-bc60198c-62b6e8ec.md) `matter:2016-06-14-6q-bc60198c`
+- [Director of Housing and Intergovernmental Affairs requests the Board receive a presentation by](matter-2016-01-26-10b-f9d826dd-62e0dd8d.md) `matter:2016-01-26-10b-f9d826dd`
+- [Director of Public Works requests discussion and direction regarding possible amendments to the Airport Advisory Commission bylaws.](matter-2018-02-27-10a-b6cba8d9-62a86f73.md) `matter:2018-02-27-10a-b6cba8d9`
+- [Interim Director of Health and Human Services Agency requests Board approval for the submission of an application for Homeless Emergency Assistance Program (HEA](matter-2018-12-18-10a-6ca85069-62717bc5.md) `matter:2018-12-18-10a-6ca85069`
+- [matter:2017-06-13-6I](matter-2017-06-13-6i-62859e47.md) `matter:2017-06-13-6I`
+- [matter:2017-06-20-6QQ](matter-2017-06-20-6qq-628801d3.md) `matter:2017-06-20-6QQ`
+- [matter:2017-11-07-6F](matter-2017-11-07-6f-62b7a19d.md) `matter:2017-11-07-6F`
+- [matter:2018-08-14-6k-5e4e3d50](matter-2018-08-14-6k-5e4e3d50-62c97c12.md) `matter:2018-08-14-6k-5e4e3d50`
+- [matter:2019-07-09-6S](matter-2019-07-09-6s-629a2505.md) `matter:2019-07-09-6S`
+- [matter:2019-11-12-6D](matter-2019-11-12-6d-6205bd0c.md) `matter:2019-11-12-6D`
+- [matter:2020-01-07-6B](matter-2020-01-07-6b-62a447a4.md) `matter:2020-01-07-6B`
+- [matter:2020-03-10-6F](matter-2020-03-10-6f-62697980.md) `matter:2020-03-10-6F`
+- [matter:2020-04-07-6b-2ea68625](matter-2020-04-07-6b-2ea68625-620d4fc0.md) `matter:2020-04-07-6b-2ea68625`
+- [matter:2020-06-23-9D](matter-2020-06-23-9d-627f6f7a.md) `matter:2020-06-23-9D`
+- [matter:2020-10-20-6D](matter-2020-10-20-6d-626ca4f4.md) `matter:2020-10-20-6D`
+- [matter:2020-10-20-6H](matter-2020-10-20-6h-62a4a669.md) `matter:2020-10-20-6H`
+- [matter:2022-07-12-22-1317-d0dda296](matter-2022-07-12-22-1317-d0dda296-6271d090.md) `matter:2022-07-12-22-1317-d0dda296`
+- [matter:2022-12-06-22-1788-dcea57e4](matter-2022-12-06-22-1788-dcea57e4-624302d1.md) `matter:2022-12-06-22-1788-dcea57e4`
+- [matter:2023-11-07-23-1753-15a00238](matter-2023-11-07-23-1753-15a00238-62479504.md) `matter:2023-11-07-23-1753-15a00238`
+- [matter:2024-03-26-24-217-10092151](matter-2024-03-26-24-217-10092151-62a5ddff.md) `matter:2024-03-26-24-217-10092151`
+- [Monthly update on the progress of the Napa River/Napa Creek Flood Protection Project.](matter-2024-01-16-24-21-bb0eb1f7-627fd9db.md) `matter:2024-01-16-24-21-bb0eb1f7`
+- [Presentation of a Proclamation recognizing May 2024 as “Asian American and Pacific Islander (AAPI) Heritage Month” in Napa County. (No Fiscal Impact)](matter-2024-05-21-24-722-f9c6d62c-6212bc09.md) `matter:2024-05-21-24-722-f9c6d62c`
+- [Presentation of a proclamation to Lindsay Stark, Deputy Director, Administrator of Alcohol and Drug Services and Catalina Chavez-Tapia, Chair of Napa County Alc](matter-2019-09-10-4b-36f4c3f7-628cbbc7.md) `matter:2019-09-10-4b-36f4c3f7`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: Fire Administrator](matter-2023-09-26-23-1556-0051e76a-62ec2b55.md) `matter:2023-09-26-23-1556-0051e76a`
+- [PUBLIC HEARING 9:00 AM Interim Agency Counsel requests adoption of a Resolution to amend the Napa County Groundwater Sustainability Agency’s Conflict of Interes](matter-2022-11-08-22-1912-0d2f4403-62531057.md) `matter:2022-11-08-22-1912-0d2f4403`
+- [Resolution Authorizing a Loan Application to Safe Drinking Water State Revolving Fund for Hennessey Treatment Plant Washwater Compliance](matter-2014-03-18-hist-10295-69cb0f7f-62acdc01.md) `matter:2014-03-18-hist-10295-69cb0f7f`
+- [SUPPLEMENTAL ITEM County Executive Officer requests approval of a Budget Transfer to adjust the adopted budget for Housing & Homeless Services programs as follo](matter-2022-01-11-22-31-c4104cb2-62449999.md) `matter:2022-01-11-22-31-c4104cb2`

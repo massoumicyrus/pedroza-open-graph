@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00299",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/5d/fact-eppl-00299-5d8459df.md",
+ "json": "graph/fact/5d/fact-eppl-00299-5d8459df.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5d/fact-eppl-00299-5d8459df.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00299",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8660",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> Playbook Strategies Group",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:sonia-tolbert rel=member_of dst=org:playbook-strategies-group",
+  "subject": "person:sonia-tolbert",
+  "text": "member_of -> Playbook Strategies Group",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00299",
+   "object": "member_of -> Playbook Strategies Group",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:sonia-tolbert rel=member_of dst=org:playbook-strategies-group",
+   "subject": "person:sonia-tolbert"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:sonia-tolbert",
+     "name": "Sonia Tolbert",
+     "path": "graph/person/a3/person-sonia-tolbert-a38085b0.json",
+     "edge_id": "edge:8f963cdead8f34aaa0d7c79297eba94a60045d798010272942847c72670842bb",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

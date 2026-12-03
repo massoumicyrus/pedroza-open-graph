@@ -1,0 +1,77 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "role:napa-county-d4",
+ "type": "public_office",
+ "name": "Napa County Board of Supervisors, District 4",
+ "md": "graph/public_office/role-napa-county-d4-b0c9aee6.md",
+ "json": "graph/public_office/role-napa-county-d4-b0c9aee6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_office/role-napa-county-d4-b0c9aee6.json",
+ "aliases": [],
+ "record": {
+  "detail": "The county rolls list 2014–2024. Appointed by the governor in 2014, elected in 2016, served two four-year terms after the appointment.",
+  "end": "2024",
+  "evidence_status": "official_sources_verified",
+  "id": "role:napa-county-d4",
+  "name": "Napa County Board of Supervisors, District 4",
+  "organization_id": "organization:napacounty.gov",
+  "person_id": "ENT-PERSON-PEDROZA",
+  "provenance": [
+   {
+    "source_id": "source:napa:past-members"
+   },
+   {
+    "source_id": "source:napa:2025-board-transition"
+   },
+   {
+    "source_id": "source:nvta:biography"
+   }
+  ],
+  "start": "2014",
+  "title": "Napa County Board of Supervisors, District 4",
+  "type": "public_office",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:e8b8347fa7355f9a27f86df06f382a86df42012326535d6133e71ece1f4e0974",
+     "evidence_status": null
+    }
+   ]
+  },
+  "office_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:napacounty.gov",
+     "name": "County of Napa",
+     "path": "graph/organization/8a/organization-napacounty-gov-8adfbcfc.json",
+     "edge_id": "edge:afc286b7398f6a680944aebb0fa3912ce2bf98b6ef8264882ee5a11d0c71575f",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "held_public_office": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:eb65e9787c25692a69c74da03f9636cded84be73d249825d4c16b9a7c229cf9b",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

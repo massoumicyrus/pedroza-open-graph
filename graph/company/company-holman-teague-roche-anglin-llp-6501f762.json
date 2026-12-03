@@ -1,0 +1,87 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:holman-teague-roche-anglin-llp",
+ "type": "company",
+ "name": "Holman Teague Roche & Anglin, LLP",
+ "md": "graph/company/company-holman-teague-roche-anglin-llp-6501f762.md",
+ "json": "graph/company/company-holman-teague-roche-anglin-llp-6501f762.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-holman-teague-roche-anglin-llp-6501f762.json",
+ "aliases": [
+  "donor:llp-holman-teague-roche-anglin"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:holman-teague-roche-anglin-llp",
+  "kind": "company",
+  "name": "Holman Teague Roche & Anglin, LLP",
+  "props": {
+   "city": "Napa",
+   "employer": "",
+   "merged_alias_ids": [
+    "donor:llp-holman-teague-roche-anglin"
+   ],
+   "note": "County committee donor; printed forms: Holman Teague Roche & Anglin, LLP",
+   "occupation": "",
+   "zip": "94559"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:19014",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:75d91ec91df825e44cb2991a24544886d66bc12ff87d7e8e3246b2255ad20d38",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:936ed22c488a2d678686bf33c62c4eeb34dc201730725bc173c4e0f7dd17fb56",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:AT01-F284",
+     "name": "alias_of",
+     "path": "graph/fact/c6/fact-at01-f284-c6944911.json",
+     "edge_id": "edge:d2253100a7b1a63729da9a01d10a4c20bfb017813f055652d86e2a3412f7b2d4",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:sha256:1f38bbce45cdad7a72ad0a240c8ad3020fc177ceb7692274baf48a11f3776524",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/f5/fact-sha256-1f38bbce45cdad7a72ad0a240c8ad3020fc177ceb7692274-f5fb5ddd.json",
+     "edge_id": "edge:d8594db19fdffaebd261ef9d5e3dd92345513222578ccc816f321a5181eb5420",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

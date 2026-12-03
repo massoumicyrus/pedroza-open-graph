@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00292",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/fa/fact-r2eperm-00292-fa20ce55.md",
+ "json": "graph/fact/fa/fact-r2eperm-00292-fa20ce55.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/fa/fact-r2eperm-00292-fa20ce55.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00292",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12940",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 7E-1 CIRCLE R RANCH; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Issued; version 7; effective 2026-12-30; expiry 2026-12-31; reported size 75 ACRES; geometry calc_acres 80.69987884; crop GRAPE, WINE; location 3683 ATLAS PEAK RD; permit_num_site_id 28004757E-1; pk_permit 1303399; pk_site_id 14824516; version rows in service for this site: 10",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800475' AND site_id='7E-1' (latest of 10 version rows, live fetch 2026-11-16)",
+  "subject": "site:7E-1-CIRCLE-R-RANCH",
+  "text": "site 7E-1 CIRCLE R RANCH; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Issued; version 7; effective 2026-12-30; expiry 2026-12-31; reported size 75 ACRES; geometry calc_acres 80.69987884; crop GRAPE, WINE; location 3683 ATLAS PEAK RD; permit_num_site_id 28004757E-1; pk_permit 1303399; pk_site_id 14824516; version rows in service for this site: 10",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00292",
+   "object": "site 7E-1 CIRCLE R RANCH; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Issued; version 7; effective 2026-12-30; expiry 2026-12-31; reported size 75 ACRES; geometry calc_acres 80.69987884; crop GRAPE, WINE; location 3683 ATLAS PEAK RD; permit_num_site_id 28004757E-1; pk_permit 1303399; pk_site_id 14824516; version rows in service for this site: 10",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800475' AND site_id='7E-1' (latest of 10 version rows, live fetch 2026-11-16)",
+   "subject": "site:7E-1-CIRCLE-R-RANCH"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:7E-1-CIRCLE-R-RANCH",
+     "name": "site:7E-1-CIRCLE-R-RANCH",
+     "path": "graph/site/site-7e-1-circle-r-ranch-a974b886.json",
+     "edge_id": "edge:bfc496bed3fff259ebf809d808e3ddf5db6a560e63fa2315ff4e4e2e2d9bb2fc",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

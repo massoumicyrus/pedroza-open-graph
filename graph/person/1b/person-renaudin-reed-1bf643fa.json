@@ -1,0 +1,94 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:renaudin-reed",
+ "type": "person",
+ "name": "Renaudin, Reed",
+ "md": "graph/person/1b/person-renaudin-reed-1bf643fa.md",
+ "json": "graph/person/1b/person-renaudin-reed-1bf643fa.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/1b/person-renaudin-reed-1bf643fa.json",
+ "aliases": [
+  "donor:reed-renaudin"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:renaudin-reed",
+  "kind": "person",
+  "name": "Renaudin, Reed",
+  "props": {
+   "city": "Napa",
+   "employer": "X Winery",
+   "merged_alias_ids": [
+    "donor:reed-renaudin"
+   ],
+   "note": "County committee donor; printed forms: Renaudin, Reed",
+   "occupation": "Owner",
+   "zip": "94558"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:19038",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:290e05434eebc60a27c0d176fb62c8b637baae30d1a6ce750d7e5fd60fbb5797",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:9361cf2f898273256ea98f0ac20a11f3b98b3b3597bc5546ed2d310a2c76d990",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:AT01-F307",
+     "name": "alias_of",
+     "path": "graph/fact/0f/fact-at01-f307-0f2119a7.json",
+     "edge_id": "edge:9183b6b65ae9357037747dfcc5d957968ae85ecac533e6acf5fddcb824f4049d",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EPPL-01796",
+     "name": "role_or_description",
+     "path": "graph/fact/88/fact-eppl-01796-882c9415.json",
+     "edge_id": "edge:c217299eb8aa96e3dc80468a2a4dfdcd3071f1a38f2e1f20c3c34ec6ee38223e",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:sha256:3eabd8260e5273d8c54d487967193bb4c52269151aebee0bfa5c8e757b99aa5b",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/11/fact-sha256-3eabd8260e5273d8c54d487967193bb4c52269151aebee0b-11d5eeb1.json",
+     "edge_id": "edge:0d3cb5de9371ea12b39542d3f82edadf705515530c70f4c111b68e9c36587932",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

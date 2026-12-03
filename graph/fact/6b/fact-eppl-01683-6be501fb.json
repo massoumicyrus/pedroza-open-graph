@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01683",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/6b/fact-eppl-01683-6be501fb.md",
+ "json": "graph/fact/6b/fact-eppl-01683-6be501fb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/6b/fact-eppl-01683-6be501fb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01683",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10044",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> White Rock Vineyards (Soda Canyon / Stags Leap edge)",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:henri-john-vandendriessche rel=officer_of dst=company:white-rock-vineyards-soda-canyon-stags-leap-edge",
+  "subject": "person:henri-john-vandendriessche",
+  "text": "officer_of -> White Rock Vineyards (Soda Canyon / Stags Leap edge)",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01683",
+   "object": "officer_of -> White Rock Vineyards (Soda Canyon / Stags Leap edge)",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:henri-john-vandendriessche rel=officer_of dst=company:white-rock-vineyards-soda-canyon-stags-leap-edge",
+   "subject": "person:henri-john-vandendriessche"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:henri-john-vandendriessche",
+     "name": "Henri John Vandendriessche",
+     "path": "graph/person/34/person-henri-john-vandendriessche-34868295.json",
+     "edge_id": "edge:c40dc85423f010df4b11956bce54cd1a648def08808325680f09cefd99f47ade",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

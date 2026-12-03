@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0572",
+ "type": "fact",
+ "name": "mailing_address",
+ "md": "graph/fact/a5/fact-eorg-0572-a5dd7cc4.md",
+ "json": "graph/fact/a5/fact-eorg-0572-a5dd7cc4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a5/fact-eorg-0572-a5dd7cc4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0572",
+  "name": "mailing_address",
+  "observed_at": "",
+  "predicate": "mailing_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5182",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1415 L STREET, STE 1080, SACRAMENTO, CA, 95814, United States",
+  "src": "https://www.bizapedia.com/california-alliance-for-jobs.html | objects.jsonl id=organization:california-alliance-for-jobs props.sos_* (match=FOUND)",
+  "subject": "organization:california-alliance-for-jobs",
+  "text": "1415 L STREET, STE 1080, SACRAMENTO, CA, 95814, United States",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0572",
+   "object": "1415 L STREET, STE 1080, SACRAMENTO, CA, 95814, United States",
+   "predicate": "mailing_address",
+   "source": "https://www.bizapedia.com/california-alliance-for-jobs.html | objects.jsonl id=organization:california-alliance-for-jobs props.sos_* (match=FOUND)",
+   "subject": "organization:california-alliance-for-jobs"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:california-alliance-for-jobs",
+     "name": "California Alliance for Jobs",
+     "path": "graph/organization/3a/organization-california-alliance-for-jobs-3a2a185c.json",
+     "edge_id": "edge:d90e76cf2198c296d4913310963c5e46077d624ab0acf1d9f0db996924689fa6",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,47 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:redwood-public-affairs",
+ "type": "company",
+ "name": "Redwood Public Affairs",
+ "md": "graph/company/org-redwood-public-affairs-1ca946d6.md",
+ "json": "graph/company/org-redwood-public-affairs-1ca946d6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/org-redwood-public-affairs-1ca946d6.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "org:redwood-public-affairs",
+  "kind": "company",
+  "name": "Redwood Public Affairs",
+  "props": {
+   "props": {
+    "note": "CA lobbying firm (Evan Corder, principal); Pacaso, Inc. in its client list per SOS Directory firms section.",
+    "type": "lobbying firm"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12435",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "employs_lobbying_firm": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:pacaso",
+     "name": "Pacaso",
+     "path": "graph/company/company-pacaso-3c201190.json",
+     "edge_id": "edge:dcdfca75653971cad04b07a6c69e0f746e1d77ad39138cf20988e6efe260e12c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

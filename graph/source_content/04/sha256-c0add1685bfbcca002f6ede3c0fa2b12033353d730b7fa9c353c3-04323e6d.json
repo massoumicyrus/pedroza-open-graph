@@ -1,0 +1,65 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:c0add1685bfbcca002f6ede3c0fa2b12033353d730b7fa9c353c313665457cdf",
+ "type": "source_content",
+ "name": "Source content c0add1685bfb",
+ "md": "graph/source_content/04/sha256-c0add1685bfbcca002f6ede3c0fa2b12033353d730b7fa9c353c3-04323e6d.md",
+ "json": "graph/source_content/04/sha256-c0add1685bfbcca002f6ede3c0fa2b12033353d730b7fa9c353c3-04323e6d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/04/sha256-c0add1685bfbcca002f6ede3c0fa2b12033353d730b7fa9c353c3-04323e6d.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:c0add1685bfbcca002f6ede3c0fa2b12033353d730b7fa9c353c313665457cdf",
+  "name": "Source content c0add1685bfb",
+  "provenance": [
+   {
+    "locator": "content/sha256:c0add1685bfbcca002f6ede3c0fa2b12033353d730b7fa9c353c313665457cdf",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "custodian": "County PBES",
+   "domain": "Land scarcity",
+   "drafting_rule": "Existing electronic records; exact IDs/date windows; ask zero-cost existing format; avoid duplicate productions",
+   "id": "G023",
+   "overlap_with_filed": "26-1536;26-1570",
+   "priority": "P1",
+   "record_class": "Land-use approvals and named applicants",
+   "relation_gained": "decision→entitled→parcel",
+   "scope": "Existing permit decision index: APN, applicant, agent, project, hearing, conditions, waivers",
+   "status": "Portal receipts and email sends",
+   "trigger": "Whole tenure; narrowed by decision IDs"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:a82518e04e18d36ef2fa84bb2bea706ca81ade1f80f8a215c73337196df4a846",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "acquisition:G023",
+     "name": "Land-use approvals and named applicants",
+     "path": "graph/proposed_evidence_acquisition/acquisition-g023-d0cf03ce.json",
+     "edge_id": "edge:fabe5f303734fc35f5b4f1cf85d53a93fafe358c8fd448bb8e59e22c3f0e96a1",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

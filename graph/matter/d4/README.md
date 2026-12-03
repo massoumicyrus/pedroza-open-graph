@@ -1,0 +1,50 @@
+# matter, group d4
+
+46 objects.
+
+- [10:30 AM Director of Health and Human Services (HHSA) requests the Board receive a presentation by Nancy Lapolla and John Eaglesham from EndPoint EMS and Shaun ](matter-2020-12-15-9d-50a780e5-d468066a.md) `matter:2020-12-15-9d-50a780e5`
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2017-12-05-9g-15064480-d47765a7.md) `matter:2017-12-05-9g-15064480`
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2018-01-09-9j-f274714d-d4d153d4.md) `matter:2018-01-09-9j-f274714d`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2017-03-07-9b-2e7e3dc9-d41a4f32.md) `matter:2017-03-07-9b-2e7e3dc9`
+- [9:35 AM](matter-2019-09-10-9b-6d8230dc-d4b263db.md) `matter:2019-09-10-9b-6d8230dc`
+- [Acting County Executive Officer and Interim County Counsel recommend the Board of Supervisors approve, and authorize the Chair to sign, the Employment Contract ](matter-2022-10-18-22-1881-26fbd6df-d42647ea.md) `matter:2022-10-18-22-1881-26fbd6df`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-03-21-15c-6166e357-d4d69784.md) `matter:2017-03-21-15c-6166e357`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (Three cases) Clos](matter-2016-05-10-15b-1558ed35-d40c13a9.md) `matter:2016-05-10-15b-1558ed35`
+- [CONSENT ITEMS](matter-2022-11-29-x-7c4a9ea1-d4eab836.md) `matter:2022-11-29-x-7c4a9ea1`
+- [County Executive Officer acting as the Director of Emergency Services requests adoption of a resolution declaring a Proclamation of Local Emergency due to droug](matter-2021-06-08-21-377-4a47ee32-d41e280f.md) `matter:2021-06-08-21-377-4a47ee32`
+- [County Executive Officer requests adoption of a resolution, pursuant to Section 9314 and 9316 of the Public Resources Code, appointing Ashley Anderson Bennett a](matter-2015-01-27-6m-3cb8eaa1-d4fad256.md) `matter:2015-01-27-6m-3cb8eaa1`
+- [County Executive Officer requests the Board to accept a Childcare Infrastructure Forgivable Loan Applicant’s proposal to substitute projects for the reservation](matter-2023-09-26-23-1604-8aa42448-d49d1ad7.md) `matter:2023-09-26-23-1604-8aa42448`
+- [Director of Child Support Services requests approval of and authorization for the Chair to sign Amendment No.1 to Agreement No.](matter-2015-03-17-6a-abc8dbf5-d4429fe5.md) `matter:2015-03-17-6a-abc8dbf5`
+- [Director of Corrections requests approval of and authorization for the](matter-2016-05-24-6e-7b1702c2-d4bb0108.md) `matter:2016-05-24-6e-7b1702c2`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment 1 to Revenue Agreement No. 180182B wi](matter-2022-10-18-22-1854-d7b18d84-d47a1db9.md) `matter:2022-10-18-22-1854-d7b18d84`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the Acceptance of a Real-time Allotment Award from the Califo](matter-2020-05-19-6h-3072d773-d4682260.md) `matter:2020-05-19-6h-3072d773`
+- [Director of Library Services and Community Outreach requests the folowing action regarding the Library's Open/Closed Schedule: 1. Amendment of the Library's 201](matter-2018-12-18-6f-6439002a-d4b3d244.md) `matter:2018-12-18-6f-6439002a`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the Chair to sign a Certificate of Acceptance for a Right o](matter-2023-09-26-23-1541-05c8665d-d4f65895.md) `matter:2023-09-26-23-1541-05c8665d`
+- [Director of Public Works requests approval of Budget Transfer increasing appropriations by $235,750 in the General Fund Non-Departmental budget (Fund 1000, Org ](matter-2022-08-23-22-1615-442328c5-d4d14163.md) `matter:2022-08-23-22-1615-442328c5`
+- [Director of Public Works requests the following actions related to new Jail planning associated with SB 863 and SB 844 State funding: Approval of and authorizat](matter-2016-10-18-6s-b64b399d-d48c2976.md) `matter:2016-10-18-6s-b64b399d`
+- [Director of Public Works requests the following actions related to the “Napa County Airport Terminal Area Redevelopment Phase One Project:” 1. Approval of and a](matter-2023-10-17-23-1711-0ea20e63-d4a1f1d0.md) `matter:2023-10-17-23-1711-0ea20e63`
+- [Director of Public Works will report on Left Turn Lanes (LTL) that have been required by previous Board or Planning Commission actions but have not yet been ins](matter-2021-05-04-21-109-e3f00f95-d4c1fdf7.md) `matter:2021-05-04-21-109-e3f00f95`
+- [FRANCHISES' STATUS DISCUSSION AND POSSIBLE ACTION: Manager and Company to provide an update concerning the implementation of franchises' activities.](matter-2022-04-18-22-792-31f640a5-d4b89142.md) `matter:2022-04-18-22-792-31f640a5`
+- [Interim County Executive Officer requests the appointment of Neil Watter to the Napa/Solano Area Agency on Aging Advisory Council representing Napa County, with](matter-2023-05-16-23-0827-65487197-d408ea32.md) `matter:2023-05-16-23-0827-65487197`
+- [matter:2015-08-25-6p-0bff762c](matter-2015-08-25-6p-0bff762c-d49fdc89.md) `matter:2015-08-25-6p-0bff762c`
+- [matter:2017-01-24-6L](matter-2017-01-24-6l-d44275c1.md) `matter:2017-01-24-6L`
+- [matter:2017-06-06-6G](matter-2017-06-06-6g-d4726ee6.md) `matter:2017-06-06-6G`
+- [matter:2018-03-20-6V](matter-2018-03-20-6v-d4aefd96.md) `matter:2018-03-20-6V`
+- [matter:2018-05-18-6G](matter-2018-05-18-6g-d4188d0a.md) `matter:2018-05-18-6G`
+- [matter:2018-06-19-6m-0d1ff9b9](matter-2018-06-19-6m-0d1ff9b9-d4e806ed.md) `matter:2018-06-19-6m-0d1ff9b9`
+- [matter:2018-09-18-10A](matter-2018-09-18-10a-d4b3796d.md) `matter:2018-09-18-10A`
+- [matter:2019-03-12-6B](matter-2019-03-12-6b-d4b6105a.md) `matter:2019-03-12-6B`
+- [matter:2019-04-23-6h-00e7673b](matter-2019-04-23-6h-00e7673b-d4d2fcaa.md) `matter:2019-04-23-6h-00e7673b`
+- [matter:2019-06-04-6Z](matter-2019-06-04-6z-d45b2414.md) `matter:2019-06-04-6Z`
+- [matter:2019-10-08-6S](matter-2019-10-08-6s-d4fc92c5.md) `matter:2019-10-08-6S`
+- [matter:2020-08-18-6O](matter-2020-08-18-6o-d4d5b990.md) `matter:2020-08-18-6O`
+- [matter:2020-08-18-6W](matter-2020-08-18-6w-d451d129.md) `matter:2020-08-18-6W`
+- [matter:2020-09-01-6K](matter-2020-09-01-6k-d447f407.md) `matter:2020-09-01-6K`
+- [matter:2023-01-10-23-0052-3df295af](matter-2023-01-10-23-0052-3df295af-d4857684.md) `matter:2023-01-10-23-0052-3df295af`
+- [matter:2023-06-13-23-1031-9ba30829](matter-2023-06-13-23-1031-9ba30829-d45c8fa4.md) `matter:2023-06-13-23-1031-9ba30829`
+- [matter:2024-09-24-24-1638](matter-2024-09-24-24-1638-d4493c6c.md) `matter:2024-09-24-24-1638`
+- [matter:2026-03-24-26-613](matter-2026-03-24-26-613-d4b23c31.md) `matter:2026-03-24-26-613`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Agricultural Commissioner/Sealer of Weights and Measures](matter-2024-12-02-24-1953-0c12d53e-d4c3a8e5.md) `matter:2024-12-02-24-1953-0c12d53e`
+- [PUBLIC HEARING 9:00 AM District Manager requests the following: 1. Open the Public Hearing to consider any objections or protests with respect to special taxes ](matter-2022-05-17-22-761-2d8d7f9c-d491c2e0.md) `matter:2022-05-17-22-761-2d8d7f9c`
+- [PUBLIC HEARING Consideration and possible action regarding an appeal filed by Jim Wilson of a March 28, 2016 decision by the Planning, Building and Environmenta](matter-2016-07-12-9c-6423d772-d4f14e06.md) `matter:2016-07-12-9c-6423d772`
+- [Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (See NCFPWIA Minutes).](matter-2015-01-06-9e-70d93171-d44b59b5.md) `matter:2015-01-06-9e-70d93171`

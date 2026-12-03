@@ -1,0 +1,216 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:peter-rumble",
+ "type": "person",
+ "name": "Peter Rumble",
+ "md": "graph/person/94/person-peter-rumble-94a774c3.md",
+ "json": "graph/person/94/person-peter-rumble-94a774c3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/94/person-peter-rumble-94a774c3.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:peter-rumble",
+  "kind": "person",
+  "name": "Peter Rumble",
+  "props": {
+   "cluster": "podcast",
+   "note": "Permanent CEO from shortly after Labor Day 2024, succeeding Tesconi.",
+   "role_in_network": "CEO, Napa County Farm Bureau. Podcast guest Ep 16. The Farm Bureau was a reported client of Pedroza's in-office consulting business and the subject of a separate federal subpoena instrument — a triple connection (client / subpoena / post-office guest). Farm Bureau treatment belongs to VM 11; carried here for the podcast edge."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1931",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "ceo_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:napa-county-farm-bureau",
+     "name": "Napa County Farm Bureau",
+     "path": "graph/organization/c3/organization-napa-county-farm-bureau-c302089d.json",
+     "edge_id": "edge:86a857bc71bb86564011fa4c1ae7241a576977d830bc253b9ad52a61411eea14",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "guest_ep16": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:public-comment-podcast",
+     "name": "Public Comment with John Dunbar & Alfredo Pedroza",
+     "path": "graph/organization/0f/org-public-comment-podcast-0fa74985.json",
+     "edge_id": "edge:63b869270e4ce57af738c51cd2b28473a37ea62ba05d391d5911ccf73f544e83",
+     "evidence_status": "sourced — episode record; Rumble is Napa County Farm Bureau CEO"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "organization:napa-county-farm-bureau",
+     "name": "Napa County Farm Bureau",
+     "path": "graph/organization/c3/organization-napa-county-farm-bureau-c302089d.json",
+     "edge_id": "edge:a62f92552f720bb2f3b06fa3d4526d62dff43fa8c5a63f15b6b53f87152abd57",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "organization:napa-county-farm-bureau-foundation",
+     "name": "Napa County Farm Bureau Foundation",
+     "path": "graph/organization/9d/organization-napa-county-farm-bureau-foundation-9db03e7b.json",
+     "edge_id": "edge:f7a9b4aa6a23e229018bc228a3527855675082d1e38cd9b247e6d37929e48896",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "organization:napa-county-farm-bureau",
+     "name": "Napa County Farm Bureau",
+     "path": "graph/organization/c3/organization-napa-county-farm-bureau-c302089d.json",
+     "edge_id": "edge:23b8e96a2216ac2874f5b5044d034e50336943eebfc4b60891cd5421eebd0d0a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "organization:napa-county-farm-bureau-foundation",
+     "name": "Napa County Farm Bureau Foundation",
+     "path": "graph/organization/9d/organization-napa-county-farm-bureau-foundation-9db03e7b.json",
+     "edge_id": "edge:2b1d7442e99f0617f9d6d88ebe23c377b1072ba6e4752d569bd54835d367ea68",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "CEO per membership page": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:napa-county-farm-bureau",
+     "name": "Napa County Farm Bureau",
+     "path": "graph/organization/c3/organization-napa-county-farm-bureau-c302089d.json",
+     "edge_id": "edge:d4d7509b76b107595435e2fd948b30e0e09e0bb1c1bef113b1760e265a24f68d",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "about": {
+   "count": 12,
+   "listed": 12,
+   "items": [
+    {
+     "id": "fact:EPPL-00334",
+     "name": "role_or_description",
+     "path": "graph/fact/ba/fact-eppl-00334-baa48f05.json",
+     "edge_id": "edge:e4ec0679ae3b33399de8fcb2e30a1c3c42f1d790375433413263a51ec7cae8f4",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-00335",
+     "name": "registered_agent_of",
+     "path": "graph/fact/5e/fact-eppl-00335-5ef94acc.json",
+     "edge_id": "edge:1b7da724b4431874253c9b67e61114e38d1ccfcf4371d2406b9fddb4ba518f51",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00336",
+     "name": "officer_of",
+     "path": "graph/fact/58/fact-eppl-00336-58047e04.json",
+     "edge_id": "edge:6c00dc69275d04b9ad253d7bc7461b7f529f2b9e259219583ff500cdeebd9f33",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00337",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/bd/fact-eppl-00337-bd9d6537.json",
+     "edge_id": "edge:ec75cd608f8eb600ec974f5f3c1374103196c7cd73c7455b107ddc75d00028a9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00338",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/62/fact-eppl-00338-622082c3.json",
+     "edge_id": "edge:8c5f8482fb70778a1db29d37df342e247b863abf600973a869a701cc1a58bf65",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0026",
+     "name": "registered_agent_of",
+     "path": "graph/fact/a1/fact-f-s0026-a1654bfc.json",
+     "edge_id": "edge:eaae1b9b277bd4968f41e98ad02aa70db16e834718e935ddb9e066a0f53322bf",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0029",
+     "name": "officer_of",
+     "path": "graph/fact/7c/fact-f-s0029-7c69966d.json",
+     "edge_id": "edge:030d9e8800bfd74b63d401400035a406e24da1900f3e0436c35b196ade903404",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0030",
+     "name": "officer_of",
+     "path": "graph/fact/8f/fact-f-s0030-8f400038.json",
+     "edge_id": "edge:02d40edec833e4f11ee41307e87ba93e423a4dbeb8e6786b163c78125856251c",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0343",
+     "name": "registered_agent_of",
+     "path": "graph/fact/de/fact-f-s0343-de211e84.json",
+     "edge_id": "edge:26ecf9f34d2ec00b5dd1239e8359e3d79525ad96ccf529b65ae3492faecb80dc",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0346",
+     "name": "officer_of",
+     "path": "graph/fact/19/fact-f-s0346-1900dc96.json",
+     "edge_id": "edge:2b3f27ac3ee5f1858b3dd598d7668d1ac8a6485bd0f2acab58fadefc0f8ef6e4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0347",
+     "name": "officer_of",
+     "path": "graph/fact/9e/fact-f-s0347-9e415e2d.json",
+     "edge_id": "edge:c1af92e4814ea93f82ece507d9ff9ffa65e614c66795e54fc760ca0f5b7b9b9b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:3b2bd85645771e91a2b58f2f73ceb7aeb9090e17ba7faf9619627abbc451e039",
+     "name": "benefit_edge_farm_bureau",
+     "path": "graph/fact/18/fact-sha256-3b2bd85645771e91a2b58f2f73ceb7aeb9090e17ba7faf96-189c422b.json",
+     "edge_id": "edge:b1bde941a2dc40f207125edf89093761367c71f2f8445aea0fdee2509c6f8bd4",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "successor_ceo_of (from Sep 2024, succeeding interim CEO Tesconi)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:napa-county-farm-bureau",
+     "name": "Napa County Farm Bureau",
+     "path": "graph/organization/c3/organization-napa-county-farm-bureau-c302089d.json",
+     "edge_id": "edge:7f7a4345f890709f71a73c758bb107c2f1374a87dbd22eb778d4ae76425db350",
+     "evidence_status": "DOCUMENT"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01465",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/dc/fact-eppl-01465-dc860a43.md",
+ "json": "graph/fact/dc/fact-eppl-01465-dc860a43.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/dc/fact-eppl-01465-dc860a43.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01465",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9826",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Argonaut Constructors",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:john-carlisle rel=officer_of dst=org-argonaut-constructors",
+  "subject": "person:john-carlisle",
+  "text": "officer_of -> Argonaut Constructors",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01465",
+   "object": "officer_of -> Argonaut Constructors",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:john-carlisle rel=officer_of dst=org-argonaut-constructors",
+   "subject": "person:john-carlisle"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:john-carlisle",
+     "name": "John Carlisle",
+     "path": "graph/person/bb/person-john-carlisle-bba68548.json",
+     "edge_id": "edge:e3bb23beaa7ef25c5f3d2738ad20f3bcc9262cc676f417663cc1aee8831ae34b",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

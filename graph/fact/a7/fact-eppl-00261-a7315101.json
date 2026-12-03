@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00261",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/a7/fact-eppl-00261-a7315101.md",
+ "json": "graph/fact/a7/fact-eppl-00261-a7315101.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a7/fact-eppl-00261-a7315101.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00261",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8622",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "employed_by -> Napa County Airport (KAPC) - Public Works division",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person-greg-baer rel=employed_by dst=agency-napa-county-airport",
+  "subject": "person-greg-baer",
+  "text": "employed_by -> Napa County Airport (KAPC) - Public Works division",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00261",
+   "object": "employed_by -> Napa County Airport (KAPC) - Public Works division",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person-greg-baer rel=employed_by dst=agency-napa-county-airport",
+   "subject": "person-greg-baer"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-greg-baer",
+     "name": "Greg Baer (Airport Manager, 2019)",
+     "path": "graph/person/7d/person-greg-baer-7d49aaa5.json",
+     "edge_id": "edge:b2124f23194aa61c9148d4df1861310456a03e4faca69b0252f20c557793e411",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

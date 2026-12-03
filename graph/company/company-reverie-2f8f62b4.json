@@ -1,0 +1,104 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:reverie",
+ "type": "company",
+ "name": "Reverie",
+ "md": "graph/company/company-reverie-2f8f62b4.md",
+ "json": "graph/company/company-reverie-2f8f62b4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-reverie-2f8f62b4.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:reverie",
+  "kind": "company",
+  "name": "Reverie",
+  "props": {
+   "appearances_stories": "2",
+   "props": {
+    "aliases": [
+     "Reverie Vineyard & Winery"
+    ],
+    "branch_ids": [
+     "B5-006"
+    ],
+    "degree_out": [
+     {
+      "name": "Norman Kiken",
+      "rel": "owner/winemaker",
+      "source_url": "https://californiawineryadvisor.com/winery/reverie-vineyard-winery/"
+     }
+    ],
+    "interests": [],
+    "links": [
+     {
+      "title": "California Winery Advisor: Reverie Vineyard & Winery, Diamond Mountain near Calistoga, 1520 Diamond Mountain Road; owner and winemaker Norman Kiken; winery URL reveriewine.com",
+      "type": "other",
+      "url": "https://californiawineryadvisor.com/winery/reverie-vineyard-winery/"
+     },
+     {
+      "title": "Natalie MacLean winery directory: Reverie on Diamond Mountain, 1520 Diamond Mountain Rd, Calistoga CA 94515",
+      "type": "other",
+      "url": "https://www.nataliemaclean.com/wineries/info.aspx?wid=5064"
+     }
+    ],
+    "searches": [
+     "Reverie winery Napa Diamond Mountain Salvestrin official site"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:143",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00579438",
+     "name": "CA ABC License 00579438 (GLJR WINE LLC)",
+     "path": "graph/license/8c/license-abc-00579438-8c0b3a32.json",
+     "edge_id": "edge:459dbce97cb97a5f8f327e5ce700cfcbd0fa163a13a5f9cb0a376b2d24ee540a",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "owner/winemaker": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Norman Kiken",
+     "name": "Norman Kiken",
+     "path": "graph/entity/norman-kiken-47f4c3bc.json",
+     "edge_id": "edge:14cc7e08fd139ac642e7c59f72750260f88593ed123e8caac741d03bec3e8c3b",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-04086",
+     "name": "holds_license",
+     "path": "graph/fact/0d/fact-vm16-lanea-04086-0d735f9f.json",
+     "edge_id": "edge:1e97e87ce85f1f1ae83aa8831280f2088fc61e7661c059d7183d7ec39f52afef",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

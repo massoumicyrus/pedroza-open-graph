@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00001",
+ "type": "fact",
+ "name": "calag_operator_history_summary",
+ "md": "graph/fact/d3/fact-r2eperm-00001-d308e356.md",
+ "json": "graph/fact/d3/fact-r2eperm-00001-d308e356.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/d3/fact-r2eperm-00001-d308e356.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00001",
+  "name": "calag_operator_history_summary",
+  "observed_at": "2026-07-01",
+  "predicate": "calag_operator_history_summary",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12649",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "permit 2800045; permittee: OAK KNOLL FARMING CORPORATION; CalAg records 2682; distinct sites 113; permit years 2022-2026; latest record: site 10D-1 CROSS CREEK, status Issued, effective 2026-07-01, expiry 2026-12-31",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045'&returnGeometry=false (live fetch 2026-11-16, 2682 records)",
+  "subject": "operator:2800045",
+  "text": "permit 2800045; permittee: OAK KNOLL FARMING CORPORATION; CalAg records 2682; distinct sites 113; permit years 2022-2026; latest record: site 10D-1 CROSS CREEK, status Issued, effective 2026-07-01, expiry 2026-12-31",
+  "type": "fact",
+  "value": {
+   "date": "2026-07-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00001",
+   "object": "permit 2800045; permittee: OAK KNOLL FARMING CORPORATION; CalAg records 2682; distinct sites 113; permit years 2022-2026; latest record: site 10D-1 CROSS CREEK, status Issued, effective 2026-07-01, expiry 2026-12-31",
+   "predicate": "calag_operator_history_summary",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045'&returnGeometry=false (live fetch 2026-11-16, 2682 records)",
+   "subject": "operator:2800045"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "operator:2800045",
+     "name": "operator:2800045",
+     "path": "graph/operator/operator-2800045-b32d553b.json",
+     "edge_id": "edge:39f85b02b1b29a114642ee3beea0673ac793112e9d65200dd9117e3c582c0c4d",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

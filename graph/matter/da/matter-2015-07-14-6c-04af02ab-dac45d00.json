@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-6c-04af02ab",
+ "type": "matter",
+ "name": "Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 5 to Agreement No.",
+ "md": "graph/matter/da/matter-2015-07-14-6c-04af02ab-dac45d00.md",
+ "json": "graph/matter/da/matter-2015-07-14-6c-04af02ab-dac45d00.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/da/matter-2015-07-14-6c-04af02ab-dac45d00.json",
+ "aliases": [
+  "matter:2015-07-14-6C"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-6c-04af02ab",
+  "kind": "matter",
+  "name": "Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 5 to Agreement No.",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "6C",
+   "merged_alias_ids": [
+    "matter:2015-07-14-6C"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12989",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9120f9c67e1343e914c4c3a323fee3fce905b122169ac29d6c91520b96026463",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00219",
+     "name": "board_action_recorded",
+     "path": "graph/fact/51/fact-r2evote-00219-5153f705.json",
+     "edge_id": "edge:52787e2c8441fce16a3618170392373219451d73970e168ada608b8662279c6e",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00220",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/2b/fact-r2evote-00220-2bc12791.json",
+     "edge_id": "edge:cf477d8cea146942b2fdb8222abd41d2c886c811e689d1ba48862a8f57a31b0f",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:c071b244d28edd9b42fa69ec4869948de2fc1c61c83a26833383b2bfe18515a7",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:81d1d32ee97577281f9cff9f4bc2bee4f30e041ff9f46294f03cb21de91d49e9",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

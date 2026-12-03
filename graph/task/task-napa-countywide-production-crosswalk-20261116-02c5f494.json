@@ -1,0 +1,87 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "task:napa-countywide-production-crosswalk-20261116",
+ "type": "task",
+ "name": "Reconcile every actual production against276 canonical request scopes",
+ "md": "graph/task/task-napa-countywide-production-crosswalk-20261116-02c5f494.md",
+ "json": "graph/task/task-napa-countywide-production-crosswalk-20261116-02c5f494.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/task/task-napa-countywide-production-crosswalk-20261116-02c5f494.json",
+ "aliases": [],
+ "record": {
+  "as_of": "2026-11-21T02:26:05.927987+00:00",
+  "created_at": "2026-11-16T11:50:14.864Z",
+  "delivery_status": "records_gap_open",
+  "fees_authorized_usd": 0,
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T11:50:24.114Z",
+    "previous_hash": "cdd9e4ae6272d711a7c9294452485558ee2bd8bba78d0f685955fca4073e6617",
+    "reason": "Connect prepared coverage, tracker and gap evidence using existing canonical objects and relationship conventions"
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:28:45.578Z",
+    "previous_hash": "1e715d28e32fd6c347fc262c20a0dd67fcee3609f823a55d3d3f88641efa4506",
+    "reason": "Reconciled the filing register, cases and accessible records. Remaining scope and access gaps keep this task open."
+   }
+  ],
+  "id": "task:napa-countywide-production-crosswalk-20261116",
+  "provenance": [
+   {
+    "basis": "Reconciled276 canonical request objects,145 prior inventory records,112 Dodd ledger scopes,18 exact portal submissions,tracked Recorder receipt and actual parcel replies",
+    "observed_at": "2026-11-16T11:47:45.804336+00:00",
+    "source_id": "task:napa-countywide-records-acquisition-2026-11-16"
+   }
+  ],
+  "spec": "For each received batch, crosswalk every requested category,custodian,date range,system,attachment and metadata field to an exact produced file/hash/source. Preserve missing categories,withholding grounds,fees,extensions,review paths and duplicate-closure crosswalks. Acknowledgments,closures and generic links do not complete this task. Complete only when every material gap is resolved or explicitly documented with evidence.",
+  "state": "open",
+  "submissions_authorized": false,
+  "title": "Reconcile every actual production against276 canonical request scopes",
+  "type": "task",
+  "visibility": "public"
+ },
+ "out": {
+  "part_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "task:napa-countywide-records-acquisition-2026-11-16",
+     "name": "Napa County historical decision inventory and adversarial records audit",
+     "path": "graph/task/task-napa-countywide-records-acquisition-2026-11-16-faee2f8f.json",
+     "edge_id": "edge:04d55303aa80898318e8601c44403ede89eca1fc8cffa83513e82c0f70dd610e",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:908bfe420e3d0add9e824a8c791fdf15f25f15445e5be65a1bc2c739c9a5c841",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "task:napa-countywide-records-acquisition-2026-11-16",
+     "name": "Napa County historical decision inventory and adversarial records audit",
+     "path": "graph/task/task-napa-countywide-records-acquisition-2026-11-16-faee2f8f.json",
+     "edge_id": "edge:af1c48182ffdebcc648ac3bec0b18b04a5c1d5501959728c4f1d945869d2d246",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

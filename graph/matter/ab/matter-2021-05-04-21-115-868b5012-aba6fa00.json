@@ -1,0 +1,125 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2021-05-04-21-115-868b5012",
+ "type": "matter",
+ "name": "County Executive Officer and Director of Public Works request adoption of a resolution taking the following actions related to sale of County Surplus Property l",
+ "md": "graph/matter/ab/matter-2021-05-04-21-115-868b5012-aba6fa00.md",
+ "json": "graph/matter/ab/matter-2021-05-04-21-115-868b5012-aba6fa00.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/ab/matter-2021-05-04-21-115-868b5012-aba6fa00.json",
+ "aliases": [
+  "dec-2021-05-04-napa-21-115",
+  "matter:2021-05-04-21-115"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2021-05-04-21-115-868b5012",
+  "kind": "matter",
+  "name": "County Executive Officer and Director of Public Works request adoption of a resolution taking the following actions related to sale of County Surplus Property located at 2344 Old Sonoma Road (Property",
+  "props": {
+   "action": "Adopted the Resolution",
+   "amounts_in_title": [
+    7
+   ],
+   "beneficiary_candidates": [
+    "SN Management Corp"
+   ],
+   "body": "lane4-bos-2021-2022.jsonl",
+   "competition": "competitive_process_referenced",
+   "date": "2021-05-04",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "21-115",
+   "flags": [
+    "waiver_or_exception"
+   ],
+   "linked_entities": [],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2021-05-04-napa-21-115",
+    "matter:2021-05-04-21-115"
+   ],
+   "mover": "",
+   "notes": "Result: Pass; Motion: Motion Text: Approve requested actions.; Agenda item B.",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=1366&GUID=7598C08D-3B59-45F5-B4EF-341BD53F1D02",
+   "vote_tally": "5 Yes (Alfredo Pedroza, Belia Ramos, Diane Dillon, Ryan Gregory, Brad Wagenknecht)",
+   "why_included": [
+    "aye+decision+counterparty/amount/link"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15391",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:e02b896e8b4c564d81333fede6e28bf15427bb25ef10af8d15d4d6eb5bdd0723",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06075",
+     "name": "board_action_recorded",
+     "path": "graph/fact/df/fact-r2evote-06075-df60b772.json",
+     "edge_id": "edge:8f38e3ac119b0d47a457ed2a61c5e455f3332f67c4af2c05e4c16038b9438f55",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06076",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/cc/fact-r2evote-06076-cc786e5f.json",
+     "edge_id": "edge:ed02080289fdbf1a422355f44b199eda88f59913b4b767fa1376c219dff2ca18",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:c4c07d8b10ac8853b6742c5d44a2664a8c8c54544025ad938d5b68476893ed01",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:5a2a4e9d76f3ace532d0bcae6546db12589ac33e02339647de2861c232befb5b",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

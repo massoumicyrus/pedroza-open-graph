@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EEDGES-00003",
+ "type": "fact",
+ "name": "cross_lane_agriculture_polygon_join",
+ "md": "graph/fact/a9/fact-r2eedges-00003-a9788c34.md",
+ "json": "graph/fact/a9/fact-r2eedges-00003-a9788c34.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a9/fact-r2eedges-00003-a9788c34.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EEDGES-00003",
+  "name": "cross_lane_agriculture_polygon_join",
+  "observed_at": "2024",
+  "predicate": "cross_lane_agriculture_polygon_join",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10862",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "The Agriculture_Public polygon OBJECTID 75962 joins the land and permit lanes for APN 032-160-084: E-LAND records OBJECTID 75962 as the one Agriculture_Public polygon intersecting the drawn parcel boundary, with 16.32 intersect acres and a 2024 vineyard classification of 16.32 acres; E-PERM records the same OBJECTID 75962 directly, with ACRES 16.61350960793549 and YEAR 2024. The shared OBJECTID is the join key.",
+  "src": "enrichment-2026-11-16-r2/E-LAND/facts.tsv R2ELAND-00151; R2ELAND-00152 + enrichment-2026-11-16-r2/E-PERM/facts.tsv R2EPERM-00806 | E-LAND: Agriculture_Public live spatial query 2026-11-16, OBJECTIDs: 75962; E-PERM: Agriculture_Public query?where=OBJECTID=75962, live fetch 2026-11-16",
+  "subject": "parcel:032-160-084",
+  "text": "The Agriculture_Public polygon OBJECTID 75962 joins the land and permit lanes for APN 032-160-084: E-LAND records OBJECTID 75962 as the one Agriculture_Public polygon intersecting the drawn parcel boundary, with 16.32 intersect acres and a 2024 vineyard classification of 16.32 acres; E-PERM records the same OBJECTID 75962 directly, with ACRES 16.61350960793549 and YEAR 2024. The shared OBJECTID is the join key.",
+  "type": "fact",
+  "value": {
+   "date": "2024",
+   "grade": "RECORD",
+   "id": "R2EEDGES-00003",
+   "object": "The Agriculture_Public polygon OBJECTID 75962 joins the land and permit lanes for APN 032-160-084: E-LAND records OBJECTID 75962 as the one Agriculture_Public polygon intersecting the drawn parcel boundary, with 16.32 intersect acres and a 2024 vineyard classification of 16.32 acres; E-PERM records the same OBJECTID 75962 directly, with ACRES 16.61350960793549 and YEAR 2024. The shared OBJECTID is the join key.",
+   "predicate": "cross_lane_agriculture_polygon_join",
+   "source": "enrichment-2026-11-16-r2/E-LAND/facts.tsv R2ELAND-00151; R2ELAND-00152 + enrichment-2026-11-16-r2/E-PERM/facts.tsv R2EPERM-00806 | E-LAND: Agriculture_Public live spatial query 2026-11-16, OBJECTIDs: 75962; E-PERM: Agriculture_Public query?where=OBJECTID=75962, live fetch 2026-11-16",
+   "subject": "parcel:032-160-084"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-160-084",
+     "name": "APN 032-160-084",
+     "path": "graph/parcel/parcel-032-160-084-8e2a88d3.json",
+     "edge_id": "edge:4eeb08af7cd817f5cb65cb590210a8e7f1ab9abbf725148ffdb78d25ac18cc5a",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

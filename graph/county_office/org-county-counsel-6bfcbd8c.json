@@ -1,0 +1,57 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:county-counsel",
+ "type": "county-office",
+ "name": "Napa County County Counsel's Office",
+ "md": "graph/county_office/org-county-counsel-6bfcbd8c.md",
+ "json": "graph/county_office/org-county-counsel-6bfcbd8c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/county_office/org-county-counsel-6bfcbd8c.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:county-counsel",
+  "kind": "county-office",
+  "name": "Napa County County Counsel's Office",
+  "props": {
+   "note": "Engaging authority for Meyers Nave's HR investigations under Agreement 170640B; plaintiff's office in the Mt. Veeder case."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1960",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "county-office",
+  "visibility": "public"
+ },
+ "out": {
+  "engaging authority under": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:agreement-170640B",
+     "name": "Agreement No. 170640B (formerly AUD-8180) - Meyers Nave",
+     "path": "graph/contract/doc-agreement-170640b-770ed211.json",
+     "edge_id": "edge:71efbc2940f754e3634741f20b8e98a3cf9e3f9b8d7abad3332909eef0a42ad2",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "sued for the County (Mt. Veeder STR)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "3119 Mt. Veeder Road operator",
+     "name": "3119 Mt. Veeder Road operator",
+     "path": "graph/entity/3119-mt-veeder-road-operator-be4f8408.json",
+     "edge_id": "edge:f6e83fa1b38e50478420e9af2387d36ad77eb942f9182293e9d166323e3d18e6",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

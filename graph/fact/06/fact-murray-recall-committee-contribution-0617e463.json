@@ -1,0 +1,115 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:murray:recall-committee-contribution",
+ "type": "fact",
+ "name": "Anti-recall committee filing identifies a $500 contribution from Murray",
+ "md": "graph/fact/06/fact-murray-recall-committee-contribution-0617e463.md",
+ "json": "graph/fact/06/fact-murray-recall-committee-contribution-0617e463.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/06/fact-murray-recall-committee-contribution-0617e463.json",
+ "aliases": [],
+ "record": {
+  "id": "fact:murray:recall-committee-contribution",
+  "listed_employer": "Napa Recycling & Waste Services",
+  "listed_occupation": "CFO",
+  "name": "Anti-recall committee filing identifies a $500 contribution from Murray",
+  "provenance": [
+   {
+    "locator": "Schedule A p. 7",
+    "source_id": "source:napa-county-elections:pdf:6c7e09c0440afc87ee1f15da8a5dcd397f951db65b43276517f6a7cd0c41c108"
+   },
+   {
+    "locator": "state Form 410 history",
+    "source_id": "source:ca-sos-political-reform:PX-16:2026-11-13"
+   }
+  ],
+  "reported_contribution_date": "2022-10-04",
+  "reported_contribution_usd": 500,
+  "status": "verified_as_reported_in_primary_filings",
+  "title": "Anti-recall committee filing identifies a $500 contribution from Murray",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "ENT-PERSON-MICHAEL-ALAN-MURRAY",
+     "name": "Michael A. Murray",
+     "path": "graph/person/3a/ent-person-michael-alan-murray-3ad58db1.json",
+     "edge_id": "edge:8a49806fa67a7242582acfe2edfdf10ee21d1b22cd2b42567204273416846823",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "committee:fppc:1454118",
+     "name": "Napa Citizens for a Better and Better-Informed Government, No on the Recall of Alfredo Pedroza",
+     "path": "graph/organization/01/committee-fppc-1454118-01b261a3.json",
+     "edge_id": "edge:6a3c7b2969b05f46866b1c72cbcbb8e6707dd42f0236a3d19b58cffd71e65e02",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:da980514d8dce592568ce971eafb0fce22d83defe7189223e852c4842fe6141a",
+     "evidence_status": null
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "doc:6c7e09c0440afc87ee1f15da8a5dcd397f951db65b43276517f6a7cd0c41c108",
+     "name": "Napa Citizens for a Better and Better-Informed Government, No on the Recall of Alfredo Pedroza — 460-A Recipient Committee Campaign Statement - Amendment 3/24/2",
+     "path": "graph/document/31/doc-6c7e09c0440afc87ee1f15da8a5dcd397f951db65b43276517f6a7cd-31cd0d9d.json",
+     "edge_id": "edge:b2fef7ec98c7927a14203dd21739de00a6a9bbf5f996d229f0b25cc181e8e0b1",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "doc:9b9bb5dc9329e5a6d2f6183cbfc57a09d26f0bcf67da87a164875cdc77c47e66",
+     "name": "California Secretary of State — committee 1454118 Form 410 filing history",
+     "path": "graph/document/af/doc-9b9bb5dc9329e5a6d2f6183cbfc57a09d26f0bcf67da87a164875cdc-af64fbaa.json",
+     "edge_id": "edge:641cde5879ccac10e8f8bc4b590d908c49b25644a44196a8f2843b116f26cab1",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:c8f69646ea1083f115ee79328d78ed7229b23143f307d9625b033b3e96deb8b2",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:murray-pedroza",
+     "name": "Pedroza’s campaign treasurer also presented Napa’s garbage rate increase",
+     "path": "graph/article/article-murray-pedroza-eb7d4e4c.json",
+     "edge_id": "edge:52480a78e89d08ae2059d21f933fd09b27b46e85577befe1dba8c301cfc13ad1",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

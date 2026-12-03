@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agent:united-states-corporation-agents-inc",
+ "type": "agent",
+ "name": "agent:united-states-corporation-agents-inc",
+ "md": "graph/agent/agent-united-states-corporation-agents-inc-3e7ba180.md",
+ "json": "graph/agent/agent-united-states-corporation-agents-inc-3e7ba180.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agent/agent-united-states-corporation-agents-inc-3e7ba180.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "agent:united-states-corporation-agents-inc",
+  "kind": "agent",
+  "name": "agent:united-states-corporation-agents-inc",
+  "props": {
+   "props": {
+    "role": "California Registered Corporate (1505) Agent for Provecho Wine Company LLC",
+    "task": "AT-02"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:2454",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agent",
+  "visibility": "public"
+ },
+ "out": {
+  "agent_for_service_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:provecho-wine-company-llc",
+     "name": "Provecho Wine Company LLC",
+     "path": "graph/organization/74/org-provecho-wine-company-llc-74d5612a.json",
+     "edge_id": "edge:7e504f2df94094a6a87bc994d62893be2ebf06788a2600a62dc711ff2a246b69",
+     "evidence_status": "PRIMARY (filed SOS Statement of Information)"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:EEDGE-F051",
+     "name": "agent_for_service_of",
+     "path": "graph/fact/34/fact-eedge-f051-3494b8ff.json",
+     "edge_id": "edge:bf7a83a7565f5dc678dbe43675e3e540db484f1ab8c2d4c475d8ea87ce366da1",
+     "evidence_status": "PRIMARY (filed SOS Statement of Information)"
+    }
+   ]
+  },
+  "agent_for_service": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:provecho-wine-company-llc",
+     "name": "Provecho Wine Company LLC",
+     "path": "graph/organization/74/org-provecho-wine-company-llc-74d5612a.json",
+     "edge_id": "edge:5999f827740faacb2e85e8feafc62f0359a3ab31c6b7d667f0ae23d64930576b",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

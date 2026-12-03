@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:5ece04e7a4d2381ea5e7c7dd59e18a98db682113955393240eae42a33a5205f8",
+ "type": "source_content",
+ "name": "Trace $1.7m seller carryback and its recorded assignment",
+ "md": "graph/source_content/e0/sha256-5ece04e7a4d2381ea5e7c7dd59e18a98db682113955393240eae4-e0006a97.md",
+ "json": "graph/source_content/e0/sha256-5ece04e7a4d2381ea5e7c7dd59e18a98db682113955393240eae4-e0006a97.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/e0/sha256-5ece04e7a4d2381ea5e7c7dd59e18a98db682113955393240eae4-e0006a97.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:5ece04e7a4d2381ea5e7c7dd59e18a98db682113955393240eae42a33a5205f8",
+  "name": "Trace $1.7m seller carryback and its recorded assignment",
+  "provenance": [
+   {
+    "locator": "content/sha256:5ece04e7a4d2381ea5e7c7dd59e18a98db682113955393240eae42a33a5205f8",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T15:58:00-08:00",
+   "completion_criteria": "Dated creditors and obligors",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T15:58:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T014",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 1",
+   "source_row": 15,
+   "source_state": "COMPLETED",
+   "source_where": "Deeds of trust and assignments",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "timestamp_conflict": "source reports completion before its recorded assignment",
+   "title": "Trace $1.7m seller carryback and its recorded assignment",
+   "type": "task",
+   "work_id": "T014"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:742b187e18115444578d069a93c7947c6060d77d2d982fc99168fd54b23cf8ae",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T014",
+     "name": "Trace $1.7m seller carryback and its recorded assignment",
+     "path": "graph/protocol_task/protocol-task-task-t014-4d56ce64.json",
+     "edge_id": "edge:97f306d464fc651ad9ea0eead172562bb7b691c266166cd1c6989ae7eabb0665",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

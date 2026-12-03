@@ -1,0 +1,51 @@
+# member_of
+
+`fact:F-S1144` · type `fact` · [JSON](fact-f-s1144-97db6ff0.json)
+
+## Record
+
+- **id**: fact:F-S1144
+- **type**: fact
+- **name**: member_of
+- **text**: org:read-aviation-llc
+- **quote**: org:read-aviation-llc
+- **src**: Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/read-aviation-llc.html
+- **evidence_status**: SOURCED
+- **observed_at**: 2020-10-07
+- **predicate**: member_of
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "facts.jsonl:22535",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+ }
+]
+```
+
+- **subject**: person:peter-read
+- **visibility**: public
+
+- **value**: 
+
+```json
+{
+ "date": "2020-10-07",
+ "grade": "SOURCED",
+ "id": "F-S1144",
+ "object": "org:read-aviation-llc",
+ "predicate": "member_of",
+ "source": "Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/read-aviation-llc.html",
+ "subject": "person:james-p-read"
+}
+```
+
+
+## Links out (this → other)
+
+**about** (1)
+
+- [Peter Read](../../person/5b/person-peter-read-5b84cbf2.md) `person:peter-read`
+

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:08777ae759964486a94269b8b7dc0dd784f2de49876fb4cc5e9a73bc6aa9c150",
+ "type": "fact",
+ "name": "money_flow",
+ "md": "graph/fact/47/fact-sha256-08777ae759964486a94269b8b7dc0dd784f2de49876fb4cc-472b853e.md",
+ "json": "graph/fact/47/fact-sha256-08777ae759964486a94269b8b7dc0dd784f2de49876fb4cc-472b853e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/47/fact-sha256-08777ae759964486a94269b8b7dc0dd784f2de49876fb4cc-472b853e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:sha256:08777ae759964486a94269b8b7dc0dd784f2de49876fb4cc5e9a73bc6aa9c150",
+  "name": "money_flow",
+  "observed_at": "2022-01 (press claim)",
+  "predicate": "money_flow",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:32546",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "{\"date\": \"2022-01 (press claim)\", \"payer\": \"George Altamura Sr.\", \"payee\": \"Circle R Ranch LLC (payoff) / Vinedos AP LLC (loan picked up)\", \"amount\": \"1700000.00\", \"instrument_or_source\": \"Press Democrat, 2024-03-03 - which attributes the detail to activist Beth Nelsen's website\", \"ontology\": \"01 Vinedos / Walt Ranch\", \"evidence_grade\": \"SINGLE-SOURCE\", \"independently_verified\": \"No\", \"duplicate_or_overlap\": \"NO assignment of deed of trust (a recordable instrument) is cited anywhere; the instrument-level deeds file contains zero mentions of Altamura. public-records.md's headline 'published lender record' is wrong. Would duplicate the carryback row as a refinance of it, not new money to Vinedos\"}",
+  "src": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+  "subject": "person:george-altamura-sr",
+  "text": "{\"date\": \"2022-01 (press claim)\", \"payer\": \"George Altamura Sr.\", \"payee\": \"Circle R Ranch LLC (payoff) / Vinedos AP LLC (loan picked up)\", \"amount\": \"1700000.00\", \"instrument_or_source\": \"Press Democrat, 2024-03-03 - which attributes the detail to activist Beth Nelsen's website\", \"ontology\": \"01 Vinedos / Walt Ranch\", \"evidence_grade\": \"SINGLE-SOURCE\", \"independently_verified\": \"No\", \"duplicate_or_overlap\": \"NO assignment of deed of trust (a recordable instrument) is cited anywhere; the instrument-level deeds file contains zero mentions of Altamura. public-records.md's headline 'published lender record' is wrong. Would duplicate the carryback row as a refinance of it, not new money to Vinedos\"}",
+  "type": "fact",
+  "value": {
+   "date": "2022-01 (press claim)",
+   "grade": "",
+   "id": "",
+   "object": "{\"date\": \"2022-01 (press claim)\", \"payer\": \"George Altamura Sr.\", \"payee\": \"Circle R Ranch LLC (payoff) / Vinedos AP LLC (loan picked up)\", \"amount\": \"1700000.00\", \"instrument_or_source\": \"Press Democrat, 2024-03-03 - which attributes the detail to activist Beth Nelsen's website\", \"ontology\": \"01 Vinedos / Walt Ranch\", \"evidence_grade\": \"SINGLE-SOURCE\", \"independently_verified\": \"No\", \"duplicate_or_overlap\": \"NO assignment of deed of trust (a recordable instrument) is cited anywhere; the instrument-level deeds file contains zero mentions of Altamura. public-records.md's headline 'published lender record' is wrong. Would duplicate the carryback row as a refinance of it, not new money to Vinedos\"}",
+   "predicate": "money_flow",
+   "source": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+   "subject": "George Altamura Sr."
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:george-altamura-sr",
+     "name": "George Altamura Sr.",
+     "path": "graph/person/38/person-george-altamura-sr-3833fe7f.json",
+     "edge_id": "edge:f4a515176d1c1b8fb517eb9e621ef70483ba0580e8a89f09c82d76c0ee951b2c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

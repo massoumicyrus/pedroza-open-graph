@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1851",
+ "type": "fact",
+ "name": "mailing_address",
+ "md": "graph/fact/5d/fact-eorg-1851-5dcea1d7.md",
+ "json": "graph/fact/5d/fact-eorg-1851-5dcea1d7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5d/fact-eorg-1851-5dcea1d7.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1851",
+  "name": "mailing_address",
+  "observed_at": "",
+  "predicate": "mailing_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6461",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "12437 LEWIS ST., STE 203, GARDEN GROVE, CA, 92840, United States",
+  "src": "https://www.bizapedia.com/sorrento-inc.html | objects.jsonl id=org:sorrento-inc props.sos_* (match=FOUND)",
+  "subject": "org:sorrento-inc",
+  "text": "12437 LEWIS ST., STE 203, GARDEN GROVE, CA, 92840, United States",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1851",
+   "object": "12437 LEWIS ST., STE 203, GARDEN GROVE, CA, 92840, United States",
+   "predicate": "mailing_address",
+   "source": "https://www.bizapedia.com/sorrento-inc.html | objects.jsonl id=org:sorrento-inc props.sos_* (match=FOUND)",
+   "subject": "org:sorrento-inc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:sorrento-inc",
+     "name": "Sorrento Inc.",
+     "path": "graph/organization/ac/org-sorrento-inc-ac7ec9e1.json",
+     "edge_id": "edge:04ef1ed599e033ea1f21047c6963eafa430eaab8212b6f07ca479ed506be434c",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

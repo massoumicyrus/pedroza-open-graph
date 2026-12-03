@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-02-08-22-244-8ba114f8",
+ "type": "matter",
+ "name": "County Executive Officer requests the following actions regarding the U. S. American Rescue Plan Act (ARPA) allocating approximately $15.8 million: 1. Provide a",
+ "md": "graph/matter/ec/matter-2022-02-08-22-244-8ba114f8-ec86021d.md",
+ "json": "graph/matter/ec/matter-2022-02-08-22-244-8ba114f8-ec86021d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/ec/matter-2022-02-08-22-244-8ba114f8-ec86021d.json",
+ "aliases": [
+  "matter:2022-02-08-22-244"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-02-08-22-244-8ba114f8",
+  "kind": "matter",
+  "name": "County Executive Officer requests the following actions regarding the U. S. American Rescue Plan Act (ARPA) allocating approximately $15.8 million: 1. Provide an update on the U.S. Treasury’s Final Ru",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-02-08",
+   "file": "22-244",
+   "merged_alias_ids": [
+    "matter:2022-02-08-22-244"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=4018&GUID=F5EC6C11-C8B6-404C-8E63-145C440E9297"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16008",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:2e4cf855220c582b37bc6e3113367a415815a9efca4cbea623f3d7ad1b31fc3f",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06299",
+     "name": "board_action_recorded",
+     "path": "graph/fact/1a/fact-r2evote-06299-1a3cbc4b.json",
+     "edge_id": "edge:8914f2779bf72cfaf5ec56149462e7205acd4e9935e5598b5040b890499e00af",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06300",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/2f/fact-r2evote-06300-2f3b725d.json",
+     "edge_id": "edge:065596a12404986416f68167cf23fa4e6aab08cf26b066cb697fb8466b4c98bc",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:5638c51bfaef8384287b3beb0d1ae74546211711ae961352a4dc966d6a7ea1bb",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:92d62471e73b4b5a2de7bb228f32f1da9f4b3f410e26e8cc08e3d04eacf0bc41",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

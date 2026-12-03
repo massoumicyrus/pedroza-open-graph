@@ -1,0 +1,82 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "license:abc-00594468",
+ "type": "license",
+ "name": "CA ABC License 00594468 (GLJR WINE LLC)",
+ "md": "graph/license/2b/license-abc-00594468-2b3afdc9.md",
+ "json": "graph/license/2b/license-abc-00594468-2b3afdc9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/license/2b/license-abc-00594468-2b3afdc9.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "license:abc-00594468",
+  "kind": "license",
+  "name": "CA ABC License 00594468 (GLJR WINE LLC)",
+  "props": {
+   "props": {
+    "county": "NAPA",
+    "dba": "AONAIR WINE",
+    "expiration_date": "30-JUN-2027",
+    "license_number": "00594468",
+    "license_type": "02,07,12",
+    "licensee_name_as_filed": "GLJR WINE LLC",
+    "orig_issue_date": "15-MAY-2019",
+    "premises_address": "201 DEVLIN RD, NAPA, CA 94558-6280",
+    "source": "CA ABC Daily Data Export, 2026-11-10 pull held by VM16 Lane F",
+    "status": "ACTIVE"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12007",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "license",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-04235",
+     "name": "abc_license_record",
+     "path": "graph/fact/ea/fact-vm16-lanea-04235-ea007a15.json",
+     "edge_id": "edge:e3b7f8ff93b17edf32148dc1431185eebb89f60e41325b1a4d03bb612d1f2516",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "holds_license": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "business:aonair",
+     "name": "Aonair",
+     "path": "graph/business/business-aonair-536e7e8f.json",
+     "edge_id": "edge:ee111eead4b6dac41dbf5faf7d4af0227931aadc1fac94aebde9e8ef780236af",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "org:aonair-wines",
+     "name": "Aonair Wines",
+     "path": "graph/organization/f2/org-aonair-wines-f28ff358.json",
+     "edge_id": "edge:d0e338a5a77bc4ef98cf1930546e2142fb886f53b69190c38d539bce11265b31",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "winery-subpoena:item-27",
+     "name": "Aonair Wine",
+     "path": "graph/company/winery-subpoena-item-27-a95ef24e.json",
+     "edge_id": "edge:1aab333b5db1d619fa6adead466ca9eaa6269d01263735e38ffc69f8e4ee0b40",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G070",
+ "type": "proposed_evidence_acquisition",
+ "name": "FBO tenant improvements and actual payments",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g070-f039887e.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g070-f039887e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g070-f039887e.json",
+ "aliases": [],
+ "record": {
+  "custodian": "Airport / County finance",
+  "domain": "High-value tracks",
+  "id": "acquisition:G070",
+  "name": "FBO tenant improvements and actual payments",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:8b9109a1e17b70e78eaef91c4c5cdaf9763366ba38f792dbf34bb41200d114d3",
+  "provenance": [
+   {
+    "locator": "acquisitions/G070",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends | 26-1574 covers named instruments; verify released scope",
+  "success_not_inferred": true,
+  "title": "FBO tenant improvements and actual payments",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G070"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1574",
+     "name": "Airport operator executed agreements, amendments and payment terms",
+     "path": "graph/public_records_request/request-napa-county-26-1574-4b99fe54.json",
+     "edge_id": "edge:10a5ed724bc0790a32286f3e017f15026e7c45637b576cf11e81f52f1739c7b9",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:5a16078618296093cc53b8083c19bb931c113d501075baa17b689f1feec5470d",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:8b9109a1e17b70e78eaef91c4c5cdaf9763366ba38f792dbf34bb41200d114d3",
+     "name": "Source content 8b9109a1e17b",
+     "path": "graph/source_content/52/sha256-8b9109a1e17b70e78eaef91c4c5cdaf9763366ba38f792dbf34bb-529460ca.json",
+     "edge_id": "edge:ce1fcb8a80770e897e1f0deaf31cd8845596ab520c36592ad1281c258cf676bb",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:faa:PX-18",
+     "name": "Napa County Airport APC federal grants and FBO compliance",
+     "path": "graph/public_records_request/request-faa-px-18-ec665666.json",
+     "edge_id": "edge:fdf075f83b3cba235e929d70f1396f4b9bb2223ae0d8835aeb7fa9852d44ec6d",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1589",
+     "name": "Prior request scope and release-index reconciliation",
+     "path": "graph/public_records_request/request-napa-county-26-1589-3f88ae1b.json",
+     "edge_id": "edge:870ab726562aa60a73a81e529d80e7da973fb7a0307270fcd767deaa5b81dca8",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

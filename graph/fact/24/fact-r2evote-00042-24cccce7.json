@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00042",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/24/fact-r2evote-00042-24cccce7.md",
+ "json": "graph/fact/24/fact-r2evote-00042-24cccce7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/24/fact-r2evote-00042-24cccce7.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00042",
+  "name": "board_action_recorded",
+  "observed_at": "2015-02-10",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13617",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to approve adoption of amended resolution.; motion passed",
+  "src": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=34326 | lane1-bos-2015-2016.jsonl date=2015-02-10 file=9C",
+  "subject": "matter:2015-02-10-9C",
+  "text": "to approve adoption of amended resolution.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2015-02-10",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00042",
+   "object": "to approve adoption of amended resolution.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=34326 | lane1-bos-2015-2016.jsonl date=2015-02-10 file=9C",
+   "subject": "matter:2015-02-10-9C"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2015-02-10-9C",
+     "name": "matter:2015-02-10-9C",
+     "path": "graph/matter/7c/matter-2015-02-10-9c-7c97ea0c.json",
+     "edge_id": "edge:c84c232efd0b85d8eb20c5ce43ae2124632bce877aff86ea8d0b93db4e49fd93",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,47 @@
+# Type: contract
+
+43 objects.
+
+- [Abode Services, Inc. - Homeless Shelter Operations, Case Management and Housing Placement, Agreement 210018B](contract-abode-services-inc-homeless-shelter-operations-case-91ac2a57.md) `contract:abode-services-inc-homeless-shelter-operations-case-management-and-housing-place`
+- [Agreement No. 170640B (formerly AUD-8180) - Meyers Nave](doc-agreement-170640b-770ed211.md) `doc:agreement-170640B`
+- [Airport Fuel Farm Improvement Project PW 24-30, Construction - American Environmental Aviation, Inc.](contract-airport-fuel-farm-improvement-project-pw-24-30-cons-153425e6.md) `contract:airport-fuel-farm-improvement-project-pw-24-30-construction-american-environment`
+- [Browns Valley Road and Laurel Street Paving - Ghilotti Construction](contract-browns-valley-road-and-laurel-street-paving-ghilott-f3a55f25.md) `contract:browns-valley-road-and-laurel-street-paving-ghilotti-construction`
+- [CAL FIRE Cooperative Fire Protection Agreement (Napa County)](contract-cal-fire-cooperative-fire-protection-agreement-napa-8041de50.md) `contract:cal-fire-cooperative-fire-protection-agreement-napa-county`
+- [City of Napa Solid Waste & Recycling Franchise, Agreement No. 8687 (Napa Recycling & Waste Services LLC)](contract-city-of-napa-solid-waste-recycling-franchise-agreem-f26d34eb.md) `contract:city-of-napa-solid-waste-recycling-franchise-agreement-no-8687-napa-recycling-wa`
+- [Clover Flat Land Fill Inc. - Landfill Franchise Agreement (UVWMA)](contract-clover-flat-land-fill-inc-landfill-franchise-agreem-06701c45.md) `contract:clover-flat-land-fill-inc-landfill-franchise-agreement-uvwma`
+- [contract:220120b](contract-220120b-829e5ffc.md) `contract:220120b`
+- [contract:williamson-act-032030059](contract-williamson-act-032030059-4d504655.md) `contract:williamson-act-032030059`
+- [contract:williamson-act-032160089](contract-williamson-act-032160089-ecdbcfcd.md) `contract:williamson-act-032160089`
+- [contract:williamson-act-032500033](contract-williamson-act-032500033-bb91e5bf.md) `contract:williamson-act-032500033`
+- [contract:williamson-act-032540001](contract-williamson-act-032540001-1b41a622.md) `contract:williamson-act-032540001`
+- [contract:williamson-act-032540015](contract-williamson-act-032540015-8e5ab455.md) `contract:williamson-act-032540015`
+- [contract:williamson-act-032550004](contract-williamson-act-032550004-f0cdbf88.md) `contract:williamson-act-032550004`
+- [contract:williamson-act-032550013](contract-williamson-act-032550013-52f339a6.md) `contract:williamson-act-032550013`
+- [contract:williamson-act-032550020](contract-williamson-act-032550020-36518526.md) `contract:williamson-act-032550020`
+- [contract:williamson-act-032550021](contract-williamson-act-032550021-a91ecda5.md) `contract:williamson-act-032550021`
+- [contract:williamson-act-032550022](contract-williamson-act-032550022-a25802b7.md) `contract:williamson-act-032550022`
+- [contract:williamson-act-032550023](contract-williamson-act-032550023-0caad667.md) `contract:williamson-act-032550023`
+- [contract:williamson-act-032550024](contract-williamson-act-032550024-55a16d57.md) `contract:williamson-act-032550024`
+- [contract:williamson-act-032550025](contract-williamson-act-032550025-ced06d9a.md) `contract:williamson-act-032550025`
+- [Crestwood Behavioral Health - Crisis Stabilization Unit, Agreement 210314B](contract-crestwood-behavioral-health-crisis-stabilization-un-c51118fa.md) `contract:crestwood-behavioral-health-crisis-stabilization-unit-agreement-210314b`
+- [Jail and Juvenile Hall Health Care Services, Agreement 190201B - California Forensic Medical Group dba Wellpath](contract-jail-and-juvenile-hall-health-care-services-agreeme-6588f6b1.md) `contract:jail-and-juvenile-hall-health-care-services-agreement-190201b-california-forensi`
+- [Laurel Street Improvements Phase 1 - Granite Rock Company](contract-laurel-street-improvements-phase-1-granite-rock-com-26ca4d33.md) `contract:laurel-street-improvements-phase-1-granite-rock-company`
+- [Napa County Airport FBO Lease Agreement No. 230232B - Napa Jet Center, Inc. dba Atlantic Aviation](contract-napa-county-airport-fbo-lease-agreement-no-230232b-eb3b1587.md) `contract:napa-county-airport-fbo-lease-agreement-no-230232b-napa-jet-center-inc-dba-atlan`
+- [Napa County Airport FBO Lease Agreement No. 230234B - SkyserviceUS California LLC](contract-napa-county-airport-fbo-lease-agreement-no-230234b-248de46d.md) `contract:napa-county-airport-fbo-lease-agreement-no-230234b-skyserviceus-california-llc`
+- [Napa County Zone 1 Solid Waste Franchise - Napa County Recycling & Waste Services LLC](contract-napa-county-zone-1-solid-waste-franchise-unincorpor-b9e1c3d1.md) `contract:napa-county-zone-1-solid-waste-franchise-unincorporated-area-south-of-yountville`
+- [Napa River Oakville Crossroad-Oak Knoll Restoration Project Group D, PW 20-28 - Siteworks Construction Inc.](contract-napa-river-oakville-crossroad-oak-knoll-restoration-729a6f0c.md) `contract:napa-river-oakville-crossroad-oak-knoll-restoration-project-group-d-pw-20-28-sit`
+- [Napa River/Napa Creek Flood Protection Project - Floodwalls North of the Bypass, FC26-01 - Shimmick Corporation](contract-napa-river-napa-creek-flood-protection-project-floo-77bc8a1d.md) `contract:napa-river-napa-creek-flood-protection-project-floodwalls-north-of-the-bypass-fc`
+- [NRWS Anaerobic Digestion / Organics-to-RNG System (with Zero Waste Energy, Lafayette, as privately financing subcontractor)](contract-nrws-anaerobic-digestion-organics-to-rng-system-wit-a9cd18d6.md) `contract:nrws-anaerobic-digestion-organics-to-rng-system-with-zero-waste-energy-lafayette`
+- [Progress Foundation, Inc. - Progress Place Mental Health Services, Agreement 220004B](contract-progress-foundation-inc-progress-place-mental-healt-274b792c.md) `contract:progress-foundation-inc-progress-place-mental-health-services-agreement-220004b`
+- [Replacement Jail Architectural and Engineering Services - Lionakis](contract-replacement-jail-architectural-and-engineering-serv-52356a42.md) `contract:replacement-jail-architectural-and-engineering-services-lionakis`
+- [Replacement Jail Construction Management (Consulting CM) - Vanir Construction Management, Inc.](contract-replacement-jail-construction-management-consulting-01768dc4.md) `contract:replacement-jail-construction-management-consulting-cm-vanir-construction-manage`
+- [Replacement Jail Construction, PW 20-100 - Broward Builders, Inc.](contract-replacement-jail-construction-pw-20-100-broward-bui-65ea3d3c.md) `contract:replacement-jail-construction-pw-20-100-broward-builders-inc`
+- [Replacement Jail Early Site Work, PW 20-100A - Coleman Environmental](contract-replacement-jail-early-site-work-pw-20-100a-coleman-e1b6ef14.md) `contract:replacement-jail-early-site-work-pw-20-100a-coleman-environmental`
+- [Replacement Jail Landscape Maintenance and On-Call Services, Agreement 260236B - BrightView Landscape Services, Inc.](contract-replacement-jail-landscape-maintenance-and-on-call-a1c2277b.md) `contract:replacement-jail-landscape-maintenance-and-on-call-services-agreement-260236b-br`
+- [Soscol Junction (SR-29/SR-221) Improvement Project - Ghilotti Construction](contract-soscol-junction-sr-29-sr-221-improvement-project-gh-c6f3893b.md) `contract:soscol-junction-sr-29-sr-221-improvement-project-ghilotti-construction`
+- [Traditions Behavioral Health - Psychiatrists and Medical Director, Behavioral Health Medication Clinic, Agreement 230240B](contract-traditions-behavioral-health-psychiatrists-and-medi-5336ccb8.md) `contract:traditions-behavioral-health-psychiatrists-and-medical-director-behavioral-healt`
+- [Type VI Fire Engine Purchase - Golden State Fire Apparatus, Inc.](contract-type-vi-fire-engine-purchase-golden-state-fire-appa-ad79d85f.md) `contract:type-vi-fire-engine-purchase-golden-state-fire-apparatus-inc`
+- [Upper Valley Disposal Service - Amended and Restated Exclusive Franchise Agreement (UVWMA)](contract-upper-valley-disposal-service-amended-and-restated-4180988d.md) `contract:upper-valley-disposal-service-amended-and-restated-exclusive-franchise-agreement`
+- [Vine Trail St. Helena-Calistoga Segment Construction - Ghilotti Construction](contract-vine-trail-st-helena-calistoga-segment-construction-fb55e170.md) `contract:vine-trail-st-helena-calistoga-segment-construction-ghilotti-construction`
+- [Vine Transit Operations and Maintenance, NVTA Agreement No. 21-12 - Transdev Services, Inc.](contract-vine-transit-operations-and-maintenance-nvta-agreem-7567ebc4.md) `contract:vine-transit-operations-and-maintenance-nvta-agreement-no-21-12-transdev-service`
+- [Zinfandel Lane Road Rehabilitation RDS 19-05 - Ghilotti Construction](contract-zinfandel-lane-road-rehabilitation-rds-19-05-ghilot-702e0a5e.md) `contract:zinfandel-lane-road-rehabilitation-rds-19-05-ghilotti-construction`

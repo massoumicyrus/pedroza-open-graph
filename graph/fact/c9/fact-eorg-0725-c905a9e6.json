@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0725",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/c9/fact-eorg-0725-c905a9e6.md",
+ "json": "graph/fact/c9/fact-eorg-0725-c905a9e6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c9/fact-eorg-0725-c905a9e6.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0725",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5335",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "111 SANTA ROSA AVENUE SUITE 320, SANTA ROSA, CA, 95404",
+  "src": "https://www.bizapedia.com/big-poppy-holdings-inc.html | objects.jsonl id=org:big-poppy-holdings props.sos_* (match=FOUND)",
+  "subject": "org:big-poppy-holdings",
+  "text": "111 SANTA ROSA AVENUE SUITE 320, SANTA ROSA, CA, 95404",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0725",
+   "object": "111 SANTA ROSA AVENUE SUITE 320, SANTA ROSA, CA, 95404",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/big-poppy-holdings-inc.html | objects.jsonl id=org:big-poppy-holdings props.sos_* (match=FOUND)",
+   "subject": "org:big-poppy-holdings"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:big-poppy-holdings",
+     "name": "Big Poppy Holdings Inc",
+     "path": "graph/organization/49/org-big-poppy-holdings-49106e5e.json",
+     "edge_id": "edge:5de0a94b43cee786584efd171a4835430e4341c00c4d1e4da3969c3b94ad0daa",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

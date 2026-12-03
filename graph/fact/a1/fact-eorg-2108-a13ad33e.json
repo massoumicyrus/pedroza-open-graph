@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-2108",
+ "type": "fact",
+ "name": "filing",
+ "md": "graph/fact/a1/fact-eorg-2108-a13ad33e.md",
+ "json": "graph/fact/a1/fact-eorg-2108-a13ad33e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a1/fact-eorg-2108-a13ad33e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "CONFIRMED",
+  "id": "fact:EORG-2108",
+  "name": "filing",
+  "observed_at": "2021-06-17",
+  "predicate": "filing",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6718",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Statement of No Change (LLC-12NC) filed 2021-06-17, doc 21-D05925, signed by Bruce Nidetz as Treasurer",
+  "src": "walt-area-census/fleet-entities/entities.md | §1",
+  "subject": "company:circle-r-ranch",
+  "text": "Statement of No Change (LLC-12NC) filed 2021-06-17, doc 21-D05925, signed by Bruce Nidetz as Treasurer",
+  "type": "fact",
+  "value": {
+   "date": "2021-06-17",
+   "grade": "CONFIRMED",
+   "id": "EORG-2108",
+   "object": "Statement of No Change (LLC-12NC) filed 2021-06-17, doc 21-D05925, signed by Bruce Nidetz as Treasurer",
+   "predicate": "filing",
+   "source": "walt-area-census/fleet-entities/entities.md | §1",
+   "subject": "company:circle-r-ranch"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:circle-r-ranch",
+     "name": "Circle R Ranch",
+     "path": "graph/company/company-circle-r-ranch-2706d89b.json",
+     "edge_id": "edge:87adae75192838567dfd39e9ce7647c50dc0f614cc54870c2a05b850bb88fe3f",
+     "evidence_status": "CONFIRMED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

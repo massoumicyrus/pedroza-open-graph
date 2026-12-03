@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00210",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/c2/fact-r2eperm-00210-c2ee0429.md",
+ "json": "graph/fact/c2/fact-r2eperm-00210-c2ee0429.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c2/fact-r2eperm-00210-c2ee0429.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00210",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12858",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 8E-1 CORDES VINEYARD; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 25 ACRES; geometry calc_acres 23.74582191; crop GRAPE, WINE; location 3599 SODA CANYON RD; permit_num_site_id 28001918E-1; pk_permit 1304664; pk_site_id 14866877; version rows in service for this site: 5",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191' AND site_id='8E-1' (latest of 5 version rows, live fetch 2026-11-16)",
+  "subject": "site:8E-1-CORDES-VINEYARD",
+  "text": "site 8E-1 CORDES VINEYARD; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 25 ACRES; geometry calc_acres 23.74582191; crop GRAPE, WINE; location 3599 SODA CANYON RD; permit_num_site_id 28001918E-1; pk_permit 1304664; pk_site_id 14866877; version rows in service for this site: 5",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00210",
+   "object": "site 8E-1 CORDES VINEYARD; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 25 ACRES; geometry calc_acres 23.74582191; crop GRAPE, WINE; location 3599 SODA CANYON RD; permit_num_site_id 28001918E-1; pk_permit 1304664; pk_site_id 14866877; version rows in service for this site: 5",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191' AND site_id='8E-1' (latest of 5 version rows, live fetch 2026-11-16)",
+   "subject": "site:8E-1-CORDES-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:8E-1-CORDES-VINEYARD",
+     "name": "site:8E-1-CORDES-VINEYARD",
+     "path": "graph/site/site-8e-1-cordes-vineyard-cc90d51d.json",
+     "edge_id": "edge:5f5aa4f9c4ff573b06b02bc7547e671aa18ad459ffdc2402820d6e4c2f86a0ed",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

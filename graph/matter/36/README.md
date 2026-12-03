@@ -1,0 +1,58 @@
+# matter, group 36
+
+54 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2017-11-14-9a-732b1835-365b0524.md) `matter:2017-11-14-9a-732b1835`
+- [9:15 AM Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County meeting (see IHSS Minutes).](matter-2018-10-09-9c-9a73c4d8-3620a9c1.md) `matter:2018-10-09-9c-9a73c4d8`
+- [Approval of minutes from the October 15, 2024 regular meeting. (No Fiscal Impact)](matter-2024-10-29-24-934-4c2647f1-368968d7.md) `matter:2024-10-29-24-934-4c2647f1`
+- [Approve and authorize a Correction to Temporary Construction Easement Deed with Anna M. Baker, Melissa R. Baker, and Mercedes C. Baker, as Trustees of the Karen](matter-2024-03-12-24-372-d01205ac-363a4f07.md) `matter:2024-03-12-24-372-d01205ac`
+- [Approve creation of a capital improvement project (CIP), “Fuel Farm Improvement Project,” (PW24-30); approve Amendment No. 1 to Agreement No. 240127B with Round](matter-2024-07-09-24-1119-fe4b4e37-363f3a7b.md) `matter:2024-07-09-24-1119-fe4b4e37`
+- [Approve minutes from the September 17, 2024 meeting.](matter-2024-10-22-24-1788-04cc3fa7-3654db97.md) `matter:2024-10-22-24-1788-04cc3fa7`
+- [Commissioner Appreciation](matter-2013-03-19-hist-8573-da8ac260-36ed73da.md) `matter:2013-03-19-hist-8573-da8ac260`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION](matter-2019-12-10-15c-b4412e5c-36dd12e5.md) `matter:2019-12-10-15c-b4412e5c`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: John and Judy Ahmann, as individuals and Trustees of the Ahm](matter-2017-07-11-15a-26e430f6-36ab91ee.md) `matter:2017-07-11-15a-26e430f6`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2021-09-28-21-927-47db82df-3673521b.md) `matter:2021-09-28-21-927-47db82df`
+- [County Executive Officer requests adoption of a resolution establishing meeting dates that coincide with the meeting dates of the Napa County Board of Superviso](matter-2021-12-14-21-1359-26653ed0-36b86448.md) `matter:2021-12-14-21-1359-26653ed0`
+- [County Executive Officer requests authorization for out-of-state travel for](matter-2016-02-09-6q-a036863a-36ae7db2.md) `matter:2016-02-09-6q-a036863a`
+- [Director of Health and Human Services Agency (HHSA) requests adoption of a Resolution approving the County’s Mental Health Service Act (MHSA) Three-Year Plan fo](matter-2023-12-19-23-1993-d97fb842-36ec6b4a.md) `matter:2023-12-19-23-1993-d97fb842`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Agreement No. 230240B with TBH Management, LLC.](matter-2023-01-10-22-2118-c1dbe518-369a0540.md) `matter:2023-01-10-22-2118-c1dbe518`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Agreement No. 210083B Acceptance of a Real-time Allotment Awa](matter-2021-05-04-21-018-a4d980bb-36249587.md) `matter:2021-05-04-21-018-a4d980bb`
+- [Director of Housing and Intergovernmental Affairs to provide an update and seek discussion and possible direction on the Napa Pipe Development project.](matter-2015-06-09-10c-c47eaea5-3679253c.md) `matter:2015-06-09-10c-c47eaea5`
+- [Director of Human Resources and Director of Health and Human Services Agency (HHSA) request adoption of a Resolution amending the Departmental Allocation List f](matter-2022-03-01-22-434-88b6317d-36e43353.md) `matter:2022-03-01-22-434-88b6317d`
+- [Director of Human Resources requests adoption of a Resolution amending the Table and Index of Classes to reflect a salary increase for members of the Board of S](matter-2022-10-18-22-1498-dcfe4ac6-369fd812.md) `matter:2022-10-18-22-1498-dcfe4ac6`
+- [Director of Library Services and Community Outreach requests authorization to accept a donation from the Napa County Library Foundation for $60,000, and for the](matter-2015-04-14-6a-7097d290-36c8bced.md) `matter:2015-04-14-6a-7097d290`
+- [Director of Planning, Building and Environmental Services requests direction regarding the Planning Commission's consideration of the Agricultural Protection Ad](matter-2015-09-15-10c-86a39a50-36428f8e.md) `matter:2015-09-15-10c-86a39a50`
+- [Director of Planning, Building and Environmental Services to present information regarding updated Napa County Road and Street Standards incorporating the Calif](matter-2016-02-02-9d-2de2396c-36041ad5.md) `matter:2016-02-02-9d-2de2396c`
+- [Director of Public Works requests approval of a Budget Transfer increasing appropriations by $30,000 in Landscaping Services (Fund 2850, Org 2850000, Object 523](matter-2023-02-28-23-0264-a538602c-36f341ec.md) `matter:2023-02-28-23-0264-a538602c`
+- [Director of Public Works requests authorization for the](matter-2016-03-08-6p-1464332c-3642460a.md) `matter:2016-03-08-6p-1464332c`
+- [Director of Public Works requests award of the contract for the "Napa County Hall of Justice Third Floor Cell Repairs Project," PW 15-15B, to Art’s Construction](matter-2016-01-05-6e-7d997421-361092bb.md) `matter:2016-01-05-6e-7d997421`
+- [Director of Public Works requests the following actions regarding on-call architectural services needed for the operations and maintenance of its various facili](matter-2022-05-03-22-690-9535d904-36f794f8.md) `matter:2022-05-03-22-690-9535d904`
+- [Director of Public Works requests the following actions regarding the 2022 Annual County Bridge Repairs Project: 1. Approval to create a new Roads CIP Project f](matter-2022-06-07-22-1083-7419c994-36ca3ab6.md) `matter:2022-06-07-22-1083-7419c994`
+- [FRANCHISES' STATUS DISCUSSION AND POSSIBLE ACTION: Agency Manager and Company to provide an update concerning the implementation of franchises' activities.](matter-2024-06-24-24-992-46ae0094-365c46cf.md) `matter:2024-06-24-24-992-46ae0094`
+- [Interim County Executive Officer requests approval of and authorization for the Chair to sign Agreement No. 240063B with Workforce Development Board of Solano C](matter-2023-06-27-23-1192-73ed2f4b-368b3b94.md) `matter:2023-06-27-23-1192-73ed2f4b`
+- [matter:2015-03-03-9E](matter-2015-03-03-9e-3689bd4d.md) `matter:2015-03-03-9E`
+- [matter:2015-04-07-3A](matter-2015-04-07-3a-363a5f03.md) `matter:2015-04-07-3A`
+- [matter:2015-06-02-6b-64593b2c](matter-2015-06-02-6b-64593b2c-36c5ad38.md) `matter:2015-06-02-6b-64593b2c`
+- [matter:2015-08-25-6i-e85abd65](matter-2015-08-25-6i-e85abd65-3699bd95.md) `matter:2015-08-25-6i-e85abd65`
+- [matter:2016-06-07-9C](matter-2016-06-07-9c-368a4e81.md) `matter:2016-06-07-9C`
+- [matter:2016-09-20-11A](matter-2016-09-20-11a-3666db19.md) `matter:2016-09-20-11A`
+- [matter:2016-10-04-9E](matter-2016-10-04-9e-362bc5f6.md) `matter:2016-10-04-9E`
+- [matter:2017-02-07-6Q](matter-2017-02-07-6q-365e094a.md) `matter:2017-02-07-6Q`
+- [matter:2017-06-06-9E](matter-2017-06-06-9e-363f1cf7.md) `matter:2017-06-06-9E`
+- [matter:2017-11-21-6K](matter-2017-11-21-6k-36be93bd.md) `matter:2017-11-21-6K`
+- [matter:2018-05-18-6H](matter-2018-05-18-6h-36b2e32e.md) `matter:2018-05-18-6H`
+- [matter:2018-11-13-6O](matter-2018-11-13-6o-3655ef09.md) `matter:2018-11-13-6O`
+- [matter:2019-05-21-6A](matter-2019-05-21-6a-36252bcb.md) `matter:2019-05-21-6A`
+- [matter:2019-07-23-6E](matter-2019-07-23-6e-36a592cc.md) `matter:2019-07-23-6E`
+- [matter:2019-10-08-6U](matter-2019-10-08-6u-36c7c7ba.md) `matter:2019-10-08-6U`
+- [matter:2020-03-10-9F](matter-2020-03-10-9f-360d92ca.md) `matter:2020-03-10-9F`
+- [matter:2020-05-19-6v-d9d225f5](matter-2020-05-19-6v-d9d225f5-3614f895.md) `matter:2020-05-19-6v-d9d225f5`
+- [matter:2020-11-17-6D](matter-2020-11-17-6d-3658eb3a.md) `matter:2020-11-17-6D`
+- [matter:2021-06-08-21-247-6f7e71e1](matter-2021-06-08-21-247-6f7e71e1-366dd4bc.md) `matter:2021-06-08-21-247-6f7e71e1`
+- [matter:2021-09-14-21-849-dfd23649](matter-2021-09-14-21-849-dfd23649-3628cb33.md) `matter:2021-09-14-21-849-dfd23649`
+- [matter:2022-03-01-22-331-cd5751b5](matter-2022-03-01-22-331-cd5751b5-36b5c4cf.md) `matter:2022-03-01-22-331-cd5751b5`
+- [matter:2023-04-04-23-0566](matter-2023-04-04-23-0566-36f2a467.md) `matter:2023-04-04-23-0566`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer](matter-2024-12-17-24-1957-276eba2b-3624cb24.md) `matter:2024-12-17-24-1957-276eba2b`
+- [PUBLIC HEARING 9:00 AM (County Service Area No. 3) Director of Public Works requests the following actions relating to County Service Area No. 3 (CSA No. 3) - F](matter-2022-06-07-22-849-89a78011-36bdb3b1.md) `matter:2022-06-07-22-849-89a78011`
+- [SET MATTER 8:00 AM PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Public Works](matter-2023-02-07-23-0193-8072dcfb-369a7f5f.md) `matter:2023-02-07-23-0193-8072dcfb`
+- [SET MATTER 9:15 A.M. (Presentation by County Fire Chief, Sheriff and Risk/Emergency Services Manager) County Fire Chief, Sheriff and Risk/Emergency Services Man](matter-2022-06-07-22-975-aacb3c06-36978797.md) `matter:2022-06-07-22-975-aacb3c06`

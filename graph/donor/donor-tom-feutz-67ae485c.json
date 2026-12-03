@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:tom-feutz",
+ "type": "donor",
+ "name": "Tom Feutz",
+ "md": "graph/donor/donor-tom-feutz-67ae485c.md",
+ "json": "graph/donor/donor-tom-feutz-67ae485c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-tom-feutz-67ae485c.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:tom-feutz",
+  "kind": "donor",
+  "name": "Tom Feutz",
+  "props": {
+   "note": "Senate committee donor (may duplicate a county donor object if name slug differs — reconciled in lanes pass)",
+   "occupation_employer": "RETIRED / N/A"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:883",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:c814b46de7a0932671f7865dc51ee64902f9085cccf97fe416633a8dafb4b4a8",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:916d10ae69c71a6149da4aea098d7c927da703429de108d389ee64ca247da655",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:F191",
+     "name": "gave_to_senate_committee_total",
+     "path": "graph/fact/31/fact-f191-3159327c.json",
+     "edge_id": "edge:843ee9f3bedf35cafd8279da0936bbdad3c377fece08b7c47f1c1ae33baf5d04",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

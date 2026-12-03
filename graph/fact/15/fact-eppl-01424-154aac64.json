@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01424",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/15/fact-eppl-01424-154aac64.md",
+ "json": "graph/fact/15/fact-eppl-01424-154aac64.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/15/fact-eppl-01424-154aac64.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01424",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9785",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Analytical Environmental Services",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:nasym-afsair rel=officer_of dst=analytical-environmental-services",
+  "subject": "person:nasym-afsari",
+  "text": "officer_of -> Analytical Environmental Services",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01424",
+   "object": "officer_of -> Analytical Environmental Services",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:nasym-afsair rel=officer_of dst=analytical-environmental-services",
+   "subject": "person:nasym-afsair"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:nasym-afsari",
+     "name": "Nasym Afsari",
+     "path": "graph/person/f3/person-nasym-afsari-f34e5d27.json",
+     "edge_id": "edge:6943fe102c065fb9b5b51e62cfe0128ad1f0eb032dbecce00d9ab745d8930106",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

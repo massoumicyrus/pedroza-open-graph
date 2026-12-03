@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "U.S. Attorney's Office for the Northern District of California",
+ "type": "entity",
+ "name": "U.S. Attorney's Office for the Northern District of California",
+ "md": "graph/entity/u-s-attorney-s-office-for-the-northern-district-of-californi-271ee910.md",
+ "json": "graph/entity/u-s-attorney-s-office-for-the-northern-district-of-californi-271ee910.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/entity/u-s-attorney-s-office-for-the-northern-district-of-californi-271ee910.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "U.S. Attorney's Office for the Northern District of California",
+  "kind": "entity",
+  "name": "U.S. Attorney's Office for the Northern District of California",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9383",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "entity",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "component office": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:u-s-department-of-justice",
+     "name": "U.S. Department of Justice",
+     "path": "graph/agency/agency-u-s-department-of-justice-272ab9fa.json",
+     "edge_id": "edge:218ed601678df700855dc12eb11580eb7a0bfb01f6f2e4f83e411cd81391f4ad",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "prosecuting office presenting matters to the San Francisco federal grand jury": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "body:federal-grand-jury-san-francisco",
+     "name": "Federal grand jury (San Francisco)",
+     "path": "graph/body/body-federal-grand-jury-san-francisco-68a32177.json",
+     "edge_id": "edge:bac92226e87dc3b6b397ac0fb45e5d055536ab2ed34a8c37f3ce0a304e72b02f",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ }
+}

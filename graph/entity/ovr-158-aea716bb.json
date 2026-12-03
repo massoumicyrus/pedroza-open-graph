@@ -1,0 +1,77 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "OVR-158",
+ "type": "entity",
+ "name": "OVR-158",
+ "md": "graph/entity/ovr-158-aea716bb.md",
+ "json": "graph/entity/ovr-158-aea716bb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/entity/ovr-158-aea716bb.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "OVR-158",
+  "kind": "entity",
+  "name": "OVR-158",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6763",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "entity",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Senate Finance",
+     "name": "Senate Finance",
+     "path": "graph/entity/senate-finance-dc946093.json",
+     "edge_id": "edge:20465b9873fc9e5c184277cf9fc54e6dc25b4b4f5509753c3c18bf62f17b432f",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EOVR-F0323",
+     "name": "holds_role",
+     "path": "graph/fact/6d/fact-eovr-f0323-6dfbdc11.json",
+     "edge_id": "edge:f523393940251300532fbad8565a571f3f8e7090509e81f2187edadd8467a39a",
+     "evidence_status": "INVENTORY-VERIFIED-2026-11-14"
+    },
+    {
+     "id": "fact:EOVR-F0324",
+     "name": "published_intake_route",
+     "path": "graph/fact/0c/fact-eovr-f0324-0ced2bd3.json",
+     "edge_id": "edge:05000bde27bea38b81a6e0f835aa42d4e873c9527c58e8f9fcd90b56a574cde2",
+     "evidence_status": "INVENTORY-VERIFIED-2026-11-14"
+    },
+    {
+     "id": "fact:R2EOVR-00009",
+     "name": "holds_role",
+     "path": "graph/fact/f0/fact-r2eovr-00009-f039060f.json",
+     "edge_id": "edge:4620ea9cbdeef2266be88faff8875c767370d2024b23762e6420f45a89f323e6",
+     "evidence_status": "DOCUMENTED"
+    },
+    {
+     "id": "fact:R2EOVR-00050",
+     "name": "subcommittee_assignment",
+     "path": "graph/fact/a5/fact-r2eovr-00050-a5d48cce.json",
+     "edge_id": "edge:1d3f442069901c75f1725f7eef8eb40a9e24422cfe6a4c8c707bf66d7d1ad7ee",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ }
+}

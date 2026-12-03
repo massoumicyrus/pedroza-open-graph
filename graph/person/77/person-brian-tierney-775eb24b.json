@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:brian-tierney",
+ "type": "person",
+ "name": "Brian Tierney",
+ "md": "graph/person/77/person-brian-tierney-775eb24b.md",
+ "json": "graph/person/77/person-brian-tierney-775eb24b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/77/person-brian-tierney-775eb24b.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:brian-tierney",
+  "kind": "person",
+  "name": "Brian Tierney",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9897",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:amr",
+     "name": "AMR Holdings, Inc. / American Medical Response West",
+     "path": "graph/organization/e1/org-amr-e1e961e4.json",
+     "edge_id": "edge:4bdbd97b3f91d9c09ba8d089b4501eec7cdf9ded6c412273c6d02bd2e11e1018",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01102",
+     "name": "officer_of",
+     "path": "graph/fact/d4/fact-eppl-01102-d43f4579.json",
+     "edge_id": "edge:66b472bc7fd54ebb17448ea5c2895180958456b3ac34602d2dbe7dc9672c4f38",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01103",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/10/fact-eppl-01103-101d6de2.json",
+     "edge_id": "edge:1d0866db9f886cc48e82c623a89bdc4814a27532d62b06369bd93ac33ab70a8d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1393",
+     "name": "officer_of",
+     "path": "graph/fact/a3/fact-f-s1393-a3112d4e.json",
+     "edge_id": "edge:1abfce66eb657dd0750d57b30982bc32c44190e8f99c9acd8618a0300d1884f6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1394",
+     "name": "officer_of",
+     "path": "graph/fact/3a/fact-f-s1394-3a7a5243.json",
+     "edge_id": "edge:476646588bedc31bedc0ec72b2e2fc0a9ed9e0cc62a9034b05b15387d228573f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

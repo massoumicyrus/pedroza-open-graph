@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01089",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/8e/fact-eppl-01089-8e168a61.md",
+ "json": "graph/fact/8e/fact-eppl-01089-8e168a61.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8e/fact-eppl-01089-8e168a61.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01089",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9450",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Silver Oak Cellars",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:michael-yosowitz rel=officer_of dst=org:silver-oak",
+  "subject": "person:michael-yosowitz",
+  "text": "officer_of -> Silver Oak Cellars",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01089",
+   "object": "officer_of -> Silver Oak Cellars",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:michael-yosowitz rel=officer_of dst=org:silver-oak",
+   "subject": "person:michael-yosowitz"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:michael-yosowitz",
+     "name": "Michael Yosowitz",
+     "path": "graph/person/1f/person-michael-yosowitz-1fb4fac3.json",
+     "edge_id": "edge:e0cbb702c463573e42dda379eef7c1fa98bd83dd29fa63181f3c2f5b1404bf8d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,113 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:city-of-napa:26-644",
+ "type": "public_records_request",
+ "name": "Public records request 26-644",
+ "md": "graph/public_records_request/request-city-of-napa-26-644-b8a1b24a.md",
+ "json": "graph/public_records_request/request-city-of-napa-26-644-b8a1b24a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-city-of-napa-26-644-b8a1b24a.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "City of Napa",
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-16T07:52:32.669Z",
+  "events": [
+   {
+    "at": "2026-11-13T23:23:25.000Z",
+    "correspondence_id": "correspondence:gmail:1a1d7391a851411d",
+    "source_id": "gmail:primary:1a1d7391a851411d",
+    "type": "agency_submission_receipt"
+   }
+  ],
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:52.447Z",
+    "previous_hash": "7c24e47243a1068492a7efa74b221dd3a498e3473d78886641d802cc08742dcb",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:05:51.357Z",
+    "previous_hash": "af54acea6d477d57d3401d47101d1ff24768d736d85bb5348f60de2d82d13459",
+    "reason": "Complete the self-explaining owner request and agency request register."
+   }
+  ],
+  "id": "request:city-of-napa:26-644",
+  "latest_observed_state": "Submitted — agency receipt verified",
+  "latest_status_at": "2026-11-13T23:23:25.000Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a1d7391a851411d",
+  "latest_status_evidence_ids": [],
+  "original_text": [],
+  "provenance": [
+   {
+    "locator": "Observed sent message or agency receipt; source correspondence linked separately",
+    "source_id": "correspondence:gmail:1a1d7391a851411d"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1d7391a851411d",
+    "evidence_status": "source_reported",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "released_document_ids": [],
+  "request_label_kind": "agency_tracking_number",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_status": "receipt_only_exact_scope_unverified",
+  "status_reconciled_at": "2026-11-16T07:53:52.263Z",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1d7391a851411d"
+  ],
+  "submission_state": "agency_receipt_verified",
+  "title": "Public records request 26-644",
+  "tracking_id": "26-644",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:7ac2567d24dfc4715306865ec0abfcc78b1826b07e38567d301eb265a9aa75cb",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1d7391a851411d",
+     "name": "Your City of Napa public records request #26-644 has been submitted.",
+     "path": "graph/agency_submission_receipt/correspondence-gmail-1a1d7391a851411d-7b7571eb.json",
+     "edge_id": "edge:72208469bfabf8fdf09a29d2676c8d043bbe5cc2d55f5c8abab4cf8b10c6cfee",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:a672c7c3892e9515fcb8b9725dfb185334b582952ab1e0190691e1a21835ed3c",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

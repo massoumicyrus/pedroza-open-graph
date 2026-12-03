@@ -1,0 +1,107 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "decision-2019-fbo-rfp",
+ "type": "decision",
+ "name": "Second-FBO RFP released (Aug 29, 2019) for 10-acre, 30-year leasehold",
+ "md": "graph/decision/decision-2019-fbo-rfp-df25757e.md",
+ "json": "graph/decision/decision-2019-fbo-rfp-df25757e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/decision/decision-2019-fbo-rfp-df25757e.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "decision-2019-fbo-rfp",
+  "kind": "decision",
+  "name": "Second-FBO RFP released (Aug 29, 2019) for 10-acre, 30-year leasehold",
+  "props": {
+   "date": "2019-08-29",
+   "edges": [
+    {
+     "rel": "decided_by",
+     "to": "agency-napa-county-board-of-supervisors"
+    },
+    {
+     "rel": "reported_by_staff",
+     "to": "person-liz-habkirk"
+    },
+    {
+     "rel": "succeeded_by",
+     "to": "decision-2019-21-fbo-rfp-undermined"
+    }
+   ],
+   "population_file": "population/06-airport-infrastructure.jsonl",
+   "priority_score": 58,
+   "process_basis": "Competitive on paper: voluntary tour Sept 25, 2019, mandatory pre-proposal conference Nov 13, 2019, proposals due March 27, 2020 (later extended to July 17, 2020). But the RFP was designed so the incumbent would take the East leasehold while the 'winner' took the West, and the County simultaneously negotiated with the incumbent (Lynx) - the competitive frame and the parallel negotiation are both in the Aug 27, 2019 board letter",
+   "sources": [
+    "https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/8-27-2019/9D.pdf",
+    "https://bjtonline.com/business-jet-news/california-airport-seeks-to-add-second-fbo"
+   ],
+   "value_basis": "RFP materials: minimum capital investment requirement of $34,000 per acre per year, approx. $10M outlay (Habkirk to Business Jet Traveler); winning leasehold ultimately folded into the >$130M two-FBO program",
+   "verification": "sourced"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1510",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "decision",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-board-of-supervisors",
+     "name": "Napa County Board of Supervisors",
+     "path": "graph/organization/3f/agency-napa-county-board-of-supervisors-3f43a9b1.json",
+     "edge_id": "edge:4a8e9886f2df80088f9dfb7a04ce7275e261a6a2b23c2244543ca16af80c89c9",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "reported_by_staff": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-liz-habkirk",
+     "name": "Liz (Elizabeth) Habkirk (Deputy Director of Public Works - General Services)",
+     "path": "graph/person/99/person-liz-habkirk-990d41e2.json",
+     "edge_id": "edge:70f9d3f0b5f970d0b0d504da9a059b4b26a5b175bc092134fc25f6ca924f66e1",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "succeeded_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2019-21-fbo-rfp-undermined",
+     "name": "Second-FBO RFP process (2019-2021): no award, found 'undermined' by Civil Grand Jury",
+     "path": "graph/decision/decision-2019-21-fbo-rfp-undermined-35b27a96.json",
+     "edge_id": "edge:ae25c61688bb9601776914c8c69043be6cf4eb68d6b2ca8f8af9a987b5232dbc",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "reported_by_staff": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-liz-habkirk",
+     "name": "Liz (Elizabeth) Habkirk (Deputy Director of Public Works - General Services)",
+     "path": "graph/person/99/person-liz-habkirk-990d41e2.json",
+     "edge_id": "edge:4eedf1d1b67b5db97d26cad4bd8b7a71cee55d179945bb71c3647749b8183c8c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

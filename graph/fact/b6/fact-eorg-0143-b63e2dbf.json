@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0143",
+ "type": "fact",
+ "name": "entity_number",
+ "md": "graph/fact/b6/fact-eorg-0143-b63e2dbf.md",
+ "json": "graph/fact/b6/fact-eorg-0143-b63e2dbf.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b6/fact-eorg-0143-b63e2dbf.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0143",
+  "name": "entity_number",
+  "observed_at": "1996-10-28",
+  "predicate": "entity_number",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4753",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "199630210024",
+  "src": "https://www.bizapedia.com/dunn-vineyards-llc.html | objects.jsonl id=company:dunn-vineyards props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:dunn-vineyards",
+  "text": "199630210024",
+  "type": "fact",
+  "value": {
+   "date": "1996-10-28",
+   "grade": "LEAD",
+   "id": "EORG-0143",
+   "object": "199630210024",
+   "predicate": "entity_number",
+   "source": "https://www.bizapedia.com/dunn-vineyards-llc.html | objects.jsonl id=company:dunn-vineyards props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:dunn-vineyards"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:dunn-vineyards",
+     "name": "Dunn Vineyards",
+     "path": "graph/company/company-dunn-vineyards-4c407674.json",
+     "edge_id": "edge:cfc03b64bcc4d31a4dfd3a458f17f938d66b651244766980df99be46dbd78ba6",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

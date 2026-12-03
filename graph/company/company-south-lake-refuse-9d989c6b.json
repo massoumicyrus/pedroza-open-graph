@@ -1,0 +1,251 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:south-lake-refuse",
+ "type": "company",
+ "name": "South Lake Refuse Company, LLC (SLRC)",
+ "md": "graph/company/company-south-lake-refuse-9d989c6b.md",
+ "json": "graph/company/company-south-lake-refuse-9d989c6b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-south-lake-refuse-9d989c6b.json",
+ "aliases": [
+  "company:south-lake-refuse-llc",
+  "org:south-lake-refuse"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:south-lake-refuse",
+  "kind": "company",
+  "name": "South Lake Refuse Company, LLC (SLRC)",
+  "props": {
+   "_sources": [
+    "laneE"
+   ],
+   "merged_alias_ids": [
+    "company:south-lake-refuse-llc",
+    "org:south-lake-refuse"
+   ],
+   "note": "NEW. Lake County's contracted hauler for unincorporated central/southern Lake County for nearly 30 years; Christy Pestoni was its COO; sold to Waste Connections (consent memo Nov 8, 2022; closed in WCN's 2023 deal year).",
+   "props": {
+    "agent_address": "2710 GATEWAY OAKS DRIVE, SACRAMENTO, CA, 95833",
+    "agent_name": "CORPORATION SERVICE COMPANY WHICH WILL DO BUSINESS IN CALIFORNIA AS CSC - LAWYERS INCORPORATING SERV",
+    "formation_date": "1999-07-30",
+    "mailing_address": "",
+    "managers_members_officers": "RONALD J MITTELSTAEDT",
+    "principal_address": "3 WATERWAY SQUARE PLACE, SUITE 110, THE WOODLANDS, TX, 77380",
+    "sos_entity_number": "199921510033",
+    "sos_entity_type": "Limited Liability Company",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND-VARIANT",
+    "sos_source_url": "https://www.bizapedia.com/south-lake-refuse-company-llc.html",
+    "sos_status": "Active"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1490",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "capital_advances_with": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clover-flat-landfill-inc",
+     "name": "Clover Flat Landfill, Inc. (incl. Clover Flat Resource Recovery Park)",
+     "path": "graph/company/company-clover-flat-landfill-inc-361636b6.json",
+     "edge_id": "edge:f14b2cb2707deb836b9d03ac256345bdba1cd221387357ccabcb5357e9be4b7e",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "coo": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:christy-pestoni",
+     "name": "Christy Pestoni",
+     "path": "graph/person/9f/person-christy-pestoni-9f5ce7cc.json",
+     "edge_id": "edge:a359c2013f3145c39453df59d6a3bd459674ae3dc8f8fc4b6aa7a9a2cc61c604",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "flagged_for_resolution": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "resolution-task:south-lake-refuse",
+     "name": "resolution-task:south-lake-refuse",
+     "path": "graph/resolution_task/resolution-task-south-lake-refuse-5c119493.json",
+     "edge_id": "edge:0e988265f3fdc68daab1dbc8cfce0282ef45c99b0bb17924e9d57038a05eba7a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "sold_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:waste-connections",
+     "name": "Waste Connections, Inc. / Waste Connections US, Inc.",
+     "path": "graph/company/company-waste-connections-318a0cb2.json",
+     "edge_id": "edge:de5f333013578c1c0776d042a1a968a9fc1db6232cc6e3ae93c52b68763e5c13",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 14,
+   "listed": 14,
+   "items": [
+    {
+     "id": "fact:AT01-F375",
+     "name": "collision_flag",
+     "path": "graph/fact/80/fact-at01-f375-80ee35cc.json",
+     "edge_id": "edge:32226a9cb4b52d59bc686bc58561d868be01413a91eb7a3bd59c72b34ee4aacc",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EORG-1126",
+     "name": "entity_number",
+     "path": "graph/fact/9f/fact-eorg-1126-9f94d7ca.json",
+     "edge_id": "edge:5c5eef1f2e9de6b6acdafb96f114842e90ee161c90ff1c636964c29ac1e9c211",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1127",
+     "name": "sos_status",
+     "path": "graph/fact/13/fact-eorg-1127-1317ac2f.json",
+     "edge_id": "edge:413d66cc859dbd93a8c8f9752e89615e856272ab69e8f889af90c72063865a6d",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1128",
+     "name": "entity_type",
+     "path": "graph/fact/7b/fact-eorg-1128-7b3bbc71.json",
+     "edge_id": "edge:64a071fa83c85856f8024215b092889e22e688cace06605a8e12c109fa9750fc",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1129",
+     "name": "formation_date",
+     "path": "graph/fact/3c/fact-eorg-1129-3cca1567.json",
+     "edge_id": "edge:7341bea4f15bf8c1c4b491a6ba90d25df22f6ea1ec23798072b6a06f599ed7c3",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1130",
+     "name": "principal_address",
+     "path": "graph/fact/e8/fact-eorg-1130-e82391ef.json",
+     "edge_id": "edge:49480c2edf1691a0b155835c1742fe0e87b10aec94def0f03d5aa6f4a0b64ba5",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1131",
+     "name": "agent_for_service",
+     "path": "graph/fact/09/fact-eorg-1131-09362b53.json",
+     "edge_id": "edge:cbb3f234c9754a604a9e60059c4bb20eb7b97cb410f3d73022939fb412d00e06",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1132",
+     "name": "agent_address",
+     "path": "graph/fact/70/fact-eorg-1132-70954d1b.json",
+     "edge_id": "edge:37471a50873c33eba1439f71bf62f0ade7d6f07cc1452d9dd48d6572a93fdef2",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1677",
+     "name": "sos_entity_number",
+     "path": "graph/fact/6d/fact-f-s1677-6d844f1e.json",
+     "edge_id": "edge:0bcf3bb31414ad463dfffad5c74f103844ddf78f36594658134f6735a23fef9a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1678",
+     "name": "sos_status",
+     "path": "graph/fact/67/fact-f-s1678-67353a06.json",
+     "edge_id": "edge:2fcd5f1fd3a8b58f40773dc968fa80412ca9cd004b09e86e2f151c55cf9a0062",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1679",
+     "name": "formation_date",
+     "path": "graph/fact/f6/fact-f-s1679-f652191d.json",
+     "edge_id": "edge:ad10db8a3f33f2bbf649bc7f980904617d56da4db846542fd56639a28907e034",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1680",
+     "name": "principal_address",
+     "path": "graph/fact/84/fact-f-s1680-8464aeb5.json",
+     "edge_id": "edge:17b377abc0c6296752b8230d13c8cc1f1f630482b8c6fe5a510209db58895e63",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00274",
+     "name": "abc_license_search",
+     "path": "graph/fact/38/fact-vm16-lanea-00274-38012ba2.json",
+     "edge_id": "edge:ae96968358d2cb06b51161a020e8c68ef932a4fb3c7a86809bf8d93ea5eca4a8",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-00277",
+     "name": "abc_license_search",
+     "path": "graph/fact/7b/fact-vm16-lanea-00277-7b7a8095.json",
+     "edge_id": "edge:6364b1c26831e03cb92126a81aa69de1c92467213fca63468c0d65e84724bbc8",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:ronald-j-mittelstaedt",
+     "name": "Ronald J. Mittelstaedt",
+     "path": "graph/person/73/person-ronald-j-mittelstaedt-736eea46.json",
+     "edge_id": "edge:06b9191d5d626d86080fb2269b72d71fbbfb1483e9d5947f441218540fc8f1de",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "operational_control_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:lake-county-waste-solutions",
+     "name": "Lake County Waste Solutions Inc. (LCWS)",
+     "path": "graph/company/company-lake-county-waste-solutions-a1d8dff5.json",
+     "edge_id": "edge:7653979619c7addb8784e0730f4372cec8e7393439d753d121530d93850d2488",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:corporation-service-company-which-will-do-business-in-california-as-csc-lawyers-incorporating-serv",
+     "name": "Corporation Service Company Which Will Do Business In California As Csc - Lawyers Incorporating Serv",
+     "path": "graph/company/company-corporation-service-company-which-will-do-business-i-f2e8732a.json",
+     "edge_id": "edge:6abe963ce515718a1570bc7984167a057cbdbf240430df8f4b1ccf2624e76be7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:6a2541f968ebafcf",
+ "type": "fact",
+ "name": "One operating nonprofit under successive names: the County's 2015-01-06 agreement names Community Health Clinic Ole, Inc.; the same organization is Clinic Ole, ",
+ "md": "graph/fact/23/fact-6a2541f968ebafcf-23458d9a.md",
+ "json": "graph/fact/23/fact-6a2541f968ebafcf-23458d9a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/23/fact-6a2541f968ebafcf-23458d9a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "verified_primary_record",
+  "id": "fact:6a2541f968ebafcf",
+  "locator": "Napa County BOS agenda letter, 2015-01-06, item 6F (Community Health Clinic Ole agreement, $25,000)",
+  "name": "One operating nonprofit under successive names: the County's 2015-01-06 agreement names Community Health Clinic Ole, Inc.; the same organization is Clinic Ole, ",
+  "observed_at": "2026-11-11T07:18:27.000Z",
+  "predicate": "name_chain_identity",
+  "provenance": [
+   {
+    "locator": "records/fact:6a2541f968ebafcf",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:6a2541f968ebafcf",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "quote": "agreement with Community Health Clinic Ole, Inc., for a maximum of $25,000, to facilitate the Operation Access Initiative in Napa County",
+  "source_date": "2015-01-06",
+  "source_ids": [],
+  "source_versions": {
+   "archive-v8": "sha256:0341ff711792616c1c17e3e1e87033198be4cac6a6d1aeb6126e96dc4a3ba520",
+   "build-v9": "sha256:0341ff711792616c1c17e3e1e87033198be4cac6a6d1aeb6126e96dc4a3ba520"
+  },
+  "src": "https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/1-6-2015/6F.pdf",
+  "subject": "organization:olehealth.org",
+  "text": "One operating nonprofit under successive names: the County's 2015-01-06 agreement names Community Health Clinic Ole, Inc.; the same organization is Clinic Ole, then OLE Health, and after the CommuniCare merger OLE Health dba CommuniCare OLE (2025 Yolo County agreement) — legal filer EIN 23-7221695. OLE Health Foundation (EIN 68-0149424) and OLE Health NMTC (EIN 81-5395044) are distinct affiliated entities and are not merged into it.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:olehealth.org",
+     "name": "OLE Health",
+     "path": "graph/organization/da/organization-olehealth-org-da4f382b.json",
+     "edge_id": "edge:29d361e4040212a1fe5a3cfa0c919bfa8840b58c83b0ab37dcbaa6e3f502049a",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:013118bf22e7b2feb4772043e20913ce3484908b89b87320cfaa4edf70ef2aac",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:0341ff711792616c1c17e3e1e87033198be4cac6a6d1aeb6126e96dc4a3ba520",
+     "name": "Source content 0341ff711792",
+     "path": "graph/source_content/22/sha256-0341ff711792616c1c17e3e1e87033198be4cac6a6d1aeb6126e9-22fc916b.json",
+     "edge_id": "edge:5893f51c1045aab9d75eb3ba86f7f3f50aa48452848dee141e52fc525733170a",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:4bf7fd1c169bf16150ad39d2c1fef506ac7428084b4c49fad3f756bc4c34f236",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

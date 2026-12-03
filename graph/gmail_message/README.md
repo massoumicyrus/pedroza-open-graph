@@ -1,0 +1,159 @@
+# Type: gmail_message
+
+155 objects.
+
+- [(Document Released to Requester) Napa County public records request #26-1541](source-mail-0-1a1d14002c006dc9-05109788.md) `source:mail:0:1a1d14002c006dc9`
+- [(Document Released to Requester) Napa County public records request #26-1547](source-mail-0-1a1d122fad0ed94c-8b2d6f8c.md) `source:mail:0:1a1d122fad0ed94c`
+- [(Document Released to Requester) Napa County public records request #26-1556](source-mail-0-1a1d62030d172b43-3e29134b.md) `source:mail:0:1a1d62030d172b43`
+- [(Document Released to Requester) Napa County public records request #26-1556](source-mail-0-1a1d620553a8bdaf-ffe01c91.md) `source:mail:0:1a1d620553a8bdaf`
+- [(Document Released to Requester) Napa County public records request #26-1556](source-mail-0-1a1d62087dd749ca-970e3514.md) `source:mail:0:1a1d62087dd749ca`
+- [(External Message Added) Napa County public records request #26-1527](source-mail-0-1a1d11fe5f761bf8-1b5b01e7.md) `source:mail:0:1a1d11fe5f761bf8`
+- [(External Message Added) Napa County public records request #26-1544](source-gmail-message-1a1d6a8881db7e6f-ca8b56bf.md) `source:gmail:message:1a1d6a8881db7e6f`
+- [(External Message Added) Napa County public records request #26-1597](source-gmail-message-1a1d698989f91033-86d7bd9a.md) `source:gmail:message:1a1d698989f91033`
+- [(Test) Request for written confirmation of receipt — City of Napa and Napa County public records requests](source-mail-0-1a1d5ba6df572479-a09b9aa2.md) `source:mail:0:1a1d5ba6df572479`
+- [(Test) Request for written confirmation of receipt — City of Napa and Napa County public records requests](source-mail-1-1a1d5ba79f09ecea-e9680f00.md) `source:mail:1:1a1d5ba79f09ecea`
+- [Acknowledgment of Public Records Act Request – Tracking No. PRR-2026-113](source-mail-0-1a1d62772ee33d38-f311486e.md) `source:mail:0:1a1d62772ee33d38`
+- [Agency acknowledgment for 26-1604](source-gmail-message-1a1d729f2e1da848-d05f9b3b.md) `source:gmail:message:1a1d729f2e1da848`
+- [Agency acknowledgment for 26-1605](source-gmail-message-1a1d72a81d1c989e-cd918319.md) `source:gmail:message:1a1d72a81d1c989e`
+- [Agency acknowledgment for 26-1606](source-gmail-message-1a1d72ad5b8218d3-a72683cc.md) `source:gmail:message:1a1d72ad5b8218d3`
+- [Agency acknowledgment for 26-1607](source-gmail-message-1a1d72b2b7e7f289-953aa744.md) `source:gmail:message:1a1d72b2b7e7f289`
+- [Agency acknowledgment for 26-639](source-gmail-message-1a1d72a3543383d0-2c6bd02a.md) `source:gmail:message:1a1d72a3543383d0`
+- [Agency acknowledgment for 26-640](source-gmail-message-1a1d72a9819dcd7b-97bfc646.md) `source:gmail:message:1a1d72a9819dcd7b`
+- [Agency acknowledgment for 26-641](source-gmail-message-1a1d72aed62eefe3-16c2dda7.md) `source:gmail:message:1a1d72aed62eefe3`
+- [Agency acknowledgment for 26-642](source-gmail-message-1a1d72b5754c485c-e704040f.md) `source:gmail:message:1a1d72b5754c485c`
+- [Alfredo Pedroza canonical JSON — 2026-11-11.1](source-mail-0-1a1ca729722a9946-aebed16e.md) `source:mail:0:1a1ca729722a9946`
+- [Archive lookup — April 3, 2022 Napa Valley Register print edition (Murray-Archive)](source-gmail-message-1a1d71d30d0d8be2-ace67fcb.md) `source:gmail:message:1a1d71d30d0d8be2`
+- [Automatic reply: California Public Records Act request PX-10 — MTC and BAHFA action, allocation and grant records](source-mail-0-1a1d58ca0cb2d7b7-f8b00ba5.md) `source:mail:0:1a1d58ca0cb2d7b7`
+- [Automatic reply: California Public Records Act request PX-11 — Pedroza ABAG service and RHNA action records](source-mail-0-1a1d58bb9feda1e4-2997f79b.md) `source:mail:0:1a1d58bb9feda1e4`
+- [California Public Records Act request PX-01 — Clover Flat and Upper Valley Disposal executed assignments and closing records](source-mail-0-1a1d58410a97c82f-d989c6e5.md) `source:mail:0:1a1d58410a97c82f`
+- [California Public Records Act request PX-02 — Devlin Road project 17810 procurement, financing, and change orders](source-mail-0-1a1d58414f163f4f-ca92a408.md) `source:mail:0:1a1d58414f163f4f`
+- [California Public Records Act request PX-03 — City Council actions and appointments, 2012–January 2, 2015](source-mail-0-1a1d58906fb4a21c-a9f030ed.md) `source:mail:0:1a1d58906fb4a21c`
+- [California Public Records Act request PX-05 — City discretionary benefits, recipient and payment indexes, 2012–2015](source-mail-0-1a1d5890ab0941c2-e625e3f7.md) `source:mail:0:1a1d5890ab0941c2`
+- [California Public Records Act request PX-07 — Public disclosures and political-finance filing index](source-mail-0-1a1d5890e19479be-db59a1e7.md) `source:mail:0:1a1d5890e19479be`
+- [California Public Records Act request PX-10 — MTC and BAHFA action, allocation and grant records](source-mail-0-1a1d58b7e9db8683-1e27c8f4.md) `source:mail:0:1a1d58b7e9db8683`
+- [California Public Records Act request PX-11 — Pedroza ABAG service and RHNA action records](source-mail-0-1a1d58b82c016aec-87bb2d8a.md) `source:mail:0:1a1d58b82c016aec`
+- [California Public Records Act request PX-12 — NVTA and Tax Agency action and allocation records](source-mail-0-1a1d5876ab8f6614-06f13659.md) `source:mail:0:1a1d5876ab8f6614`
+- [California Public Records Act request PX-14 — Appointment and decision record for documented LAFCO participation](source-mail-0-1a1d5876f1ae4a8c-5cf5ca7d.md) `source:mail:0:1a1d5876f1ae4a8c`
+- [California Public Records Act request PX-15 — Public records of case 2022-00267 and office-specific disclosures](source-mail-0-1a1d587745776332-4e36388e.md) `source:mail:0:1a1d587745776332`
+- [California Public Records Act request PX-16 — State-held campaign filings and independent expenditure indexes](source-mail-0-1a1d587784d39f09-ad6bd3d6.md) `source:mail:0:1a1d587784d39f09`
+- [California Public Records Act request PX-17 — Pedroza County appointment instrument and transmittal](source-mail-0-1a1d5877e515507f-06a80c7b.md) `source:mail:0:1a1d5877e515507f`
+- [California Public Records Act request PX-19 — Clover Flat state permit, inspections and final compliance](source-mail-0-1a1d58789ffdff57-7db86a06.md) `source:mail:0:1a1d58789ffdff57`
+- [California Public Records Act request PX-20 — Clover Flat state solid-waste permit and compliance file](source-mail-0-1a1d58b870c9c2ed-0f1025a7.md) `source:mail:0:1a1d58b870c9c2ed`
+- [California Public Records Act request PX-21 — State-held NVTA and Napa transportation project files](source-mail-0-1a1d58b8a77aad1b-9d37c949.md) `source:mail:0:1a1d58b8a77aad1b`
+- [California Public Records Act request PX-22 — Commission transportation allocations for named Napa projects](source-mail-0-1a1d5878ddaa8f85-54b399d1.md) `source:mail:0:1a1d5878ddaa8f85`
+- [California Public Records Act request PX-23 — Walt Ranch acquisition grant 22-092-01, execution and disbursement](source-mail-0-1a1d58cf0823be99-ed640010.md) `source:mail:0:1a1d58cf0823be99`
+- [California Public Records Act request PX-24 — Walt Ranch August 2023 grant, terms and actual payment](source-mail-0-1a1d58cf5e37c91e-3f2e5c73.md) `source:mail:0:1a1d58cf5e37c91e`
+- [California Public Records Act request PX-26 — Napa Pipe City-side assignments, phase approvals and payments](source-mail-0-1a1d58cf8f6db623-14d158b3.md) `source:mail:0:1a1d58cf8f6db623`
+- [Compiled Murray material as received in correspondence](source-gmail-message-1a1d6ae83af00c49-ea5592db.md) `source:gmail:message:1a1d6ae83af00c49`
+- [eFOIA Request Received](source-mail-0-1a1c9970bcf905ba-fe1fc08f.md) `source:mail:0:1a1c9970bcf905ba`
+- [FAA FOIA Request Confirmation](source-mail-0-1a1c925f56639394-a1b9b034.md) `source:mail:0:1a1c925f56639394`
+- [Napa County Clerk generic acknowledgment of Murray filing-index email](source-gmail-message-1a1d75ab29d08e9e-3377ed6f.md) `source:gmail:message:1a1d75ab29d08e9e`
+- [notes on murray](source-gmail-message-1a1d751a794b82b7-a55335f2.md) `source:gmail:message:1a1d751a794b82b7`
+- [Public Records Act Request — County campaign filing index for Michael A. Murray and Mark Luce for Supervisor 2016 (Murray-FilingIndex)](source-gmail-message-1a1d759d331cd241-fbb2c6b9.md) `source:gmail:message:1a1d759d331cd241`
+- [Public Records Act Request — County extension decision support and filed recusals (Murray-CountyDecisionGaps)](source-gmail-message-1a1d7633c26de80a-c438b769.md) `source:gmail:message:1a1d7633c26de80a`
+- [Public Records Act Request — Devlin Road operator Agreement 07-03 (Murray-NVWMA)](source-gmail-message-1a1d75728a3c649d-04baeb51.md) `source:gmail:message:1a1d75728a3c649d`
+- [Public Records Act Request — Napa and Northern Recycling financing applications 915(SB), 965 and 07-057 (Murray-Treasurer)](source-gmail-message-1a1d756938712468-dbaedbb8.md) `source:gmail:message:1a1d756938712468`
+- [Public Records Act Request — Napa Materials Diversion and Devlin Road permits 28-AA-0030 and 28-AA-0027 (Murray-CalRecycle)](source-gmail-message-1a1d75e1748e3124-b4e8e15d.md) `source:gmail:message:1a1d75e1748e3124`
+- [Public Records Act Request — Napa Recycling & Waste Services LLC, CSLB License 1052382 (Murray-CSLB)](source-gmail-message-1a1d75a2759b953c-0e14babd.md) `source:gmail:message:1a1d75a2759b953c`
+- [Public Records Act Request — Northern Recycling & Waste Services franchise, Paradise (Murray-Paradise)](source-gmail-message-1a1d758ca7b9375f-0cb023e5.md) `source:gmail:message:1a1d758ca7b9375f`
+- [Public Records Act Request — Public investment adviser representative history, CRD 8190731 (Murray-DFPI)](source-gmail-message-1a1d764eafc0e356-1786e530.md) `source:gmail:message:1a1d764eafc0e356`
+- [Public records request — 2018 organics procurement for Napa Recycling & Waste Services (Murray-Sonoma)](source-gmail-message-1a1d71cc6de09557-7944eabb.md) `source:gmail:message:1a1d71cc6de09557`
+- [Public records request — Agreement 8687, waste rates, Planning Commission and permits (Murray-City)](source-gmail-message-1a1d71aff02f64fe-2290546f.md) `source:gmail:message:1a1d71aff02f64fe`
+- [Public records request — Business entity and UCC public filing histories (Murray-Bizfile)](source-gmail-message-1a1d71bfcd69518a-b2d56ef5.md) `source:gmail:message:1a1d71bfcd69518a`
+- [Public records request — FBN, public roll, deeds and facility land-use records (Murray-CountyProperty)](source-gmail-message-1a1d71cfa3ba8c48-54222dd5.md) `source:gmail:message:1a1d71cfa3ba8c48`
+- [Public records request — Franchise oversight and ownership exhibit supplement to PX-01 (Murray-UVWMA)](source-gmail-message-1a1d71b96733fab6-c8a3f2f2.md) `source:gmail:message:1a1d71b96733fab6`
+- [Public records request — Local People filings and campaign disclosure gaps (Murray-Elections)](source-gmail-message-1a1d71accba06b8f-626125c0.md) `source:gmail:message:1a1d71accba06b8f`
+- [Public records request — Local People Form 410 amendments and campaign filing gaps (Murray-PRD)](source-gmail-message-1a1d71b315faa86e-b3519cf6.md) `source:gmail:message:1a1d71b315faa86e`
+- [Public records request — Murray appointment, disclosures and Assessment Appeals Board records (Murray-CountyOffices)](source-gmail-message-1a1d71c62f24daac-b13e9099.md) `source:gmail:message:1a1d71c62f24daac`
+- [Public records request — Public case and advice records for Local People and Murray 14/1317 (Murray-FPPC)](source-gmail-message-1a1d71b6392ea410-80c79a40.md) `source:gmail:message:1a1d71b6392ea410`
+- [Public records request — Public license history for California CPA 63590 (Murray-CBA)](source-gmail-message-1a1d71c2fd996de3-5e978885.md) `source:gmail:message:1a1d71c2fd996de3`
+- [Public records request — Public service-area records for Napa solid waste franchises (Murray-LAFCO)](source-gmail-message-1a1d71c947a2d884-a1b87def.md) `source:gmail:message:1a1d71c947a2d884`
+- [Public records request — Zone One franchise, rate models and 2013 R3 audit (Murray-CountyFranchise)](source-gmail-message-1a1d71bcba5ed53b-237296b2.md) `source:gmail:message:1a1d71bcba5ed53b`
+- [Re: (External Message Added) Napa County public records request #26-1544](source-gmail-message-1a1d6cd136b078c6-d3a5bc46.md) `source:gmail:message:1a1d6cd136b078c6`
+- [Re: California Public Records Act request PX-16 — State-held campaign filings and independent expenditure indexes](source-gmail-message-1a1d656c1500de50-8836e1b1.md) `source:gmail:message:1a1d656c1500de50`
+- [Re: California Public Records Act request PX-16 — State-held campaign filings and independent expenditure indexes](source-gmail-message-1a1d6f213259eb65-8ec82d7c.md) `source:gmail:message:1a1d6f213259eb65`
+- [Re: California Public Records Act request PX-21 — State-held NVTA and Napa transportation project files](source-gmail-message-1a1d6cd647eb6762-68b29969.md) `source:gmail:message:1a1d6cd647eb6762`
+- [RE: California Public Records Act request PX-24 — Walt Ranch August 2023 grant, terms and actual payment](source-gmail-message-1a1d6a00b43e9c16-cdfc7b1c.md) `source:gmail:message:1a1d6a00b43e9c16`
+- [Re: Public records request — Local People Form 410 amendments and campaign filing gaps (Murray-PRD)](source-gmail-message-1a1d740473b30992-3d025055.md) `source:gmail:message:1a1d740473b30992`
+- [RE: Request for written confirmation of receipt — City of Napa and Napa County public records requests](source-mail-0-1a1d5e941bf43b75-fe4c7c11.md) `source:mail:0:1a1d5e941bf43b75`
+- [RE: Request for written confirmation of receipt — City of Napa and Napa County public records requests](source-mail-1-1a1d5e94bd9d64d9-7d08050e.md) `source:mail:1:1a1d5e94bd9d64d9`
+- [Reg: Post-Pedroza Political Points](source-mail-1-18dd7937d8814771-8a8edd0c.md) `source:mail:1:18dd7937d8814771`
+- [Request for written confirmation of receipt — City of Napa and Napa County public records requests](source-mail-0-1a1d5bba7f69bc50-1b1a28d1.md) `source:mail:0:1a1d5bba7f69bc50`
+- [Request for written confirmation of receipt — City of Napa and Napa County public records requests](source-mail-1-1a1d5bbbba39543f-93316d54.md) `source:mail:1:1a1d5bbbba39543f`
+- [Spreadsheet shared with you: "Pedroza research — Alfredo Pedroza dossier — 2026-11-09"](source-mail-0-1a1c7b8d205947e3-5856dc37.md) `source:mail:0:1a1c7b8d205947e3`
+- [Your City of Napa public records request #26-617 has been submitted.](source-mail-0-1a1ca68316632b0c-33eca072.md) `source:mail:0:1a1ca68316632b0c`
+- [Your City of Napa public records request #26-618 has been submitted.](source-mail-0-1a1ca68988b3bd2e-724cd812.md) `source:mail:0:1a1ca68988b3bd2e`
+- [Your City of Napa public records request #26-619 has been submitted.](source-mail-0-1a1ca68ab6a41efc-d31ce894.md) `source:mail:0:1a1ca68ab6a41efc`
+- [Your City of Napa public records request #26-620 has been submitted.](source-mail-0-1a1ca68b8510b583-75fb488c.md) `source:mail:0:1a1ca68b8510b583`
+- [Your City of Napa public records request #26-621 has been submitted.](source-mail-0-1a1ca69657853c0a-93bc382c.md) `source:mail:0:1a1ca69657853c0a`
+- [Your City of Napa public records request #26-622 has been submitted.](source-mail-0-1a1ca697477a5785-95d6d709.md) `source:mail:0:1a1ca697477a5785`
+- [Your City of Napa public records request #26-623 has been submitted.](source-mail-0-1a1ca76c8fae294f-bd932b12.md) `source:mail:0:1a1ca76c8fae294f`
+- [Your City of Napa public records request #26-624 has been submitted.](source-mail-0-1a1ca76d842f4ebb-794c13dd.md) `source:mail:0:1a1ca76d842f4ebb`
+- [Your City of Napa public records request #26-625 has been submitted.](source-mail-0-1a1ca76e8186f1b6-f907e6c0.md) `source:mail:0:1a1ca76e8186f1b6`
+- [Your City of Napa public records request #26-626 has been submitted.](source-mail-0-1a1ca77d65753841-e55e909a.md) `source:mail:0:1a1ca77d65753841`
+- [Your City of Napa public records request #26-630 has been submitted.](source-mail-0-1a1cbe4a6771cfff-ea250ddc.md) `source:mail:0:1a1cbe4a6771cfff`
+- [Your City of Napa public records request #26-631 has been submitted.](source-mail-0-1a1cbe4b75828a2b-f7708e5e.md) `source:mail:0:1a1cbe4b75828a2b`
+- [Your Napa County public records request #26-1525 has been submitted.](source-mail-0-1a1c8d357260ac17-079afcbc.md) `source:mail:0:1a1c8d357260ac17`
+- [Your Napa County public records request #26-1529 has been closed.](source-mail-1-1a1d26c739e67015-d3259154.md) `source:mail:1:1a1d26c739e67015`
+- [Your Napa County public records request #26-1529 has been submitted.](source-mail-1-1a1c909a116b8e2a-4c0f6d7d.md) `source:mail:1:1a1c909a116b8e2a`
+- [Your Napa County public records request #26-1530 has been submitted.](source-mail-1-1a1c919915080649-2a467fc3.md) `source:mail:1:1a1c919915080649`
+- [Your Napa County public records request #26-1531 has been submitted.](source-mail-0-1a1c91c9dbdbd6a9-9ffbe93b.md) `source:mail:0:1a1c91c9dbdbd6a9`
+- [Your Napa County public records request #26-1532 has been submitted.](source-mail-0-1a1c91d23872fa59-05021c38.md) `source:mail:0:1a1c91d23872fa59`
+- [Your Napa County public records request #26-1533 has been submitted.](source-mail-0-1a1c91db9c414cc1-f06c1d7a.md) `source:mail:0:1a1c91db9c414cc1`
+- [Your Napa County public records request #26-1534 has been submitted.](source-mail-0-1a1c91e32c28fb62-5babe4d5.md) `source:mail:0:1a1c91e32c28fb62`
+- [Your Napa County public records request #26-1535 has been submitted.](source-mail-0-1a1c91eb51ae3731-36169c9f.md) `source:mail:0:1a1c91eb51ae3731`
+- [Your Napa County public records request #26-1536 has been submitted.](source-mail-0-1a1c91f26550b2a7-842dfd37.md) `source:mail:0:1a1c91f26550b2a7`
+- [Your Napa County public records request #26-1537 has been submitted.](source-mail-0-1a1c91f8caa62cbc-1ae83db7.md) `source:mail:0:1a1c91f8caa62cbc`
+- [Your Napa County public records request #26-1538 has been submitted.](source-mail-0-1a1c91ff94cd7c8a-28f1d6cf.md) `source:mail:0:1a1c91ff94cd7c8a`
+- [Your Napa County public records request #26-1539 has been submitted.](source-mail-0-1a1c9205c42b01df-6950a9ac.md) `source:mail:0:1a1c9205c42b01df`
+- [Your Napa County public records request #26-1540 has been submitted.](source-mail-0-1a1c920d5fc3e37d-2804f059.md) `source:mail:0:1a1c920d5fc3e37d`
+- [Your Napa County public records request #26-1541 has been closed.](source-mail-0-1a1d1404b7068c1b-11484098.md) `source:mail:0:1a1d1404b7068c1b`
+- [Your Napa County public records request #26-1541 has been submitted.](source-mail-0-1a1c92148377eba7-b25dfb83.md) `source:mail:0:1a1c92148377eba7`
+- [Your Napa County public records request #26-1545 has been closed.](source-mail-0-1a1d1f2e5d3d9a1d-8234637a.md) `source:mail:0:1a1d1f2e5d3d9a1d`
+- [Your Napa County public records request #26-1547 has been closed.](source-mail-0-1a1d12319ada0588-f1fec6be.md) `source:mail:0:1a1d12319ada0588`
+- [Your Napa County public records request #26-1547 has been submitted.](source-mail-0-1a1c927f0b315e54-97b51398.md) `source:mail:0:1a1c927f0b315e54`
+- [Your Napa County public records request #26-1548 has been submitted.](source-mail-0-1a1c9286dab5be17-7dd5d682.md) `source:mail:0:1a1c9286dab5be17`
+- [Your Napa County public records request #26-1549 has been submitted.](source-mail-0-1a1c928d048d9bd8-e08e5f53.md) `source:mail:0:1a1c928d048d9bd8`
+- [Your Napa County public records request #26-1551 has been closed.](source-mail-0-1a1d1e9fb1b16bef-0c6be629.md) `source:mail:0:1a1d1e9fb1b16bef`
+- [Your Napa County public records request #26-1553 has been submitted.](source-mail-0-1a1c93eae2a2a61c-1b2eddef.md) `source:mail:0:1a1c93eae2a2a61c`
+- [Your Napa County public records request #26-1554 has been submitted.](source-mail-0-1a1c93f370c9d58f-11a09a78.md) `source:mail:0:1a1c93f370c9d58f`
+- [Your Napa County public records request #26-1555 has been submitted.](source-mail-0-1a1ca698307263a5-a1b53791.md) `source:mail:0:1a1ca698307263a5`
+- [Your Napa County public records request #26-1556 has been closed.](source-mail-0-1a1d620b23ddb664-6190685d.md) `source:mail:0:1a1d620b23ddb664`
+- [Your Napa County public records request #26-1556 has been submitted.](source-mail-0-1a1ca699dacc4974-be283fb0.md) `source:mail:0:1a1ca699dacc4974`
+- [Your Napa County public records request #26-1557 has been submitted.](source-mail-0-1a1ca69afadae5f3-883882b1.md) `source:mail:0:1a1ca69afadae5f3`
+- [Your Napa County public records request #26-1558 has been submitted.](source-mail-0-1a1ca69ccae041c4-718b3664.md) `source:mail:0:1a1ca69ccae041c4`
+- [Your Napa County public records request #26-1559 has been submitted.](source-mail-0-1a1ca75af5d35b30-bf5c8174.md) `source:mail:0:1a1ca75af5d35b30`
+- [Your Napa County public records request #26-1560 has been submitted.](source-mail-0-1a1ca75bfca86a1a-772c509c.md) `source:mail:0:1a1ca75bfca86a1a`
+- [Your Napa County public records request #26-1561 has been submitted.](source-mail-0-1a1ca75cf13dc1dd-e2746369.md) `source:mail:0:1a1ca75cf13dc1dd`
+- [Your Napa County public records request #26-1562 has been closed.](source-mail-0-1a1d13998208b1f2-9c7df069.md) `source:mail:0:1a1d13998208b1f2`
+- [Your Napa County public records request #26-1562 has been submitted.](source-mail-0-1a1ca7607208fb84-2aa763c4.md) `source:mail:0:1a1ca7607208fb84`
+- [Your Napa County public records request #26-1563 has been submitted.](source-mail-0-1a1ca7617703aae5-d6beda11.md) `source:mail:0:1a1ca7617703aae5`
+- [Your Napa County public records request #26-1564 has been submitted.](source-mail-0-1a1ca762797d120f-56146d07.md) `source:mail:0:1a1ca762797d120f`
+- [Your Napa County public records request #26-1565 has been submitted.](source-mail-0-1a1ca7636bf6e4f7-37d9fd6a.md) `source:mail:0:1a1ca7636bf6e4f7`
+- [Your Napa County public records request #26-1566 has been submitted.](source-mail-0-1a1ca76f9839817d-28c229fe.md) `source:mail:0:1a1ca76f9839817d`
+- [Your Napa County public records request #26-1567 has been closed.](source-mail-0-1a1d124d7b2c8b59-89be1f1f.md) `source:mail:0:1a1d124d7b2c8b59`
+- [Your Napa County public records request #26-1567 has been submitted.](source-mail-0-1a1ca77b83709cd0-d53902fa.md) `source:mail:0:1a1ca77b83709cd0`
+- [Your Napa County public records request #26-1568 has been submitted.](source-mail-0-1a1ca77ccbe03e3b-b0112f4b.md) `source:mail:0:1a1ca77ccbe03e3b`
+- [Your Napa County public records request #26-1570 has been submitted.](source-mail-0-1a1cbe235be8d3af-0a46541e.md) `source:mail:0:1a1cbe235be8d3af`
+- [Your Napa County public records request #26-1571 has been submitted.](source-mail-0-1a1cbe2445df70e7-3fa567aa.md) `source:mail:0:1a1cbe2445df70e7`
+- [Your Napa County public records request #26-1572 has been submitted.](source-mail-0-1a1cbe2544446f46-19f673a6.md) `source:mail:0:1a1cbe2544446f46`
+- [Your Napa County public records request #26-1573 has been submitted.](source-mail-0-1a1cbe38d9e2373e-23c7e53d.md) `source:mail:0:1a1cbe38d9e2373e`
+- [Your Napa County public records request #26-1574 has been submitted.](source-mail-0-1a1cbe39c6046b74-ca06c630.md) `source:mail:0:1a1cbe39c6046b74`
+- [Your Napa County public records request #26-1575 has been submitted.](source-mail-0-1a1cbe3ac272ae9e-efda1ffb.md) `source:mail:0:1a1cbe3ac272ae9e`
+- [Your Napa County public records request #26-1576 has been submitted.](source-mail-0-1a1cbe3bd5dd9c50-1ab4910a.md) `source:mail:0:1a1cbe3bd5dd9c50`
+- [Your Napa County public records request #26-1577 has been submitted.](source-mail-0-1a1cbe4c75ed0f6e-af6160e4.md) `source:mail:0:1a1cbe4c75ed0f6e`
+- [Your Napa County public records request #26-1578 has been submitted.](source-mail-0-1a1cbe5062acc523-793bac1c.md) `source:mail:0:1a1cbe5062acc523`
+- [Your Napa County public records request #26-1586 has been submitted.](source-mail-0-1a1d58a0d40f5d3d-25ea245d.md) `source:mail:0:1a1d58a0d40f5d3d`
+- [Your Napa County public records request #26-1587 has been submitted.](source-mail-0-1a1d58a29bbf3e76-4b2e1da8.md) `source:mail:0:1a1d58a29bbf3e76`
+- [Your Napa County public records request #26-1588 has been submitted.](source-mail-0-1a1d58a36a2e3c10-8227ec2c.md) `source:mail:0:1a1d58a36a2e3c10`
+- [Your Napa County public records request #26-1589 has been closed.](source-gmail-message-1a1d66b3888c3951-9221cab5.md) `source:gmail:message:1a1d66b3888c3951`
+- [Your Napa County public records request #26-1589 has been submitted.](source-mail-0-1a1d58a49a051246-6e4dce42.md) `source:mail:0:1a1d58a49a051246`
+- [Your Napa County public records request #26-1590 has been submitted.](source-mail-0-1a1d58a566c9a4db-e868b650.md) `source:mail:0:1a1d58a566c9a4db`
+- [Your Napa County public records request #26-1591 has been submitted.](source-mail-0-1a1d58d8de673858-c9b1ef06.md) `source:mail:0:1a1d58d8de673858`
+- [Your Napa County public records request #26-1592 has been submitted.](source-mail-0-1a1d58d9c11bf54e-c6525d86.md) `source:mail:0:1a1d58d9c11bf54e`
+- [Your Napa County public records request #26-1593 has been submitted.](source-mail-0-1a1d58dac254431a-cdcbe7c0.md) `source:mail:0:1a1d58dac254431a`
+- [Your Napa County public records request #26-1594 has been submitted.](source-mail-0-1a1d5abfa9021f41-935a9cac.md) `source:mail:0:1a1d5abfa9021f41`
+- [Your Napa County public records request #26-1595 has been submitted.](source-mail-0-1a1d5acfd14a6990-861c6e7e.md) `source:mail:0:1a1d5acfd14a6990`
+- [Your Napa County public records request #26-1596 has been submitted.](source-mail-0-1a1d5adbe1078b12-9b212045.md) `source:mail:0:1a1d5adbe1078b12`
+- [Your Napa County public records request #26-1597 has been closed.](source-gmail-message-1a1d698e3c2b8373-258e8121.md) `source:gmail:message:1a1d698e3c2b8373`
+- [Your Napa County public records request #26-1597 has been submitted.](source-mail-0-1a1d5ae7f1fb5200-d57b963a.md) `source:mail:0:1a1d5ae7f1fb5200`

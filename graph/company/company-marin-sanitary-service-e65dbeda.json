@@ -1,0 +1,241 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:marin-sanitary-service",
+ "type": "company",
+ "name": "Marin Sanitary Service",
+ "md": "graph/company/company-marin-sanitary-service-e65dbeda.md",
+ "json": "graph/company/company-marin-sanitary-service-e65dbeda.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-marin-sanitary-service-e65dbeda.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:marin-sanitary-service",
+  "kind": "company",
+  "name": "Marin Sanitary Service",
+  "props": {
+   "_sources": [
+    "laneC",
+    "laneE"
+   ],
+   "note": "NEW. NRWS partner (Garbarino family), Marin County — part of the four-county footprint named in the DOJ Antitrust subpoena's company-contact demand.",
+   "props": {
+    "agent_address": "1050 ANDERSEN DRIVE, SAN RAFAEL, CA, 94901",
+    "agent_name": "MARDELL A SARKELA",
+    "formation_date": "1961-12-22",
+    "mailing_address": "1050 ANDERSEN DRIVE, SAN RAFAEL, CA, 94901, United States",
+    "managers_members_officers": "ALLEN J GARBARINO; DAVE J GARBARINO; DAVE J GARBARINO; JASON P RALEIGH; MARDELL A SARKELA; PATRICIA D GARBARINO; PATRICIA D GARBARION; ROGER L WILLIAMS; RONALD FORNESI",
+    "principal_address": "1050 ANDERSEN DRIVE, SAN RAFAEL, CA, 94901",
+    "sos_entity_number": "C0425165",
+    "sos_entity_type": "Stock Corporation - General",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND",
+    "sos_source_url": "https://www.bizapedia.com/marin-sanitary-service.html",
+    "sos_status": "Active"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1473",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "partner_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:napa-recycling-waste-services",
+     "name": "Napa Recycling & Waste Services",
+     "path": "graph/company/company-napa-recycling-waste-services-ed55b611.json",
+     "edge_id": "edge:e05432941012174a409806d9f44610af097d77af3960db9da52f4d8c2aae2917",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 13,
+   "listed": 13,
+   "items": [
+    {
+     "id": "fact:EORG-1095",
+     "name": "entity_number",
+     "path": "graph/fact/d9/fact-eorg-1095-d9c36f23.json",
+     "edge_id": "edge:8556e580eb3b04b5aa1ea7e8c4f055a58212e20788fd2099479bf6c1d5718dda",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1096",
+     "name": "sos_status",
+     "path": "graph/fact/33/fact-eorg-1096-3371bec0.json",
+     "edge_id": "edge:495caa9173035661b40cb7fcf519849da03ac740c07fbc2d4795856d59d3a6d0",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1097",
+     "name": "entity_type",
+     "path": "graph/fact/b8/fact-eorg-1097-b855173f.json",
+     "edge_id": "edge:85bd94bd84b6bcf70aea26f782b229a17b7f6c78b4abdebbb53d3b93e691940d",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1098",
+     "name": "formation_date",
+     "path": "graph/fact/dd/fact-eorg-1098-dd3e6805.json",
+     "edge_id": "edge:27e486f6060389d675573b89a216b16737fa36abe631dfe7ec23ea0269117b0d",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1099",
+     "name": "principal_address",
+     "path": "graph/fact/4d/fact-eorg-1099-4d1ba641.json",
+     "edge_id": "edge:85d9637e515adb0e892f1b4719acea2951fa6baddd678790fe4517ff952c684c",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1100",
+     "name": "mailing_address",
+     "path": "graph/fact/9b/fact-eorg-1100-9ba444e7.json",
+     "edge_id": "edge:e54cf3cf58ae0e5a9c46040047454df451cec0fa7f5c4c790604872195be2797",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1101",
+     "name": "agent_for_service",
+     "path": "graph/fact/30/fact-eorg-1101-3079b906.json",
+     "edge_id": "edge:1e9f9a3d9e348493ae9870f49def480ec3b71d634e050175508180c142b861fc",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1102",
+     "name": "agent_address",
+     "path": "graph/fact/f1/fact-eorg-1102-f1428293.json",
+     "edge_id": "edge:2cb3f7eb16f847d003eda380833cac49601ed373cc630a92664d7de5b789d95e",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1624",
+     "name": "sos_entity_number",
+     "path": "graph/fact/61/fact-f-s1624-612e91f1.json",
+     "edge_id": "edge:de84de1ca97ed1400df3d17cf1efd660b24cecbf056041b86a7d5a1037b771e6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1625",
+     "name": "sos_status",
+     "path": "graph/fact/10/fact-f-s1625-10cd7b04.json",
+     "edge_id": "edge:a67b8b91ba143b7fd3118973a19206e1a380fe0b79fa7783867c747ca2150a97",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1626",
+     "name": "formation_date",
+     "path": "graph/fact/b7/fact-f-s1626-b7efbe1f.json",
+     "edge_id": "edge:431b9ac8e6170a64428585942763d782d37c3ba98d3a432d7212118ae2e0693c",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1627",
+     "name": "principal_address",
+     "path": "graph/fact/74/fact-f-s1627-7465ba97.json",
+     "edge_id": "edge:94a3462b8f2d954582324261139f35f7bbb94ec11ca7457c3e287629dc129b0e",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00269",
+     "name": "abc_license_search",
+     "path": "graph/fact/e4/fact-vm16-lanea-00269-e4489ea2.json",
+     "edge_id": "edge:d439e0528bbbd6de34348c571a4048f975be8ec23e0e26579ce8cb000f509a68",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 7,
+   "listed": 7,
+   "items": [
+    {
+     "id": "person:allen-j-garbarino",
+     "name": "Allen J Garbarino",
+     "path": "graph/person/70/person-allen-j-garbarino-7027aedc.json",
+     "edge_id": "edge:89e1a77e6959d855ee4adcb0fa563dde2fe4bc465f539239e34a3cf58b4ce2e5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:dave-j-garbarino",
+     "name": "Dave J Garbarino",
+     "path": "graph/person/24/person-dave-j-garbarino-247cbc5d.json",
+     "edge_id": "edge:c436e88346f975f39328b1d15ff6e54205c2f59e8601ecdaf41ffa795608948b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:jason-p-raleigh",
+     "name": "Jason P Raleigh",
+     "path": "graph/person/83/person-jason-p-raleigh-838c38f0.json",
+     "edge_id": "edge:826041300a4100835ce255e44b9d9361458b8562c28023087b002e67ee62785a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:mardell-a-sarkela",
+     "name": "Mardell A Sarkela",
+     "path": "graph/person/4a/person-mardell-a-sarkela-4a159d12.json",
+     "edge_id": "edge:450d504aee60b812421efcdba4caf14e5c3516c055afada6b6fae152ed50d4b6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:patricia-d-garbarino",
+     "name": "Patricia D Garbarino",
+     "path": "graph/person/0d/person-patricia-d-garbarino-0dab06c9.json",
+     "edge_id": "edge:b21858882a1a80cc38add7a0556c0733263b24f1395e714b695b17e2502484c6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:roger-l-williams",
+     "name": "Roger L Williams",
+     "path": "graph/person/18/person-roger-l-williams-18e46ef8.json",
+     "edge_id": "edge:e86f8d7e1e0e8f7664afd2f22eda2da0f55c4d84491f38bda84f40dcab1609ee",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:ronald-fornesi",
+     "name": "Ronald Fornesi",
+     "path": "graph/person/3b/person-ronald-fornesi-3bb1f8d9.json",
+     "edge_id": "edge:135bf34c4aa0029c0eba6b74c0b39357f5226cc50409dce055539abba59d32eb",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "partner_companies": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:napa-recycling-waste-services",
+     "name": "Napa Recycling & Waste Services",
+     "path": "graph/company/company-napa-recycling-waste-services-ed55b611.json",
+     "edge_id": "edge:a41dc4677f2eaa94ab8484d2147b84e41320dd7a711856c8a5e03af5c25af622",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:mardell-a-sarkela",
+     "name": "Mardell A Sarkela",
+     "path": "graph/person/4a/person-mardell-a-sarkela-4a159d12.json",
+     "edge_id": "edge:10d18cea43143e07de966be77ccbc2743388a010b76b7fbf3cf97bb98ab89252",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

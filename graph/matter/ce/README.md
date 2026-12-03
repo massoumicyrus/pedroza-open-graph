@@ -1,0 +1,53 @@
+# matter, group ce
+
+49 objects.
+
+- [1:30 PM](matter-2019-06-18-9n-d6892ab8-ce0b4e58.md) `matter:2019-06-18-9n-d6892ab8`
+- [9:15 AM Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County meeting (see IHSS Minutes).](matter-2018-06-12-9h-7985da71-ce467a15.md) `matter:2018-06-12-9h-7985da71`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Agenda).](matter-2020-12-08-9d-758bfcdb-ce3904fd.md) `matter:2020-12-08-9d-758bfcdb`
+- [Accept and file the Annual Comprehensive Financial Report (ACFR) and the Single Audit Report - Schedule of Expenditures of Federal Awards (SEFA), for fiscal yea](matter-2024-01-23-24-112-5f573fd6-ce518ddc.md) `matter:2024-01-23-24-112-5f573fd6`
+- [Approve and authorize removing depreciated, obsolete, and unusable capital asset from the Housing Authority’s inventory. (No Fiscal Impact)](matter-2024-11-12-24-1830-9710fd27-ce913c64.md) `matter:2024-11-12-24-1830-9710fd27`
+- [Approve Changes to Staffing Allocation Plan for the Human Resources Department](matter-2014-06-03-hist-10940-8ea77a29-cee2c6ad.md) `matter:2014-06-03-hist-10940-8ea77a29`
+- [Auditor-Controller requests authorization to prepare the necessary accounting entries to close the financial books for the fiscal year ended June 30, 2023. (4/5](matter-2023-08-22-23-1383-3fa77234-ce872c53.md) `matter:2023-08-22-23-1383-3fa77234`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2016-04-05-9a-bb020bf6-ce1598a0.md) `matter:2016-04-05-9a-bb020bf6`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (2 cases) 1. Close](matter-2016-02-09-15a-6733a9c5-ce5c31cd.md) `matter:2016-02-09-15a-6733a9c5`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to subdivision (b) of Government Code Section 54956.9: (One c](matter-2018-12-18-15b-d071965c-cec18246.md) `matter:2018-12-18-15b-d071965c`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2022-09-13-x-166f75c2-ce5f5b43.md) `matter:2022-09-13-x-166f75c2`
+- [County Executive Officer and Clerk of the Board request direction and acceptance of the 2022 Board of Supervisors meeting calendar.](matter-2021-11-02-21-1088-8920442e-ceb7444e.md) `matter:2021-11-02-21-1088-8920442e`
+- [County Executive Officer and Clerk of the Board request discussion and possible action regarding the appointment of members of the Board of Supervisors to vario](matter-2022-01-04-21-1316-b02ae07d-ce384f05.md) `matter:2022-01-04-21-1316-b02ae07d`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No.](matter-2015-10-20-6c-66e52646-ce2a5e55.md) `matter:2015-10-20-6c-66e52646`
+- [Director of Human Resources and Director of Health and Human Services Agency request adoption of a Resolution amending the Table and Index of Classes and the De](matter-2023-09-26-23-1588-1d017d8d-ce476b55.md) `matter:2023-09-26-23-1588-1d017d8d`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2016-11-08-4c-d238a61d-ce593071.md) `matter:2016-11-08-4c-d238a61d`
+- [Director of Library Services and Community Outreach requests approval of and authorization for the](matter-2016-07-12-6o-df2a1881-cedf686e.md) `matter:2016-07-12-6o-df2a1881`
+- [Director of Planning, Building and Environmental Services (PBES) requests direction on the attached draft ordinance amending Section 18.10.020 of Chapter 18.10 ](matter-2021-09-28-21-947-2b280365-cef65e13.md) `matter:2021-09-28-21-947-2b280365`
+- [Director of Planning, Building and Environmental Services requests acceptance of the annual report regarding the status of the Napa County General Plan and prog](matter-2021-11-01-21-054-43662f0b-ce6fb20a.md) `matter:2021-11-01-21-054-43662f0b`
+- [Director of Public Works requests acceptance of a donation in the amount of $1,680 from Pet Food Express to the Napa County Animal Shelter and approval for the](matter-2016-08-02-6l-bf7cc1b0-ce929037.md) `matter:2016-08-02-6l-bf7cc1b0`
+- [Director of Public Works requests acceptance of the donations to the Animal Shelter and approval for the Chair to sign letters of appreciation for: 1. A donatio](matter-2015-01-06-6i-bdeeac16-ce6fc7bf.md) `matter:2015-01-06-6i-bdeeac16`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 220084B with Global Stabilization, LLC., ](matter-2021-09-14-21-836-3b646b54-ce3af90d.md) `matter:2021-09-14-21-836-3b646b54`
+- [Director of Public Works requests approval of plans and specifications for the "Mile Post Marker (MPM) 4.0 Mt. Veeder Road 2017 Storm Repair" project, RDS 19-14](matter-2020-05-12-6e-4eee6007-ceb894a5.md) `matter:2020-05-12-6e-4eee6007`
+- [Director of Public Works requests award of the contract for the Silverado Trail at Yountville Crossroad Safety Improvements and Rumble Strips Project, RDS 14-04](matter-2016-06-14-6k-586d1b54-ce4d6e8a.md) `matter:2016-06-14-6k-586d1b54`
+- [Director of Public Works requests the following actions related to the "Napa River Oakville to Oak Knoll Restoration Project Group A", PW 15-01: 1. Approval of ](matter-2015-05-05-6o-1110a70f-ce82ebc9.md) `matter:2015-05-05-6o-1110a70f`
+- [Family Self-Sufficiency Program Funding Application](matter-2013-10-01-hist-9460-d2222a8b-ce441a37.md) `matter:2013-10-01-hist-9460-d2222a8b`
+- [Interim County Executive Officer to present Napa County’s 2022 Annual Report.](matter-2023-03-28-23-0418-184f343f-ce2658ab.md) `matter:2023-03-28-23-0418-184f343f`
+- [matter:2015-04-21-6g-60a4c882](matter-2015-04-21-6g-60a4c882-ce2b4766.md) `matter:2015-04-21-6g-60a4c882`
+- [matter:2015-04-21-9F](matter-2015-04-21-9f-ce317e7f.md) `matter:2015-04-21-9F`
+- [matter:2017-12-05-6S](matter-2017-12-05-6s-cea8951a.md) `matter:2017-12-05-6S`
+- [matter:2018-01-30-6I](matter-2018-01-30-6i-ced758d1.md) `matter:2018-01-30-6I`
+- [matter:2018-03-20-6D](matter-2018-03-20-6d-ce69f010.md) `matter:2018-03-20-6D`
+- [matter:2018-09-25-6O](matter-2018-09-25-6o-cec7d7d0.md) `matter:2018-09-25-6O`
+- [matter:2019-01-29-6I](matter-2019-01-29-6i-ceab8fa8.md) `matter:2019-01-29-6I`
+- [matter:2019-04-23-10A](matter-2019-04-23-10a-cecbd230.md) `matter:2019-04-23-10A`
+- [matter:2019-07-23-6Y](matter-2019-07-23-6y-ce66c560.md) `matter:2019-07-23-6Y`
+- [matter:2020-02-11-6EE](matter-2020-02-11-6ee-ce806ae1.md) `matter:2020-02-11-6EE`
+- [matter:2020-06-23-10A](matter-2020-06-23-10a-ce937fa5.md) `matter:2020-06-23-10A`
+- [matter:2022-05-17-22-891-a3327e98](matter-2022-05-17-22-891-a3327e98-cee7dbf1.md) `matter:2022-05-17-22-891-a3327e98`
+- [matter:2023-04-04-23-0293-44cf1398](matter-2023-04-04-23-0293-44cf1398-ceee2eed.md) `matter:2023-04-04-23-0293-44cf1398`
+- [matter:2023-04-18-23-0598](matter-2023-04-18-23-0598-ce859e9f.md) `matter:2023-04-18-23-0598`
+- [matter:2023-08-22-23-1428-957bcc19](matter-2023-08-22-23-1428-957bcc19-ce0a14b9.md) `matter:2023-08-22-23-1428-957bcc19`
+- [matter:2024-06-24-24-1043-3dc1200a](matter-2024-06-24-24-1043-3dc1200a-ce2c6952.md) `matter:2024-06-24-24-1043-3dc1200a`
+- [matter:2024-11-05-24-1887-42d282fb](matter-2024-11-05-24-1887-42d282fb-ce6c2dc4.md) `matter:2024-11-05-24-1887-42d282fb`
+- [PUBLIC HEARING 10:00 A.M. - 15 Minutes District Engineer requests the following actions by Governing Board: 1. Accept District Engineer's report on the status o](matter-2021-08-17-21-762-6e4c8a3e-ce208a6b.md) `matter:2021-08-17-21-762-6e4c8a3e`
+- [PUBLIC HEARING 9:00 AM - INTENTION TO LEVY AND COLLECT ASSESSMENTS FOR JOINT ZONE PROJECT 96-1 (MAINTENANCE AND WATERSHED MANAGEMENT) Conduct a public hearing t](matter-2024-04-16-24-374-c020948a-ce11a146.md) `matter:2024-04-16-24-374-c020948a`
+- [PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the County Service Area No. 3 (CSA No. 3) - Fire](matter-2022-06-21-22-1165-77822ff0-ced4096a.md) `matter:2022-06-21-22-1165-77822ff0`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2016-09-20-9b-f61bba9a-ce1c0e78.md) `matter:2016-09-20-9b-f61bba9a`
+- [REPORTS FROM JURISDICTIONS DISCUSSION ITEM: Reports by the member jurisdictions of current information relevant to the Agency: Napa County Calistoga St. Helena ](matter-2023-06-26-23-1119-9b30180e-ce948856.md) `matter:2023-06-26-23-1119-9b30180e`

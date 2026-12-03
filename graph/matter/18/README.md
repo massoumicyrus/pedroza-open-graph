@@ -1,0 +1,50 @@
+# matter, group 18
+
+46 objects.
+
+- [2013 Byrne Justice Assistance Grant (JAG-Recovery Grant) - Authorization for Budget Appropriation](matter-2013-07-23-hist-9216-8fb40d60-181f5029.md) `matter:2013-07-23-hist-9216-8fb40d60`
+- [9:30 AM](matter-2020-05-19-9g-0476b796-1894886c.md) `matter:2020-05-19-9g-0476b796`
+- [Acting Director of Human Resources and Director of Planning, Building, and Environmental Services request adoption of a resolution amending the Departmental All](matter-2018-09-11-6o-474503f0-18d7e0c9.md) `matter:2018-09-11-6o-474503f0`
+- [Adopt a Resolution to amend the Departmental Allocation List for the Probation Department. (Fiscal Impact: $50,000 annual expense; General Fund; Budgeted; Discr](matter-2024-02-27-24-284-d9a89ac5-18c57d49.md) `matter:2024-02-27-24-284-d9a89ac5`
+- [Approval for Early Retirement of Solid Waste Revenue Bonds](matter-2014-05-06-hist-10473-5f1eed22-1864c886.md) `matter:2014-05-06-hist-10473-5f1eed22`
+- [Approval of minutes from the July 23, 2024 regular meeting. (No Fiscal Impact)](matter-2024-08-06-24-929-63d78dd8-180d8032.md) `matter:2024-08-06-24-929-63d78dd8`
+- [Approve and authorize the carry forward budget amendment for fiscal year 2024-25, of estimated fiscal year 2023-24 remaining budget and related contract encumbr](matter-2024-06-25-24-1120-e157ab87-185d3b39.md) `matter:2024-06-25-24-1120-e157ab87`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION](matter-2019-06-18-15c-50dc560b-1800c85d.md) `matter:2019-06-18-15c-50dc560b`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(e) (1): (Two cases) Closed](matter-2017-06-06-15c-defec3df-18a158bd.md) `matter:2017-06-06-15c-defec3df`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code section 54956.9(d)(1)) Hundred Acre Wine Group, Inc. v. County of Napa Napa County Superior](matter-2024-01-09-24-79-224be8fd-18b3fda8.md) `matter:2024-01-09-24-79-224be8fd`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Names of cases: 1. Guerrera-Vega et al. v. County of Napa et al. (Na](matter-2015-04-14-15b-267010f3-18064f8b.md) `matter:2015-04-14-15b-267010f3`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2019-07-09-15b-5c3b38a3-18b45906.md) `matter:2019-07-09-15b-5c3b38a3`
+- [County Counsel requests adoption of an Ordinance of the Napa County Municipal Code to amend Section 2.102.020 (Membership and Qualifications) of Chapter 2 (Hous](matter-2023-08-08-23-1364-37749868-187c8bb0.md) `matter:2023-08-08-23-1364-37749868`
+- [County Executive Officer requests approval of Budget Transfer No. CEO001 in the Affordable Housing Fund as follows (4/5 vote required): 1. Increasing appropriat](matter-2018-08-28-6v-425bc393-18c2ebf9.md) `matter:2018-08-28-6v-425bc393`
+- [Director of Corrections requests approval of and authorization for the](matter-2016-11-08-6b-b8f1221b-188d1387.md) `matter:2016-11-08-6b-b8f1221b`
+- [Director of Health and Human Services requests approval of the following actions relating to funding from the U.S. Department of Housing and Urban Development (](matter-2015-08-25-6e-615a9a5d-180e9a4f.md) `matter:2015-08-25-6e-615a9a5d`
+- [Director of Public Works requests approval of and authorization for the Chair to sign a Purchase and Sale Agreement No. 230262B with Christopher A. Marusich and](matter-2023-07-18-23-1218-2ef17a0c-180ac9b2.md) `matter:2023-07-18-23-1218-2ef17a0c`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Memorandum of Understanding (MOU) No. 7262 with St.](matter-2015-09-15-6s-ea9ccfca-18125386.md) `matter:2015-09-15-6s-ea9ccfca`
+- [Director of Public Works requests the following actions related to the Planning, Building, and Environmental Services (PBES) Remodeling and Modifications: 1. Ap](matter-2023-08-22-23-1477-1570e972-18dfc552.md) `matter:2023-08-22-23-1477-1570e972`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance document that authorizes the District ](matter-2020-09-15-6a-3026bd7b-18c0516b.md) `matter:2020-09-15-6a-3026bd7b`
+- [District Engineer requests the approval of Budget Transfer No. NBR009 for the following (4/5 vote required): 1. Increase appropriations by $40,000 in the NBRID ](matter-2021-06-22-21-349-6f85462d-18c8993d.md) `matter:2021-06-22-21-349-6f85462d`
+- [matter:2015-05-12-6b-65e9dcc1](matter-2015-05-12-6b-65e9dcc1-186d2df8.md) `matter:2015-05-12-6b-65e9dcc1`
+- [matter:2015-06-23-6k-51c5ec58](matter-2015-06-23-6k-51c5ec58-18121a09.md) `matter:2015-06-23-6k-51c5ec58`
+- [matter:2015-07-14-3A](matter-2015-07-14-3a-18918b62.md) `matter:2015-07-14-3A`
+- [matter:2017-01-10-6Y](matter-2017-01-10-6y-182cb1f0.md) `matter:2017-01-10-6Y`
+- [matter:2017-01-10-9K](matter-2017-01-10-9k-187e61b7.md) `matter:2017-01-10-9K`
+- [matter:2017-02-07-6F](matter-2017-02-07-6f-1860bd7e.md) `matter:2017-02-07-6F`
+- [matter:2017-05-09-6S](matter-2017-05-09-6s-189b33a9.md) `matter:2017-05-09-6S`
+- [matter:2017-09-12-6T](matter-2017-09-12-6t-1801a2df.md) `matter:2017-09-12-6T`
+- [matter:2017-10-10-10A](matter-2017-10-10-10a-18ba8498.md) `matter:2017-10-10-10A`
+- [matter:2017-10-12-3A](matter-2017-10-12-3a-183cfc4b.md) `matter:2017-10-12-3A`
+- [matter:2019-07-23-10A](matter-2019-07-23-10a-18bdde17.md) `matter:2019-07-23-10A`
+- [matter:2019-10-08-6M](matter-2019-10-08-6m-189f36df.md) `matter:2019-10-08-6M`
+- [matter:2020-05-05-9E](matter-2020-05-05-9e-1857178b.md) `matter:2020-05-05-9E`
+- [matter:2020-06-09-6P](matter-2020-06-09-6p-18f6ebc5.md) `matter:2020-06-09-6P`
+- [matter:2021-06-08-21-399-d66db1f3](matter-2021-06-08-21-399-d66db1f3-18314ad3.md) `matter:2021-06-08-21-399-d66db1f3`
+- [matter:2022-06-07-22-951-8c6c47a7](matter-2022-06-07-22-951-8c6c47a7-18289320.md) `matter:2022-06-07-22-951-8c6c47a7`
+- [matter:2022-12-13-22-1989-8cf93e70](matter-2022-12-13-22-1989-8cf93e70-1870138e.md) `matter:2022-12-13-22-1989-8cf93e70`
+- [matter:2023-05-02-23-0637](matter-2023-05-02-23-0637-1885bfd5.md) `matter:2023-05-02-23-0637`
+- [matter:2023-06-06-23-0935](matter-2023-06-06-23-0935-18309dd8.md) `matter:2023-06-06-23-0935`
+- [matter:2023-08-22-23-1464](matter-2023-08-22-23-1464-185b6e11.md) `matter:2023-08-22-23-1464`
+- [Monthly update on the progress of the Napa River Napa Creek Flood Protection Project.](matter-2023-04-04-23-0309-605b053a-18df0dc8.md) `matter:2023-04-04-23-0309-605b053a`
+- [Presentation by Visit Napa Valley on the Fiscal Year 2014-15 NVTID Countywide marketing results, and overview of Fiscal Year 2015-2016. County Executive Office ](matter-2015-12-15-9k-69d8b6ec-18179b2f.md) `matter:2015-12-15-9k-69d8b6ec`
+- [Presentation of a proclamation to Jon Gjestvang, Chief Information Officer, declaring October 2017 as “Cyber Security Awareness Month” in Napa County. Presented](matter-2017-10-24-4a-a4aa9ea3-18e216cc.md) `matter:2017-10-24-4a-a4aa9ea3`
+- [Reappoint Kimberly Richard for a third term representing Public at Large; Evelyn Denzin for a third term representing the Natural Resources Conservation Service](matter-2024-09-24-24-1615-0e011ef0-18c905bb.md) `matter:2024-09-24-24-1615-0e011ef0`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2015-06-23-9a-f5d0f538-18f9a08e.md) `matter:2015-06-23-9a-f5d0f538`

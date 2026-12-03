@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:city-of-st-helena:T-01",
+ "type": "public_records_request",
+ "name": "CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · City of St. Helena, City Clerk",
+ "md": "graph/public_records_request/request-city-of-st-helena-t-01-92cc9fe0.md",
+ "json": "graph/public_records_request/request-city-of-st-helena-t-01-92cc9fe0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-city-of-st-helena-t-01-92cc9fe0.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "City of St. Helena",
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-16T07:52:36.962Z",
+  "events": [
+   {
+    "at": "2026-11-14T23:32:50.000Z",
+    "correspondence_id": "correspondence:gmail:1a1dc6811b81abf2",
+    "source_id": "gmail:primary:1a1dc6811b81abf2",
+    "type": "outbound_message"
+   }
+  ],
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:58.415Z",
+    "previous_hash": "a9f7422d7f4714d37fa6b151fd395bc470842aeef0430047daec0e8dfdbec6ab",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:05:54.845Z",
+    "previous_hash": "268e3825f16ec982267252fb859ec191970057cc7a6ce46ecd60d3ebfb92ba52",
+    "reason": "Complete the self-explaining owner request and agency request register."
+   }
+  ],
+  "id": "request:city-of-st-helena:T-01",
+  "latest_observed_state": "Sent — provider message observed; agency case number not evidenced",
+  "latest_status_at": "2026-11-14T23:32:50.000Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a1dc6811b81abf2",
+  "latest_status_evidence_ids": [],
+  "original_text": [
+   {
+    "correspondence_id": "correspondence:gmail:1a1dc6811b81abf2",
+    "source_id": "correspondence:gmail:1a1dc6811b81abf2",
+    "verification": "Sent or received CC provider message observed; public_text is a privacy-filtered transcription"
+   }
+  ],
+  "provenance": [
+   {
+    "locator": "Observed sent message or agency receipt; source correspondence linked separately",
+    "source_id": "correspondence:gmail:1a1dc6811b81abf2"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1dc6811b81abf2",
+    "evidence_status": "source_reported",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "released_document_ids": [],
+  "request_label_kind": "requester_reference_not_agency_number",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_status": "original_sent_text_available",
+  "status_reconciled_at": "2026-11-16T07:53:57.986Z",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1dc6811b81abf2"
+  ],
+  "submission_state": "sent_message_verified",
+  "title": "CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · City of St. Helena, City Clerk",
+  "tracking_id": "T-01",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:e8f0232193494b45f9b9c5ea76f006837008805499e2d01feda8a32f6082c9ea",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1dc6811b81abf2",
+     "name": "CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · City of St. Helena, City Clerk",
+     "path": "graph/outbound_message/correspondence-gmail-1a1dc6811b81abf2-1dbbc1bd.json",
+     "edge_id": "edge:6e3fb82a1f2ea217ec73ac078c9756faa1ffa3a78e511b69037281c2f88de107",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:5237afe66a2373f57c52db57bcfc6dfa72537308dffd88a4006141926296745b",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

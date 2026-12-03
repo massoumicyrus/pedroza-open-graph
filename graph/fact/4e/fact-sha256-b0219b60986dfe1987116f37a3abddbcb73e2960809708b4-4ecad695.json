@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:b0219b60986dfe1987116f37a3abddbcb73e2960809708b4cdf2a391e6d54823",
+ "type": "fact",
+ "name": "kaufman_accrual_paid",
+ "md": "graph/fact/4e/fact-sha256-b0219b60986dfe1987116f37a3abddbcb73e2960809708b4-4ecad695.md",
+ "json": "graph/fact/4e/fact-sha256-b0219b60986dfe1987116f37a3abddbcb73e2960809708b4-4ecad695.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4e/fact-sha256-b0219b60986dfe1987116f37a3abddbcb73e2960809708b4-4ecad695.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:sha256:b0219b60986dfe1987116f37a3abddbcb73e2960809708b4cdf2a391e6d54823",
+  "name": "kaufman_accrual_paid",
+  "observed_at": "2023-12-31",
+  "predicate": "kaufman_accrual_paid",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20929",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Kaufman Legal Group accrued $7,078.53 in 2023 H1 and was paid in 2023 H2 (inside the $7,988.53 Schedule E payment). Kaufman was NOT a creditor at termination.",
+  "src": "round2/04-money (filed Form 460 PDFs, Cal-Access pull) via VM 03 phase 2",
+  "subject": "committee:pedroza-for-state-senate-2024",
+  "text": "Kaufman Legal Group accrued $7,078.53 in 2023 H1 and was paid in 2023 H2 (inside the $7,988.53 Schedule E payment). Kaufman was NOT a creditor at termination.",
+  "type": "fact",
+  "value": {
+   "date": "2023-12-31",
+   "grade": "PRIMARY",
+   "id": "F06",
+   "object": "Kaufman Legal Group accrued $7,078.53 in 2023 H1 and was paid in 2023 H2 (inside the $7,988.53 Schedule E payment). Kaufman was NOT a creditor at termination.",
+   "predicate": "kaufman_accrual_paid",
+   "source": "round2/04-money (filed Form 460 PDFs, Cal-Access pull) via VM 03 phase 2",
+   "subject": "committee:pedroza-for-state-senate-2024"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:f93c4e0d51b61050fd15a5af5e7ad117a489847a3229566702cb6eb439982be8",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

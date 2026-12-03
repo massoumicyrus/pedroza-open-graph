@@ -1,0 +1,112 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-05-05-6s-0204a9c8",
+ "type": "matter",
+ "name": "Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the Napa Valley Tourism Improvement District Annual Report for the fi",
+ "md": "graph/matter/89/matter-2020-05-05-6s-0204a9c8-89c57ac9.md",
+ "json": "graph/matter/89/matter-2020-05-05-6s-0204a9c8-89c57ac9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/89/matter-2020-05-05-6s-0204a9c8-89c57ac9.json",
+ "aliases": [
+  "matter:2020-05-05-6S"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-05-05-6s-0204a9c8",
+  "kind": "matter",
+  "name": "Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the Napa Valley Tourism Improvement District Annual Report for the fiscal year ended June 30, 2019.",
+  "props": {
+   "body": "lane3-bos-2019-2020.jsonl",
+   "date": "2020-05-05",
+   "file": "6S",
+   "merged_alias_ids": [
+    "matter:2020-05-05-6S"
+   ],
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4563"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15179",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:0898894d3dc7c1d5f2ea839117afb9f2ee6f28a94b5e81c43ae39d97c27bcb8c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05158",
+     "name": "board_action_recorded",
+     "path": "graph/fact/f7/fact-r2evote-05158-f7d4d2dc.json",
+     "edge_id": "edge:d9eec7b6fd00199098694d35b9d89864faf19a501a6d3ab6f246ac39430e39cf",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05159",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/4b/fact-r2evote-05159-4b5e5166.json",
+     "edge_id": "edge:81a78fcfc79177cfde08f7277097a6552186aa81103741a1918ccc5f3a9a165d",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:eb74669a87a487ac4a5822ffe1e441e3b0f00fee3940a2f61a969a4b55783346",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:f111962658bdd7be4dcf10867391d44b2ce6d4f8d5da67f0262766f708501438",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9dc1f692697fbb89f679492d91b2021c5d8f3e868b91413357b5dc2e32a11603",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

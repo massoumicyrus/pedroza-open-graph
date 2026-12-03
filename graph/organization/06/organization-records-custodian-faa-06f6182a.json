@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "organization:records-custodian:faa",
+ "type": "organization",
+ "name": "Federal Aviation Administration",
+ "md": "graph/organization/06/organization-records-custodian-faa-06f6182a.md",
+ "json": "graph/organization/06/organization-records-custodian-faa-06f6182a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/06/organization-records-custodian-faa-06f6182a.json",
+ "aliases": [],
+ "record": {
+  "custodian_context": "Recorded or proposed recipient; address alone does not establish assignment or agency receipt.",
+  "id": "organization:records-custodian:faa",
+  "name": "Federal Aviation Administration",
+  "provenance": [],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:d9f569f340df279250978de3ab693dd3036baecd4e35d52d689023b94f6da4cb",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "addressed_to_custodian": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:faa:FAA-FOIA-2026-11-10",
+     "name": "Earlier FAA request for Napa County Airport records",
+     "path": "graph/public_records_request/request-faa-faa-foia-2026-11-10-b7c20792.json",
+     "edge_id": "edge:11f3171f7ca218bd110ca91093cca6c65476df47753c00c10584c28f48bfa83d",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:faa:PX-18",
+     "name": "Napa County Airport APC federal grants and FBO compliance",
+     "path": "graph/public_records_request/request-faa-px-18-ec665666.json",
+     "edge_id": "edge:566d739c1903109ec8551f61db1a6e03e32dbfd2e1f441b479a0bdbfdba8469c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:grant-lee-reynolds",
+ "type": "person",
+ "name": "Grant Lee Reynolds",
+ "md": "graph/person/d6/person-grant-lee-reynolds-d6e8953b.md",
+ "json": "graph/person/d6/person-grant-lee-reynolds-d6e8953b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/d6/person-grant-lee-reynolds-d6e8953b.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:grant-lee-reynolds",
+  "kind": "person",
+  "name": "Grant Lee Reynolds",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10113",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:water-audit-california",
+     "name": "Water Audit California",
+     "path": "graph/organization/d1/org-water-audit-california-d1e2edec.json",
+     "edge_id": "edge:d862c3a45bcfde6f0ce7754cdf0a535463491d44b2063d8a0255372c3d6bca28",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01621",
+     "name": "officer_of",
+     "path": "graph/fact/b3/fact-eppl-01621-b346c552.json",
+     "edge_id": "edge:960b62ce22ce3e0760654efed19e0485a15af09927a1083ba22405ff12ca785f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01622",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/57/fact-eppl-01622-57125763.json",
+     "edge_id": "edge:007f0e3f9473f30f465abf40653157f7d2a43c8a55a4e8f2cf0717a527e6c7ce",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2509",
+     "name": "officer_of",
+     "path": "graph/fact/1b/fact-f-s2509-1be97fc5.json",
+     "edge_id": "edge:baf2bce7dd1d8efb6b154636f0714bbbcf7d39ffe7997a3336510b1c8774f71a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

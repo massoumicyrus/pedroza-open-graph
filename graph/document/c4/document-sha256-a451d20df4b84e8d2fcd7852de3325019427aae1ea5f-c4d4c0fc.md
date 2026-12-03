@@ -1,0 +1,235 @@
+# Official Legistar API response a451d20df4b8
+
+`document:sha256:a451d20df4b84e8d2fcd7852de3325019427aae1ea5ff3aa3b9dc03a1f160b61` · type `document` · [JSON](document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.json)
+
+## Record
+
+- **id**: document:sha256:a451d20df4b84e8d2fcd7852de3325019427aae1ea5ff3aa3b9dc03a1f160b61
+- **type**: document
+- **title**: Official Legistar API response a451d20df4b8
+- **src**: https://webapi.legistar.com/v1/napa/Persons/2387/Votes?$top=1000&$skip=0
+- **observed_at**: 2026-11-16T10:46:43.569Z
+- **original_bytes**: `164430`
+- **original_sha256**: a451d20df4b84e8d2fcd7852de3325019427aae1ea5ff3aa3b9dc03a1f160b61
+- **provenance**: 
+
+```json
+[
+ {
+  "observed_at": "2026-11-16T10:46:43.569Z",
+  "sha256": "a451d20df4b84e8d2fcd7852de3325019427aae1ea5ff3aa3b9dc03a1f160b61",
+  "source_url": "https://webapi.legistar.com/v1/napa/Persons/2387/Votes?$top=1000&$skip=0"
+ }
+]
+```
+
+- **retrieval_state**: verified_original_bytes
+- **source_system**: Legistar
+- **source_url**: https://webapi.legistar.com/v1/napa/Persons/2387/Votes?$top=1000&$skip=0
+- **visibility**: public
+
+## Links in (other → this)
+
+**sourced_from** (557, first 200 listed)
+
+- [Napa County decision-source inventory, November 16, 2026](../fc/document-napa-legistar-inventory-2026-11-16-fc3880ad.md) `document:napa-legistar-inventory-2026-11-16`
+- [Legistar retrieval metadata: napa votes 2026-11-16T10:46:43.569Z](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:capture:4194891dc35b4f0dceafa9c0) `source_observation:legistar:capture:4194891dc35b4f0dceafa9c0`
+- [vote 4761](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4761) `source_observation:legistar:napa:vote:4761`
+- [vote 4766](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4766) `source_observation:legistar:napa:vote:4766`
+- [vote 4771](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4771) `source_observation:legistar:napa:vote:4771`
+- [vote 4776](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4776) `source_observation:legistar:napa:vote:4776`
+- [vote 4781](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4781) `source_observation:legistar:napa:vote:4781`
+- [vote 4786](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4786) `source_observation:legistar:napa:vote:4786`
+- [vote 4791](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4791) `source_observation:legistar:napa:vote:4791`
+- [vote 4796](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4796) `source_observation:legistar:napa:vote:4796`
+- [vote 4896](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4896) `source_observation:legistar:napa:vote:4896`
+- [vote 4901](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4901) `source_observation:legistar:napa:vote:4901`
+- [vote 4906](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4906) `source_observation:legistar:napa:vote:4906`
+- [vote 4911](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4911) `source_observation:legistar:napa:vote:4911`
+- [vote 4916](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4916) `source_observation:legistar:napa:vote:4916`
+- [vote 4931](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4931) `source_observation:legistar:napa:vote:4931`
+- [vote 4936](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4936) `source_observation:legistar:napa:vote:4936`
+- [vote 4941](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4941) `source_observation:legistar:napa:vote:4941`
+- [vote 4946](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4946) `source_observation:legistar:napa:vote:4946`
+- [vote 4965](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4965) `source_observation:legistar:napa:vote:4965`
+- [vote 4970](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4970) `source_observation:legistar:napa:vote:4970`
+- [vote 4975](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4975) `source_observation:legistar:napa:vote:4975`
+- [vote 4980](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4980) `source_observation:legistar:napa:vote:4980`
+- [vote 4985](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:4985) `source_observation:legistar:napa:vote:4985`
+- [vote 5012](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5012) `source_observation:legistar:napa:vote:5012`
+- [vote 5017](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5017) `source_observation:legistar:napa:vote:5017`
+- [vote 5022](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5022) `source_observation:legistar:napa:vote:5022`
+- [vote 5027](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5027) `source_observation:legistar:napa:vote:5027`
+- [vote 5032](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5032) `source_observation:legistar:napa:vote:5032`
+- [vote 5037](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5037) `source_observation:legistar:napa:vote:5037`
+- [vote 5042](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5042) `source_observation:legistar:napa:vote:5042`
+- [vote 5078](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5078) `source_observation:legistar:napa:vote:5078`
+- [vote 5083](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5083) `source_observation:legistar:napa:vote:5083`
+- [vote 5088](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5088) `source_observation:legistar:napa:vote:5088`
+- [vote 5093](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5093) `source_observation:legistar:napa:vote:5093`
+- [vote 5098](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5098) `source_observation:legistar:napa:vote:5098`
+- [vote 5103](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5103) `source_observation:legistar:napa:vote:5103`
+- [vote 5108](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5108) `source_observation:legistar:napa:vote:5108`
+- [vote 5113](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5113) `source_observation:legistar:napa:vote:5113`
+- [vote 5118](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5118) `source_observation:legistar:napa:vote:5118`
+- [vote 5123](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5123) `source_observation:legistar:napa:vote:5123`
+- [vote 5128](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5128) `source_observation:legistar:napa:vote:5128`
+- [vote 5133](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5133) `source_observation:legistar:napa:vote:5133`
+- [vote 5148](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5148) `source_observation:legistar:napa:vote:5148`
+- [vote 5153](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5153) `source_observation:legistar:napa:vote:5153`
+- [vote 5158](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5158) `source_observation:legistar:napa:vote:5158`
+- [vote 5163](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5163) `source_observation:legistar:napa:vote:5163`
+- [vote 5168](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5168) `source_observation:legistar:napa:vote:5168`
+- [vote 5223](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5223) `source_observation:legistar:napa:vote:5223`
+- [vote 5233](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5233) `source_observation:legistar:napa:vote:5233`
+- [vote 5238](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5238) `source_observation:legistar:napa:vote:5238`
+- [vote 5243](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5243) `source_observation:legistar:napa:vote:5243`
+- [vote 5248](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5248) `source_observation:legistar:napa:vote:5248`
+- [vote 5253](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5253) `source_observation:legistar:napa:vote:5253`
+- [vote 5269](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5269) `source_observation:legistar:napa:vote:5269`
+- [vote 5274](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5274) `source_observation:legistar:napa:vote:5274`
+- [vote 5279](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5279) `source_observation:legistar:napa:vote:5279`
+- [vote 5284](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5284) `source_observation:legistar:napa:vote:5284`
+- [vote 5289](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5289) `source_observation:legistar:napa:vote:5289`
+- [vote 5294](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5294) `source_observation:legistar:napa:vote:5294`
+- [vote 5309](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5309) `source_observation:legistar:napa:vote:5309`
+- [vote 5314](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5314) `source_observation:legistar:napa:vote:5314`
+- [vote 5319](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5319) `source_observation:legistar:napa:vote:5319`
+- [vote 5349](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5349) `source_observation:legistar:napa:vote:5349`
+- [vote 5354](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5354) `source_observation:legistar:napa:vote:5354`
+- [vote 5359](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5359) `source_observation:legistar:napa:vote:5359`
+- [vote 5364](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5364) `source_observation:legistar:napa:vote:5364`
+- [vote 5390](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5390) `source_observation:legistar:napa:vote:5390`
+- [vote 5395](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5395) `source_observation:legistar:napa:vote:5395`
+- [vote 5400](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5400) `source_observation:legistar:napa:vote:5400`
+- [vote 5405](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5405) `source_observation:legistar:napa:vote:5405`
+- [vote 5413](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5413) `source_observation:legistar:napa:vote:5413`
+- [vote 5418](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5418) `source_observation:legistar:napa:vote:5418`
+- [vote 5427](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5427) `source_observation:legistar:napa:vote:5427`
+- [vote 5432](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5432) `source_observation:legistar:napa:vote:5432`
+- [vote 5437](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5437) `source_observation:legistar:napa:vote:5437`
+- [vote 5494](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5494) `source_observation:legistar:napa:vote:5494`
+- [vote 5504](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5504) `source_observation:legistar:napa:vote:5504`
+- [vote 5509](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5509) `source_observation:legistar:napa:vote:5509`
+- [vote 5514](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5514) `source_observation:legistar:napa:vote:5514`
+- [vote 5524](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5524) `source_observation:legistar:napa:vote:5524`
+- [vote 5529](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5529) `source_observation:legistar:napa:vote:5529`
+- [vote 5547](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5547) `source_observation:legistar:napa:vote:5547`
+- [vote 5552](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5552) `source_observation:legistar:napa:vote:5552`
+- [vote 5568](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5568) `source_observation:legistar:napa:vote:5568`
+- [vote 5572](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5572) `source_observation:legistar:napa:vote:5572`
+- [vote 5576](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5576) `source_observation:legistar:napa:vote:5576`
+- [vote 5580](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5580) `source_observation:legistar:napa:vote:5580`
+- [vote 5585](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5585) `source_observation:legistar:napa:vote:5585`
+- [vote 5590](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5590) `source_observation:legistar:napa:vote:5590`
+- [vote 5595](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5595) `source_observation:legistar:napa:vote:5595`
+- [vote 5600](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5600) `source_observation:legistar:napa:vote:5600`
+- [vote 5605](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5605) `source_observation:legistar:napa:vote:5605`
+- [vote 5610](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5610) `source_observation:legistar:napa:vote:5610`
+- [vote 5615](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5615) `source_observation:legistar:napa:vote:5615`
+- [vote 5620](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5620) `source_observation:legistar:napa:vote:5620`
+- [vote 5625](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5625) `source_observation:legistar:napa:vote:5625`
+- [vote 5630](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5630) `source_observation:legistar:napa:vote:5630`
+- [vote 5635](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5635) `source_observation:legistar:napa:vote:5635`
+- [vote 5640](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5640) `source_observation:legistar:napa:vote:5640`
+- [vote 5645](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5645) `source_observation:legistar:napa:vote:5645`
+- [vote 5650](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5650) `source_observation:legistar:napa:vote:5650`
+- [vote 5655](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5655) `source_observation:legistar:napa:vote:5655`
+- [vote 5660](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5660) `source_observation:legistar:napa:vote:5660`
+- [vote 5665](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5665) `source_observation:legistar:napa:vote:5665`
+- [vote 5670](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5670) `source_observation:legistar:napa:vote:5670`
+- [vote 5675](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5675) `source_observation:legistar:napa:vote:5675`
+- [vote 5680](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5680) `source_observation:legistar:napa:vote:5680`
+- [vote 5685](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5685) `source_observation:legistar:napa:vote:5685`
+- [vote 5690](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5690) `source_observation:legistar:napa:vote:5690`
+- [vote 5695](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5695) `source_observation:legistar:napa:vote:5695`
+- [vote 5700](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5700) `source_observation:legistar:napa:vote:5700`
+- [vote 5705](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5705) `source_observation:legistar:napa:vote:5705`
+- [vote 5715](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5715) `source_observation:legistar:napa:vote:5715`
+- [vote 5720](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5720) `source_observation:legistar:napa:vote:5720`
+- [vote 5725](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5725) `source_observation:legistar:napa:vote:5725`
+- [vote 5730](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5730) `source_observation:legistar:napa:vote:5730`
+- [vote 5735](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5735) `source_observation:legistar:napa:vote:5735`
+- [vote 5740](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5740) `source_observation:legistar:napa:vote:5740`
+- [vote 5745](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5745) `source_observation:legistar:napa:vote:5745`
+- [vote 5750](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5750) `source_observation:legistar:napa:vote:5750`
+- [vote 5755](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5755) `source_observation:legistar:napa:vote:5755`
+- [vote 5760](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5760) `source_observation:legistar:napa:vote:5760`
+- [vote 5765](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5765) `source_observation:legistar:napa:vote:5765`
+- [vote 5770](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5770) `source_observation:legistar:napa:vote:5770`
+- [vote 5775](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5775) `source_observation:legistar:napa:vote:5775`
+- [vote 5780](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5780) `source_observation:legistar:napa:vote:5780`
+- [vote 5785](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5785) `source_observation:legistar:napa:vote:5785`
+- [vote 5832](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5832) `source_observation:legistar:napa:vote:5832`
+- [vote 5837](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5837) `source_observation:legistar:napa:vote:5837`
+- [vote 5847](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5847) `source_observation:legistar:napa:vote:5847`
+- [vote 5856](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5856) `source_observation:legistar:napa:vote:5856`
+- [vote 5860](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5860) `source_observation:legistar:napa:vote:5860`
+- [vote 5864](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5864) `source_observation:legistar:napa:vote:5864`
+- [vote 5869](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5869) `source_observation:legistar:napa:vote:5869`
+- [vote 5896](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5896) `source_observation:legistar:napa:vote:5896`
+- [vote 5901](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5901) `source_observation:legistar:napa:vote:5901`
+- [vote 5906](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5906) `source_observation:legistar:napa:vote:5906`
+- [vote 5916](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5916) `source_observation:legistar:napa:vote:5916`
+- [vote 5964](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5964) `source_observation:legistar:napa:vote:5964`
+- [vote 5974](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5974) `source_observation:legistar:napa:vote:5974`
+- [vote 5989](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5989) `source_observation:legistar:napa:vote:5989`
+- [vote 5994](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5994) `source_observation:legistar:napa:vote:5994`
+- [vote 5999](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:5999) `source_observation:legistar:napa:vote:5999`
+- [vote 6001](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6001) `source_observation:legistar:napa:vote:6001`
+- [vote 6006](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6006) `source_observation:legistar:napa:vote:6006`
+- [vote 6011](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6011) `source_observation:legistar:napa:vote:6011`
+- [vote 6016](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6016) `source_observation:legistar:napa:vote:6016`
+- [vote 6026](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6026) `source_observation:legistar:napa:vote:6026`
+- [vote 6036](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6036) `source_observation:legistar:napa:vote:6036`
+- [vote 6041](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6041) `source_observation:legistar:napa:vote:6041`
+- [vote 6046](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6046) `source_observation:legistar:napa:vote:6046`
+- [vote 6051](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6051) `source_observation:legistar:napa:vote:6051`
+- [vote 6056](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6056) `source_observation:legistar:napa:vote:6056`
+- [vote 6066](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6066) `source_observation:legistar:napa:vote:6066`
+- [vote 6071](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6071) `source_observation:legistar:napa:vote:6071`
+- [vote 6076](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6076) `source_observation:legistar:napa:vote:6076`
+- [vote 6081](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6081) `source_observation:legistar:napa:vote:6081`
+- [vote 6086](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6086) `source_observation:legistar:napa:vote:6086`
+- [vote 6091](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6091) `source_observation:legistar:napa:vote:6091`
+- [vote 6096](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6096) `source_observation:legistar:napa:vote:6096`
+- [vote 6101](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6101) `source_observation:legistar:napa:vote:6101`
+- [vote 6111](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6111) `source_observation:legistar:napa:vote:6111`
+- [vote 6116](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6116) `source_observation:legistar:napa:vote:6116`
+- [vote 6121](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6121) `source_observation:legistar:napa:vote:6121`
+- [vote 6126](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6126) `source_observation:legistar:napa:vote:6126`
+- [vote 6136](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6136) `source_observation:legistar:napa:vote:6136`
+- [vote 6146](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6146) `source_observation:legistar:napa:vote:6146`
+- [vote 6151](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6151) `source_observation:legistar:napa:vote:6151`
+- [vote 6156](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6156) `source_observation:legistar:napa:vote:6156`
+- [vote 6161](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6161) `source_observation:legistar:napa:vote:6161`
+- [vote 6166](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6166) `source_observation:legistar:napa:vote:6166`
+- [vote 6171](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6171) `source_observation:legistar:napa:vote:6171`
+- [vote 6176](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6176) `source_observation:legistar:napa:vote:6176`
+- [vote 6181](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6181) `source_observation:legistar:napa:vote:6181`
+- [vote 6186](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6186) `source_observation:legistar:napa:vote:6186`
+- [vote 6191](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6191) `source_observation:legistar:napa:vote:6191`
+- [vote 6221](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6221) `source_observation:legistar:napa:vote:6221`
+- [vote 6236](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6236) `source_observation:legistar:napa:vote:6236`
+- [vote 6246](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6246) `source_observation:legistar:napa:vote:6246`
+- [vote 6251](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6251) `source_observation:legistar:napa:vote:6251`
+- [vote 6256](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6256) `source_observation:legistar:napa:vote:6256`
+- [vote 6261](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6261) `source_observation:legistar:napa:vote:6261`
+- [vote 6266](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6266) `source_observation:legistar:napa:vote:6266`
+- [vote 6271](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6271) `source_observation:legistar:napa:vote:6271`
+- [vote 6276](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6276) `source_observation:legistar:napa:vote:6276`
+- [vote 6281](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6281) `source_observation:legistar:napa:vote:6281`
+- [vote 6286](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6286) `source_observation:legistar:napa:vote:6286`
+- [vote 6341](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6341) `source_observation:legistar:napa:vote:6341`
+- [vote 6346](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6346) `source_observation:legistar:napa:vote:6346`
+- [vote 6351](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6351) `source_observation:legistar:napa:vote:6351`
+- [vote 6356](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6356) `source_observation:legistar:napa:vote:6356`
+- [vote 6361](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6361) `source_observation:legistar:napa:vote:6361`
+- [vote 6376](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6376) `source_observation:legistar:napa:vote:6376`
+- [vote 6381](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6381) `source_observation:legistar:napa:vote:6381`
+- [vote 6386](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6386) `source_observation:legistar:napa:vote:6386`
+- [vote 6391](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6391) `source_observation:legistar:napa:vote:6391`
+- [vote 6396](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6396) `source_observation:legistar:napa:vote:6396`
+- [vote 6401](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6401) `source_observation:legistar:napa:vote:6401`
+- [vote 6406](../../_sheets/document-sha256-a451d20df4b84e8d2fcd7852de3325019427aae1ea5f-c4d4c0fc.md#row-source_observation:legistar:napa:vote:6406) `source_observation:legistar:napa:vote:6406`
+

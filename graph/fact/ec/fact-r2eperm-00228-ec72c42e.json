@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00228",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/ec/fact-r2eperm-00228-ec72c42e.md",
+ "json": "graph/fact/ec/fact-r2eperm-00228-ec72c42e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ec/fact-r2eperm-00228-ec72c42e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00228",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-06-08",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12876",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 4B-2 GHISLETTA; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2026; status Issued; version 4; effective 2026-06-08; expiry 2026-12-31; reported size 45.5 ACRES; geometry calc_acres 49.27457043; crop GRAPE, WINE; location 4200 OLD SONOMA ROAD; permit_num_site_id 28002014B-2; pk_permit 1297433; pk_site_id 14645053; version rows in service for this site: 7",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800201' AND site_id='4B-2' (latest of 7 version rows, live fetch 2026-11-16)",
+  "subject": "site:4B-2-GHISLETTA",
+  "text": "site 4B-2 GHISLETTA; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2026; status Issued; version 4; effective 2026-06-08; expiry 2026-12-31; reported size 45.5 ACRES; geometry calc_acres 49.27457043; crop GRAPE, WINE; location 4200 OLD SONOMA ROAD; permit_num_site_id 28002014B-2; pk_permit 1297433; pk_site_id 14645053; version rows in service for this site: 7",
+  "type": "fact",
+  "value": {
+   "date": "2026-06-08",
+   "grade": "RECORD",
+   "id": "R2EPERM-00228",
+   "object": "site 4B-2 GHISLETTA; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2026; status Issued; version 4; effective 2026-06-08; expiry 2026-12-31; reported size 45.5 ACRES; geometry calc_acres 49.27457043; crop GRAPE, WINE; location 4200 OLD SONOMA ROAD; permit_num_site_id 28002014B-2; pk_permit 1297433; pk_site_id 14645053; version rows in service for this site: 7",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800201' AND site_id='4B-2' (latest of 7 version rows, live fetch 2026-11-16)",
+   "subject": "site:4B-2-GHISLETTA"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:4B-2-GHISLETTA",
+     "name": "site:4B-2-GHISLETTA",
+     "path": "graph/site/site-4b-2-ghisletta-9acf4ba9.json",
+     "edge_id": "edge:d321ef5098c503e18f70f10697940e505708bb0d3d53dbb07b4c4c9ba2d93184",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

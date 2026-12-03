@@ -1,0 +1,71 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:scr-vineyards-llc",
+ "type": "organization",
+ "name": "SCR Vineyards LLC",
+ "md": "graph/organization/dc/org-scr-vineyards-llc-dc934a85.md",
+ "json": "graph/organization/dc/org-scr-vineyards-llc-dc934a85.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/dc/org-scr-vineyards-llc-dc934a85.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:scr-vineyards-llc",
+  "kind": "organization",
+  "name": "SCR Vineyards LLC",
+  "props": {
+   "cluster": "coombs",
+   "role_in_network": "1207 Coombs St registrant in Lane B's census. Address-only link."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1997",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:4c7e73fdc851f715c9da0a033b97534efcba8624ea0fe8928919e4f7835e7977",
+     "name": "entity_record_at_address",
+     "path": "graph/fact/40/fact-sha256-4c7e73fdc851f715c9da0a033b97534efcba8624ea0fe892-406c4060.json",
+     "edge_id": "edge:d2c89a589e09f0c44a25f0fd0c5a517254d3c37493ebefd3e8a0078a1dca75c7",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "agent_for": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agent:cory-wagner",
+     "name": "Cory Wagner (agent address 9401 Wilshire Blvd Ste 500, Beverly Hills)",
+     "path": "graph/registered_agent/agent-cory-wagner-b8513a03.json",
+     "edge_id": "edge:f2129c4a3d9070bac42a4c765f3329733fbc90d0b1e147db34c14472ec5a2918",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "shares_registered_agent_cory_wagner_with": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:dmwvmw-llc",
+     "name": "Dmwvmw LLC",
+     "path": "graph/organization/a5/org-dmwvmw-llc-a5a04243.json",
+     "edge_id": "edge:97cb7f56fc4442df32b6c28f770d882a79245ce8fadf7d89f26869df8e835650",
+     "evidence_status": "SOURCED (SOS census, VM13 lane-coombs)"
+    }
+   ]
+  }
+ }
+}

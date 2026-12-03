@@ -1,0 +1,76 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:5335e216859070732001753470f449f3512158c302e1588e25a38739d24f9a4e",
+ "type": "source_content",
+ "name": "Napa county Legistar",
+ "md": "graph/source_content/18/sha256-5335e216859070732001753470f449f3512158c302e1588e25a38-1805bf48.md",
+ "json": "graph/source_content/18/sha256-5335e216859070732001753470f449f3512158c302e1588e25a38-1805bf48.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/18/sha256-5335e216859070732001753470f449f3512158c302e1588e25a38-1805bf48.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:5335e216859070732001753470f449f3512158c302e1588e25a38739d24f9a4e",
+  "name": "Napa county Legistar",
+  "provenance": [
+   {
+    "locator": "content/sha256:5335e216859070732001753470f449f3512158c302e1588e25a38739d24f9a4e",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "listed_public_source",
+   "id": "page:https://napa.legistar.com",
+   "source_registry_rows": [
+    {
+     "row": 2,
+     "tab": "VM Sources Queries"
+    },
+    {
+     "row": 7,
+     "tab": "coverage_ledger"
+    }
+   ],
+   "title": "Napa county Legistar",
+   "type": "web_page",
+   "url": "https://napa.legistar.com"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:50eae0a1bcf7b0f418e319d73eb1ed40be141659d613f3d3fea47cbea8d64090",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "page:https://napa.legistar.com",
+     "name": "Napa county Legistar",
+     "path": "graph/web_page/page-https-napa-legistar-com-1c6d472a.json",
+     "edge_id": "edge:ad2988b448501fa652703ed39900430e32b3fad55c3ae8e1745681876531226a",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:42d2c87db86c01fb9e1226ed3d3bfddcd293e02c4ebc71142fe281b63772a6c6",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

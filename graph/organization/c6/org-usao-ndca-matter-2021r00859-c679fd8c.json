@@ -1,0 +1,148 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:usao-ndca-matter-2021r00859",
+ "type": "organization",
+ "name": "USAO Matter No. 2021R00859 (Wed GJ 22-1)",
+ "md": "graph/organization/c6/org-usao-ndca-matter-2021r00859-c679fd8c.md",
+ "json": "graph/organization/c6/org-usao-ndca-matter-2021r00859-c679fd8c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/c6/org-usao-ndca-matter-2021r00859-c679fd8c.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:usao-ndca-matter-2021r00859",
+  "kind": "organization",
+  "name": "USAO Matter No. 2021R00859 (Wed GJ 22-1)",
+  "props": {
+   "cluster": "federal-actors",
+   "confidence": "high-for-number; medium-for-2021-opening-inference",
+   "county_nexus": "",
+   "date": "2023-12-14",
+   "donor_or_financial_note": "—",
+   "evidentiary_status": "primary-instrument",
+   "role_in_network": "Federal matter identifier printed on Dec 14 subpoena: USAO No. 2021R00859-160 — the '-160' suffix and 'Wed GJ 22-1' are NEW primary facts; base number previously rested on a Soda Canyon index fragment, now CONFIRMED on instrument face; '2021' prefix indicates matter opened 2021 — inference, labeled as such",
+   "source": "DOJ_Napa_Subponea.pdf (AO 110, USAO No. 2021R00859-160, Wed GJ 22-1), Dec 14 2023, transcription round2/02-federal/pdfs/DOJ_Napa_Subponea-transcription.txt; SHA-256 e6b941d8484c65edaa3fd580faed3fd3bf62f3ccfd1a8203365b684dac8c8297 p.1"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:760",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "matter_identifier": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "winery-subpoena",
+     "name": "winery-subpoena",
+     "path": "graph/entity/winery-subpoena-9ca01006.json",
+     "edge_id": "edge:14e00d1e54330119ebea1094ddc73a421b22508110d240afe6e0634460459af2",
+     "evidence_status": "primary-instrument"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 8,
+   "listed": 8,
+   "items": [
+    {
+     "id": "fact:S11",
+     "name": "docket_reference_search",
+     "path": "graph/fact/4f/fact-s11-4f3b006c.json",
+     "edge_id": "edge:2aa3017bfd372ba2b774da5a73e28624c82c4557dcfd8ffa3af0b438d70f8ed8",
+     "evidence_status": "DOCUMENT-SEARCH NEGATIVE, SCOPED"
+    },
+    {
+     "id": "fact:sha256:ac2057c40209c5acd692ddc5cb63fcba282f4e4458682041e34b932743a244b9",
+     "name": "identifier_on_instrument",
+     "path": "graph/fact/b9/fact-sha256-ac2057c40209c5acd692ddc5cb63fcba282f4e4458682041-b9350c60.json",
+     "edge_id": "edge:5de801d41d116d5dd4575e95dabbd2e02536b8a7f56e2fb07947484ab5c0a7c6",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:bbc75d749ae597a86348e716e3d12fc44ea5ef09e9cc5595c7c95b610007ed24",
+     "name": "docket_reference_search",
+     "path": "graph/fact/76/fact-sha256-bbc75d749ae597a86348e716e3d12fc44ea5ef09e9cc5595-76d529a2.json",
+     "edge_id": "edge:aa64ae7ca2c78149df8646cabd7190b69fd91062543122b1b5d85eb370106a1e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:vm16-laneA-00195",
+     "name": "abc_license_search",
+     "path": "graph/fact/50/fact-vm16-lanea-00195-50480655.json",
+     "edge_id": "edge:f7e1d411c4a8a968076698c7e23572a16f749b87cd394da7206d4b7c6ebafec1",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "statement:pedroza-federal-cooperation-2024-03",
+     "name": "Alfredo Pedroza statement, 2024-03",
+     "path": "graph/statement/statement-pedroza-federal-cooperation-2024-03-08dea083.json",
+     "edge_id": "edge:984f20d3e9dbd8eefac43e00a0928ea3c5742c39ede872d2ad804ccf2a477a76",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "statement:pedroza-federal-cooperation-register-variant",
+     "name": "Alfredo Pedroza statement, 2024-02",
+     "path": "graph/statement/statement-pedroza-federal-cooperation-register-variant-0cf4ec70.json",
+     "edge_id": "edge:dacd4c9efa7412985ac73116a51787418da011a899e3641041c052ec8b8c0189",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "statement:pedroza-no-response-lat-2024",
+     "name": "Alfredo Pedroza statement, 2024-03-20",
+     "path": "graph/statement/statement-pedroza-no-response-lat-2024-77f9ec38.json",
+     "edge_id": "edge:78cdc37d04e644cb497457e3fe29db227c9d5af99235abb4f08c0d0d99e7d89e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "statement:usao-fbi-declined-comment",
+     "name": "USAO / FBI statement, 2024-2026",
+     "path": "graph/statement/statement-usao-fbi-declined-comment-b4b5249a.json",
+     "edge_id": "edge:6bf1391b8bb8c28e5d2454ee7c40b5859cd681b292b0f19add1d7ce210baf67d",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "part_of_matter_family": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "instrument:airport-subpoena-dec2023",
+     "name": "Federal grand jury subpoena for Napa County Airport records, Dec 2023",
+     "path": "graph/subpoena/instrument-airport-subpoena-dec2023-8b999541.json",
+     "edge_id": "edge:927db86396bdf3efb6f36a8b02a157d04d900a29d208c4c1851d1813e61a1743",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "instrument:farm-bureau-subpoena-dec2023",
+     "name": "Federal subpoena served on the Napa County Farm Bureau, Dec 2023",
+     "path": "graph/subpoena/instrument-farm-bureau-subpoena-dec2023-f13f3904.json",
+     "edge_id": "edge:563acf12d753bd4952335a85ecb72adf9275bbe3e84aa1ad0029fe43ee0f7830",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "instrument:public-works-antitrust-subpoena-2023-12-07",
+     "name": "DOJ Antitrust Division subpoena to Napa County Public Works (attn. Steven Lederer), 2023-12-07",
+     "path": "graph/subpoena/instrument-public-works-antitrust-subpoena-2023-12-07-188e8b1f.json",
+     "edge_id": "edge:1e7e4d0e2494dda6dee19f6932a55756418243b1f07926b097bd25944f4b3e3c",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "instrument:uvwma-antitrust-subpoena-2024-01-18",
+     "name": "instrument:uvwma-antitrust-subpoena-2024-01-18",
+     "path": "graph/instrument/instrument-uvwma-antitrust-subpoena-2024-01-18-aa238efa.json",
+     "edge_id": "edge:f683a428f002bbe488e009efbc8a6db190a5fdf349c9a750fb53e08b05b011bc",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

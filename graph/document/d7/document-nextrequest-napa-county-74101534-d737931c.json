@@ -1,0 +1,100 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "document:nextrequest:napa-county:74101534",
+ "type": "document",
+ "name": "Demand letter for revision to ballot language.pdf",
+ "md": "graph/document/d7/document-nextrequest-napa-county-74101534-d737931c.md",
+ "json": "graph/document/d7/document-nextrequest-napa-county-74101534-d737931c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/document/d7/document-nextrequest-napa-county-74101534-d737931c.json",
+ "aliases": [],
+ "record": {
+  "bytes": 13817783,
+  "created_at": "2026-11-16T08:03:10.727Z",
+  "document_bytes_embedded": true,
+  "document_evidence_state": "verified_bytes",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:09:09.581Z",
+    "previous_hash": "5ab8f7cc6edb93bdf0c8df198d8959a7c471e766fe513cebf285415b3eb736fe",
+    "reason": "Retain searchable native text separately from original agency return bytes."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:52:22.300Z",
+    "previous_hash": "a3891cc6c4ac632fd9a656aa8436332a6f0d09fa1ddf149f3d4b31dd36fd0a12",
+    "reason": "Attach page-numbered machine OCR while retaining the original PDF and extraction limits."
+   }
+  ],
+  "id": "document:nextrequest:napa-county:74101534",
+  "media_type": "application/pdf",
+  "name": "Demand letter for revision to ballot language.pdf",
+  "notice_message_id": "1a1dbd533f5aa860",
+  "page_count": 22,
+  "provenance": [
+   {
+    "locator": "Demand letter for revision to ballot language.pdf",
+    "source_id": "correspondence:gmail:1a1dbd533f5aa860"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1dbd533f5aa860",
+    "evidence_status": "verified_return_bytes",
+    "relation": "source_content",
+    "to": "sha256:42734fac2793eac093c055e9c5c0db8e97ec22fabc2297c01c5f947a191443fe"
+   }
+  ],
+  "representation": {
+   "access": "owner_authorized",
+   "container_ref": "sha256:42734fac2793eac093c055e9c5c0db8e97ec22fabc2297c01c5f947a191443fe",
+   "format": "retained_original_bytes",
+   "ocr_characters": 38393,
+   "ocr_failed_pages": [
+    13,
+    14
+   ],
+   "ocr_pages": 22,
+   "original_bytes": 13817783,
+   "original_sha256": "9b57bc58389ad2ebc1bafb5d56be4ea501de4cd3abcf8b61351dd881937f58d1",
+   "text_ref": "sha256:eec97b96db274e55b77dddd72dd2dd76303255d1fc0d39e604d119f7580cba5b",
+   "text_status": "partial_ocr_with_page_failures"
+  },
+  "request_id": "request:napa-county:26-1578",
+  "retrieved_at": "2026-11-16T08:03:10.472Z",
+  "sha256": "9b57bc58389ad2ebc1bafb5d56be4ea501de4cd3abcf8b61351dd881937f58d1",
+  "title": "Demand letter for revision to ballot language.pdf",
+  "type": "document",
+  "url": "https://countyofnapa.nextrequest.com/documents/74101534",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "announces_release_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1dbd533f5aa860",
+     "name": "[Document Released to Requester] Napa County public records request #26-1578",
+     "path": "graph/agency_release_notice/correspondence-gmail-1a1dbd533f5aa860-0dbeff7c.json",
+     "edge_id": "edge:9dd9cfc8a727ccb5da844f62eb668b9fe99f36b65c5b613b3d378848cda914fd",
+     "evidence_status": "verified_return_bytes"
+    }
+   ]
+  },
+  "document_released_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1578",
+     "name": "Regional Measure 4 ballot submittal, withdrawal and County costs",
+     "path": "graph/public_records_request/request-napa-county-26-1578-7f6cf097.json",
+     "edge_id": "edge:377958ee98a20629fb9752075aa25f76fcdc4717f29b49bd473dfba007bfcd4f",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

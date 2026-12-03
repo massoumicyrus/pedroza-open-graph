@@ -1,0 +1,57 @@
+# matter, group fb
+
+53 objects.
+
+- [11:00 AM Director of Planning, Building and Environmental Services requests the Board accept staff presentation and provide direction regarding the following pr](matter-2017-09-12-9g-d3604a6b-fbc5e579.md) `matter:2017-09-12-9g-d3604a6b`
+- [9:00 AM Recess to the Silverado Community Services District (SCSD) special meeting (see SCSD Meeting Minutes).](matter-2019-02-26-9b-983deec9-fb9f8393.md) `matter:2019-02-26-9b-983deec9`
+- [9:15 AM Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County special meeting (see IHSS Minutes).](matter-2018-01-09-9f-a3e00f3d-fb2003f0.md) `matter:2018-01-09-9f-a3e00f3d`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2020-11-10-9c-f964acc4-fb9be8a7.md) `matter:2020-11-10-9c-f964acc4`
+- [9:35 AM County Executive Officer requests the following regarding a proposed 34 unit home ownership development for those with incomes not to exceed 1 20% of Ar](matter-2017-11-14-9e-7f7b336d-fb146ebd.md) `matter:2017-11-14-9e-7f7b336d`
+- [Accept a cash donation from Operation Underground Railroad and approve a Budget Amendment to purchase the investigative software license GrayKey from Magnet For](matter-2024-08-06-24-1345-0e4ef058-fb221b45.md) `matter:2024-08-06-24-1345-0e4ef058`
+- [Acting Director of Human Resources and Director of UC Cooperative Extension request the adoption of a resolution amending the Departmental Allocation List for t](matter-2015-10-06-6o-d63ebafc-fb3ee42a.md) `matter:2015-10-06-6o-d63ebafc`
+- [Adopt a Resolution to authorize the issuance of the fiscal year 2023-24 promissory note for delinquent secured taxes and the continuance of the Teeter Plan for ](matter-2024-08-20-24-1400-ac52b04e-fb8a6b1a.md) `matter:2024-08-20-24-1400-ac52b04e`
+- [Adopt an Ordinance adopting local modifications of the 2022 edition of the California Energy Code to reduce greenhouse gas emissions and to reduce the impacts o](matter-2024-07-23-24-1233-51359d7b-fbcbbc8e.md) `matter:2024-07-23-24-1233-51359d7b`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests the following actions related to the Great Wine Capitals program: Authorization for out of cou](matter-2015-08-11-6l-4baed577-fb155c02.md) `matter:2015-08-11-6l-4baed577`
+- [Approval of minutes from the April 23, 2024 regular meeting. (No Fiscal Impact)](matter-2024-05-07-24-759-eb5860e2-fb18c5f3.md) `matter:2024-05-07-24-759-eb5860e2`
+- [Approve and authorize Amendment No. 2 to Agreement No. 230373B with MGT of America Consulting, LLC., to extend the agreement term through June 30th, 2025 for pr](matter-2024-06-25-24-1111-655491cd-fb7889e9.md) `matter:2024-06-25-24-1111-655491cd`
+- [Approve the Memorandum of Understanding between the City of Napa and the Management Unit of the Napa Police Department.,,](matter-2014-05-20-hist-10416-d0164b4c-fba38476.md) `matter:2014-05-20-hist-10416-d0164b4c`
+- [Auditor-Controller requests adoption of a Resolution establishing the Napa County tax rates for the Fiscal Year 2023-24 Secured Tax Roll.](matter-2023-09-12-23-1549-b2c270ad-fb3a52c8.md) `matter:2023-09-12-23-1549-b2c270ad`
+- [County Executive Officer requests reappointment of Frank Cabral to serve as the Napa County representative on the Napa County Mosquito Abatement District Board ](matter-2022-01-04-21-1388-7695feba-fb217be1.md) `matter:2022-01-04-21-1388-7695feba`
+- [County Executive Officer requests that the Board receive a report from the County's State legislative advocate, Shaw/Yoder/Antwih, Inc., on the 2019 State legis](matter-2019-10-15-10c-939cff0e-fba45c9a.md) `matter:2019-10-15-10c-939cff0e`
+- [County Executive Officer/Officer of Emergency Services requests approval of the following actions regarding enhancing response operations for the Napa County Sh](matter-2018-09-11-6q-997454c9-fb18a149.md) `matter:2018-09-11-6q-997454c9`
+- [Deputy Fire Chief requests a waiver of competitive bidding requirements and sole source award for rescue tool equipment from Western Extrication Specialists (WE](matter-2022-11-29-22-2093-9ec4fd49-fb13d799.md) `matter:2022-11-29-22-2093-9ec4fd49`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a revenue agreement with the California Department of Health ](matter-2015-02-10-6g-62165547-fb640f95.md) `matter:2015-02-10-6g-62165547`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 170142B with the Califor](matter-2021-08-17-21-680-970a8a65-fbb4d970.md) `matter:2021-08-17-21-680-970a8a65`
+- [Director of Health and Human Services requests approval of the following actions relating to the award of Tobacco Master Settlement Agreement (MSA) grants: Auth](matter-2015-06-23-6n-a5f6fb91-fb2c5aa4.md) `matter:2015-06-23-6n-a5f6fb91`
+- [Director of Public Works requests the following actions regarding guardrail and striping safety projects: 1. Adoption of three resolutions related to agreements](matter-2021-11-16-21-844-e29c9b8f-fb080146.md) `matter:2021-11-16-21-844-e29c9b8f`
+- [Fiscal Year 2012-2013 Third Quarter Report](matter-2013-05-21-hist-8807-b26c2df8-fb573f0f.md) `matter:2013-05-21-hist-8807-b26c2df8`
+- [Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 3 to Revenue Agreement No. 170207B with](matter-2018-07-31-6c-0829952d-fb482f74.md) `matter:2018-07-31-6c-0829952d`
+- [Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign revenue agreements with the U.S. Department of Housin](matter-2018-12-18-6b-4378a22e-fbd90afd.md) `matter:2018-12-18-6b-4378a22e`
+- [Levy Assessments for 2013 in the Oxbow Business Improvement Area](matter-2013-06-04-hist-8789-5f2b8822-fbaa7467.md) `matter:2013-06-04-hist-8789-5f2b8822`
+- [matter:2015-12-08-6h-6b6fde9a](matter-2015-12-08-6h-6b6fde9a-fbcfb136.md) `matter:2015-12-08-6h-6b6fde9a`
+- [matter:2016-01-12-6h-6b57f021](matter-2016-01-12-6h-6b57f021-fbfba222.md) `matter:2016-01-12-6h-6b57f021`
+- [matter:2017-04-04-6N](matter-2017-04-04-6n-fb6a6952.md) `matter:2017-04-04-6N`
+- [matter:2017-04-18-6J](matter-2017-04-18-6j-fb59c10c.md) `matter:2017-04-18-6J`
+- [matter:2017-07-11-6Z](matter-2017-07-11-6z-fb602648.md) `matter:2017-07-11-6Z`
+- [matter:2017-09-12-6M](matter-2017-09-12-6m-fb1aa2c6.md) `matter:2017-09-12-6M`
+- [matter:2017-12-19-6K](matter-2017-12-19-6k-fbe81ff2.md) `matter:2017-12-19-6K`
+- [matter:2018-02-06-6R](matter-2018-02-06-6r-fb947f0b.md) `matter:2018-02-06-6R`
+- [matter:2019-02-12-6D](matter-2019-02-12-6d-fb0214fa.md) `matter:2019-02-12-6D`
+- [matter:2019-06-04-6W](matter-2019-06-04-6w-fbcd28bb.md) `matter:2019-06-04-6W`
+- [matter:2019-06-18-10A](matter-2019-06-18-10a-fb4fa8f6.md) `matter:2019-06-18-10A`
+- [matter:2019-08-20-6K](matter-2019-08-20-6k-fb3ed01e.md) `matter:2019-08-20-6K`
+- [matter:2019-09-17-6K](matter-2019-09-17-6k-fb63ac7e.md) `matter:2019-09-17-6K`
+- [matter:2019-09-24-6U](matter-2019-09-24-6u-fb639c28.md) `matter:2019-09-24-6U`
+- [matter:2020-02-04-6J](matter-2020-02-04-6j-fb7f5981.md) `matter:2020-02-04-6J`
+- [matter:2020-05-19-6u-ac4cf97a](matter-2020-05-19-6u-ac4cf97a-fb9997d4.md) `matter:2020-05-19-6u-ac4cf97a`
+- [matter:2020-06-23-6E](matter-2020-06-23-6e-fbc78812.md) `matter:2020-06-23-6E`
+- [matter:2020-09-22-6N](matter-2020-09-22-6n-fba60af6.md) `matter:2020-09-22-6N`
+- [matter:2020-11-17-6A](matter-2020-11-17-6a-fbacfaab.md) `matter:2020-11-17-6A`
+- [matter:2021-06-22-21-496-a89d29f6](matter-2021-06-22-21-496-a89d29f6-fb8b5e60.md) `matter:2021-06-22-21-496-a89d29f6`
+- [matter:2022-02-08-21-1442-b58d7444](matter-2022-02-08-21-1442-b58d7444-fb867950.md) `matter:2022-02-08-21-1442-b58d7444`
+- [matter:2023-06-13-23-1015-6b591345](matter-2023-06-13-23-1015-6b591345-fb546551.md) `matter:2023-06-13-23-1015-6b591345`
+- [Presentation of a proclamation to Bill Carter, Napa County Health and Human Services Agency Mental Health Director, and Zachariah Geyer, Mental Health Community](matter-2017-05-09-4c-ac2decd0-fb8ab3e9.md) `matter:2017-05-09-4c-ac2decd0`
+- [Property Tax Sharing Agreement for the City of Napa Materials Diversion Facility](matter-2013-09-17-hist-9430-df792071-fb129c05.md) `matter:2013-09-17-hist-9430-df792071`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Planning, Building and Environmental Services Closed session held. No ](matter-2018-06-12-15a-0f81d620-fb43da3a.md) `matter:2018-06-12-15a-0f81d620`
+- [Recess to the Napa County Housing Authority (NCHA) special meeting (see NCHA Minutes).](matter-2016-11-08-9b-dbf9d18d-fb097586.md) `matter:2016-11-08-9b-dbf9d18d`
+- [SET MATTER 10:00 AM - Bay Conservation and Development Commission Director of Public Works requests a presentation from San Francisco Bay Conservation and Devel](matter-2023-08-22-23-1426-d88a4c80-fbe58995.md) `matter:2023-08-22-23-1426-d88a4c80`

@@ -1,0 +1,47 @@
+# matter, group cb
+
+43 objects.
+
+- [9:00 AM Recess to the Board of Equalization meeting (see BOE Minutes).](matter-2017-07-18-9b-3b1eaf7c-cbdd9cef.md) `matter:2017-07-18-9b-3b1eaf7c`
+- [9:00 AM Recess to the Monticello Public Cemetery District (MPCD) special meeting (see MPCD Minutes).](matter-2017-01-10-9d-d611b1b0-cb9a45fb.md) `matter:2017-01-10-9d-d611b1b0`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2020-10-06-9c-8b9b0f02-cb2aadc2.md) `matter:2020-10-06-9c-8b9b0f02`
+- [Adopt Revisions to the Guidelines for Part-time and Extra Help Salary Assignments for the Job Class of Adult Sports Official](matter-2013-09-17-hist-9424-8ddae453-cbb19aa8.md) `matter:2013-09-17-hist-9424-8ddae453`
+- [APPROVAL OF MINUTES REQUESTED ACTION: Approval of the October 21, 2024 special meeting minutes.](matter-2024-12-16-24-2045-9990cb52-cb966433.md) `matter:2024-12-16-24-2045-9990cb52`
+- [Approve plans and specifications for the Lift Station A - Sewer Collection Tank Replacement Project, LB 22-03 and authorization to advertise for sealed bids and](matter-2024-03-12-24-329-aff05dc7-cb761125.md) `matter:2024-03-12-24-329-aff05dc7`
+- [Auditor-Controller requests adoption of a Resolution establishing the Fiscal Year 2022-23 appropriation limit and revenues subject to the limit for the Napa Ber](matter-2022-09-27-22-1372-8dc4bb94-cb863c30.md) `matter:2022-09-27-22-1372-8dc4bb94`
+- [Award contract for Laurel Manor Apartments Remodeling Project](matter-2014-07-11-hist-10989-fb78c716-cbd503bb.md) `matter:2014-07-11-hist-10989-fb78c716`
+- [Budget Appropriations for an Engineering Study in the River Park Canal Maintenance District](matter-2013-12-17-hist-9921-a000e5c9-cb85bc5c.md) `matter:2013-12-17-hist-9921-a000e5c9`
+- [Chief Probation Officer requests adoption of a Resolution allowing the Probation Department access to State level summary criminal information for employment an](matter-2023-07-18-23-1235-c2969cf5-cb32f701.md) `matter:2023-07-18-23-1235-c2969cf5`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: Napa County v. Caymus Vineyards, et al., Case No. 26-62161 H](matter-2017-10-24-15c-66b958b7-cb8bda46.md) `matter:2017-10-24-15c-66b958b7`
+- [County Executive Officer, on behalf of the Legislative Subcommittee, requests adoption of Amendment 1 to the 2022 State Legislative and Regulatory Platform (Sta](matter-2022-04-19-22-534-5f2e4d64-cb2331c5.md) `matter:2022-04-19-22-534-5f2e4d64`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to an agreement (formerly No. AUD 6330) with ](matter-2015-07-14-6e-a3fd9b52-cbb729e2.md) `matter:2015-07-14-6e-a3fd9b52`
+- [Director of Housing and Intergovernmental Affairs requests the following regarding the Workforce Proximity Housing Program: 1. Approval of the revised Proximity](matter-2015-07-14-6p-ca5280d5-cb92a537.md) `matter:2015-07-14-6p-ca5280d5`
+- [Director of Library Services and Community Outreach requests approval of and authorization for the](matter-2016-04-19-6m-d32c3745-cb4df83a.md) `matter:2016-04-19-6m-d32c3745`
+- [Director of Planning, Building and Environmental Services requests adoption of a Resolution to amend the bylaws of the Napa County Groundwater Sustainability Ag](matter-2022-01-04-21-1401-6f516897-cbf4fa6b.md) `matter:2022-01-04-21-1401-6f516897`
+- [Director of Public Works requests acceptance of a donation in the amount of $1,060 from Pet Food Express to the Napa County Animal Shelter and approval for the ](matter-2021-12-14-21-1312-64a1f003-cbba5614.md) `matter:2021-12-14-21-1312-64a1f003`
+- [District Engineer request approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 21202B with TNT Industrial Contractors, Inc. amen](matter-2021-06-15-21-451-1b2977d8-cbf72842.md) `matter:2021-06-15-21-451-1b2977d8`
+- [District Manager requests approval of and authorization for the Chairperson to sign a Temporary Construction Easement (TCE) Agreement at no cost to the District](matter-2023-06-27-23-1121-da4f614a-cb661c89.md) `matter:2023-06-27-23-1121-da4f614a`
+- [Gann Appropriations Limits for Fiscal Year 2013-14](matter-2013-08-06-hist-9231-80734d9e-cb599f1d.md) `matter:2013-08-06-hist-9231-80734d9e`
+- [Interim County Executive Officer, acting as Director of Emergency Services, requests the following actions regarding the January 2023 Winter Storm: 1. Adoption ](matter-2023-01-24-23-0119-0d5f94d9-cba7a2d8.md) `matter:2023-01-24-23-0119-0d5f94d9`
+- [matter:2015-05-19-6m-486a52be](matter-2015-05-19-6m-486a52be-cbdf2c82.md) `matter:2015-05-19-6m-486a52be`
+- [matter:2017-03-21-6V](matter-2017-03-21-6v-cbc45bb8.md) `matter:2017-03-21-6V`
+- [matter:2017-06-06-6BB](matter-2017-06-06-6bb-cbc795b1.md) `matter:2017-06-06-6BB`
+- [matter:2017-10-24-6Q](matter-2017-10-24-6q-cb695d58.md) `matter:2017-10-24-6Q`
+- [matter:2017-11-21-10C](matter-2017-11-21-10c-cbdad1b9.md) `matter:2017-11-21-10C`
+- [matter:2018-05-22-6K](matter-2018-05-22-6k-cbb6a20e.md) `matter:2018-05-22-6K`
+- [matter:2018-07-10-10C](matter-2018-07-10-10c-cbfd9a60.md) `matter:2018-07-10-10C`
+- [matter:2019-04-09-6J](matter-2019-04-09-6j-cbdf52c8.md) `matter:2019-04-09-6J`
+- [matter:2019-05-14-6K](matter-2019-05-14-6k-cb022888.md) `matter:2019-05-14-6K`
+- [matter:2019-06-04-6D](matter-2019-06-04-6d-cbc996fa.md) `matter:2019-06-04-6D`
+- [matter:2019-06-18-6MM](matter-2019-06-18-6mm-cb7c3609.md) `matter:2019-06-18-6MM`
+- [matter:2019-12-10-6H](matter-2019-12-10-6h-cb3f2c5d.md) `matter:2019-12-10-6H`
+- [matter:2020-03-10-9E](matter-2020-03-10-9e-cbdc4bdc.md) `matter:2020-03-10-9E`
+- [matter:2020-11-10-10A](matter-2020-11-10-10a-cb2cb421.md) `matter:2020-11-10-10A`
+- [matter:2023-03-28-23-0275](matter-2023-03-28-23-0275-cbaff6f7.md) `matter:2023-03-28-23-0275`
+- [matter:2023-10-10-23-1555-0523c9a0](matter-2023-10-10-23-1555-0523c9a0-cbc86bb6.md) `matter:2023-10-10-23-1555-0523c9a0`
+- [matter:2024-03-26-24-341-4de1710b](matter-2024-03-26-24-341-4de1710b-cbf14ac4.md) `matter:2024-03-26-24-341-4de1710b`
+- [Presentation of a Retirement Proclamation to Karen Relucio, MD, Deputy Director of Health and Human Services Agency - Public Health & Public Health Officer, in ](matter-2022-12-06-22-2195-06ac03fa-cbd1b8c7.md) `matter:2022-12-06-22-2195-06ac03fa`
+- [Proclamation "Justin-Siena Varsity Baseball Team Day"](matter-2014-10-07-hist-11408-5df66ab2-cb6fb264.md) `matter:2014-10-07-hist-11408-5df66ab2`
+- [PUBLIC HEARING 9:00 AM District Engineer and Auditor-Controller request the following pertaining to the Fiscal Year 2022-23 Napa Berryessa Resort Improvement Di](matter-2022-06-14-22-902-e05f6030-cbb93c0b.md) `matter:2022-06-14-22-902-e05f6030`
+- [Report on Annual Flood Preparedness Activities](matter-2013-12-17-hist-9930-0b086454-cbc12083.md) `matter:2013-12-17-hist-9930-0b086454`
+- [Sheriff requests the following actions regarding Fiscal Year 2023-24 Boating Safety and Enforcement Financial Aid Program: 1. Adoption of a Resolution to apply ](matter-2022-11-29-22-1867-a6d2a937-cb500b4c.md) `matter:2022-11-29-22-1867-a6d2a937`

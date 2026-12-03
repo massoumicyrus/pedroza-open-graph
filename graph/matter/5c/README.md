@@ -1,0 +1,56 @@
+# matter, group 5c
+
+52 objects.
+
+- [2014 Annual Report and Budget for the Napa Parking & Business Improvement Area 1, Zone 2; Schedule Public Hearing to Levy Taxes](matter-2014-03-18-hist-10298-ca9e0f07-5c585153.md) `matter:2014-03-18-hist-10298-ca9e0f07`
+- [9:15 AM](matter-2020-04-07-9c-57d5a101-5c23c6bd.md) `matter:2020-04-07-9c-57d5a101`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) special meeting (see NBRID Minutes). I 9:30 AM Recess to the Napa County Housing Author](matter-2018-01-09-9h-19602d9d-5c1ff0f2.md) `matter:2018-01-09-9h-19602d9d`
+- [9:30 AM](matter-2020-06-16-9j-ff6ad0b5-5c18ae16.md) `matter:2020-06-16-9j-ff6ad0b5`
+- [Adopt a Resolution to Amend the bylaws for the Veterans’ Commission for administrative updates and to clarify officer roles. (No Fiscal Impact)](matter-2024-05-07-24-621-fecd546f-5c77fe14.md) `matter:2024-05-07-24-621-fecd546f`
+- [Amend the Classification Specification for the Class of Communications Manager](matter-2014-08-05-hist-11283-02057dcd-5c67036a.md) `matter:2014-08-05-hist-11283-02057dcd`
+- [Approve the Special and Regular Meeting Minutes](matter-2013-06-04-hist-8897-06713400-5cd75a8f.md) `matter:2013-06-04-hist-8897-06713400`
+- [Auditor-Controller requests the adoption of a resolution establishing the fiscal year 2015-2016 appropriation limit and estimated revenue subject to the limit f](matter-2015-09-22-6h-b1bd847c-5c3b2072.md) `matter:2015-09-22-6h-b1bd847c`
+- [Auditor-Controller requests the Board approve, and instruct the Clerk of the Board to file the Report on the External Quality Assessment of Napa County's Intern](matter-2015-07-21-6j-056f583e-5c154434.md) `matter:2015-07-21-6j-056f583e`
+- [Concessions Manager shall provide a status report on the development progress for the resorts at Lake Berryessa.](matter-2023-06-27-23-1155-493fe10c-5c03c331.md) `matter:2023-06-27-23-1155-493fe10c`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: John and Judy Ahmann, as individuals and Trustees of the Ahm](matter-2018-04-10-15d-d5279d54-5cf15708.md) `matter:2018-04-10-15d-d5279d54`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APNs 044-230-002, 044-230-003 Negotiating Party: Richard Thomasser, Flood](matter-2024-06-18-24-983-68049c4e-5c3b79ed.md) `matter:2024-06-18-24-983-68049c4e`
+- [Deputy Fire Chief requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 220351B with WRA, Inc. increasing the amount by ](matter-2022-12-06-22-2170-18203c9d-5c2c22da.md) `matter:2022-12-06-22-2170-18203c9d`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Agreement No. 230162B with the California Depar](matter-2022-09-27-22-1752-082ab202-5cde6a97.md) `matter:2022-09-27-22-1752-082ab202`
+- [Director of Health and Human Services requests acceptance of two donations totaling $13,200 from Queen of the Valley Medical Center, through its Community Outre](matter-2015-05-05-6h-6ab271e7-5cf1c133.md) `matter:2015-05-05-6h-6ab271e7`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-02-6a-316a5687-5c58170c.md) `matter:2016-08-02-6a-316a5687`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-11-22-6d-05386d06-5cfb0747.md) `matter:2016-11-22-6d-05386d06`
+- [Director of Human Resources and Director of Planning, Building, and Environmental Services (PBES) request adoption of a Resolution amending the Table and Index ](matter-2023-11-07-23-1810-8b419525-5c684c1a.md) `matter:2023-11-07-23-1810-8b419525`
+- [Director of Human Resources to introduce new County employees.](matter-2022-08-09-22-1532-c23f2192-5ce36ddc.md) `matter:2022-08-09-22-1532-c23f2192`
+- [Director of Human Resources to introduce new County employees.](matter-2022-09-13-22-1698-598d2c77-5c927b61.md) `matter:2022-09-13-22-1698-598d2c77`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the](matter-2016-06-21-6z-7ca364a2-5c19475c.md) `matter:2016-06-21-6z-7ca364a2`
+- [Director of Public Works requests approval of a Budget Transfer increasing appropriations by $100,000 in the Animal Shelter Operations budget (Fund 5040, Org 50](matter-2023-05-16-23-0829-bc96c32d-5c302c55.md) `matter:2023-05-16-23-0829-bc96c32d`
+- [Director of Public Works requests award of the contract for the "HHSA-TI 650 Imperial Way Remodel Project," PW 15-400, to Carr’s Construction Service, Inc. of S](matter-2015-01-13-6a-66ca1f41-5caa5d40.md) `matter:2015-01-13-6a-66ca1f41`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance authorizing the District Attorney to a](matter-2022-09-13-22-1655-7945f01a-5c4a7a12.md) `matter:2022-09-13-22-1655-7945f01a`
+- [District Manager requests approval of and authorization for the Chairperson to sign Amendment No. 7 to Agreement No.170966B (FC) (formerly No. 456 (FC)) with O'](matter-2022-06-21-22-1233-5908b3d4-5cb341bb.md) `matter:2022-06-21-22-1233-5908b3d4`
+- [District Manager requests approval of and authorization for the Chairperson to sign the Operating Agreement for the maintenance and operation of the railroad br](matter-2014-10-21-hist-11462-551685a5-5ce508b1.md) `matter:2014-10-21-hist-11462-551685a5`
+- [Elder Care Permit Ordinance Update](matter-2013-11-19-hist-9671-6da70eaa-5cc4ea37.md) `matter:2013-11-19-hist-9671-6da70eaa`
+- [matter:2016-03-04-10A](matter-2016-03-04-10a-5ca308ea.md) `matter:2016-03-04-10A`
+- [matter:2016-08-09-10C](matter-2016-08-09-10c-5cb69ab1.md) `matter:2016-08-09-10C`
+- [matter:2017-05-09-6EE](matter-2017-05-09-6ee-5c6ac074.md) `matter:2017-05-09-6EE`
+- [matter:2017-06-06-10A](matter-2017-06-06-10a-5c1f4fe4.md) `matter:2017-06-06-10A`
+- [matter:2017-06-13-6D](matter-2017-06-13-6d-5cee8da2.md) `matter:2017-06-13-6D`
+- [matter:2017-12-05-6V](matter-2017-12-05-6v-5c66fb3a.md) `matter:2017-12-05-6V`
+- [matter:2017-12-19-6N](matter-2017-12-19-6n-5c3e94f8.md) `matter:2017-12-19-6N`
+- [matter:2018-06-12-6G](matter-2018-06-12-6g-5ca83c00.md) `matter:2018-06-12-6G`
+- [matter:2018-10-16-10C](matter-2018-10-16-10c-5c9b50a3.md) `matter:2018-10-16-10C`
+- [matter:2019-07-23-9C](matter-2019-07-23-9c-5ce9ff44.md) `matter:2019-07-23-9C`
+- [matter:2019-12-10-6F](matter-2019-12-10-6f-5c3ce3ba.md) `matter:2019-12-10-6F`
+- [matter:2019-12-10-6G](matter-2019-12-10-6g-5cb6444d.md) `matter:2019-12-10-6G`
+- [matter:2020-05-19-9E](matter-2020-05-19-9e-5c42e7fd.md) `matter:2020-05-19-9E`
+- [matter:2022-04-19-](matter-2022-04-19-5c95a847.md) `matter:2022-04-19-`
+- [matter:2022-07-12-22-1390-a632b910](matter-2022-07-12-22-1390-a632b910-5c83f5f5.md) `matter:2022-07-12-22-1390-a632b910`
+- [matter:2022-10-04-22-1793-1c1a3ed1](matter-2022-10-04-22-1793-1c1a3ed1-5cda63b1.md) `matter:2022-10-04-22-1793-1c1a3ed1`
+- [matter:2022-11-08-22-1870-287724d1](matter-2022-11-08-22-1870-287724d1-5cd12cf8.md) `matter:2022-11-08-22-1870-287724d1`
+- [matter:2023-04-18-23-0397-20f4a758](matter-2023-04-18-23-0397-20f4a758-5c83e240.md) `matter:2023-04-18-23-0397-20f4a758`
+- [matter:2023-07-25-23-1238](matter-2023-07-25-23-1238-5c9956d2.md) `matter:2023-07-25-23-1238`
+- [matter:2024-02-27-24-350](matter-2024-02-27-24-350-5c570718.md) `matter:2024-02-27-24-350`
+- [matter:2024-06-25-24-1116-5d6620b6](matter-2024-06-25-24-1116-5d6620b6-5c2cdda8.md) `matter:2024-06-25-24-1116-5d6620b6`
+- [matter:2026-03-24-26-421](matter-2026-03-24-26-421-5cc7ed2f.md) `matter:2026-03-24-26-421`
+- [Presentation of a proclamation to Brian Henricksen, Napa County EMS Administrator, declaring October 2015 Cardiac Awareness Month. Presented proclamation.](matter-2015-10-06-4b-4899881f-5c0621fb.md) `matter:2015-10-06-4b-4899881f`
+- [Proclamation "Arbor Day"](matter-2014-10-07-hist-11406-d33bb991-5c1bd678.md) `matter:2014-10-07-hist-11406-d33bb991`
+- [SET MATTER 10:30 AM Interim County Executive Officer, on behalf of the Legislative Subcommittee, requests discussion and action on the 2023 State and Federal Le](matter-2022-12-13-22-2177-55bc6184-5c5f89df.md) `matter:2022-12-13-22-2177-55bc6184`

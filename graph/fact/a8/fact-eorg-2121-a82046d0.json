@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-2121",
+ "type": "fact",
+ "name": "agency_applicant",
+ "md": "graph/fact/a8/fact-eorg-2121-a82046d0.md",
+ "json": "graph/fact/a8/fact-eorg-2121-a82046d0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a8/fact-eorg-2121-a82046d0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "CONFIRMED",
+  "id": "fact:EORG-2121",
+  "name": "agency_applicant",
+  "observed_at": "2023-09-06",
+  "predicate": "agency_applicant",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6731",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Named applicant on BAAQMD FARMER project 23MOY127 — $85,200 tractor replacement, approved 2023-09-06",
+  "src": "walt-area-census/fleet-entities/entities.md | §23",
+  "subject": "org:circle-r-ranch-management-llc",
+  "text": "Named applicant on BAAQMD FARMER project 23MOY127 — $85,200 tractor replacement, approved 2023-09-06",
+  "type": "fact",
+  "value": {
+   "date": "2023-09-06",
+   "grade": "CONFIRMED",
+   "id": "EORG-2121",
+   "object": "Named applicant on BAAQMD FARMER project 23MOY127 — $85,200 tractor replacement, approved 2023-09-06",
+   "predicate": "agency_applicant",
+   "source": "walt-area-census/fleet-entities/entities.md | §23",
+   "subject": "org:circle-r-ranch-management-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:circle-r-ranch-management-llc",
+     "name": "Circle R Ranch Management LLC",
+     "path": "graph/organization/5b/org-circle-r-ranch-management-llc-5b67340b.json",
+     "edge_id": "edge:99a8e32e32eaf84c625a88495a6c8a68b84d52f9a752d06383b12f8bb4d2be12",
+     "evidence_status": "CONFIRMED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

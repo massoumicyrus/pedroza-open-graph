@@ -1,0 +1,121 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2018-05-22-6J",
+ "type": "matter",
+ "name": "matter:2018-05-22-6J",
+ "md": "graph/matter/e9/matter-2018-05-22-6j-e9524eb6.md",
+ "json": "graph/matter/e9/matter-2018-05-22-6j-e9524eb6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/e9/matter-2018-05-22-6j-e9524eb6.json",
+ "aliases": [
+  "dec-2018-05-22-napa-6j",
+  "matter:2018-05-22-6j-cace3167"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2018-05-22-6J",
+  "kind": "matter",
+  "name": "matter:2018-05-22-6J",
+  "props": {
+   "action": "consent calendar, passed as block, no individual vote recorded",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [],
+   "body": "Napa County Board of Supervisors",
+   "competition": "not_stated_in_record",
+   "date": "2018-05-22",
+   "disposition_basis": "no individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6J",
+   "flags": [],
+   "linked_entities": [
+    "Airport (Napa County Airport / FBO process)"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2018-05-22-napa-6j",
+    "matter:2018-05-22-6j-cace3167"
+   ],
+   "mover": "",
+   "notes": "document no(s): R-2018-62, R-2018-63 | block motion: moved by Ryan Gregory, seconded by Alfredo Pedroza, to approve consent items as amended — passed 5-0",
+   "pedroza_disposition": "not_recorded",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=46607",
+   "vote_tally": "5-0",
+   "why_included": [
+    "linked_entity:Airport (Napa County Airport / FBO process)"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:4868",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:b75675b7c42f1f843b8f2516d4ea1baa13b747f471cfa33fbc9ed487862e84df",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-02788",
+     "name": "board_action_recorded",
+     "path": "graph/fact/4f/fact-r2evote-02788-4f22608c.json",
+     "edge_id": "edge:5bdc5086401ce5a50eae6c10bbf9a739f634dd708bfdba413a5f27a4fb000784",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-02789",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/98/fact-r2evote-02789-98014273.json",
+     "edge_id": "edge:72e163a214726f49a511661838cb87d249c9f4868d6e03c5dc83d29f65da1dc3",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:7ce7d753f80278c79a7988edf59617a70531ac9d59e2f0e53fc430d0291951b8",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a19ca40e2859281e7294a45668d7f0ccc744629865242fb51afc69ed7e040ce9",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

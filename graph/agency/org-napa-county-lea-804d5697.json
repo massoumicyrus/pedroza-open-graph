@@ -1,0 +1,60 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:napa-county-lea",
+ "type": "agency",
+ "name": "Napa County Environmental Health (Local Enforcement Agency)",
+ "md": "graph/agency/org-napa-county-lea-804d5697.md",
+ "json": "graph/agency/org-napa-county-lea-804d5697.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency/org-napa-county-lea-804d5697.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:napa-county-lea",
+  "kind": "agency",
+  "name": "Napa County Environmental Health (Local Enforcement Agency)",
+  "props": {
+   "_sources": [
+    "laneD"
+   ],
+   "note": "LEA for SWIS 28-AA-0002 under CalRecycle; author of the 2017-2019 inspection series; its supervisor is the named party in the May 20, 2019 'Radiation Exchange' reproduced as LULAC Addendum #2."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1485",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agency",
+  "visibility": "public"
+ },
+ "out": {
+  "corresponded_about_radiation": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clover-flat-landfill-inc",
+     "name": "Clover Flat Landfill, Inc. (incl. Clover Flat Resource Recovery Park)",
+     "path": "graph/company/company-clover-flat-landfill-inc-361636b6.json",
+     "edge_id": "edge:5e70661f7d8ea44eb517ff7a86f6b6bc528b002ea277dbac77470f15f1e766f5",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "inspected": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "facility:clover-flat-landfill",
+     "name": "Clover Flat Landfill",
+     "path": "graph/facility/facility-clover-flat-landfill-9291ec23.json",
+     "edge_id": "edge:d1e4be77c398766b080fa4cada18a236818477d64a3917c157aa2439cf970fa9",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00232",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/31/fact-r2eperm-00232-31595d73.md",
+ "json": "graph/fact/31/fact-r2eperm-00232-31595d73.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/31/fact-r2eperm-00232-31595d73.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00232",
+  "name": "calag_site_latest_record",
+  "observed_at": "2022-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12880",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 4D-2 ANGEL ACRES; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2022; status Revised; version 5; effective 2022-12-30; expiry 2022-12-31; reported size 1.1 ACRES; geometry calc_acres 1.15115748; crop OLIVE, GRAPE, WINE; location 4320 EAST THIRD AVE; permit_num_site_id 28002014D-2; pk_permit 1154747; pk_site_id 12211410; version rows in service for this site: 4",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800201' AND site_id='4D-2' (latest of 4 version rows, live fetch 2026-11-16)",
+  "subject": "site:4D-2-ANGEL-ACRES",
+  "text": "site 4D-2 ANGEL ACRES; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2022; status Revised; version 5; effective 2022-12-30; expiry 2022-12-31; reported size 1.1 ACRES; geometry calc_acres 1.15115748; crop OLIVE, GRAPE, WINE; location 4320 EAST THIRD AVE; permit_num_site_id 28002014D-2; pk_permit 1154747; pk_site_id 12211410; version rows in service for this site: 4",
+  "type": "fact",
+  "value": {
+   "date": "2022-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00232",
+   "object": "site 4D-2 ANGEL ACRES; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2022; status Revised; version 5; effective 2022-12-30; expiry 2022-12-31; reported size 1.1 ACRES; geometry calc_acres 1.15115748; crop OLIVE, GRAPE, WINE; location 4320 EAST THIRD AVE; permit_num_site_id 28002014D-2; pk_permit 1154747; pk_site_id 12211410; version rows in service for this site: 4",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800201' AND site_id='4D-2' (latest of 4 version rows, live fetch 2026-11-16)",
+   "subject": "site:4D-2-ANGEL-ACRES"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:4D-2-ANGEL-ACRES",
+     "name": "site:4D-2-ANGEL-ACRES",
+     "path": "graph/site/site-4d-2-angel-acres-e51d47ff.json",
+     "edge_id": "edge:754c43cb91f7f5a0a1ca54c08af3513390d23d0f148e83079cb4a5142b5a96f7",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

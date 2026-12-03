@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06622",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/2c/fact-r2evote-06622-2c430d27.md",
+ "json": "graph/fact/2c/fact-r2evote-06622-2c430d27.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2c/fact-r2evote-06622-2c430d27.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06622",
+  "name": "vote_tally_recorded",
+  "observed_at": "2023-03-14",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20197",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "5-0",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=6501&GUID=DEE19A5F-DDA4-482B-883A-BFFD1E9F620B | lane5-bos-2023-2024.jsonl date=2023-03-14 file=23-0399",
+  "subject": "matter:2023-03-14-23-0399",
+  "text": "5-0",
+  "type": "fact",
+  "value": {
+   "date": "2023-03-14",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06622",
+   "object": "5-0",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=6501&GUID=DEE19A5F-DDA4-482B-883A-BFFD1E9F620B | lane5-bos-2023-2024.jsonl date=2023-03-14 file=23-0399",
+   "subject": "matter:2023-03-14-23-0399"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2023-03-14-23-0399",
+     "name": "matter:2023-03-14-23-0399",
+     "path": "graph/matter/d8/matter-2023-03-14-23-0399-d84c1ac3.json",
+     "edge_id": "edge:6c358be53239e9a090de64465d6b80de4fb82edec0622dd7b787ce9d457869ca",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

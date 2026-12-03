@@ -1,0 +1,14 @@
+# document, group 8b
+
+10 objects.
+
+- [Official AgendaNet response 0e4964f2ff83](document-sha256-0e4964f2ff8300c45e31833d25aa672d35d1b6b4e5b2-8b7aeab3.md) `document:sha256:0e4964f2ff8300c45e31833d25aa672d35d1b6b4e5b2fc7edcf0bbbda122711d`
+- [Official AgendaNet response 658fe4929eea](document-sha256-658fe4929eea146a4113d745d44dc2d48ffc3c44d98b-8ba51eab.md) `document:sha256:658fe4929eea146a4113d745d44dc2d48ffc3c44d98b5504ac3bc0ac4016c34f`
+- [Official AgendaNet response 70d215fbd7ba](document-sha256-70d215fbd7ba8fe4178c9d21de7a6846946f655d45bc-8b5b49f8.md) `document:sha256:70d215fbd7ba8fe4178c9d21de7a6846946f655d45bc39fa2f79458ba78ea291`
+- [Official AgendaNet response b67cb4761628](document-sha256-b67cb47616287c901e76829956a6362a73f3fc25771a-8b7aeb01.md) `document:sha256:b67cb47616287c901e76829956a6362a73f3fc25771ae83be8aea60aae84eeb9`
+- [Official Legistar API response 28487f24a65a](document-sha256-28487f24a65ad368499db91cb561f1d3589f86dd7899-8b2b0286.md) `document:sha256:28487f24a65ad368499db91cb561f1d3589f86dd7899f49edefedef013e1c25d`
+- [Official Legistar API response 4a18bc148802](document-sha256-4a18bc14880251daf9123d0e61759c8712421eea762c-8b2a0728.md) `document:sha256:4a18bc14880251daf9123d0e61759c8712421eea762c890c1e1e6fbd53fb55bc`
+- [Official Legistar API response 4a6d5ef941e7](document-sha256-4a6d5ef941e735edb0dc2f61fb7cf14e1c60f1264345-8ba9ce98.md) `document:sha256:4a6d5ef941e735edb0dc2f61fb7cf14e1c60f12643459dff34abc9ba4653db69`
+- [Official Legistar API response 828176bfa791](document-sha256-828176bfa7917b00e279c218fdacb1809e5cd9d5e723-8b16cc7d.md) `document:sha256:828176bfa7917b00e279c218fdacb1809e5cd9d5e723eabb61ac8e5063fdcdd6`
+- [Official Legistar API response 92dbcd05dba6](document-sha256-92dbcd05dba65205b296dc29dbb32305f08d8620fb60-8b460253.md) `document:sha256:92dbcd05dba65205b296dc29dbb32305f08d8620fb60fc7b4a2ca9e51ebcd82c`
+- [Official Legistar API response ff8d1df3c0da](document-sha256-ff8d1df3c0da49ca1d9449976d4ba3861242a19377bf-8b469fe7.md) `document:sha256:ff8d1df3c0da49ca1d9449976d4ba3861242a19377bfb777d3ce9343cc40de40`

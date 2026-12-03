@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01647",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/08/fact-eppl-01647-0873b894.md",
+ "json": "graph/fact/08/fact-eppl-01647-0873b894.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/08/fact-eppl-01647-0873b894.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01647",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10008",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> League of Women Voters of Napa County",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:linda-dietiker-yolo rel=officer_of dst=league-of-women-voters-of-napa-county",
+  "subject": "person:linda-dietiker-yolo",
+  "text": "officer_of -> League of Women Voters of Napa County",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01647",
+   "object": "officer_of -> League of Women Voters of Napa County",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:linda-dietiker-yolo rel=officer_of dst=league-of-women-voters-of-napa-county",
+   "subject": "person:linda-dietiker-yolo"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:linda-dietiker-yolo",
+     "name": "Linda Dietiker-Yolo",
+     "path": "graph/person/a8/person-linda-dietiker-yolo-a8b93e90.json",
+     "edge_id": "edge:4248020b38dfe55110af8d90202743e5549b31b3a53d4fd756fe23d866f1e61a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2ELAND-00707",
+ "type": "fact",
+ "name": "ag_layer_intersect_acres_r2",
+ "md": "graph/fact/8c/fact-r2eland-00707-8cd9e5ef.md",
+ "json": "graph/fact/8c/fact-r2eland-00707-8cd9e5ef.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8c/fact-r2eland-00707-8cd9e5ef.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "COMPUTED",
+  "id": "fact:R2ELAND-00707",
+  "name": "ag_layer_intersect_acres_r2",
+  "observed_at": "",
+  "predicate": "ag_layer_intersect_acres_r2",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:11651",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "10.91 ac across 3 Agriculture_Public polygons intersecting the drawn parcel boundary",
+  "src": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Agriculture_Public/FeatureServer/0 | live spatial query 2026-11-16, OBJECTIDs: 73805,73821,73848",
+  "subject": "parcel:032-550-023",
+  "text": "10.91 ac across 3 Agriculture_Public polygons intersecting the drawn parcel boundary",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "COMPUTED",
+   "id": "R2ELAND-00707",
+   "object": "10.91 ac across 3 Agriculture_Public polygons intersecting the drawn parcel boundary",
+   "predicate": "ag_layer_intersect_acres_r2",
+   "source": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Agriculture_Public/FeatureServer/0 | live spatial query 2026-11-16, OBJECTIDs: 73805,73821,73848",
+   "subject": "parcel:032-550-023"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-550-023",
+     "name": "parcel:032-550-023",
+     "path": "graph/parcel/parcel-032-550-023-b334c88a.json",
+     "edge_id": "edge:9e3cb8fc4d8071fee2f0a9119af45ec051aec3e571475d983982df4076d4b781",
+     "evidence_status": "COMPUTED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

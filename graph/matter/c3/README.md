@@ -1,0 +1,49 @@
+# matter, group c3
+
+45 objects.
+
+- [11:15 AM](matter-2019-07-23-9e-e765c0c8-c37472b8.md) `matter:2019-07-23-9e-e765c0c8`
+- [9:20 AM](matter-2020-02-04-9c-cd2b4bfd-c30b9e81.md) `matter:2020-02-04-9c-cd2b4bfd`
+- [Adopt a Resolution reserving $200,000 of Affordable Housing Funds for a 5-unit project in the City of St. Helena (Fiscal Impact $200,000 expense; Affordable Hou](matter-2024-04-09-24-501-a4589c56-c3b017d5.md) `matter:2024-04-09-24-501-a4589c56`
+- [Adopt a Resolution to amend the Table and Index of Classes and Departmental Allocation List for multiple departments as a result of a market equity study with n](matter-2024-12-17-24-2074-b470405c-c34e6005.md) `matter:2024-12-17-24-2074-b470405c`
+- [Approval of Amended Encumbrance of Housing Authority property at 522 Lincoln Avenue, leased to California Vacation Holdings](matter-2013-02-05-hist-8426-fc2d8d5c-c352e84a.md) `matter:2013-02-05-hist-8426-fc2d8d5c`
+- [Award of Construction Contract for the Main Street Boat Dock Improvements Project](matter-2013-04-16-hist-8612-34638d71-c306f07f.md) `matter:2013-04-16-hist-8612-34638d71`
+- [Chief Information Officer requests a waiver of competitive bidding requirement and sole source award to AMS.NET (pursuant to Napa County Code Section 2.36.090) ](matter-2023-03-14-23-0362-9a5d145e-c30b4f1b.md) `matter:2023-03-14-23-0362-9a5d145e`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the August 23, 2022 meeting.](matter-2022-10-04-22-1675-3f858f9f-c3215954.md) `matter:2022-10-04-22-1675-3f858f9f`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d)(2). (1 Case)](matter-2022-04-19-22-865-7ff9f8ee-c36cfc0d.md) `matter:2022-04-19-22-865-7ff9f8ee`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2). (1 Case)](matter-2022-07-26-22-1473-27b873b7-c3ff75e5.md) `matter:2022-07-26-22-1473-27b873b7`
+- [County Executive Officer requests reappointments of Richard Feldstein, representing the Chair of the Board of Supervisors, and James V. Jones, representing the ](matter-2015-01-06-6n-18a51735-c35cd118.md) `matter:2015-01-06-6n-18a51735`
+- [County Executive Officer requests the appointment of one of the following applicants to represent Interested Citizen Representing Victims on the Napa County Com](matter-2022-04-05-22-650-a1e72971-c3d15d8f.md) `matter:2022-04-05-22-650-a1e72971`
+- [County Executive Officer will provide an update on the potential impacts on County revenue due to the COVID-19 crisis and request direction from the Board.](matter-2020-06-09-10a-1154cead-c3b27830.md) `matter:2020-06-09-10a-1154cead`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-03-22-6e-a77bfcd9-c3ec6d11.md) `matter:2016-03-22-6e-a77bfcd9`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-04-19-6g-6078b928-c340e348.md) `matter:2016-04-19-6g-6078b928`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the Chair to sign Amendment No. 4 to Agreement No.](matter-2015-06-23-6r-cc47a9c8-c3fea70e.md) `matter:2015-06-23-6r-cc47a9c8`
+- [Director of Public Works requests acceptance of the Hennessy and Milliken Watersheds Study conducted jointly by the City of Napa and the County and direction to](matter-2019-05-14-10a-7be4ef29-c39d897b.md) `matter:2019-05-14-10a-7be4ef29`
+- [Director of Public Works requests adoption of a Resolution establishing No Parking -Tow Away zones on both sides of Sunnyside Road between Sanitarium Road and H](matter-2022-03-01-22-268-b19a13b0-c34d011b.md) `matter:2022-03-01-22-268-b19a13b0`
+- [Director of Public Works requests approval of and authorization for the Chair to sign the following agreements for the term January 1, 2019 through December 31,](matter-2018-12-18-6m-6c7f6141-c3667db7.md) `matter:2018-12-18-6m-6c7f6141`
+- [Director of Public Works requests the Board accept a report on Space License Agreements and Lease Agreements executed by the County Executive Officer during the](matter-2021-07-20-21-664-0a07d7d0-c3735de3.md) `matter:2021-07-20-21-664-0a07d7d0`
+- [District Manager requests the following actions regarding the “2022 Dredging Offhaul and Disposal Project” FC 22-01: 1. Present results of bid proposals; 2. Pro](matter-2022-07-26-22-1452-0df7b266-c305e71a.md) `matter:2022-07-26-22-1452-0df7b266`
+- [Interim County Executive Officer requests the adoption of a Resolution appointing Assistant County Executive Officer Becky Craig as the new County Representativ](matter-2023-05-16-23-0818-73a1c72a-c394cbf8.md) `matter:2023-05-16-23-0818-73a1c72a`
+- [Interim County Executive Officer requests the following actions regarding a loan to the Napa Berryessa Resort Improvement District (District) (4/5 vote required](matter-2023-06-06-23-1003-980d666e-c32c46ad.md) `matter:2023-06-06-23-1003-980d666e`
+- [Interim County Executive Officer, acting as the Director of Emergency Services, requests adoption of a Resolution continuing the State of Local Emergency due to](matter-2023-04-04-23-0478-d7550b47-c34990e8.md) `matter:2023-04-04-23-0478-d7550b47`
+- [matter:2015-03-10-9C](matter-2015-03-10-9c-c3d83b71.md) `matter:2015-03-10-9C`
+- [matter:2016-06-21-9C](matter-2016-06-21-9c-c34c7da8.md) `matter:2016-06-21-9C`
+- [matter:2018-01-09-11A](matter-2018-01-09-11a-c30c2275.md) `matter:2018-01-09-11A`
+- [matter:2018-02-06-6K](matter-2018-02-06-6k-c32de5ae.md) `matter:2018-02-06-6K`
+- [matter:2018-02-06-6W](matter-2018-02-06-6w-c3a67947.md) `matter:2018-02-06-6W`
+- [matter:2018-09-18-10B](matter-2018-09-18-10b-c3bcdfd0.md) `matter:2018-09-18-10B`
+- [matter:2018-09-25-6C](matter-2018-09-25-6c-c3faeadc.md) `matter:2018-09-25-6C`
+- [matter:2018-12-18-6a-ea4962c2](matter-2018-12-18-6a-ea4962c2-c345d342.md) `matter:2018-12-18-6a-ea4962c2`
+- [matter:2019-01-08-6M](matter-2019-01-08-6m-c3e5db14.md) `matter:2019-01-08-6M`
+- [matter:2019-03-26-6K](matter-2019-03-26-6k-c3b4ecf8.md) `matter:2019-03-26-6K`
+- [matter:2019-10-08-6A](matter-2019-10-08-6a-c3108803.md) `matter:2019-10-08-6A`
+- [matter:2020-06-09-6F](matter-2020-06-09-6f-c3ac3747.md) `matter:2020-06-09-6F`
+- [matter:2022-05-17-22-969-676ddb0a](matter-2022-05-17-22-969-676ddb0a-c36399a4.md) `matter:2022-05-17-22-969-676ddb0a`
+- [matter:2022-06-07-22-934-ffee8b31](matter-2022-06-07-22-934-ffee8b31-c31d2eb5.md) `matter:2022-06-07-22-934-ffee8b31`
+- [matter:2022-07-12-22-1385-1f7bd0fc](matter-2022-07-12-22-1385-1f7bd0fc-c3c50281.md) `matter:2022-07-12-22-1385-1f7bd0fc`
+- [matter:2024-04-09-24-546](matter-2024-04-09-24-546-c3dd363e.md) `matter:2024-04-09-24-546`
+- [Presentation of a proclamation to Michele Grupe, Executive Director of Cope Family Center and Co-Chair of the Napa County Child Abuse Prevention Council (CAPC),](matter-2022-04-05-22-648-b09bd7c9-c34aec8c.md) `matter:2022-04-05-22-648-b09bd7c9`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Chief Probation Officer](matter-2023-08-22-23-1393-14615a77-c3f69843.md) `matter:2023-08-22-23-1393-14615a77`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2016-07-19-9a-d25fc58d-c30ca571.md) `matter:2016-07-19-9a-d25fc58d`
+- [SET MATTER 9:30 AM - Parks and Open Space Representatives from the Napa County Regional Parks and Open Space District to provide an update on activities.](matter-2022-08-09-22-1344-ce8aa20d-c3badbf9.md) `matter:2022-08-09-22-1344-ce8aa20d`
+- [Sheriff requests approval of and authorization for the Chair to sign Agreement No. 170821B with Napa County Office of Education for a maximum of $200,196 for th](matter-2023-06-27-23-0532-eaf411af-c34e4612.md) `matter:2023-06-27-23-0532-eaf411af`

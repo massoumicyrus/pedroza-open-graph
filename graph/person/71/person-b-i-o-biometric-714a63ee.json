@@ -1,0 +1,54 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:b-i-o-biometric",
+ "type": "person",
+ "name": "B.I.O. Biometric",
+ "md": "graph/person/71/person-b-i-o-biometric-714a63ee.md",
+ "json": "graph/person/71/person-b-i-o-biometric-714a63ee.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/71/person-b-i-o-biometric-714a63ee.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:b-i-o-biometric",
+  "kind": "person",
+  "name": "B.I.O. Biometric",
+  "props": {
+   "props": {
+    "identified_via": "title-extraction",
+    "source": "vm04-beneficiaries"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:7408",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "matter:2019-06-18-6G",
+     "name": "matter:2019-06-18-6G",
+     "path": "graph/matter/ae/matter-2019-06-18-6g-aebc8369.json",
+     "edge_id": "edge:44b7e34d5e660e21dd39f80fc9606b87206b869bceaca6b4bdae2dee8ab54729",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2022-07-12-22-1096-0840acb9",
+     "name": "matter:2022-07-12-22-1096-0840acb9",
+     "path": "graph/matter/95/matter-2022-07-12-22-1096-0840acb9-95393d81.json",
+     "edge_id": "edge:b7d7d5bba12ef4ea18e466770a81c3c9e50d8c1d4fa2edf72ad020d0f9b6ce6d",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  }
+ }
+}

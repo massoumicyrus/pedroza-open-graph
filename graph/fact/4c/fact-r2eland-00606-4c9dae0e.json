@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2ELAND-00606",
+ "type": "fact",
+ "name": "street_address_gis_live_r2",
+ "md": "graph/fact/4c/fact-r2eland-00606-4c9dae0e.md",
+ "json": "graph/fact/4c/fact-r2eland-00606-4c9dae0e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4c/fact-r2eland-00606-4c9dae0e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2ELAND-00606",
+  "name": "street_address_gis_live_r2",
+  "observed_at": "",
+  "predicate": "street_address_gis_live_r2",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:11550",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "3700 SODA CANYON RD",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Parcels_Public/FeatureServer/0 | live query 2026-11-16, attribute streetaddr",
+  "subject": "parcel:032-550-004",
+  "text": "3700 SODA CANYON RD",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "R2ELAND-00606",
+   "object": "3700 SODA CANYON RD",
+   "predicate": "street_address_gis_live_r2",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Parcels_Public/FeatureServer/0 | live query 2026-11-16, attribute streetaddr",
+   "subject": "parcel:032-550-004"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-550-004",
+     "name": "parcel:032-550-004",
+     "path": "graph/parcel/parcel-032-550-004-8a0399d1.json",
+     "edge_id": "edge:02635662335d0cfeb19f16ee1657e62d6f01ffcf3fac0c5d8d71a346894d1db2",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

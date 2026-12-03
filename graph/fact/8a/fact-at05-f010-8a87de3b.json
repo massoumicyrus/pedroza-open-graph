@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT05-F010",
+ "type": "fact",
+ "name": "role_in_network",
+ "md": "graph/fact/8a/fact-at05-f010-8a87de3b.md",
+ "json": "graph/fact/8a/fact-at05-f010-8a87de3b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8a/fact-at05-f010-8a87de3b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:AT05-F010",
+  "name": "role_in_network",
+  "observed_at": "",
+  "predicate": "role_in_network",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29998",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Airport Manager, 2019 — staff node for the FBO RFP window (VM06).",
+  "src": "graph/objects.jsonl (intermediary/staff objects); vm-round/vm06-airport/, vm-round/vm10-development-water/, vm-round/vm08-consulting/facts.jsonl vm08-f001",
+  "subject": "person:greg-baer",
+  "text": "Airport Manager, 2019 — staff node for the FBO RFP window (VM06).",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "AT05-F010",
+   "object": "Airport Manager, 2019 — staff node for the FBO RFP window (VM06).",
+   "predicate": "role_in_network",
+   "source": "graph/objects.jsonl (intermediary/staff objects); vm-round/vm06-airport/, vm-round/vm10-development-water/, vm-round/vm08-consulting/facts.jsonl vm08-f001",
+   "subject": "person:greg-baer"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:greg-baer",
+     "name": "Greg Baer",
+     "path": "graph/county_staff/person-greg-baer-4e6a9da9.json",
+     "edge_id": "edge:d6de7be4cbe7e13a624c29d891f4c07e7c1302e25f43978169e217b14505cfb7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

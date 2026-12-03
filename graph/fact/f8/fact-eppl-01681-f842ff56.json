@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01681",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/f8/fact-eppl-01681-f842ff56.md",
+ "json": "graph/fact/f8/fact-eppl-01681-f842ff56.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f8/fact-eppl-01681-f842ff56.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01681",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10042",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> White Rock Vineyards (Soda Canyon / Stags Leap edge)",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:christopher-r-vandendriessche rel=officer_of dst=company:white-rock-vineyards-soda-canyon-stags-leap-edge",
+  "subject": "person:christopher-r-vandendriessche",
+  "text": "officer_of -> White Rock Vineyards (Soda Canyon / Stags Leap edge)",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01681",
+   "object": "officer_of -> White Rock Vineyards (Soda Canyon / Stags Leap edge)",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:christopher-r-vandendriessche rel=officer_of dst=company:white-rock-vineyards-soda-canyon-stags-leap-edge",
+   "subject": "person:christopher-r-vandendriessche"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:christopher-r-vandendriessche",
+     "name": "Christopher R. Vandendriessche",
+     "path": "graph/person/d8/person-christopher-r-vandendriessche-d891804a.json",
+     "edge_id": "edge:83e115e910c0bd6a0b4ae6907661b0a29b1ad466a8489f893bc06e7a42633bf3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

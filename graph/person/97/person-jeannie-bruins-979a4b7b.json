@@ -1,0 +1,93 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:jeannie-bruins",
+ "type": "person",
+ "name": "Jeannie Bruins",
+ "md": "graph/person/97/person-jeannie-bruins-979a4b7b.md",
+ "json": "graph/person/97/person-jeannie-bruins-979a4b7b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/97/person-jeannie-bruins-979a4b7b.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:jeannie-bruins",
+  "kind": "person",
+  "name": "Jeannie Bruins",
+  "props": {
+   "appearances_stories": "3",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B6-011"
+    ],
+    "degree_out": [
+     {
+      "name": "Metropolitan Transportation Commission (MTC)",
+      "rel": "commissioner (departed 2020; represented Cities of San Mateo County)",
+      "source_url": "https://mtc.ca.gov/sites/default/files/meetings/minutes/4933_M_Metropolitan_Transportation_Commission_20-11-20_Meeting_Minutes.pdf"
+     },
+     {
+      "name": "City of Los Altos",
+      "rel": "councilmember",
+      "source_url": "https://mtc.ca.gov/news/bike-work-day-2019"
+     }
+    ],
+    "interests": [],
+    "links": [
+     {
+      "title": "MTC meeting minutes 2020-11-20: Resolution 4443 of appreciation on Commissioner Bruins' departure",
+      "type": "official_site",
+      "url": "https://mtc.ca.gov/sites/default/files/meetings/minutes/4933_M_Metropolitan_Transportation_Commission_20-11-20_Meeting_Minutes.pdf"
+     },
+     {
+      "title": "MTC news: Bike to Work Day 2019 - MTC Commissioner and Los Altos Councilmember Jeannie Bruins",
+      "type": "official_site",
+      "url": "https://mtc.ca.gov/news/bike-work-day-2019"
+     }
+    ],
+    "searches": [
+     "\"Jeannie Bruins\" MTC commissioner San Mateo"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:131",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "commissioner (departed 2020; represented Cities of San Mateo County)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:metropolitan-transportation-commission",
+     "name": "Metropolitan Transportation Commission",
+     "path": "graph/agency/agency-metropolitan-transportation-commission-2dad28b2.json",
+     "edge_id": "edge:af74bdeba47f15f2246f818ef15b87c85097fb3671ac4e05965f8de48d99b063",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "councilmember": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "City of Los Altos",
+     "name": "City of Los Altos",
+     "path": "graph/entity/city-of-los-altos-cf5ecf5b.json",
+     "edge_id": "edge:72a5f00f719d7da212ba74f36ac98de780a74fac27490f66e8465d4d20010db6",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

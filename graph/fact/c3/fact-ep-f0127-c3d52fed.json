@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0127",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/c3/fact-ep-f0127-c3d52fed.md",
+ "json": "graph/fact/c3/fact-ep-f0127-c3d52fed.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c3/fact-ep-f0127-c3d52fed.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0127",
+  "name": "press_story_published",
+  "observed_at": "2023-04-01",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10297",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Napa Valley Register (editorial column) published 'Start the Presses: Recall-o-rama' (2023-04-01)",
+  "src": "https://napavalleyregister.com/opinion/columnists/start-the-presses-recall-o-rama/article_33350a8c-cf1a-11ed-a070-fbe8ec23dd5e.html | MASTER-stories.tsv S083; Topic: Register column on the Pedroza/Ramos recall effort (labeled \"NVR Editorial\" in the Soda Canyon Road index)",
+  "subject": "matter:pedroza-recall-2022-23",
+  "text": "Napa Valley Register (editorial column) published 'Start the Presses: Recall-o-rama' (2023-04-01)",
+  "type": "fact",
+  "value": {
+   "date": "2023-04-01",
+   "grade": "SOURCED",
+   "id": "EP-F0127",
+   "object": "Napa Valley Register (editorial column) published 'Start the Presses: Recall-o-rama' (2023-04-01)",
+   "predicate": "press_story_published",
+   "source": "https://napavalleyregister.com/opinion/columnists/start-the-presses-recall-o-rama/article_33350a8c-cf1a-11ed-a070-fbe8ec23dd5e.html | MASTER-stories.tsv S083; Topic: Register column on the Pedroza/Ramos recall effort (labeled \"NVR Editorial\" in the Soda Canyon Road index)",
+   "subject": "matter:pedroza-recall-2022-23"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:pedroza-recall-2022-23",
+     "name": "Recall of Supervisor Alfredo Pedroza (2022-2023)",
+     "path": "graph/recall_effort/matter-pedroza-recall-2022-23-1f6312db.json",
+     "edge_id": "edge:9d53838c9282af6974fb4acde578074d1423cc00e8d0020e9434b3456e7e74f0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

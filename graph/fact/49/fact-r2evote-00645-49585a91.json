@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00645",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/49/fact-r2evote-00645-49585a91.md",
+ "json": "graph/fact/49/fact-r2evote-00645-49585a91.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/49/fact-r2evote-00645-49585a91.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00645",
+  "name": "board_action_recorded",
+  "observed_at": "2016-09-20",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:14220",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to appoint Tosha Comendant.; motion passed",
+  "src": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=40187 | lane1-bos-2015-2016.jsonl date=2016-09-20 file=10D",
+  "subject": "matter:2016-09-20-10D",
+  "text": "to appoint Tosha Comendant.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2016-09-20",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00645",
+   "object": "to appoint Tosha Comendant.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=40187 | lane1-bos-2015-2016.jsonl date=2016-09-20 file=10D",
+   "subject": "matter:2016-09-20-10D"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2016-09-20-10D",
+     "name": "matter:2016-09-20-10D",
+     "path": "graph/matter/b8/matter-2016-09-20-10d-b844bfc6.json",
+     "edge_id": "edge:3cb1490272b52d119b1b59093ce8facd3defd6ba52ab62d3d7668a26c5c96e54",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

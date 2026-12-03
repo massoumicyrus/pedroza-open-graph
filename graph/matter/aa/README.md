@@ -1,0 +1,47 @@
+# matter, group aa
+
+43 objects.
+
+- [Adopt a Resolution to delegate program document and loan signing authority to the County Executive Officer or designee for program-related loan documents for th](matter-2024-12-03-24-1785-f5859c65-aa1482a2.md) `matter:2024-12-03-24-1785-f5859c65`
+- [Approve and authorize Certification Statement Agreement No. 240246B with the Department of Health Care Services (DHCS) for California Children’s Services (CCS) ](matter-2024-01-23-24-27-71801fb1-aada6b89.md) `matter:2024-01-23-24-27-71801fb1`
+- [Approve and authorize creation of Capital Improvement Project 24027 for the “Crisis Stabilization Unit (CSU) - Children’s Services Expansion” PW 24-15, approve ](matter-2024-04-23-24-443-19eb32f8-aa9c213d.md) `matter:2024-04-23-24-443-19eb32f8`
+- [Approve and authorize Purchase and Sale Agreement No. 250169B (FC) for the acquisition of one Flood Protection Levee Easement, one Slope Easement, and one Tempo](matter-2024-09-17-24-1582-9ba7539f-aaa45c70.md) `matter:2024-09-17-24-1582-9ba7539f`
+- [County Executive Officer requests rescinding and replacing the following resolutions to name County Executive Officer, Assistant County Executive Officer or Dep](matter-2021-05-04-21-217-ba350a48-aaaebdbf.md) `matter:2021-05-04-21-217-ba350a48`
+- [County Executive Officer/Director of Emergency Services requests the following actions regarding Homeland Security 2016 grant funding: 1. Adoption of a resoluti](matter-2017-03-07-6n-922de5cd-aa013dd8.md) `matter:2017-03-07-6n-922de5cd`
+- [Director of Human Resources and Director of Planning, Building, and Environmental Services request adoption of a Resolution amending the Departmental Allocation](matter-2021-11-02-21-1100-651c9839-aadc2a75.md) `matter:2021-11-02-21-1100-651c9839`
+- [Director of Library Services and Community Outreach requests the Board to accept, and instruct the Clerk of the Board to file the quarterly report of donations ](matter-2023-07-18-23-1246-0726438a-aadc0e3c.md) `matter:2023-07-18-23-1246-0726438a`
+- [Director of Public Works requests adoption of a resolution authorizing filing an application, acceptance of allocation of funds, and execution of grant agreemen](matter-2016-10-18-6v-d5b7f17f-aae78eaa.md) `matter:2016-10-18-6v-d5b7f17f`
+- [Director of Public Works requests adoption of a resolution authorizing the Public Works Director or designee to sign Program Supplement Agreement No. 036-F with](matter-2016-08-09-6o-0d1164b9-aa6aacc9.md) `matter:2016-08-09-6o-0d1164b9`
+- [Director of Public Works requests approval of and authorization for the Chair to sign a Grant of Easement to convey to Pacific Bell Company, a California corpor](matter-2018-07-24-6g-95d7b1a3-aa21faa4.md) `matter:2018-07-24-6g-95d7b1a3`
+- [District Manager requests presentation of, and seeks direction on, Napa countywide water supply and drought management website elements.](matter-2013-10-15-hist-9426-516c5b51-aac465dd.md) `matter:2013-10-15-hist-9426-516c5b51`
+- [matter:2015-09-22-6g-395400a5](matter-2015-09-22-6g-395400a5-aa77516c.md) `matter:2015-09-22-6g-395400a5`
+- [matter:2015-11-03-6f-8296d0e9](matter-2015-11-03-6f-8296d0e9-aa971f9f.md) `matter:2015-11-03-6f-8296d0e9`
+- [matter:2015-12-08-6e-a9028853](matter-2015-12-08-6e-a9028853-aaef9600.md) `matter:2015-12-08-6e-a9028853`
+- [matter:2016-10-18-6z-4e857675](matter-2016-10-18-6z-4e857675-aab30944.md) `matter:2016-10-18-6z-4e857675`
+- [matter:2017-04-18-6Z](matter-2017-04-18-6z-aa92bea3.md) `matter:2017-04-18-6Z`
+- [matter:2017-05-09-6P](matter-2017-05-09-6p-aa8b1133.md) `matter:2017-05-09-6P`
+- [matter:2017-05-16-6O](matter-2017-05-16-6o-aa708813.md) `matter:2017-05-16-6O`
+- [matter:2017-06-06-6S](matter-2017-06-06-6s-aa156ade.md) `matter:2017-06-06-6S`
+- [matter:2017-09-26-6Z](matter-2017-09-26-6z-aaed023d.md) `matter:2017-09-26-6Z`
+- [matter:2017-11-21-10A](matter-2017-11-21-10a-aa2c100f.md) `matter:2017-11-21-10A`
+- [matter:2018-02-27-9D](matter-2018-02-27-9d-aadf63e2.md) `matter:2018-02-27-9D`
+- [matter:2018-03-20-6S](matter-2018-03-20-6s-aa844fc1.md) `matter:2018-03-20-6S`
+- [matter:2020-02-11-6FF](matter-2020-02-11-6ff-aaa0e830.md) `matter:2020-02-11-6FF`
+- [matter:2020-04-14-6b-7ec835f2](matter-2020-04-14-6b-7ec835f2-aa23c889.md) `matter:2020-04-14-6b-7ec835f2`
+- [matter:2021-06-22-21-192-a00e7a4c](matter-2021-06-22-21-192-a00e7a4c-aaa2d274.md) `matter:2021-06-22-21-192-a00e7a4c`
+- [matter:2021-06-22-21-482-6e5c3a2e](matter-2021-06-22-21-482-6e5c3a2e-aaab99c8.md) `matter:2021-06-22-21-482-6e5c3a2e`
+- [matter:2022-01-11-21-1362-54b64763](matter-2022-01-11-21-1362-54b64763-aad46ab7.md) `matter:2022-01-11-21-1362-54b64763`
+- [matter:2022-05-03-22-928-dcac56e6](matter-2022-05-03-22-928-dcac56e6-aa2452eb.md) `matter:2022-05-03-22-928-dcac56e6`
+- [matter:2022-07-26-22-1418-5c3dc4eb](matter-2022-07-26-22-1418-5c3dc4eb-aa0ce388.md) `matter:2022-07-26-22-1418-5c3dc4eb`
+- [matter:2022-12-13-22-2213-a3f3137a](matter-2022-12-13-22-2213-a3f3137a-aa8e424e.md) `matter:2022-12-13-22-2213-a3f3137a`
+- [matter:2024-01-09-24-58-3d7e5be0](matter-2024-01-09-24-58-3d7e5be0-aa5c9ff4.md) `matter:2024-01-09-24-58-3d7e5be0`
+- [matter:2024-02-27-24-230-f8373fff](matter-2024-02-27-24-230-f8373fff-aadfa94e.md) `matter:2024-02-27-24-230-f8373fff`
+- [matter:2024-02-27-24-301](matter-2024-02-27-24-301-aa56edff.md) `matter:2024-02-27-24-301`
+- [matter:2024-03-26-24-451-f4b7f930](matter-2024-03-26-24-451-f4b7f930-aa381f07.md) `matter:2024-03-26-24-451-f4b7f930`
+- [Monthly update on the progress of the Napa River/Napa Creek Flood Protection Project.](matter-2024-02-20-24-277-7b4421f9-aac3049b.md) `matter:2024-02-20-24-277-7b4421f9`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: Interim County Executive Officer](matter-2022-09-27-22-1782-b108529a-aa7565c3.md) `matter:2022-09-27-22-1782-b108529a`
+- [PUBLIC EMPLOYEE APPOINTMENT(Government Code Section 54957(b)(1)) Title: County Counsel Chair Wagenknecht requested that Counsel read Closed Session items into t](matter-2018-08-28-15c-14a61ba0-aaadb710.md) `matter:2018-08-28-15c-14a61ba0`
+- [PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the Napa County In-Home Supportive Services Publ](matter-2022-06-21-22-1147-31c5096a-aa31d639.md) `matter:2022-06-21-22-1147-31c5096a`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (See LBRID Minutes).](matter-2016-05-24-9c-e4b7ca99-aa6ea666.md) `matter:2016-05-24-9c-e4b7ca99`
+- [SET MATTER 9:05 AM Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Boar](matter-2022-03-01-22-393-e84acf48-aa0acd9a.md) `matter:2022-03-01-22-393-e84acf48`
+- [WASTE MANAGEMENT COMPANIES' ISSUES DISCUSSION ITEM: This is an opportunity for the franchisee(s) to discuss/raise any items of concern they may wish the UVA to ](matter-2024-06-24-24-993-6357feb0-aa52471b.md) `matter:2024-06-24-24-993-6357feb0`

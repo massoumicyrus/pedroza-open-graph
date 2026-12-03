@@ -1,0 +1,129 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:94b2aaea4add100f",
+ "type": "fact",
+ "name": "The retained transcription of OLE Health's Form 990 for the year ending June 30, 2024 reports revenue of $86,629,327 and five highest independent cont",
+ "md": "graph/fact/6b/fact-94b2aaea4add100f-6b4047ea.md",
+ "json": "graph/fact/6b/fact-94b2aaea4add100f-6b4047ea.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/6b/fact-94b2aaea4add100f-6b4047ea.json",
+ "aliases": [],
+ "record": {
+  "about": "organization:olehealth.org",
+  "evidence_status": "retained_filing_transcription",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:00:20.753Z",
+    "previous_hash": "ad1958ae57c01b0cfa2038c7061c776deae4151ac5329eedb320986cb12152de",
+    "reason": "Reconcile canonical statement and evidence scope against original source or retained source limits."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:19:47.830Z",
+    "previous_hash": "bf08fd85414e7a3cd8c82673771c11c98f71c69e7501d62bc9dba19ada6443f7",
+    "reason": "Keep the displayed canonical name consistent with its corrected statement."
+   }
+  ],
+  "id": "fact:94b2aaea4add100f",
+  "locator": "ProPublica Nonprofit Explorer XML object 202501359349315165, read 2026-11-10",
+  "name": "The retained transcription of OLE Health's Form 990 for the year ending June 30, 2024 reports revenue of $86,629,327 and five highest independent cont",
+  "observed_at": "2026-11-11T07:35:00.000Z",
+  "predicate": "fye2024_contractor_census",
+  "provenance": [
+   {
+    "locator": "records/fact:94b2aaea4add100f",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:94b2aaea4add100f",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "reconciliation": {
+   "checked_at": "2026-11-16T06:00:20.230Z",
+   "note": "The supplied source is a nonprofit portal, not a filing-specific original. Amounts retained as attributed transcription pending original-return verification."
+  },
+  "source_date": "2024-06-30",
+  "source_ids": [
+   "page:https://projects.propublica.org/nonprofits/"
+  ],
+  "source_versions": {
+   "archive-v8": "sha256:b2f63894fb5bfae632d235916c1a9411b473b7f0881da7f5191c92c886fcd33f",
+   "build-v9": "sha256:b2f63894fb5bfae632d235916c1a9411b473b7f0881da7f5191c92c886fcd33f"
+  },
+  "src": "https://projects.propublica.org/nonprofits/",
+  "subject": "organization:olehealth.org",
+  "text": "The retained transcription of OLE Health's Form 990 for the year ending June 30, 2024 reports revenue of $86,629,327 and five highest independent contractors: OCHIN $1,098,227; COMPHEALTH $1,036,934; TASHCON CORPORATION $825,582; E CLINICAL WORKS LLC $622,561; and FALCON CLEANING & JANITORIAL SERVICES $374,098. It reports CEO Alicia Hardy's total compensation as $424,240. These entries do not establish the presence or absence of every relationship between those contractors and Pedroza.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:olehealth.org",
+     "name": "OLE Health",
+     "path": "graph/organization/da/organization-olehealth-org-da4f382b.json",
+     "edge_id": "edge:69fafd81386fbe4acdef383f2148d2a840fc42c261d307ebeae7e187a16f084e",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:6e27ebfb64d6216133dcc13986ddbf8c679a505bfd114ee9e72fcc1333ed01f9",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:b2f63894fb5bfae632d235916c1a9411b473b7f0881da7f5191c92c886fcd33f",
+     "name": "Source content b2f63894fb5b",
+     "path": "graph/source_content/d6/sha256-b2f63894fb5bfae632d235916c1a9411b473b7f0881da7f5191c9-d6ae0f13.json",
+     "edge_id": "edge:ab14b75339267db3361268da50ea78c30150034b6e0aa0a774082bafdd7456d9",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "page:https://projects.propublica.org/nonprofits/",
+     "name": "ProPublica Nonprofit Explorer",
+     "path": "graph/web_page/page-https-projects-propublica-org-nonprofits-9d4ead78.json",
+     "edge_id": "edge:fb2e518877f17ca7d993090bb1b22dcf6a64a3b5275cfc9eb595e38c3d9a979a",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:9d7a3b7bf1f996a2617a1ae91802bddef7cadbaca03e688d78578886d07668c5",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

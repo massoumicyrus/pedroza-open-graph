@@ -1,0 +1,77 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:bfec6736d41c5a3b340636820d4f448d226d6233ba8f60d66d3f535c43d7eed4",
+ "type": "source_content",
+ "name": "Trace downstream public payments from material awards, including disclosed subcontractors",
+ "md": "graph/source_content/72/sha256-bfec6736d41c5a3b340636820d4f448d226d6233ba8f60d66d3f5-724acaa9.md",
+ "json": "graph/source_content/72/sha256-bfec6736d41c5a3b340636820d4f448d226d6233ba8f60d66d3f5-724acaa9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/72/sha256-bfec6736d41c5a3b340636820d4f448d226d6233ba8f60d66d3f5-724acaa9.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:bfec6736d41c5a3b340636820d4f448d226d6233ba8f60d66d3f535c43d7eed4",
+  "name": "Trace downstream public payments from material awards, including disclosed subcontractors",
+  "provenance": [
+   {
+    "locator": "content/sha256:bfec6736d41c5a3b340636820d4f448d226d6233ba8f60d66d3f535c43d7eed4",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": null,
+   "completion_criteria": "Award-to-payee paths with amounts and periods",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    }
+   ],
+   "id": "task:T094",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 5",
+   "source_row": 95,
+   "source_state": "DELEGATED",
+   "source_where": "Signed contracts, AP ledgers, grants, annual reports",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Trace downstream public payments from material awards, including disclosed subcontractors",
+   "type": "task",
+   "work_id": "T094"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:b40297727c4a573f5a927c48c38a58457e0cda9027d04fed0d1f0ccf9fe318b9",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T094",
+     "name": "Trace downstream public payments from material awards, including disclosed subcontractors",
+     "path": "graph/protocol_task/protocol-task-task-t094-1b0a3e5b.json",
+     "edge_id": "edge:d5fef619d263964e77a158258bd14fd6c084c97876f1304b4ca0a8e65c2e148f",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

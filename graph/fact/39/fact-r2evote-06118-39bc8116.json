@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06118",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/39/fact-r2evote-06118-39bc8116.md",
+ "json": "graph/fact/39/fact-r2evote-06118-39bc8116.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/39/fact-r2evote-06118-39bc8116.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06118",
+  "name": "vote_tally_recorded",
+  "observed_at": "2021-06-15",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:19693",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "5 Yes (Alfredo Pedroza, Belia Ramos, Diane Dillon, Ryan Gregory, Brad Wagenknecht)",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=1806&GUID=3820C349-C136-47AB-8C11-06D51AE16203 | lane4-bos-2021-2022.jsonl date=2021-06-15 file=21-555",
+  "subject": "matter:2021-06-15-21-555-5fabfd49",
+  "text": "5 Yes (Alfredo Pedroza, Belia Ramos, Diane Dillon, Ryan Gregory, Brad Wagenknecht)",
+  "type": "fact",
+  "value": {
+   "date": "2021-06-15",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06118",
+   "object": "5 Yes (Alfredo Pedroza, Belia Ramos, Diane Dillon, Ryan Gregory, Brad Wagenknecht)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=1806&GUID=3820C349-C136-47AB-8C11-06D51AE16203 | lane4-bos-2021-2022.jsonl date=2021-06-15 file=21-555",
+   "subject": "matter:2021-06-15-21-555"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2021-06-15-21-555-5fabfd49",
+     "name": "PUBLIC HEARING 9:30 AM - 5 Minutes District Manager requests opening the Public Hearing to accept testimony on the Fiscal Year 2021-22 budget with a total appro",
+     "path": "graph/matter/d7/matter-2021-06-15-21-555-5fabfd49-d7f9f35e.json",
+     "edge_id": "edge:2f1a37b7b8638bd219598a4d99fc78845f86a8699801beebad4759f2e23be12c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

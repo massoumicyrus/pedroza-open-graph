@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT-11-F017",
+ "type": "fact",
+ "name": "schedule_e_payment",
+ "md": "graph/fact/79/fact-at-11-f017-79560256.md",
+ "json": "graph/fact/79/fact-at-11-f017-79560256.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/79/fact-at-11-f017-79560256.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:AT-11-F017",
+  "name": "schedule_e_payment",
+  "observed_at": "2023 H2",
+  "predicate": "schedule_e_payment",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:30163",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "River City Business Services: $1044.75 in 2023 H2 (filing 2872526)",
+  "src": "round2/04-money/senate-schedule-e-payees.tsv (filed Form 460 Schedule E, Senate committee 1459667) — F460 Schedule E pp.9-10",
+  "subject": "committee:pedroza-for-state-senate-2024",
+  "text": "River City Business Services: $1044.75 in 2023 H2 (filing 2872526)",
+  "type": "fact",
+  "value": {
+   "date": "2023 H2",
+   "grade": "",
+   "id": "AT-11-F017",
+   "object": "River City Business Services: $1044.75 in 2023 H2 (filing 2872526)",
+   "predicate": "schedule_e_payment",
+   "source": "round2/04-money/senate-schedule-e-payees.tsv (filed Form 460 Schedule E, Senate committee 1459667) — F460 Schedule E pp.9-10",
+   "subject": "committee:pedroza-for-state-senate-2024"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:4ec4a2ce8e73010902d4a1f3096b46c844bcfaee1d1ffc38cce4b55e1d4868a6",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

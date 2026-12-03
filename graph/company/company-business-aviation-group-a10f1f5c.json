@@ -1,0 +1,116 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-business-aviation-group",
+ "type": "company",
+ "name": "Business Aviation Group, Inc. (BA Group)",
+ "md": "graph/company/company-business-aviation-group-a10f1f5c.md",
+ "json": "graph/company/company-business-aviation-group-a10f1f5c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-business-aviation-group-a10f1f5c.json",
+ "aliases": [
+  "entity-business-aviation-ba-group-inc"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company-business-aviation-group",
+  "kind": "company",
+  "name": "Business Aviation Group, Inc. (BA Group)",
+  "props": {
+   "benefit_received": "Agreement 170894B Amendment No. 3 — term extended through Jun 30, 2021 to support the second-FBO RFP; dollar amount NOT FOUND",
+   "connection_grade": "NOT FOUND AFTER SEARCH",
+   "decisions_benefited": "D16 (contract extension he moved)",
+   "entity_type": "Aviation consultant",
+   "merged_alias_ids": [
+    "entity-business-aviation-ba-group-inc"
+   ],
+   "note": "Business Aviation Group — the County's second-FBO RFP consultant (Agreement 170894B, 2017; max compensation $205,000 as amended; Amend 2 fiscal text ties it to scoring/selecting the 2nd FBO). LEGAL FORM RESOLVED (CO SOS, Nov 10, 2026): never an 'Inc.' — during the engagement it was a Texas foreign LLC limited partnership registered in Colorado (2015-2020, agent: co-owner Iver Retrum), converted Sep 1, 2020 to a domestic Colorado LLC (ID 20201766873, Centennial, CO); sibling BA Group Consulting LLC. The County's 'Business Aviation Group, Inc.' caption matches no registry record. Co-owners David Vaughan and Iver Retrum; Kenneth F. Wiegand (Business Airport Consulting, LLC) consulting from May 2018.",
+   "notes": "A consultant embedded in the RFP the Grand Jury later criticized; its principals are a named gap.",
+   "owner_or_parent": "Ownership NOT FOUND in corpus",
+   "ownership_source": "— (absence)",
+   "pedroza_connection_documented": "NO connection documented beyond his mover role on its extension",
+   "source": "war_room_beneficiary_owners",
+   "sources": [
+    "lanes/laneB-procurement.md §2"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1563",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "consultant_under": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agreement-170894b-ba-group",
+     "name": "Agreement No. 170894B — Business Aviation Group, Inc.",
+     "path": "graph/agreement/agreement-170894b-ba-group-a89c28b4.json",
+     "edge_id": "edge:b98022bf93b06b53200a715a77acc790c9cd8e5fea05d5cc4a99367b2a7cad68",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EAUD-F28",
+     "name": "contract_value_partial",
+     "path": "graph/fact/fe/fact-eaud-f28-feaf63c3.json",
+     "edge_id": "edge:be381cea4f43c5f362176ce8599676b2e49e23be99797e89409c3cbf875994ed",
+     "evidence_status": "CORPUS-PRIMARY-CARRIED"
+    },
+    {
+     "id": "fact:vm03b1-007",
+     "name": "payments_lane_identity",
+     "path": "graph/fact/06/fact-vm03b1-007-064c997e.json",
+     "edge_id": "edge:cce2994df360bb3bd11f1f1a0dadb2eae5b0f08ce0af0f3eb2c3fa0e7d64d082",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm03b3-001",
+     "name": "consultant_ceiling_not_operator",
+     "path": "graph/fact/7c/fact-vm03b3-001-7c56c3f0.json",
+     "edge_id": "edge:c8aadfbe42ce8702ad572d60ccf026e1dc0b7fa3893ad5402c1b4bace361db4c",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm03b3-002",
+     "name": "disbursements_unestablished",
+     "path": "graph/fact/45/fact-vm03b3-002-457f0027.json",
+     "edge_id": "edge:082f0a8de42e6ff7b277dccf4d822d86a15c88e3dd16627e4ff45334e4ff96fd",
+     "evidence_status": "PRIMARY (searched negative)"
+    },
+    {
+     "id": "fact:vm16-laneA-00326",
+     "name": "abc_license_search",
+     "path": "graph/fact/b4/fact-vm16-lanea-00326-b48fc37d.json",
+     "edge_id": "edge:b63fab5bd0295068039cada697633746202d3fc98c7dcdadc9017889f2ec23c4",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "assisted_draft_rfp_and_terminal_area_plan_with": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-mead-and-hunt",
+     "name": "Mead & Hunt, Inc.",
+     "path": "graph/company/company-mead-and-hunt-b812b63f.json",
+     "edge_id": "edge:19cf8b3adc012ecfbc18b68f02130c2d10a2ab5c3f62e1db34561440fd5f32ce",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

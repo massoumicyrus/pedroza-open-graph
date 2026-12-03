@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2013-10-15-hist-9479-b6fe9fdb",
+ "type": "matter",
+ "name": "Appointment of City Treasurer",
+ "md": "graph/matter/4d/matter-2013-10-15-hist-9479-b6fe9fdb-4d081ef0.md",
+ "json": "graph/matter/4d/matter-2013-10-15-hist-9479-b6fe9fdb-4d081ef0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/4d/matter-2013-10-15-hist-9479-b6fe9fdb-4d081ef0.json",
+ "aliases": [
+  "dec-2013-10-15-napa-hist-9479"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2013-10-15-hist-9479-b6fe9fdb",
+  "kind": "matter",
+  "name": "Appointment of City Treasurer",
+  "props": {
+   "action": "adopted",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [],
+   "body": "lane6-other-bodies.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2013-10-15",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "HIST-9479",
+   "flags": [],
+   "linked_entities": [],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2013-10-15-napa-hist-9479"
+   ],
+   "mover": "",
+   "notes": "matter status: Historical | Pedroza vote from City Council minutes (draft minutes PDF in Legistar), item 5B: Moved, seconded and carried (Mott/Inman) to approve the Consent Calendar as presented. AYES: Mott, Inman, Sedg — https://napacity.legistar1.com/napacity/attachments/9067.pdf",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napacity.legistar.com/MeetingDetail.aspx?ID=1407&GUID=16b0d341-7ba1-4f79-8fed-1e91630af581",
+   "vote_tally": "AYES: 5",
+   "why_included": [
+    "non_bos_body_recorded_decision"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:18308",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:205ac92eb97c6c0bd786cb9a98e075427183ab4106e2233d93168718cdf0ecf7",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:e788e3e7f372962ba0e5e0e219a9f3dfe2d1f25b81ed9a6504df4630842ffe7f",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:923159d4a675aa8b29ffc79177585e22f02453a4b4e7c2735f05da53b9d1e93b",
+ "type": "source_content",
+ "name": "Investigate political consultants and publicly recorded campaign payees",
+ "md": "graph/source_content/69/sha256-923159d4a675aa8b29ffc79177585e22f02453a4b4e7c2735f05d-69c62a3d.md",
+ "json": "graph/source_content/69/sha256-923159d4a675aa8b29ffc79177585e22f02453a4b4e7c2735f05d-69c62a3d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/69/sha256-923159d4a675aa8b29ffc79177585e22f02453a4b4e7c2735f05d-69c62a3d.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:923159d4a675aa8b29ffc79177585e22f02453a4b4e7c2735f05da53b9d1e93b",
+  "name": "Investigate political consultants and publicly recorded campaign payees",
+  "provenance": [
+   {
+    "locator": "content/sha256:923159d4a675aa8b29ffc79177585e22f02453a4b4e7c2735f05da53b9d1e93b",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T16:25:00-08:00",
+   "completion_criteria": "Payments and other clients",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T16:25:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T059",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 3",
+   "source_row": 60,
+   "source_state": "COMPLETED",
+   "source_where": "Form 460, campaign sites",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "timestamp_conflict": "source reports completion before its recorded assignment",
+   "title": "Investigate political consultants and publicly recorded campaign payees",
+   "type": "task",
+   "work_id": "T059"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:f9203ab186a57eebccf55e66d56ac10910ce4ddfd91b3752e744751a829bb357",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T059",
+     "name": "Investigate political consultants and publicly recorded campaign payees",
+     "path": "graph/protocol_task/protocol-task-task-t059-74e64785.json",
+     "edge_id": "edge:648d66b058f086a1977a38f036f53d187d6952e8b2fd478f97a89f975efff6a6",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

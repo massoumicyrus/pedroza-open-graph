@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:bryan-a-stirrat-associates",
+ "type": "person",
+ "name": "Bryan A Stirrat & Associates",
+ "md": "graph/person/39/person-bryan-a-stirrat-associates-39698d71.md",
+ "json": "graph/person/39/person-bryan-a-stirrat-associates-39698d71.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/39/person-bryan-a-stirrat-associates-39698d71.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:bryan-a-stirrat-associates",
+  "kind": "person",
+  "name": "Bryan A Stirrat & Associates",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9909",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:chiquita-canyon-llc",
+     "name": "Chiquita Canyon, LLC",
+     "path": "graph/company/company-chiquita-canyon-llc-8918d06b.json",
+     "edge_id": "edge:e661eb740e952c339d981da680e23912cda8fe06aa66f2fe9c386fc5fa7b5598",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01151",
+     "name": "member_of",
+     "path": "graph/fact/70/fact-eppl-01151-7057fd21.json",
+     "edge_id": "edge:a6c554455cabafb543afd8a7a059e6d3413be8d8219b48681ff1b7a93012e2f5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01152",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/37/fact-eppl-01152-3770c081.json",
+     "edge_id": "edge:6a5782d8f997c827f1b56637f5bb6675ba95ee68794aec6bd4c71721b26e8654",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1592",
+     "name": "member_of",
+     "path": "graph/fact/ac/fact-f-s1592-ac20862b.json",
+     "edge_id": "edge:2a15014519fc8ebd0561cc7a923db96d440447728cc58f7aeb1c4a1c9fca3bb2",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

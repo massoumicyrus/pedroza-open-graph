@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:1eb17d8fecc79f7e",
+ "type": "fact",
+ "name": "Pedroza was elected District 4 Napa County supervisor with 4,340 of 7,764 votes (55.9%).",
+ "md": "graph/fact/10/fact-1eb17d8fecc79f7e-10ebc34a.md",
+ "json": "graph/fact/10/fact-1eb17d8fecc79f7e-10ebc34a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/10/fact-1eb17d8fecc79f7e-10ebc34a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "verified_primary_record",
+  "id": "fact:1eb17d8fecc79f7e",
+  "locator": "Napa County, Board of Supervisors District 4",
+  "name": "Pedroza was elected District 4 Napa County supervisor with 4,340 of 7,764 votes (55.9%).",
+  "observed_at": "2026-11-11T11:50:56.479Z",
+  "predicate": "participation",
+  "provenance": [
+   {
+    "locator": "records/fact:1eb17d8fecc79f7e",
+    "source_id": "source:gmail:attachment:1a1ca729722a9946"
+   }
+  ],
+  "quote": "4,340",
+  "source_date": "2016-06-07",
+  "source_ids": [
+   "doc:a14c5a0d2c0cd20943f113fed55cfe307196d358078fe46879ca0c4dae893e3e"
+  ],
+  "source_versions": {
+   "person-export-2026-11-11.1": "sha256:985304e9dc3d3e10f052ec79128ea3d444643da64ac5a8fbea4c48901e7fb988"
+  },
+  "src": "https://elections.cdn.sos.ca.gov/county-city-school-district-election-results/2016/county2016.pdf",
+  "subject": "ENT-PERSON-PEDROZA",
+  "text": "Pedroza was elected District 4 Napa County supervisor with 4,340 of 7,764 votes (55.9%).",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:8e0ebf9f1bb6111de2be53652274a4c7f7c510d3a09c72de2e69c6ff782248ef",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:c8feeabb0162b45eadcd345dafff86596e3a7dfc0e82f2a87fb5ec0b5e7e2eaf",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:985304e9dc3d3e10f052ec79128ea3d444643da64ac5a8fbea4c48901e7fb988",
+     "name": "Source content 985304e9dc3d",
+     "path": "graph/source_content/1f/sha256-985304e9dc3d3e10f052ec79128ea3d444643da64ac5a8fbea4c4-1f58cc94.json",
+     "edge_id": "edge:9f9ce7ecc3f02dd4ac883e190f0efa3cc842d70e5acc65745886bc0ebbbc1a3a",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:a14c5a0d2c0cd20943f113fed55cfe307196d358078fe46879ca0c4dae893e3e",
+     "name": "2016 county election results",
+     "path": "graph/document/dd/doc-a14c5a0d2c0cd20943f113fed55cfe307196d358078fe46879ca0c4d-dd189f1a.json",
+     "edge_id": "edge:4ae376c75a03ebc70b528e785756be6b30b1e4ab0a5831ed0a0c70b38d6fa864",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:8e2bb745123f4beeb8fd6481add1ba252a2aa80af5bab1e8608ed0a1cf41642f",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:pedroza-public-office-timeline",
+     "name": "From Napa City Council to county supervisor and MTC chair",
+     "path": "graph/article/article-pedroza-public-office-timeline-e6e477f6.json",
+     "edge_id": "edge:8c834dbc7a9c518184a5798d5c2b1888a82bfb51cfc4a668ea18c1f11720ca5d",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

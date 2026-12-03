@@ -1,0 +1,235 @@
+# Official Legistar API response 506cbdfa72ee
+
+`document:sha256:506cbdfa72eea2ea98c2bbefb915333850eef88f706eee7ddff009d066134989` · type `document` · [JSON](document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.json)
+
+## Record
+
+- **id**: document:sha256:506cbdfa72eea2ea98c2bbefb915333850eef88f706eee7ddff009d066134989
+- **type**: document
+- **title**: Official Legistar API response 506cbdfa72ee
+- **src**: https://webapi.legistar.com/v1/napacity/Persons?$top=1000&$skip=0
+- **observed_at**: 2026-11-16T11:24:21.777Z
+- **original_bytes**: `166004`
+- **original_sha256**: 506cbdfa72eea2ea98c2bbefb915333850eef88f706eee7ddff009d066134989
+- **provenance**: 
+
+```json
+[
+ {
+  "observed_at": "2026-11-16T11:24:21.777Z",
+  "sha256": "506cbdfa72eea2ea98c2bbefb915333850eef88f706eee7ddff009d066134989",
+  "source_url": "https://webapi.legistar.com/v1/napacity/Persons?$top=1000&$skip=0"
+ }
+]
+```
+
+- **retrieval_state**: verified_original_bytes
+- **source_system**: Legistar
+- **source_url**: https://webapi.legistar.com/v1/napacity/Persons?$top=1000&$skip=0
+- **visibility**: public
+
+## Links in (other → this)
+
+**sourced_from** (278, first 200 listed)
+
+- [City of Napa decision-source inventory, November 16, 2026](../4a/document-napacity-legistar-inventory-2026-11-16-4ad6ec3a.md) `document:napacity-legistar-inventory-2026-11-16`
+- [Legistar retrieval metadata: napacity persons 2026-11-16T11:24:21.777Z](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:capture:e50d70d2ff1ecfc64a163250) `source_observation:legistar:capture:e50d70d2ff1ecfc64a163250`
+- [Daystar](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:120) `source_observation:legistar:napacity:person:120`
+- [View Only](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:145) `source_observation:legistar:napacity:person:145`
+- [Legistar System](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:169) `source_observation:legistar:napacity:person:169`
+- [Granicus User](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:170) `source_observation:legistar:napacity:person:170`
+- [Jill  Techel ](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:171) `source_observation:legistar:napacity:person:171`
+- [Granicus Training](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:181) `source_observation:legistar:napacity:person:181`
+- [Lisa Blackmon](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:183) `source_observation:legistar:napacity:person:183`
+- [Dorothy Roberts](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:184) `source_observation:legistar:napacity:person:184`
+- [Scott Nielsen](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:185) `source_observation:legistar:napacity:person:185`
+- [Shuree Egloff](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:186) `source_observation:legistar:napacity:person:186`
+- [Carlyce Banayat](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:187) `source_observation:legistar:napacity:person:187`
+- [Evelyn Griffiths](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:188) `source_observation:legistar:napacity:person:188`
+- [City Attorney](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:189) `source_observation:legistar:napacity:person:189`
+- [Finance Director](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:190) `source_observation:legistar:napacity:person:190`
+- [City Clerk](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:191) `source_observation:legistar:napacity:person:191`
+- [City Manager](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:192) `source_observation:legistar:napacity:person:192`
+- [Peter Mott](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:193) `source_observation:legistar:napacity:person:193`
+- [Jill Techel](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:194) `source_observation:legistar:napacity:person:194`
+- [Scott Sedgley](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:195) `source_observation:legistar:napacity:person:195`
+- [Juliana Inman](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:196) `source_observation:legistar:napacity:person:196`
+- [Mary Luros](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:197) `source_observation:legistar:napacity:person:197`
+- [Tiffany Carranza](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:201) `source_observation:legistar:napacity:person:201`
+- [Mike Parness](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:202) `source_observation:legistar:napacity:person:202`
+- [Nancy Weiss](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:203) `source_observation:legistar:napacity:person:203`
+- [Jamie Clark](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:204) `source_observation:legistar:napacity:person:204`
+- [Desiree Brun](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:205) `source_observation:legistar:napacity:person:205`
+- [Michael Barrett](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:206) `source_observation:legistar:napacity:person:206`
+- [Peter Spoerl](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:207) `source_observation:legistar:napacity:person:207`
+- [Jocelyn Ramirez](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:208) `source_observation:legistar:napacity:person:208`
+- [Roberta Raper](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:209) `source_observation:legistar:napacity:person:209`
+- [Deanna Andrews](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:210) `source_observation:legistar:napacity:person:210`
+- [Sasha Payaslian](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:211) `source_observation:legistar:napacity:person:211`
+- [Darlene Colaso](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:213) `source_observation:legistar:napacity:person:213`
+- [Jeremy Brott](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:214) `source_observation:legistar:napacity:person:214`
+- [Stephanie Sifuentes](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:215) `source_observation:legistar:napacity:person:215`
+- [Melissa Rackley](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:216) `source_observation:legistar:napacity:person:216`
+- [Lisa Townsend](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:217) `source_observation:legistar:napacity:person:217`
+- [Steve Potter](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:218) `source_observation:legistar:napacity:person:218`
+- [Layne Buckles](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:219) `source_observation:legistar:napacity:person:219`
+- [Susana Aguilera](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:220) `source_observation:legistar:napacity:person:220`
+- [Joy Riesenberg](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:221) `source_observation:legistar:napacity:person:221`
+- [Mike Randolph](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:222) `source_observation:legistar:napacity:person:222`
+- [Marjet Wright](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:223) `source_observation:legistar:napacity:person:223`
+- [John Coates](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:224) `source_observation:legistar:napacity:person:224`
+- [Cindy Bannister](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:225) `source_observation:legistar:napacity:person:225`
+- [Dave Perazzo](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:226) `source_observation:legistar:napacity:person:226`
+- [Shelly Engleman](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:227) `source_observation:legistar:napacity:person:227`
+- [Lark Ferrell](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:228) `source_observation:legistar:napacity:person:228`
+- [Malia Legros](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:229) `source_observation:legistar:napacity:person:229`
+- [Andrea Clark](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:230) `source_observation:legistar:napacity:person:230`
+- [Michael Kucz](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:231) `source_observation:legistar:napacity:person:231`
+- [Joe Wiencek](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:232) `source_observation:legistar:napacity:person:232`
+- [Stephanie Gaul](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:233) `source_observation:legistar:napacity:person:233`
+- [Marissa Sanchez](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:234) `source_observation:legistar:napacity:person:234`
+- [Jacques LaRochelle](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:235) `source_observation:legistar:napacity:person:235`
+- [Eric Whan](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:236) `source_observation:legistar:napacity:person:236`
+- [Utilities Director](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:237) `source_observation:legistar:napacity:person:237`
+- [LClark](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:238) `source_observation:legistar:napacity:person:238`
+- [Sharon Quilon](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:239) `source_observation:legistar:napacity:person:239`
+- [Heather Maloney](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:240) `source_observation:legistar:napacity:person:240`
+- [Mark Andrilla](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:241) `source_observation:legistar:napacity:person:241`
+- [Joy Eldredge](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:242) `source_observation:legistar:napacity:person:242`
+- [Julie Lucido](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:243) `source_observation:legistar:napacity:person:243`
+- [Kevin Miller](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:244) `source_observation:legistar:napacity:person:244`
+- [Jeff Folks](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:245) `source_observation:legistar:napacity:person:245`
+- [Jeff Freitas](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:246) `source_observation:legistar:napacity:person:246`
+- [Nury Wood](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:247) `source_observation:legistar:napacity:person:247`
+- [Chris Shoop](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:248) `source_observation:legistar:napacity:person:248`
+- [Neil Mathiesen](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:249) `source_observation:legistar:napacity:person:249`
+- [Scott Dungan](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:250) `source_observation:legistar:napacity:person:250`
+- [Eric Vandeburgt](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:251) `source_observation:legistar:napacity:person:251`
+- [Pat Costello](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:252) `source_observation:legistar:napacity:person:252`
+- [Douglas DeMaster](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:253) `source_observation:legistar:napacity:person:253`
+- [Michael Hether](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:254) `source_observation:legistar:napacity:person:254`
+- [Ernie Cabral](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:255) `source_observation:legistar:napacity:person:255`
+- [LeClark](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:256) `source_observation:legistar:napacity:person:256`
+- [Kelli Schimmoeller](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:257) `source_observation:legistar:napacity:person:257`
+- [Michael Socorro](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:258) `source_observation:legistar:napacity:person:258`
+- [Rosa Corona](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:259) `source_observation:legistar:napacity:person:259`
+- [Gerado Mendez](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:260) `source_observation:legistar:napacity:person:260`
+- [Karen Harnois](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:261) `source_observation:legistar:napacity:person:261`
+- [Jose Gallardo](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:262) `source_observation:legistar:napacity:person:262`
+- [Rick Tooker](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:263) `source_observation:legistar:napacity:person:263`
+- [Ken MacNab](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:264) `source_observation:legistar:napacity:person:264`
+- [Scott Klingbeil](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:267) `source_observation:legistar:napacity:person:267`
+- [Mike Allen](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:268) `source_observation:legistar:napacity:person:268`
+- [Karlo Felix](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:269) `source_observation:legistar:napacity:person:269`
+- [Michael Walker](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:270) `source_observation:legistar:napacity:person:270`
+- [Emi Theriault](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:271) `source_observation:legistar:napacity:person:271`
+- [Robin Klingbeil](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:272) `source_observation:legistar:napacity:person:272`
+- [Jennifer LaLiberte](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:273) `source_observation:legistar:napacity:person:273`
+- [Police Chief](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:274) `source_observation:legistar:napacity:person:274`
+- [Human Resources Director](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:275) `source_observation:legistar:napacity:person:275`
+- [Fire Chief](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:276) `source_observation:legistar:napacity:person:276`
+- [Parks and Recreation Director](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:277) `source_observation:legistar:napacity:person:277`
+- [Public Works Director](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:278) `source_observation:legistar:napacity:person:278`
+- [Community Development Director](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:279) `source_observation:legistar:napacity:person:279`
+- [Assistant City Manager](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:280) `source_observation:legistar:napacity:person:280`
+- [Planning Manager](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:281) `source_observation:legistar:napacity:person:281`
+- [Deputy City Attorney](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:282) `source_observation:legistar:napacity:person:282`
+- [Brandon Weninger](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:283) `source_observation:legistar:napacity:person:283`
+- [Sara Gallegos](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:284) `source_observation:legistar:napacity:person:284`
+- [Tom Trzesniewski ](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:285) `source_observation:legistar:napacity:person:285`
+- [Gordon Huether](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:286) `source_observation:legistar:napacity:person:286`
+- [Paul Kelley](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:287) `source_observation:legistar:napacity:person:287`
+- [Michael Murray](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:288) `source_observation:legistar:napacity:person:288`
+- [Arthur Roosa](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:289) `source_observation:legistar:napacity:person:289`
+- [Beverly Shotwell](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:290) `source_observation:legistar:napacity:person:290`
+- [Craig Songer](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:291) `source_observation:legistar:napacity:person:291`
+- [Sarah Van Giesen](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:292) `source_observation:legistar:napacity:person:292`
+- [Bill Tuikka ](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:293) `source_observation:legistar:napacity:person:293`
+- [Deborah Macdonald](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:294) `source_observation:legistar:napacity:person:294`
+- [John Ferons](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:295) `source_observation:legistar:napacity:person:295`
+- [Jennifer Brizel](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:296) `source_observation:legistar:napacity:person:296`
+- [Brent Reed](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:297) `source_observation:legistar:napacity:person:297`
+- [Jonathan Sheldon](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:298) `source_observation:legistar:napacity:person:298`
+- [LeAnna Fisher](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:299) `source_observation:legistar:napacity:person:299`
+- [Doris Gentry](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:300) `source_observation:legistar:napacity:person:300`
+- [Carol Hamilton](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:301) `source_observation:legistar:napacity:person:301`
+- [Johanna Moore](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:302) `source_observation:legistar:napacity:person:302`
+- [Beth Painter](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:303) `source_observation:legistar:napacity:person:303`
+- [Sheral Brekke](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:304) `source_observation:legistar:napacity:person:304`
+- [Jessica Ordich](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:305) `source_observation:legistar:napacity:person:305`
+- [Jaina French](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:307) `source_observation:legistar:napacity:person:307`
+- [Timothy Wood](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:308) `source_observation:legistar:napacity:person:308`
+- [Shannon Barcal](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:309) `source_observation:legistar:napacity:person:309`
+- [Joanne Fabia](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:310) `source_observation:legistar:napacity:person:310`
+- [Jessie Gooch](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:311) `source_observation:legistar:napacity:person:311`
+- [French](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:312) `source_observation:legistar:napacity:person:312`
+- [sbrekke](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:313) `source_observation:legistar:napacity:person:313`
+- [SCooper](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:314) `source_observation:legistar:napacity:person:314`
+- [matthewgarcia](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:315) `source_observation:legistar:napacity:person:315`
+- [EVandeburgt](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:316) `source_observation:legistar:napacity:person:316`
+- [JZuniga](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:317) `source_observation:legistar:napacity:person:317`
+- [Elizabeth Cabell](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:318) `source_observation:legistar:napacity:person:318`
+- [TWood](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:319) `source_observation:legistar:napacity:person:319`
+- [Blund](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:320) `source_observation:legistar:napacity:person:320`
+- [Veronica Hansen](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:321) `source_observation:legistar:napacity:person:321`
+- [Granicus Test1](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:322) `source_observation:legistar:napacity:person:322`
+- [Patricia  Baring](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:323) `source_observation:legistar:napacity:person:323`
+- [KGregory](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:324) `source_observation:legistar:napacity:person:324`
+- [Seth Anderson](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:325) `source_observation:legistar:napacity:person:325`
+- [Kluna](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:326) `source_observation:legistar:napacity:person:326`
+- [WAsh](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:327) `source_observation:legistar:napacity:person:327`
+- [LAdoline](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:328) `source_observation:legistar:napacity:person:328`
+- [Robin De La Gardelle](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:329) `source_observation:legistar:napacity:person:329`
+- [Erin Morris](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:330) `source_observation:legistar:napacity:person:330`
+- [Darrell Mayes](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:331) `source_observation:legistar:napacity:person:331`
+- [Kimberly Rice](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:332) `source_observation:legistar:napacity:person:332`
+- [Michael Gibbons](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:333) `source_observation:legistar:napacity:person:333`
+- [Alexander Myers](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:334) `source_observation:legistar:napacity:person:334`
+- [Jim Krider](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:335) `source_observation:legistar:napacity:person:335`
+- [Paulette Cooper](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:336) `source_observation:legistar:napacity:person:336`
+- [Chelsea Warner](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:337) `source_observation:legistar:napacity:person:337`
+- [Gabrielle Petersen](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:338) `source_observation:legistar:napacity:person:338`
+- [Robin Schabes](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:339) `source_observation:legistar:napacity:person:339`
+- [Kevin Eberle](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:340) `source_observation:legistar:napacity:person:340`
+- [Sabrina Wolfson](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:341) `source_observation:legistar:napacity:person:341`
+- [Peter Pirnejad](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:342) `source_observation:legistar:napacity:person:342`
+- [Ali Koenig](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:343) `source_observation:legistar:napacity:person:343`
+- [Neha Hoskins](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:344) `source_observation:legistar:napacity:person:344`
+- [Rosalba Ramirez](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:345) `source_observation:legistar:napacity:person:345`
+- [Ed Moore](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:346) `source_observation:legistar:napacity:person:346`
+- [Tony Valadez](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:347) `source_observation:legistar:napacity:person:347`
+- [Erin Kebbas](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:349) `source_observation:legistar:napacity:person:349`
+- [Jose Cortez](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:350) `source_observation:legistar:napacity:person:350`
+- [Elena Barragan](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:351) `source_observation:legistar:napacity:person:351`
+- [Bond Mendez](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:352) `source_observation:legistar:napacity:person:352`
+- [Liz Alessio](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:353) `source_observation:legistar:napacity:person:353`
+- [Hernando Guillem](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:354) `source_observation:legistar:napacity:person:354`
+- [Caitlin Saldanha](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:355) `source_observation:legistar:napacity:person:355`
+- [Brandon Alves](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:356) `source_observation:legistar:napacity:person:356`
+- [Gus Ulloth](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:357) `source_observation:legistar:napacity:person:357`
+- [MJ Tueros](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:358) `source_observation:legistar:napacity:person:358`
+- [Ian Heid](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:359) `source_observation:legistar:napacity:person:359`
+- [Kasey Lyons](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:360) `source_observation:legistar:napacity:person:360`
+- [Stephanie Cajina](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:361) `source_observation:legistar:napacity:person:361`
+- [Sabrina Daniels](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:362) `source_observation:legistar:napacity:person:362`
+- [Morgan Simone](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:363) `source_observation:legistar:napacity:person:363`
+- [Elizabeth Habkirk](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:364) `source_observation:legistar:napacity:person:364`
+- [Donna Whitney](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:365) `source_observation:legistar:napacity:person:365`
+- [Neal Harrison](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:366) `source_observation:legistar:napacity:person:366`
+- [Steven Rosen](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:367) `source_observation:legistar:napacity:person:367`
+- [Amy Walcker](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:368) `source_observation:legistar:napacity:person:368`
+- [Jeff Gittings](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:369) `source_observation:legistar:napacity:person:369`
+- [Luz Loney](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:370) `source_observation:legistar:napacity:person:370`
+- [Angelica Zarco](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:371) `source_observation:legistar:napacity:person:371`
+- [Bernie Narvaez](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:372) `source_observation:legistar:napacity:person:372`
+- [Jessica Shue](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:373) `source_observation:legistar:napacity:person:373`
+- [Molly Rattigan](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:374) `source_observation:legistar:napacity:person:374`
+- [Rachel Carranza](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:375) `source_observation:legistar:napacity:person:375`
+- [Victor Gonzalez](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:376) `source_observation:legistar:napacity:person:376`
+- [Addison LeBlanc](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:379) `source_observation:legistar:napacity:person:379`
+- [Chris Jones](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:380) `source_observation:legistar:napacity:person:380`
+- [PAF One](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:381) `source_observation:legistar:napacity:person:381`
+- [PAF Two](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:382) `source_observation:legistar:napacity:person:382`
+- [PAF Three](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:383) `source_observation:legistar:napacity:person:383`
+- [Carl Ebbeson](../../_sheets/document-sha256-506cbdfa72eea2ea98c2bbefb915333850eef88f706e-41a05b89.md#row-source_observation:legistar:napacity:person:384) `source_observation:legistar:napacity:person:384`
+

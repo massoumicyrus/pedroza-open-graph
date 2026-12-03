@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:wendy-krupnick",
+ "type": "person",
+ "name": "Wendy Krupnick",
+ "md": "graph/person/62/person-wendy-krupnick-622809cd.md",
+ "json": "graph/person/62/person-wendy-krupnick-622809cd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/62/person-wendy-krupnick-622809cd.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:wendy-krupnick",
+  "kind": "person",
+  "name": "Wendy Krupnick",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9795",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:sonoma-county-conservation-council",
+     "name": "Sonoma County Conservation Council",
+     "path": "graph/organization/9a/organization-sonoma-county-conservation-council-9aac3293.json",
+     "edge_id": "edge:e0b018ca1746d699fc861e7da4910fcabb5450b3ed6133bdbea3e33fd36423fb",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00872",
+     "name": "officer_of",
+     "path": "graph/fact/6f/fact-eppl-00872-6fcb3bdc.json",
+     "edge_id": "edge:cb1ffe0a87382c51ac6bf82b64743848004c89439158a3eb7eab50f9b062d2ff",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00873",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/6b/fact-eppl-00873-6b5244ea.json",
+     "edge_id": "edge:a054dee48c2ed0f6e0153e105955a5489393df9984803d797daa8ae364ada8be",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0845",
+     "name": "officer_of",
+     "path": "graph/fact/4c/fact-f-s0845-4c2415fc.json",
+     "edge_id": "edge:8e04644222e9bda48c7ffdd876417e6aa7472b08a11f5305bfc598c0bb938a16",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

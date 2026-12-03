@@ -1,0 +1,87 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:animo-lp",
+ "type": "company",
+ "name": "Animo, LP",
+ "md": "graph/company/company-animo-lp-0eef6dbb.md",
+ "json": "graph/company/company-animo-lp-0eef6dbb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-animo-lp-0eef6dbb.json",
+ "aliases": [
+  "donor:lp-animo"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:animo-lp",
+  "kind": "company",
+  "name": "Animo, LP",
+  "props": {
+   "city": "Napa",
+   "employer": "",
+   "merged_alias_ids": [
+    "donor:lp-animo"
+   ],
+   "note": "County committee donor; printed forms: Animo, LP",
+   "occupation": "",
+   "zip": "94558"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:19012",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:03770a78730281b741fd22ca6490c153254d26f2a752e079f1a18f35cf1b23b6",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:266097da5a6c7a6c906079c79a4a6b8fd179b82e447545ad5a7526410964ee2a",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:AT01-F274",
+     "name": "alias_of",
+     "path": "graph/fact/84/fact-at01-f274-846b1785.json",
+     "edge_id": "edge:84d5d395ce7e8bf5f7526e0d973cea2903d9605f30d17c0e414fa85f52cf22a1",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:sha256:4780121bd3079955b66178f6efea1e1ae604095620f77edd3092585b15fd98dc",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/47/fact-sha256-4780121bd3079955b66178f6efea1e1ae604095620f77edd-478fecc6.json",
+     "edge_id": "edge:9d1c6499df539cc7d4d5e251517d5f3d9d70b3992856f897e55e5c745494f7cc",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

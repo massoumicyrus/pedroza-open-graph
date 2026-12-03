@@ -1,0 +1,71 @@
+{
+ "about_this_file": "Rows read from one spreadsheet tab. Each row is a source_observation (where it was read) joined to its source_value (the cell values). Row ids are the graph ids.",
+ "source_id": "document:sha256:1d14487925c9267459d0d6d9b9b20470ed858650a1e76d6933e5144b2351bd7d",
+ "source": {
+  "id": "document:sha256:1d14487925c9267459d0d6d9b9b20470ed858650a1e76d6933e5144b2351bd7d",
+  "observed_at": "2026-11-16T10:46:43.703Z",
+  "original_bytes": 2375,
+  "original_sha256": "1d14487925c9267459d0d6d9b9b20470ed858650a1e76d6933e5144b2351bd7d",
+  "provenance": [
+   {
+    "observed_at": "2026-11-16T10:46:43.703Z",
+    "sha256": "1d14487925c9267459d0d6d9b9b20470ed858650a1e76d6933e5144b2351bd7d",
+    "source_url": "https://webapi.legistar.com/v1/napa/Persons/2387/OfficeRecords?$top=1000&$skip=0"
+   }
+  ],
+  "retrieval_state": "verified_original_bytes",
+  "source_system": "Legistar",
+  "source_url": "https://webapi.legistar.com/v1/napa/Persons/2387/OfficeRecords?$top=1000&$skip=0",
+  "src": "https://webapi.legistar.com/v1/napa/Persons/2387/OfficeRecords?$top=1000&$skip=0",
+  "title": "Official Legistar API response 1d14487925c9",
+  "type": "document",
+  "visibility": "public"
+ },
+ "rows": [
+  {
+   "row": null,
+   "id": "source_observation:legistar:capture:711e2b3a4682aebb29be837c",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "fields": {
+     "observed_at": "2026-11-16T10:46:43.703Z",
+     "sha256": "1d14487925c9267459d0d6d9b9b20470ed858650a1e76d6933e5144b2351bd7d",
+     "status": 200,
+     "url": "https://webapi.legistar.com/v1/napa/Persons/2387/OfficeRecords?$top=1000&$skip=0"
+    },
+    "header_capture_status": "not_recorded_in_this_capture",
+    "interpretation": "One observed API retrieval and its retained response metadata. The body is the existing source document, not duplicated here. A capture is not a government decision or proof that a referenced record does not exist.",
+    "observed_at": "2026-11-16T10:46:43.703Z",
+    "original_bytes": 2375,
+    "original_sha256": "1d14487925c9267459d0d6d9b9b20470ed858650a1e76d6933e5144b2351bd7d",
+    "person_id": 2387,
+    "provenance": [
+     {
+      "capture_file_sha256": "614c111a9bc981e3a7d83e27cb927b7ec94915483738bd23650faf52dbbcb682",
+      "capture_locator": "pages[0]",
+      "capture_source_path": "/var/lib/misc-sheets/napa-official-napa-2387-officerecords.json",
+      "observed_at": "2026-11-16T10:46:43.703Z",
+      "source_id": "document:sha256:1d14487925c9267459d0d6d9b9b20470ed858650a1e76d6933e5144b2351bd7d",
+      "source_url": "https://webapi.legistar.com/v1/napa/Persons/2387/OfficeRecords?$top=1000&$skip=0"
+     }
+    ],
+    "raw_document_ref": "document:sha256:1d14487925c9267459d0d6d9b9b20470ed858650a1e76d6933e5144b2351bd7d",
+    "record_kind": "api_capture",
+    "retrieval_state": "original_body_hash_verified_and_linked",
+    "source_classification": {
+     "capture_source": "person_specific_endpoint",
+     "endpoint_kind": "officerecords",
+     "jurisdiction": "Napa County"
+    },
+    "source_kind": "officerecords",
+    "source_record_id": "711e2b3a4682aebb29be837c",
+    "source_system": "Legistar",
+    "source_url": "https://webapi.legistar.com/v1/napa/Persons/2387/OfficeRecords?$top=1000&$skip=0",
+    "src": "https://webapi.legistar.com/v1/napa/Persons/2387/OfficeRecords?$top=1000&$skip=0",
+    "title": "Legistar retrieval metadata: napa officerecords 2026-11-16T10:46:43.703Z"
+   }
+  }
+ ]
+}

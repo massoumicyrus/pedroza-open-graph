@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01668",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/03/fact-eppl-01668-03407207.md",
+ "json": "graph/fact/03/fact-eppl-01668-03407207.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/03/fact-eppl-01668-03407207.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01668",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10029",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Transdev Services, Inc.",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:laura-j-hendricks rel=officer_of dst=company:transdev-services-inc",
+  "subject": "person:laura-j-hendricks",
+  "text": "officer_of -> Transdev Services, Inc.",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01668",
+   "object": "officer_of -> Transdev Services, Inc.",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:laura-j-hendricks rel=officer_of dst=company:transdev-services-inc",
+   "subject": "person:laura-j-hendricks"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:laura-j-hendricks",
+     "name": "Laura J Hendricks",
+     "path": "graph/person/c2/person-laura-j-hendricks-c2699ac3.json",
+     "edge_id": "edge:513aad10d339fd61a6e31aceba6484cb8e7128426facd4e612ad8a7d5ada4a28",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

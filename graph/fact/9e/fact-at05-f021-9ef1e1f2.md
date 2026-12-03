@@ -1,0 +1,51 @@
+# role_in_network
+
+`fact:AT05-F021` · type `fact` · [JSON](fact-at05-f021-9ef1e1f2.json)
+
+## Record
+
+- **id**: fact:AT05-F021
+- **type**: fact
+- **name**: role_in_network
+- **text**: Registered lobbyist appearing in the corpus's lobbyist set.
+- **quote**: Registered lobbyist appearing in the corpus's lobbyist set.
+- **src**: graph/objects.jsonl (intermediary/staff objects); vm-round/vm06-airport/, vm-round/vm10-development-water/, vm-round/vm08-consulting/facts.jsonl vm08-f001
+- **evidence_status**: SOURCED
+- **observed_at**: 
+- **predicate**: role_in_network
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "facts.jsonl:30009",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+ }
+]
+```
+
+- **subject**: person:eric-ratinoff
+- **visibility**: public
+
+- **value**: 
+
+```json
+{
+ "date": "",
+ "grade": "SOURCED",
+ "id": "AT05-F021",
+ "object": "Registered lobbyist appearing in the corpus's lobbyist set.",
+ "predicate": "role_in_network",
+ "source": "graph/objects.jsonl (intermediary/staff objects); vm-round/vm06-airport/, vm-round/vm10-development-water/, vm-round/vm08-consulting/facts.jsonl vm08-f001",
+ "subject": "person:eric-ratinoff"
+}
+```
+
+
+## Links out (this → other)
+
+**about** (1)
+
+- [Eric J. Ratinoff](../../person/47/person-eric-ratinoff-4732cf8f.md) `person:eric-ratinoff`
+

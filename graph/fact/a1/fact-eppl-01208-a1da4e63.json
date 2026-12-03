@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01208",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/a1/fact-eppl-01208-a1da4e63.md",
+ "json": "graph/fact/a1/fact-eppl-01208-a1da4e63.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a1/fact-eppl-01208-a1da4e63.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01208",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9569",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Bartle Wells Associates",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:michael-j-degroot rel=officer_of dst=company:bartle-wells-associates",
+  "subject": "person:michael-j-degroot",
+  "text": "officer_of -> Bartle Wells Associates",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01208",
+   "object": "officer_of -> Bartle Wells Associates",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:michael-j-degroot rel=officer_of dst=company:bartle-wells-associates",
+   "subject": "person:michael-j-degroot"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:michael-j-degroot",
+     "name": "Michael J Degroot",
+     "path": "graph/person/44/person-michael-j-degroot-44d2ef28.json",
+     "edge_id": "edge:a0085c25c6c08506283583b158eae6e3627a606561faa5ced2fb86b1b2ff1cca",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

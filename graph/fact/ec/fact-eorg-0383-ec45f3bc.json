@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0383",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/ec/fact-eorg-0383-ec45f3bc.md",
+ "json": "graph/fact/ec/fact-eorg-0383-ec45f3bc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ec/fact-eorg-0383-ec45f3bc.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0383",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4993",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1140 RUTHERFORD ROAD, RUTHERFORD, CA, 94573",
+  "src": "https://www.bizapedia.com/la-toque-llc.html | objects.jsonl id=business:la-toque props.sos_* (match=FOUND-VARIANT)",
+  "subject": "business:la-toque",
+  "text": "1140 RUTHERFORD ROAD, RUTHERFORD, CA, 94573",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0383",
+   "object": "1140 RUTHERFORD ROAD, RUTHERFORD, CA, 94573",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/la-toque-llc.html | objects.jsonl id=business:la-toque props.sos_* (match=FOUND-VARIANT)",
+   "subject": "business:la-toque"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "business:la-toque",
+     "name": "La Toque",
+     "path": "graph/business/business-la-toque-645cd606.json",
+     "edge_id": "edge:198e97f423e2a65ffc24f4286dbcac61afb38672bca6471c7bca22dd9d946d67",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

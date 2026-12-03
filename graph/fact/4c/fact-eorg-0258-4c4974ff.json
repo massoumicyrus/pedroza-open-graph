@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0258",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/4c/fact-eorg-0258-4c4974ff.md",
+ "json": "graph/fact/4c/fact-eorg-0258-4c4974ff.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4c/fact-eorg-0258-4c4974ff.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0258",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4868",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "685 19TH STREET, MANHATTAN BEACH, CA, 90266",
+  "src": "https://www.bizapedia.com/ap-advisors-llc.html | objects.jsonl id=company:ap-advisors-llc props.sos_* (match=FOUND)",
+  "subject": "company:ap-advisors-llc",
+  "text": "685 19TH STREET, MANHATTAN BEACH, CA, 90266",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0258",
+   "object": "685 19TH STREET, MANHATTAN BEACH, CA, 90266",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/ap-advisors-llc.html | objects.jsonl id=company:ap-advisors-llc props.sos_* (match=FOUND)",
+   "subject": "company:ap-advisors-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:ap-advisors-llc",
+     "name": "AP Advisors LLC",
+     "path": "graph/company/company-ap-advisors-llc-0d9b12ff.json",
+     "edge_id": "edge:de8681406708911c0622691f560071f61ce7664a3fac86de82d393d9a4d4fff3",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

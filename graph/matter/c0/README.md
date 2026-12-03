@@ -1,0 +1,48 @@
+# matter, group c0
+
+44 objects.
+
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2020-10-06-9g-b26f6d2f-c05576f4.md) `matter:2020-10-06-9g-b26f6d2f`
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2017-11-21-9a-be8617f6-c0e75c11.md) `matter:2017-11-21-9a-be8617f6`
+- [Acting County Executive Officer and Director of Library Services and Community Outreach request the following actions: 1. Declare certain items of capital asset](matter-2022-08-23-22-1537-9062df29-c06aca65.md) `matter:2022-08-23-22-1537-9062df29`
+- [Adopt a Resolution to amend the Departmental Allocation List for the Information Technology Services Division of the County Executive Office, with a net increas](matter-2024-10-29-24-1783-f40928ac-c00be69c.md) `matter:2024-10-29-24-1783-f40928ac`
+- [Adopt a Resolution to amend the District Bylaws related to parliamentary procedure and to update the Purchasing Policy to include State Water Project supply man](matter-2024-10-22-24-1772-e1bdc2cd-c016a9a1.md) `matter:2024-10-22-24-1772-e1bdc2cd`
+- [Approval of City Council Meeting Minutes](matter-2014-04-15-hist-10400-4a4b447b-c05b7098.md) `matter:2014-04-15-hist-10400-4a4b447b`
+- [Assessor-Recorder-County Clerk in his capacity as ex-officio Registrar of Voters requests that the Board declare elected those persons and declare the results o](matter-2022-07-12-22-1357-16add7b0-c0c06190.md) `matter:2022-07-12-22-1357-16add7b0`
+- [Authorize a letter requesting the re-issuance and consolidation of two temporary loans from the County totaling $1,625,000 and adopt a Resolution requesting the](matter-2024-06-25-24-1009-c9284fae-c09da1b7.md) `matter:2024-06-25-24-1009-c9284fae`
+- [Award of Construction Contract for the CDBG Sidewalk & Curb Ramp Improvement Project](matter-2013-02-05-hist-8419-c5a31152-c0a50e54.md) `matter:2013-02-05-hist-8419-c5a31152`
+- [Clerk of the Board requests adoption of a resolution consolidating various general municipal elections for the Cities of Napa, Calistoga, American Canyon, and S](matter-2018-07-31-6l-8a2092bd-c0d90ec6.md) `matter:2018-07-31-6l-8a2092bd`
+- [Clerk of the Board requests approval of minutes from February 10, 2015 (All Supervisors were present).](matter-2015-03-24-3a-8c6edc1d-c08d88b5.md) `matter:2015-03-24-3a-8c6edc1d`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (One case) Closed ](matter-2016-12-20-15a-b702623a-c042a365.md) `matter:2016-12-20-15a-b702623a`
+- [County Executive Officer requests six (6) reappointments and two (2) new appointments to serve on the Napa County Commission on Aging with the terms of office t](matter-2015-10-20-6v-b1cb5dea-c074cc4b.md) `matter:2015-10-20-6v-b1cb5dea`
+- [County Executive Officer requests the following action regarding the First 5 Napa County Children and Families Commission: Appointment of one of the following a](matter-2019-08-27-10e-477dbd0f-c0c5f892.md) `matter:2019-08-27-10e-477dbd0f`
+- [County Executive Officer, on behalf of the Legislative Subcommittee, requests discussion and action on the 2022 State and Federal Legislative & Regulatory Platf](matter-2021-12-14-21-1314-f6e085ef-c0be1e6f.md) `matter:2021-12-14-21-1314-f6e085ef`
+- [Director of Human Resources and County Executive Officer request adoption of a resolution amending the Table and Index of Classes, the Departmental Allocation L](matter-2020-04-21-6i-364afd27-c04af6f2.md) `matter:2020-04-21-6i-364afd27`
+- [Interim County Executive Officer requests the reappointment of Patrick Scribner and Janice Gauthier to represent Member on the Monticello Public Cemetery Distri](matter-2023-01-10-22-1933-6099e668-c08a0b5d.md) `matter:2023-01-10-22-1933-6099e668`
+- [Interim Director of Planning, Building and Environmental Services requests adoption of a resolution authorizing the following: 1. Submittal of an application to](matter-2023-05-16-23-0774-da525a3f-c03a0a94.md) `matter:2023-05-16-23-0774-da525a3f`
+- [matter:2015-01-06-6c-988699f1](matter-2015-01-06-6c-988699f1-c0e440cc.md) `matter:2015-01-06-6c-988699f1`
+- [matter:2015-05-19-10B](matter-2015-05-19-10b-c0bb9d02.md) `matter:2015-05-19-10B`
+- [matter:2015-06-02-6c-f740bc04](matter-2015-06-02-6c-f740bc04-c048587c.md) `matter:2015-06-02-6c-f740bc04`
+- [matter:2015-08-25-6l-f695a7b7](matter-2015-08-25-6l-f695a7b7-c082eb40.md) `matter:2015-08-25-6l-f695a7b7`
+- [matter:2016-05-10-6BB](matter-2016-05-10-6bb-c0879faa.md) `matter:2016-05-10-6BB`
+- [matter:2017-06-13-6M](matter-2017-06-13-6m-c079d131.md) `matter:2017-06-13-6M`
+- [matter:2017-11-21-6L](matter-2017-11-21-6l-c094fef1.md) `matter:2017-11-21-6L`
+- [matter:2018-01-23-10B](matter-2018-01-23-10b-c0f93a5c.md) `matter:2018-01-23-10B`
+- [matter:2019-03-19-6E](matter-2019-03-19-6e-c00a84a8.md) `matter:2019-03-19-6E`
+- [matter:2019-08-20-6BB](matter-2019-08-20-6bb-c063f12a.md) `matter:2019-08-20-6BB`
+- [matter:2020-03-24-6F](matter-2020-03-24-6f-c0a463da.md) `matter:2020-03-24-6F`
+- [matter:2020-05-12-6a-b73f492b](matter-2020-05-12-6a-b73f492b-c022a3d5.md) `matter:2020-05-12-6a-b73f492b`
+- [matter:2020-12-08-6R](matter-2020-12-08-6r-c0cc01c7.md) `matter:2020-12-08-6R`
+- [matter:2021-08-17-21-725-047fbcbc](matter-2021-08-17-21-725-047fbcbc-c0bee2d1.md) `matter:2021-08-17-21-725-047fbcbc`
+- [matter:2022-01-25-22-35-7c4ada02](matter-2022-01-25-22-35-7c4ada02-c03f4bd5.md) `matter:2022-01-25-22-35-7c4ada02`
+- [matter:2022-03-01-22-347-036bbb7e](matter-2022-03-01-22-347-036bbb7e-c0a7c887.md) `matter:2022-03-01-22-347-036bbb7e`
+- [matter:2023-06-27-23-1100-f1a7cc80](matter-2023-06-27-23-1100-f1a7cc80-c04afb72.md) `matter:2023-06-27-23-1100-f1a7cc80`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2019-11-12-15a-373144dc-c0f55779.md) `matter:2019-11-12-15a-373144dc`
+- [PUBLIC HEARING 10:00 AM - 20 Minutes Director of Public Works requests the following actions regarding the Napa Valley Business Park Traffic Mitigation Fee prog](matter-2021-11-02-21-838-eedd8704-c0288f2b.md) `matter:2021-11-02-21-838-eedd8704`
+- [Recess to the Napa Berryessa Resort Improvement District (NBRID) special meeting (See NBRID Agenda).](matter-2015-03-03-9c-d7bbd7b1-c0256430.md) `matter:2015-03-03-9c-d7bbd7b1`
+- [REPORTS FROM JURISDICTIONS DISCUSSION ITEM: Reports by the member jurisdictions of current information relevant to the Agency: Napa County Calistoga St. Helena ](matter-2024-10-21-24-1764-089fce76-c0cc7fdc.md) `matter:2024-10-21-24-1764-089fce76`
+- [Second Reading and Final Adoption of Ordinance Amending Section 17.14.020 of the Industrial Park Zoning District](matter-2014-06-03-hist-10948-8e6c2182-c069ff7b.md) `matter:2014-06-03-hist-10948-8e6c2182`
+- [SET MATTER 9:05 AM - 30 Minutes Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situat](matter-2021-07-20-21-699-d68f3723-c0867343.md) `matter:2021-07-20-21-699-d68f3723`
+- [Sheriff requests approval of Budget Transfer No. SHE007 appropriating $12,000 in the Sheriff’s Department budget offset by a $12,000 reduction in the Fingerprin](matter-2015-03-10-6a-de9eb4be-c008b6ae.md) `matter:2015-03-10-6a-de9eb4be`
+- [SUPPLEMENTAL AGENDA ITEM Director of Planning, Building, and Environmental Services (PBES) requests approval of and authorization for the Chair to sign a letter](matter-2021-06-22-21-599-11b40a01-c0ac6db3.md) `matter:2021-06-22-21-599-11b40a01`
+- [SUPPLEMENTAL ITEM - SET TIME 11:30 AM CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, C](matter-2022-04-05-22-730-63e8c70e-c06867e2.md) `matter:2022-04-05-22-730-63e8c70e`

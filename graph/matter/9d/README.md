@@ -1,0 +1,42 @@
+# matter, group 9d
+
+38 objects.
+
+- [8:00 AM CLOSED SESSION PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957(b)(1)) Title: Director of Health & Human Services](matter-2021-10-05-21-907-a0f7d52a-9d5a4c3f.md) `matter:2021-10-05-21-907-a0f7d52a`
+- [Acting County Executive Officer and Chief Information Officer request the following: 1. Declare certain items of personal property as surplus and no longer requ](matter-2022-08-09-22-1046-06649f38-9d82a4c6.md) `matter:2022-08-09-22-1046-06649f38`
+- [Adopt an Ordinance amending Title 2 (Administration and Personnel), Chapter 2.100 (Personnel) and amending Article III, Section 2.100.181 (Fingerprints and Back](matter-2024-09-24-24-1621-5d2e86d7-9d66a368.md) `matter:2024-09-24-24-1621-5d2e86d7`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign Agreement No. 230142B with the Napa County](matter-2022-09-27-22-1673-c7bb09a6-9dcb9983.md) `matter:2022-09-27-22-1673-c7bb09a6`
+- [Approve and accept Revenue Agreement No. 240252B from Advocates for Human Potential (AHP) for a maximum of $3,425,528 for the term June 23, 2023 through June 30](matter-2024-02-27-24-216-cf2b8d31-9d76f57d.md) `matter:2024-02-27-24-216-cf2b8d31`
+- [Auditor-Controller requests acceptance of the internal audit quarterly monitoring report to the Napa County Housing Authority for the quarter ending March 31, 2](matter-2023-08-08-23-1038-ac6db1a6-9dd316e3.md) `matter:2023-08-08-23-1038-ac6db1a6`
+- [BOARD MEETING DATES - 2024 REQUESTED ACTION: Approval and Adoption by the Board of the proposed meeting schedule for calendar year 2024.](matter-2024-02-05-24-183-fbf81ccb-9d21c5fc.md) `matter:2024-02-05-24-183-fbf81ccb`
+- [CALIFORNIA INTEGRATED WASTE MANAGEMENT ACT DISCUSSION AND POSSIBLE ACTION: Staff to provide an update on the status of activities relevant to the Act.](matter-2024-06-24-24-1042-31b8d176-9d478a32.md) `matter:2024-06-24-24-1042-31b8d176`
+- [County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, for Boar](matter-2022-04-05-22-497-298b4389-9de76281.md) `matter:2022-04-05-22-497-298b4389`
+- [County Executive Officer requests two actions: 1. Appointment of Steve Potter to represent the category of Interested and Concerned Citizen to serve on the Ment](matter-2016-03-22-6v-4543e109-9d50b689.md) `matter:2016-03-22-6v-4543e109`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-30-6d-7b62f5ff-9d66e6cb.md) `matter:2016-08-30-6d-7b62f5ff`
+- [Director of Housing & Homeless Services requests approval of Budget Adjustment in the Affordable Housing fund increasing Fiscal Year 2023-24 appropriations by $](matter-2023-07-18-23-1198-2cb9aacd-9db45345.md) `matter:2023-07-18-23-1198-2cb9aacd`
+- [Director of Housing & Homeless Services requests approval of specific donations made to the three farmworker centers.](matter-2021-09-28-21-854-a4d1b8b2-9d4d15cd.md) `matter:2021-09-28-21-854-a4d1b8b2`
+- [Director of Housing and Intergovernmental Affairs requests that the Board receive a report from the County's federal legislative advocate, Thane Young, Vice Pre](matter-2015-09-22-9b-d8a8c0ee-9d5cb6a9.md) `matter:2015-09-22-9b-d8a8c0ee`
+- [matter:2016-03-08-3A](matter-2016-03-08-3a-9d9710a0.md) `matter:2016-03-08-3A`
+- [matter:2016-12-20-9H](matter-2016-12-20-9h-9d01dbc6.md) `matter:2016-12-20-9H`
+- [matter:2017-07-18-6C](matter-2017-07-18-6c-9d48055c.md) `matter:2017-07-18-6C`
+- [matter:2018-10-16-6i-9e52427e](matter-2018-10-16-6i-9e52427e-9dd6402f.md) `matter:2018-10-16-6i-9e52427e`
+- [matter:2018-10-23-6d-7a2b5e43](matter-2018-10-23-6d-7a2b5e43-9d3893d8.md) `matter:2018-10-23-6d-7a2b5e43`
+- [matter:2019-03-26-10A](matter-2019-03-26-10a-9dddd364.md) `matter:2019-03-26-10A`
+- [matter:2019-06-04-6I](matter-2019-06-04-6i-9df88a81.md) `matter:2019-06-04-6I`
+- [matter:2019-08-20-6J](matter-2019-08-20-6j-9dd9fe05.md) `matter:2019-08-20-6J`
+- [matter:2020-02-11-6DD](matter-2020-02-11-6dd-9d4c1130.md) `matter:2020-02-11-6DD`
+- [matter:2020-11-17-6C](matter-2020-11-17-6c-9da0ff06.md) `matter:2020-11-17-6C`
+- [matter:2023-05-02-23-0511](matter-2023-05-02-23-0511-9de3a6bc.md) `matter:2023-05-02-23-0511`
+- [matter:2023-06-06-23-0949](matter-2023-06-06-23-0949-9d295819.md) `matter:2023-06-06-23-0949`
+- [matter:2023-07-25-23-1315-f554932e](matter-2023-07-25-23-1315-f554932e-9da80c51.md) `matter:2023-07-25-23-1315-f554932e`
+- [matter:2024-01-09-24-22-f1009349](matter-2024-01-09-24-22-f1009349-9d58c631.md) `matter:2024-01-09-24-22-f1009349`
+- [matter:2024-03-12-24-400](matter-2024-03-12-24-400-9df2e639.md) `matter:2024-03-12-24-400`
+- [matter:2024-09-10-24-1478](matter-2024-09-10-24-1478-9d2c7c1b.md) `matter:2024-09-10-24-1478`
+- [Napa ARTwalk Status Report and Presentation of Proclamation to People™s Choice Winner for 2011-13 Exhibition](matter-2013-05-07-hist-8750-e1aecef5-9ddee795.md) `matter:2013-05-07-hist-8750-e1aecef5`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2019-03-12-15b-2b345939-9d226c5b.md) `matter:2019-03-12-15b-2b345939`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Corrections](matter-2023-12-05-23-1686-47fe8125-9d51b4ea.md) `matter:2023-12-05-23-1686-47fe8125`
+- [PUBLIC HEARING 2:00 PM - Fiscal Year 2024-25 Napa County Groundwater Sustainability Agency (NCGSA) Budget Conduct a Public Hearing to consider testimony on the ](matter-2024-06-11-24-791-89accada-9d5f69e9.md) `matter:2024-06-11-24-791-89accada`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Director of Public Works and the Auditor-Controller request the following relating to Napa County Community Facilities Distri](matter-2021-06-15-21-550-7e890676-9dce20be.md) `matter:2021-06-15-21-550-7e890676`
+- [Registrar of Voters reports on Washington DC trip and on preparations for June 7, 2016 Presidential Primary Election. Registrar of Voters John Tuteur made prese](matter-2016-05-24-10a-d4d360ea-9ded1e0a.md) `matter:2016-05-24-10a-d4d360ea`
+- [SET MATTER 11:30 AM - CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Huma](matter-2022-06-07-22-1011-36979a3b-9d7110e6.md) `matter:2022-06-07-22-1011-36979a3b`
+- [Waiver of Notification Requirements of Government Code Section 25351 Regarding County of Napa Property Lease of 535 Coombsville Road](matter-2014-07-11-hist-11016-a5652ce8-9df92dd1.md) `matter:2014-07-11-hist-11016-a5652ce8`

@@ -1,0 +1,508 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-napa-jet-center-inc-atlantic",
+ "type": "company",
+ "name": "Napa Jet Center, Inc. dba Atlantic Aviation",
+ "md": "graph/company/company-napa-jet-center-inc-atlantic-c43075ec.md",
+ "json": "graph/company/company-napa-jet-center-inc-atlantic-c43075ec.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-napa-jet-center-inc-atlantic-c43075ec.json",
+ "aliases": [
+  "company:napa-jet-center",
+  "org:napa-jet-center"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company-napa-jet-center-inc-atlantic",
+  "kind": "company",
+  "name": "Napa Jet Center, Inc. dba Atlantic Aviation",
+  "props": {
+   "appearances_stories": "1",
+   "date": "1946-lineage/2022-12-06",
+   "edges": [
+    {
+     "note": "direction: received award",
+     "rel": "awarded_to",
+     "to": "decision-2022-atlantic-fbo-lease"
+    },
+    {
+     "note": "direction: received negotiated extension talks",
+     "rel": "awarded_to",
+     "to": "decision-2016-incumbent-extension-negotiations"
+    }
+   ],
+   "merged_alias_ids": [
+    "org:napa-jet-center",
+    "company:napa-jet-center"
+   ],
+   "note": "Napa Jet Center, Inc. — CA stock corporation No. 0216387, formed April 26, 1947; Active, all standings Good; principal/mailing address 5525 Granite Parkway Suite 1700, Plano, TX (Atlantic HQ); agent C T Corporation System. Officers per SOI filed Feb 23, 2026 (BA20260415715): CEO Jeffrey T. Foland; CFO William Grady White (also sole listed director); Secretary Dawud Crooms. FBO at APC from 1988; Lynx charter member Jun 2018; Lynx sold to Atlantic (closed Nov 24, 2021). dba Atlantic Aviation; 30-year lease 230232B (Dec 2022) as South FBO.",
+   "population_file": "population/06-airport-infrastructure.jsonl",
+   "priority_score": 84,
+   "process_basis": "Counterparty in every phase: 2016 sole-source extension talks, RFP-era parallel negotiations as Lynx, and the final negotiated lease as Atlantic - the single constant beneficiary across six years of shifting process",
+   "props": {
+    "agent_address": "28 LIBERTY STREET, NEW YORK, NY, 10005",
+    "agent_name": "C T CORPORATION SYSTEM",
+    "formation_date": "1947-04-26",
+    "mailing_address": "5525 GRANITE PARKWAY, SUITE 1700, PLANO, TX, 75024, United States",
+    "managers_members_officers": "DAWUD CROOMS; JEFFREY T. FOLAND; WILLIAM GRADY WHITE; WILLIAM GRADY WHITE",
+    "principal_address": "5525 GRANITE PARKWAY, SUITE 1700, PLANO, TX, 75024",
+    "sos_entity_number": "C0216387",
+    "sos_entity_type": "Stock Corporation - General",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND",
+    "sos_source_url": "https://www.bizapedia.com/napa-jet-center-inc.html",
+    "sos_status": "Active"
+   },
+   "sources": [
+    "https://napa.legistar.com/LegislationDetail.aspx?ID=6349207&GUID=1E004EFB-F9DC-4FAC-8F34-74B18243BDD9&Options=&Search=&FullText=1",
+    "https://www.napa.courts.ca.gov/system/files/under-radar-saga-bring-napas-airport-21st-century.pdf",
+    "https://airpronews.com/2026/05/03/atlantic-aviation-opens-sustainable-executive-terminal-at-napa-county-airport/"
+   ],
+   "value_basis": "Holder of FBO Agreement No. 230232B: ~10-acre leasehold, $13.6M minimum capital investment + $1.4M hangar improvements; incumbent lineage traces to 1948 (Grand Jury: one FBO since 1948, rebranded once, two successors-in-interest); also received the County fuel farm equipment for $1 under the 2022 lease; new terminal 9,500 SF + 39,000 SF hangar opened 2026",
+   "verification": "sourced"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1518",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "awarded_to": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "decision-2016-incumbent-extension-negotiations",
+     "name": "Sole-source lease extension/expansion negotiations with incumbent Napa Jet Center (2016-2018)",
+     "path": "graph/decision/decision-2016-incumbent-extension-negotiations-df813fd1.json",
+     "edge_id": "edge:f179fb683e71f249e16a7400e0ee72c45f598f27169ef2d1fc0c9c9a8af865b7",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision-2022-atlantic-fbo-lease",
+     "name": "Atlantic Aviation (Napa Jet Center, Inc.) FBO ground lease, license and operating agreement No. 230232B (30 yrs + 2x5 options)",
+     "path": "graph/decision/decision-2022-atlantic-fbo-lease-90ea5aa4.json",
+     "edge_id": "edge:0f5c5a271b20f502c7e2e293aea77174b2cec3e688d281aefe98e4ef59923d22",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-ryan-gregory",
+     "name": "Ryan Gregory",
+     "path": "graph/person/1a/person-ryan-gregory-1ae5cc8c.json",
+     "edge_id": "edge:afc7046cb44fa298cb948057e511f71aec36db663138d6f0d7f80cbf058a058b",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "owned_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:atlantic-aviation",
+     "name": "Atlantic Aviation",
+     "path": "graph/company/company-atlantic-aviation-2ac12646.json",
+     "edge_id": "edge:ee145402294f2c1951779524980adfa416b3893d97a80077511aeab2b760b9db",
+     "evidence_status": "corpus-documented"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 20,
+   "listed": 20,
+   "items": [
+    {
+     "id": "fact:AT01-F141",
+     "name": "alias_of",
+     "path": "graph/fact/95/fact-at01-f141-95e59ca2.json",
+     "edge_id": "edge:94117a077855e8601f4f17300a10523ffac5eed856c20c023ad583074fc71dc3",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EORG-0199",
+     "name": "entity_number",
+     "path": "graph/fact/63/fact-eorg-0199-6356b21c.json",
+     "edge_id": "edge:2f21dbc7e3c171ae421347ea2aa1bd9e4f2e86d0595db254a085fa5f4814b7af",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0200",
+     "name": "sos_status",
+     "path": "graph/fact/7d/fact-eorg-0200-7d941657.json",
+     "edge_id": "edge:76f7817e80ee1bc3b67f341c6bcf76eefff88779cc0a62829faf4a4448296240",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0201",
+     "name": "entity_type",
+     "path": "graph/fact/40/fact-eorg-0201-408bbcac.json",
+     "edge_id": "edge:e5e0ea5d65f04be72a52e775c97d82774cd196a1fd235177aa96d09a8dc75a63",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0202",
+     "name": "formation_date",
+     "path": "graph/fact/82/fact-eorg-0202-8200b8ff.json",
+     "edge_id": "edge:60c64fd23030b86494f77f9a41f2d1aa51d1e385f9dfaaac9c855b9319fdd96c",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0203",
+     "name": "principal_address",
+     "path": "graph/fact/68/fact-eorg-0203-685b446e.json",
+     "edge_id": "edge:d23a0eadfb566c9dbfd636a4972fa8fa6e765e9a7a413b1567e5777e2c582480",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0204",
+     "name": "mailing_address",
+     "path": "graph/fact/fb/fact-eorg-0204-fb9cf76e.json",
+     "edge_id": "edge:00cf816b989f7290dc3ee3b8b3683a01298f3ca0ebc2d610cf8b6cf78faa878f",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0205",
+     "name": "agent_for_service",
+     "path": "graph/fact/ec/fact-eorg-0205-ec93f6cd.json",
+     "edge_id": "edge:072236ae1e12383f719d03ff62a6fa9f24cbbe37a2b55aa84d83b3185206a657",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0206",
+     "name": "agent_address",
+     "path": "graph/fact/d2/fact-eorg-0206-d252487a.json",
+     "edge_id": "edge:2f1459be6282c29dee7867278e63fa9b182c4c14e31081f11f80a26f5a07276a",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S0417",
+     "name": "sos_entity_number",
+     "path": "graph/fact/a7/fact-f-s0417-a743cc0c.json",
+     "edge_id": "edge:e2fbfffff7352659f2ed0ddbb2666917e4f3fa53016aad21010df0a36627b21d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0418",
+     "name": "sos_status",
+     "path": "graph/fact/ef/fact-f-s0418-efd4f1e4.json",
+     "edge_id": "edge:4db4f33b6f2123f2afff33aeb0840b2a8f6197bbb84949e8dc695b68a3469564",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0419",
+     "name": "formation_date",
+     "path": "graph/fact/04/fact-f-s0419-04148f05.json",
+     "edge_id": "edge:7dac13191942236aa2f22351a4be886e6a68fc2351ea99dfbc5df2ffd9c122b7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0420",
+     "name": "principal_address",
+     "path": "graph/fact/0d/fact-f-s0420-0d7b772d.json",
+     "edge_id": "edge:5678c99f17d02268dfafe8cb88f5d006c8722a3f921075ab34a306cb87eb2ec4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1307",
+     "name": "sos_entity_number",
+     "path": "graph/fact/47/fact-f-s1307-47d5badd.json",
+     "edge_id": "edge:49f8f1327c9b72755a2e58ba26d229d94ae1dbc00fab299574feab61f550f136",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1308",
+     "name": "sos_status",
+     "path": "graph/fact/99/fact-f-s1308-99692166.json",
+     "edge_id": "edge:2cb25d5aae13f8176d7f1d627a9a6ceecef1d65ce8319847ef098cd4ea034b37",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1309",
+     "name": "formation_date",
+     "path": "graph/fact/2b/fact-f-s1309-2b9ccd85.json",
+     "edge_id": "edge:09a01f2ae0e1656d409e604165bd1452191d0d66f732e3c808d458e9a9c22c55",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1310",
+     "name": "principal_address",
+     "path": "graph/fact/99/fact-f-s1310-99b0cc2f.json",
+     "edge_id": "edge:0192fa1705e5f53f211b8176c1afd81590e1f90bab92515f1a1e6f4a49ee5e52",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00060",
+     "name": "abc_license_search",
+     "path": "graph/fact/27/fact-vm16-lanea-00060-276551cf.json",
+     "edge_id": "edge:601151da6629e4bbf6e1a10b7a42f80eb0aa1cb523fab1a093b0eb8968832dd3",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-00226",
+     "name": "abc_license_search",
+     "path": "graph/fact/3f/fact-vm16-lanea-00226-3f8049aa.json",
+     "edge_id": "edge:defeb49d66b7e91ca3d0b6ea9b4f22d0831f9d95a506847b3a1df2cf1d4ac89b",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-00288",
+     "name": "abc_license_search",
+     "path": "graph/fact/19/fact-vm16-lanea-00288-19f51b46.json",
+     "edge_id": "edge:2e6f1200aed743b0a05c5d8e12fafe56abe42c23c9c70badd9092b8d7a9292f6",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "acquired": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:lynx-fbo-network",
+     "name": "Lynx FBO Network",
+     "path": "graph/company/company-lynx-fbo-network-2d540c00.json",
+     "edge_id": "edge:569e2becd7809d59d388f2222d152648d35b8582e40414c99b2faa255b487a60",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "awarded_lease_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-board-of-supervisors",
+     "name": "Napa County Board of Supervisors",
+     "path": "graph/organization/3f/agency-napa-county-board-of-supervisors-3f43a9b1.json",
+     "edge_id": "edge:9ebb01fe12b8a0bba9a3d2eb0fe4b71e63cf8ec94f88f486e84fbf15a5fe1352",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "awarded_to": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "decision-2016-incumbent-extension-negotiations",
+     "name": "Sole-source lease extension/expansion negotiations with incumbent Napa Jet Center (2016-2018)",
+     "path": "graph/decision/decision-2016-incumbent-extension-negotiations-df813fd1.json",
+     "edge_id": "edge:6216eeea93ca584060956d2f3829fbbdb5f6afed29277de006d1e919445a32e3",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision-2021-22-direct-negotiations",
+     "name": "Post-RFP direct negotiations replace competition for both FBO leases (2021-2022)",
+     "path": "graph/decision/decision-2021-22-direct-negotiations-f2dad7a8.json",
+     "edge_id": "edge:62adc6b931cd0c2433ea95f413eb779484e09491a6097a8386202cafe0920948",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision-2022-atlantic-fbo-lease",
+     "name": "Atlantic Aviation (Napa Jet Center, Inc.) FBO ground lease, license and operating agreement No. 230232B (30 yrs + 2x5 options)",
+     "path": "graph/decision/decision-2022-atlantic-fbo-lease-90ea5aa4.json",
+     "edge_id": "edge:447e3b3923b5a978e81ddb0640b3189373c4530eff03d62a4bb04cebe608bbc4",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "benefited_from": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "matter:2016-08-02-9d-58a7581e",
+     "name": "matter:2016-08-02-9d-58a7581e",
+     "path": "graph/matter/68/matter-2016-08-02-9d-58a7581e-681a0aef.json",
+     "edge_id": "edge:10971b2161fe1622c35fd2864d273fdf711ff7b6dd4bc48e50a10fe776d84c9c",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2018-04-24-6M",
+     "name": "matter:2018-04-24-6M",
+     "path": "graph/matter/81/matter-2018-04-24-6m-81994635.json",
+     "edge_id": "edge:ecc0a8b7eb7395af27d5cd02b91d418a375554ef8358a53337ac7fb36fbcfb93",
+     "evidence_status": "title-hit"
+    },
+    {
+     "id": "matter:2018-06-05-6q-dffa4454",
+     "name": "matter:2018-06-05-6q-dffa4454",
+     "path": "graph/matter/c1/matter-2018-06-05-6q-dffa4454-c14a301d.json",
+     "edge_id": "edge:b4e7caabbd2c0c8102d03b20b61635680c345421b0b75c7302b8afdf464715aa",
+     "evidence_status": "title-hit"
+    },
+    {
+     "id": "matter:2019-02-12-4a-a87f0ef3",
+     "name": "matter:2019-02-12-4a-a87f0ef3",
+     "path": "graph/matter/da/matter-2019-02-12-4a-a87f0ef3-dadef452.json",
+     "edge_id": "edge:98d0acc4ca6d30b8792aa07243af9b4bec17cb52f72fc729800fcdb6e46c01c9",
+     "evidence_status": "title-hit"
+    },
+    {
+     "id": "matter:2020-06-09-6K",
+     "name": "matter:2020-06-09-6K",
+     "path": "graph/matter/04/matter-2020-06-09-6k-047ea748.json",
+     "edge_id": "edge:bc32289da55b6d475ac4a6645dfe0b9924067217733a91dcc735ad1c3d877287",
+     "evidence_status": "researched"
+    }
+   ]
+  },
+  "ceo_of_until_2018-06": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-mark-willey",
+     "name": "Mark Willey",
+     "path": "graph/person/4f/person-mark-willey-4f382d24.json",
+     "edge_id": "edge:a0ba4cab6ad33bb2a7060cc1fd19d4afade4702202e8ae0a8021759b9cf64739",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "ceo_shareholder_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-mark-willey",
+     "name": "Mark Willey",
+     "path": "graph/person/4f/person-mark-willey-4f382d24.json",
+     "edge_id": "edge:a8b1d3e811c2903d3c220e7a75c3380ae2f338148660933c7796efe265637809",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "general_manager_napa_fbo_2018_to_2022": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-carrie-campbell",
+     "name": "Carrie Campbell",
+     "path": "graph/person/cf/person-carrie-campbell-cf062ae5.json",
+     "edge_id": "edge:7b10e6abe1fa23d6fc8f5f7c166516e8e4026a1e85979c88c4ad51926ea67a5c",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "guarantees": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-atlantic-aviation-fbo-inc",
+     "name": "Atlantic Aviation FBO, Inc. (guarantor, Atlantic lease)",
+     "path": "graph/company/company-atlantic-aviation-fbo-inc-1d9fec99.json",
+     "edge_id": "edge:8c8e960af7ef2aca9670d5af405b9503b3be8b4d3179417227ad046728ba2ef7",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "holding_company_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-corporate-airpark-inc",
+     "name": "Corporate Airpark Inc.",
+     "path": "graph/company/company-corporate-airpark-inc-18f5631b.json",
+     "edge_id": "edge:dad9354bd2f7cd630254deab34df2032b86ff0764e52abc613eb84fdd2d64bb6",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "person:dawud-crooms",
+     "name": "Dawud Crooms",
+     "path": "graph/person/03/person-dawud-crooms-03daa17e.json",
+     "edge_id": "edge:52892cfd3feac944c3147be6fca7e9cd2085c858ebf0735003879f5af72126a7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:jeffrey-t-foland",
+     "name": "Jeffrey T. Foland",
+     "path": "graph/person/88/person-jeffrey-t-foland-889865c9.json",
+     "edge_id": "edge:7af66ffbeedc8e9e0d3fc4d628aae043251da02b42f0787fa56748c6b11420e5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:william-grady-white",
+     "name": "William Grady White",
+     "path": "graph/person/f4/person-william-grady-white-f4dae50e.json",
+     "edge_id": "edge:3f0557416d356c77d4f67578382ab82b03ded2eb6ec584890d49dfd7a8769061",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "owns": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company-lynx-fbo-network",
+     "name": "Lynx FBO Network",
+     "path": "graph/business/company-lynx-fbo-network-d84baee9.json",
+     "edge_id": "edge:9a8ca964d86359681e0a9f701d7317e7c785c1edc06c568a4b6db4bbe0870821",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "company:lynx-fbo-network",
+     "name": "Lynx FBO Network",
+     "path": "graph/company/company-lynx-fbo-network-2d540c00.json",
+     "edge_id": "edge:f3ebe417c318e3c19ae68b572c41aed722a00d1b7c5bf166f2cf332d31375615",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:c-t-corporation-system",
+     "name": "C T Corporation System",
+     "path": "graph/company/company-c-t-corporation-system-47a339b4.json",
+     "edge_id": "edge:25e36d472ece0a94caeaa94c41c354d6a2442b4c4dc033bc0949332c6f8749fd",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "succeeded_by": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company-lynx-fbo-network",
+     "name": "Lynx FBO Network",
+     "path": "graph/business/company-lynx-fbo-network-d84baee9.json",
+     "edge_id": "edge:d7e86a125e04131219ca87bfedfa9445329dec01a437f2fb0422872701e064ed",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "company:lynx-fbo-network",
+     "name": "Lynx FBO Network",
+     "path": "graph/company/company-lynx-fbo-network-2d540c00.json",
+     "edge_id": "edge:81f3afa04adb2cdcca9eeb2a2b052fd5a7d37db7a07cbb0d03f3dfa57b26a713",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

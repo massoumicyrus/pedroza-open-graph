@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01129",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/a1/fact-eppl-01129-a1f08a63.md",
+ "json": "graph/fact/a1/fact-eppl-01129-a1f08a63.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a1/fact-eppl-01129-a1f08a63.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01129",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9490",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Waste Connections Management Services, Inc.",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:patrick-shea rel=officer_of dst=company:waste-connections-management-services-inc",
+  "subject": "person:patrick-j-shea",
+  "text": "officer_of -> Waste Connections Management Services, Inc.",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01129",
+   "object": "officer_of -> Waste Connections Management Services, Inc.",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:patrick-shea rel=officer_of dst=company:waste-connections-management-services-inc",
+   "subject": "person:patrick-shea"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:patrick-j-shea",
+     "name": "Patrick J. Shea",
+     "path": "graph/person/6a/person-patrick-j-shea-6aee0797.json",
+     "edge_id": "edge:73b375872722cdea4aa50605860c5d7626e6530d6f2c8b5b0d3e9f3f78f09533",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

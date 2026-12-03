@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:whole-foods",
+ "type": "company",
+ "name": "Whole Foods",
+ "md": "graph/company/company-whole-foods-1a8f5320.md",
+ "json": "graph/company/company-whole-foods-1a8f5320.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-whole-foods-1a8f5320.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:whole-foods",
+  "kind": "company",
+  "name": "Whole Foods",
+  "props": {
+   "appearances_stories": "1"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:533",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "license:abc-00525740",
+     "name": "CA ABC License 00525740 (MRS GOOCHS NATURAL FOOD MARKETS INC)",
+     "path": "graph/license/d0/license-abc-00525740-d01244c4.json",
+     "edge_id": "edge:7ba40f42007da0ff02d9a6ca1edf1ae7fb93b75cb8334a168a0b2b978ac66560",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "license:abc-00676834",
+     "name": "CA ABC License 00676834 (MRS GOOCHS NATURAL FOOD MARKETS INC)",
+     "path": "graph/license/75/license-abc-00676834-750d37af.json",
+     "edge_id": "edge:82393f46d860665d73f200df94132ce892ec72e2e927f2b51cde6aac87ac2f97",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-03413",
+     "name": "holds_license",
+     "path": "graph/fact/bf/fact-vm16-lanea-03413-bfd84da6.json",
+     "edge_id": "edge:af6b2d740a0503ed0885c96d369a32874ee2e92a30e7d66983023ae676d92842",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-05051",
+     "name": "holds_license",
+     "path": "graph/fact/a4/fact-vm16-lanea-05051-a4ab1142.json",
+     "edge_id": "edge:3b0f65a49d240155850e7047bc7542a0b73cfe96b605d2c289255a9eb93a4401",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

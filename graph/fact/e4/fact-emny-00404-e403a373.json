@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00404",
+ "type": "fact",
+ "name": "schedule_E_payment_made",
+ "md": "graph/fact/e4/fact-emny-00404-e403a373.md",
+ "json": "graph/fact/e4/fact-emny-00404-e403a373.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e4/fact-emny-00404-e403a373.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00404",
+  "name": "schedule_E_payment_made",
+  "observed_at": "2022-07-18",
+  "predicate": "schedule_E_payment_made",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3206",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Louis M Martini Winery | $28962.63 | Tran_ID BP109 | code FND |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2022-H2.xlsx period Louis M Martini Winery Sch E Tran_ID BP109",
+  "subject": "committee:1374964",
+  "text": "Louis M Martini Winery | $28962.63 | Tran_ID BP109 | code FND |",
+  "type": "fact",
+  "value": {
+   "date": "2022-07-18",
+   "grade": "PRIMARY",
+   "id": "EMNY-00404",
+   "object": "Louis M Martini Winery | $28962.63 | Tran_ID BP109 | code FND |",
+   "predicate": "schedule_E_payment_made",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2022-H2.xlsx period Louis M Martini Winery Sch E Tran_ID BP109",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:bb0943ba0a29151c32038a0ab6c055c27fab6252040b92305d8277b900547d33",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

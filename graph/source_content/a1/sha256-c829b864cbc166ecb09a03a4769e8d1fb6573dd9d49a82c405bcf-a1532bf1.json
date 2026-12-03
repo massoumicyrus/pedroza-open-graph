@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:c829b864cbc166ecb09a03a4769e8d1fb6573dd9d49a82c405bcf87bd4884f20",
+ "type": "source_content",
+ "name": "Napa Superior Court",
+ "md": "graph/source_content/a1/sha256-c829b864cbc166ecb09a03a4769e8d1fb6573dd9d49a82c405bcf-a1532bf1.md",
+ "json": "graph/source_content/a1/sha256-c829b864cbc166ecb09a03a4769e8d1fb6573dd9d49a82c405bcf-a1532bf1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/a1/sha256-c829b864cbc166ecb09a03a4769e8d1fb6573dd9d49a82c405bcf-a1532bf1.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:c829b864cbc166ecb09a03a4769e8d1fb6573dd9d49a82c405bcf87bd4884f20",
+  "name": "Napa Superior Court",
+  "provenance": [
+   {
+    "locator": "content/sha256:c829b864cbc166ecb09a03a4769e8d1fb6573dd9d49a82c405bcf87bd4884f20",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "listed_public_source",
+   "id": "page:https://www.napa.courts.ca.gov",
+   "source_registry_rows": [
+    {
+     "row": 19,
+     "tab": "VM Sources Queries"
+    }
+   ],
+   "title": "Napa Superior Court",
+   "type": "web_page",
+   "url": "https://www.napa.courts.ca.gov"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:c3a1d73c02c8e8a7512151c8b5dd3e04e6694f447a5714df747a8449d72b6a1e",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "page:https://www.napa.courts.ca.gov",
+     "name": "Napa Superior Court",
+     "path": "graph/web_page/page-https-www-napa-courts-ca-gov-91a78611.json",
+     "edge_id": "edge:d91c755e9b127936b1c3093d0e801c60eae624a95bb0b72ac8bd595671b670db",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:69abd69f7c73a031edca814b26b167fca2122d1de4e7c9c0da7adf86cd874917",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

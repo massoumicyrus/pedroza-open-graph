@@ -1,0 +1,145 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "outlet:the-guardian",
+ "type": "outlet",
+ "name": "The Guardian",
+ "md": "graph/outlet/outlet-the-guardian-a0cc4ada.md",
+ "json": "graph/outlet/outlet-the-guardian-a0cc4ada.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/outlet/outlet-the-guardian-a0cc4ada.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "outlet:the-guardian",
+  "kind": "outlet",
+  "name": "The Guardian",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B3-081",
+     "B3-082",
+     "B3-083",
+     "B4-055",
+     "B4-058",
+     "B4-062",
+     "B5-110"
+    ],
+    "degree_out": [
+     {
+      "name": "Guardian Media Group",
+      "rel": "publisher / parent group",
+      "source_url": "https://gu-about-us.s3-eu-west-1.amazonaws.com/CODE/gu-about-us-upload/about/organisation.html"
+     },
+     {
+      "name": "Guardian News & Media",
+      "rel": "publishing company",
+      "source_url": "https://gu-about-us.s3-eu-west-1.amazonaws.com/CODE/gu-about-us-upload/about/organisation.html"
+     },
+     {
+      "name": "Scott Trust Limited",
+      "rel": "sole shareholder of Guardian Media Group",
+      "source_url": "https://gu-about-us.s3-eu-west-1.amazonaws.com/CODE/gu-about-us-upload/about/organisation.html"
+     },
+     {
+      "name": "Katharine Viner",
+      "rel": "editor-in-chief (since June 2015)",
+      "source_url": "https://gu-about-us.s3-eu-west-1.amazonaws.com/CODE/gu-about-us-upload/about/organisation.html"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Published by Guardian News & Media, the core business of Guardian Media Group, whose sole shareholder is the Scott Trust Limited; profits reinvested in journalism",
+      "source_url": "https://gu-about-us.s3-eu-west-1.amazonaws.com/CODE/gu-about-us-upload/about/organisation.html"
+     }
+    ],
+    "links": [
+     {
+      "title": "The Guardian - official website",
+      "type": "official_site",
+      "url": "https://www.theguardian.com/"
+     },
+     {
+      "title": "Wikipedia - The Guardian",
+      "type": "other",
+      "url": "https://en.wikipedia.org/wiki/TheGuardian.com"
+     },
+     {
+      "title": "Guardian Media Group - about us / organisation",
+      "type": "other",
+      "url": "https://gu-about-us.s3-eu-west-1.amazonaws.com/CODE/gu-about-us-upload/about/organisation.html"
+     }
+    ],
+    "searches": [
+     "The Guardian newspaper official site Guardian Media Group about"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:466",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "outlet",
+  "visibility": "public"
+ },
+ "out": {
+  "editor-in-chief (since June 2015)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Katharine Viner",
+     "name": "Katharine Viner",
+     "path": "graph/entity/katharine-viner-532d60d4.json",
+     "edge_id": "edge:8a58cf4160b0d4e7c7fe0c1ee97e7df2ca121f383639392c29c627b84536995e",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "publisher / parent group": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Guardian Media Group",
+     "name": "Guardian Media Group",
+     "path": "graph/entity/guardian-media-group-0677f122.json",
+     "edge_id": "edge:fb08217aaea743f1626fd2bbd6abb0515b9100fa3340fd240c2dae30a99a1b25",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "publishing company": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Guardian News & Media",
+     "name": "Guardian News & Media",
+     "path": "graph/entity/guardian-news-media-e58fa8c4.json",
+     "edge_id": "edge:f4acaedff912c93e27dda976648b6cb4bd0e5d145579e7de5ae276ad020e4b68",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "sole shareholder of Guardian Media Group": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Scott Trust Limited",
+     "name": "Scott Trust Limited",
+     "path": "graph/entity/scott-trust-limited-1301869e.json",
+     "edge_id": "edge:5b4e5eb9c780fe464d2a38410810405cfdd97f95771fa2c4eb1a61f1b18b1124",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

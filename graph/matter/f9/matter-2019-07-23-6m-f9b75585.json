@@ -1,0 +1,146 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2019-07-23-6M",
+ "type": "matter",
+ "name": "matter:2019-07-23-6M",
+ "md": "graph/matter/f9/matter-2019-07-23-6m-f9b75585.md",
+ "json": "graph/matter/f9/matter-2019-07-23-6m-f9b75585.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/f9/matter-2019-07-23-6m-f9b75585.json",
+ "aliases": [
+  "matter:2019-07-23-6m-b7958074"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2019-07-23-6M",
+  "kind": "matter",
+  "name": "matter:2019-07-23-6M",
+  "props": {
+   "body": "lane3-bos-2019-2020.jsonl",
+   "date": "2019-07-23",
+   "file": "6M",
+   "merged_alias_ids": [
+    "matter:2019-07-23-6m-b7958074"
+   ],
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4388"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:5462",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a58452f3839c3b672cf991e46237fdd57941977b1d794802cd476955d02ff222",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-04003",
+     "name": "board_action_recorded",
+     "path": "graph/fact/e1/fact-r2evote-04003-e1ff292f.json",
+     "edge_id": "edge:da1e9a967a8322506031ddfc4f49d02aec32f568cd46d5d96f8cceebf5d4293d",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-04004",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/de/fact-r2evote-04004-dee5b6b4.json",
+     "edge_id": "edge:2e1321c8628ba4a82f7d9fbac8939f4794aeb79992cb71c7ad2209237ebb4103",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:b210b607910833d5c921a19ff0f964b09734be60fccd3c620d5738767866b2a5",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:de2c53cb1eb8e8b65a1fb01d013ffc6fc8dc79296a9ffb34df3cf3c09a3f89e2",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:63bb127ca056021b0c856d6e5cf174db6d038beac1e1efc36c0b7214091d6e66",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:c90e30f5c7ea51aa7e31116d590ac894dac53e0ab2e96187a4c5cd97e56daf69",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:ramos",
+     "name": "person:ramos",
+     "path": "graph/person/cb/person-ramos-cb63936e.json",
+     "edge_id": "edge:3467b1bdd4d1593474a1f60ad0a7a1fccc0235c074e4d0c73e8b9b574e0774e7",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:53aa26eed21eead9203fe557d4518487790860f9d709cb6d89dd5c9f5eda87fb",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:7250f2171bb143d28c149bbde4fe95c66bc5a05f1ccb4ced77053ea650934361",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

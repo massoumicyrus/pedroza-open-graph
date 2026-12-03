@@ -1,0 +1,147 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-09-26-6k-54e075d1",
+ "type": "matter",
+ "name": "matter:2017-09-26-6k-54e075d1",
+ "md": "graph/matter/b2/matter-2017-09-26-6k-54e075d1-b2a6cbb1.md",
+ "json": "graph/matter/b2/matter-2017-09-26-6k-54e075d1-b2a6cbb1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/b2/matter-2017-09-26-6k-54e075d1-b2a6cbb1.json",
+ "aliases": [
+  "dec-2017-09-26-napa-6k",
+  "matter:2017-09-26-6K"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-09-26-6k-54e075d1",
+  "kind": "matter",
+  "name": "matter:2017-09-26-6k-54e075d1",
+  "props": {
+   "action": "consent calendar, passed as block, no individual vote recorded",
+   "amounts_in_title": [
+    119500,
+    170000
+   ],
+   "beneficiary_candidates": [
+    "Environmental Services",
+    "Analytical Environmental Services"
+   ],
+   "body": "lane2-bos-2017-2018.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2017-09-26",
+   "disposition_basis": "no individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6K",
+   "flags": [],
+   "linked_entities": [
+    "Le Colline / DiCesaris"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2017-09-26-napa-6k",
+    "matter:2017-09-26-6K"
+   ],
+   "mover": "",
+   "notes": "document no(s): A-180127B, A-180128B | block motion: moved by Alfredo Pedroza, seconded by Brad Wagenknecht, to approve consent items as amended — passed 5-0",
+   "pedroza_disposition": "not_recorded",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=43886",
+   "vote_tally": "5-0",
+   "why_included": [
+    "linked_entity:Le Colline / DiCesaris"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8201",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:le-colline-dicesaris",
+     "name": "Le Colline / DiCesaris",
+     "path": "graph/organization/a6/org-le-colline-dicesaris-a69c0e38.json",
+     "edge_id": "edge:5295463d059f988e5a8807917ed9160aa9043376d8c588fcdf462b2107427b63",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "project:le-colline-vineyard",
+     "name": "Le Colline Vineyard",
+     "path": "graph/project/project-le-colline-vineyard-f4cf84f1.json",
+     "edge_id": "edge:a51aecfdaac207dac936522dbc7faa8608925f54052d3b614abe257f9b325410",
+     "evidence_status": "title-verified"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:6e200bd1194df1546c7f9ca7a93c3c67924682748d59dcf650c619d5dc983f27",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-01976",
+     "name": "board_action_recorded",
+     "path": "graph/fact/1d/fact-r2evote-01976-1d6fb29c.json",
+     "edge_id": "edge:444d894ba541b74022505964a612d62b04419ef6db705def9f1d815e7ee156ca",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-01977",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/e7/fact-r2evote-01977-e7cfe87e.json",
+     "edge_id": "edge:ef1b3efeae73561b82059d15a61b0ce469c376fa609d9fe5b3a022786f4ba902",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:37eb42cf928595800d44d1209f28c0556d18173cacc11c1690de51e591f21086",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:a4853140e23d5e2b70e7f2f37e393179739b9a61ecaaa571fdf036e35c4efe86",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

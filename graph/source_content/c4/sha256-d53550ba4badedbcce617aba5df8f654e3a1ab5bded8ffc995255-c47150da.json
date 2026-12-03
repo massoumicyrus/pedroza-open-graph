@@ -1,0 +1,66 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:d53550ba4badedbcce617aba5df8f654e3a1ab5bded8ffc9952559e613589a05",
+ "type": "source_content",
+ "name": "The Press Democrat",
+ "md": "graph/source_content/c4/sha256-d53550ba4badedbcce617aba5df8f654e3a1ab5bded8ffc995255-c47150da.md",
+ "json": "graph/source_content/c4/sha256-d53550ba4badedbcce617aba5df8f654e3a1ab5bded8ffc995255-c47150da.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/c4/sha256-d53550ba4badedbcce617aba5df8f654e3a1ab5bded8ffc995255-c47150da.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:d53550ba4badedbcce617aba5df8f654e3a1ab5bded8ffc9952559e613589a05",
+  "name": "The Press Democrat",
+  "provenance": [
+   {
+    "locator": "content/sha256:d53550ba4badedbcce617aba5df8f654e3a1ab5bded8ffc9952559e613589a05",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "listed_public_source",
+   "id": "page:https://www.pressdemocrat.com/",
+   "title": "The Press Democrat",
+   "type": "web_page",
+   "url": "https://www.pressdemocrat.com/"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:1d03767f9614cb2dfb1ba997e2226424b8fe21e10499a35349dfc1f0797bf388",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "page:https://www.pressdemocrat.com/",
+     "name": "The Press Democrat",
+     "path": "graph/web_page/page-https-www-pressdemocrat-com-21353c4d.json",
+     "edge_id": "edge:d6a1503ba5c90466018f1eb361b8b2f5019053dd473c99015a7bf4ab0e6f2abb",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:17d1b055be4e44fd57aa76becb0f551fa3852a91b2e8518e87cfb4dd90a8ca1f",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

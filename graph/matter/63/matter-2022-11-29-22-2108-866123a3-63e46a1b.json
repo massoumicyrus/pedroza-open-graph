@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-11-29-22-2108-866123a3",
+ "type": "matter",
+ "name": "PUBLIC HEARING 10:00 AM Director of Public Works requests adoption of a Resolution approving amendments to the Measure T five-year work plan for County Roads.",
+ "md": "graph/matter/63/matter-2022-11-29-22-2108-866123a3-63e46a1b.md",
+ "json": "graph/matter/63/matter-2022-11-29-22-2108-866123a3-63e46a1b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/63/matter-2022-11-29-22-2108-866123a3-63e46a1b.json",
+ "aliases": [
+  "matter:2022-11-29-22-2108"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-11-29-22-2108-866123a3",
+  "kind": "matter",
+  "name": "PUBLIC HEARING 10:00 AM Director of Public Works requests adoption of a Resolution approving amendments to the Measure T five-year work plan for County Roads.",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-11-29",
+   "file": "22-2108",
+   "merged_alias_ids": [
+    "matter:2022-11-29-22-2108"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=5882&GUID=40AEAF53-4551-476D-97C5-12C29DDD7252"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16695",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a8b50203a78222eaae4c4ff5947eb9370170510a94e030e98a7fca892d397acd",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06533",
+     "name": "board_action_recorded",
+     "path": "graph/fact/3a/fact-r2evote-06533-3a46d29a.json",
+     "edge_id": "edge:1f32c1cb6b2548255d92b74eebd8708a0ddb1ecda47660a0024c4192406e5faa",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06534",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/8b/fact-r2evote-06534-8be45efb.json",
+     "edge_id": "edge:b3c42dc8c4bf8922d4a4d90220ae4e1e96b8129f8a754931610466732736a82f",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:633fc99e456ebd92ab64c12b35a4fdcb6af9505b2c2376b7aee760e1e02a87aa",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:2a4192eb92eb2edb66a665f355e4672eea69ad54d97c4ab2c1185b530e37eb0a",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "facility:whitehall-lane-dump",
+ "type": "facility",
+ "name": "Whitehall Lane dump",
+ "md": "graph/facility/facility-whitehall-lane-dump-33bc7685.md",
+ "json": "graph/facility/facility-whitehall-lane-dump-33bc7685.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/facility/facility-whitehall-lane-dump-33bc7685.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "facility:whitehall-lane-dump",
+  "kind": "facility",
+  "name": "Whitehall Lane dump",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [
+     "Upper Valley Disposal Service Whitehall Lane facility",
+     "UVDS Whitehall Lane facility"
+    ],
+    "branch_ids": [
+     "B3-096"
+    ],
+    "degree_out": [
+     {
+      "name": "Upper Valley Disposal Service",
+      "rel": "owner_operator",
+      "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=PlanningAgenda&doctype=ATTACHMENT&id=44800"
+     },
+     {
+      "name": "Upper Valley Waste Management Agency (UVWMA)",
+      "rel": "franchise_authority",
+      "source_url": "https://www.sierraclub.org/redwood/napa/blog/2024/07/why-it-s-time-decommission-clover-flat-landfill-napa-county-anne-wheaton"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Upper Valley Disposal Service composting/recycling facility at 1285 Whitehall Lane, St. Helena (46+ acres; composting since the 1970s, owned/operated by UVDS since 1974); subject of Use Permit Minor Modification P16-00180 and long-running neighbor odor/noise complaints",
+      "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=PlanningAgenda&doctype=ATTACHMENT&id=44800"
+     }
+    ],
+    "links": [
+     {
+      "title": "Odor Impact Minimization Plan — Upper Valley Disposal Service, 1285 Whitehall Lane, St. Helena (Napa County Planning Commission record, P16-00180)",
+      "type": "project_record",
+      "url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=PlanningAgenda&doctype=ATTACHMENT&id=44800"
+     },
+     {
+      "title": "Planning Commission agenda item 7A, Mar 7, 2018 — UVDS expansion plans / Use Permit Minor Modification P16-00180-Min Mod (county record with neighbor correspondence)",
+      "type": "project_record",
+      "url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=PlanningAgenda&doctype=ATTACHMENT&id=45160"
+     },
+     {
+      "title": "Why It's Time to Decommission the Clover Flat Landfill — Sierra Club (identifies the UVDS Whitehall Lane waste facility, St. Helena)",
+      "type": "news",
+      "url": "https://www.sierraclub.org/redwood/napa/blog/2024/07/why-it-s-time-decommission-clover-flat-landfill-napa-county-anne-wheaton"
+     },
+     {
+      "title": "Neighbors of Napa County Recycling Center seek independent review — Bohemian (UVDS Whitehall Lane facility)",
+      "type": "news",
+      "url": "https://bohemian.com/neighbors-of-napa-county-recycling-center-seek-independent-review/"
+     }
+    ],
+    "searches": [
+     "\"Whitehall Lane\" dump site St Helena Napa contamination"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:415",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "facility",
+  "visibility": "public"
+ },
+ "out": {
+  "franchise_authority": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:4fc6cccf0ad2395eda05a3df442e86bc685fdb0a665b965baa8b4bdee5a79c80",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "owner_operator": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:upper-valley-disposal-service",
+     "name": "Upper Valley Disposal Service",
+     "path": "graph/company/company-upper-valley-disposal-service-e7f8b462.json",
+     "edge_id": "edge:667857a2849bfff524494a814d1876f4e62b9160c7248a96a7670352e963e05f",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

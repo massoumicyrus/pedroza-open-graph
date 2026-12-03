@@ -1,0 +1,110 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-first-republic-bank",
+ "type": "business",
+ "name": "First Republic Bank",
+ "md": "graph/business/company-first-republic-bank-a77544f4.md",
+ "json": "graph/business/company-first-republic-bank-a77544f4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/business/company-first-republic-bank-a77544f4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_reported_entity",
+  "id": "company-first-republic-bank",
+  "identity_status": "source_registry_identity",
+  "name": "First Republic Bank",
+  "ontology": "01 Vinedos / Walt Ranch; 05 Personal finances & the consulting business",
+  "provenance": [
+   {
+    "locator": "canonical_name and entity_type",
+    "source_id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:17745"
+   }
+  ],
+  "roles_as_reported": "Lender on the $702,000 refinance of Pedroza's home recorded 28 Apr 2021 (Doc 2021-14980)",
+  "source_entity_type": "company (bank)",
+  "type": "business",
+  "visibility": "public"
+ },
+ "out": {
+  "classified_as": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "ontology:pedroza:1afcb6f7492705f0",
+     "name": "01 Vinedos / Walt Ranch",
+     "path": "graph/ontology/ontology-pedroza-1afcb6f7492705f0-9716a32e.json",
+     "edge_id": "edge:5efff9122b4e6c4ce3491ba8b2fd01c48dec02e08e9ede2fca13c67e5ce3b726",
+     "evidence_status": null
+    },
+    {
+     "id": "ontology:pedroza:8338a0c2813ed5b3",
+     "name": "05 Personal finances & the consulting business",
+     "path": "graph/ontology/ontology-pedroza-8338a0c2813ed5b3-15feca69.json",
+     "edge_id": "edge:aa964a63fd1f026bc2d1d94ac7d9e1d0aaebbc15fa4b47867dfa2ac141d0041b",
+     "evidence_status": null
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:674220e97fef91ba11b102217f27975772cb4906a8fc9a2cbfcb282bc948cef3",
+     "evidence_status": null
+    }
+   ]
+  },
+  "refinance_lender_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "thing:pedroza-source-label:cd305755ee58b7116775",
+     "name": "Alfredo Pedroza and Brenda Pedroza ([street address omitted])",
+     "path": "graph/thing/thing-pedroza-source-label-cd305755ee58b7116775-2d198cfb.json",
+     "edge_id": "edge:0ca811f337111dfd0c1595310a92d151ec70c660f3016d58cae06ddb25ab5f50",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:17745",
+     "name": "WAR ROOM — entity registry",
+     "path": "graph/_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9#row-17745",
+     "edge_id": "edge:ad0db399f03997b9e3075ca6388beaffedeed2bc3a7d8c7d1cc947bbd8fd1bc4",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "payer_as_reported": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:17350",
+     "name": "WAR ROOM — money ledger",
+     "path": "graph/_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7#row-17350",
+     "edge_id": "edge:fc3e4e89a8d2ace8f731fc4f217d291804d31afd0da10ced7e49f45130067cfd",
+     "evidence_status": "source_reported_label"
+    },
+    {
+     "id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:17350",
+     "name": "WAR ROOM — money ledger",
+     "path": "graph/_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9#row-17350",
+     "edge_id": "edge:389489a7c5f800d4a22141d6e647d7c1985c40113a574d1d38efccc5a9f67be4",
+     "evidence_status": "source_reported_label"
+    }
+   ]
+  }
+ }
+}

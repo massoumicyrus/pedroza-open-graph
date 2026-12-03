@@ -1,0 +1,12 @@
+# source_content, group 77
+
+8 objects.
+
+- [CampaignDocs Napa](sha256-9b4495cd60c7260a0e9b43ac95eed9c7f7a2b466a1f3f2a430262-77f27f5d.md) `sha256:9b4495cd60c7260a0e9b43ac95eed9c7f7a2b466a1f3f2a4302627106357669d`
+- [Land Trust dedicates Osos Ridge Preserve](sha256-59ec5a106cfb3fa30ca3afde05e7c937a76bdc84b0070eff8ec25-7721ed46.md) `sha256:59ec5a106cfb3fa30ca3afde05e7c937a76bdc84b0070eff8ec25240ffed3db4`
+- [Land use](sha256-3b1c98e2a7473afa0bb6273adc05765be71deaaba51f434726c97-77665094.md) `sha256:3b1c98e2a7473afa0bb6273adc05765be71deaaba51f434726c97f00bbf07996`
+- [People](sha256-75cd2116c92b81766aa60bb3bfcb6065b608cf69811212e098654-7753d59d.md) `sha256:75cd2116c92b81766aa60bb3bfcb6065b608cf69811212e098654c913c8ee719`
+- [Reconcile Lynx/Atlantic/Napa Jet Center campaign contributors to actual persons/entities](sha256-696a890a3b9d50a5a84cbd7db17cfe552ea94d60f347d3e15ad4e-774b85ac.md) `sha256:696a890a3b9d50a5a84cbd7db17cfe552ea94d60f347d3e15ad4eec643da8d6e`
+- [Recover signed 2022 waste assignment agreements and appendices](sha256-45192c41d5f07698bf2cb2917125f30c81ed36c29ee1ad6b152fb-77a82798.md) `sha256:45192c41d5f07698bf2cb2917125f30c81ed36c29ee1ad6b152fbc306acc31ff`
+- [Source content e4ce3fb4033e](sha256-e4ce3fb4033e370825a79fb4216679699c22028bf0226da8e4f9e-77c52954.md) `sha256:e4ce3fb4033e370825a79fb4216679699c22028bf0226da8e4f9e6cd860ec5f8`
+- [Source content e80a158e36d1](sha256-e80a158e36d1508bb1b527f33eaa84fc27ec1e73bcb1aa85ebf0f-77b78e6b.md) `sha256:e80a158e36d1508bb1b527f33eaa84fc27ec1e73bcb1aa85ebf0f22b40c40c84`

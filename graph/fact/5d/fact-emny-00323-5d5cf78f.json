@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00323",
+ "type": "fact",
+ "name": "schedule_E_payment_made",
+ "md": "graph/fact/5d/fact-emny-00323-5d5cf78f.md",
+ "json": "graph/fact/5d/fact-emny-00323-5d5cf78f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5d/fact-emny-00323-5d5cf78f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00323",
+  "name": "schedule_E_payment_made",
+  "observed_at": "2020-01-25",
+  "predicate": "schedule_E_payment_made",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3125",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Ad-Vantage Marketing, Inc | $2480.72 | Tran_ID EX1548 | code POS |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2020-0119-0215.xlsx period Ad-Vantage Marketing, Inc Sch E Tran_ID EX1548",
+  "subject": "committee:1374964",
+  "text": "Ad-Vantage Marketing, Inc | $2480.72 | Tran_ID EX1548 | code POS |",
+  "type": "fact",
+  "value": {
+   "date": "2020-01-25",
+   "grade": "PRIMARY",
+   "id": "EMNY-00323",
+   "object": "Ad-Vantage Marketing, Inc | $2480.72 | Tran_ID EX1548 | code POS |",
+   "predicate": "schedule_E_payment_made",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2020-0119-0215.xlsx period Ad-Vantage Marketing, Inc Sch E Tran_ID EX1548",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:1fd2bbbb26aa41d4703a890e5b26111fecec95f6218177e2e6bcc7cedd4e6e21",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

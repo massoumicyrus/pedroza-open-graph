@@ -1,0 +1,61 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:virtual-post-solutions-inc",
+ "type": "company",
+ "name": "Virtual Post Solutions, Inc.",
+ "md": "graph/company/company-virtual-post-solutions-inc-69228383.md",
+ "json": "graph/company/company-virtual-post-solutions-inc-69228383.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-virtual-post-solutions-inc-69228383.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "company:virtual-post-solutions-inc",
+  "kind": "company",
+  "name": "Virtual Post Solutions, Inc.",
+  "props": {
+   "props": {
+    "role": "registered agent (corporate)",
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10022",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:community-health-clinic-ole-health-llc",
+     "name": "THE COMMUNITY HEALTH CLINIC OLE HEALTH LLC",
+     "path": "graph/organization/e3/org-community-health-clinic-ole-health-llc-e32d1fec.json",
+     "edge_id": "edge:18a33837d93fa4be389cb50f402747187ddf8d1fe5952ec2953d40936b1e249c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:F-S2136",
+     "name": "registered_agent_of",
+     "path": "graph/fact/57/fact-f-s2136-579d5102.json",
+     "edge_id": "edge:ce3161bd008d0d93956070204bf07a8b06b44779182cd9f27a815590ec4b8b4f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

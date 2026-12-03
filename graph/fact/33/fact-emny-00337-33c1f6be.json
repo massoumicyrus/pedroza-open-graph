@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00337",
+ "type": "fact",
+ "name": "schedule_E_payment_made",
+ "md": "graph/fact/33/fact-emny-00337-33c1f6be.md",
+ "json": "graph/fact/33/fact-emny-00337-33c1f6be.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/33/fact-emny-00337-33c1f6be.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00337",
+  "name": "schedule_E_payment_made",
+  "observed_at": "2020-02-10",
+  "predicate": "schedule_E_payment_made",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3139",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Tacos Michoacan | $2500.0 | Tran_ID EX1639 | code MTG |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2020-0119-0215.xlsx period Tacos Michoacan Sch E Tran_ID EX1639",
+  "subject": "committee:1374964",
+  "text": "Tacos Michoacan | $2500.0 | Tran_ID EX1639 | code MTG |",
+  "type": "fact",
+  "value": {
+   "date": "2020-02-10",
+   "grade": "PRIMARY",
+   "id": "EMNY-00337",
+   "object": "Tacos Michoacan | $2500.0 | Tran_ID EX1639 | code MTG |",
+   "predicate": "schedule_E_payment_made",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2020-0119-0215.xlsx period Tacos Michoacan Sch E Tran_ID EX1639",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:0fcbbcd771723063bd7cf1b50c5da5609ecf82780b62b26ab5d33c20e832c725",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

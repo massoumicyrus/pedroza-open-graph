@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:00e69fa00118b7a7b16303be0bdd5f6dec18a953c2779d8d961695943d1f2ad9",
+ "type": "source_content",
+ "name": "SRC-SOS-BIZFILE",
+ "md": "graph/source_content/35/sha256-00e69fa00118b7a7b16303be0bdd5f6dec18a953c2779d8d96169-35e10f55.md",
+ "json": "graph/source_content/35/sha256-00e69fa00118b7a7b16303be0bdd5f6dec18a953c2779d8d96169-35e10f55.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/35/sha256-00e69fa00118b7a7b16303be0bdd5f6dec18a953c2779d8d96169-35e10f55.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:00e69fa00118b7a7b16303be0bdd5f6dec18a953c2779d8d961695943d1f2ad9",
+  "name": "SRC-SOS-BIZFILE",
+  "provenance": [
+   {
+    "locator": "content/sha256:00e69fa00118b7a7b16303be0bdd5f6dec18a953c2779d8d961695943d1f2ad9",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "listed_public_source",
+   "id": "page:https://bizfile.sos.ca.gov",
+   "source_registry_rows": [
+    {
+     "row": 12,
+     "tab": "coverage_ledger"
+    }
+   ],
+   "title": "SRC-SOS-BIZFILE",
+   "type": "web_page",
+   "url": "https://bizfile.sos.ca.gov"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:ed93465d6fed5baf947ba89a40f2878ca0b6af36f14cfc50f0794e541aa03f2a",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "page:https://bizfile.sos.ca.gov",
+     "name": "SRC-SOS-BIZFILE",
+     "path": "graph/web_page/page-https-bizfile-sos-ca-gov-9017cfe7.json",
+     "edge_id": "edge:889815e0f542558b092c4ece92695ba372903caa6ac4c8e6cf9687a2d5dd8fc0",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:9d0d6c53d5619464d3b61e12944511212e81ce4378eb7cfdc314ebb013be5672",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

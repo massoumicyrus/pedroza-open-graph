@@ -1,0 +1,71 @@
+{
+ "about_this_file": "Rows read from one spreadsheet tab. Each row is a source_observation (where it was read) joined to its source_value (the cell values). Row ids are the graph ids.",
+ "source_id": "document:sha256:32ba6a28e65e8bb4763bf135c78b5ccb281498b95364d07a1897f11758afe331",
+ "source": {
+  "id": "document:sha256:32ba6a28e65e8bb4763bf135c78b5ccb281498b95364d07a1897f11758afe331",
+  "observed_at": "2026-11-16T11:42:07.860Z",
+  "original_bytes": 88908,
+  "original_sha256": "32ba6a28e65e8bb4763bf135c78b5ccb281498b95364d07a1897f11758afe331",
+  "provenance": [
+   {
+    "capture_file": "/var/lib/misc-sheets/napa-agendanet-nvwma-queries-20261116.jsonl",
+    "capture_line": 2,
+    "observed_at": "2026-11-16T11:42:07.860Z",
+    "query_capture_id": "source_observation:agendanet:NVWMA:capture:19ee0834fa31e331646117af",
+    "sha256": "32ba6a28e65e8bb4763bf135c78b5ccb281498b95364d07a1897f11758afe331",
+    "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search"
+   }
+  ],
+  "retrieval_state": "verified_original_bytes",
+  "source_system": "AgendaNet",
+  "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search",
+  "src": "https://app.napacounty.gov/AgendaNetSearch?handler=Search",
+  "title": "Official AgendaNet response 32ba6a28e65e",
+  "type": "document",
+  "visibility": "public"
+ },
+ "rows": [
+  {
+   "row": null,
+   "id": "source_observation:agendanet:NVWMA:item:3311",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "NVWMA",
+    "date": "2005-10-06T00:00:00",
+    "date_semantics": "AgendaDate is the recorded agenda date, not an application filing, completeness, approval or final decision date.",
+    "evidence_status": "official_source_record",
+    "fields": {
+     "Agency": "Napa - Vallejo Waste Management Authority",
+     "AgendaDate": "2005-10-06T00:00:00",
+     "Category": "CONSENT ITEMS",
+     "Department": "Napa-Vallejo Waste Management Authority",
+     "ID": 3311,
+     "Subject": "Approval of Minutes."
+    },
+    "interpretation": "Original historical agenda index row. Preserve31 null fields as not supplied in this response; do not infer votes, participation, approvals, ownership, beneficiaries, outcomes or timing.",
+    "name": "Approval of Minutes.",
+    "provenance": [
+     {
+      "capture_file": "/var/lib/misc-sheets/napa-agendanet-nvwma-queries-20261116.jsonl",
+      "capture_line": 2,
+      "index_path": "/var/lib/misc-sheets/napa-agendanet-nvwma-index-20261116.json",
+      "index_row_index": 101,
+      "locator": "embedded data[99]; ID=3311",
+      "observed_at": "2026-11-16T11:42:07.860Z",
+      "query_capture_id": "source_observation:agendanet:NVWMA:capture:19ee0834fa31e331646117af",
+      "source_id": "document:sha256:32ba6a28e65e8bb4763bf135c78b5ccb281498b95364d07a1897f11758afe331",
+      "source_row_index": 99,
+      "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search"
+     }
+    ],
+    "record_kind": "historical_agenda_item",
+    "source_agency_abbr": "NVWMA",
+    "source_record_id": 3311,
+    "source_system": "AgendaNet",
+    "src": "https://app.napacounty.gov/AgendaNetSearch/ItemView/3311",
+    "title": "Approval of Minutes."
+   }
+  }
+ ]
+}

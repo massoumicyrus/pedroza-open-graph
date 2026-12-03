@@ -1,0 +1,122 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2023-01-10-22-2268-2170025c",
+ "type": "matter",
+ "name": "District Engineer requests the approval of a Budget Transfer for the following (4/5 vote required): 1. Increase appropriations by $100,000 in the 2020 Lightning",
+ "md": "graph/matter/b7/matter-2023-01-10-22-2268-2170025c-b7424c4b.md",
+ "json": "graph/matter/b7/matter-2023-01-10-22-2268-2170025c-b7424c4b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/b7/matter-2023-01-10-22-2268-2170025c-b7424c4b.json",
+ "aliases": [
+  "dec-2023-01-10-napa-22-2268",
+  "matter:2023-01-10-22-2268"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2023-01-10-22-2268-2170025c",
+  "kind": "matter",
+  "name": "District Engineer requests the approval of a Budget Transfer for the following (4/5 vote required): 1. Increase appropriations by $100,000 in the 2020 Lightning Fire Complex (Fund 1000, Org 1058006 Ob",
+  "props": {
+   "action": "Approve Consent Calendar. — Result: Passed",
+   "amounts_in_title": [
+    100000,
+    100000
+   ],
+   "beneficiary_candidates": [],
+   "body": "lane5-bos-2023-2024.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2023-01-10",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "22-2268",
+   "flags": [],
+   "linked_entities": [],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2023-01-10-napa-22-2268",
+    "matter:2023-01-10-22-2268"
+   ],
+   "mover": "",
+   "notes": "Pedroza vote from official minutes: https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=5292",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=6042&GUID=C72316E0-3C5D-4627-BAEF-2330A9AA6259",
+   "vote_tally": "5-0",
+   "why_included": [
+    "aye+decision+counterparty/amount/link"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16757",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:11d0105b9bfd427cd0bc961276f465498087f523b98adfbe642206d3976bf524",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06555",
+     "name": "board_action_recorded",
+     "path": "graph/fact/e5/fact-r2evote-06555-e58993ec.json",
+     "edge_id": "edge:5c39723f95865b67cc043d86a0f6119e2d1df9ed84fefeffb68fd82372c13cab",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06556",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/84/fact-r2evote-06556-8492456f.json",
+     "edge_id": "edge:a6371e09d2383ad8c94d5b256f0c2b18b83350fb30105972f19aacd78c6b2998",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d59b1982b3bb3f06e43443c1638e8cb5d9b6d7b491e4186ae7c767da874e254c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:214629dca98c0a4497b5fcf407ac31d79e1570d694d4ec23575ebb59303f60e4",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

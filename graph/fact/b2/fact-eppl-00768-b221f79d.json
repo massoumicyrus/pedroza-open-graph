@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00768",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/b2/fact-eppl-00768-b221f79d.md",
+ "json": "graph/fact/b2/fact-eppl-00768-b221f79d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b2/fact-eppl-00768-b221f79d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00768",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9129",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Silicon Valley Bank",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:john-robinson rel=officer_of dst=company:silicon-valley-bank",
+  "subject": "person:john-robinson",
+  "text": "officer_of -> Silicon Valley Bank",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00768",
+   "object": "officer_of -> Silicon Valley Bank",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:john-robinson rel=officer_of dst=company:silicon-valley-bank",
+   "subject": "person:john-robinson"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:john-robinson",
+     "name": "John Robinson",
+     "path": "graph/person/b6/person-john-robinson-b6b3102a.json",
+     "edge_id": "edge:92630a219d1e16a0b5f93a95b0777060d1528a1bce7004651eab046f8931b492",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

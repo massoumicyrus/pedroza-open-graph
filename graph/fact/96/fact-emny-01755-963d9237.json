@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01755",
+ "type": "fact",
+ "name": "schedule_E_payment_made",
+ "md": "graph/fact/96/fact-emny-01755-963d9237.md",
+ "json": "graph/fact/96/fact-emny-01755-963d9237.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/96/fact-emny-01755-963d9237.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01755",
+  "name": "schedule_E_payment_made",
+  "observed_at": "",
+  "predicate": "schedule_E_payment_made",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4557",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "TOTAL payments | $1592.35",
+  "src": "/home/hatch/workspace/napa-graph/round2/04-money/senate-schedule-e-payees.tsv | filing TOTAL payments period Summary Line 6 Summary Line 6",
+  "subject": "committee:pedroza-for-state-senate-2024",
+  "text": "TOTAL payments | $1592.35",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "PRIMARY",
+   "id": "EMNY-01755",
+   "object": "TOTAL payments | $1592.35",
+   "predicate": "schedule_E_payment_made",
+   "source": "/home/hatch/workspace/napa-graph/round2/04-money/senate-schedule-e-payees.tsv | filing TOTAL payments period Summary Line 6 Summary Line 6",
+   "subject": "committee:pedroza-for-state-senate-2024"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:37e19cc8937a078d394df55e9cdc19c23ba3e18831fc4cbb149f3cfa0d01578e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1708",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/9a/fact-eorg-1708-9a587a8f.md",
+ "json": "graph/fact/9a/fact-eorg-1708-9a587a8f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/9a/fact-eorg-1708-9a587a8f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1708",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6318",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "585 WEST BEACH STREET, WATSONVILLE, CA, 95076",
+  "src": "https://www.bizapedia.com/granite-construction-company.html | objects.jsonl id=org-granite-construction props.sos_* (match=FOUND)",
+  "subject": "org-granite-construction",
+  "text": "585 WEST BEACH STREET, WATSONVILLE, CA, 95076",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1708",
+   "object": "585 WEST BEACH STREET, WATSONVILLE, CA, 95076",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/granite-construction-company.html | objects.jsonl id=org-granite-construction props.sos_* (match=FOUND)",
+   "subject": "org-granite-construction"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-granite-construction",
+     "name": "Granite Construction Company",
+     "path": "graph/organization/c5/org-granite-construction-c5fe1cb8.json",
+     "edge_id": "edge:42ca2b864c565449799825a40cedbca01ab1a83619ff73a94c06c4ca080ec3a6",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

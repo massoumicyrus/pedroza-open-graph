@@ -1,0 +1,154 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2019-05-07-6P",
+ "type": "matter",
+ "name": "matter:2019-05-07-6P",
+ "md": "graph/matter/77/matter-2019-05-07-6p-774586fd.md",
+ "json": "graph/matter/77/matter-2019-05-07-6p-774586fd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/77/matter-2019-05-07-6p-774586fd.json",
+ "aliases": [
+  "dec-2019-05-07-napa-6p",
+  "matter:2019-05-07-6p-ebebf586"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2019-05-07-6P",
+  "kind": "matter",
+  "name": "matter:2019-05-07-6P",
+  "props": {
+   "action": "Consent calendar approved as a block. Motion by Brad Wagenknecht, second by Alfredo Pedroza, to approve consent items as presented. Motion passed 4-0 with Chair Ryan Gregory and Supervisors Diane Dillon, Alfredo Pedroza and Brand Wagenknecht voting yes.",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [],
+   "body": "Napa County Board of Supervisors",
+   "competition": "not_stated_in_record",
+   "date": "2019-05-07",
+   "disposition_basis": "consent block — passed as block, no individual vote recorded",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6P",
+   "flags": [],
+   "linked_entities": [
+    "Airport (Napa County Airport / FBO process)"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2019-05-07-napa-6p",
+    "matter:2019-05-07-6p-ebebf586"
+   ],
+   "mover": "",
+   "notes": "Consent calendar item approved in block motion for the meeting. References in minutes text: R-2019-54",
+   "pedroza_disposition": "consent_block",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4322",
+   "vote_tally": "passed 4-0",
+   "why_included": [
+    "linked_entity:Airport (Napa County Airport / FBO process)"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:5266",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:06a0e8f60ed09bf7863426d2630985c5c352d506670347fc504e79fb6a4ffbf9",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-03611",
+     "name": "board_action_recorded",
+     "path": "graph/fact/67/fact-r2evote-03611-67760927.json",
+     "edge_id": "edge:b46ab725ef3c8bc587417ca07b2e9d2cbba74ae8dd6d7c206d1d43117c1d9f36",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-03612",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/61/fact-r2evote-03612-6193c715.json",
+     "edge_id": "edge:7eb8a0668dfb85f778532f273ecdf330a18a00f7e977fe59bbbebd1dec433d3c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:8f64a017841b1a4eeb07b24269e682d508a089c78b18131b88f3ef68aa312d5a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9c4336c6c31d65330f06180874f30227c1ede872042208a1b62d66287c85260e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:9c45534eb2a3071ed6168fe145221ab0c83e56f0c0b3d5c004e2d0408d6a2627",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:86071eaa2805951fbe28e718d9ccde0729ac7cf8d6eca9ae3476d44e91823d21",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:fcaadcb1b93f8109187c7f4f5bab0368f9fedc3b06e83fb311aea1bfedb8e610",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:aj-pearce",
+ "type": "organization",
+ "name": "AJ Pearce",
+ "md": "graph/organization/71/org-aj-pearce-71e417b0.md",
+ "json": "graph/organization/71/org-aj-pearce-71e417b0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/71/org-aj-pearce-71e417b0.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:aj-pearce",
+  "kind": "organization",
+  "name": "AJ Pearce",
+  "props": {
+   "disposition": "updated",
+   "lanes": [
+    5
+   ],
+   "note": "Founded 2007 by Jarred Pearce and Andrew Renda; Coombsville single-vineyard model; bottled vineyard-designate Massoumi Vineyard Cabernet in at least four 2010s vintages. No documented connection to any scope person."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1658",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00556865",
+     "name": "CA ABC License 00556865 (RENDA WINES LLC)",
+     "path": "graph/license/fe/license-abc-00556865-fe116011.json",
+     "edge_id": "edge:e086137f0ba9cb3c0e372a3518d1517d042dc498bc976e7324c00babe4c34700",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:sha256:56ab2cd7617ac73d9da3b95169cdb435238bf4c8040c30b965aab1682a1694bd",
+     "name": "makes_a_named_vineyard_designate_cabernet_sauvignon_from",
+     "path": "graph/fact/a3/fact-sha256-56ab2cd7617ac73d9da3b95169cdb435238bf4c8040c30b9-a3426c81.json",
+     "edge_id": "edge:cd1b088c7b120e4344a7f91a24faf4db78dfb3d2d160ea9ff55e99475e993a07",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:ea686f55445a285b1e331517a7f55731e12638cbc0d78c17be28c0ec39078041",
+     "name": "actor_role",
+     "path": "graph/fact/a1/fact-sha256-ea686f55445a285b1e331517a7f55731e12638cbc0d78c17-a100c876.json",
+     "edge_id": "edge:f7a7a1ff002c08a8177211feafecabe1975cb5b3263bd4f20ff26def4addfeae",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-03824",
+     "name": "holds_license",
+     "path": "graph/fact/91/fact-vm16-lanea-03824-913fd74f.json",
+     "edge_id": "edge:d45a8fccded96df84f6bb98046a4de1fe64fe4885b6f8038a8b9c3c1bfee986c",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,42 @@
+# matter, group f0
+
+38 objects.
+
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2018-08-14-9e-da9b9068-f0294f26.md) `matter:2018-08-14-9e-da9b9068`
+- [Adopt a Resolution continuing the State of Local Emergency due to pervasive tree mortality in Napa County. (No Fiscal Impact; Discretionary)](matter-2024-12-17-24-1889-c4fdfed4-f0462e3d.md) `matter:2024-12-17-24-1889-c4fdfed4`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests the following actions related to the United States Department of Agriculture Cooperative Agree](matter-2023-09-26-23-1567-4a5e9080-f04b0b26.md) `matter:2023-09-26-23-1567-4a5e9080`
+- [Approve and authorize Agreement No. 240217B with Cope Family Center; Agreement No. 240219B with Puertas Abiertas Community Resource Center; Agreement No. 240220](matter-2024-01-23-24-75-1485c4c9-f0133b56.md) `matter:2024-01-23-24-75-1485c4c9`
+- [Auditor-Controller requests adoption of a resolution authorizing the implementation of the Teeter Plan as follows: 1. Authorizing the continuance of the Teeter ](matter-2016-08-09-6s-26a94180-f058d357.md) `matter:2016-08-09-6s-26a94180`
+- [Auditor-Controller requests the acceptance of the internal audit compliance review of the Proximity Workforce Housing Assistance Program for the period of Janua](matter-2023-05-02-23-0689-979b2d1a-f0c7405e.md) `matter:2023-05-02-23-0689-979b2d1a`
+- [Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the Internal Audit Executive Summary completed on County-wide Capital](matter-2016-07-19-6h-3ebc01f5-f023a618.md) `matter:2016-07-19-6h-3ebc01f5`
+- [Clerk of the Board requests approval of minutes from the regular meeting of November 13, 2018.](matter-2018-12-04-3a-7a2aae69-f0dc78a9.md) `matter:2018-12-04-3a-7a2aae69`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d)(2): (One case) Closed s](matter-2016-12-06-15b-528b6e0b-f063645c.md) `matter:2016-12-06-15b-528b6e0b`
+- [County Counsel requests the following actions to appoint qualified individuals to seats on special district boards for the term of December 4, 2015 through Dece](matter-2015-11-24-6n-29f27bef-f0637a23.md) `matter:2015-11-24-6n-29f27bef`
+- [County Executive Officer requests appointment of all of the following applicants to serve on the Napa County Commission on Aging, with the terms of office to co](matter-2018-12-18-6z-f1722204-f09a1a09.md) `matter:2018-12-18-6z-f1722204`
+- [County Executive Officer requests appointment of the following applicants to the Napa County Mental Health Board, with the terms of office to commencing immedia](matter-2018-08-28-6z-b5f5bd36-f04a57a9.md) `matter:2018-08-28-6z-b5f5bd36`
+- [County Executive Officer requests reappointment of Arnold Koenig and the appointment of Janice Burger with terms to commence immediately and expire April 30, 20](matter-2021-06-22-21-519-d87102a4-f0c3860a.md) `matter:2021-06-22-21-519-d87102a4`
+- [County Executive Officer requests the Board of Supervisors receives a report and provides direction to staff regarding a Project Labor Agreement for the Staff S](matter-2015-12-15-9i-904d5cc2-f0d500e4.md) `matter:2015-12-15-9i-904d5cc2`
+- [County Executive Officer/Purchasing Agent, and Purchasing Manager request the following: 1. Declare certain vehicles, which are fixed and non-fixed assets as su](matter-2015-02-03-6i-c4840897-f00c74dd.md) `matter:2015-02-03-6i-c4840897`
+- [Director of Health and Human Services requests the following regarding Emergency Medical Services (EMS): Presentation of a proclamation to Brian Henricksen, EMS](matter-2016-05-24-9e-9678e551-f08efd45.md) `matter:2016-05-24-9e-9678e551`
+- [Director of Housing and Intergovernmental Affairs and](matter-2015-10-20-6q-2bc315ec-f065764d.md) `matter:2015-10-20-6q-2bc315ec`
+- [Director of Human Resources and Acting County Executive Officer requests adoption of a Resolution amending the Table and Index of Classes effective September 17](matter-2022-09-13-22-1722-3e631c12-f0733063.md) `matter:2022-09-13-22-1722-3e631c12`
+- [Director of Human Resources requests adoption of a resolution to implement salary adjustments for several vacant management positions and creating 28 management](matter-2016-05-10-6z-31ba5312-f01d9d5b.md) `matter:2016-05-10-6z-31ba5312`
+- [Director of Public Works requests the following: 1. Approval of and authorization for the Director of Public Works to sign contract change orders to the 2014 Ea](matter-2019-07-30-6g-d7410b5b-f012e289.md) `matter:2019-07-30-6g-d7410b5b`
+- [Executive Director requests acceptance of donation report for Fiscal Year 2022-2023.](matter-2023-09-26-23-1571-06d1520f-f002a1b1.md) `matter:2023-09-26-23-1571-06d1520f`
+- [FUTURE AGENDA ITEMS DISCUSSION ITEM: Discussion of any items Board members wish to have addressed at a future meeting date.](matter-2022-04-07-22-760-e1c0f498-f03f4530.md) `matter:2022-04-07-22-760-e1c0f498`
+- [matter:2017-01-24-6B](matter-2017-01-24-6b-f01701c7.md) `matter:2017-01-24-6B`
+- [matter:2017-02-28-6Q](matter-2017-02-28-6q-f0b51a93.md) `matter:2017-02-28-6Q`
+- [matter:2017-04-18-9E](matter-2017-04-18-9e-f0d5e3c1.md) `matter:2017-04-18-9E`
+- [matter:2017-08-22-6B](matter-2017-08-22-6b-f04b260a.md) `matter:2017-08-22-6B`
+- [matter:2018-08-14-10E](matter-2018-08-14-10e-f059efd2.md) `matter:2018-08-14-10E`
+- [matter:2019-11-12-6U](matter-2019-11-12-6u-f0e5e30d.md) `matter:2019-11-12-6U`
+- [matter:2023-06-13-23-1020](matter-2023-06-13-23-1020-f0f336ce.md) `matter:2023-06-13-23-1020`
+- [matter:2023-06-27-23-0703-5bd35aa2](matter-2023-06-27-23-0703-5bd35aa2-f097b001.md) `matter:2023-06-27-23-0703-5bd35aa2`
+- [matter:2023-12-19-23-1979-1d0d13fb](matter-2023-12-19-23-1979-1d0d13fb-f01b4cf2.md) `matter:2023-12-19-23-1979-1d0d13fb`
+- [Presentation of a proclamation to Erika Lubensky, Executive Director at Community Resources for Children, declaring July 2016 as "Rethink Your Drink Month" in N](matter-2016-07-19-4b-b9c47e9e-f0dfba2f.md) `matter:2016-07-19-4b-b9c47e9e`
+- [Presentation of a proclamation to the Chair of the Napa County Mental Health Board, Robert Palmer, and Jim Diel, Interim Deputy Director/Mental Health Director,](matter-2022-05-03-22-862-9fbedac7-f00608ad.md) `matter:2022-05-03-22-862-9fbedac7`
+- [PUBLIC HEARING - Napa River/Napa Creek Flood Control Project, Flood Walls North of the Bypass Conduct a Public Hearing and adopt a Resolution of Necessity with ](matter-2024-08-13-24-1269-c49dea15-f00692ef.md) `matter:2024-08-13-24-1269-c49dea15`
+- [PUBLIC HEARING 1. Open Fiscal Year 2021-2022 Budget Hearings. 2. Receive staff’s presentation and accept public testimony on the attached budgets, including pol](matter-2021-06-08-21-286-42381e6b-f07cc5d5.md) `matter:2021-06-08-21-286-42381e6b`
+- [Report on the City™s Investment Guidelines “ Ethical Investment Policy Considerations](matter-2013-02-05-hist-8481-a48c9561-f06f1722.md) `matter:2013-02-05-hist-8481-a48c9561`
+- [REPORTS FROM JURISDICTIONS DISCUSSION ITEM: Reports by the member jurisdictions of current information relevant to the Agency: Napa County Calistoga St. Helena ](matter-2024-06-24-24-995-b333fc9f-f067b3e2.md) `matter:2024-06-24-24-995-b333fc9f`
+- [Significant Tree Nomination 246 Randolph Street.](matter-2014-10-07-hist-11403-ab8441d6-f0524888.md) `matter:2014-10-07-hist-11403-ab8441d6`

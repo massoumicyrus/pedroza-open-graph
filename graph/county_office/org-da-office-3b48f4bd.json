@@ -1,0 +1,58 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:da-office",
+ "type": "county-office",
+ "name": "Napa County District Attorney's Office (DA Allison Haley)",
+ "md": "graph/county_office/org-da-office-3b48f4bd.md",
+ "json": "graph/county_office/org-da-office-3b48f4bd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/county_office/org-da-office-3b48f4bd.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:da-office",
+  "kind": "county-office",
+  "name": "Napa County District Attorney's Office (DA Allison Haley)",
+  "props": {
+   "note": "Plaintiff in the Clover Flat civil enforcement (settled Sep 12, 2025); respondent-class agency in the 2023-24 Elder Abuse and Gangs reports."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1961",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "county-office",
+  "visibility": "public"
+ },
+ "out": {
+  "settled civil enforcement against": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clover-flat-land-fill-inc",
+     "name": "Clover Flat Land Fill Inc.",
+     "path": "graph/company/company-clover-flat-land-fill-inc-b7b1f740.json",
+     "edge_id": "edge:743e78f1272a65b5bd93b5b60ea53aefaec90362156ce168611c6b57c9a1a7a5",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:8f5fe942ae69308711d2b5316a5a448719d00511a3f0bb595bf8490bda3ef438",
+     "name": "fact:sha256:8f5fe942ae69308711d2b5316a5a448719d00511a3f0bb595bf8490bda3ef438",
+     "path": "graph/fact/95/fact-sha256-8f5fe942ae69308711d2b5316a5a448719d00511a3f0bb59-95e058e9.json",
+     "edge_id": "edge:450ff284cb4d2764e261b6d1b93923588c9681bf8c561198b36d58a1d9680c7b",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

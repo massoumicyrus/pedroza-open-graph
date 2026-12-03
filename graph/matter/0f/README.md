@@ -1,0 +1,49 @@
+# matter, group 0f
+
+45 objects.
+
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2018-06-12-9j-08eee4a9-0f7f6a8a.md) `matter:2018-06-12-9j-08eee4a9`
+- [Accept and file the In-Home Supportive Services Agency financial audit report for the fiscal year ended June 30, 2023. (No Fiscal Impact, Mandatory)](matter-2024-01-23-24-66-52c56cf6-0fffe641.md) `matter:2024-01-23-24-66-52c56cf6`
+- [Approval of the City Council Meeting Minutes](matter-2014-10-07-hist-11400-f1a995be-0f776a48.md) `matter:2014-10-07-hist-11400-f1a995be`
+- [Approve the Plans and Specifications for the “2024 Road Striping Maintenance Project”, RDS 24-11, authorization to advertise for sealed bids and opening of the ](matter-2024-04-09-24-601-48a88a18-0f6e18c8.md) `matter:2024-04-09-24-601-48a88a18`
+- [Assessor-Recorder-County Clerk in his capacity as ex-officio Registrar of Voters requests that the Board: 1. Declare elected those persons, under its jurisdicti](matter-2016-12-13-6a-8d627bca-0fb33fdf.md) `matter:2016-12-13-6a-8d627bca`
+- [Auditor-Controller requests adoption of a Resolution establishing the Fiscal Year 2023-24 appropriation limit and estimated revenue subject to the limit for the](matter-2023-09-26-23-1381-321804e6-0f65388b.md) `matter:2023-09-26-23-1381-321804e6`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Minh C. Tran v. Sara Cakebread, Joelle Gallagher, Napa](matter-2016-03-08-15a-509bdc0d-0f0e2784.md) `matter:2016-03-08-15a-509bdc0d`
+- [County Counsel requests approval of and authorization for the Chair to sign Agreement No. 240054B with CivicPlus, LLC for a maximum of $5,394.60 with an initial](matter-2023-06-27-23-1148-0a169006-0f22522d.md) `matter:2023-06-27-23-1148-0a169006`
+- [County Executive Officer and Chief Information Officer request the following: 1. Declare certain items of capital asset property as surplus and no longer requir](matter-2022-04-19-22-665-58ca0bf6-0fbd34be.md) `matter:2022-04-19-22-665-58ca0bf6`
+- [County Executive Officer requests approval of a Budget Transfer increasing appropriations in Non-Departmental (100-1050000) by a total of $959,998, offset by th](matter-2022-07-12-22-1386-a1ffd911-0fdec704.md) `matter:2022-07-12-22-1386-a1ffd911`
+- [County Executive Officer requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 230373B with MGT of America Consulting, L](matter-2023-08-22-23-1408-2940a14b-0f3513d9.md) `matter:2023-08-22-23-1408-2940a14b`
+- [County Executive Officer requests approval of the following: 1. Accept and file the 2014-15 Grand Jury Final Reports on "Napa County Jail and Department of Corr](matter-2015-06-09-6s-4ea00bfa-0f347ce3.md) `matter:2015-06-09-6s-4ea00bfa`
+- [County Executive Officer requests the Board receive a report from the Napa Valley Community Foundation highlighting the Foundation's efforts to support the comm](matter-2020-03-26-10b-1719a97e-0fc5c0a0.md) `matter:2020-03-26-10b-1719a97e`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 220080B with t](matter-2023-03-14-23-0217-c1ee98cc-0f49ed61.md) `matter:2023-03-14-23-0217-c1ee98cc`
+- [Director of Health and Human Services Agency (HHSA) requests approval of the following Budget Transfers for Fiscal Year 2022-2023 (4/5 vote required): 1. Budget](matter-2023-06-27-23-1162-69449839-0f256e2d.md) `matter:2023-06-27-23-1162-69449839`
+- [Director of Human Resources and Director of Health & Human Services Agency (HHSA) request adoption of a Resolution amending the Table and Index of Classes and a](matter-2022-09-13-22-1647-b9ae26fc-0ffe2f52.md) `matter:2022-09-13-22-1647-b9ae26fc`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-03-08-6l-049f4191-0ffeb0e2.md) `matter:2016-03-08-6l-049f4191`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-06-07-6n-7b4e144c-0f6ad2a5.md) `matter:2016-06-07-6n-7b4e144c`
+- [Director of Public Works requests approval of and authorization for the Chair to sign an agreement with the Napa County Resource Conservation District for a max](matter-2015-02-03-6b-44f8db18-0f8999f3.md) `matter:2015-02-03-6b-44f8db18`
+- [Director of Public Works requests the following actions regarding the 2024 Annual County Bridge Repairs Project (4/5 vote required): 1. Approval to create a new](matter-2023-11-28-23-1933-a1055e62-0f3e34d8.md) `matter:2023-11-28-23-1933-a1055e62`
+- [Director of the IHSS Public Authority requests adoption of a resolution to amended In-Home Supportive Services Public Authority bylaws.](matter-2022-01-11-21-1408-5a73797b-0fbade01.md) `matter:2022-01-11-21-1408-5a73797b`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance document that authorizes the District ](matter-2021-09-28-21-841-f6f4b43e-0fd18dd8.md) `matter:2021-09-28-21-841-f6f4b43e`
+- [matter:2016-06-21-3A](matter-2016-06-21-3a-0fe0bb8c.md) `matter:2016-06-21-3A`
+- [matter:2016-07-12-9F](matter-2016-07-12-9f-0f349a3c.md) `matter:2016-07-12-9F`
+- [matter:2017-01-24-6D](matter-2017-01-24-6d-0f89bf10.md) `matter:2017-01-24-6D`
+- [matter:2017-05-16-6S](matter-2017-05-16-6s-0fe4b24b.md) `matter:2017-05-16-6S`
+- [matter:2017-06-12-9A](matter-2017-06-12-9a-0f5a4166.md) `matter:2017-06-12-9A`
+- [matter:2017-06-20-6CC](matter-2017-06-20-6cc-0fddf216.md) `matter:2017-06-20-6CC`
+- [matter:2017-08-01-6A](matter-2017-08-01-6a-0f062e0a.md) `matter:2017-08-01-6A`
+- [matter:2017-10-06-6B](matter-2017-10-06-6b-0f334fa1.md) `matter:2017-10-06-6B`
+- [matter:2018-08-14-6L](matter-2018-08-14-6l-0f4e5577.md) `matter:2018-08-14-6L`
+- [matter:2019-04-16-6E](matter-2019-04-16-6e-0f09870a.md) `matter:2019-04-16-6E`
+- [matter:2019-09-24-6G](matter-2019-09-24-6g-0f46c397.md) `matter:2019-09-24-6G`
+- [matter:2020-12-08-6C](matter-2020-12-08-6c-0f4964ce.md) `matter:2020-12-08-6C`
+- [matter:2020-12-08-6Q](matter-2020-12-08-6q-0f7a4e71.md) `matter:2020-12-08-6Q`
+- [matter:2022-10-04-22-1497-5f6433dc](matter-2022-10-04-22-1497-5f6433dc-0fb2218a.md) `matter:2022-10-04-22-1497-5f6433dc`
+- [matter:2022-11-08-22-1981-9281b497](matter-2022-11-08-22-1981-9281b497-0fc65ed7.md) `matter:2022-11-08-22-1981-9281b497`
+- [matter:2023-04-18-23-0533-64dc81d0](matter-2023-04-18-23-0533-64dc81d0-0f2cf328.md) `matter:2023-04-18-23-0533-64dc81d0`
+- [matter:2023-06-27-23-1108](matter-2023-06-27-23-1108-0f78d33e.md) `matter:2023-06-27-23-1108`
+- [matter:2023-12-05-23-1939-854b9bce](matter-2023-12-05-23-1939-854b9bce-0fba4202.md) `matter:2023-12-05-23-1939-854b9bce`
+- [matter:2026-03-10-26-303](matter-2026-03-10-26-303-0f01219b.md) `matter:2026-03-10-26-303`
+- [Presentation of a proclamation to Pete Richmond, named the 2019 Grower of the Year by the Napa Valley Grapegrowers.](matter-2019-05-14-4a-9a9d04dc-0f507358.md) `matter:2019-05-14-4a-9a9d04dc`
+- [PUBLIC HEARING 1. Open Fiscal Year 2023-2024 Budget Hearings. 2. Receive staff’s presentation and accept public testimony on the attached budgets, including pol](matter-2023-06-13-23-0655-7fbfa243-0f33d974.md) `matter:2023-06-13-23-0655-7fbfa243`
+- [PUBLIC HEARING 9:30 AM Director of Housing and Homeless Services requests the following relating to County Service Area No. 4 (CSA 4) - Farmworker Housing: 1. O](matter-2022-07-12-22-1276-a88b4692-0ff1675e.md) `matter:2022-07-12-22-1276-a88b4692`
+- [Update of Citywide User Fees](matter-2014-07-22-hist-10324-3b873721-0fb77835.md) `matter:2014-07-22-hist-10324-3b873721`

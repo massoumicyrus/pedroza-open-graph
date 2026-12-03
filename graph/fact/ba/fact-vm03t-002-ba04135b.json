@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:vm03t-002",
+ "type": "fact",
+ "name": "A2_fund_to_pedroza_two_filing_join",
+ "md": "graph/fact/ba/fact-vm03t-002-ba04135b.md",
+ "json": "graph/fact/ba/fact-vm03t-002-ba04135b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ba/fact-vm03t-002-ba04135b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY (filing-based); disproof pending VM 04",
+  "id": "fact:vm03t-002",
+  "name": "A2_fund_to_pedroza_two_filing_join",
+  "observed_at": "2026-11-10",
+  "predicate": "A2_fund_to_pedroza_two_filing_join",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20974",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "The Fund Schedule D (period ending 2020-01-18) and Pedroza Schedule A (2020-01-10, FPPC 1416219) record the same $5,000 contribution from opposite sides - PRIMARY. Disproof gate: VM 04 pending.",
+  "src": "VM 03 money-branch traversal, 2026-11-10 (traversal-money-branch.md)",
+  "subject": "committee:1416219",
+  "text": "The Fund Schedule D (period ending 2020-01-18) and Pedroza Schedule A (2020-01-10, FPPC 1416219) record the same $5,000 contribution from opposite sides - PRIMARY. Disproof gate: VM 04 pending.",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-10",
+   "grade": "PRIMARY (filing-based); disproof pending VM 04",
+   "id": "vm03t-002",
+   "object": "The Fund Schedule D (period ending 2020-01-18) and Pedroza Schedule A (2020-01-10, FPPC 1416219) record the same $5,000 contribution from opposite sides - PRIMARY. Disproof gate: VM 04 pending.",
+   "predicate": "A2_fund_to_pedroza_two_filing_join",
+   "source": "VM 03 money-branch traversal, 2026-11-10 (traversal-money-branch.md)",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:20e43675251317a93b4cd2a5d1ab3c049e4dbf111f88f96381692851182b331c",
+     "evidence_status": "PRIMARY (filing-based); disproof pending VM 04"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

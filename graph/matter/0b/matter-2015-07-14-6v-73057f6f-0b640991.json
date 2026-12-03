@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-6v-73057f6f",
+ "type": "matter",
+ "name": "County Executive Officer requests appointment of Brian McBride to the Napa County Measure A Financial Oversight Committee (FOC) representing the City of Calisto",
+ "md": "graph/matter/0b/matter-2015-07-14-6v-73057f6f-0b640991.md",
+ "json": "graph/matter/0b/matter-2015-07-14-6v-73057f6f-0b640991.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/0b/matter-2015-07-14-6v-73057f6f-0b640991.json",
+ "aliases": [
+  "matter:2015-07-14-6V"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-6v-73057f6f",
+  "kind": "matter",
+  "name": "County Executive Officer requests appointment of Brian McBride to the Napa County Measure A Financial Oversight Committee (FOC) representing the City of Calistoga with the term of office to commence i",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "6V",
+   "merged_alias_ids": [
+    "matter:2015-07-14-6V"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:13003",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3ed0a6242a7af6329fce8af3170a822e78a2004a8764c89471c77fc587a30f9c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00257",
+     "name": "board_action_recorded",
+     "path": "graph/fact/e1/fact-r2evote-00257-e1daee8e.json",
+     "edge_id": "edge:1f32244ef6badb8509b11c09796f21d2911713bb051b92d89ef013d24c2a8cf5",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00258",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/07/fact-r2evote-00258-0778c3bf.json",
+     "edge_id": "edge:9b3230c8984e21c24adb63179558d28c36c7220a311c19c183385cbd294152a3",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:5dbff3dc151fe011f9ec90e070e938d120658aa6998084353c1b839688a8818d",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:521539136a5c84a2802130fc32af54b125b4591f14259bb1e96de9735b640e8e",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

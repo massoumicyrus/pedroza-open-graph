@@ -1,0 +1,51 @@
+# adjacent_parcels_gis_touches_r2
+
+`fact:R2ELAND-00724` · type `fact` · [JSON](fact-r2eland-00724-fe7c44f2.json)
+
+## Record
+
+- **id**: fact:R2ELAND-00724
+- **type**: fact
+- **name**: adjacent_parcels_gis_touches_r2
+- **text**: 032-550-021, 032-550-022, 032-550-023, 032-550-025, 032-550-031
+- **quote**: 032-550-021, 032-550-022, 032-550-023, 032-550-025, 032-550-031
+- **src**: https://gis.napacounty.gov/arcgis/rest/services/Hosted/Parcels_Public/FeatureServer/0 | live spatial query 2026-11-16, esriSpatialRelTouches on Parcels_Public
+- **evidence_status**: RECORD
+- **observed_at**: 
+- **predicate**: adjacent_parcels_gis_touches_r2
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "facts.jsonl:11668",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+ }
+]
+```
+
+- **subject**: parcel:032-550-024
+- **visibility**: public
+
+- **value**: 
+
+```json
+{
+ "date": "",
+ "grade": "RECORD",
+ "id": "R2ELAND-00724",
+ "object": "032-550-021, 032-550-022, 032-550-023, 032-550-025, 032-550-031",
+ "predicate": "adjacent_parcels_gis_touches_r2",
+ "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Parcels_Public/FeatureServer/0 | live spatial query 2026-11-16, esriSpatialRelTouches on Parcels_Public",
+ "subject": "parcel:032-550-024"
+}
+```
+
+
+## Links out (this → other)
+
+**about** (1)
+
+- [parcel:032-550-024](../../parcel/parcel-032-550-024-ea1cc043.md) `parcel:032-550-024`
+

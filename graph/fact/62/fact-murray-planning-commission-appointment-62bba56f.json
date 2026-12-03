@@ -1,0 +1,96 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:murray:planning-commission-appointment",
+ "type": "fact",
+ "name": "Earlier summary of Murray’s September 2023 county appointment",
+ "md": "graph/fact/62/fact-murray-planning-commission-appointment-62bba56f.md",
+ "json": "graph/fact/62/fact-murray-planning-commission-appointment-62bba56f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/62/fact-murray-planning-commission-appointment-62bba56f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "superseded_in_part: the September 2023 appointment was to the County Assessment Appeals Board, not a County Planning Commission",
+  "id": "fact:murray:planning-commission-appointment",
+  "name": "Earlier summary of Murray’s September 2023 county appointment",
+  "next_term": "historical record; use fact:murray:assessment-appeals-board-tenure",
+  "provenance": [
+   {
+    "locator": "Planning Commission appointment item",
+    "source_id": "source:murray:appointment2018"
+   },
+   {
+    "locator": "item 23-1658",
+    "source_id": "source:murray:appointment2023"
+   }
+  ],
+  "reappointment": "2023-09-26",
+  "status": "superseded_by_primary_assessment_appeals_board_records",
+  "superseded_by": "fact:murray:assessment-appeals-board-tenure",
+  "term_scheduled_through": "2026-09-07",
+  "title": "Earlier summary of Murray’s September 2023 county appointment",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-MICHAEL-ALAN-MURRAY",
+     "name": "Michael A. Murray",
+     "path": "graph/person/3a/ent-person-michael-alan-murray-3ad58db1.json",
+     "edge_id": "edge:e2cc7f9b08d9500e1f20914a39863caba4bbd2616face4688f531c51914c6e8c",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:ced90757af00a3c404fb2e024afc367b02eb0f3f7a7bcfe7e6ee287ea54e9e7e",
+     "evidence_status": null
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "doc:ace2d39aecb46dcc960d549e7ff90f8d23cb0a522e06dad5123414bc11476057",
+     "name": "Napa County Board of Supervisors minutes, July 10, 2018",
+     "path": "graph/document/f5/doc-ace2d39aecb46dcc960d549e7ff90f8d23cb0a522e06dad5123414bc-f532d360.json",
+     "edge_id": "edge:5f3f957d2be34dca2455bc7ac1e60b582b2b3ce051aa20daaca07675b2678d59",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "doc:ad4d8b662c1149eb8cb3c61f54c9576dc3db09a0b65f3658779a0df78a80e557",
+     "name": "Napa County Board of Supervisors minutes, September 26, 2023",
+     "path": "graph/document/c0/doc-ad4d8b662c1149eb8cb3c61f54c9576dc3db09a0b65f3658779a0df7-c0a041ff.json",
+     "edge_id": "edge:f5051b83aead7dcd468f81d6c46345a38839b1ae28bec651e9f329c4c856a295",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:085d68022024f63a44bcfc5acbcd8b7fef05cabf7081761f4c5baa6ab64807aa",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

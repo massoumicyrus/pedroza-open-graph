@@ -1,0 +1,63 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "operator:2800873",
+ "type": "operator",
+ "name": "operator:2800873",
+ "md": "graph/operator/operator-2800873-87d9276c.md",
+ "json": "graph/operator/operator-2800873-87d9276c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/operator/operator-2800873-87d9276c.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "operator:2800873",
+  "kind": "operator",
+  "name": "operator:2800873",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:3316",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "operator",
+  "visibility": "public"
+ },
+ "out": {
+  "operates_site_under_calag_permit": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:8E-1-GALLO-STAGECOACH-VINEYARDS",
+     "name": "site:8E-1-GALLO-STAGECOACH-VINEYARDS",
+     "path": "graph/site/site-8e-1-gallo-stagecoach-vineyards-d097cb56.json",
+     "edge_id": "edge:2dcd41f25fba9940653f37ff53f93bd5a6d3aa3242c92fbac031831c3a82f795",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:EPERM-0682",
+     "name": "operator_permit_history_summary",
+     "path": "graph/fact/bd/fact-eperm-0682-bdc5988d.json",
+     "edge_id": "edge:68e1ed66420bb9f8924f9153c9fb00dd962a99ac8b82b8e0018ce2cedcc467c1",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "fact:R2EPERM-00511",
+     "name": "calag_operator_history_summary",
+     "path": "graph/fact/f9/fact-r2eperm-00511-f9ccf3d8.json",
+     "edge_id": "edge:cb7823fcecd230380382979594d1a345d38396ac32e5f58440576f2cef98add9",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ }
+}

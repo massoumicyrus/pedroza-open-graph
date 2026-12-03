@@ -1,0 +1,143 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:eecf6d8d94041a68",
+ "type": "fact",
+ "name": "MTC's July 9, 2024 news page identifies Alfredo Pedroza as the serving MTC chair when quoting his statement that the commission is most effective when",
+ "md": "graph/fact/92/fact-eecf6d8d94041a68-9217861c.md",
+ "json": "graph/fact/92/fact-eecf6d8d94041a68-9217861c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/92/fact-eecf6d8d94041a68-9217861c.json",
+ "aliases": [],
+ "record": {
+  "about": "ENT-PERSON-PEDROZA",
+  "evidence_status": "verified_primary_record_with_bounded_historical_search",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:00:14.247Z",
+    "previous_hash": "75f8733160794932c931653d7f01dabc8a8604dd799233a0c6e961efe46c23bd",
+    "reason": "Reconcile canonical statement and evidence scope against original source or retained source limits."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:19:46.593Z",
+    "previous_hash": "91a1637395fde74c4bfe5cc3e3935ac1dacbb02e6f41815763080892b6f25c01",
+    "reason": "Keep the displayed canonical name consistent with its corrected statement."
+   }
+  ],
+  "id": "fact:eecf6d8d94041a68",
+  "locator": "mtc.ca.gov news release 2024-07-09; MASTER-stories.tsv; canonical-facts.jsonl",
+  "name": "MTC's July 9, 2024 news page identifies Alfredo Pedroza as the serving MTC chair when quoting his statement that the commission is most effective when",
+  "observed_at": "2026-11-11T07:35:00.000Z",
+  "predicate": "mtc_chair_statement",
+  "provenance": [
+   {
+    "locator": "records/fact:eecf6d8d94041a68",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:eecf6d8d94041a68",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "reconciliation": {
+   "checked_at": "2026-11-16T06:00:12.505Z",
+   "note": "The page's publication date is July 9; its account describes a June 12 meeting. Do not treat the publication date as a proven quotation date.",
+   "source_url": "https://mtc.ca.gov/news/select-committee-eyes-consensus-bay-area-transportation-priorities"
+  },
+  "source_date": "2024-07-09",
+  "source_ids": [
+   "page:https://mtc.ca.gov/"
+  ],
+  "source_versions": {
+   "archive-v8": "sha256:6e3cc7ccc15ca434260a25046f867258cee18b6ed3e1fd5ba3ee7ef4fb7b6b6f",
+   "build-v9": "sha256:6e3cc7ccc15ca434260a25046f867258cee18b6ed3e1fd5ba3ee7ef4fb7b6b6f"
+  },
+  "src": "https://mtc.ca.gov/",
+  "subject": "ENT-PERSON-PEDROZA",
+  "text": "MTC's July 9, 2024 news page identifies Alfredo Pedroza as the serving MTC chair when quoting his statement that the commission is most effective when united. He had been elected chair in February 2021. The older corpus search reported no matching Pedroza-posted X/Twitter statement within its stated 141-story and 2,125-extraction scope; it does not establish an exhaustive or current absence.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:bf8010e296c711ea12f9ba15e47b6940de60924b2b6e5a4637e19b6bb9091c99",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:928ecf95781010fce1f6c4f87fd3f7d17d46ba611b02ca22beb174f338f26328",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:6e3cc7ccc15ca434260a25046f867258cee18b6ed3e1fd5ba3ee7ef4fb7b6b6f",
+     "name": "Source content 6e3cc7ccc15c",
+     "path": "graph/source_content/b8/sha256-6e3cc7ccc15ca434260a25046f867258cee18b6ed3e1fd5ba3ee7-b8ea0a69.json",
+     "edge_id": "edge:728ea14ff4d7d8033ae163c466d5c8e13ad5fdee9f907a6738835f4b6f9a9d64",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "page:https://mtc.ca.gov/",
+     "name": "Metropolitan Transportation Commission",
+     "path": "graph/web_page/page-https-mtc-ca-gov-b73f1b23.json",
+     "edge_id": "edge:db5e77bf4278406a1830a5f3aeaf5b29c0153490989a256632848fa9d6bb0b44",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:26c911be9b7a3101c4cee2099591d6c43dabaf07335c8555dc841c4df61b6e32",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:pedroza-public-office-timeline",
+     "name": "From Napa City Council to county supervisor and MTC chair",
+     "path": "graph/article/article-pedroza-public-office-timeline-e6e477f6.json",
+     "edge_id": "edge:b1fcffb6fb7595b702aa0951750d5a41351635b5a349182c984fb65cd196a745",
+     "evidence_status": "verified_primary_record"
+    }
+   ]
+  }
+ }
+}

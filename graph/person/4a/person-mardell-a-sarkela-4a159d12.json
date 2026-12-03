@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:mardell-a-sarkela",
+ "type": "person",
+ "name": "Mardell A Sarkela",
+ "md": "graph/person/4a/person-mardell-a-sarkela-4a159d12.md",
+ "json": "graph/person/4a/person-mardell-a-sarkela-4a159d12.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/4a/person-mardell-a-sarkela-4a159d12.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:mardell-a-sarkela",
+  "kind": "person",
+  "name": "Mardell A Sarkela",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9918",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:marin-sanitary-service",
+     "name": "Marin Sanitary Service",
+     "path": "graph/company/company-marin-sanitary-service-e65dbeda.json",
+     "edge_id": "edge:450d504aee60b812421efcdba4caf14e5c3516c055afada6b6fae152ed50d4b6",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:marin-sanitary-service",
+     "name": "Marin Sanitary Service",
+     "path": "graph/company/company-marin-sanitary-service-e65dbeda.json",
+     "edge_id": "edge:10d18cea43143e07de966be77ccbc2743388a010b76b7fbf3cf97bb98ab89252",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01167",
+     "name": "registered_agent_of",
+     "path": "graph/fact/04/fact-eppl-01167-04bb58da.json",
+     "edge_id": "edge:0ffb0748fde9fdce0c255f13912c4e24a3a2e514979f830407b21863da101230",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01168",
+     "name": "officer_of",
+     "path": "graph/fact/e2/fact-eppl-01168-e2382589.json",
+     "edge_id": "edge:f52cf0f507a45b8283ef64f74be7ab59a7be9114485fb62e4b5c9bb6bb22cf78",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01169",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/5d/fact-eppl-01169-5d3573df.json",
+     "edge_id": "edge:3a3a7dc056d7a29bd3eaad678d7c2a0a8412e96bc057a8fb9817c9c316052fdd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1628",
+     "name": "registered_agent_of",
+     "path": "graph/fact/e4/fact-f-s1628-e4537c4a.json",
+     "edge_id": "edge:a1fb197a00f904dd61082847b137da25f71f58e14f932a9ce4212a109c53a8c1",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1633",
+     "name": "officer_of",
+     "path": "graph/fact/1d/fact-f-s1633-1d0ef035.json",
+     "edge_id": "edge:4a5e85ab6c41877cf280563b69e2dcc7e9166e608ce29d401362e235bf5a086a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

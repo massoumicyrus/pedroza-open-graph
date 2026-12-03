@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00726",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/27/fact-eppl-00726-2758b791.md",
+ "json": "graph/fact/27/fact-eppl-00726-2758b791.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/27/fact-eppl-00726-2758b791.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00726",
+  "name": "officer_of",
+  "observed_at": "1980-06-10",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9087",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:chappellet-winery",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0594 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/chappellet-winery-inc.ht",
+  "subject": "person:jack-daniels",
+  "text": "company:chappellet-winery",
+  "type": "fact",
+  "value": {
+   "date": "1980-06-10",
+   "grade": "SOURCED",
+   "id": "EPPL-00726",
+   "object": "company:chappellet-winery",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0594 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/chappellet-winery-inc.ht",
+   "subject": "person:jack-daniels"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:jack-daniels",
+     "name": "Jack Daniels",
+     "path": "graph/person/80/person-jack-daniels-80761e5e.json",
+     "edge_id": "edge:8fcf0a076f06d5301c7eed1c77ec08b2314b8a57bcb856404d09d2e51fa46a3e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

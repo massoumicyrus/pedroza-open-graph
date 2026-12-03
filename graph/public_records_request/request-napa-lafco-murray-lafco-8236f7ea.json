@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:napa-lafco:Murray-LAFCO",
+ "type": "public_records_request",
+ "name": "Public records request — Public service-area records for Napa solid waste franchises [Murray-LAFCO]",
+ "md": "graph/public_records_request/request-napa-lafco-murray-lafco-8236f7ea.md",
+ "json": "graph/public_records_request/request-napa-lafco-murray-lafco-8236f7ea.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-napa-lafco-murray-lafco-8236f7ea.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "Napa LAFCO",
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-16T07:52:39.286Z",
+  "events": [
+   {
+    "at": "2026-11-13T22:52:16.000Z",
+    "correspondence_id": "correspondence:gmail:1a1d71c947a2d884",
+    "source_id": "source:gmail:message:1a1d71c947a2d884",
+    "type": "outbound_message"
+   }
+  ],
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:54:55.336Z",
+    "previous_hash": "364e28593970752a40f75fe9df1904f54e1bc7e04c7f7c80f81cb4b4cff79c07",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:06:02.174Z",
+    "previous_hash": "b82b88e3cb95ab0f26aee2600d4f8186f37d96b9be7be5dc2ac142bceea86721",
+    "reason": "Complete the self-explaining owner request and agency request register."
+   }
+  ],
+  "id": "request:napa-lafco:Murray-LAFCO",
+  "latest_observed_state": "Sent — provider message observed; agency case number not evidenced",
+  "latest_status_at": "2026-11-13T22:52:16.000Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a1d71c947a2d884",
+  "latest_status_evidence_ids": [],
+  "original_text": [
+   {
+    "correspondence_id": "correspondence:gmail:1a1d71c947a2d884",
+    "source_id": "correspondence:gmail:1a1d71c947a2d884",
+    "verification": "Sent or received CC provider message observed; public_text is a privacy-filtered transcription"
+   }
+  ],
+  "provenance": [
+   {
+    "locator": "Observed sent message or agency receipt; source correspondence linked separately",
+    "source_id": "correspondence:gmail:1a1d71c947a2d884"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1d71c947a2d884",
+    "evidence_status": "source_reported",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "released_document_ids": [],
+  "request_label_kind": "requester_reference_not_agency_number",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_status": "original_sent_text_available",
+  "status_reconciled_at": "2026-11-16T07:54:55.151Z",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1d71c947a2d884"
+  ],
+  "submission_state": "sent_message_verified",
+  "title": "Public records request — Public service-area records for Napa solid waste franchises [Murray-LAFCO]",
+  "tracking_id": "Murray-LAFCO",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:1985b2838dd9b2879ac06d09a0852abf07792a552d304fb3cfe63ec5d3832a21",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1d71c947a2d884",
+     "name": "Public records request — Public service-area records for Napa solid waste franchises [Murray-LAFCO]",
+     "path": "graph/outbound_message/correspondence-gmail-1a1d71c947a2d884-13432ad3.json",
+     "edge_id": "edge:7ecfc38f042f8319fb9e84b893f6fd88f4cf4cf716dd72385ddcec35c53c5b02",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:43a7c14bd2fd10ca7acda894e6bb72a36f8e11f5fbb324d9a87f03e00c01c600",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

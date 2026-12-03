@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0459",
+ "type": "fact",
+ "name": "sos_status",
+ "md": "graph/fact/3a/fact-eorg-0459-3a2d25ac.md",
+ "json": "graph/fact/3a/fact-eorg-0459-3a2d25ac.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/3a/fact-eorg-0459-3a2d25ac.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0459",
+  "name": "sos_status",
+  "observed_at": "",
+  "predicate": "sos_status",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5069",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Active",
+  "src": "https://www.bizapedia.com/the-model-bakery-llc.html | objects.jsonl id=company:model-bakery props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:model-bakery",
+  "text": "Active",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0459",
+   "object": "Active",
+   "predicate": "sos_status",
+   "source": "https://www.bizapedia.com/the-model-bakery-llc.html | objects.jsonl id=company:model-bakery props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:model-bakery"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:model-bakery",
+     "name": "Model Bakery",
+     "path": "graph/company/company-model-bakery-5960e6c2.json",
+     "edge_id": "edge:721d0990c5437cf2a620b468f56b8499fefe280197492e651bf9bb1d84edb21f",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

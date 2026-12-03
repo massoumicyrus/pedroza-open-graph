@@ -1,0 +1,52 @@
+# matter, group e4
+
+48 objects.
+
+- [2014 Byrne Justice Assistance Grant (JAG-Recovery Grant) - Budget Appropriation](matter-2014-07-22-hist-11017-97b364f2-e40963c0.md) `matter:2014-07-22-hist-11017-97b364f2`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2017-04-04-9d-cada615e-e43b7084.md) `matter:2017-04-04-9d-cada615e`
+- [Accept a donation in the amount of $1,200 from Pet Food Express to the Napa County Animal Shelter and sign a letter of appreciation. (Fiscal Impact: $1,200 reve](matter-2024-03-12-24-360-481220e9-e4536b18.md) `matter:2024-03-12-24-360-481220e9`
+- [Acting County Executive Officer, acting as the Director of Emergency Services, requests adoption of a Resolution continuing the State of Local Emergency due to ](matter-2022-08-09-22-505-661b681e-e41a226c.md) `matter:2022-08-09-22-505-661b681e`
+- [Adopt a resolution Approving the Transfer of Funds from the Capital Improvement Program Reserve to the General Fund](matter-2014-04-01-hist-10391-380ab7b4-e44646f7.md) `matter:2014-04-01-hist-10391-380ab7b4`
+- [Adopt a Resolution of the fiscal year 2024-25 recommended budget for Napa County Community Facilities District 2012-1 for the Milliken-Sarco-Tulocay Recycled Wa](matter-2024-06-25-24-1110-bf7bc510-e47bd45e.md) `matter:2024-06-25-24-1110-bf7bc510`
+- [Appointments to the Disability Access Board of Appeals](matter-2014-09-16-hist-11371-aac1ae4c-e4de2fc6.md) `matter:2014-09-16-hist-11371-aac1ae4c`
+- [Approve a Budget Amendment to appropriate funding from the SB-1 Non-Operating Special Revenue Fund for the “Zinfandel Bridge Approach Scour Project.” (Fiscal Im](matter-2024-05-07-24-761-72a3afc3-e46da64b.md) `matter:2024-05-07-24-761-72a3afc3`
+- [Approve and authorize allocation of Board of Supervisors’ funds for non-profit support and community engagement event in Supervisorial District 3 on December 5,](matter-2024-12-03-24-2042-f97e48f5-e4ca5f3f.md) `matter:2024-12-03-24-2042-f97e48f5`
+- [Approve and authorize payment to Silverado Veterinary Hospital for an outstanding balance crossing multiple fiscal years from fiscal year 2019-20 through 2022-2](matter-2024-02-27-24-303-ce2ecfd3-e4cf87ea.md) `matter:2024-02-27-24-303-ce2ecfd3`
+- [Approve plans and specifications for the Water Supply Intake Utility Building Project, LB 24-01 and authorization to advertise for sealed bids and opening of th](matter-2024-08-06-24-1291-c3cb6817-e4a3e0c2.md) `matter:2024-08-06-24-1291-c3cb6817`
+- [Authorize submission of an application for an Active Transportation Infrastructure Investment Program (ATIIP) Grant; approve a Budget Amendment of $178,170; and](matter-2024-05-07-24-742-552d2a09-e4ff8bf0.md) `matter:2024-05-07-24-742-552d2a09`
+- [Chief Information Officer and County Executive Officer/Purchasing Agent request the following: Declare certain items of property, capital assets and non-capital](matter-2018-09-11-6k-b95e5303-e44f63e7.md) `matter:2018-09-11-6k-b95e5303`
+- [CLOSED SESSION: PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)Title: Director of Health & Human Services](matter-2020-10-20-15a-64fd6c08-e4c6c88b.md) `matter:2020-10-20-15a-64fd6c08`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 170924B, a Pro](matter-2023-04-04-23-0422-4c1573c3-e43087fb.md) `matter:2023-04-04-23-0422-4c1573c3`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-03-01-6a-88a96a8e-e431588e.md) `matter:2016-03-01-6a-88a96a8e`
+- [Director of Housing and Homeless Programs requests discussion and direction on proposed revisions to the Transaction Underwriting Guidelines for loans from the ](matter-2019-11-19-10b-8aa96254-e4213a48.md) `matter:2019-11-19-10b-8aa96254`
+- [Director of Human Resources will provide an update on a personnel investigation regarding a breach of confidentiality.](matter-2022-11-08-22-2028-99f21303-e4f68b1c.md) `matter:2022-11-08-22-2028-99f21303`
+- [Director of Library Services and Community Outreach requests the following: 1. Acceptance of a $60,000 donation from Friends of the Napa Library to support gues](matter-2023-12-19-23-1980-ede6375e-e441f9a4.md) `matter:2023-12-19-23-1980-ede6375e`
+- [Director of Public Works requests acceptance of donation of $2,250 in scholarships for dog training provided by Good Pup from Best Friends Animal Society to the](matter-2023-08-22-23-1438-6d6fb8ed-e4b4d478.md) `matter:2023-08-22-23-1438-6d6fb8ed`
+- [Director of Public Works requests adoption of a resolution establishing no parking restrictions as follows: 1. No Parking -Tow Away zones on both sides of Las P](matter-2021-08-17-21-789-a3d6dc1d-e48573fb.md) `matter:2021-08-17-21-789-a3d6dc1d`
+- [Director of Public Works requests approval of a Budget Transfer for the following actions to reconstruct and improve 4.9 miles of Berryessa Knoxville Road (4/5 ](matter-2022-01-04-21-1331-c2bdba01-e4d70dd1.md) `matter:2022-01-04-21-1331-c2bdba01`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-08-09-6n-0520a4fc-e4b4333b.md) `matter:2016-08-09-6n-0520a4fc`
+- [Director of Public Works requests approval of Budget Transfer No. DPW009 increasing appropriations in the Property Management budget capital asset (Equipment) a](matter-2016-10-04-6r-c75971e4-e4fbf94d.md) `matter:2016-10-04-6r-c75971e4`
+- [matter:2015-06-16-6g-fe0d1cc8](matter-2015-06-16-6g-fe0d1cc8-e46e7858.md) `matter:2015-06-16-6g-fe0d1cc8`
+- [matter:2015-09-15-9D](matter-2015-09-15-9d-e4104e27.md) `matter:2015-09-15-9D`
+- [matter:2017-02-07-6I](matter-2017-02-07-6i-e4faa001.md) `matter:2017-02-07-6I`
+- [matter:2017-07-18-6N](matter-2017-07-18-6n-e4725377.md) `matter:2017-07-18-6N`
+- [matter:2017-08-01-6H](matter-2017-08-01-6h-e461f907.md) `matter:2017-08-01-6H`
+- [matter:2018-06-19-6c-da3eb575](matter-2018-06-19-6c-da3eb575-e4a4d5af.md) `matter:2018-06-19-6c-da3eb575`
+- [matter:2019-05-14-6I](matter-2019-05-14-6i-e4ed5cd6.md) `matter:2019-05-14-6I`
+- [matter:2019-10-15-6L](matter-2019-10-15-6l-e4915864.md) `matter:2019-10-15-6L`
+- [matter:2019-10-22-6O](matter-2019-10-22-6o-e47735a8.md) `matter:2019-10-22-6O`
+- [matter:2019-11-12-6H](matter-2019-11-12-6h-e46186e8.md) `matter:2019-11-12-6H`
+- [matter:2019-12-10-6W](matter-2019-12-10-6w-e4956a00.md) `matter:2019-12-10-6W`
+- [matter:2020-01-07-6D](matter-2020-01-07-6d-e4044962.md) `matter:2020-01-07-6D`
+- [matter:2020-06-09-6W](matter-2020-06-09-6w-e4ad7ed0.md) `matter:2020-06-09-6W`
+- [matter:2020-07-28-9D](matter-2020-07-28-9d-e4f2fa50.md) `matter:2020-07-28-9D`
+- [matter:2020-12-08-6U](matter-2020-12-08-6u-e4f38c33.md) `matter:2020-12-08-6U`
+- [matter:2021-08-10-21-629](matter-2021-08-10-21-629-e4c2ebfe.md) `matter:2021-08-10-21-629`
+- [matter:2022-07-26-22-1409-41252f24](matter-2022-07-26-22-1409-41252f24-e4beca3c.md) `matter:2022-07-26-22-1409-41252f24`
+- [matter:2024-06-24-24-1045-cb4ae392](matter-2024-06-24-24-1045-cb4ae392-e4705d3d.md) `matter:2024-06-24-24-1045-cb4ae392`
+- [matter:2024-06-25-24-1131-4f65a1ca](matter-2024-06-25-24-1131-4f65a1ca-e46f6a1e.md) `matter:2024-06-25-24-1131-4f65a1ca`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2015-09-22-9a-a9b5786c-e4bd458b.md) `matter:2015-09-22-9a-a9b5786c`
+- [Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (See NBRID Minutes).](matter-2016-06-14-9l-c9db7286-e48f37f2.md) `matter:2016-06-14-9l-c9db7286`
+- [Second reading and adoption of an ordinance to amend Chapter 8.10 (Medical Marijuana Cultivation) to ensure consistency with state law and to allow outdoor cult](matter-2018-07-10-6bb-9f9b4a70-e42cd3cc.md) `matter:2018-07-10-6bb-9f9b4a70`
+- [Sheriff requests the following actions relating to the Department of Parks and Recreation, Division of Boating and Waterways Grant Agreement C18L0612 for the pu](matter-2018-08-28-6b-44aa03c7-e465d031.md) `matter:2018-08-28-6b-44aa03c7`
+- [SUPPLEMENTAL ITEM PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer](matter-2022-07-26-22-1502-b634dbaa-e4919f19.md) `matter:2022-07-26-22-1502-b634dbaa`

@@ -1,0 +1,45 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:provechowines-com",
+ "type": "organization",
+ "name": "provechowines.com",
+ "md": "graph/organization/1c/org-provechowines-com-1c113ee9.md",
+ "json": "graph/organization/1c/org-provechowines-com-1c113ee9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/1c/org-provechowines-com-1c113ee9.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:provechowines-com",
+  "kind": "organization",
+  "name": "provechowines.com",
+  "props": {
+   "cluster": "provecho",
+   "role_in_network": "Provecho's live sales website (domain registered Apr 10, 2026 — after the round-1 sweep). Offers the 2023 Cabernet by email order only, to Alfredo@apedroza.com, signed 'La Familia Pedroza'; no cart, no payment processor, no license number displayed (Lane A, snapshot saved in its lane folder)."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1991",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "sells_via": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:provecho-wine-company-llc",
+     "name": "Provecho Wine Company LLC",
+     "path": "graph/organization/74/org-provecho-wine-company-llc-74d5612a.json",
+     "edge_id": "edge:09f221e28485f0f58c790c0317923325bc50e5772a7e8200c67439c8bd735b26",
+     "evidence_status": "sourced — the company's own site, snapshot saved"
+    }
+   ]
+  }
+ }
+}

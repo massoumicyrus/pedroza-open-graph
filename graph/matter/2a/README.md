@@ -1,0 +1,44 @@
+# matter, group 2a
+
+40 objects.
+
+- [9:30 AM Recess to the Napa County Housing Authority (NCHA) meeting (see NCHA Minutes)](matter-2020-12-15-9b-5c69f752-2a325c22.md) `matter:2020-12-15-9b-5c69f752`
+- [Approve and authorize Amendment No. 1 to Agreement No. 230307B with Department of Health Care Services (DHCS) to incorporate revised exhibits to the Medi-Cal Me](matter-2024-05-07-24-690-7de12966-2aecf238.md) `matter:2024-05-07-24-690-7de12966`
+- [Auditor-Controller requests adoption of a Resolution establishing the Fiscal Year 2023-24 appropriation limit and estimated revenue subject to the limit for the](matter-2023-09-26-23-1380-34acda59-2a2ae02e.md) `matter:2023-09-26-23-1380-34acda59`
+- [Auditor-Controller requests the Board to approve and instruct the Clerk of the Board to file the Internal Audit Plan for Fiscal Year 2022-2023, and to accept In](matter-2022-07-26-22-1263-6de735c7-2a6f58a0.md) `matter:2022-07-26-22-1263-6de735c7`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 2344 Old Sonoma Road, Napa, California Agency Negotiator: Steve Lederer, Di](matter-2017-12-19-15a-2422fa4b-2ab7e943.md) `matter:2017-12-19-15a-2422fa4b`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 876 and 933 Water Street, Napa, California (APN 003-242-001) Agency Negotia](matter-2017-04-18-15b-1dbc758d-2a42b52d.md) `matter:2017-04-18-15b-1dbc758d`
+- [County Executive Officer and Emergency Services Officer request approval of and authorization for the Chair to sign Agreement No. 220213B with Nixle, LLC for a ](matter-2021-12-07-21-1313-ca39a5a9-2a7e3515.md) `matter:2021-12-07-21-1313-ca39a5a9`
+- [County Executive Officer requests adoption of a resolution, pursuant to Section 9314 of the Public Resources Code, to reappoint Ashley Anderson Bennett, Rainer ](matter-2021-05-04-21-107-b0263cf8-2a52d815.md) `matter:2021-05-04-21-107-b0263cf8`
+- [County Executive Officer, on behalf of the Legislative Subcommittee, requests approval of and authorization for the Chair to communicate to the Legislature and ](matter-2018-04-10-9a-4760dae1-2abf6994.md) `matter:2018-04-10-9a-4760dae1`
+- [Director of Housing and Intergovernmental Affairs and](matter-2016-03-22-6y-166b2222-2aadd431.md) `matter:2016-03-22-6y-166b2222`
+- [Director of Human Resources requests adoption of a Resolution approving an adjustment to the Chief Deputy District Attorney classification, effective December 2](matter-2023-02-28-23-0296-4f4b5eb3-2aba3ea4.md) `matter:2023-02-28-23-0296-4f4b5eb3`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution amending Napa County Policy Manual, Part I: Section 12C, "Maintain S](matter-2021-06-15-21-560-85fb83db-2ac52f6c.md) `matter:2021-06-15-21-560-85fb83db`
+- [Director of Public Works requests adoption of a resolution authorizing submittal of an application and all necessary forms to the Local Agency Formation Commiss](matter-2016-10-04-6s-2a29e6ca-2a6036dc.md) `matter:2016-10-04-6s-2a29e6ca`
+- [Director of Public Works requests the following actions related to implementation of the Napa River Oakville to Oak Knoll (OVOK) Restoration Project Group D: Ad](matter-2020-05-05-6r-f382657d-2abf14c0.md) `matter:2020-05-05-6r-f382657d`
+- [Director of Public Works requests the following actions related to the acceptance of donations to the Napa County Animal Shelter: Acceptance of a donation in th](matter-2016-04-19-6x-2136e066-2a233548.md) `matter:2016-04-19-6x-2136e066`
+- [Federal Funding for Napa River/Napa Creek Flood Protection Project](matter-2014-02-18-hist-10030-720efbc6-2afae8a5.md) `matter:2014-02-18-hist-10030-720efbc6`
+- [Interim County Executive Officer requests approval of the following Napa County Arts and Culture Advisory Committee grant award recommendations and authorizatio](matter-2023-07-18-23-1195-c2ee3f63-2ab391e1.md) `matter:2023-07-18-23-1195-c2ee3f63`
+- [matter:2015-08-25-9B](matter-2015-08-25-9b-2a422f7f.md) `matter:2015-08-25-9B`
+- [matter:2017-02-07-6C](matter-2017-02-07-6c-2a4cb16e.md) `matter:2017-02-07-6C`
+- [matter:2017-06-20-6B](matter-2017-06-20-6b-2a1e07c8.md) `matter:2017-06-20-6B`
+- [matter:2017-07-11-6Q](matter-2017-07-11-6q-2a226049.md) `matter:2017-07-11-6Q`
+- [matter:2018-03-20-6W](matter-2018-03-20-6w-2a7c9432.md) `matter:2018-03-20-6W`
+- [matter:2018-05-22-6Q](matter-2018-05-22-6q-2a076d79.md) `matter:2018-05-22-6Q`
+- [matter:2018-08-14-6H](matter-2018-08-14-6h-2ac3174c.md) `matter:2018-08-14-6H`
+- [matter:2019-03-12-6C](matter-2019-03-12-6c-2a91296d.md) `matter:2019-03-12-6C`
+- [matter:2019-04-16-6C](matter-2019-04-16-6c-2a15d684.md) `matter:2019-04-16-6C`
+- [matter:2019-06-04-6O](matter-2019-06-04-6o-2a41bd9e.md) `matter:2019-06-04-6O`
+- [matter:2019-06-18-6B](matter-2019-06-18-6b-2af8f912.md) `matter:2019-06-18-6B`
+- [matter:2019-08-20-6AA](matter-2019-08-20-6aa-2acf05f1.md) `matter:2019-08-20-6AA`
+- [matter:2020-12-15-6D](matter-2020-12-15-6d-2aa932f5.md) `matter:2020-12-15-6D`
+- [matter:2023-04-18-23-0676](matter-2023-04-18-23-0676-2a2fb0f3.md) `matter:2023-04-18-23-0676`
+- [matter:2023-06-06-23-0587-bd761b3e](matter-2023-06-06-23-0587-bd761b3e-2a17dd5d.md) `matter:2023-06-06-23-0587-bd761b3e`
+- [matter:2023-07-18-23-1115](matter-2023-07-18-23-1115-2a00a28e.md) `matter:2023-07-18-23-1115`
+- [matter:2023-12-19-23-2017-f3de3391](matter-2023-12-19-23-2017-f3de3391-2a1ee173.md) `matter:2023-12-19-23-2017-f3de3391`
+- [matter:2024-01-09-24-51-4f4e854e](matter-2024-01-09-24-51-4f4e854e-2a9c2769.md) `matter:2024-01-09-24-51-4f4e854e`
+- [Presentation of a proclamation to be received by Napa County Sheriff Oscar Ortiz, designating May 14-20, 2023 as “Police Week” in Napa County.](matter-2023-05-16-23-0859-83f31686-2ab7429b.md) `matter:2023-05-16-23-0859-83f31686`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2017-10-06-15a-00560cf4-2a30a080.md) `matter:2017-10-06-15a-00560cf4`
+- [PUBLIC HEARING 2:30 PM - TRUTH Act Interim County Executive Officer requests the Board of Supervisors hold a community forum pursuant to a requirement of the Tr](matter-2023-07-18-23-0463-04dda9df-2aa4f11f.md) `matter:2023-07-18-23-0463-04dda9df`
+- [PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the County Service Area No. 4 (CSA No. 4) - Farm](matter-2022-06-21-22-1166-13f159a3-2aa136b2.md) `matter:2022-06-21-22-1166-13f159a3`
+- [PUBLIC HEARING This is not a new item; it is clarification of an existing item (please note the added bold wording below). Consideration and possible action reg](matter-2015-08-25-9e-9b97c3a0-2ab9da6b.md) `matter:2015-08-25-9e-9b97c3a0`

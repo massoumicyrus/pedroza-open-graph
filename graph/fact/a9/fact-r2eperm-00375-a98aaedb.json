@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00375",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/a9/fact-r2eperm-00375-a98aaedb.md",
+ "json": "graph/fact/a9/fact-r2eperm-00375-a98aaedb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a9/fact-r2eperm-00375-a98aaedb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00375",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13023",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 11A-3 NAPA VALLEY FARM AND RANCH; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 107 ACRES; geometry calc_acres 114.20263236; crop GRAPE, WINE; location 1310 BENNETT LANE; permit_num_site_id 280050111A-3; pk_permit 1303504; pk_site_id 14829244; version rows in service for this site: 10",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='11A-3' (latest of 10 version rows, live fetch 2026-11-16)",
+  "subject": "site:11A-3-NAPA-VALLEY-FARM-AND-RANCH",
+  "text": "site 11A-3 NAPA VALLEY FARM AND RANCH; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 107 ACRES; geometry calc_acres 114.20263236; crop GRAPE, WINE; location 1310 BENNETT LANE; permit_num_site_id 280050111A-3; pk_permit 1303504; pk_site_id 14829244; version rows in service for this site: 10",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00375",
+   "object": "site 11A-3 NAPA VALLEY FARM AND RANCH; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 107 ACRES; geometry calc_acres 114.20263236; crop GRAPE, WINE; location 1310 BENNETT LANE; permit_num_site_id 280050111A-3; pk_permit 1303504; pk_site_id 14829244; version rows in service for this site: 10",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='11A-3' (latest of 10 version rows, live fetch 2026-11-16)",
+   "subject": "site:11A-3-NAPA-VALLEY-FARM-AND-RANCH"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:11A-3-NAPA-VALLEY-FARM-AND-RANCH",
+     "name": "site:11A-3-NAPA-VALLEY-FARM-AND-RANCH",
+     "path": "graph/site/site-11a-3-napa-valley-farm-and-ranch-ae429e37.json",
+     "edge_id": "edge:0f40d26f5d83ffc578f745f65311e402f6f271608e610ea164d487e1c13c4a8b",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

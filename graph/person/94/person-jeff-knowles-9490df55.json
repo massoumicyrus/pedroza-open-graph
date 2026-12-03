@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:jeff-knowles",
+ "type": "person",
+ "name": "Jeff Knowles",
+ "md": "graph/person/94/person-jeff-knowles-9490df55.md",
+ "json": "graph/person/94/person-jeff-knowles-9490df55.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/94/person-jeff-knowles-9490df55.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:jeff-knowles",
+  "kind": "person",
+  "name": "Jeff Knowles",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9605",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "business:alpha-omega-winery",
+     "name": "Alpha Omega Winery",
+     "path": "graph/business/business-alpha-omega-winery-ea3c4cdd.json",
+     "edge_id": "edge:a1b9c044f9ffe1e7679c8a677d007895376a18c7b9b2322d9c7f95e4d0a1d4ed",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00454",
+     "name": "member_of",
+     "path": "graph/fact/2d/fact-eppl-00454-2d56829e.json",
+     "edge_id": "edge:5f88721e496cf9dbbf0546f4cfb40eb7c90cd2502ca265faeb893b1eaeaac8d2",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00455",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/de/fact-eppl-00455-de81c615.json",
+     "edge_id": "edge:ebc9cec38a655c8110a28f98baf05f54f2234e858e5e01d302b8f6fdb03a9c29",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0146",
+     "name": "member_of",
+     "path": "graph/fact/76/fact-f-s0146-76170016.json",
+     "edge_id": "edge:d148fa81518d4a71e316a88e69d7ea0f7fe5687c14b2301588472b8bb2a12e71",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

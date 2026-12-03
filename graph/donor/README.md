@@ -1,0 +1,213 @@
+# Type: donor
+
+209 objects.
+
+- [Amizetta Vineyards Winery LLC](donor-amizetta-vineyards-winery-llc-ca58302f.md) `donor:amizetta-vineyards-winery-llc`
+- [AMR Holdings, Inc](donor-amr-holdings-inc-bed5b1c7.md) `donor:amr-holdings-inc`
+- [Antica (as printed)](donor-antica-4a0cd46b.md) `donor:antica`
+- [Antonio Castellucci](donor-antonio-castellucci-0d6548d0.md) `donor:antonio-castellucci`
+- [Barry Christian](donor-barry-christian-04ab278c.md) `donor:barry-christian`
+- [Betty Woolls](donor-betty-woolls-ab905892.md) `donor:betty-woolls`
+- [Bill Dodd for Senate 2020](donor-bill-dodd-for-senate-2020-6205b06c.md) `donor:bill-dodd-for-senate-2020`
+- [Bin to Bottle LLC](donor-bin-to-bottle-llc-fb7dcbba.md) `donor:bin-to-bottle-llc`
+- [Blt Enterprises](donor-blt-enterprises-c891fd80.md) `donor:blt-enterprises`
+- [Boisset America](donor-boisset-america-5e1b807a.md) `donor:boisset-america`
+- [Boisset Collection (as printed "Boisset Colelction")](donor-boisset-colelction-54e56151.md) `donor:boisset-colelction`
+- [California Real Estate Political Action Committee](donor-california-real-estate-political-action-committee-b1090440.md) `donor:california-real-estate-political-action-committee`
+- [Caymus (as printed)](donor-caymus-d63f025d.md) `donor:caymus`
+- [Caymus Vineyards / Wagner family entities](donor-caymus-vineyards-d3e730c8.md) `donor:caymus-vineyards`
+- [Chris Craiker](donor-chris-craiker-905e1304.md) `donor:chris-craiker`
+- [Cliff Lede Vineyards](donor-cliff-lede-vineyards-2bd070c2.md) `donor:cliff-lede-vineyards`
+- [Comcast Financial Agency Corporation](donor-comcast-financial-agency-corporation-320825eb.md) `donor:comcast-financial-agency-corporation`
+- [Doctors Company Political Action Committee](donor-doctors-company-political-action-committee-729296c2.md) `donor:doctors-company-political-action-committee`
+- [Donald Sodaro](donor-donald-sodaro-cff43dbb.md) `donor:donald-sodaro`
+- [donor:allison-gregory-austin](donor-allison-gregory-austin-6013692b.md) `donor:allison-gregory-austin`
+- [donor:altamura-george-l](donor-altamura-george-l-fec296f9.md) `donor:altamura-george-l`
+- [donor:amizetta-vineyards-winery-llc-perry-amizetta](donor-amizetta-vineyards-winery-llc-perry-amizetta-8841ce7e.md) `donor:amizetta-vineyards-winery-llc-perry-amizetta`
+- [donor:anderson-kellie](donor-anderson-kellie-cb7cb59f.md) `donor:anderson-kellie`
+- [donor:animo-lp](donor-animo-lp-1f75db84.md) `donor:animo-lp`
+- [donor:apallas-yeoryios](donor-apallas-yeoryios-1622a7d9.md) `donor:apallas-yeoryios`
+- [donor:becker-scott](donor-becker-scott-2659b567.md) `donor:becker-scott`
+- [donor:becker-will](donor-becker-will-5e9bf77a.md) `donor:becker-will`
+- [donor:bettinelli-vineyard-management](donor-bettinelli-vineyard-management-9af0a86f.md) `donor:bettinelli-vineyard-management`
+- [donor:biagi-greg](donor-biagi-greg-16d80d0b.md) `donor:biagi-greg`
+- [donor:bosche-lorraine-m](donor-bosche-lorraine-m-c2049758.md) `donor:bosche-lorraine-m`
+- [donor:brennan-ryan](donor-brennan-ryan-987b5d58.md) `donor:brennan-ryan`
+- [donor:brown-jim](donor-brown-jim-5ebd08c7.md) `donor:brown-jim`
+- [donor:bryant-jr-donald-l](donor-bryant-jr-donald-l-bc503a6a.md) `donor:bryant-jr-donald-l`
+- [donor:bucher-karl](donor-bucher-karl-cea14578.md) `donor:bucher-karl`
+- [donor:bucher-leslie](donor-bucher-leslie-058b8f4e.md) `donor:bucher-leslie`
+- [donor:buehler-vineyards-inc](donor-buehler-vineyards-inc-8a7efd2d.md) `donor:buehler-vineyards-inc`
+- [donor:coalition-napa-valley](donor-coalition-napa-valley-a5f9e676.md) `donor:coalition-napa-valley`
+- [donor:cortina-vineyard-management-llc-larry-bettinelli](donor-cortina-vineyard-management-llc-larry-bettinelli-6b419c4b.md) `donor:cortina-vineyard-management-llc-larry-bettinelli`
+- [donor:crouse-karen-cecilia](donor-crouse-karen-cecilia-e5d170b2.md) `donor:crouse-karen-cecilia`
+- [donor:damery-patricia](donor-damery-patricia-fe8981b0.md) `donor:damery-patricia`
+- [donor:darioush-khaldei-winery-llc-darioush-khaledi](donor-darioush-khaldei-winery-llc-darioush-khaledi-eb84798e.md) `donor:darioush-khaldei-winery-llc-darioush-khaledi`
+- [donor:dave-s-repair](donor-dave-s-repair-c5fabbff.md) `donor:dave-s-repair`
+- [donor:david-abreu-vineyard-management-ii-inc](donor-david-abreu-vineyard-management-ii-inc-c15da323.md) `donor:david-abreu-vineyard-management-ii-inc`
+- [donor:davis-michael-a](donor-davis-michael-a-ae0b0bdc.md) `donor:davis-michael-a`
+- [donor:dicesaris-david](donor-dicesaris-david-39a95e47.md) `donor:dicesaris-david`
+- [donor:dodd-erik](donor-dodd-erik-2a6a26d8.md) `donor:dodd-erik`
+- [donor:durham-david-s](donor-durham-david-s-436c13e9.md) `donor:durham-david-s`
+- [donor:ehrlich-vineyard](donor-ehrlich-vineyard-716312b7.md) `donor:ehrlich-vineyard`
+- [donor:emmolo-river-ranch-llc](donor-emmolo-river-ranch-llc-63fb5bff.md) `donor:emmolo-river-ranch-llc`
+- [donor:eppolito-cynthia-l](donor-eppolito-cynthia-l-7016797f.md) `donor:eppolito-cynthia-l`
+- [donor:estate-javis](donor-estate-javis-3833a4c2.md) `donor:estate-javis`
+- [donor:foureman-william](donor-foureman-william-581846cd.md) `donor:foureman-william`
+- [donor:freitas-douglas](donor-freitas-douglas-95fc38c5.md) `donor:freitas-douglas`
+- [donor:gamble-george](donor-gamble-george-6fb7ffba.md) `donor:gamble-george`
+- [donor:gamble-launce](donor-gamble-launce-643e0635.md) `donor:gamble-launce`
+- [donor:gamble-mark](donor-gamble-mark-951cede9.md) `donor:gamble-mark`
+- [donor:gamble-tom](donor-gamble-tom-e86e8ffe.md) `donor:gamble-tom`
+- [donor:genentech](donor-genentech-6bf5189d.md) `donor:genentech`
+- [donor:godward-rita-s](donor-godward-rita-s-dd974910.md) `donor:godward-rita-s`
+- [donor:gordon-family-ranch-llc-scott-panton](donor-gordon-family-ranch-llc-scott-panton-34ac6c5f.md) `donor:gordon-family-ranch-llc-scott-panton`
+- [donor:gordon-ranch-inc](donor-gordon-ranch-inc-d10cce8b.md) `donor:gordon-ranch-inc`
+- [donor:graham-shana-m](donor-graham-shana-m-03bc0ca3.md) `donor:graham-shana-m`
+- [donor:green-red-vineyard-llc-ray-hannigan](donor-green-red-vineyard-llc-ray-hannigan-c54b57cd.md) `donor:green-red-vineyard-llc-ray-hannigan`
+- [donor:grupp-cynthia](donor-grupp-cynthia-c8512dd9.md) `donor:grupp-cynthia`
+- [donor:guthrie-carol](donor-guthrie-carol-c33394a5.md) `donor:guthrie-carol`
+- [donor:guttersen-shawn](donor-guttersen-shawn-7ba45b38.md) `donor:guttersen-shawn`
+- [donor:haire-management-company-llc-jim-haire](donor-haire-management-company-llc-jim-haire-7074f27a.md) `donor:haire-management-company-llc-jim-haire`
+- [donor:heitz-virginia-c](donor-heitz-virginia-c-e36f9b38.md) `donor:heitz-virginia-c`
+- [donor:herrera-vineyard-management](donor-herrera-vineyard-management-a0ef7e57.md) `donor:herrera-vineyard-management`
+- [donor:herrick-grand-iii-llc-lisa-scherer](donor-herrick-grand-iii-llc-lisa-scherer-bf5ae888.md) `donor:herrick-grand-iii-llc-lisa-scherer`
+- [donor:hewitt-conrad](donor-hewitt-conrad-c51c1859.md) `donor:hewitt-conrad`
+- [donor:hill-glenda](donor-hill-glenda-4c21b858.md) `donor:hill-glenda`
+- [donor:holman-teague-roche-anglin-llp](donor-holman-teague-roche-anglin-llp-a36515f9.md) `donor:holman-teague-roche-anglin-llp`
+- [donor:hsj-duhig-family-vineyards](donor-hsj-duhig-family-vineyards-5d474e8a.md) `donor:hsj-duhig-family-vineyards`
+- [donor:hudson-robert-lee](donor-hudson-robert-lee-48834289.md) `donor:hudson-robert-lee`
+- [donor:hundred-acre-wine-group](donor-hundred-acre-wine-group-c63ae673.md) `donor:hundred-acre-wine-group`
+- [donor:hundred-acre-wine-group-inc](donor-hundred-acre-wine-group-inc-ed20962c.md) `donor:hundred-acre-wine-group-inc`
+- [donor:hyde-christopher](donor-hyde-christopher-20666a71.md) `donor:hyde-christopher`
+- [donor:hyde-vineyards](donor-hyde-vineyards-49a6a573.md) `donor:hyde-vineyards`
+- [donor:ilsley-brothers-farming-llc-ernest-w-ilsley](donor-ilsley-brothers-farming-llc-ernest-w-ilsley-9d0f6165.md) `donor:ilsley-brothers-farming-llc-ernest-w-ilsley`
+- [donor:johnson-reverdy](donor-johnson-reverdy-df95eb63.md) `donor:johnson-reverdy`
+- [donor:joseph-george-fine-wines](donor-joseph-george-fine-wines-f66ff81f.md) `donor:joseph-george-fine-wines`
+- [donor:keever-olga](donor-keever-olga-bc765cd1.md) `donor:keever-olga`
+- [donor:keever-vineyards](donor-keever-vineyards-6b54f1af.md) `donor:keever-vineyards`
+- [donor:keilman-mary-m](donor-keilman-mary-m-0b1358c5.md) `donor:keilman-mary-m`
+- [donor:kenefick-ranch](donor-kenefick-ranch-371bb79f.md) `donor:kenefick-ranch`
+- [donor:lee-dmd-melissa-l](donor-lee-dmd-melissa-l-0ec3509f.md) `donor:lee-dmd-melissa-l`
+- [donor:luna-vineyards-inc](donor-luna-vineyards-inc-e050d99c.md) `donor:luna-vineyards-inc`
+- [donor:luvisi-donald](donor-luvisi-donald-4305bb63.md) `donor:luvisi-donald`
+- [donor:malloy-imrie-vasconi-insurance-services-llc-ted-bystrowski](donor-malloy-imrie-vasconi-insurance-services-llc-ted-bystro-bbb54781.md) `donor:malloy-imrie-vasconi-insurance-services-llc-ted-bystrowski`
+- [donor:mcdonald-timothy-c](donor-mcdonald-timothy-c-ce75a1db.md) `donor:mcdonald-timothy-c`
+- [donor:mer-et-soleil-llc](donor-mer-et-soleil-llc-90017577.md) `donor:mer-et-soleil-llc`
+- [donor:mi-sueno-winery-inc](donor-mi-sueno-winery-inc-785bd864.md) `donor:mi-sueno-winery-inc`
+- [donor:miller-marjorie](donor-miller-marjorie-8e04c2a1.md) `donor:miller-marjorie`
+- [donor:miller-vineyards-llc-lisa-scherer](donor-miller-vineyards-llc-lisa-scherer-d8128a82.md) `donor:miller-vineyards-llc-lisa-scherer`
+- [donor:missimer-family-limited-partnership](donor-missimer-family-limited-partnership-bf341469.md) `donor:missimer-family-limited-partnership`
+- [donor:mondavi-michael](donor-mondavi-michael-4b04e331.md) `donor:mondavi-michael`
+- [donor:monello-jocelyne](donor-monello-jocelyne-e89994cb.md) `donor:monello-jocelyne`
+- [donor:morgan-morgan](donor-morgan-morgan-56d8cd7b.md) `donor:morgan-morgan`
+- [donor:moser-paul](donor-moser-paul-3c9c101f.md) `donor:moser-paul`
+- [donor:mueller-john-s](donor-mueller-john-s-859a927b.md) `donor:mueller-john-s`
+- [donor:munks-vineyard-management](donor-munks-vineyard-management-d3064304.md) `donor:munks-vineyard-management`
+- [donor:napa-county-farm-bureau-fund-to-protect-napa-valley-agricult](donor-napa-county-farm-bureau-fund-to-protect-napa-valley-ag-29021ff7.md) `donor:napa-county-farm-bureau-fund-to-protect-napa-valley-agricult`
+- [donor:napa-valley-wine-train](donor-napa-valley-wine-train-f90bcb1f.md) `donor:napa-valley-wine-train`
+- [donor:nemerever-william-l](donor-nemerever-william-l-a5c61c30.md) `donor:nemerever-william-l`
+- [donor:nissen-vineyards-services-inc](donor-nissen-vineyards-services-inc-485501c3.md) `donor:nissen-vineyards-services-inc`
+- [donor:o-shaughnessy-betty](donor-o-shaughnessy-betty-9e552642.md) `donor:o-shaughnessy-betty`
+- [donor:pacific-hospitality-group](donor-pacific-hospitality-group-9ba5f19c.md) `donor:pacific-hospitality-group`
+- [donor:paradigm-winery](donor-paradigm-winery-ef2fad66.md) `donor:paradigm-winery`
+- [donor:phillips-jean](donor-phillips-jean-73c6ea5a.md) `donor:phillips-jean`
+- [donor:pollard-ranch-llc-david-pollard](donor-pollard-ranch-llc-david-pollard-54a8fb4b.md) `donor:pollard-ranch-llc-david-pollard`
+- [donor:rascoff-spencer](donor-rascoff-spencer-b3144372.md) `donor:rascoff-spencer`
+- [donor:renaudin-reed](donor-renaudin-reed-938cb89e.md) `donor:renaudin-reed`
+- [donor:rice-glenn-c](donor-rice-glenn-c-07b6c022.md) `donor:rice-glenn-c`
+- [donor:rios-farming-co-llc](donor-rios-farming-co-llc-021564aa.md) `donor:rios-farming-co-llc`
+- [donor:rocky-ridge-vineyards](donor-rocky-ridge-vineyards-3bb144e3.md) `donor:rocky-ridge-vineyards`
+- [donor:rodeno-vineyards](donor-rodeno-vineyards-f21c3bb3.md) `donor:rodeno-vineyards`
+- [donor:rodgers-vineyards](donor-rodgers-vineyards-e7d45e79.md) `donor:rodgers-vineyards`
+- [donor:rutherford-river-ranch](donor-rutherford-river-ranch-6a4c317f.md) `donor:rutherford-river-ranch`
+- [donor:schmidt-melissa](donor-schmidt-melissa-3b2e953b.md) `donor:schmidt-melissa`
+- [donor:schoendorf-joe](donor-schoendorf-joe-9a600525.md) `donor:schoendorf-joe`
+- [donor:schramsberg-vineyards](donor-schramsberg-vineyards-2a9e4d55.md) `donor:schramsberg-vineyards`
+- [donor:scoggins-jason](donor-scoggins-jason-1bcce9d1.md) `donor:scoggins-jason`
+- [donor:segura-alyssa](donor-segura-alyssa-e2fee96e.md) `donor:segura-alyssa`
+- [donor:shafer-doug](donor-shafer-doug-7922e3c6.md) `donor:shafer-doug`
+- [donor:shueh-mayen](donor-shueh-mayen-08bf2a83.md) `donor:shueh-mayen`
+- [donor:sill-igor-m](donor-sill-igor-m-145ab0ac.md) `donor:sill-igor-m`
+- [donor:silverado-six-llc](donor-silverado-six-llc-161555d1.md) `donor:silverado-six-llc`
+- [donor:staglin-garen](donor-staglin-garen-a9abf592.md) `donor:staglin-garen`
+- [donor:staglin-shari](donor-staglin-shari-59ca9644.md) `donor:staglin-shari`
+- [donor:syar-industries-inc](donor-syar-industries-inc-75432236.md) `donor:syar-industries-inc`
+- [donor:the-doctors-company-pac](donor-the-doctors-company-pac-f68cd25d.md) `donor:the-doctors-company-pac`
+- [donor:the-terraces](donor-the-terraces-ea1a0f44.md) `donor:the-terraces`
+- [donor:tierra-roja-vineyard](donor-tierra-roja-vineyard-fb3a6a03.md) `donor:tierra-roja-vineyard`
+- [donor:tokar-patrick](donor-tokar-patrick-eb2a930d.md) `donor:tokar-patrick`
+- [donor:towne-vineyards](donor-towne-vineyards-9e6cc384.md) `donor:towne-vineyards`
+- [donor:trainor-jennifer-g](donor-trainor-jennifer-g-a099b739.md) `donor:trainor-jennifer-g`
+- [donor:van-winden-nursery-llc-theresa-staggs](donor-van-winden-nursery-llc-theresa-staggs-73d252f8.md) `donor:van-winden-nursery-llc-theresa-staggs`
+- [donor:vasconi-patricia-l](donor-vasconi-patricia-l-c4773c76.md) `donor:vasconi-patricia-l`
+- [donor:veederville-partners](donor-veederville-partners-00ad03c2.md) `donor:veederville-partners`
+- [donor:villa-amorosa-inc-and-v-sattui-vineyards-inc-control-group](donor-villa-amorosa-inc-and-v-sattui-vineyards-inc-control-g-8f4e56fe.md) `donor:villa-amorosa-inc-and-v-sattui-vineyards-inc-control-group`
+- [donor:wagner-cory](donor-wagner-cory-4e479c5d.md) `donor:wagner-cory`
+- [donor:westside-spreading-llc-suellen-witham](donor-westside-spreading-llc-suellen-witham-2b45ac5f.md) `donor:westside-spreading-llc-suellen-witham`
+- [donor:white-johnnie](donor-white-johnnie-d7e8b891.md) `donor:white-johnnie`
+- [donor:wight-doug](donor-wight-doug-7b676d15.md) `donor:wight-doug`
+- [donor:wight-vineyard-management-inc](donor-wight-vineyard-management-inc-15ba5c7e.md) `donor:wight-vineyard-management-inc`
+- [donor:wilson-terrence](donor-wilson-terrence-94523b20.md) `donor:wilson-terrence`
+- [donor:winery-fulton-family](donor-winery-fulton-family-7dea49dc.md) `donor:winery-fulton-family`
+- [donor:york-susan-c](donor-york-susan-c-635f6edc.md) `donor:york-susan-c`
+- [donor:young-building-llc-jim-keller](donor-young-building-llc-jim-keller-f1b1ebd9.md) `donor:young-building-llc-jim-keller`
+- [Eleven Eleven Winery (as printed)](donor-eleven-eleven-winery-a3451bd5.md) `donor:eleven-eleven-winery`
+- [Fulton Family Winery](donor-fulton-family-winery-021b0bc9.md) `donor:fulton-family-winery`
+- [Genentech USA](donor-genentech-usa-485e5838.md) `donor:genentech-usa`
+- [George Porter](donor-george-porter-88d2a171.md) `donor:george-porter`
+- [Hans Korve](donor-hans-korve-f356efcf.md) `donor:hans-korve`
+- [Harvest Duhig](donor-harvest-duhig-bf7f781a.md) `donor:harvest-duhig`
+- [Herrera Vineyard Leasing Co (as printed)](donor-herrera-vineyard-leasing-co-7d6cf768.md) `donor:herrera-vineyard-leasing-co`
+- [Hudson & Luros LLP](donor-hudson-luros-llp-172e3092.md) `donor:hudson-luros-llp`
+- [Hunnicutt Winery](donor-hunnicutt-winery-b904434c.md) `donor:hunnicutt-winery`
+- [JaM Cellars, Inc](donor-jam-cellars-inc-0ebddc22.md) `donor:jam-cellars-inc`
+- [James Bushey](donor-james-bushey-6e7da612.md) `donor:james-bushey`
+- [James Cole Winery](donor-james-cole-winery-b4a906ed.md) `donor:james-cole-winery`
+- [James Jones](donor-james-jones-9c716777.md) `donor:james-jones`
+- [Jess Anglin](donor-jess-anglin-9ad33732.md) `donor:jess-anglin`
+- [Jill Techel for Mayor of Napa 2016](donor-jill-techel-for-mayor-of-napa-2016-8345cdec.md) `donor:jill-techel-for-mayor-of-napa-2016`
+- [Johanna O'Kelley](donor-johanna-o-kelley-e95b4c47.md) `donor:johanna-o-kelley`
+- [John Anthony Vineyards](donor-john-anthony-vineyards-8563f30a.md) `donor:john-anthony-vineyards`
+- [John Robertson for Sheriff 2018](donor-john-robertson-for-sheriff-2018-174fe7e0.md) `donor:john-robertson-for-sheriff-2018`
+- [Julie Arbuckle](donor-julie-arbuckle-4aadce0f.md) `donor:julie-arbuckle`
+- [Keller Family Real Estate](donor-keller-family-real-estate-59ae39f9.md) `donor:keller-family-real-estate`
+- [Lawrence Florin](donor-lawrence-florin-0c92d5c6.md) `donor:lawrence-florin`
+- [Leon Garcia](donor-leon-garcia-ae58ab3b.md) `donor:leon-garcia`
+- [Lynx FBO Operating LLC](donor-lynx-fbo-operating-llc-1ac957b5.md) `donor:lynx-fbo-operating-llc`
+- [Main Street Exchange](donor-main-street-exchange-0f4400ab.md) `donor:main-street-exchange`
+- [Maria Grijalva](donor-maria-grijalva-351a8c3b.md) `donor:maria-grijalva`
+- [Mark Grassi](donor-mark-grassi-310fa496.md) `donor:mark-grassi`
+- [Mark Pope](donor-mark-pope-d79c06fd.md) `donor:mark-pope`
+- [Markstein Beverage Co](donor-markstein-beverage-co-62b1a75c.md) `donor:markstein-beverage-co`
+- [Matt Reilly Consulting (as printed)](donor-matt-reilly-consulting-2f6f8f9e.md) `donor:matt-reilly-consulting`
+- [Michael Holcomb](donor-michael-holcomb-449b120a.md) `donor:michael-holcomb`
+- [Mondavi Investment Partners LLC](donor-mondavi-investment-partners-llc-06ff827c.md) `donor:mondavi-investment-partners-llc`
+- [Moulds Family Vineyard](donor-moulds-family-vineyard-8862d3e3.md) `donor:moulds-family-vineyard`
+- [Naoko Dalla Valle](donor-naoko-dalla-valle-556afe07.md) `donor:naoko-dalla-valle`
+- [National Union of Healthcare Workers Candidate Committee](donor-national-union-of-healthcare-workers-candidate-committ-b7a4d505.md) `donor:national-union-of-healthcare-workers-candidate-committee`
+- [North Bay Leadership Council PAC](donor-north-bay-leadership-council-pac-f181be6c.md) `donor:north-bay-leadership-council-pac`
+- [Pattie Cortese](donor-pattie-cortese-ef0ca8c3.md) `donor:pattie-cortese`
+- [Pepsico Inc](donor-pepsico-inc-42a48034.md) `donor:pepsico-inc`
+- [Peter G White Consulting Services](donor-peter-g-white-consulting-services-5f1db9b7.md) `donor:peter-g-white-consulting-services`
+- [Polaris Enterprise Group Inc](donor-polaris-enterprise-group-inc-d780574d.md) `donor:polaris-enterprise-group-inc`
+- [Regusci Winery (as printed)](donor-regusci-winery-9dbb5356.md) `donor:regusci-winery`
+- [Renteria Vineyard Management](donor-renteria-vineyard-management-069cc36b.md) `donor:renteria-vineyard-management`
+- [Richard Vonsaal](donor-richard-vonsaal-ff7b4a36.md) `donor:richard-vonsaal`
+- [Robert Doyle](donor-robert-doyle-4d372264.md) `donor:robert-doyle`
+- [Russell Joy](donor-russell-joy-62caba30.md) `donor:russell-joy`
+- [S Moulds](donor-s-moulds-a281c11b.md) `donor:s-moulds`
+- [Scott Haggerty for Supervisor 2020](donor-scott-haggerty-for-supervisor-2020-1661bdf3.md) `donor:scott-haggerty-for-supervisor-2020`
+- [Sill Family Vineyards](donor-sill-family-vineyards-58b1f726.md) `donor:sill-family-vineyards`
+- [Silverado Farming Company, Inc.](donor-silverado-farming-company-inc-b8cee26b.md) `donor:silverado-farming-company-inc`
+- [Silverado Partners](donor-silverado-partners-5fe5881e.md) `donor:silverado-partners`
+- [Silverado Resort and Spa](donor-silverado-resort-and-spa-2025cf57.md) `donor:silverado-resort-and-spa`
+- [SRGA LP](donor-srga-lp-da755e76.md) `donor:srga-lp`
+- [Teaderman Business Park LLC](donor-teaderman-business-park-llc-c40aa455.md) `donor:teaderman-business-park-llc`
+- [The Harder Group](donor-the-harder-group-1766ff09.md) `donor:the-harder-group`
+- [The Hess Collection Winery](donor-the-hess-collection-winery-0f2fa26a.md) `donor:the-hess-collection-winery`
+- [Tom Feutz](donor-tom-feutz-67ae485c.md) `donor:tom-feutz`
+- [Trintas Cellars (as printed)](donor-trintas-cellars-885f4cd5.md) `donor:trintas-cellars`
+- [Urban Associates, Inc](donor-urban-associates-inc-fa5e265a.md) `donor:urban-associates-inc`
+- [Wagner, Charles F. (as printed)](donor-wagner-charles-f-b1f8e952.md) `donor:wagner-charles-f`
+- [William Keever](donor-william-keever-7bb98303.md) `donor:william-keever`

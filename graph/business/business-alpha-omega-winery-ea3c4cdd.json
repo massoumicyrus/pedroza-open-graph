@@ -1,0 +1,314 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "business:alpha-omega-winery",
+ "type": "business",
+ "name": "Alpha Omega Winery",
+ "md": "graph/business/business-alpha-omega-winery-ea3c4cdd.md",
+ "json": "graph/business/business-alpha-omega-winery-ea3c4cdd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/business/business-alpha-omega-winery-ea3c4cdd.json",
+ "aliases": [
+  "winery-subpoena:item-31"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "business:alpha-omega-winery",
+  "kind": "business",
+  "name": "Alpha Omega Winery",
+  "props": {
+   "appearances_stories": "3",
+   "cluster": "baggett-alpha-omega",
+   "confidence": "high",
+   "county_nexus": "County records sought; specific county matter (permit/vote/contract) not stated in instrument — must be established per item from county records, not inferred from naming alone",
+   "date": "2023-12-14",
+   "donor_or_financial_note": "No Schedule A line as entity; Baggett employer printed Alpha Omega",
+   "evidentiary_status": "primary-instrument",
+   "merged_alias_ids": [
+    "winery-subpoena:item-31"
+   ],
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B3-060",
+     "B3-071",
+     "B4-043"
+    ],
+    "degree_out": [
+     {
+      "name": "Robin Baggett",
+      "rel": "co-founder",
+      "source_url": "https://www.aowinery.com/Story/About-Us/"
+     },
+     {
+      "name": "Michelle Baggett",
+      "rel": "co-founder",
+      "source_url": "https://www.aowinery.com/Story/About-Us/"
+     },
+     {
+      "name": "Alpha Omega Collective",
+      "rel": "related tasting-room venture",
+      "source_url": "http://www.alphaomegacollective.com/"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Founded 2006 by Robin and Michelle Baggett, Rutherford; CEO Jeff Knowles; related venture Alpha Omega Collective",
+      "source_url": "https://www.aowinery.com/Story/About-Us/"
+     }
+    ],
+    "links": [
+     {
+      "title": "Alpha Omega Winery — About Us",
+      "type": "official_site",
+      "url": "https://www.aowinery.com/Story/About-Us/"
+     },
+     {
+      "title": "Alpha Omega wine club insert (publishes the winery's own social handles: Instagram @AOWINERY, Facebook @ALPHAOMEGAWINERY)",
+      "type": "other",
+      "url": "https://www.aowinery.com/wp-content/uploads/2025/12/Wine-Club-insert-2024-July_V2.pdf"
+     },
+     {
+      "title": "Alpha Omega Collective (downtown Napa tasting room)",
+      "type": "other",
+      "url": "http://www.alphaomegacollective.com/"
+     }
+    ],
+    "searches": [
+     "Alpha Omega Winery official site about Baggett",
+     "Alpha Omega Winery social media wine club insert"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   },
+   "role_in_network": "Named in Dec 14 2023 winery subpoena to Napa County Counsel — county ordered to produce any and all documents relating to this item, Jan 1 2016–Dec 14 2023",
+   "source": "DOJ_Napa_Subponea.pdf (AO 110, USAO No. 2021R00859-160, Wed GJ 22-1), Dec 14 2023, transcription round2/02-federal/pdfs/DOJ_Napa_Subponea-transcription.txt; SHA-256 e6b941d8484c65edaa3fd580faed3fd3bf62f3ccfd1a8203365b684dac8c8297 | Napa County Form 460 Schedule A, committee 1374964, line-level pull round2/04-money/county-schedule-a-lines.tsv"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:120",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "business",
+  "visibility": "public"
+ },
+ "out": {
+  "co-founder": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "Michelle Baggett",
+     "name": "Michelle Baggett",
+     "path": "graph/entity/michelle-baggett-20962ef3.json",
+     "edge_id": "edge:04b73fdea51c09634c6f9b360776094e8781dd89fbe63049bc95d637e468a1ce",
+     "evidence_status": "published-profile"
+    },
+    {
+     "id": "person:robin-baggett",
+     "name": "Robin Baggett",
+     "path": "graph/person/a4/person-robin-baggett-a4951f5c.json",
+     "edge_id": "edge:a2e5baf48a64e0736cc5641643a2c841cf21996824eabb8cb7e91bc9c0fa5b74",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "holds_license": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "license:abc-00437277",
+     "name": "CA ABC License 00437277 (ALPHA OMEGA WINERY LLC)",
+     "path": "graph/license/78/license-abc-00437277-78be325b.json",
+     "edge_id": "edge:00aec0f4c0950ceb9977fad68371bd9413eca01e015ed43642e743faed2d0fd2",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "license:abc-00599640",
+     "name": "CA ABC License 00599640 (ALPHA OMEGA WINERY LLC)",
+     "path": "graph/license/ee/license-abc-00599640-ee0e7416.json",
+     "edge_id": "edge:3bd16ce76ea196552b66c9f37dcff0c65e1ea14cb8431af2b6eaa1bf9d26a9a3",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "license:abc-00638236",
+     "name": "CA ABC License 00638236 (ALPHA OMEGA WINERY LLC)",
+     "path": "graph/license/5e/license-abc-00638236-5e3419ab.json",
+     "edge_id": "edge:6a62b22780062837e2f2b495a24bb29bb60ed38119815e6dec84c12927a5c188",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "license:abc-00644157",
+     "name": "CA ABC License 00644157 (ALPHA OMEGA WINERY LLC)",
+     "path": "graph/license/3b/license-abc-00644157-3b88a809.json",
+     "edge_id": "edge:4e193cee7e9a928709e4ca3a66e89b39a209e8b39c16d4c85fd2e5c86eff4f4e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "related tasting-room venture": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Alpha Omega Collective",
+     "name": "Alpha Omega Collective",
+     "path": "graph/entity/alpha-omega-collective-ce3d699e.json",
+     "edge_id": "edge:584b0f90eed9f2ec7108a590ffce6064e9b12a0436127a7ddd3c28f84f8dd73f",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 9,
+   "listed": 9,
+   "items": [
+    {
+     "id": "fact:AT01-F198",
+     "name": "alias_of",
+     "path": "graph/fact/b7/fact-at01-f198-b714d04c.json",
+     "edge_id": "edge:101346eed53b73e70f2c1499a689394167dd185078cec9687e47d5a931fba5e6",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:F-S0141",
+     "name": "sos_entity_number",
+     "path": "graph/fact/d0/fact-f-s0141-d0feab48.json",
+     "edge_id": "edge:7b7a2fd293d62b576a4bf0eb25c48e721e2359fb0785f0099ddcc753cc521973",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0142",
+     "name": "sos_status",
+     "path": "graph/fact/9e/fact-f-s0142-9e07846f.json",
+     "edge_id": "edge:ee2861d634dd9f47e3075a1d67d71f88c90e68baee65a56f925ea2a923993a10",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0143",
+     "name": "formation_date",
+     "path": "graph/fact/14/fact-f-s0143-14a2c3ff.json",
+     "edge_id": "edge:cbcd2884717c19e55f929cc510be08286a9bfeded86f012d44d83f1cedaac576",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0144",
+     "name": "principal_address",
+     "path": "graph/fact/74/fact-f-s0144-74a23dc4.json",
+     "edge_id": "edge:df9f20ad30f02a9c08bdbfd7960829b07599f9f7214b31dbd5a55f536b934195",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-01286",
+     "name": "holds_license",
+     "path": "graph/fact/94/fact-vm16-lanea-01286-94ddc83f.json",
+     "edge_id": "edge:99b2d2755db58419b7dc2cebdf62badbcb307f64180a8d361d585f7c0404b464",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-04303",
+     "name": "holds_license",
+     "path": "graph/fact/a2/fact-vm16-lanea-04303-a2012917.json",
+     "edge_id": "edge:dacdcf71ea32d4b659d6d0878bcd780632911f50c0dc72e2c92a2ef9b9bc1514",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-04771",
+     "name": "holds_license",
+     "path": "graph/fact/d1/fact-vm16-lanea-04771-d1e50306.json",
+     "edge_id": "edge:ef47e907545a8b6e40d95b4261614cc4ba08e0e0a3a3d199571794947492a7b2",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-04809",
+     "name": "holds_license",
+     "path": "graph/fact/f4/fact-vm16-lanea-04809-f4e65606.json",
+     "edge_id": "edge:01f48d7ee33658a115e38258b85ece0468b71ab5422b4e5290ed92af7bce7990",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "managing partner": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:robin-baggett",
+     "name": "Robin Baggett",
+     "path": "graph/person/a4/person-robin-baggett-a4951f5c.json",
+     "edge_id": "edge:129d862c18fded3304c4a6663926a92a24264b4ed85e110346b1c6bb96a9f76a",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "member_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "person:jeff-knowles",
+     "name": "Jeff Knowles",
+     "path": "graph/person/94/person-jeff-knowles-9490df55.json",
+     "edge_id": "edge:a1b9c044f9ffe1e7679c8a677d007895376a18c7b9b2322d9c7f95e4d0a1d4ed",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:robin-baggett",
+     "name": "Robin Baggett",
+     "path": "graph/person/a4/person-robin-baggett-a4951f5c.json",
+     "edge_id": "edge:d0235fd086171780de5f74a647b731162c7bbc8b4c200bd6ba71f92d114f4755",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "names_item": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "instrument:winery-subpoena-2023-12-14",
+     "name": "instrument:winery-subpoena-2023-12-14",
+     "path": "graph/instrument/instrument-winery-subpoena-2023-12-14-f8cf4952.json",
+     "edge_id": "edge:1a0cde59e37276b3933f43f21efa56a4f4b2fd247b3e60b4c799641086b19508",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "winery-subpoena",
+     "name": "winery-subpoena",
+     "path": "graph/entity/winery-subpoena-9ca01006.json",
+     "edge_id": "edge:727e33c5f696e55b2b4de79b72b81d58244c05095c51865c251fbb12819a05d1",
+     "evidence_status": "primary-instrument"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:robin-baggett",
+     "name": "Robin Baggett",
+     "path": "graph/person/a4/person-robin-baggett-a4951f5c.json",
+     "edge_id": "edge:a233ab679c0e26fee96137b18b6f8fdf352edd38a137ca8bdc45b7879bcf12d0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "vintner_at (Alpha Omega)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:robin-baggett",
+     "name": "Robin Baggett",
+     "path": "graph/person/a4/person-robin-baggett-a4951f5c.json",
+     "edge_id": "edge:51ba75d01314b04cd6b701150131d29537ac5dd4f5f5c70013d8027183aa3e4b",
+     "evidence_status": "primary filing"
+    }
+   ]
+  }
+ }
+}

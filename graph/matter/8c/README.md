@@ -1,0 +1,50 @@
+# matter, group 8c
+
+46 objects.
+
+- [10:00 AM Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (see NCFPWIA Minutes).](matter-2018-02-27-9e-7d6ca3de-8c6a5e6c.md) `matter:2018-02-27-9e-7d6ca3de`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2018-06-12-9i-ed1f0b2a-8c3622ae.md) `matter:2018-06-12-9i-ed1f0b2a`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (see LBRID Agenda).](matter-2020-09-15-9c-f72113c5-8cc3c0a8.md) `matter:2020-09-15-9c-f72113c5`
+- [Adopt a Resolution continuing the State of Local Emergency due to pervasive tree mortality in Napa County. (No Fiscal Impact; Discretionary)](matter-2024-09-10-24-1440-35985cc1-8cdb5261.md) `matter:2024-09-10-24-1440-35985cc1`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 170682B w](matter-2022-03-08-22-355-4ad0cddb-8cdd4c88.md) `matter:2022-03-08-22-355-4ad0cddb`
+- [Approve and authorize 36 agreements for services supporting Community Health Improvement Plan objectives funded through Tobacco Master Settlement Agreement, Men](matter-2024-08-06-24-1281-ed60598b-8c3891a2.md) `matter:2024-08-06-24-1281-ed60598b`
+- [Assessor-Recorder-County Clerk in his capacity as ex-officio Registrar of Voters requests that the Board declare elected those persons and the result of Measure](matter-2016-07-12-6y-b005f0e7-8ca9d696.md) `matter:2016-07-12-6y-b005f0e7`
+- [CALIFORNIA INTEGRATED WASTE MANAGEMENT ACT DISCUSSION AND POSSIBLE ACTION: Staff to provide an update on the status of activities relevant to the Act.](matter-2024-10-21-24-1761-e03bcf94-8c9b2235.md) `matter:2024-10-21-24-1761-e03bcf94`
+- [CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Human Resources Employee O](matter-2024-04-23-24-675-ded6b73a-8ccbdaa5.md) `matter:2024-04-23-24-675-ded6b73a`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (1): (2 cases) • Claim ](matter-2017-04-18-15a-965a3fd1-8c777cd2.md) `matter:2017-04-18-15a-965a3fd1`
+- [County Executive Officer recommends the following actions regarding the American Rescue Plan Act: 1. Approve a Budget Transfer increasing appropriations in Gene](matter-2021-09-14-21-828-ac4017c8-8c98cf5c.md) `matter:2021-09-14-21-828-ac4017c8`
+- [County Executive Officer requests the following actions regarding the 2012 Certificates of Participation: 1. Adoption of a Resolution authorizing payment of $5,](matter-2022-04-05-22-525-ce2ec9a6-8c514e8f.md) `matter:2022-04-05-22-525-ce2ec9a6`
+- [County Executive Officer will provide a report on pending future agenda items requested by individual Board members at the last Board meeting and will request d](matter-2021-09-28-21-918-b5e7d63a-8cfe2c43.md) `matter:2021-09-28-21-918-b5e7d63a`
+- [County Executive Officer/Purchasing Agent and County Fire Chief requests a waiver of competitive bidding requirements and sole source award for the purchase of ](matter-2021-08-24-21-812-0d0fc76b-8ce37088.md) `matter:2021-08-24-21-812-0d0fc76b`
+- [Director of Human Resources and Director of Planning, Building, & Environmental Services request adoption of a Resolution amending the Departmental Allocation L](matter-2022-04-19-22-723-98ce4c8a-8c9c84f9.md) `matter:2022-04-19-22-723-98ce4c8a`
+- [Director of Human Resources requests adoption of a Resolution amending Napa County Policy Manual Part I: Section 37C-1, 37C-2, and 37C-3, effective November 12,](matter-2022-11-08-22-1884-81845f9f-8c7ac5ce.md) `matter:2022-11-08-22-1884-81845f9f`
+- [Director of Planning, Building and Environmental Services requests the following actions regarding the code compliance program: 1. Accept staff presentation; 2.](matter-2017-08-22-10a-42b9aac2-8c58a614.md) `matter:2017-08-22-10a-42b9aac2`
+- [Director of Public Works/Aviation requests approval of and authorization for the](matter-2016-08-30-6k-6be9c22d-8c159575.md) `matter:2016-08-30-6k-6be9c22d`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance document that authorizes the District ](matter-2023-11-07-23-1841-e3f089a2-8c215ab0.md) `matter:2023-11-07-23-1841-e3f089a2`
+- [FRANCHISES' STATUS DISCUSSION AND POSSIBLE ACTION: Manager and Company to provide an update concerning the implementation of franchises' activities.](matter-2022-06-27-22-1306-f0c8b359-8cf75024.md) `matter:2022-06-27-22-1306-f0c8b359`
+- [matter:2015-01-13-10A](matter-2015-01-13-10a-8c712d6f.md) `matter:2015-01-13-10A`
+- [matter:2015-05-12-9E](matter-2015-05-12-9e-8c3f1be5.md) `matter:2015-05-12-9E`
+- [matter:2015-06-23-9B](matter-2015-06-23-9b-8c2b407e.md) `matter:2015-06-23-9B`
+- [matter:2016-02-02-3A](matter-2016-02-02-3a-8cef1ba0.md) `matter:2016-02-02-3A`
+- [matter:2017-07-11-6P](matter-2017-07-11-6p-8c3cfff5.md) `matter:2017-07-11-6P`
+- [matter:2018-01-09-6W](matter-2018-01-09-6w-8c583819.md) `matter:2018-01-09-6W`
+- [matter:2018-01-30-6d-24d61a92](matter-2018-01-30-6d-24d61a92-8c25339a.md) `matter:2018-01-30-6d-24d61a92`
+- [matter:2018-05-18-6A](matter-2018-05-18-6a-8c55e74d.md) `matter:2018-05-18-6A`
+- [matter:2018-05-22-6M](matter-2018-05-22-6m-8c3c5612.md) `matter:2018-05-22-6M`
+- [matter:2019-07-23-6S](matter-2019-07-23-6s-8ceff4df.md) `matter:2019-07-23-6S`
+- [matter:2019-08-20-6EE](matter-2019-08-20-6ee-8c49a401.md) `matter:2019-08-20-6EE`
+- [matter:2019-10-22-6J](matter-2019-10-22-6j-8c10ff5c.md) `matter:2019-10-22-6J`
+- [matter:2020-07-14-6L](matter-2020-07-14-6l-8c503c4d.md) `matter:2020-07-14-6L`
+- [matter:2020-08-18-6D](matter-2020-08-18-6d-8caa1c53.md) `matter:2020-08-18-6D`
+- [matter:2020-09-22-6H](matter-2020-09-22-6h-8c50370b.md) `matter:2020-09-22-6H`
+- [matter:2021-08-24-21-717-fabb2f68](matter-2021-08-24-21-717-fabb2f68-8c6db012.md) `matter:2021-08-24-21-717-fabb2f68`
+- [matter:2022-06-21-22-1216-f8ccad9d](matter-2022-06-21-22-1216-f8ccad9d-8c13cf40.md) `matter:2022-06-21-22-1216-f8ccad9d`
+- [matter:2023-05-02-23-0415-b4ae5cc1](matter-2023-05-02-23-0415-b4ae5cc1-8c9ca8ca.md) `matter:2023-05-02-23-0415-b4ae5cc1`
+- [matter:2024-04-09-24-415](matter-2024-04-09-24-415-8cbc7a9b.md) `matter:2024-04-09-24-415`
+- [matter:2024-08-20-24-1336-10f0cd9e](matter-2024-08-20-24-1336-10f0cd9e-8c40079d.md) `matter:2024-08-20-24-1336-10f0cd9e`
+- [Napa County Office of Education will present the results of the Williams Monitoring visits in Napa County Schools.](matter-2023-11-07-23-1774-ce81a67f-8c12fcc5.md) `matter:2023-11-07-23-1774-ce81a67f`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: County Executive Officer](matter-2023-05-15-23-0860-7a94ba45-8c1e52d6.md) `matter:2023-05-15-23-0860-7a94ba45`
+- [PUBLIC HEARING Consideration and possible action regarding the following: 1. Appeals filed by Skyline Park Citizens Association, Inc. and Dorothy Glaros (hereaf](matter-2016-03-22-9b-af6df77e-8c16cde5.md) `matter:2016-03-22-9b-af6df77e`
+- [Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) meeting (See NCFPWIA Minutes).](matter-2015-10-06-9j-ddfa4ff3-8cd59ac5.md) `matter:2015-10-06-9j-ddfa4ff3`
+- [SET MATTER 9:30 AM - 5 Minutes Auditor-Controller requests authorization to carry forward estimated Fiscal Year 2020-21 remaining budget and related contract en](matter-2021-06-22-21-526-c96227c6-8ce2c245.md) `matter:2021-06-22-21-526-c96227c6`
+- [State Water Project Contract Extension Agreement in Principle](matter-2014-11-18-hist-11508-7ca93232-8cc68e6e.md) `matter:2014-11-18-hist-11508-7ca93232`

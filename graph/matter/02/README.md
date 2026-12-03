@@ -1,0 +1,45 @@
+# matter, group 02
+
+41 objects.
+
+- [2013/14 Annual Report & Budget for Parking & Business Improvement Area 1, Benefit Zone 1 (2005); Schedule Public Hearing to Levy Assessments](matter-2013-05-21-hist-8787-bbd9126c-022c75aa.md) `matter:2013-05-21-hist-8787-bbd9126c`
+- [8:00 AM CLOSED SESSION: PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Public Defender](matter-2020-09-15-9a-5b46a22f-02518f27.md) `matter:2020-09-15-9a-5b46a22f`
+- [Adopt a Resolution establishing the Napa County tax rates for the Fiscal Year 2024-25 secured tax roll. (Fiscal Impact: Approximately $530,000,000 Revenue; All ](matter-2024-09-24-24-1602-f3eeee74-02345b3d.md) `matter:2024-09-24-24-1602-f3eeee74`
+- [Agricultural Commissioner/Sealer of Weights & Measures requests approval of and authorization for the Chair to sign the renewal of the following revenue agreeme](matter-2015-06-09-6e-a56f47b3-02126232.md) `matter:2015-06-09-6e-a56f47b3`
+- [Approve August 5, 2014 Regular Meeting Minutes of the Housing Authority of the City of Napa (HACN)](matter-2014-09-16-hist-11361-4e3b7e9e-027dc4c6.md) `matter:2014-09-16-hist-11361-4e3b7e9e`
+- [CalHome Applications](matter-2014-06-17-hist-10957-9e3b1f8a-022957fc.md) `matter:2014-06-17-hist-10957-9e3b1f8a`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-07-12-6a-268626a5-02fa722d.md) `matter:2016-07-12-6a-268626a5`
+- [Clerk of the Board requests approval of minutes from the August 23, 2022 regular meeting.](matter-2022-09-13-22-1674-ea4850e4-0280e4ed.md) `matter:2022-09-13-22-1674-ea4850e4`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-05-09-15e-b751c633-02b92b9a.md) `matter:2017-05-09-15e-b751c633`
+- [CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceno, Director of Human Resources Employee O](matter-2022-01-11-22-11-42e12909-026e5345.md) `matter:2022-01-11-22-11-42e12909`
+- [Consideration of an interim moratorium ordinance prohibiting specified uses in the Copia Focus Area; and appeal of a Planning Commission determination that busi](matter-2014-03-18-hist-10307-2b727d27-0275411b.md) `matter:2014-03-18-hist-10307-2b727d27`
+- [County Executive Office requests appointment of Laura Dayton to the Napa County Dangerous Animal Hearing Panel representing the category of First Alternate Memb](matter-2015-06-09-6o-54928e47-0241eac5.md) `matter:2015-06-09-6o-54928e47`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-05-10-6c-f3cd6062-02685a12.md) `matter:2016-05-10-6c-f3cd6062`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-11-22-6g-d6c35e1a-0263e468.md) `matter:2016-11-22-6g-d6c35e1a`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Agreement No. 220321B with St. Joseph Health Northern Califor](matter-2022-05-17-22-961-6f40761b-02ec45be.md) `matter:2022-05-17-22-961-6f40761b`
+- [Director of Public Works requests adoption of a resolution certifying to the State Department of Transportation, the total mileage of Napa County maintained roa](matter-2016-05-10-6p-6f1da6ea-0244ca86.md) `matter:2016-05-10-6p-6f1da6ea`
+- [Director of Public Works requests approval for the Chair to sign a letter of support for Napa Valley Transportation Authority's (NVTA's) submittal of a grant ap](matter-2020-05-05-6q-624556f8-026b64b6.md) `matter:2020-05-05-6q-624556f8`
+- [Director of Public Works requests approval of plans and specifications for "South Campus Building B Emergency Power Project," PW 21-20, authorization to adverti](matter-2021-06-08-21-411-3b778160-023a338f.md) `matter:2021-06-08-21-411-3b778160`
+- [Director of Public Works requests that the Board take the following actions relating to the Napa County Department of Corrections Staff Secure (Re-entry) Facili](matter-2016-08-02-6k-3ac02258-0222a372.md) `matter:2016-08-02-6k-3ac02258`
+- [Director of Public Works requests the following actions related to the unincorporated Napa County Water Conservation Rebate Program: 1. Approval of and authoriz](matter-2016-06-07-6m-2c6fe54f-025fd270.md) `matter:2016-06-07-6m-2c6fe54f`
+- [Interim County Executive Officer requests the appointment of Ervin Hechavarria to the Napa County Airport Advisory Commission to fill a term representing Local ](matter-2023-02-28-23-0326-51d9dcf8-024faac6.md) `matter:2023-02-28-23-0326-51d9dcf8`
+- [matter:2015-11-03-6n-811483a5](matter-2015-11-03-6n-811483a5-02770c59.md) `matter:2015-11-03-6n-811483a5`
+- [matter:2016-10-25-3A](matter-2016-10-25-3a-02ecee8e.md) `matter:2016-10-25-3A`
+- [matter:2017-05-23-6M](matter-2017-05-23-6m-0212710f.md) `matter:2017-05-23-6M`
+- [matter:2017-06-20-11B](matter-2017-06-20-11b-029ac257.md) `matter:2017-06-20-11B`
+- [matter:2018-06-12-9E](matter-2018-06-12-9e-026b16b8.md) `matter:2018-06-12-9E`
+- [matter:2019-05-07-6H](matter-2019-05-07-6h-0222598c.md) `matter:2019-05-07-6H`
+- [matter:2020-02-04-6D](matter-2020-02-04-6d-0212b920.md) `matter:2020-02-04-6D`
+- [matter:2022-10-18-22-1860-2cf8de3b](matter-2022-10-18-22-1860-2cf8de3b-021080a7.md) `matter:2022-10-18-22-1860-2cf8de3b`
+- [matter:2023-06-13-23-0878](matter-2023-06-13-23-0878-024e7fac.md) `matter:2023-06-13-23-0878`
+- [matter:2023-10-17-23-1688-ff5a679c](matter-2023-10-17-23-1688-ff5a679c-02ccf545.md) `matter:2023-10-17-23-1688-ff5a679c`
+- [matter:2024-01-09-24-62-78a0a6ad](matter-2024-01-09-24-62-78a0a6ad-028117e3.md) `matter:2024-01-09-24-62-78a0a6ad`
+- [matter:2024-06-04-24-732-f02bb610](matter-2024-06-04-24-732-f02bb610-02a5f374.md) `matter:2024-06-04-24-732-f02bb610`
+- [matter:2024-10-15-24-1722-5eee51ed](matter-2024-10-15-24-1722-5eee51ed-02389e56.md) `matter:2024-10-15-24-1722-5eee51ed`
+- [Proclamation "Napa Valley LGBTQ Pride Week"](matter-2013-06-04-hist-8898-344afe31-029da8fa.md) `matter:2013-06-04-hist-8898-344afe31`
+- [Proposed Funding for the 2014-2015 Community Development Block Grant Program](matter-2014-03-18-hist-10279-e39804bd-027c9454.md) `matter:2014-03-18-hist-10279-e39804bd`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Planning, Building, and Environmental Services](matter-2024-12-02-24-1945-8d96fd92-02399a9b.md) `matter:2024-12-02-24-1945-8d96fd92`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Director of Public Works requests the following actions relating to County Service Area No. 3 (CSA No. 3) - Fire Protection a](matter-2021-06-15-21-446-edbaaf48-028d8886.md) `matter:2021-06-15-21-446-edbaaf48`
+- [SET MATTER 9:05 A.M. - 30 Minutes Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situ](matter-2021-12-14-21-1300-b7a7a4c8-02e0ca7c.md) `matter:2021-12-14-21-1300-b7a7a4c8`
+- [Sheriff requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 200006B with Mark A. Clementi, Ph.D., extending the term t](matter-2022-07-12-22-1119-b20c368e-028ce72a.md) `matter:2022-07-12-22-1119-b20c368e`
+- [Sheriff requests approval of the following actions for a replacement drone purchase: 1. A revision of the Schedule of Approved Capital Assets in the Adopted Bud](matter-2022-03-22-22-546-64cc03ed-02a2b69f.md) `matter:2022-03-22-22-546-64cc03ed`

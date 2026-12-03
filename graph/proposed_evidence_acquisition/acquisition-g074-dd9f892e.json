@@ -1,0 +1,107 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G074",
+ "type": "proposed_evidence_acquisition",
+ "name": "Walt Ranch applicant/agent/owner chain",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g074-dd9f892e.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g074-dd9f892e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g074-dd9f892e.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County PBES",
+  "domain": "High-value tracks",
+  "id": "acquisition:G074",
+  "name": "Walt Ranch applicant/agent/owner chain",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:e8a57d0d452ff2347a7c39106bc49d733a6a875b87ffbca6d82785e3acb03990",
+  "provenance": [
+   {
+    "locator": "acquisitions/G074",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Sent by email — agency IDs pending | Existing appeal and mitigation scope; new acquisition and financing filed separately",
+  "success_not_inferred": true,
+  "title": "Walt Ranch applicant/agent/owner chain",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G074"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:napa-county:26-1570",
+     "name": "Walt Ranch appeal administrative record and Pedroza communications",
+     "path": "graph/public_records_request/request-napa-county-26-1570-d23b5fa5.json",
+     "edge_id": "edge:15a4998a65d5cf3fc01e576521f4428a0eb2a048f7780ef99ff5e6c8242cdf3d",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1577",
+     "name": "Walt Ranch mitigation decision support and implementation records",
+     "path": "graph/public_records_request/request-napa-county-26-1577-f8e5e4cb.json",
+     "edge_id": "edge:13c37c17ddeb8878c420f990d596f098ae83e1bf3e5397bd560df3b4357fc542",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:38a8fab5b9433ff0c6e36c1f495d432681fb95a0af14c98630b9ce40e1cdc7a0",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:e8a57d0d452ff2347a7c39106bc49d733a6a875b87ffbca6d82785e3acb03990",
+     "name": "Source content e8a57d0d452f",
+     "path": "graph/source_content/66/sha256-e8a57d0d452ff2347a7c39106bc49d733a6a875b87ffbca6d8278-667b62af.json",
+     "edge_id": "edge:1315992ba7c67734cf43d1419f3bf39667e7ea5e645d97eab44b5df1fb35e927",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:california-state-coastal-conservancy:PX-23",
+     "name": "Walt Ranch acquisition grant 22-092-01, execution and disbursement",
+     "path": "graph/public_records_request/request-california-state-coastal-conservancy-px-23-17a1fd30.json",
+     "edge_id": "edge:b2b6a94610d462e24d31cdd39a8fd80fb3c99efd53a046a97ef09f24b8a6693c",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:california-wildlife-conservation-board:PX-24",
+     "name": "Walt Ranch August 2023 grant, terms and actual payment",
+     "path": "graph/public_records_request/request-california-wildlife-conservation-board-px-24-e6dcf645.json",
+     "edge_id": "edge:aa357ca58dfb123e9c481f754fd9f8b05562966c01954b80f46f3024925e8c13",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1595",
+     "name": "Project authorizations and official contact records outside prior requests",
+     "path": "graph/public_records_request/request-napa-county-26-1595-cc383326.json",
+     "edge_id": "edge:10d9d49e08b34c7249748e03c24c1b7fd6b6e3e9dd820415ebe112501d60319f",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

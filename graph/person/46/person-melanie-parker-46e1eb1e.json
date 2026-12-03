@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:melanie-parker",
+ "type": "person",
+ "name": "Melanie Parker",
+ "md": "graph/person/46/person-melanie-parker-46e1eb1e.md",
+ "json": "graph/person/46/person-melanie-parker-46e1eb1e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/46/person-melanie-parker-46e1eb1e.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:melanie-parker",
+  "kind": "person",
+  "name": "Melanie Parker",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9608",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:land-trust-of-napa-county",
+     "name": "Land Trust of Napa County",
+     "path": "graph/organization/5e/organization-land-trust-of-napa-county-5e19fea3.json",
+     "edge_id": "edge:5f33c8c715da1f1d18e18b34b47ce594ff3e5944d04d6fbaf80fc600eb01d287",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:land-trust-of-napa-county",
+     "name": "Land Trust of Napa County",
+     "path": "graph/organization/5e/organization-land-trust-of-napa-county-5e19fea3.json",
+     "edge_id": "edge:8199905463280ef825241effa165f217ceea7e74840e79e195d8f47e3bfbd01c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-00461",
+     "name": "registered_agent_of",
+     "path": "graph/fact/fc/fact-eppl-00461-fc219cdc.json",
+     "edge_id": "edge:91b9b63f8db611939fcb85fcc9114085b04d4befaf9af34eb9b344eb7e7e10e7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00462",
+     "name": "officer_of",
+     "path": "graph/fact/ff/fact-eppl-00462-ffb88323.json",
+     "edge_id": "edge:abf29018fc411ea9d114fb7f34628c4d65198f5ec30bd425bac984bad7defe49",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00463",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/20/fact-eppl-00463-204e02a9.json",
+     "edge_id": "edge:7afe65b962230f98444f4f78b86354e9dcc18ba622d87bf6a94d7c91cd4c69a6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0160",
+     "name": "registered_agent_of",
+     "path": "graph/fact/1f/fact-f-s0160-1fd284aa.json",
+     "edge_id": "edge:74627026a9db7349aee7afc8675dd0069c892119605ea6d92dfb1c7d379cf993",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0162",
+     "name": "officer_of",
+     "path": "graph/fact/a7/fact-f-s0162-a7f0e9e2.json",
+     "edge_id": "edge:a8645e2edfdb629cd62b1e75109bbb32c272fc68fcfa054caafa479479d075d4",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

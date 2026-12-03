@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00195",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/ae/fact-r2evote-00195-ae357eb1.md",
+ "json": "graph/fact/ae/fact-r2evote-00195-ae357eb1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ae/fact-r2evote-00195-ae357eb1.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00195",
+  "name": "vote_tally_recorded",
+  "observed_at": "2015-06-23",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13770",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "5-0",
+  "src": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=3035 | lane1-bos-2015-2016.jsonl date=2015-06-23 file=9B",
+  "subject": "matter:2015-06-23-9B",
+  "text": "5-0",
+  "type": "fact",
+  "value": {
+   "date": "2015-06-23",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00195",
+   "object": "5-0",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=3035 | lane1-bos-2015-2016.jsonl date=2015-06-23 file=9B",
+   "subject": "matter:2015-06-23-9B"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2015-06-23-9B",
+     "name": "matter:2015-06-23-9B",
+     "path": "graph/matter/8c/matter-2015-06-23-9b-8c2b407e.json",
+     "edge_id": "edge:e70e48620bf36bcc71502d6dd181fa8bba389eb6843f24741c10f844949c5052",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

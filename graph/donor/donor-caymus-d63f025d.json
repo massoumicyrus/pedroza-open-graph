@@ -1,0 +1,71 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:caymus",
+ "type": "donor",
+ "name": "Caymus (as printed)",
+ "md": "graph/donor/donor-caymus-d63f025d.md",
+ "json": "graph/donor/donor-caymus-d63f025d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-caymus-d63f025d.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:caymus",
+  "kind": "donor",
+  "name": "Caymus (as printed)",
+  "props": {
+   "note": "Nonmonetary contributor form of org:caymus-vineyards"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:924",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_nonmonetary_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:2a8cbd9682658535790ac01cc2edf1bcc97b66100bd3c0d10b94e68102ef0495",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "filed_form_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:caymus-vineyards",
+     "name": "Caymus Vineyards",
+     "path": "graph/organization/b0/org-caymus-vineyards-b0c1ae88.json",
+     "edge_id": "edge:52f34b3a7c6f70c2ec322bfe9e5ce87ce1fe00be35c055e17ebe2b65b18a7fa5",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:538cc9181104804013a180331ee0d53013e118f1119b2fcc58447f8521cd9fb4",
+     "name": "gave_nonmonetary_total",
+     "path": "graph/fact/12/fact-sha256-538cc9181104804013a180331ee0d53013e118f1119b2fcc-12f4fd25.json",
+     "edge_id": "edge:b991e14b373592481f541bb0f3ccb2d4cf4c2058f638cf5d245051e1426844a7",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

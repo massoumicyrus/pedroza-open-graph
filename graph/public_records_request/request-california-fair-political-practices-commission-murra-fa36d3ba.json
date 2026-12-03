@@ -1,0 +1,126 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:california-fair-political-practices-commission:Murray-FPPC",
+ "type": "public_records_request",
+ "name": "Public records request — Public case and advice records for Local People and Murray 14/1317 [Murray-FPPC]",
+ "md": "graph/public_records_request/request-california-fair-political-practices-commission-murra-fa36d3ba.md",
+ "json": "graph/public_records_request/request-california-fair-political-practices-commission-murra-fa36d3ba.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-california-fair-political-practices-commission-murra-fa36d3ba.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "Fair Political Practices Commission",
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-16T07:52:30.157Z",
+  "events": [
+   {
+    "at": "2026-11-13T22:50:58.000Z",
+    "correspondence_id": "correspondence:gmail:1a1d71b6392ea410",
+    "source_id": "source:gmail:message:1a1d71b6392ea410",
+    "type": "outbound_message"
+   },
+   {
+    "at": "2026-11-14T00:15:22.000Z",
+    "correspondence_id": "correspondence:gmail:1a1d768b27cbbc66",
+    "source_id": "gmail:primary:1a1d768b27cbbc66",
+    "type": "agency_request_update"
+   }
+  ],
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:36.849Z",
+    "previous_hash": "28fddd2794608e1f5956009d81d514907b10f30d03104c765572dee71cb88483",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   }
+  ],
+  "id": "request:california-fair-political-practices-commission:Murray-FPPC",
+  "latest_observed_state": "Agency acknowledged and will process request",
+  "latest_status_at": "2026-11-14T00:15:22.000Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a1d768b27cbbc66",
+  "original_text": [
+   {
+    "correspondence_id": "correspondence:gmail:1a1d71b6392ea410",
+    "source_id": "correspondence:gmail:1a1d71b6392ea410",
+    "verification": "Sent or received CC provider message observed; public_text is a privacy-filtered transcription"
+   }
+  ],
+  "provenance": [
+   {
+    "locator": "Observed sent message or agency receipt; source correspondence linked separately",
+    "source_id": "correspondence:gmail:1a1d71b6392ea410"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1d71b6392ea410",
+    "evidence_status": "source_reported",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "released_document_ids": [],
+  "request_label_kind": "requester_reference_not_agency_number",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_status": "original_sent_text_available",
+  "status_reconciled_at": "2026-11-16T07:53:36.634Z",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1d71b6392ea410",
+   "correspondence:gmail:1a1d768b27cbbc66"
+  ],
+  "submission_state": "sent_message_verified",
+  "title": "Public records request — Public case and advice records for Local People and Murray 14/1317 [Murray-FPPC]",
+  "tracking_id": "Murray-FPPC",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:1d8b58eac4e6b52cba4e3c907ebee9d28c5b85a741de174c45e7849dab4c6c74",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {
+  "correspondence_for_request": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1d71b6392ea410",
+     "name": "Public records request — Public case and advice records for Local People and Murray 14/1317 [Murray-FPPC]",
+     "path": "graph/outbound_message/correspondence-gmail-1a1d71b6392ea410-52f5602d.json",
+     "edge_id": "edge:9f80247525f312f2c99ddf63caa7612838ad00beff456f0d6f165bcbcb5ddae9",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "correspondence:gmail:1a1d768b27cbbc66",
+     "name": "RE: Public records request — Public case and advice records for Local People and Murray 14/1317 [Murray-FPPC]",
+     "path": "graph/agency_request_update/correspondence-gmail-1a1d768b27cbbc66-eba80c42.json",
+     "edge_id": "edge:701d165b0f3bbb860e6d4442e88b3fea19a7a7f62e3e4df05ee6c611528d9041",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:f4b6feffef96c5eaece6a1725620b4cee64d5e64caf084071907b354042aabac",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}
