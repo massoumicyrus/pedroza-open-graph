@@ -17,3 +17,17 @@ Unfiled request drafts (juxtaposition pairs J1-J12 and an elder-abuse request) a
   - Napa County 26-1946 and City of Napa 26-768: pair J4 (settlements involving officials; Gov. Code 910 claims register). Wording in `filed/`.
   - Napa County 26-1945 and City of Napa 26-767: elder-abuse reports and the duties of officials who receive them. Wording is held privately in the graph.
 - The graph holds the full register as `document:cpra-request-register-20261203` and the four requests as `request:napa-county:26-1945`, `26-1946`, `request:city-of-napa:26-767`, `26-768`.
+
+## Update 2026-12-03 09:05 UTC
+
+Eight entity requests filed under template 1.0.0 (wording in `filed/`; graph record `document:entity-requests-batch-20261203`):
+
+| Subject | County | City |
+|---|---|---|
+| Vinedos AP LLC and APNs 032-160-072/-084/-085/-086/-087/-088 | 26-1947 | |
+| Circle R Ranch, Rocking R Ranch, Foss Valley Ranch LLCs, Read Investments | 26-1948 | |
+| Poppy Bank | 26-1949 | 26-769 |
+| Mechanics Bank | 26-1950 | 26-770 |
+| George Altamura Sr. and Jr. and their companies | 26-1951 | 26-771 |
+
+Template departures, at the owner's direction: date ranges run from 2015 (County) or 2010 (City) to production, not 12 months (R4).
