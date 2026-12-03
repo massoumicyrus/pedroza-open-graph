@@ -1,0 +1,273 @@
+{
+ "_about": "Canonical template for every public records request Cyrus Massoumi files: CPRA (California), FOIA (federal) and analogous state laws. Every new request is an instance of this template. A request that breaks a hard rule is not filed until it is fixed.",
+ "_version": "1.0.0",
+ "_as_of": "2026-12-02",
+ "_owner": "Cyrus Massoumi",
+ "_maintainer_note": "Store this object in the graph as the template of record. Store each filed request as an instance with template_version set. Never store the requester's mailing address anywhere in a template, instance or filed text.",
+ "hard_rules": [
+  {
+   "id": "R1",
+   "rule": "Never include the requester's mailing address, home address or any former residence of the requester as contact information. The requester block carries name and email only. Phone is optional and off by default.",
+   "check": "Reject the text if it contains a street address in the requester or signature block."
+  },
+  {
+   "id": "R2",
+   "rule": "Ask only for existing records. Never ask the agency to answer a question, explain the law, create a list, quantify something, or apply the law to a hypothetical. Convert every question into the existing records that would show the answer.",
+   "check": "Reject any item phrased as a question or as a demand to 'explain', 'enumerate', 'quantify', 'state whether' (except the statutory determination of whether records exist)."
+  },
+  {
+   "id": "R3",
+   "rule": "One subject per request. A calendar request, an email request and a policy request are separate requests unless they concern one documented event.",
+   "check": "Each request has one primary_subject."
+  },
+  {
+   "id": "R4",
+   "rule": "Name parties and dates, not topics. Prefer named outside parties, named custodians and dated windows tied to a documented event over open-ended topic searches.",
+   "check": "Each records item has custodian(s) and either a window <= 12 months or a documented anchor event."
+  },
+  {
+   "id": "R5",
+   "rule": "Never include 'no narrowing, sampling or subset will be accepted' or equivalent. Always include the Gov. Code 7922.600 clarification clause.",
+   "check": "Phrase blocklist."
+  },
+  {
+   "id": "R6",
+   "rule": "No accusations of crimes against named private persons in the request text. Name private persons only as search identifiers, with the identifier disclaimer.",
+   "check": "Private persons appear only in subjects.search_identifiers."
+  },
+  {
+   "id": "R7",
+   "rule": "No serial copies of the same request aimed at different officials. One request may list several custodians.",
+   "check": "Diff against registry: same records_items text with only the custodian changed is a duplicate."
+  },
+  {
+   "id": "R8",
+   "rule": "No requests about the agency's internal handling of the requester's own prior requests unless tied to a specific denial being challenged in court.",
+   "check": "Blocklist: 'processing of my requests', 'portal activity', 'internal handling'."
+  },
+  {
+   "id": "R9",
+   "rule": "Quote third-party private communications (for example an official's personal email to the requester) only with the owner's explicit approval recorded on the instance.",
+   "check": "instance.approvals.third_party_quote == true when quote present."
+  },
+  {
+   "id": "R10",
+   "rule": "Every instance is registered in the graph before filing, and every agency response, closure, withdrawal and amendment is added to it as a dated event.",
+   "check": "instance.registry_id exists."
+  }
+ ],
+ "requester_block": {
+  "name": "Cyrus Massoumi",
+  "email": "[requester email]",
+  "phone": null,
+  "include_phone": false,
+  "mailing_address": "FORBIDDEN (R1)"
+ },
+ "sections": [
+  {
+   "order": 1,
+   "id": "header",
+   "required": true,
+   "fields": [
+    "title (one line)",
+    "agency",
+    "date",
+    "requester_block"
+   ]
+  },
+  {
+   "order": 2,
+   "id": "legal_basis",
+   "required": true,
+   "text": "Under the California Public Records Act, Gov. Code \u00a7 7920.000 et seq., and Cal. Const., art. I, \u00a7 3(b), I request the existing public records described below."
+  },
+  {
+   "order": 3,
+   "id": "related_requests",
+   "required": false,
+   "text": "Related requests: {request numbers and one-line status each}. Use to tie a narrowed request to a prior denial."
+  },
+  {
+   "order": 4,
+   "id": "statement",
+   "required": false,
+   "rule": "Optional context, at most 150 words, no accusations against private persons (R6). If the owner supplies a verbatim statement, keep it verbatim and record owner approval."
+  },
+  {
+   "order": 5,
+   "id": "subjects",
+   "required": true,
+   "fields": [
+    "primary_subject",
+    "custodians",
+    "search_identifiers (with the disclaimer: names are search identifiers, not assertions of wrongdoing)"
+   ]
+  },
+  {
+   "order": 6,
+   "id": "date_range",
+   "required": true,
+   "rule": "Dated windows tied to documented events. Default maximum 12 months per window."
+  },
+  {
+   "order": 7,
+   "id": "records_items",
+   "required": true,
+   "rule": "Numbered items. Each names record types (email, calendar entry, memo, form, log, policy, contract, report) held by named custodians within a window, plus fields wanted where relevant. Existing records only (R2)."
+  },
+  {
+   "order": 8,
+   "id": "search_terms",
+   "required": true,
+   "rule": "Names, identifiers and terms; state they illustrate rather than limit."
+  },
+  {
+   "order": 9,
+   "id": "format",
+   "required": true,
+   "text": "Please produce existing electronic records in the format in which you hold them (\u00a7 7922.570): email as .eml or .msg with headers and attachments; calendar entries as .ics or native export; data as CSV or native export; audio and video as original files."
+  },
+  {
+   "order": 10,
+   "id": "response_terms",
+   "required": true,
+   "items": [
+    "Determination within 10 days of receipt whether the request seeks disclosable records in your possession, with reasons and an estimated production date (\u00a7 7922.535(a)); any extension by written notice stating the unusual circumstances (\u00a7 7922.535(b)).",
+    "Release every reasonably segregable non-exempt portion with redactions marked (\u00a7 7922.525(b)).",
+    "For any withholding: the specific exemption, the facts supporting it for that record, and the names and titles or positions of each person responsible for the denial (\u00a7\u00a7 7922.000, 7922.540). A withholding under \u00a7 7922.000, including the deliberative process privilege, must rest on the facts of the particular record (Times Mirror Co. v. Superior Court (1991) 53 Cal.3d 1325, 1345-1346; State of California v. Superior Court (2024) 101 Cal.App.5th 214).",
+    "State whether responsive records exist; 'to the extent it exists' is not a determination.",
+    "Communicate the request to custodians who may hold public-business records on personal accounts or devices and search them (City of San Jose v. Superior Court (2017) 2 Cal.5th 608).",
+    "Rolling production (\u00a7 7922.530(a)).",
+    "Fees: duplication only; \u00a7 7922.575(b) costs only where that section applies; no redaction charges (National Lawyers Guild v. City of Hayward (2020) 9 Cal.5th 488); itemized estimate before any charge.",
+    "If any item is unclear or too broad, identify it and suggest a narrower description under \u00a7 7922.600, and continue with the rest.",
+    "If an item overlaps a pending or closed request, identify that request and continue."
+   ]
+  },
+  {
+   "order": 11,
+   "id": "optional_clauses",
+   "required": false,
+   "items": {
+    "law_enforcement_victim": "For incidents in which I was the victim or reporting party, the information required by Gov. Code \u00a7\u00a7 7923.605 and 7923.615.",
+    "preservation": "Please preserve potentially responsive records while this request is pending, consistent with your legal obligations.",
+    "litigation_notice": "Use only for a request that is a writ vehicle; owner approval required.",
+    "remedies": "Use only for a request that is a writ vehicle; owner approval required."
+   }
+  },
+  {
+   "order": 12,
+   "id": "signature",
+   "required": true,
+   "text": "Sincerely,\nCyrus Massoumi\n[requester email]"
+  }
+ ],
+ "delivery": {
+  "county_of_napa": {
+   "preferred": "NextRequest portal (countyofnapa.nextrequest.com)",
+   "email": "clerkoftheboard@napacounty.gov",
+   "post_followups_to": "countyofnapa_<request number>-requester-notes@inbound.nextrequest.com (reply to the notification; the default reply goes to a no-reply address)"
+  },
+  "city_of_napa": {
+   "preferred": "NextRequest portal (cityofnapaca.nextrequest.com)",
+   "email": "clerkpra@cityofnapa.org",
+   "post_followups_to": "cityofnapaca_<request number>-requester-notes@inbound.nextrequest.com"
+  },
+  "rule": "File each agency separately. Record the agency's request number on the instance as soon as the receipt arrives."
+ },
+ "instance_shape": {
+  "registry_id": "request:<agency slug>:<agency number> once assigned; draft:<agency slug>:<yyyy-mm-dd>-<slug> before",
+  "template_version": "1.0.0",
+  "agency": "string",
+  "title": "string",
+  "primary_subject": "string",
+  "custodians": [
+   "string"
+  ],
+  "windows": [
+   {
+    "start": "YYYY-MM-DD",
+    "end": "YYYY-MM-DD",
+    "anchor": "documented event and its source"
+   }
+  ],
+  "records_items": [
+   "string"
+  ],
+  "search_terms": [
+   "string"
+  ],
+  "optional_clauses_used": [
+   "string"
+  ],
+  "approvals": {
+   "owner_approved_text": false,
+   "third_party_quote": false,
+   "litigation_notice": false
+  },
+  "status": "draft | filed | acknowledged | extended | partially_produced | produced | denied | closed | withdrawn | amended",
+  "events": [
+   {
+    "at": "ISO date",
+    "type": "filed | receipt | extension | production | denial | closure | withdrawal | amendment | follow_up",
+    "source": "message id or URL",
+    "note": "string"
+   }
+  ]
+ },
+ "named_instances": {
+  "calendar_epi": {
+   "purpose": "Writ-grade calendar request modeled on State of California v. Superior Court (2024) 101 Cal.App.5th 214.",
+   "rules": [
+    "one official",
+    "named outside parties",
+    "windows tied to Board actions",
+    "fields: date, start and end time, location, invitees or attendees",
+    "subject lines and substance may be redacted"
+   ]
+  },
+  "event_email": {
+   "purpose": "Emails of one official's office with named parties around one documented event.",
+   "rules": [
+    "window <= 14 days around the event unless the event spans longer",
+    "named domains and names",
+    "attachments included"
+   ]
+  },
+  "policy_and_training": {
+   "purpose": "Existing policies, procedures, training materials and legal guidance in force on a date range.",
+   "rules": [
+    "name the subject matter",
+    "name custodians",
+    "ask for versions in effect during the window"
+   ]
+  },
+  "personal_records": {
+   "purpose": "Records about the requester, a deceased family member, or an address associated with them.",
+   "rules": [
+    "identify the person and the address as search identifiers only",
+    "do not use the address as contact information",
+    "invoke \u00a7\u00a7 7923.605 and 7923.615 for victim or reporting-party incidents",
+    "statement optional and owner-approved"
+   ]
+  }
+ },
+ "lint_blocklist_sha256": {
+  "_how": "Lowercase, collapse whitespace, then SHA-256 each n-gram of 2 to 5 words in the draft; any match with this list blocks filing. The plain-text list is held privately in the graph (document:cpra-template-1-0-0).",
+  "hashes": [
+   "0818ab2593f5cb6c2daa8ffdd20578aae920bb1ed1f3feecf0cdf09a8b1e1213",
+   "099c460dab4a87231eff9d488eade71fe5f217edd489ab75f143a9912dc39045",
+   "39b158e45b9d100a254adcc35f6f1b10358b6133841879896071cea26d99971d",
+   "3f7d495c691725b095423584a55584b911c2dca085266ba3d868b81ea622f0ef",
+   "533fdebb3d45d09c6ac02c43a9f41b2df9363edccd22224b6776e1863e0ea409",
+   "60e3835733b844e5520b57425c1d7d0565aa9fe055326f4d4a6e7dae5d713812",
+   "63fd0d307be31831af9451b7a0e484d791cda740a7b1f604a5a7153ffaf297d5",
+   "84e439661b8ecf3f1000bedb216e8add5afc856bc00ab536b92021f5b6c40322",
+   "94826c502928b9e75480427f32c38ae08dbdf0dbf487a52e589944405de1ad59",
+   "98d6b46aabe7006d1d3e45090154b3e22254637a51dff6b7dadaa05a996c38af",
+   "9fb312043269ffd3303c6772f88b6928e8a290aa2e2b4f6b292154dc91cdcbaa",
+   "a2d016d5fff373e5f40e74720bce5d6c57de9945d92288add9afdf6f54d8d142",
+   "c2da81ea24f273efadff55ee98fc8fb505b5e249dc9b90621d750d571064a6e5",
+   "d837ba5a76acd225b21f3ce3649b219a2124d8ede55dfe790f4f172d96411210"
+  ]
+ }
+}
