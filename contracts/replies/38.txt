@@ -1,0 +1,167 @@
+{
+  "record": {
+    "schema": "jarticle/1",
+    "status": "draft",
+    "slug": "pedroza-graph-rest-contracts",
+    "title": "The Pedroza graph over REST: every call, with its reply",
+    "kind": "procedure",
+    "summary": "How to read, search, walk and change the Pedroza / Napa graph with plain HTTP calls, from a browser, curl or a Google Sheet. No programming needed.",
+    "tags": [
+      "pedroza",
+      "napa",
+      "graph",
+      "rest",
+      "api"
+    ],
+    "facts": {
+      "contract_json": "https://miscsubjects.com/graph/pedroza.json",
+      "contract_text": "https://miscsubjects.com/graph/pedroza.txt?view=contract",
+      "durable_copy": "https://github.com/massoumicyrus/pedroza-open-graph",
+      "all_calls_with_replies": "https://github.com/massoumicyrus/pedroza-open-graph/blob/main/CONTRACTS.md",
+      "read_key_needed": false,
+      "write_key_needed": true
+    },
+    "card_fields": [
+      "contract_json",
+      "durable_copy"
+    ],
+    "body": [
+      "The graph answers plain HTTP calls. Reading needs no account and no key. Changing it needs the owner key and the hash of the version you read.",
+      "## Start here\n\n`GET https://miscsubjects.com/graph/pedroza.json` returns a JSON document that lists every operation, its method, path and body, and the vocabulary of types and relations.",
+      {
+        "type": "json",
+        "ref": "#facts",
+        "title": "Where everything is"
+      },
+      "## Every call\n\nEach call, from the simplest file read to publishing an article, is listed with its exact request and the reply it returned in [CONTRACTS.md](https://github.com/massoumicyrus/pedroza-open-graph/blob/main/CONTRACTS.md). Calls are grouped in six levels; levels 1–4 need no key."
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/GUIDE.md",
+        "title": "Pedroza open graph: guide",
+        "publisher": "GitHub: massoumicyrus/pedroza-open-graph",
+        "source_type": "dataset",
+        "quote": "You don't need an account or a password.",
+        "quote_sha256": "23ae6395380d45bd4ff6184f9ee9f030fe457e0ff2d4a3500d65053a46526802",
+        "http_status": 200,
+        "snapshot_sha256": "6f79973eb09bacd368e9cc3e5084a92611288c5d8f66e328a3a104755d160620",
+        "snapshot_bytes": 7796,
+        "quote_found": true,
+        "verified_at": "2026-12-03T04:05:39.358Z"
+      }
+    ],
+    "type": "article",
+    "created": "2026-12-03T04:05:36.977Z",
+    "updated": "2026-12-03T04:05:39.358Z",
+    "version": 3,
+    "hash": "30ce318ebc532ee2cc13fd1bb3fbe8b8045b956074552a908545bf364be09fa8"
+  },
+  "hash": "30ce318ebc532ee2cc13fd1bb3fbe8b8045b956074552a908545bf364be09fa8",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "links": [],
+  "page": "https://miscsubjects.com/a/pedroza-graph-rest-contracts",
+  "calls": [
+    {
+      "what": "this article as a page (no key)",
+      "method": "GET",
+      "url": "https://miscsubjects.com/a/pedroza-graph-rest-contracts",
+      "headers": {}
+    },
+    {
+      "what": "this article as its object (no key)",
+      "method": "GET",
+      "url": "https://miscsubjects.com/a/pedroza-graph-rest-contracts.json",
+      "headers": {}
+    },
+    {
+      "what": "this article as Markdown (no key)",
+      "method": "GET",
+      "url": "https://miscsubjects.com/a/pedroza-graph-rest-contracts.md",
+      "headers": {}
+    },
+    {
+      "what": "the object with its hash, drafts too",
+      "method": "GET",
+      "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>"
+      }
+    },
+    {
+      "what": "one piece and that piece’s hash",
+      "method": "GET",
+      "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts/at?path=facts",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>"
+      }
+    },
+    {
+      "what": "grep: every key or value that matches, with the path to change it",
+      "method": "GET",
+      "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts/grep?q=owner",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>"
+      }
+    },
+    {
+      "what": "change pieces (set, merge, delete, append, insert, move); if-match is the hash",
+      "method": "PATCH",
+      "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>",
+        "content-type": "application/json",
+        "if-match": "<hash from the read>"
+      },
+      "body": {
+        "ops": [
+          {
+            "op": "set",
+            "path": "facts.example",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "what": "replace the whole object",
+      "method": "PUT",
+      "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>",
+        "content-type": "application/json",
+        "if-match": "<hash>"
+      },
+      "body": {
+        "slug": "pedroza-graph-rest-contracts",
+        "title": "…"
+      }
+    },
+    {
+      "what": "fetch every source, hash what came back and check the quote is in it",
+      "method": "POST",
+      "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts/verify",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>",
+        "content-type": "application/json"
+      },
+      "body": {}
+    },
+    {
+      "what": "an Obsidian-style command",
+      "method": "POST",
+      "url": "https://miscsubjects.com/api/jarticles/cli",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>",
+        "content-type": "application/json"
+      },
+      "body": {
+        "command": "backlinks",
+        "file": "pedroza-graph-rest-contracts"
+      }
+    }
+  ]
+}

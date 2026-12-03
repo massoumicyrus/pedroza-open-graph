@@ -121,6 +121,13 @@ the original document or web address, and often the page or row. Original docume
 - The same release has `pedroza.sqlite.gz`, a database you can open with free tools such as
   [DB Browser for SQLite](https://sqlitebrowser.org).
 
+### If you want to ask it questions over the web (no programming)
+
+Every question the graph can answer is a web address or a short JSON message. [CONTRACTS.md](CONTRACTS.md)
+lists 44 of them, from the simplest (open a file) to the most involved (change a record, publish an article).
+Each one shows exactly what to send and the exact reply it gave when it was run. Calls 1–20 need no key: paste
+the address into a browser, or copy the `curl` line into a terminal.
+
 ### If you use an AI assistant
 
 Give it the address of this repository and ask your question. It can read the files directly. Ask it to

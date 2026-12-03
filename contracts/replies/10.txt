@@ -1,0 +1,278 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://miscsubjects.com/schemas/jarticle.json",
+  "title": "jarticle/1: an article as one JSON object",
+  "type": "object",
+  "required": [
+    "slug",
+    "title"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "schema": {
+      "const": "jarticle/1"
+    },
+    "type": {
+      "const": "article",
+      "description": "what this build holds it as: every article is type = article"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{0,199}$",
+      "description": "the address: /a/<slug>"
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 300
+    },
+    "kind": {
+      "type": "string",
+      "description": "what the article is about: person, house, company, model, procedure, concept, place, event, product … any word"
+    },
+    "listed": {
+      "type": "boolean",
+      "default": true,
+      "description": "false keeps a published object accessible by URL but omits it from automatic public discovery; it is not private"
+    },
+    "visibility": {
+      "enum": [
+        "public",
+        "private"
+      ],
+      "description": "Private objects and files require the terminal key. Omitted retains existing behavior."
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "published"
+      ],
+      "default": "draft",
+      "description": "a draft opens only for the owner"
+    },
+    "summary": {
+      "type": "string",
+      "description": "one or two sentences; the lead under the title and the card text when another article carries this one"
+    },
+    "hero": {
+      "type": "string",
+      "description": "an image address"
+    },
+    "byline": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string",
+      "description": "the model that wrote it, an OpenRouter id like anthropic/claude-opus-4"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "facts": {
+      "type": "object",
+      "description": "the article’s data, nested as deep as needed. A card of this article shows card_fields from here; ![[slug#facts.a.b]] shows one piece"
+    },
+    "card_fields": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "paths under facts a card of this article shows (at most 6); without it the first 4 plain facts"
+    },
+    "ontology": {
+      "type": "object",
+      "properties": {
+        "above": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "below": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "adjacent": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "nested": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "slugs; nested ones are drawn as cards at the end of the body; show_position:true also draws the above/below/beside box"
+    },
+    "body": {
+      "description": "a Markdown string, or a list of blocks. A block is a Markdown string, or {\"md\":\"…\"}, or a widget object ({\"type\":\"json\"|\"article\"|\"model\"|\"models\"|\"comment\"|\"theme\"|\"source\"|\"quote\"|\"stat\"|\"note\"|…})",
+      "oneOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array"
+        }
+      ]
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind"
+        ]
+      },
+      "description": "structured blocks (miscsubjects/blocks/1, GET /api/blocks/contract): content, proposals and references to live application objects. Drawn after the body; an object block shows its object’s current state to each reader under that reader’s own permissions"
+    },
+    "style_scope": {
+      "enum": [
+        "shared"
+      ],
+      "default": "shared",
+      "description": "the style scope the page is drawn with: shared (articles, tasks and chat; GET /style). The homepage has its own and is not selectable here"
+    },
+    "widgets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type"
+        ]
+      },
+      "description": "widgets placed with [[widget:<id or n>]] on a line of the body; the rest are drawn after the body"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "publisher": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string"
+          },
+          "quote_sha256": {
+            "type": "string",
+            "description": "set by the build from quote"
+          },
+          "snapshot_sha256": {
+            "type": "string",
+            "description": "set by verify: the hash of the page as fetched"
+          },
+          "quote_found": {
+            "type": "boolean"
+          },
+          "verified_at": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "comments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "properties": {
+          "model": {
+            "type": "string",
+            "description": "an OpenRouter model id"
+          },
+          "by": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "at": {
+            "type": "string"
+          },
+          "reply_to": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "entities": {
+      "type": "object",
+      "readOnly": true,
+      "description": "Reference dictionary. Each published object has id, label, type, canonical page and json links; source_url identifies its external source. Unresolved references have resolution: unavailable."
+    },
+    "relationships": {
+      "type": "object",
+      "readOnly": true,
+      "description": "Upward, downward, sideways, references and referenced_by groups. Each has total, offset, limit, items and next. Items retain subject, predicate and object; ref identifies the other endpoint."
+    },
+    "hierarchy": {
+      "type": "object",
+      "readOnly": true,
+      "description": "Paths run from this object through explicitly recorded location/parent relationships. No inferred neighborhood or jurisdiction. Cycles and traversal limits are reported."
+    },
+    "reference_contract": {
+      "type": "object",
+      "readOnly": true,
+      "description": "Identity, reference resolution, direction and relationship semantics for this response."
+    },
+    "hash_spec": {
+      "type": "object",
+      "readOnly": true,
+      "description": "Reconstruct the stored record from included_keys and field_overrides, then apply the documented canonicalization. updated is included. Generated context is excluded."
+    }
+  },
+  "body_marks": {
+    "**x**": "bold",
+    "*x*": "italic",
+    "`x`": "code",
+    "[words](https://…)": "a link",
+    "[[slug]] or [[slug|words]]": "a link to another article",
+    "![[slug]] alone on a line": "that article as a card (Obsidian transclusion)",
+    "![[slug#facts.a.b]] alone on a line": "one piece of that article as a JSON widget",
+    "[[widget:<id or n>]] alone on a line": "widgets[n] or the widget with that id",
+    "```widget\\n{json}\\n```": "a widget written in the body",
+    "## x / ### x": "headings",
+    "> x": "a quote",
+    "- x / 1. x": "list items",
+    "| a | b |": "a table"
+  },
+  "widget_types": {
+    "entity": "{type:\"entity\", ref:\"canonical-object-slug\"} a branded card drawn from the referenced object; # uses this object",
+    "object_image": "{type:\"object_image\", ref:\"image-object-slug\"} an image embedded in the article body with attribution",
+    "collection": "{type:\"collection\", tag?, kind?, cards?, title?} all visible matching objects, deduplicated and counted",
+    "json": "{type:\"json\", title?, value?: any, ref?: \"slug#path\", open_depth?: 2} a collapsible, coloured JSON tree; ref draws a piece of another article (or \"#path\" of this one)",
+    "map": "{type:\"map\", title?, note?, tree?: {label, url?, state?: live|proven|partial|open|dead|info, note?, children: [...]}, ref?: \"#facts.path\", width?, height?, radii?} a thought web: one tree drawn as a radial SVG map, angular room by leaf count, every node a link, the note as its tooltip",
+    "article": "{type:\"article\", slug, relation?: \"lives here\", fields?: [\"facts.path\"]} another article as a card",
+    "articles": "{type:\"articles\", slugs: [...], title?} several cards in a grid",
+    "model": "{type:\"model\", id: \"openai/gpt-5\"} an OpenRouter model: company logo, name, context, price",
+    "models": "{type:\"models\", author?: \"openai\", title?} every OpenRouter model, grouped by company (or one company)",
+    "comment": "{type:\"comment\", model: \"<openrouter id>\", text, at?} a model’s comment, under its logo",
+    "theme": "{type:\"theme\"} every variable this page is drawn with",
+    "position": "{type:\"position\"} the box of what is above, below, beside and inside",
+    "space": "{type:\"space\", id: \"obj_…\", view?: \"overview\"|\"board\"|\"graph\"|\"table\"|\"timeline\"|\"rules\"|\"metrics\"|\"execution\"|\"chat\", height?, focus?: \"obj_…\"} a live Space (src/spaces.js): its objects and typed edges drawn for the reader, each card a working widget",
+    "object": "{type:\"object\", id: \"obj_…\", snapshot?: {title, notes, due, completed, task_id, list, as_of}} a live application object (src/blocks.js) drawn as the iOS widget of its app; the snapshot is what the page shows a reader who may not see the object live",
+    "table": "{type: \"table\", ref: \"#facts.rows\" | rows: [...], columns?: [{key, label}] | [\"key\"], title?, note?, rank?: true}: rows from facts, every cell a value, a {url, text} link, true/false or UNKNOWN; rank numbers the rows in the facts’ order",
+    "other": "source, quote, stat, note, caveat, thread, gallery, wikipedia, site_embed, reddit, x, youtube, instagram, tiktok, facebook, linkedin, imessage, whatsapp (the old site’s widgets)"
+  }
+}
