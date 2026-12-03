@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:aed32b047f60f29c0edf709ea86349d73dc732c19f062c6a57e50cfd584ca56d",
+ "type": "fact",
+ "name": "money_flow",
+ "md": "graph/fact/a7/fact-sha256-aed32b047f60f29c0edf709ea86349d73dc732c19f062c6a-a72b2874.md",
+ "json": "graph/fact/a7/fact-sha256-aed32b047f60f29c0edf709ea86349d73dc732c19f062c6a-a72b2874.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a7/fact-sha256-aed32b047f60f29c0edf709ea86349d73dc732c19f062c6a-a72b2874.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:sha256:aed32b047f60f29c0edf709ea86349d73dc732c19f062c6a57e50cfd584ca56d",
+  "name": "money_flow",
+  "observed_at": "FYE2021-FYE2025 (negative finding)",
+  "predicate": "money_flow",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:32598",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "{\"date\": \"FYE2021-FYE2025 (negative finding)\", \"payer\": \"OLE Health\", \"payee\": \"Brenda Pedroza\", \"amount\": \"NOT IN ANY 990 COMPENSATION TABLE\", \"instrument_or_source\": \"Direct regex extraction from IRS 990 XMLs (OLE, Foundation, CommuniCare) + ontology/09 prosecutor: Brenda appears in NO Form 990 Part VII for OLE Health FYE2021-FYE2025 nor in related-entity schedules read\", \"ontology\": \"06 Family\", \"evidence_grade\": \"PRIMARY (absence in filings read)\", \"independently_verified\": \"Yes (for the years/entities read)\", \"duplicate_or_overlap\": \"Proves ONLY: not a director/trustee/officer, not a 990 'key employee', not top-5 highest-compensated at the parent in those years (5th-place totals 261474 FYE2021 -> 387026 FYE2025). Does NOT prove she was not employed; does NOT cover Foundation Part VII year-by-year (never read) or FYE2014-FYE2020 (scanned-image filings, Part VII never read). Her pay document would be Pedroza's Form 700 - never opened\"}",
+  "src": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+  "subject": "organization:ole-health",
+  "text": "{\"date\": \"FYE2021-FYE2025 (negative finding)\", \"payer\": \"OLE Health\", \"payee\": \"Brenda Pedroza\", \"amount\": \"NOT IN ANY 990 COMPENSATION TABLE\", \"instrument_or_source\": \"Direct regex extraction from IRS 990 XMLs (OLE, Foundation, CommuniCare) + ontology/09 prosecutor: Brenda appears in NO Form 990 Part VII for OLE Health FYE2021-FYE2025 nor in related-entity schedules read\", \"ontology\": \"06 Family\", \"evidence_grade\": \"PRIMARY (absence in filings read)\", \"independently_verified\": \"Yes (for the years/entities read)\", \"duplicate_or_overlap\": \"Proves ONLY: not a director/trustee/officer, not a 990 'key employee', not top-5 highest-compensated at the parent in those years (5th-place totals 261474 FYE2021 -> 387026 FYE2025). Does NOT prove she was not employed; does NOT cover Foundation Part VII year-by-year (never read) or FYE2014-FYE2020 (scanned-image filings, Part VII never read). Her pay document would be Pedroza's Form 700 - never opened\"}",
+  "type": "fact",
+  "value": {
+   "date": "FYE2021-FYE2025 (negative finding)",
+   "grade": "",
+   "id": "",
+   "object": "{\"date\": \"FYE2021-FYE2025 (negative finding)\", \"payer\": \"OLE Health\", \"payee\": \"Brenda Pedroza\", \"amount\": \"NOT IN ANY 990 COMPENSATION TABLE\", \"instrument_or_source\": \"Direct regex extraction from IRS 990 XMLs (OLE, Foundation, CommuniCare) + ontology/09 prosecutor: Brenda appears in NO Form 990 Part VII for OLE Health FYE2021-FYE2025 nor in related-entity schedules read\", \"ontology\": \"06 Family\", \"evidence_grade\": \"PRIMARY (absence in filings read)\", \"independently_verified\": \"Yes (for the years/entities read)\", \"duplicate_or_overlap\": \"Proves ONLY: not a director/trustee/officer, not a 990 'key employee', not top-5 highest-compensated at the parent in those years (5th-place totals 261474 FYE2021 -> 387026 FYE2025). Does NOT prove she was not employed; does NOT cover Foundation Part VII year-by-year (never read) or FYE2014-FYE2020 (scanned-image filings, Part VII never read). Her pay document would be Pedroza's Form 700 - never opened\"}",
+   "predicate": "money_flow",
+   "source": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+   "subject": "OLE Health"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:655e701200f0988fed5227408ef61b08edd089bfcf184b4e0906497f9b71add8",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

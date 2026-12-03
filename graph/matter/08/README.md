@@ -1,0 +1,43 @@
+# matter, group 08
+
+39 objects.
+
+- [11:00 AM Recess to the Napa County Groundwater Sustainability Agency (NCGSA) meeting (see NCGSA Agenda).](matter-2020-07-14-9d-22674104-08dfaf67.md) `matter:2020-07-14-9d-22674104`
+- [9:00 AM Recess to the Board of Equalization meeting (see BOE Minutes).](matter-2017-11-21-9b-57fcc22f-08215484.md) `matter:2017-11-21-9b-57fcc22f`
+- [9:00 AM Recess to the Silverado Community Services District (SCSD) meeting (see SCSD Minutes).](matter-2017-06-20-9j-c5e2b64a-08028e48.md) `matter:2017-06-20-9j-c5e2b64a`
+- [Acting County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, f](matter-2022-08-23-22-516-a4d09ed3-08a05027.md) `matter:2022-08-23-22-516-a4d09ed3`
+- [Adopt a Resolution to amend the Departmental Allocation List for the Planning, Building, and Environmental Services (PBES) Department effective December 7, 2024](matter-2024-12-03-24-1971-9bd7c691-08edc590.md) `matter:2024-12-03-24-1971-9bd7c691`
+- [Approve and authorize three (3) agreements for a maximum of $250,000 each per fiscal year for the term July 1, 2024, to June 30, 2025, with automatic one-year r](matter-2024-07-23-24-1137-1298f98f-0820c046.md) `matter:2024-07-23-24-1137-1298f98f`
+- [Auditor-Controller requests the Board to accept and instruct the Clerk of the Board to file the quarterly report of donations received for the quarter ended Sep](matter-2022-11-08-22-1931-97f01a1d-0857b6eb.md) `matter:2022-11-08-22-1931-97f01a1d`
+- [Authorize the purchase of a capital asset for a replacement conference table with appropriation authority for the Sheriff’s Office. (Fiscal Impact: $10,126, Gen](matter-2024-01-23-24-42-45a85d4c-08fcab6e.md) `matter:2024-01-23-24-42-45a85d4c`
+- [Authorize the purchase of a capital asset for a Teupen 18GT Boom Lift for the Airport through the General Services Administration (GSA) program; and authorize a](matter-2024-04-23-24-605-69b8118d-0820d374.md) `matter:2024-04-23-24-605-69b8118d`
+- [County Executive Officer requests the following actions regarding the Napa County Housing Commission: Reappointment of all of the following applicants for a fou](matter-2018-12-18-10c-58e0551d-08857808.md) `matter:2018-12-18-10c-58e0551d`
+- [Director of Corrections requests approval of and authorization for the](matter-2016-07-12-6d-92844cc3-08a35362.md) `matter:2016-07-12-6d-92844cc3`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-04-19-6h-f08cd07b-0810f8ee.md) `matter:2016-04-19-6h-f08cd07b`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 220165B with Social Change P](matter-2022-05-03-22-847-6c631c44-089bd0a9.md) `matter:2022-05-03-22-847-6c631c44`
+- [Director of Health and Human Services requests the following with respect to grant allocations from the California Department of Housing and Community Developme](matter-2021-11-02-21-989-6971ea3a-08401c80.md) `matter:2021-11-02-21-989-6971ea3a`
+- [Director of Housing and Intergovernemtal Affairs requests approval of an authorization for the Chair to sign the following leases for office space at South Camp](matter-2015-02-10-6r-ad0b8c33-08b105aa.md) `matter:2015-02-10-6r-ad0b8c33`
+- [Director of Housing and Intergovernmental Affairs requests the following regarding the future of recreation at Lake Berryessa: 1. Approval of and authority to e](matter-2016-04-05-10c-394a9c2f-08b09bbd.md) `matter:2016-04-05-10c-394a9c2f`
+- [Director of Human Resources and County Executive Officer request adoption of a Resolution amending the Departmental Allocation List for County Executive Office,](matter-2021-09-28-21-936-690cf8fb-08dac63e.md) `matter:2021-09-28-21-936-690cf8fb`
+- [Director of Public Works requests approval of plans and specifications for the "Carithers Earthquake Repairs - Phase 2 Project," PW 15-10B, authorization to adv](matter-2015-04-21-6k-0bf5d4a7-0832d629.md) `matter:2015-04-21-6k-0bf5d4a7`
+- [Downtown Art Bench Program](matter-2014-10-21-hist-11426-8bc0b0c5-08768724.md) `matter:2014-10-21-hist-11426-8bc0b0c5`
+- [matter:2015-09-15-6q-92b64126](matter-2015-09-15-6q-92b64126-0880ff55.md) `matter:2015-09-15-6q-92b64126`
+- [matter:2015-12-08-6d-e5b99aa7](matter-2015-12-08-6d-e5b99aa7-08a99cc3.md) `matter:2015-12-08-6d-e5b99aa7`
+- [matter:2017-01-10-6T](matter-2017-01-10-6t-08bb6d22.md) `matter:2017-01-10-6T`
+- [matter:2017-06-06-6B](matter-2017-06-06-6b-08036c30.md) `matter:2017-06-06-6B`
+- [matter:2017-08-29-6X](matter-2017-08-29-6x-08d4f258.md) `matter:2017-08-29-6X`
+- [matter:2018-02-06-6U](matter-2018-02-06-6u-083ca38d.md) `matter:2018-02-06-6U`
+- [matter:2018-08-14-10A](matter-2018-08-14-10a-08944ea9.md) `matter:2018-08-14-10A`
+- [matter:2019-11-12-6T](matter-2019-11-12-6t-0896f522.md) `matter:2019-11-12-6T`
+- [matter:2020-01-07-6E](matter-2020-01-07-6e-08347122.md) `matter:2020-01-07-6E`
+- [matter:2020-05-19-6c-8df15db1](matter-2020-05-19-6c-8df15db1-08fc0ffe.md) `matter:2020-05-19-6c-8df15db1`
+- [matter:2020-06-23-6A](matter-2020-06-23-6a-08fe5275.md) `matter:2020-06-23-6A`
+- [matter:2021-06-22-21-521-0e45b6df](matter-2021-06-22-21-521-0e45b6df-08d55eb8.md) `matter:2021-06-22-21-521-0e45b6df`
+- [matter:2023-02-28-22-2313-4ba6e30d](matter-2023-02-28-22-2313-4ba6e30d-0833c36d.md) `matter:2023-02-28-22-2313-4ba6e30d`
+- [matter:2024-04-23-24-453-159f9d42](matter-2024-04-23-24-453-159f9d42-087b9e66.md) `matter:2024-04-23-24-453-159f9d42`
+- [matter:2024-04-23-24-660-074da294](matter-2024-04-23-24-660-074da294-08858e4e.md) `matter:2024-04-23-24-660-074da294`
+- [matter:2024-07-09-24-1167-19232dfa](matter-2024-07-09-24-1167-19232dfa-08560df9.md) `matter:2024-07-09-24-1167-19232dfa`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2019-09-24-15a-4eaa3380-0882d85c.md) `matter:2019-09-24-15a-4eaa3380`
+- [Reappoint Michael Silacci for a second term, representing Napa Valley Grapegrowers on the Napa County Housing Commission with term of office to commence immedia](matter-2024-10-15-24-1729-9e3542b2-08b99fc3.md) `matter:2024-10-15-24-1729-9e3542b2`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2015-11-24-9b-0e621559-08ab06cb.md) `matter:2015-11-24-9b-0e621559`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (See LBRID Minutes).](matter-2016-01-05-9g-e78eb1f9-08fbc026.md) `matter:2016-01-05-9g-e78eb1f9`

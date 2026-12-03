@@ -1,0 +1,127 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:murray:pearls-refund",
+ "type": "fact",
+ "name": "Pedroza’s campaign reported returning the Pearls Farm Labor contribution",
+ "md": "graph/fact/e9/fact-murray-pearls-refund-e9cc295b.md",
+ "json": "graph/fact/e9/fact-murray-pearls-refund-e9cc295b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e9/fact-murray-pearls-refund-e9cc295b.json",
+ "aliases": [],
+ "record": {
+  "amount_usd": 2500,
+  "id": "fact:murray:pearls-refund",
+  "name": "Pedroza’s campaign reported returning the Pearls Farm Labor contribution",
+  "provenance": [
+   {
+    "locator": "Schedule C notes p. 7",
+    "source_id": "source:napa-county-elections:pdf:6323b430ad08270f1c64652fb4d429c2e669eafb0b7568f703eb1367c014d5f9"
+   },
+   {
+    "locator": "Schedule E p. 6 and Schedule F",
+    "source_id": "source:napa-county-elections:pdf:8700665d3b234c02f441386b72461922f1cf95137da8ad556434248c9254698f"
+   }
+  ],
+  "refund_date_evidence_status": "date as transcribed in workbook; original Schedule E corroborates amount and period",
+  "refund_date_provenance": [
+   "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:302",
+   "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:439",
+   "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1283",
+   "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1293"
+  ],
+  "reported_refund_date": "2022-07-31",
+  "status": "verified_as_reported_in_primary_filings",
+  "title": "Pedroza’s campaign reported returning the Pearls Farm Labor contribution",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "committee:fppc:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor",
+     "path": "graph/organization/23/committee-fppc-1374964-23221933.json",
+     "edge_id": "edge:dc33447b7c98e2716e577dd94da1d8daae975cf0bdc1ed6e1db2ca6368b15967",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "committee:fppc:1449337",
+     "name": "Local People for Balanced Leadership",
+     "path": "graph/organization/0b/committee-fppc-1449337-0b55e308.json",
+     "edge_id": "edge:1473aaa333158c4a701569cadea746ead25a18abaa6503984c5e8cd91e72eff3",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:de316afd1ef763d0eb07df7937cabd4e388523445e0d789649c27e6171becf10",
+     "evidence_status": null
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "doc:6323b430ad08270f1c64652fb4d429c2e669eafb0b7568f703eb1367c014d5f9",
+     "name": "Friends of Alfredo Pedroza for Supervisor 2024 — 460 Recipient Committee Campaign Statement 8/1/2022 1/1/2022 - 6/30/2022",
+     "path": "graph/document/f2/doc-6323b430ad08270f1c64652fb4d429c2e669eafb0b7568f703eb1367-f24dd3e1.json",
+     "edge_id": "edge:23c1e629fb8cac7b454fc15e185f24d074820e5838192c2971fe01d0fbe6d81c",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "doc:8700665d3b234c02f441386b72461922f1cf95137da8ad556434248c9254698f",
+     "name": "Friends of Alfredo Pedroza for Supervisor 2024 — 460 Recipient Committee Campaign Statement 1/30/2023 7/1/2022 - 12/31/2022",
+     "path": "graph/document/ee/doc-8700665d3b234c02f441386b72461922f1cf95137da8ad556434248c-eed72d9c.json",
+     "edge_id": "edge:55242c6c7ad849c53992197fba31d2da8618be03c2da456a04e1a7ee8d5dc47c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:cad1215e48b85dc4875b592db24c37e120855f727aefae6f1acf69164c75cab9",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "article:murray-pearls-refund",
+     "name": "The $2,500 Pearls refund appears on Pedroza’s campaign books",
+     "path": "graph/article/article-murray-pearls-refund-91085359.json",
+     "edge_id": "edge:cd022fce0de4a1966914c68d1a536cf2f7680111413a69cf3d2f5b525e6a0532",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "article:murray-pedroza",
+     "name": "Pedroza’s campaign treasurer also presented Napa’s garbage rate increase",
+     "path": "graph/article/article-murray-pedroza-eb7d4e4c.json",
+     "edge_id": "edge:8ae997178b30013e84f961cf8d8350ec1852591458866bc271c4175638bf6b8d",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

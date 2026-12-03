@@ -1,0 +1,142 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-05-16-6J",
+ "type": "matter",
+ "name": "matter:2017-05-16-6J",
+ "md": "graph/matter/1f/matter-2017-05-16-6j-1f929fac.md",
+ "json": "graph/matter/1f/matter-2017-05-16-6j-1f929fac.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/1f/matter-2017-05-16-6j-1f929fac.json",
+ "aliases": [
+  "dec-2017-05-16-napa-6j",
+  "matter:2017-05-16-6j-2aec874a"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-05-16-6J",
+  "kind": "matter",
+  "name": "matter:2017-05-16-6J",
+  "props": {
+   "action": "consent calendar, passed as block, no individual vote recorded",
+   "amounts_in_title": [
+    200,
+    208,
+    2496
+   ],
+   "beneficiary_candidates": [
+    "Napa Valley Vintners Community Health"
+   ],
+   "body": "Napa County Board of Supervisors",
+   "competition": "amendment_or_extension_of_prior_award",
+   "date": "2017-05-16",
+   "disposition_basis": "no individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6J",
+   "flags": [
+    "amendment_or_extension"
+   ],
+   "linked_entities": [
+    "Napa Valley Vintners"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2017-05-16-napa-6j",
+    "matter:2017-05-16-6j-2aec874a"
+   ],
+   "mover": "",
+   "notes": "document no(s): A-170070B-17 (Amend. 8 | block motion: moved by Alfredo Pedroza, seconded by Brad Wagenknecht, to approve consent items — passed 5-0",
+   "pedroza_disposition": "not_recorded",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=42549",
+   "vote_tally": "5-0",
+   "why_included": [
+    "linked_entity:Napa Valley Vintners"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:4156",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:napa-valley-vintners",
+     "name": "Napa Valley Vintners",
+     "path": "graph/company/company-napa-valley-vintners-ed0c501d.json",
+     "edge_id": "edge:928a13650dde35f009f3534ba2ad7beb55ab6351fb0aa4dae9f1ccc1b6d39e48",
+     "evidence_status": "title-verified"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3a8f82eca8ee6d993afaf7510011a0da2dda47a5b40f75befa1c2c4a90fd0410",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-01300",
+     "name": "board_action_recorded",
+     "path": "graph/fact/a3/fact-r2evote-01300-a32d5da7.json",
+     "edge_id": "edge:e9c27542ee82c80ae9de8b0db526d93411222ee35330c6eb0b260c93ea548c00",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-01301",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/2d/fact-r2evote-01301-2d37b7e6.json",
+     "edge_id": "edge:8e19b7a2c795d97f0a643ca46f728930754a1272f82853cdc5efcc90762dbfee",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3e3005481e0220853a9f226e0596533af979048c0b33e8aaee1484c5a8c8250a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:6f831433077b88fb50f8fa19ebeb7d2349d7aa0099cf15d2bb475e2822c90b88",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

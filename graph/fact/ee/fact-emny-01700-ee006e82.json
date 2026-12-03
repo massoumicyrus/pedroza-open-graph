@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01700",
+ "type": "fact",
+ "name": "schedule_E_line",
+ "md": "graph/fact/ee/fact-emny-01700-ee006e82.md",
+ "json": "graph/fact/ee/fact-emny-01700-ee006e82.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ee/fact-emny-01700-ee006e82.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01700",
+  "name": "schedule_E_line",
+  "observed_at": "2022-10-04",
+  "predicate": "schedule_E_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4502",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Ted Angel Design | $1500.0 | Tran_ID EXP43 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | napa-residents_460_2022.xlsx period Ted Angel Design Sch E Tran_ID EXP43",
+  "subject": "committee:1454118",
+  "text": "Ted Angel Design | $1500.0 | Tran_ID EXP43 |",
+  "type": "fact",
+  "value": {
+   "date": "2022-10-04",
+   "grade": "PRIMARY",
+   "id": "EMNY-01700",
+   "object": "Ted Angel Design | $1500.0 | Tran_ID EXP43 |",
+   "predicate": "schedule_E_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | napa-residents_460_2022.xlsx period Ted Angel Design Sch E Tran_ID EXP43",
+   "subject": "committee:1454118"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:6346a4ca92996ca45cae3009042f5db3756edb60de31e5700fe9ccffd9024dbb",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

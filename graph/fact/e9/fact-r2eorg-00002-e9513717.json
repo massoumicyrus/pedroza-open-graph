@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EORG-00002",
+ "type": "fact",
+ "name": "address",
+ "md": "graph/fact/e9/fact-r2eorg-00002-e9513717.md",
+ "json": "graph/fact/e9/fact-r2eorg-00002-e9513717.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e9/fact-r2eorg-00002-e9513717.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "CONFIRMED",
+  "id": "fact:R2EORG-00002",
+  "name": "address",
+  "observed_at": "2022-10-31",
+  "predicate": "address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12529",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "811 Jefferson Street, Napa, CA 94559",
+  "src": "https://irs-efile-renderer.instrumentl.com/render?object_id=202302869349301010&form=IRS990&v=1 | Form 990 header, item C",
+  "subject": "organization:napa-county-farm-bureau",
+  "text": "811 Jefferson Street, Napa, CA 94559",
+  "type": "fact",
+  "value": {
+   "date": "2022-10-31",
+   "grade": "CONFIRMED",
+   "id": "R2EORG-00002",
+   "object": "811 Jefferson Street, Napa, CA 94559",
+   "predicate": "address",
+   "source": "https://irs-efile-renderer.instrumentl.com/render?object_id=202302869349301010&form=IRS990&v=1 | Form 990 header, item C",
+   "subject": "organization:napa-county-farm-bureau"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:napa-county-farm-bureau",
+     "name": "Napa County Farm Bureau",
+     "path": "graph/organization/c3/organization-napa-county-farm-bureau-c302089d.json",
+     "edge_id": "edge:29c167fb967a4ccec2b901ab178ff12da798d60830459683146985be27aac0b7",
+     "evidence_status": "CONFIRMED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

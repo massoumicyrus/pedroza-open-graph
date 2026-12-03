@@ -1,0 +1,183 @@
+# https://www.northbaybiz.com/2017/01/04/the-worth-of-work/
+
+`source:url:a0d2be31ea15e56f3644cee22c80` · type `source_link_cited_by_workbook` · [JSON](source-url-a0d2be31ea15e56f3644cee22c80-3a8f6f22.json)
+
+## Record
+
+- **id**: source:url:a0d2be31ea15e56f3644cee22c80
+- **type**: source_link_cited_by_workbook
+- **name**: https://www.northbaybiz.com/2017/01/04/the-worth-of-work/
+- **availability**: Source cited in a captured row; it was not necessarily reopened in this export.
+- **publisher_host**: www.northbaybiz.com
+- **url**: https://www.northbaybiz.com/2017/01/04/the-worth-of-work/
+- **visibility**: public
+
+## Links out (this → other)
+
+**in_case** (1)
+
+- [Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph](../../graph/pedroza-graph-4dca0885.md) `pedroza-graph`
+
+
+## Links in (other → this)
+
+**sourced_from** (157)
+
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13111) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13111`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13112) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13112`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13113) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13113`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13114) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13114`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13115) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13115`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13116) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13116`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13117) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13117`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13118) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13118`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13119) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13119`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13120) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13120`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13121) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13121`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13122) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13122`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13123) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13123`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13124) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13124`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13125) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13125`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13126) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13126`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13127) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13127`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13128) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13128`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13129) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13129`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13130) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13130`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13131) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13131`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13132) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13132`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13133) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13133`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13134) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13134`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13135) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13135`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13136) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13136`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13137) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13137`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13138) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13138`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13139) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13139`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13140) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13140`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13141) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13141`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13142) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13142`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13143) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13143`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13144) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13144`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13145) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13145`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13880) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13880`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13881) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13881`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13882) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13882`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13883) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13883`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13884) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13884`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13885) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13885`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13886) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13886`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13887) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13887`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13888) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13888`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13889) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13889`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13890) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13890`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13891) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13891`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13892) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13892`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13893) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13893`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13894) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13894`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13895) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13895`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13896) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13896`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13897) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13897`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13898) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13898`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13899) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13899`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13900) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13900`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13901) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13901`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13902) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13902`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13903) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13903`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13904) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13904`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13905) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13905`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13906) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13906`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13907) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13907`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13908) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13908`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13909) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13909`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13910) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13910`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13911) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13911`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13912) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13912`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13913) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13913`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13914) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13914`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13915) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13915`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13916) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13916`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13917) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13917`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13918) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13918`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13919) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13919`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13920) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13920`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-13921) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:13921`
+- [2017-01-04](../../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-510) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:510`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13111) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13111`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13112) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13112`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13113) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13113`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13114) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13114`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13115) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13115`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13116) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13116`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13117) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13117`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13118) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13118`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13119) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13119`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13120) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13120`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13121) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13121`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13122) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13122`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13123) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13123`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13124) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13124`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13125) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13125`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13126) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13126`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13127) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13127`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13128) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13128`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13129) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13129`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13130) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13130`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13131) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13131`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13132) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13132`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13133) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13133`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13134) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13134`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13135) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13135`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13136) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13136`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13137) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13137`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13138) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13138`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13139) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13139`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13140) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13140`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13141) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13141`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13142) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13142`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13143) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13143`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13144) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13144`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13145) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13145`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13880) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13880`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13881) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13881`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13882) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13882`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13883) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13883`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13884) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13884`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13885) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13885`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13886) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13886`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13887) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13887`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13888) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13888`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13889) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13889`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13890) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13890`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13891) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13891`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13892) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13892`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13893) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13893`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13894) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13894`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13895) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13895`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13896) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13896`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13897) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13897`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13898) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13898`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13899) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13899`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13900) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13900`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13901) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13901`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13902) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13902`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13903) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13903`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13904) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13904`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13905) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13905`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13906) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13906`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13907) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13907`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13908) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13908`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13909) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13909`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13910) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13910`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13911) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13911`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13912) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13912`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13913) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13913`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13914) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13914`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13915) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13915`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13916) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13916`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13917) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13917`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13918) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13918`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13919) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13919`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13920) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13920`
+- [EXTRACTION FACTS](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-13921) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:13921`
+- [2017-01-04](../../_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9.md#row-510) `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:510`
+- [2017-01-04](../../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-92-6e0b687f.md#row-20) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:92817101:20`
+

@@ -1,0 +1,49 @@
+# matter, group 23
+
+45 objects.
+
+- [Acting Director of Human Resources and Agricultural Commissioner/Sealer of Weights and Measures request adoption of a resolution amending the Table and Index of](matter-2015-10-20-6r-d83edca6-23825f78.md) `matter:2015-10-20-6r-d83edca6`
+- [Adopt a Resolution to amend the Departmental Allocation List for Multiple Departments, the Table & Index of Classes, and appropriate personnel policies, effecti](matter-2024-02-27-24-285-9558cb7d-23a0285e.md) `matter:2024-02-27-24-285-9558cb7d`
+- [Chief Information Officer requests the following: 1. Declare certain items of personal property as surplus and no longer required for public use; and 2. Authori](matter-2023-07-18-23-1215-c4ebab00-23b6728c.md) `matter:2023-07-18-23-1215-c4ebab00`
+- [Chief Probation Officer requests adoption of office closures on July 20, 2021 from 11 am - 2 pm for training and an appreciation lunch recognizing staff during ](matter-2021-06-22-21-499-912adee9-23c2c104.md) `matter:2021-06-22-21-499-912adee9`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of Case: Katina Davis, Jae Steward, and those similarly situate](matter-2021-08-10-21-750-7f40a9c6-23154d0f.md) `matter:2021-08-10-21-750-7f40a9c6`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9)](matter-2019-01-29-15c-483e5a38-23118c39.md) `matter:2019-01-29-15c-483e5a38`
+- [County Fire Chief requests approval of and authorization for the Chair to sign renewal of revenue Agreement No. 6089-1 with the California Department of Veteran](matter-2015-10-13-6a-00a00348-23b2ccfc.md) `matter:2015-10-13-6a-00a00348`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-05-10-6b-389091c2-23de308c.md) `matter:2016-05-10-6b-389091c2`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 5 to Agreement No.](matter-2015-06-23-6g-6980a966-23061f59.md) `matter:2015-06-23-6g-6980a966`
+- [Director of Housing & Homeless Services requests adoption of a resolution amending the bylaws of the Napa County Housing Commission.](matter-2023-02-07-23-0182-dc1b482a-23b5b1e2.md) `matter:2023-02-07-23-0182-dc1b482a`
+- [Director of Housing and Homeless Services requests acceptance of quarterly donation report for Napa County Housing Authority for quarter ending December 31, 202](matter-2022-02-01-22-240-cb07dbfc-235fb063.md) `matter:2022-02-01-22-240-cb07dbfc`
+- [Director of Human Resources requests adoption of a Resolution approving the Napa County Employee Relations Panel Bylaws, pursuant to Napa County Policy Manual P](matter-2021-06-22-21-504-8abaa025-23fc8a04.md) `matter:2021-06-22-21-504-8abaa025`
+- [Director of Human Resources requests adoption of a Resolution rescinding and replacing Resolution No. 2022-23, adopted March 1, 2022, correcting an administrati](matter-2022-03-22-22-527-8dc2ce0a-2385985a.md) `matter:2022-03-22-22-527-8dc2ce0a`
+- [Director of Planning, Building and Environmental Services (PBES) Department requests approval and authorization for the Chair to sign an agreement with the Napa](matter-2015-10-20-6g-8aa67625-23ca1514.md) `matter:2015-10-20-6g-8aa67625`
+- [Director of Public Works requests that the Board take the following actions relating to "Napa Main Library Remodel Project," PW 15-17 (the "Project"): 1. Approv](matter-2015-09-15-6r-5bb58faa-23aadb30.md) `matter:2015-09-15-6r-5bb58faa`
+- [Director of Public Works requests the following actions for the “East Central Paving Project, Phase Two”, RDS 21-25B: 1. Award of the construction contract for ](matter-2022-06-07-22-1139-19abd351-237db6ce.md) `matter:2022-06-07-22-1139-19abd351`
+- [Director of Public Works requests the following actions regarding the Napa County Facilities Master Planning project: 1. Approval of and authorization for the C](matter-2023-11-28-23-1910-fea69c47-23a455f7.md) `matter:2023-11-28-23-1910-fea69c47`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance authorizing the District Attorney to a](matter-2023-08-22-23-1409-4ea70332-23ef0c5b.md) `matter:2023-08-22-23-1409-4ea70332`
+- [Interim County Executive Officer requests the appointment of Jay Kouba to represent District 3 on the Napa County Commission on Aging with term to commence imme](matter-2023-07-18-23-1264-141d2436-237cc9c2.md) `matter:2023-07-18-23-1264-141d2436`
+- [matter:2017-04-04-6F](matter-2017-04-04-6f-234bf35f.md) `matter:2017-04-04-6F`
+- [matter:2017-07-18-6L](matter-2017-07-18-6l-23110ef1.md) `matter:2017-07-18-6L`
+- [matter:2017-10-12-6G](matter-2017-10-12-6g-23df4941.md) `matter:2017-10-12-6G`
+- [matter:2018-07-31-6d-482b6f6e](matter-2018-07-31-6d-482b6f6e-23a4ed70.md) `matter:2018-07-31-6d-482b6f6e`
+- [matter:2018-12-18-6h-8103c027](matter-2018-12-18-6h-8103c027-237f5f13.md) `matter:2018-12-18-6h-8103c027`
+- [matter:2019-01-15-6A](matter-2019-01-15-6a-23fbc2c5.md) `matter:2019-01-15-6A`
+- [matter:2019-02-12-6F](matter-2019-02-12-6f-23ce9749.md) `matter:2019-02-12-6F`
+- [matter:2019-03-19-6C](matter-2019-03-19-6c-23e0929d.md) `matter:2019-03-19-6C`
+- [matter:2019-06-04-6Q](matter-2019-06-04-6q-234e543d.md) `matter:2019-06-04-6Q`
+- [matter:2019-09-17-6H](matter-2019-09-17-6h-23133639.md) `matter:2019-09-17-6H`
+- [matter:2020-03-17-6Q](matter-2020-03-17-6q-23c92f6b.md) `matter:2020-03-17-6Q`
+- [matter:2020-06-25-10A](matter-2020-06-25-10a-231fcb94.md) `matter:2020-06-25-10A`
+- [matter:2022-06-07-22-1145-e367c7b1](matter-2022-06-07-22-1145-e367c7b1-23560f7d.md) `matter:2022-06-07-22-1145-e367c7b1`
+- [matter:2022-06-21-22-1283-62e00c9b](matter-2022-06-21-22-1283-62e00c9b-239267dd.md) `matter:2022-06-21-22-1283-62e00c9b`
+- [matter:2023-02-28-23-0051-0a45a2f6](matter-2023-02-28-23-0051-0a45a2f6-2364da5d.md) `matter:2023-02-28-23-0051-0a45a2f6`
+- [matter:2023-05-02-23-0614-b6af91b2](matter-2023-05-02-23-0614-b6af91b2-233d4d4b.md) `matter:2023-05-02-23-0614-b6af91b2`
+- [matter:2023-05-16-23-0736-cbbb73a0](matter-2023-05-16-23-0736-cbbb73a0-239874f0.md) `matter:2023-05-16-23-0736-cbbb73a0`
+- [matter:2023-06-27-23-1186](matter-2023-06-27-23-1186-2374628b.md) `matter:2023-06-27-23-1186`
+- [matter:2024-06-25-24-1141-8ed986ee](matter-2024-06-25-24-1141-8ed986ee-23f78281.md) `matter:2024-06-25-24-1141-8ed986ee`
+- [Presentation of a proclamation to Joelle Gallagher, Executive Director of the Cope Family Center, declaring April 2017 as Child Abuse Prevention Awareness Month](matter-2017-04-04-4a-ed9a0100-2382daf0.md) `matter:2017-04-04-4a-ed9a0100`
+- [Proclamation "Fall Prevention Awareness Week"](matter-2013-09-17-hist-9378-e1aed13f-2361ea19.md) `matter:2013-09-17-hist-9378-e1aed13f`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: County Executive Officer](matter-2023-05-08-23-0319-fbc8012c-2383509d.md) `matter:2023-05-08-23-0319-fbc8012c`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)Title: Director of Library Services and Community Outreach.](matter-2020-03-10-15a-453201bb-2311e4a6.md) `matter:2020-03-10-15a-453201bb`
+- [SET MATTER 8:00 AM CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2): ](matter-2023-06-06-23-0811-f1be26cf-23c8d18d.md) `matter:2023-06-06-23-0811-f1be26cf`
+- [SET MATTER 9:30 A.M. - 15 Minutes Presentation by Geoff Belyea, the County's Fire Chief and discussion regarding measures taken to prepare for the upcoming fire](matter-2021-08-10-21-622-154512d2-23a61d2d.md) `matter:2021-08-10-21-622-154512d2`
+- [Treasurer-Tax Collector requests adoption of a resolution confirming the bylaws for the Treasury Oversight Committee. R-2015-28](matter-2015-03-17-6g-93ac1736-231b52a1.md) `matter:2015-03-17-6g-93ac1736`

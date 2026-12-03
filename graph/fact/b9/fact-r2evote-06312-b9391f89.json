@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06312",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/b9/fact-r2evote-06312-b9391f89.md",
+ "json": "graph/fact/b9/fact-r2evote-06312-b9391f89.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b9/fact-r2evote-06312-b9391f89.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06312",
+  "name": "vote_tally_recorded",
+  "observed_at": "2022-03-08",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:19887",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "5 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos)",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=4218&GUID=B51E55C7-A72B-4055-B297-68C3276EC9CD | lane4-bos-2021-2022.jsonl date=2022-03-08 file=22-444",
+  "subject": "matter:2022-03-08-22-444-9ffe056c",
+  "text": "5 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos)",
+  "type": "fact",
+  "value": {
+   "date": "2022-03-08",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06312",
+   "object": "5 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=4218&GUID=B51E55C7-A72B-4055-B297-68C3276EC9CD | lane4-bos-2021-2022.jsonl date=2022-03-08 file=22-444",
+   "subject": "matter:2022-03-08-22-444"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2022-03-08-22-444-9ffe056c",
+     "name": "Clerk of the Board requests approval of minutes from the following regular and special meetings: June 14, 2021, June 15, 2021, June 22, 2021, July 13, 2021, Jul",
+     "path": "graph/matter/07/matter-2022-03-08-22-444-9ffe056c-07633406.json",
+     "edge_id": "edge:8eaadb2f5efc2f088fe3632ed67b67c7e050246bf5b79d7e5af84d77e5403f3a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

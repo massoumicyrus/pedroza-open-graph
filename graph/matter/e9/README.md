@@ -1,0 +1,54 @@
+# matter, group e9
+
+50 objects.
+
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2017-07-18-9e-718f0455-e982f278.md) `matter:2017-07-18-9e-718f0455`
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Meeting Minutes).](matter-2019-02-26-9a-e4d83267-e98ef228.md) `matter:2019-02-26-9a-e4d83267`
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2017-05-09-9a-e22d916d-e978bf43.md) `matter:2017-05-09-9a-e22d916d`
+- [9:00 AM Recess to the Monticello Public Cemetery District (MPCD) meeting (see MPCD Minutes).](matter-2018-06-12-9g-31c323fd-e94ac583.md) `matter:2018-06-12-9g-31c323fd`
+- [9:30 AM Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (see NCFPWIA Minutes).](matter-2018-06-12-9l-c5d76910-e9e3050d.md) `matter:2018-06-12-9l-c5d76910`
+- [Adopt a Resolution to amend the Departmental Allocation List for the University of California Cooperative Extension, effective December 7, 2024, with no increas](matter-2024-12-03-24-1941-238bfc51-e938d70d.md) `matter:2024-12-03-24-1941-238bfc51`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2015-05-05-9a-2733223e-e9edddad.md) `matter:2015-05-05-9a-2733223e`
+- [Chief Information Officer request the following regarding the Data Center uninterruptible power supply (UPS) system: 1. Declare Asset No. 27059, a 65 KVA Mitsub](matter-2018-08-28-6t-30344ada-e9f3fbbd.md) `matter:2018-08-28-6t-30344ada`
+- [Clerk of the Board requests approval of minutes from the following regular and special meetings: November 2, 2021, November 5, 2021, and November 16, 2021.](matter-2022-01-11-21-1461-24d6e89a-e94d4628.md) `matter:2022-01-11-21-1461-24d6e89a`
+- [Director of Human Resources and Director of Planning, Building & Environmental Services request adoption of a Resolution amending the Departmental Allocation Li](matter-2022-09-27-22-1784-a14d9438-e9fbe8fe.md) `matter:2022-09-27-22-1784-a14d9438`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2016-10-04-4c-662c57cf-e9d8a928.md) `matter:2016-10-04-4c-662c57cf`
+- [Director of Planning, Building and Environmental Services request adoption of a resolution adding a new Part I: Section 12C to the Napa County Policy Manual - A](matter-2018-09-25-10a-48cb5107-e98bf0ab.md) `matter:2018-09-25-10a-48cb5107`
+- [Director of Public Works requests adoption of a Resolution temporarily closing portion of Duhig Road from 6:00 A.M. to 11:00 A.M. on Sunday, July 16, 2023, for ](matter-2023-06-27-23-1126-2d560d7b-e9a84e56.md) `matter:2023-06-27-23-1126-2d560d7b`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 200379B with the Napa County Resource Con](matter-2023-09-12-23-1561-3d165b15-e9a9947f.md) `matter:2023-09-12-23-1561-3d165b15`
+- [Director of Public Works requests the Board rescind the action of April 19, 2016, which created a Measure A Lake Berryessa Watershed Improvement Program Grant A](matter-2016-11-22-6p-accb07bc-e9c3f982.md) `matter:2016-11-22-6p-accb07bc`
+- [Director of Public Works requests the establishment of a capital asset in the amount of $30,682 for the replacement of a forklift at the end of its useful life ](matter-2016-05-10-6o-dc9d8fd6-e9a8adc8.md) `matter:2016-05-10-6o-dc9d8fd6`
+- [Director of Public Works requests the following: 1. Approval of the projects proposed from the $1 million contribution from the General Fund (Excess ERAF) to th](matter-2016-11-22-6o-703582e2-e91818b0.md) `matter:2016-11-22-6o-703582e2`
+- [matter:2014-06-03-hist-10969-db822c7c](matter-2014-06-03-hist-10969-db822c7c-e900173f.md) `matter:2014-06-03-hist-10969-db822c7c`
+- [matter:2015-05-05-11C](matter-2015-05-05-11c-e9272e43.md) `matter:2015-05-05-11C`
+- [matter:2016-09-20-9D](matter-2016-09-20-9d-e985c6d1.md) `matter:2016-09-20-9D`
+- [matter:2017-05-09-6W](matter-2017-05-09-6w-e94655a9.md) `matter:2017-05-09-6W`
+- [matter:2017-05-16-6I](matter-2017-05-16-6i-e9e82a6d.md) `matter:2017-05-16-6I`
+- [matter:2017-06-13-11A](matter-2017-06-13-11a-e9320b4f.md) `matter:2017-06-13-11A`
+- [matter:2018-03-20-6Y](matter-2018-03-20-6y-e95b2322.md) `matter:2018-03-20-6Y`
+- [matter:2018-05-22-6J](matter-2018-05-22-6j-e9524eb6.md) `matter:2018-05-22-6J`
+- [matter:2019-01-08-1A](matter-2019-01-08-1a-e9e84391.md) `matter:2019-01-08-1A`
+- [matter:2019-02-26-6T](matter-2019-02-26-6t-e9cbdf53.md) `matter:2019-02-26-6T`
+- [matter:2019-05-21-6E](matter-2019-05-21-6e-e924a039.md) `matter:2019-05-21-6E`
+- [matter:2019-05-21-6P](matter-2019-05-21-6p-e9e84d88.md) `matter:2019-05-21-6P`
+- [matter:2019-06-18-6QQ](matter-2019-06-18-6qq-e9298588.md) `matter:2019-06-18-6QQ`
+- [matter:2019-08-27-6L](matter-2019-08-27-6l-e97f0ba5.md) `matter:2019-08-27-6L`
+- [matter:2019-09-10-6R](matter-2019-09-10-6r-e90744a5.md) `matter:2019-09-10-6R`
+- [matter:2020-03-10-6D](matter-2020-03-10-6d-e983939a.md) `matter:2020-03-10-6D`
+- [matter:2020-09-22-6K](matter-2020-09-22-6k-e91596ae.md) `matter:2020-09-22-6K`
+- [matter:2022-12-13-22-2183-cc1167a9](matter-2022-12-13-22-2183-cc1167a9-e91dc0c4.md) `matter:2022-12-13-22-2183-cc1167a9`
+- [matter:2023-06-06-23-0768](matter-2023-06-06-23-0768-e9d9c796.md) `matter:2023-06-06-23-0768`
+- [matter:2024-08-06-24-1293-cc7d6a3a](matter-2024-08-06-24-1293-cc7d6a3a-e9644be5.md) `matter:2024-08-06-24-1293-cc7d6a3a`
+- [matter:2024-08-06-24-1311-cd37ec79](matter-2024-08-06-24-1311-cd37ec79-e972c238.md) `matter:2024-08-06-24-1311-cd37ec79`
+- [matter:2024-08-20-24-1375-abbb82aa](matter-2024-08-20-24-1375-abbb82aa-e94a0629.md) `matter:2024-08-20-24-1375-abbb82aa`
+- [matter:2026-03-24-26-826](matter-2026-03-24-26-826-e9ff86ca.md) `matter:2026-03-24-26-826`
+- [Presentation of a proclamation to Amanda Jones, Assistant Deputy Director of Alcohol and Drug Services, declaring September 2022 as "National Recovery Month" in](matter-2022-09-13-22-1632-e3aa9f26-e97de2dc.md) `matter:2022-09-13-22-1632-e3aa9f26`
+- [PUBLIC EMPLOYEE APPOINTMENT(Government Code Section 54957(b)(1)) Title: Agricultural Commissioner/Sealer of Weights & Measures Acting County Counsel Jeff Brax r](matter-2018-08-21-15b-db8b9924-e9226b07.md) `matter:2018-08-21-15b-db8b9924`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Health and Human Services Closed session held. No reportable action.](matter-2018-02-27-15d-67b91bc0-e917dfd7.md) `matter:2018-02-27-15d-67b91bc0`
+- [PUBLIC HEARING 9:00 AM District Engineer and Auditor-Controller request the following pertaining to the Lake Berryessa Resort Improvement District Recommended B](matter-2022-06-14-22-901-eb95a88a-e93ab0f3.md) `matter:2022-06-14-22-901-eb95a88a`
+- [Receive Napa County Child Abuse Prevention Council (CAPC) 2024 Report (No Fiscal Impact, Discretionary).](matter-2024-04-09-24-609-637a7cc9-e9973cc9.md) `matter:2024-04-09-24-609-637a7cc9`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (See LBRID Minutes).](matter-2015-07-14-9a-c98cb220-e9933501.md) `matter:2015-07-14-9a-c98cb220`
+- [Request to annex a 1.87-acre property at 2012 Imola Avenue into the City.](matter-2012-12-18-hist-7968-1d8917ff-e910962a.md) `matter:2012-12-18-hist-7968-1d8917ff`
+- [Second reading and adoption of an ordinance amending Chapter 1.28 (Administrative Penalty) of the Napa County Code to provide for recordation of Administrative ](matter-2015-09-15-6gg-96fa5da5-e952beb4.md) `matter:2015-09-15-6gg-96fa5da5`
+- [Second Readings and Final Adoptions of Two Ordinances for Infrastructure Funding Options: Street Degradation Fee, Public Improvements In-Lieu Fee](matter-2014-08-05-hist-11274-358f87d8-e940fa8b.md) `matter:2014-08-05-hist-11274-358f87d8`
+- [| CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (1 case) Item dr](matter-2018-10-09-15b-05c93d53-e9a669fd.md) `matter:2018-10-09-15b-05c93d53`

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00394",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/c7/fact-eppl-00394-c749f6a7.md",
+ "json": "graph/fact/c7/fact-eppl-00394-c749f6a7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c7/fact-eppl-00394-c749f6a7.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00394",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8755",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Poppy Bank",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:luba-stolyarova rel=officer_of dst=company:poppy-bank",
+  "subject": "person:luba-stolyarova",
+  "text": "officer_of -> Poppy Bank",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00394",
+   "object": "officer_of -> Poppy Bank",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:luba-stolyarova rel=officer_of dst=company:poppy-bank",
+   "subject": "person:luba-stolyarova"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:luba-stolyarova",
+     "name": "Luba Stolyarova",
+     "path": "graph/person/59/person-luba-stolyarova-59197eec.json",
+     "edge_id": "edge:4f11293a5ecb2011002ce8eb6ddf015e46bb7b77cfe627a4fe86d61778e77f98",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

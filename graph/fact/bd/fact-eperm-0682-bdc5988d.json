@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPERM-0682",
+ "type": "fact",
+ "name": "operator_permit_history_summary",
+ "md": "graph/fact/bd/fact-eperm-0682-bdc5988d.md",
+ "json": "graph/fact/bd/fact-eperm-0682-bdc5988d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/bd/fact-eperm-0682-bdc5988d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:EPERM-0682",
+  "name": "operator_permit_history_summary",
+  "observed_at": "",
+  "predicate": "operator_permit_history_summary",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8162",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "records 5; permit(s) 2800873; years 2022-2026; distinct sites 1: 8E-1 GALLO STAGECOACH VINEYARDS",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | R-PERMITS operator_histories.json (pass2 permittee queries, S0979)",
+  "subject": "operator:2800873",
+  "text": "records 5; permit(s) 2800873; years 2022-2026; distinct sites 1: 8E-1 GALLO STAGECOACH VINEYARDS",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "EPERM-0682",
+   "object": "records 5; permit(s) 2800873; years 2022-2026; distinct sites 1: 8E-1 GALLO STAGECOACH VINEYARDS",
+   "predicate": "operator_permit_history_summary",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | R-PERMITS operator_histories.json (pass2 permittee queries, S0979)",
+   "subject": "operator:2800873"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "operator:2800873",
+     "name": "operator:2800873",
+     "path": "graph/operator/operator-2800873-87d9276c.json",
+     "edge_id": "edge:68e1ed66420bb9f8924f9153c9fb00dd962a99ac8b82b8e0018ce2cedcc467c1",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:douglas-s-wignall",
+ "type": "person",
+ "name": "Douglas S. Wignall",
+ "md": "graph/person/48/person-douglas-s-wignall-48fc1d20.md",
+ "json": "graph/person/48/person-douglas-s-wignall-48fc1d20.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/48/person-douglas-s-wignall-48fc1d20.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:douglas-s-wignall",
+  "kind": "person",
+  "name": "Douglas S. Wignall",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10058",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-hdr-engineering",
+     "name": "HDR Engineering, Inc.",
+     "path": "graph/organization/05/org-hdr-engineering-058e197c.json",
+     "edge_id": "edge:4af88eb7a065b43f506dda3e934716f342c6ddae0f4f95e9dfcadd3b9015f9e0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01491",
+     "name": "officer_of",
+     "path": "graph/fact/61/fact-eppl-01491-61d5dba3.json",
+     "edge_id": "edge:f90b93283a3c8a7529a1d0121021e49d968c29cb7dac8305fe2b16ac5f8ab0e4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01492",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/2e/fact-eppl-01492-2ee541cf.json",
+     "edge_id": "edge:20003c9e0a8600634eca729a6c195ebed09d74ede5983faf1d50ee65cec49ef5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2324",
+     "name": "officer_of",
+     "path": "graph/fact/d5/fact-f-s2324-d54131fc.json",
+     "edge_id": "edge:918cf27b8b347871aeb25d833bed91c697151099ff96d8c99e31f7654c5112a5",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

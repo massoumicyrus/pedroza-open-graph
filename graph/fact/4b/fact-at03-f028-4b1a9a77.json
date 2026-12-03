@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT03-F028",
+ "type": "fact",
+ "name": "ucc_negative_exact_name",
+ "md": "graph/fact/4b/fact-at03-f028-4b1a9a77.md",
+ "json": "graph/fact/4b/fact-at03-f028-4b1a9a77.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4b/fact-at03-f028-4b1a9a77.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:AT03-F028",
+  "name": "ucc_negative_exact_name",
+  "observed_at": "2026-11-10",
+  "predicate": "ucc_negative_exact_name",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29964",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "NO UCC record for the exact debtor name 'ROCKING R RANCH LLC' (7 similar-name results scanned, none matching; variant without 'LLC' identical). The carryback lender of record therefore has no UCC-1 in the CA central index under its exact name — its security is the unrecorded note + the Form 700 Schedule B disclosure (fact AT03-F004).",
+  "src": "CA Secretary of State UCC portal debtor-name search, bizfileonline.sos.ca.gov/search/ucc, run 2026-11-10 (portal: documents processed through 2026-11-05; free, no login; portal states its data is not a complete or certified record)",
+  "subject": "company:rocking-r-ranch",
+  "text": "NO UCC record for the exact debtor name 'ROCKING R RANCH LLC' (7 similar-name results scanned, none matching; variant without 'LLC' identical). The carryback lender of record therefore has no UCC-1 in the CA central index under its exact name — its security is the unrecorded note + the Form 700 Schedule B disclosure (fact AT03-F004).",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-10",
+   "grade": "PRIMARY",
+   "id": "AT03-F028",
+   "object": "NO UCC record for the exact debtor name 'ROCKING R RANCH LLC' (7 similar-name results scanned, none matching; variant without 'LLC' identical). The carryback lender of record therefore has no UCC-1 in the CA central index under its exact name — its security is the unrecorded note + the Form 700 Schedule B disclosure (fact AT03-F004).",
+   "predicate": "ucc_negative_exact_name",
+   "source": "CA Secretary of State UCC portal debtor-name search, bizfileonline.sos.ca.gov/search/ucc, run 2026-11-10 (portal: documents processed through 2026-11-05; free, no login; portal states its data is not a complete or certified record)",
+   "subject": "company:rocking-r-ranch-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:rocking-r-ranch",
+     "name": "Rocking R Ranch",
+     "path": "graph/company/company-rocking-r-ranch-9ae69f9c.json",
+     "edge_id": "edge:f37aedd5664b75f6ba5013d9270b5f1b177a9dc5c2fd122f356dab9884a03b0e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

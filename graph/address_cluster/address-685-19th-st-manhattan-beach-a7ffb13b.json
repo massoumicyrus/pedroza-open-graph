@@ -1,0 +1,60 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "address:685-19th-st-manhattan-beach",
+ "type": "address-cluster",
+ "name": "685 19th Street, Manhattan Beach, CA 90266",
+ "md": "graph/address_cluster/address-685-19th-st-manhattan-beach-a7ffb13b.md",
+ "json": "graph/address_cluster/address-685-19th-st-manhattan-beach-a7ffb13b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/address_cluster/address-685-19th-st-manhattan-beach-a7ffb13b.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "address:685-19th-st-manhattan-beach",
+  "kind": "address-cluster",
+  "name": "685 19th Street, Manhattan Beach, CA 90266",
+  "props": {
+   "props": {
+    "note": "Address of the registered AP Advisors LLC (SOS 202206410198) in the graph — geographically separate from every Napa 'AP Advisors' namesake (AT-01 collision set).",
+    "task": "AT-02"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12488",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "address-cluster",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:AT02-F013",
+     "name": "cluster_note",
+     "path": "graph/fact/4c/fact-at02-f013-4c82ad93.json",
+     "edge_id": "edge:4ee2bfb79485df18c5cbc8137289d7317b32bee2c4d5543c6e6f6de5df1a0b04",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "address_at": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:ap-advisors-llc",
+     "name": "AP Advisors LLC",
+     "path": "graph/company/company-ap-advisors-llc-0d9b12ff.json",
+     "edge_id": "edge:412c5321e883964ffdb48787dc4eb3548c15c84a62207f7a68bc51f7947e98fa",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

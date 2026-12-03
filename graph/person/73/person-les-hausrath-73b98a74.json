@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:les-hausrath",
+ "type": "person",
+ "name": "Les Hausrath",
+ "md": "graph/person/73/person-les-hausrath-73b98a74.md",
+ "json": "graph/person/73/person-les-hausrath-73b98a74.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/73/person-les-hausrath-73b98a74.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:les-hausrath",
+  "kind": "person",
+  "name": "Les Hausrath",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9609",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:land-trust-of-napa-county",
+     "name": "Land Trust of Napa County",
+     "path": "graph/organization/5e/organization-land-trust-of-napa-county-5e19fea3.json",
+     "edge_id": "edge:d99e8e17632c4b26bbaa63e279cda7bed4b919e3e6777bf875b257ef90eacfee",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00464",
+     "name": "officer_of",
+     "path": "graph/fact/b0/fact-eppl-00464-b0d1d0f3.json",
+     "edge_id": "edge:fe4b9e3df2bbca303e5c3c34dd0f0b7ba267b445b8083b545267b49751c3779e",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00465",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/af/fact-eppl-00465-af678e93.json",
+     "edge_id": "edge:1e276c676f235d1c350c03b84dc8759a315391d7668e71dfc4a9b3fd3463b011",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0161",
+     "name": "officer_of",
+     "path": "graph/fact/9e/fact-f-s0161-9ede62e0.json",
+     "edge_id": "edge:a9f3b22a87c1ba3dce9db6ab499e0320ad7deda826c0c15308be1e3683d093ad",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

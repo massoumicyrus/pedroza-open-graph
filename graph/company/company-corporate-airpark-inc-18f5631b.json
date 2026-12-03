@@ -1,0 +1,94 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-corporate-airpark-inc",
+ "type": "company",
+ "name": "Corporate Airpark Inc.",
+ "md": "graph/company/company-corporate-airpark-inc-18f5631b.md",
+ "json": "graph/company/company-corporate-airpark-inc-18f5631b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-corporate-airpark-inc-18f5631b.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company-corporate-airpark-inc",
+  "kind": "company",
+  "name": "Corporate Airpark Inc.",
+  "props": {
+   "note": "UNRESOLVED identity. Named by the Civil Grand Jury (respondent Four in its letter scheme per Lane D) as the entity eliminated from RFP AIRPA001; GJ-vouched facts: revenues since Apr 7, 1987, no local ties. Lane D tested Kaplan Kirsch Rockwell LLP's airport-proprietary-rights practice quantitatively (founded 2012; ~14 airport clients, ~30 matters) — timeline impossible as the firm, possible only as an unnamed KKR client. CA bizfile (Nov 10, 2026): NO entity named 'Corporate Airpark' exists (exact search no results; 102 'Airpark' entities, none matching). No registry record anywhere opened. CPRA Filing 2 requests the eliminated proposal itself.",
+   "sources": [
+    "round2/08-airport/laneB-entities.md §§1.3-1.4"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1540",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "holding_company_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-napa-jet-center-inc-atlantic",
+     "name": "Napa Jet Center, Inc. dba Atlantic Aviation",
+     "path": "graph/company/company-napa-jet-center-inc-atlantic-c43075ec.json",
+     "edge_id": "edge:dad9354bd2f7cd630254deab34df2032b86ff0764e52abc613eb84fdd2d64bb6",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "article:all-in-the-pedroza-record",
+     "name": "All In: The Pedroza Record",
+     "path": "graph/article/article-all-in-the-pedroza-record-74ee4d32.json",
+     "edge_id": "edge:96e064c7957db70022a025ca014b95aa39c6a7c75ddcb6d87e90fabee9e1bce2",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "fact:vm16-laneA-00302",
+     "name": "abc_license_search",
+     "path": "graph/fact/0f/fact-vm16-lanea-00302-0f4b24af.json",
+     "edge_id": "edge:19daff640a76a6f8041972e4e586747140715d69244f1790b2c4b57ea7da9de7",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "acquired_stock_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-lynx-fbo-enterprise-llc",
+     "name": "Lynx FBO Enterprise, LLC",
+     "path": "graph/company/company-lynx-fbo-enterprise-llc-dcf80546.json",
+     "edge_id": "edge:8486dc04b804e55b89bb8d9357451d1466b2ac4a19a918682220cab6de359fd7",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "shareholder_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-mark-willey",
+     "name": "Mark Willey",
+     "path": "graph/person/4f/person-mark-willey-4f382d24.json",
+     "edge_id": "edge:14fd4f8051e8ec96e00b85f2964c5ff95cf4224653793837ce57e1700597d04a",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

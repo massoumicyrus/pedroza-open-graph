@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00457",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/c1/fact-r2eperm-00457-c162e217.md",
+ "json": "graph/fact/c1/fact-r2eperm-00457-c162e217.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c1/fact-r2eperm-00457-c162e217.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00457",
+  "name": "calag_site_latest_record",
+  "observed_at": "2022-01-03",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13105",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 5D-2 DEVER; permit 2800707; permittee JACK NEAL & SON; permit_yr 2022; status Revised; version 2; effective 2022-01-03; expiry 2022-12-31; reported size 4 ACRES; geometry calc_acres 3.37953318; crop GRAPE, WINE; location 2249 LOMA HEIGHTS; permit_num_site_id 28007075D-2; pk_permit 1132215; pk_site_id 11773113; version rows in service for this site: 2",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='5D-2' (latest of 2 version rows, live fetch 2026-11-16)",
+  "subject": "site:5D-2-DEVER",
+  "text": "site 5D-2 DEVER; permit 2800707; permittee JACK NEAL & SON; permit_yr 2022; status Revised; version 2; effective 2022-01-03; expiry 2022-12-31; reported size 4 ACRES; geometry calc_acres 3.37953318; crop GRAPE, WINE; location 2249 LOMA HEIGHTS; permit_num_site_id 28007075D-2; pk_permit 1132215; pk_site_id 11773113; version rows in service for this site: 2",
+  "type": "fact",
+  "value": {
+   "date": "2022-01-03",
+   "grade": "RECORD",
+   "id": "R2EPERM-00457",
+   "object": "site 5D-2 DEVER; permit 2800707; permittee JACK NEAL & SON; permit_yr 2022; status Revised; version 2; effective 2022-01-03; expiry 2022-12-31; reported size 4 ACRES; geometry calc_acres 3.37953318; crop GRAPE, WINE; location 2249 LOMA HEIGHTS; permit_num_site_id 28007075D-2; pk_permit 1132215; pk_site_id 11773113; version rows in service for this site: 2",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='5D-2' (latest of 2 version rows, live fetch 2026-11-16)",
+   "subject": "site:5D-2-DEVER"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:5D-2-DEVER",
+     "name": "site:5D-2-DEVER",
+     "path": "graph/site/site-5d-2-dever-5b78be6d.json",
+     "edge_id": "edge:a408006ff64856b2c7b16651b03780a873768b70b17627681d670467264bba96",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,67 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:jack-s-johal",
+ "type": "person",
+ "name": "Jack S. Johal",
+ "md": "graph/person/c0/person-jack-s-johal-c075eae0.md",
+ "json": "graph/person/c0/person-jack-s-johal-c075eae0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/c0/person-jack-s-johal-c075eae0.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:jack-s-johal",
+  "kind": "person",
+  "name": "Jack S. Johal",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9910",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:redwood-empire-disposal",
+     "name": "Redwood Empire Disposal",
+     "path": "graph/company/company-redwood-empire-disposal-2a85017d.json",
+     "edge_id": "edge:08b183f24296faf0e3fce40ab2a10f16ef22633887955c63d74ab89fdea74e99",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:EPPL-01153",
+     "name": "registered_agent_of",
+     "path": "graph/fact/da/fact-eppl-01153-da05942d.json",
+     "edge_id": "edge:5259f18a951a2da3ec6eda69e37d2dc88341a8bfa8d20dc119302253040c1ebc",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1606",
+     "name": "registered_agent_of",
+     "path": "graph/fact/5e/fact-f-s1606-5e8a77a1.json",
+     "edge_id": "edge:dc129cfa441074a239669ff3fd4f48fe5599bf5007d0dc68ae2ec155f864ef9b",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

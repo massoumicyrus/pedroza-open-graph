@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:kyle-redfield",
+ "type": "person",
+ "name": "Kyle Redfield",
+ "md": "graph/person/5b/person-kyle-redfield-5bc6ef97.md",
+ "json": "graph/person/5b/person-kyle-redfield-5bc6ef97.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/5b/person-kyle-redfield-5bc6ef97.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:kyle-redfield",
+  "kind": "person",
+  "name": "Kyle Redfield",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9858",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:redfin",
+     "name": "Redfin",
+     "path": "graph/company/company-redfin-615994c1.json",
+     "edge_id": "edge:122881d4adb764115cea20e60001c6173f68d55c03a63326221190609ffccff1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:redfin",
+     "name": "Redfin",
+     "path": "graph/company/company-redfin-615994c1.json",
+     "edge_id": "edge:02aef29e8fa9c331cfc24b6b46f5deb1aad382a2457fe5faef70c3e4ce59882c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01003",
+     "name": "registered_agent_of",
+     "path": "graph/fact/b0/fact-eppl-01003-b0418ac0.json",
+     "edge_id": "edge:0998b274a643580b80ea0da857f68c1ec9e0d79f2809a676f65cdb7b7615969f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01004",
+     "name": "member_of",
+     "path": "graph/fact/66/fact-eppl-01004-662b7291.json",
+     "edge_id": "edge:3cfc87dad7c50bedceab26ba50044896d205ed11973444437f87c65530d86028",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01005",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/b8/fact-eppl-01005-b84c9e14.json",
+     "edge_id": "edge:e5f57584c1f8f3372b842d8afbe5c455cdf3955002ad6668bb9f45d6e7b88220",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1017",
+     "name": "registered_agent_of",
+     "path": "graph/fact/09/fact-f-s1017-099dd122.json",
+     "edge_id": "edge:c9bb905172aa859a18c950bcc98a592c1bf096d54847d438723cc825d3abd453",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1018",
+     "name": "member_of",
+     "path": "graph/fact/18/fact-f-s1018-1850fdb6.json",
+     "edge_id": "edge:7abc44e3de1a406835b364d28ee5deff82c0e91530897e995c77823dafb4abfe",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:daniel-keyes",
+ "type": "person",
+ "name": "Daniel Keyes",
+ "md": "graph/person/1f/person-daniel-keyes-1f567572.md",
+ "json": "graph/person/1f/person-daniel-keyes-1f567572.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/1f/person-daniel-keyes-1f567572.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:daniel-keyes",
+  "kind": "person",
+  "name": "Daniel Keyes",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9990",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-adk",
+     "name": "ADK (airport executive recruiting firm)",
+     "path": "graph/company/company-adk-53137f45.json",
+     "edge_id": "edge:83d1e1c6812ae08c216065438a48467de4f67484a221c507db3e230e59306c79",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-adk",
+     "name": "ADK (airport executive recruiting firm)",
+     "path": "graph/company/company-adk-53137f45.json",
+     "edge_id": "edge:b270027ed1510f169a8798e8d757bb097f69d89ae89bcb655e002e2506e81530",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01326",
+     "name": "registered_agent_of",
+     "path": "graph/fact/42/fact-eppl-01326-4295b172.json",
+     "edge_id": "edge:a092c0b8c44e3ac9fe3c3daf71c5077d88b74813009b86266656cc6854e764c3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01327",
+     "name": "officer_of",
+     "path": "graph/fact/9e/fact-eppl-01327-9ef37527.json",
+     "edge_id": "edge:54eff5ed0058d8439c89c39f4d8d97ee6abae7c68e8d922a00d31a15e1c0e87d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01328",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/c2/fact-eppl-01328-c2756504.json",
+     "edge_id": "edge:1b120e199d47857f7539446e30b5bec411815343267d8f0f25a35b7262884503",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1903",
+     "name": "registered_agent_of",
+     "path": "graph/fact/b2/fact-f-s1903-b2934514.json",
+     "edge_id": "edge:86b35fee23451a8edcd29b490459bf99dd07c6d70f38bfbfb8fb9439ad733737",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1904",
+     "name": "officer_of",
+     "path": "graph/fact/d4/fact-f-s1904-d4d21fbc.json",
+     "edge_id": "edge:b0377e69e5d68dd45b31e4393c121b183b1ed5b1fbc968d43580994dc2ae482d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

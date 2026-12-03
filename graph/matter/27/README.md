@@ -1,0 +1,57 @@
+# matter, group 27
+
+53 objects.
+
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2017-06-20-9m-7edf93c7-2717cccc.md) `matter:2017-06-20-9m-7edf93c7`
+- [Adopt a Resolution of the fiscal year 2024-25 recommended budget for Lake Berryessa Resort Improvement District (LBRID). (Fiscal Impact: Revenues of $1,226,417,](matter-2024-06-25-24-1101-cbe01872-27b6c494.md) `matter:2024-06-25-24-1101-cbe01872`
+- [Approve a Budget Amendment to increase Maintenance Building & Improvements appropriation by $60,000 in the Property Management Maintenance subdivision offset by](matter-2024-04-23-24-603-eb1e7ef1-27181eca.md) `matter:2024-04-23-24-603-eb1e7ef1`
+- [Approve and authorize the disposal of one surplus vehicle by way of donation, authorize removal from the capital asset listing, and authorize Public Works Direc](matter-2024-04-23-24-600-18b5e9e5-27f8b762.md) `matter:2024-04-23-24-600-18b5e9e5`
+- [Approve the Regular Meeting Minutes of the Housing Authority](matter-2012-12-04-hist-8178-445759ae-27855b4c.md) `matter:2012-12-04-hist-8178-445759ae`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 200094B with Idemia Identity & Security US](matter-2022-04-19-22-703-585a09fc-27aa733c.md) `matter:2022-04-19-22-703-585a09fc`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the September 12, 2023 meeting.](matter-2023-10-10-23-1674-08f460c2-27d4cdba.md) `matter:2023-10-10-23-1674-08f460c2`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (One case) Closed ](matter-2018-01-23-15a-90371ce8-27456764.md) `matter:2018-01-23-15a-90371ce8`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d)(2). (1 Case)](matter-2021-09-14-21-797-3a5e100a-277ffb08.md) `matter:2021-09-14-21-797-3a5e100a`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Mishewal Wappo Tribe of Alexander Valley v. Ken Salaza](matter-2015-05-19-15d-18e6d9a5-27cc1d2f.md) `matter:2015-05-19-15d-18e6d9a5`
+- [CONFERENCE WITH LEGAL COUNSEL — EXISTING LITIGATION Name of case: Helicopters for Agriculture, James Barrett, Heidi Barrett, and Barrett and Barrett Vineyards v](matter-2018-10-09-15c-1fdaf6ce-27e047b0.md) `matter:2018-10-09-15c-1fdaf6ce`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-314-001 Negotiating Party: Richard Thomasser, Flood District Mana](matter-2024-08-13-24-1326-9537cdd3-279c21ff.md) `matter:2024-08-13-24-1326-9537cdd3`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2022-04-05-x-e23801bc-27ad793d.md) `matter:2022-04-05-x-e23801bc`
+- [County Counsel requests authority to waive potential conflicts within the law firm of Downey Brand LLP, which represents the County on matters before the Califo](matter-2023-12-19-23-2059-ead6cfeb-277d130b.md) `matter:2023-12-19-23-2059-ead6cfeb`
+- [County Executive Officer requests approval of the following: 1. Accept and file the 2015-2016 Grand Jury Final Report "Maintaining Food Quality in Napa County";](matter-2016-07-12-6cc-42e7534e-27aaa84b.md) `matter:2016-07-12-6cc-42e7534e`
+- [County Executive Officer requests the reappointments of Larry Bettinelli, Christopher Hyde, and David Ilsley to the Napa County Winegrape Pest and Disease Contr](matter-2022-04-19-22-704-5ed2f944-27676541.md) `matter:2022-04-19-22-704-5ed2f944`
+- [Director of Housing & Homeless Services requests the following related to the oversight and operations of the Homeless Services system: 1. Receive a report on t](matter-2022-06-21-22-1275-c8809fc3-2788a405.md) `matter:2022-06-21-22-1275-c8809fc3`
+- [Director of Library Services and Community Outreach requests the following: 1. Board to accept and instruct the Clerk of the Board to file the quarterly report ](matter-2022-01-11-21-1394-0136c529-27d22b77.md) `matter:2022-01-11-21-1394-0136c529`
+- [Director of Planning Building and Environmental Services requests adoption of a resolution amending the Bylaws of the Groundwater Sustainability Plan Advisory C](matter-2021-10-19-21-1076-c4b1ccc3-27733f0e.md) `matter:2021-10-19-21-1076-c4b1ccc3`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Lease Agreement No.](matter-2015-10-20-6h-398ef435-279eda08.md) `matter:2015-10-20-6h-398ef435`
+- [Director of Public Works requests award of the contract for the "Napa River Oakville Crossroad to Oak Knoll Avenue Restoration Project Group A", PW 15-01 to Sit](matter-2015-08-11-6s-afd7d4c1-278c44e7.md) `matter:2015-08-11-6s-afd7d4c1`
+- [Director of Public Works requests the following actions regarding the Napa County Facilities Master Planning project: 1. Approval of and authorization for the C](matter-2023-05-16-23-0728-d9b63563-27b5bcec.md) `matter:2023-05-16-23-0728-d9b63563`
+- [Director of Public Works requests the following actions: 1. Acceptance of a donated 2009 Schwarze A7000 Street Sweeper from Charles M. Schulz-Sonoma County Airp](matter-2022-12-13-22-2225-13c99482-279ff84c.md) `matter:2022-12-13-22-2225-13c99482`
+- [Interim County Executive Officer requests adoption of a Resolution continuing the State of Local Emergency due to pervasive tree mortality in Napa County.](matter-2023-07-18-23-1296-6873aca0-2764512d.md) `matter:2023-07-18-23-1296-6873aca0`
+- [Interim County Executive Officer will provide a report on pending future agenda items requested at the Board meeting of May 2, 2023, and will request discussion](matter-2023-05-16-23-0832-5457c2f3-27285c57.md) `matter:2023-05-16-23-0832-5457c2f3`
+- [matter:2013-11-05-hist-9657-09c844d1](matter-2013-11-05-hist-9657-09c844d1-272b4eb9.md) `matter:2013-11-05-hist-9657-09c844d1`
+- [matter:2015-06-23-6b-dc7c6c1b](matter-2015-06-23-6b-dc7c6c1b-275b8496.md) `matter:2015-06-23-6b-dc7c6c1b`
+- [matter:2015-07-21-3A](matter-2015-07-21-3a-279eaa09.md) `matter:2015-07-21-3A`
+- [matter:2015-11-03-6e-8dfbe30c](matter-2015-11-03-6e-8dfbe30c-279a6185.md) `matter:2015-11-03-6e-8dfbe30c`
+- [matter:2016-06-07-9A](matter-2016-06-07-9a-2756b06b.md) `matter:2016-06-07-9A`
+- [matter:2017-02-28-6M](matter-2017-02-28-6m-27860fc5.md) `matter:2017-02-28-6M`
+- [matter:2017-03-21-6P](matter-2017-03-21-6p-278a2fdc.md) `matter:2017-03-21-6P`
+- [matter:2018-06-19-9E](matter-2018-06-19-9e-2749ead4.md) `matter:2018-06-19-9E`
+- [matter:2018-08-14-9G](matter-2018-08-14-9g-277ef088.md) `matter:2018-08-14-9G`
+- [matter:2019-01-29-6M](matter-2019-01-29-6m-27b69816.md) `matter:2019-01-29-6M`
+- [matter:2019-02-26-6C](matter-2019-02-26-6c-27883313.md) `matter:2019-02-26-6C`
+- [matter:2019-09-17-6I](matter-2019-09-17-6i-27521ea0.md) `matter:2019-09-17-6I`
+- [matter:2019-10-22-6D](matter-2019-10-22-6d-27956000.md) `matter:2019-10-22-6D`
+- [matter:2019-10-22-6R](matter-2019-10-22-6r-271b7495.md) `matter:2019-10-22-6R`
+- [matter:2020-02-11-6C](matter-2020-02-11-6c-27f2ad11.md) `matter:2020-02-11-6C`
+- [matter:2020-03-10-6HH](matter-2020-03-10-6hh-27925e3d.md) `matter:2020-03-10-6HH`
+- [matter:2020-04-07-10A](matter-2020-04-07-10a-2778070e.md) `matter:2020-04-07-10A`
+- [matter:2020-11-17-6O](matter-2020-11-17-6o-2782ca8d.md) `matter:2020-11-17-6O`
+- [matter:2020-12-08-6K](matter-2020-12-08-6k-27b87fd5.md) `matter:2020-12-08-6K`
+- [matter:2021-06-22-21-490-cfb35981](matter-2021-06-22-21-490-cfb35981-27078272.md) `matter:2021-06-22-21-490-cfb35981`
+- [matter:2023-02-07-23-0127-0d999299](matter-2023-02-07-23-0127-0d999299-2715b5b4.md) `matter:2023-02-07-23-0127-0d999299`
+- [matter:2023-04-04-23-0451-720a9814](matter-2023-04-04-23-0451-720a9814-277d8e0d.md) `matter:2023-04-04-23-0451-720a9814`
+- [matter:2023-04-18-23-0654](matter-2023-04-18-23-0654-270b36c4.md) `matter:2023-04-18-23-0654`
+- [matter:2023-06-27-23-0468-28cfc556](matter-2023-06-27-23-0468-28cfc556-27649ebe.md) `matter:2023-06-27-23-0468-28cfc556`
+- [matter:2024-12-17-24-2043-4370b498](matter-2024-12-17-24-2043-4370b498-27024995.md) `matter:2024-12-17-24-2043-4370b498`
+- [PUBLIC HEARING 9:00 AM - NVTID Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the Napa Valley Tourism Improvement Dist](matter-2023-06-27-23-1070-bc54c00c-277f669a.md) `matter:2023-06-27-23-1070-bc54c00c`
+- [Recess to the Board of Equalization meeting (see BOE Minutes).](matter-2016-12-20-9b-c2c2cb23-27a8398b.md) `matter:2016-12-20-9b-c2c2cb23`
+- [SET MATTER 9:30 AM - 5 Minutes Director of Public Works requests the following actions relating to County Service Area No. 3 (CSA No. 3) - Fire Protection and S](matter-2021-06-08-21-291-4aa58049-27ebfeb3.md) `matter:2021-06-08-21-291-4aa58049`

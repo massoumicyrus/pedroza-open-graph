@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:341ea654e5bdef4d52e40d0be9a0e4bf77cf9fc33fab6ef7aa5ef81fe1c143e4",
+ "type": "source_content",
+ "name": "USASpending",
+ "md": "graph/source_content/13/sha256-341ea654e5bdef4d52e40d0be9a0e4bf77cf9fc33fab6ef7aa5ef-1383d287.md",
+ "json": "graph/source_content/13/sha256-341ea654e5bdef4d52e40d0be9a0e4bf77cf9fc33fab6ef7aa5ef-1383d287.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/13/sha256-341ea654e5bdef4d52e40d0be9a0e4bf77cf9fc33fab6ef7aa5ef-1383d287.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:341ea654e5bdef4d52e40d0be9a0e4bf77cf9fc33fab6ef7aa5ef81fe1c143e4",
+  "name": "USASpending",
+  "provenance": [
+   {
+    "locator": "content/sha256:341ea654e5bdef4d52e40d0be9a0e4bf77cf9fc33fab6ef7aa5ef81fe1c143e4",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "listed_public_source",
+   "id": "page:https://www.usaspending.gov",
+   "source_registry_rows": [
+    {
+     "row": 15,
+     "tab": "VM Sources Queries"
+    }
+   ],
+   "title": "USASpending",
+   "type": "web_page",
+   "url": "https://www.usaspending.gov"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:2953b35d8fd99835144d6ac654dfa942e55e304cba85a7331f4930661e5ed7fc",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "page:https://www.usaspending.gov",
+     "name": "USASpending",
+     "path": "graph/web_page/page-https-www-usaspending-gov-5d5aefa0.json",
+     "edge_id": "edge:2f76090a633b44d814fc6fc4bc5d4428320f9213323a483e5505ada7b5389eaa",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:7338d24ae4b7d54a0a24a6e1e41a1bc75bc1de73c184b025200ad395c75945ac",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

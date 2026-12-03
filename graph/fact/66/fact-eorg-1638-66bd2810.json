@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1638",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/66/fact-eorg-1638-66bd2810.md",
+ "json": "graph/fact/66/fact-eorg-1638-66bd2810.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/66/fact-eorg-1638-66bd2810.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1638",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6248",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "2524 COLBY PL, COSTA MESA, CA, 92626",
+  "src": "https://www.bizapedia.com/iq-technologies.html | objects.jsonl id=iq-technologies props.sos_* (match=AMBIGUOUS)",
+  "subject": "iq-technologies",
+  "text": "2524 COLBY PL, COSTA MESA, CA, 92626",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1638",
+   "object": "2524 COLBY PL, COSTA MESA, CA, 92626",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/iq-technologies.html | objects.jsonl id=iq-technologies props.sos_* (match=AMBIGUOUS)",
+   "subject": "iq-technologies"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "iq-technologies",
+     "name": "IQ Technologies (IQ FireWatch system owner)",
+     "path": "graph/organization/c6/iq-technologies-c6f33b59.json",
+     "edge_id": "edge:14f55239435cbc29a97eee5af11c8d2c8e6dcf4426b29aca46009de0ae18caf3",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

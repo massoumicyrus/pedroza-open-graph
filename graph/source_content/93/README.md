@@ -1,0 +1,10 @@
+# source_content, group 93
+
+6 objects.
+
+- [Alfredo Pedroza](sha256-a699ed3c0f0b1600e825ca308f6dd7563b29f592acf326b3ca6ea-9304eea7.md) `sha256:a699ed3c0f0b1600e825ca308f6dd7563b29f592acf326b3ca6ea89c30aa47fc`
+- [Build independent comparison of similar denied applications with differing political connections](sha256-373e199d8a31bd9105b223525f1bf2bfc44d5306f30e33784abfc-93b1dd17.md) `sha256:373e199d8a31bd9105b223525f1bf2bfc44d5306f30e33784abfc65b797e3f3b`
+- [Map all project approvals affecting Walt Ranch and adjoining Vinedos business interests](sha256-577ee688520de111f3848ca878639359889f5502a06aeadb5f614-937a94f5.md) `sha256:577ee688520de111f3848ca878639359889f5502a06aeadb5f614a4f3cd149a3`
+- [Property](sha256-a8c6fd03ca33d5701b63768aa30b78f05e6a31b754e66068be598-93fa0a90.md) `sha256:a8c6fd03ca33d5701b63768aa30b78f05e6a31b754e66068be5989b9cef28914`
+- [Source content 45b901f1fb24](sha256-45b901f1fb24c962851beb2f8c22755c648752ae9be19ca5a4e08-939d65ff.md) `sha256:45b901f1fb24c962851beb2f8c22755c648752ae9be19ca5a4e08363ddb8e556`
+- [Source content d70eee5306de](sha256-d70eee5306de69567d22bff5b04a0935ec4e52e0aa63221019126-939c2b7b.md) `sha256:d70eee5306de69567d22bff5b04a0935ec4e52e0aa632210191267ec26bd071c`

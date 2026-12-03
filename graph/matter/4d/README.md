@@ -1,0 +1,44 @@
+# matter, group 4d
+
+40 objects.
+
+- [8:00 AM PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Public Works](matter-2020-07-14-9a-b54ab8c7-4dd93301.md) `matter:2020-07-14-9a-b54ab8c7`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2018-02-06-9a-b9faf3e5-4da4aed9.md) `matter:2018-02-06-9a-b9faf3e5`
+- [9:45 AM Dr. Robert Eyler, Economist at Sonoma State University will provide the Board an update on the economic outlook for Napa County. Dr. Robert Eyler made p](matter-2018-12-04-9d-303a7576-4db560b6.md) `matter:2018-12-04-9d-303a7576`
+- [Adoption of the San Francisco Bay Area Integrated Regional Water Management Plan Update](matter-2014-05-06-hist-10463-ba1394dd-4d99dbff.md) `matter:2014-05-06-hist-10463-ba1394dd`
+- [Appointment of City Treasurer](matter-2013-10-15-hist-9479-b6fe9fdb-4d081ef0.md) `matter:2013-10-15-hist-9479-b6fe9fdb`
+- [APPROVAL OF MINUTES](matter-2022-01-04-x-0a6978ff-4d1901aa.md) `matter:2022-01-04-x-0a6978ff`
+- [Award of Construction Contract for 2014 Street Rejuvenation Project](matter-2014-07-22-hist-11254-3335b468-4d749ce6.md) `matter:2014-07-22-hist-11254-3335b468`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-04-19-6a-98475328-4d2bc55c.md) `matter:2016-04-19-6a-98475328`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2020-11-10-15a-a6c4e1d7-4d714ace.md) `matter:2020-11-10-15a-a6c4e1d7`
+- [County Executive Officer requests three (3) reappointments of Michele Grupe, Molly Nelson and Stephanie Paravicini to serve on the First 5 Napa County Children ](matter-2015-01-06-6p-3f1ce097-4dffc136.md) `matter:2015-01-06-6p-3f1ce097`
+- [Director of Child Support Services requests authorization to sign the annual renewal of the Plan of Cooperation with the California Department of Child Support ](matter-2015-09-15-6d-773b4a6c-4da2888c.md) `matter:2015-09-15-6d-773b4a6c`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign the following agreements in order to provide Pr](matter-2023-04-04-23-0359-a4bc2347-4d6c68a2.md) `matter:2023-04-04-23-0359-a4bc2347`
+- [Director of Health and Human Services Agency requests approval of and authorization for the Chair to sign the following amendments for the provision of narcotic](matter-2019-07-09-6g-7cb458b3-4db3f2cb.md) `matter:2019-07-09-6g-7cb458b3`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-11-08-6j-7d89216d-4d66ee5d.md) `matter:2016-11-08-6j-7d89216d`
+- [Director of Public Works requests adoption of a resolution establishing speed limits on various county roads, as follows: 1. Atlas Peak Road, from Hardman Avenu](matter-2017-01-10-10a-a97caa99-4db74cb6.md) `matter:2017-01-10-10a-a97caa99`
+- [Director of Public Works requests authorization for the Airport Manager to submit an application and execute a Federal Aviation Administration (FAA) Coronavirus](matter-2021-05-04-21-212-53b41cd9-4d85aaa6.md) `matter:2021-05-04-21-212-53b41cd9`
+- [matter:2016-11-18-9A](matter-2016-11-18-9a-4d8de6dc.md) `matter:2016-11-18-9A`
+- [matter:2017-01-10-6EE](matter-2017-01-10-6ee-4dcd6edf.md) `matter:2017-01-10-6EE`
+- [matter:2017-03-21-6A](matter-2017-03-21-6a-4df704a7.md) `matter:2017-03-21-6A`
+- [matter:2017-03-21-6D](matter-2017-03-21-6d-4ddb7bf3.md) `matter:2017-03-21-6D`
+- [matter:2017-04-04-6Y](matter-2017-04-04-6y-4db48f0e.md) `matter:2017-04-04-6Y`
+- [matter:2017-08-29-6K](matter-2017-08-29-6k-4d3d91f4.md) `matter:2017-08-29-6K`
+- [matter:2018-01-23-6G](matter-2018-01-23-6g-4d52256c.md) `matter:2018-01-23-6G`
+- [matter:2018-01-23-6J](matter-2018-01-23-6j-4de71bfa.md) `matter:2018-01-23-6J`
+- [matter:2019-01-08-10B](matter-2019-01-08-10b-4de5496a.md) `matter:2019-01-08-10B`
+- [matter:2019-06-18-6P](matter-2019-06-18-6p-4d12d5d4.md) `matter:2019-06-18-6P`
+- [matter:2019-06-18-6U](matter-2019-06-18-6u-4d28508f.md) `matter:2019-06-18-6U`
+- [matter:2019-08-27-6J](matter-2019-08-27-6j-4dccd7e8.md) `matter:2019-08-27-6J`
+- [matter:2019-11-19-6G](matter-2019-11-19-6g-4dd3e19e.md) `matter:2019-11-19-6G`
+- [matter:2020-06-09-6BB](matter-2020-06-09-6bb-4d5c5c2c.md) `matter:2020-06-09-6BB`
+- [matter:2020-06-16-6K](matter-2020-06-16-6k-4d5e05fa.md) `matter:2020-06-16-6K`
+- [matter:2020-09-01-6J](matter-2020-09-01-6j-4de8fc85.md) `matter:2020-09-01-6J`
+- [matter:2021-12-14-21-1241-39a34a53](matter-2021-12-14-21-1241-39a34a53-4d30b883.md) `matter:2021-12-14-21-1241-39a34a53`
+- [matter:2023-03-28-23-0357-cefe7697](matter-2023-03-28-23-0357-cefe7697-4d5ba6ed.md) `matter:2023-03-28-23-0357-cefe7697`
+- [matter:2023-05-16-23-0710-e5f853ee](matter-2023-05-16-23-0710-e5f853ee-4d60c912.md) `matter:2023-05-16-23-0710-e5f853ee`
+- [matter:2023-06-27-23-1062](matter-2023-06-27-23-1062-4db95f65.md) `matter:2023-06-27-23-1062`
+- [matter:2024-07-23-24-1277](matter-2024-07-23-24-1277-4dca9129.md) `matter:2024-07-23-24-1277`
+- [Presentation of a proclamation to Kris Brown, Health and Human Services Agency Deputy Director, Comprehensive Services for Older Adults, declaring the week of S](matter-2015-09-15-4a-d27abe11-4db56f50.md) `matter:2015-09-15-4a-d27abe11`
+- [Proclamation "Cancer Prevention Week"](matter-2013-07-23-hist-9185-bbe9ca32-4dbe3218.md) `matter:2013-07-23-hist-9185-bbe9ca32`
+- [SET MATTER - 8:00 AM PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Health and Human Services Agency](matter-2023-02-28-23-0083-05a31e05-4daeff40.md) `matter:2023-02-28-23-0083-05a31e05`

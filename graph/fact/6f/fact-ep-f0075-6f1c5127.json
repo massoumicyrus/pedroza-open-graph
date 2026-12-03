@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0075",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/6f/fact-ep-f0075-6f1c5127.md",
+ "json": "graph/fact/6f/fact-ep-f0075-6f1c5127.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/6f/fact-ep-f0075-6f1c5127.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0075",
+  "name": "press_story_published",
+  "observed_at": "2022-03",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10245",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Wine Business published 'Napa County Board of Supervisors to Reconsider Walt Ranch Project Next Month' (2022-03)",
+  "src": "https://www.winebusiness.com/news/article/256388 | MASTER-stories.tsv S046; Topic: Walt Ranch reconsideration: Mar 1 2022 vote delayed the appeal to Apr 19; Pedroza recused; FPPC complaints",
+  "subject": "project:walt-ranch",
+  "text": "Wine Business published 'Napa County Board of Supervisors to Reconsider Walt Ranch Project Next Month' (2022-03)",
+  "type": "fact",
+  "value": {
+   "date": "2022-03",
+   "grade": "SOURCED",
+   "id": "EP-F0075",
+   "object": "Wine Business published 'Napa County Board of Supervisors to Reconsider Walt Ranch Project Next Month' (2022-03)",
+   "predicate": "press_story_published",
+   "source": "https://www.winebusiness.com/news/article/256388 | MASTER-stories.tsv S046; Topic: Walt Ranch reconsideration: Mar 1 2022 vote delayed the appeal to Apr 19; Pedroza recused; FPPC complaints",
+   "subject": "project:walt-ranch"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "project:walt-ranch",
+     "name": "Walt Ranch",
+     "path": "graph/project/project-walt-ranch-c9d84eef.json",
+     "edge_id": "edge:67824af7c783cb95ba85f85de5472d1861ae45549b36ccce92a757a4974e2a96",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

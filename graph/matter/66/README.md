@@ -1,0 +1,44 @@
+# matter, group 66
+
+40 objects.
+
+- [Accept donation of a 2023 Can-Am Defender Max Limited Utility Terrain Vehicle (UTV) and a 2024 Cargo Express Trailer from the Deer Park Firefighters Association](matter-2024-05-21-24-726-c1ab35c4-66b0a195.md) `matter:2024-05-21-24-726-c1ab35c4`
+- [Acting Director of Human Resources and Chief Probation Officer request adoption of a resolution amending the Departmental Allocation List for the Probation Depa](matter-2018-07-10-6r-2d5f66b6-6633c8e3.md) `matter:2018-07-10-6r-2d5f66b6`
+- [Adopt a Resolution to authorize Director of Health and Human Services Agency to execute the formal application and program documents related to the Behavioral H](matter-2024-12-03-24-2057-c0aa3b1d-66b7f6e2.md) `matter:2024-12-03-24-2057-c0aa3b1d`
+- [Adopt a Resolution; and approve and authorize grant agreement 250162B and related Budget Amendment to participate in the Urban Area Security Initiative (UASI) a](matter-2024-08-20-24-1385-d07d006b-66eb3bc3.md) `matter:2024-08-20-24-1385-d07d006b`
+- [Auditor-Controller requests adoption of a Resolution establishing the Napa County tax rates for the Fiscal Year 2022-23 Secured Tax Roll.](matter-2022-09-13-22-1561-443421d2-6696ffdf.md) `matter:2022-09-13-22-1561-443421d2`
+- [Auditor-Controller to request acceptance of the Agreed-upon Procedures Report for the appropriation limit calculations for fiscal year 2020-21.](matter-2022-05-03-22-869-802a0bd0-66e33abd.md) `matter:2022-05-03-22-869-802a0bd0`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 190229B with B.I. Incorporated, reducing t](matter-2023-08-08-23-1331-5085727b-6661680f.md) `matter:2023-08-08-23-1331-5085727b`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 case) Closed session held.](matter-2018-04-24-15d-19c13100-66df9c1a.md) `matter:2018-04-24-15d-19c13100`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2022-03-01-x-643b89e6-661d7ca3.md) `matter:2022-03-01-x-643b89e6`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2022-11-08-x-4c281092-66415031.md) `matter:2022-11-08-x-4c281092`
+- [County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, for Boar](matter-2022-03-08-22-489-57ab9a4d-66037d74.md) `matter:2022-03-08-22-489-57ab9a4d`
+- [County Executive Officer requests approval of and authorization for the](matter-2016-11-08-6dd-7c94662f-66371f22.md) `matter:2016-11-08-6dd-7c94662f`
+- [County Executive Officer requests the Board of Supervisors receive an annual report by representatives of the County’s State advocates, Shaw Yoder Antwih Schmel](matter-2023-12-19-23-2003-02e88a58-66558df2.md) `matter:2023-12-19-23-2003-02e88a58`
+- [Deputy County Fire Chief requests approval of a Budget Transfer increasing appropriations in the Fire Administration (2100000-52520) Maintenance-Vehicles by $35](matter-2023-06-06-23-1039-3fda5e89-66445cbe.md) `matter:2023-06-06-23-1039-3fda5e89`
+- [Director of Child Support Services requests authorization to sign the revised Plan of Cooperation (POC) with the California Department of Child Support Services](matter-2021-06-15-21-321-4240b438-6645cad4.md) `matter:2021-06-15-21-321-4240b438`
+- [Director of Public Works requests approval of Budget Transfer Nos. DPW056 A, B & C for the following projects (4/5 Vote Required): 1. Increase appropriation by ](matter-2021-05-04-21-103-d8aa706d-6643a9b8.md) `matter:2021-05-04-21-103-d8aa706d`
+- [Interview and Appointment to the Disability Access Board of Appeals](matter-2013-03-05-hist-8541-5bd5cc5a-6611bb8e.md) `matter:2013-03-05-hist-8541-5bd5cc5a`
+- [matter:2015-02-10-6o-0cc65b97](matter-2015-02-10-6o-0cc65b97-66009550.md) `matter:2015-02-10-6o-0cc65b97`
+- [matter:2017-06-20-6WW](matter-2017-06-20-6ww-661853dc.md) `matter:2017-06-20-6WW`
+- [matter:2017-08-15-6W](matter-2017-08-15-6w-66c58438.md) `matter:2017-08-15-6W`
+- [matter:2017-10-12-6m-38725fdc](matter-2017-10-12-6m-38725fdc-66f05a64.md) `matter:2017-10-12-6m-38725fdc`
+- [matter:2017-12-05-6M](matter-2017-12-05-6m-66c0b6ce.md) `matter:2017-12-05-6M`
+- [matter:2018-01-09-6S](matter-2018-01-09-6s-6630bc9b.md) `matter:2018-01-09-6S`
+- [matter:2018-02-27-6B](matter-2018-02-27-6b-66765844.md) `matter:2018-02-27-6B`
+- [matter:2018-11-13-6J](matter-2018-11-13-6j-6669047c.md) `matter:2018-11-13-6J`
+- [matter:2019-05-21-11A](matter-2019-05-21-11a-661a7631.md) `matter:2019-05-21-11A`
+- [matter:2019-10-22-6C](matter-2019-10-22-6c-66e71943.md) `matter:2019-10-22-6C`
+- [matter:2019-12-10-9F](matter-2019-12-10-9f-66d4a712.md) `matter:2019-12-10-9F`
+- [matter:2020-05-05-6f-e7fe59c5](matter-2020-05-05-6f-e7fe59c5-6652268b.md) `matter:2020-05-05-6f-e7fe59c5`
+- [matter:2020-12-08-6G](matter-2020-12-08-6g-66e04b88.md) `matter:2020-12-08-6G`
+- [matter:2020-12-15-6S](matter-2020-12-15-6s-6675bd4d.md) `matter:2020-12-15-6S`
+- [matter:2021-05-18-21-058-d8982f80](matter-2021-05-18-21-058-d8982f80-6609059f.md) `matter:2021-05-18-21-058-d8982f80`
+- [matter:2021-06-22-21-464-5a61ead7](matter-2021-06-22-21-464-5a61ead7-66626dba.md) `matter:2021-06-22-21-464-5a61ead7`
+- [matter:2022-05-03-22-932-25547169](matter-2022-05-03-22-932-25547169-661c0a23.md) `matter:2022-05-03-22-932-25547169`
+- [matter:2022-09-13-22-1311-3bbd4fb8](matter-2022-09-13-22-1311-3bbd4fb8-66c468c6.md) `matter:2022-09-13-22-1311-3bbd4fb8`
+- [matter:2023-03-28-23-0473](matter-2023-03-28-23-0473-66ed7eef.md) `matter:2023-03-28-23-0473`
+- [matter:2024-08-06-24-1064](matter-2024-08-06-24-1064-664463b2.md) `matter:2024-08-06-24-1064`
+- [matter:2025-09-23-25-1417](matter-2025-09-23-25-1417-66c63a68.md) `matter:2025-09-23-25-1417`
+- [PUBLIC HEARING 9:00 AM - Zone One Rates Director of Public Works requests adoption of a Resolution adjusting rates as shown in the Resolution, effective October](matter-2022-07-26-22-1333-c9671924-66109d65.md) `matter:2022-07-26-22-1333-c9671924`
+- [Resolution to amend Napa County Policy Manual Part I: Section 37C-1 Management Compensation Plan - Management Classified, 37C-3 Management Compensation Plan - M](matter-2024-05-21-24-877-2880fcfa-66434c17.md) `matter:2024-05-21-24-877-2880fcfa`

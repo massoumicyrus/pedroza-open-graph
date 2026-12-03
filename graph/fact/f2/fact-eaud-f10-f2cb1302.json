@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EAUD-F10",
+ "type": "fact",
+ "name": "space_license_amendment",
+ "md": "graph/fact/f2/fact-eaud-f10-f2cb1302.md",
+ "json": "graph/fact/f2/fact-eaud-f10-f2cb1302.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f2/fact-eaud-f10-f2cb1302.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY-MINUTES",
+  "id": "fact:EAUD-F10",
+  "name": "space_license_amendment",
+  "observed_at": "2023-06-06",
+  "predicate": "space_license_amendment",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2098",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Amendment No.1 to Space License 230301B: +~4,000 sf hangar in 1950 Building at $1,540/month, 2023-07-01 to 2025-06-30, 2 months rent deferred, Hangar 55 license terminated (File 23-0965)",
+  "src": "https://napa.granicus.com/DocumentViewer.php?file=napa_4652a50eb71aa584973db0f109e7c86a.pdf&view=1 | BOS minutes 2023-06-06 item AE",
+  "subject": "company:atlantic-aviation",
+  "text": "Amendment No.1 to Space License 230301B: +~4,000 sf hangar in 1950 Building at $1,540/month, 2023-07-01 to 2025-06-30, 2 months rent deferred, Hangar 55 license terminated (File 23-0965)",
+  "type": "fact",
+  "value": {
+   "date": "2023-06-06",
+   "grade": "PRIMARY-MINUTES",
+   "id": "EAUD-F10",
+   "object": "Amendment No.1 to Space License 230301B: +~4,000 sf hangar in 1950 Building at $1,540/month, 2023-07-01 to 2025-06-30, 2 months rent deferred, Hangar 55 license terminated (File 23-0965)",
+   "predicate": "space_license_amendment",
+   "source": "https://napa.granicus.com/DocumentViewer.php?file=napa_4652a50eb71aa584973db0f109e7c86a.pdf&view=1 | BOS minutes 2023-06-06 item AE",
+   "subject": "company:atlantic-aviation"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:atlantic-aviation",
+     "name": "Atlantic Aviation",
+     "path": "graph/company/company-atlantic-aviation-2ac12646.json",
+     "edge_id": "edge:687217ef353794f7b7b57807bb93dd2698ff5145aee24c9dd3eff15462e0135b",
+     "evidence_status": "PRIMARY-MINUTES"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-05165",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/dd/fact-r2evote-05165-ddf7811a.md",
+ "json": "graph/fact/dd/fact-r2evote-05165-ddf7811a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/dd/fact-r2evote-05165-ddf7811a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-05165",
+  "name": "vote_tally_recorded",
+  "observed_at": "2020-05-05",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:18740",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "passed 5-0",
+  "src": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4563 | lane3-bos-2019-2020.jsonl date=2020-05-05 file=6V",
+  "subject": "matter:2020-05-05-6v-b02ec7d4",
+  "text": "passed 5-0",
+  "type": "fact",
+  "value": {
+   "date": "2020-05-05",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-05165",
+   "object": "passed 5-0",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4563 | lane3-bos-2019-2020.jsonl date=2020-05-05 file=6V",
+   "subject": "matter:2020-05-05-6V"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2020-05-05-6v-b02ec7d4",
+     "name": "Director of Human Resources and County Executive Officer request adoption of a resolution rescinding and replacing Resolution No. 2020-25 adopted March 10, 2020",
+     "path": "graph/matter/11/matter-2020-05-05-6v-b02ec7d4-112ee4a5.json",
+     "edge_id": "edge:9e51117dc852a4f0a4a82a629f678e4423562899566674689d23d037b522e30e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

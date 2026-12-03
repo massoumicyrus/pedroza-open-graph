@@ -1,0 +1,94 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "doc:eecee3658241c7010893b184fac5bf2d701fd1a277a06c4dd2ffca1c42df2b9f",
+ "type": "document",
+ "name": "Poppy Bank identity record",
+ "md": "graph/document/08/doc-eecee3658241c7010893b184fac5bf2d701fd1a277a06c4dd2ffca1c-0890f2a1.md",
+ "json": "graph/document/08/doc-eecee3658241c7010893b184fac5bf2d701fd1a277a06c4dd2ffca1c-0890f2a1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/document/08/doc-eecee3658241c7010893b184fac5bf2d701fd1a277a06c4dd2ffca1c-0890f2a1.json",
+ "aliases": [],
+ "record": {
+  "access": "retrieved_public",
+  "bytes": 323,
+  "id": "doc:eecee3658241c7010893b184fac5bf2d701fd1a277a06c4dd2ffca1c42df2b9f",
+  "media_type": "application/json",
+  "name": "Poppy Bank identity record",
+  "provenance": [
+   {
+    "locator": "records/doc:eecee3658241c7010893b184fac5bf2d701fd1a277a06c4dd2ffca1c42df2b9f",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/doc:eecee3658241c7010893b184fac5bf2d701fd1a277a06c4dd2ffca1c42df2b9f",
+    "source_id": "source:build:public:pedroza-protocol:v3"
+   },
+   {
+    "locator": "records/doc:eecee3658241c7010893b184fac5bf2d701fd1a277a06c4dd2ffca1c42df2b9f",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "publisher": "FDIC",
+  "sha256": "eecee3658241c7010893b184fac5bf2d701fd1a277a06c4dd2ffca1c42df2b9f",
+  "source_date": null,
+  "source_versions": {
+   "archive-v8": "sha256:98e402421d05fd06f80fa95e6244c01b19d86b55ffd4ebb3fcadb957228f3c29",
+   "build-v9": "sha256:98e402421d05fd06f80fa95e6244c01b19d86b55ffd4ebb3fcadb957228f3c29",
+   "public-v3": "sha256:98e402421d05fd06f80fa95e6244c01b19d86b55ffd4ebb3fcadb957228f3c29"
+  },
+  "title": "Poppy Bank identity record",
+  "topic": "vinedos",
+  "type": "document",
+  "url": "https://banks.data.fdic.gov/api/institutions?filters=CERT%3A57903&fields=NAME%2CCERT%2CACTIVE%2CESTYMD&limit=1&format=json",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:fbe6586cbeffe0151450ea5bc3517b859e584092bf71866ceb256988bdf4373e",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:98e402421d05fd06f80fa95e6244c01b19d86b55ffd4ebb3fcadb957228f3c29",
+     "name": "Poppy Bank identity record",
+     "path": "graph/source_content/8a/sha256-98e402421d05fd06f80fa95e6244c01b19d86b55ffd4ebb3fcadb-8a4ce246.json",
+     "edge_id": "edge:87f2f6285baadd4ea15a454f2cc72e78967abce8e7f12203cc8a2f9fd11f3178",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "sourced_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "business:poppy-bank",
+     "name": "Poppy Bank",
+     "path": "graph/business/business-poppy-bank-b4319dc2.json",
+     "edge_id": "edge:c33ae106633226616bc430b2f81b8f80833a51414f57f447abd5e9e32cd38b14",
+     "evidence_status": null
+    },
+    {
+     "id": "fact:f0cfefdaca1ea53c",
+     "name": "The FDIC institution record identifies active Poppy Bank as certificate 57903.",
+     "path": "graph/fact/72/fact-f0cfefdaca1ea53c-72e36f59.json",
+     "edge_id": "edge:8d55b4c42d0ac748b553ec87078fb8d5eeb773be429f998777dff46526172a14",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

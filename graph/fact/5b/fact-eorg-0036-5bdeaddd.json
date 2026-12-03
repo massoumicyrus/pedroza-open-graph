@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0036",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/5b/fact-eorg-0036-5bdeaddd.md",
+ "json": "graph/fact/5b/fact-eorg-0036-5bdeaddd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5b/fact-eorg-0036-5bdeaddd.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0036",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4646",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1700 SOSCOL AVE., STE. 20, NAPA, CA, 94559",
+  "src": "https://www.bizapedia.com/napa-county-land-trust.html | objects.jsonl id=organization:napa-county-land-trust props.sos_* (match=FOUND)",
+  "subject": "organization:land-trust-of-napa-county",
+  "text": "1700 SOSCOL AVE., STE. 20, NAPA, CA, 94559",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0036",
+   "object": "1700 SOSCOL AVE., STE. 20, NAPA, CA, 94559",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/napa-county-land-trust.html | objects.jsonl id=organization:napa-county-land-trust props.sos_* (match=FOUND)",
+   "subject": "organization:napa-county-land-trust"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:land-trust-of-napa-county",
+     "name": "Land Trust of Napa County",
+     "path": "graph/organization/5e/organization-land-trust-of-napa-county-5e19fea3.json",
+     "edge_id": "edge:650c276a3bde7c8e5ea0b6d4759df3016ae3bccf8e1aced7b429ed11a5a8e16a",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0615",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/ed/fact-eorg-0615-ed7a0183.md",
+ "json": "graph/fact/ed/fact-eorg-0615-ed7a0183.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ed/fact-eorg-0615-ed7a0183.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0615",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5225",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "151 W 34TH ST, NEW YORK, NY, 10001",
+  "src": "https://www.bizapedia.com/macys-inc.html | objects.jsonl id=company:macy-s props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:macy-s",
+  "text": "151 W 34TH ST, NEW YORK, NY, 10001",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0615",
+   "object": "151 W 34TH ST, NEW YORK, NY, 10001",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/macys-inc.html | objects.jsonl id=company:macy-s props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:macy-s"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:macy-s",
+     "name": "Macy's",
+     "path": "graph/company/company-macy-s-c3af3cd6.json",
+     "edge_id": "edge:f4277a9d33e6a2506c834e9d8ed90b0956b9c20c3fdf4ca8d77952a530383731",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

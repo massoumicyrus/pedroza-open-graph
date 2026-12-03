@@ -1,0 +1,50 @@
+# matter, group 10
+
+46 objects.
+
+- [8:00 AM Recess to the Board of Equalization (BOE) special meeting (see BOE Minutes).](matter-2017-04-24-9a-52401641-105d66da.md) `matter:2017-04-24-9a-52401641`
+- [9:30 AM PUBLIC HEARING Director of Planning, Building and Environmental Services requests adoption of a resolution establishing certain Agricultural Preserves (](matter-2018-12-04-9b-bb7ec170-10127a1f.md) `matter:2018-12-04-9b-bb7ec170`
+- [Acting County Executive Officer requests the following actions regarding the Arts Council Napa Valley: 1. Receive a written Annual Report from Arts Council; and](matter-2022-08-09-22-1359-ae6398d1-109a57dc.md) `matter:2022-08-09-22-1359-ae6398d1`
+- [Adopt a Resolution to amend Napa County Policy Manual, Part I, Section 37C1-4 - Management Compensation Plan, effective December 3, 2024. (No Fiscal Impact)](matter-2024-12-03-24-1962-6ffc4218-10e4854c.md) `matter:2024-12-03-24-1962-6ffc4218`
+- [Approval of City Council Meeting Minutes](matter-2014-03-04-hist-10272-2b632dfa-10809fdc.md) `matter:2014-03-04-hist-10272-2b632dfa`
+- [Approve and authorize a certification statement (Agreement No. 8684) with the Department of Health Care Services for California Children’s Services confirming t](matter-2024-11-05-24-1738-40017ea5-10997c63.md) `matter:2024-11-05-24-1738-40017ea5`
+- [Auditor-Controller requests the Board to accept, and instruct the Clerk of the Board to file, the report for the property tax administrative fee cost allocation](matter-2023-03-28-23-0344-87ae217e-107be95d.md) `matter:2023-03-28-23-0344-87ae217e`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2016-09-13-9a-c93134a1-1050dca4.md) `matter:2016-09-13-9a-c93134a1`
+- [Chief Information Officer requests the following actions: 1. A waiver of competitive bidding requirement and sole source award to AMS.NET (pursuant to Napa Coun](matter-2021-10-19-21-916-516cdd11-10b8c0d6.md) `matter:2021-10-19-21-916-516cdd11`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2019-01-29-15a-a61a2286-10c05240.md) `matter:2019-01-29-15a-a61a2286`
+- [CONSENT ITEMS](matter-2021-08-17-x-86db394b-106c5533.md) `matter:2021-08-17-x-86db394b`
+- [County Executive Officer requests adoption of a Resolution authorizing the Napa Valley Unified School District to borrow funds for Fiscal Year 2022-2023 and for](matter-2022-05-17-22-1044-62a4477b-10f80207.md) `matter:2022-05-17-22-1044-62a4477b`
+- [County Executive Officer requests appointment of Howard Himes,](matter-2015-11-03-6o-ca0f7a50-10861c8f.md) `matter:2015-11-03-6o-ca0f7a50`
+- [County Executive Officer requests authorization for the Chair to sign a letter transmitting the responses to the 2014-2015 Grand Jury Final Reports on the Napa ](matter-2015-07-14-6s-901af2e3-103669b5.md) `matter:2015-07-14-6s-901af2e3`
+- [Director of Corrections requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 200333B with Lexipol, LLC for an annual co](matter-2023-06-27-23-1001-12b33e32-10ea6781.md) `matter:2023-06-27-23-1001-12b33e32`
+- [Director of Health and Human Services requests approval to accept an anonymous donation of $5,000 to be used for the benefit of the Children's Trust Fund. Commu](matter-2015-12-15-6i-1cc0fb7c-10161e9f.md) `matter:2015-12-15-6i-1cc0fb7c`
+- [Director of Housing & Homeless Services requests adoption of a Resolution approving an updated set of Proximity Workforce Housing Assistance Program underwritin](matter-2023-07-25-23-1297-b6800784-100019a0.md) `matter:2023-07-25-23-1297-b6800784`
+- [Director of Human Resources and District Attorney request adoption of a Resolution amending the Departmental Allocation List for the District Attorney’s Office,](matter-2022-10-18-22-1865-d389a262-101f9473.md) `matter:2022-10-18-22-1865-d389a262`
+- [Director of Human Resources requests approval of a Budget Adjustment increasing appropriations in Human Resources (1000-1022000) by $220,000, offset by decreasi](matter-2022-05-03-22-878-f0b9741d-1097d9b9.md) `matter:2022-05-03-22-878-f0b9741d`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Lease Agreement No. 210254B with Congressman Mike Thomp](matter-2023-01-24-23-0108-985a0a52-10aeedc7.md) `matter:2023-01-24-23-0108-985a0a52`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 4 to Lease Agreement No. 180217 with Yamaha Motor Corporatio](matter-2021-12-14-21-1334-a8d44fbb-1053d413.md) `matter:2021-12-14-21-1334-a8d44fbb`
+- [Director of Public Works requests award of a construction contract for the County Road Striping Maintenance Project, RDS 22-02 to Traffic Limited of Lodi, Calif](matter-2022-07-26-22-1439-45aa39a0-102d2da5.md) `matter:2022-07-26-22-1439-45aa39a0`
+- [Director of Public Works requests the following approvals related to easements necessary for the Dry Creek Road Bridge over Dry Creek Replacement Project, RDS 1](matter-2022-11-08-22-1962-b527bd5f-10e801c5.md) `matter:2022-11-08-22-1962-b527bd5f`
+- [Director of Public Works requests the following: 1. Establishment of an electronic fuel card reader and two fuel pumps as fixed assets totaling the amount of $4](matter-2016-02-02-6b-16fb4025-10a42a88.md) `matter:2016-02-02-6b-16fb4025`
+- [District staff recommends the Governing Board direct staff to advance either Option B or C described in the April 18, 2023 financial report and summarized below](matter-2023-06-27-23-1104-a59a2d35-101a7b53.md) `matter:2023-06-27-23-1104-a59a2d35`
+- [Fiscal Year 2013-14 Fourth Quarter Report without Financials and Fiscal Year 2014-15 Project Tracking List](matter-2014-09-16-hist-11365-352e766c-108d471a.md) `matter:2014-09-16-hist-11365-352e766c`
+- [matter:2016-01-12-10A](matter-2016-01-12-10a-1043aeee.md) `matter:2016-01-12-10A`
+- [matter:2016-03-08-9D](matter-2016-03-08-9d-10d6e90b.md) `matter:2016-03-08-9D`
+- [matter:2017-02-28-6O](matter-2017-02-28-6o-1008b196.md) `matter:2017-02-28-6O`
+- [matter:2017-04-18-6F](matter-2017-04-18-6f-106b08fa.md) `matter:2017-04-18-6F`
+- [matter:2017-10-12-6K](matter-2017-10-12-6k-1047ed6c.md) `matter:2017-10-12-6K`
+- [matter:2018-08-14-6C](matter-2018-08-14-6c-105c1a6f.md) `matter:2018-08-14-6C`
+- [matter:2018-12-04-6f-a07606f2](matter-2018-12-04-6f-a07606f2-10f7000c.md) `matter:2018-12-04-6f-a07606f2`
+- [matter:2019-01-08-6N](matter-2019-01-08-6n-1046972e.md) `matter:2019-01-08-6N`
+- [matter:2019-03-12-6P](matter-2019-03-12-6p-10fd453b.md) `matter:2019-03-12-6P`
+- [matter:2019-07-23-6T](matter-2019-07-23-6t-10d22cac.md) `matter:2019-07-23-6T`
+- [matter:2020-03-17-6A](matter-2020-03-17-6a-106e9df3.md) `matter:2020-03-17-6A`
+- [matter:2020-07-14-3A](matter-2020-07-14-3a-10c3757f.md) `matter:2020-07-14-3A`
+- [matter:2023-07-18-23-1249-249cbb40](matter-2023-07-18-23-1249-249cbb40-105f9508.md) `matter:2023-07-18-23-1249-249cbb40`
+- [matter:2023-11-28-23-1710-97bd3537](matter-2023-11-28-23-1710-97bd3537-101b8719.md) `matter:2023-11-28-23-1710-97bd3537`
+- [matter:2024-01-23-24-06-1c91dfb5](matter-2024-01-23-24-06-1c91dfb5-1031ade5.md) `matter:2024-01-23-24-06-1c91dfb5`
+- [Presentation of a Proclamation to the Napa County Suicide Prevention Council (SPC), through SPC chair, Sarah O’Malley, HHSA Deputy Director-Mental Health Divisi](matter-2021-09-14-21-786-219634b2-10b3eb5c.md) `matter:2021-09-14-21-786-219634b2`
+- [Recess to the Silverado Community Services District (SCSD) special meeting (See SCSD Minutes).](matter-2016-01-05-9c-b803cab2-10d1ea06.md) `matter:2016-01-05-9c-b803cab2`
+- [Sheriff requests a revision of the Schedule of Approved Capital Assets in the Final Budget for Fiscal Year 2020-2021 in the amount of $8,366 with no change to t](matter-2021-05-04-21-105-9ef4a3b4-105301a9.md) `matter:2021-05-04-21-105-9ef4a3b4`
+- [Sheriff requests the following actions: 1. Declare certain items of capital asset property as surplus and no longer required for public use; and 2. Authorize re](matter-2023-07-25-23-0534-aec2ae95-101874f8.md) `matter:2023-07-25-23-0534-aec2ae95`
+- [SUPPLEMENTAL ITEM Second reading and adoption of an ordinance approving the Development Agreement between Meadowood Resort, LLC, Meadowood Associates, a Limited](matter-2022-09-27-22-1750-6c627750-10e09b22.md) `matter:2022-09-27-22-1750-6c627750`

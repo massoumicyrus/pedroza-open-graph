@@ -1,0 +1,137 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:gularte-randy",
+ "type": "person",
+ "name": "Gularte, Randy",
+ "md": "graph/person/75/person-gularte-randy-754b85b8.md",
+ "json": "graph/person/75/person-gularte-randy-754b85b8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/75/person-gularte-randy-754b85b8.json",
+ "aliases": [
+  "donor:gularte-randy",
+  "donor:randy-gularte"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:gularte-randy",
+  "kind": "person",
+  "name": "Gularte, Randy",
+  "props": {
+   "city": "Napa",
+   "employer": "Sotheby's",
+   "merged_alias_ids": [
+    "donor:randy-gularte",
+    "donor:gularte-randy"
+   ],
+   "note": "County committee donor; printed forms: Gularte, Randy",
+   "occupation": "Real Estate Professional",
+   "zip": "94558"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:18996",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:a49411f62a7091ed69e64b1e053b40fa0e1d8ae2c2b66334ccd10d95ba45f980",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:17559d85824e6d318639a1cb61ab88d8405a62b6c36ad69ced5a7d9c9b4ea385",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:62a71d7d618ca081f0a3553fca7bcb862e877182043a448fc985f26486435ba2",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 7,
+   "listed": 7,
+   "items": [
+    {
+     "id": "fact:AT01-F312",
+     "name": "alias_of",
+     "path": "graph/fact/0f/fact-at01-f312-0f9e49fd.json",
+     "edge_id": "edge:0181bac2b83d73477e1aa3a965632515b5529e0ef7a464038d75540c22d9ffe7",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EPPL-01761",
+     "name": "role_or_description",
+     "path": "graph/fact/b7/fact-eppl-01761-b784925a.json",
+     "edge_id": "edge:6fa8008aa3cbd0c344ef50af7b051175c57ee47858b3539153264bf7365ebc07",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:R2EMNY-00232",
+     "name": "contribution_as_filed",
+     "path": "graph/fact/d4/fact-r2emny-00232-d4e90802.json",
+     "edge_id": "edge:681d6c30b00972b1a9f9c284e7aeeb4ff4765054f2b7e8874d54cb9173851444",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:R2EMNY-00238",
+     "name": "contribution_as_filed",
+     "path": "graph/fact/79/fact-r2emny-00238-7997d87a.json",
+     "edge_id": "edge:c54723b868e12284d4e50801a7e87c0f21f68b395dffe3ccc699c6ebaba04fd8",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:R2EMNY-00335",
+     "name": "contribution_as_filed",
+     "path": "graph/fact/c4/fact-r2emny-00335-c4ee52ef.json",
+     "edge_id": "edge:bf8124f52d2f888e3c18e6b9d6736ee4bc9325da15507215f484a4fcb520bf08",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:R2EMNY-00341",
+     "name": "contribution_as_filed",
+     "path": "graph/fact/f7/fact-r2emny-00341-f7e9dc05.json",
+     "edge_id": "edge:ede4819453102d5283928f8c5d2f8ddcc78926e5db461be502f12a51034e7d5a",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:sha256:616d3b709df4d312f6d725618f72f2bf0d7652d7333d7fbb088ce87a0378b888",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/39/fact-sha256-616d3b709df4d312f6d725618f72f2bf0d7652d7333d7fbb-39f11ae5.json",
+     "edge_id": "edge:d90d48aa6cd7808a0832cbf887ed0de37352cc51eb1f10680e757cc964339ec2",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

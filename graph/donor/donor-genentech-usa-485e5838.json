@@ -1,0 +1,105 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:genentech-usa",
+ "type": "donor",
+ "name": "Genentech USA",
+ "md": "graph/donor/donor-genentech-usa-485e5838.md",
+ "json": "graph/donor/donor-genentech-usa-485e5838.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-genentech-usa-485e5838.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:genentech-usa",
+  "kind": "donor",
+  "name": "Genentech USA",
+  "props": {
+   "note": "County committee donor; printed forms: Genentech USA"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:818",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:bf4b6f1f0137babd93f6f8bab92d592ac6cbff755be4567edbb258190bb9dbd0",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:eca5004d0a0cc0e4c9034eed3141fc304d777f210da8e1f6a7460b970bb4c339",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "temporal_proximity_90d": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "dec-2021-12-14-napa-21-1269",
+     "name": "PUBLIC HEARING 2:00 P.M. - 2 Hours (Walt Ranch Appeal) Consideration and possible action regarding an appeal filed by Center for Biological Diversity (Appellant",
+     "path": "graph/decision/dec-2021-12-14-napa-21-1269-20117cc5.json",
+     "edge_id": "edge:9557a0504cf61b0438cbea8870bfc5c8c7244a606a94fc01d0b044773750969d",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision:airport-leases-2022-12-06",
+     "name": "Board awards Atlantic + Skyservice FBO leases (Pedroza absent)",
+     "path": "graph/decision/decision-airport-leases-2022-12-06-527be82a.json",
+     "edge_id": "edge:559208cbf1bdc286bfe68d788e3d80cde666f02a1a700b1bb86f44e3a3aa448e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision:poppy-refi-2021-10-12",
+     "name": "Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 (332 Troon)",
+     "path": "graph/decision/decision-poppy-refi-2021-10-12-76e190f1.json",
+     "edge_id": "edge:0f7abcf5e69c001783dfab51011021eb9d0587c6ab63e06a36c66b52117ef8e0",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision:uvwma-2022-10-17",
+     "name": "UVWMA Res. 22-06/22-07 franchise stock-sale consent, Pedroza presiding, AYE",
+     "path": "graph/decision/decision-uvwma-2022-10-17-4536b84a.json",
+     "edge_id": "edge:03f9be679bc804ce11b425324886e8e6dd43faf0267f064ce5cc094cfe5d2cbf",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:e3f6f17ab37b808e5445f650202c4fa4d9d3a52b721b951b197728c542fc7b60",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/7f/fact-sha256-e3f6f17ab37b808e5445f650202c4fa4d9d3a52b721b951b-7ff15fb6.json",
+     "edge_id": "edge:351e6be9f96988e3ca1ec9ed9169525df4e87140d2c6e4bbd9cd41865bf3e43e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

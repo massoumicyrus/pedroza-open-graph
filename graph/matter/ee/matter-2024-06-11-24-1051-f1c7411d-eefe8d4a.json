@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2024-06-11-24-1051-f1c7411d",
+ "type": "matter",
+ "name": "Proclamation recognizing Ronald Abernethy for his service and contributions as Public Defender for Napa County.",
+ "md": "graph/matter/ee/matter-2024-06-11-24-1051-f1c7411d-eefe8d4a.md",
+ "json": "graph/matter/ee/matter-2024-06-11-24-1051-f1c7411d-eefe8d4a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/ee/matter-2024-06-11-24-1051-f1c7411d-eefe8d4a.json",
+ "aliases": [
+  "matter:2024-06-11-24-1051"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2024-06-11-24-1051-f1c7411d",
+  "kind": "matter",
+  "name": "Proclamation recognizing Ronald Abernethy for his service and contributions as Public Defender for Napa County.",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2024-06-11",
+   "file": "24-1051",
+   "merged_alias_ids": [
+    "matter:2024-06-11-24-1051"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=9212&GUID=46919F5A-2AD0-44A2-99DE-98875AC64732"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:17719",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:064e354d257d8d0d5b23b0dbc9b44169840dcb2fcbe1a414ee74c4a30a68356f",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06994",
+     "name": "board_action_recorded",
+     "path": "graph/fact/88/fact-r2evote-06994-88c73e1a.json",
+     "edge_id": "edge:430d5c494ff2b7058bad47fde262af417c51b29926b3e59903649ded9686b222",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06995",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/03/fact-r2evote-06995-03fe2f17.json",
+     "edge_id": "edge:f36d9dd0445b3b7330c309f7a2d6b76f6dd789b48064644acc08275bc6d10fbe",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:88a9a8f31c721094defb6383c7235865f7e68a4f2c8e7afd7525b3121fc01c96",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:f838558f0fa265a652424a3b8672a9812f81b978e8a552153f37a203eb17cfcf",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

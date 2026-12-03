@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1111",
+ "type": "fact",
+ "name": "entity_number",
+ "md": "graph/fact/c2/fact-eorg-1111-c2d78601.md",
+ "json": "graph/fact/c2/fact-eorg-1111-c2d78601.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c2/fact-eorg-1111-c2d78601.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1111",
+  "name": "entity_number",
+  "observed_at": "1959-01-13",
+  "predicate": "entity_number",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5721",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "C0366868",
+  "src": "https://www.bizapedia.com/bay-cities-refuse-service-inc.html | objects.jsonl id=company:bay-cities-refuse props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:bay-cities-refuse",
+  "text": "C0366868",
+  "type": "fact",
+  "value": {
+   "date": "1959-01-13",
+   "grade": "LEAD",
+   "id": "EORG-1111",
+   "object": "C0366868",
+   "predicate": "entity_number",
+   "source": "https://www.bizapedia.com/bay-cities-refuse-service-inc.html | objects.jsonl id=company:bay-cities-refuse props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:bay-cities-refuse"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:bay-cities-refuse",
+     "name": "Bay Cities Refuse",
+     "path": "graph/company/company-bay-cities-refuse-a567b38b.json",
+     "edge_id": "edge:204d361becbc4918a4dd5f4fa52e9d6054288d9a584ee0225f2548c8ba1212dc",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

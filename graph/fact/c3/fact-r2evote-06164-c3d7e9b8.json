@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06164",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/c3/fact-r2evote-06164-c3d7e9b8.md",
+ "json": "graph/fact/c3/fact-r2evote-06164-c3d7e9b8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c3/fact-r2evote-06164-c3d7e9b8.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06164",
+  "name": "vote_tally_recorded",
+  "observed_at": "2021-06-22",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:19739",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "5 Yes (Alfredo Pedroza, Belia Ramos, Diane Dillon, Ryan Gregory, Brad Wagenknecht)",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=1779&GUID=D1147466-58BF-4FFC-82AA-283542C14C21 | lane4-bos-2021-2022.jsonl date=2021-06-22 file=21-528",
+  "subject": "matter:2021-06-22-21-528-cd45da3d",
+  "text": "5 Yes (Alfredo Pedroza, Belia Ramos, Diane Dillon, Ryan Gregory, Brad Wagenknecht)",
+  "type": "fact",
+  "value": {
+   "date": "2021-06-22",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06164",
+   "object": "5 Yes (Alfredo Pedroza, Belia Ramos, Diane Dillon, Ryan Gregory, Brad Wagenknecht)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=1779&GUID=D1147466-58BF-4FFC-82AA-283542C14C21 | lane4-bos-2021-2022.jsonl date=2021-06-22 file=21-528",
+   "subject": "matter:2021-06-22-21-528"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2021-06-22-21-528-cd45da3d",
+     "name": "PUBLIC HEARING 9:30 AM - 5 Minutes Auditor-Controller requests adoption of a resolution adopting the recommended budget for the County Service Area No. 3 (CSA N",
+     "path": "graph/matter/9a/matter-2021-06-22-21-528-cd45da3d-9ac34ba0.json",
+     "edge_id": "edge:11eed2821d9f47bd0467530ee5d6e9cecd693cc3f2023fd38912f14f29268906",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,185 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-08-18-6E",
+ "type": "matter",
+ "name": "matter:2020-08-18-6E",
+ "md": "graph/matter/f4/matter-2020-08-18-6e-f4bd9936.md",
+ "json": "graph/matter/f4/matter-2020-08-18-6e-f4bd9936.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/f4/matter-2020-08-18-6e-f4bd9936.json",
+ "aliases": [
+  "dec-2020-08-18-napa-6e",
+  "matter:2020-08-18-6e-66f48b75"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-08-18-6E",
+  "kind": "matter",
+  "name": "matter:2020-08-18-6E",
+  "props": {
+   "action": "Consent calendar approved as a block. Motion by Alfredo Pedroza, second by Brad Wagenknecht, to approve consent calendar. Motion passed 5-0 with Diane Dillon, Ryan Gregory, Alfredo Pedroza, Belia Ramos, and Brad Wagenknecht voting yes.",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [
+    "Human Services"
+   ],
+   "body": "Napa County Board of Supervisors",
+   "competition": "amendment_or_extension_of_prior_award",
+   "date": "2020-08-18",
+   "disposition_basis": "consent block — passed as block, no individual vote recorded",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6E",
+   "flags": [
+    "amendment_or_extension"
+   ],
+   "linked_entities": [
+    "Aldea Children & Family Services"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2020-08-18-napa-6e",
+    "matter:2020-08-18-6e-66f48b75"
+   ],
+   "mover": "",
+   "notes": "Consent calendar item approved in block motion for the meeting.",
+   "pedroza_disposition": "consent_block",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4679",
+   "vote_tally": "passed 5-0",
+   "why_included": [
+    "linked_entity:Aldea Children & Family Services"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6193",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "entity-aldea-children-family-services",
+     "name": "Aldea Children & Family Services",
+     "path": "graph/entity/entity-aldea-children-family-services-5c7ddaeb.json",
+     "edge_id": "edge:5cb79f1186aeb10fce11bf20223e840965025b334c46894a6a52958eeb33d3a2",
+     "evidence_status": "title-verified"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:803ae1098e5fcf97cd329aa2beace8d10924f07a02942be38e528c0069a55984",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05655",
+     "name": "board_action_recorded",
+     "path": "graph/fact/a2/fact-r2evote-05655-a2b39df8.json",
+     "edge_id": "edge:2f053253454ce7f8fb9873bef39179831bd2d09ce1e58824a76fa6ed8f20ea8c",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05656",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/d7/fact-r2evote-05656-d727796b.json",
+     "edge_id": "edge:e69167c5686cfa9389f75155515f9aef859cd0e8127b417dc3ce6a59501176a0",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:7664271058a0eea1848e4fd4e6006460bdde1c1c500b713df5cdd18c8016afcb",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:c80f631e0a62647881614b1fc0db245f20b195fe05be9779ec35400986b0529a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:7a7e305471fc7f0f6e24f174b0681bb1eef25db08f8d238ff5a22381761d0cb1",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:ada2b279fcef6407610f033acdd7f73049a2d00b3b85fd568fa93d17a5db7186",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:ramos",
+     "name": "person:ramos",
+     "path": "graph/person/cb/person-ramos-cb63936e.json",
+     "edge_id": "edge:50e4640a5cd26fc0d13be9b4ebfb4795d0c314e985180ee83da1ccfb161c8e27",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:3796467bee85f70436df96ead1bcd9f1963e8e689ca10450585b1feb06e14782",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:0bc48677f7d54f2159eefc845d2db4c2f06d4fab493c277f9812a680c651d270",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

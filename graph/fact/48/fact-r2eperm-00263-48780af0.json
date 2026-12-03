@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00263",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/48/fact-r2eperm-00263-48780af0.md",
+ "json": "graph/fact/48/fact-r2eperm-00263-48780af0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/48/fact-r2eperm-00263-48780af0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00263",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-01-01",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12911",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 11C-2 NIKOLAU; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Revised; version 1; effective 2026-01-01; expiry 2026-12-31; reported size 2.5 ACRES; geometry calc_acres 3.64439428; crop GRAPE, WINE; location 432 DUTCH HENRY CANYON ROAD; permit_num_site_id 280047511C-2; pk_permit 1268327; pk_site_id 14218460; version rows in service for this site: 4",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800475' AND site_id='11C-2' (latest of 4 version rows, live fetch 2026-11-16)",
+  "subject": "site:11C-2-NIKOLAU",
+  "text": "site 11C-2 NIKOLAU; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Revised; version 1; effective 2026-01-01; expiry 2026-12-31; reported size 2.5 ACRES; geometry calc_acres 3.64439428; crop GRAPE, WINE; location 432 DUTCH HENRY CANYON ROAD; permit_num_site_id 280047511C-2; pk_permit 1268327; pk_site_id 14218460; version rows in service for this site: 4",
+  "type": "fact",
+  "value": {
+   "date": "2026-01-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00263",
+   "object": "site 11C-2 NIKOLAU; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Revised; version 1; effective 2026-01-01; expiry 2026-12-31; reported size 2.5 ACRES; geometry calc_acres 3.64439428; crop GRAPE, WINE; location 432 DUTCH HENRY CANYON ROAD; permit_num_site_id 280047511C-2; pk_permit 1268327; pk_site_id 14218460; version rows in service for this site: 4",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800475' AND site_id='11C-2' (latest of 4 version rows, live fetch 2026-11-16)",
+   "subject": "site:11C-2-NIKOLAU"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:11C-2-NIKOLAU",
+     "name": "site:11C-2-NIKOLAU",
+     "path": "graph/site/site-11c-2-nikolau-99cdbe00.json",
+     "edge_id": "edge:2459abdfe4066cc3007540ceb315dc47a13e336fa1fd76039b62e19f63fc65f8",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,107 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "facility:bremer-family-winery",
+ "type": "facility",
+ "name": "Bremer Family Winery",
+ "md": "graph/facility/facility-bremer-family-winery-eb50668b.md",
+ "json": "graph/facility/facility-bremer-family-winery-eb50668b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/facility/facility-bremer-family-winery-eb50668b.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "facility:bremer-family-winery",
+  "kind": "facility",
+  "name": "Bremer Family Winery",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B5-014"
+    ],
+    "degree_out": [
+     {
+      "name": "John Bremer",
+      "rel": "owner (purchased the winery in 2002)",
+      "source_url": "https://bremerfamilywinery.com/the-winery/"
+     },
+     {
+      "name": "Laura Bremer",
+      "rel": "owner (purchased the winery in 2002)",
+      "source_url": "https://bremerfamilywinery.com/the-winery/"
+     }
+    ],
+    "interests": [
+     {
+      "description": "110-acre Howell Mountain estate at 975 Deer Park Rd, St. Helena; purchased by John and Laura Bremer in 2002",
+      "source_url": "https://bremerfamilywinery.com/the-winery/"
+     },
+     {
+      "description": "Napa County use-permit modification project P22-00086 (water availability analysis filed with the county)",
+      "source_url": "https://napa.legistar1.com/napa/attachments/593b02f6-cd13-4f50-9ba6-6d2129a59d16.pdf"
+     }
+    ],
+    "links": [
+     {
+      "title": "Bremer Family Winery official site",
+      "type": "official_site",
+      "url": "http://bremerfamilywinery.com/"
+     },
+     {
+      "title": "Bremer Family Winery: The Winery",
+      "type": "other",
+      "url": "https://bremerfamilywinery.com/the-winery/"
+     },
+     {
+      "title": "Bremer Family Winery: Our Team",
+      "type": "other",
+      "url": "https://bremerfamilywinery.com/our-team/"
+     },
+     {
+      "title": "Napa County Legistar attachment: Bremer use-permit modification P22-00086, water availability analysis",
+      "type": "project_record",
+      "url": "https://napa.legistar1.com/napa/attachments/593b02f6-cd13-4f50-9ba6-6d2129a59d16.pdf"
+     }
+    ],
+    "searches": [
+     "Bremer Family Winery St. Helena owners Howell Mountain Deer Park Road",
+     "Bremer Family Winery Napa County use permit modification P22-00086"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:501",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "facility",
+  "visibility": "public"
+ },
+ "out": {
+  "owner (purchased the winery in 2002)": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "person:john-bremer",
+     "name": "John Bremer",
+     "path": "graph/person/3a/person-john-bremer-3af6a0f3.json",
+     "edge_id": "edge:f806dd9dc742f68ca9e05f72ba53f4ec7443ffca95a4c8969131b9ba1962233c",
+     "evidence_status": "published-profile"
+    },
+    {
+     "id": "person:laura-bremer",
+     "name": "Laura Bremer",
+     "path": "graph/person/08/person-laura-bremer-0888829a.json",
+     "edge_id": "edge:0f780a05ff3d78c66fb12b0da544404c97042f29eb0fc1dc08cb6db879005194",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

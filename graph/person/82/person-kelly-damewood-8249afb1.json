@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:kelly-damewood",
+ "type": "person",
+ "name": "Kelly Damewood",
+ "md": "graph/person/82/person-kelly-damewood-8249afb1.md",
+ "json": "graph/person/82/person-kelly-damewood-8249afb1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/82/person-kelly-damewood-8249afb1.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:kelly-damewood",
+  "kind": "person",
+  "name": "Kelly Damewood",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9632",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:california-certified-organic-farmers",
+     "name": "California Certified Organic Farmers",
+     "path": "graph/organization/bd/organization-california-certified-organic-farmers-bdb95201.json",
+     "edge_id": "edge:9dd4f5a74f6244a3a3da8d0bbce5bcc12e4049b964a285d682adb5337c94e179",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:california-certified-organic-farmers",
+     "name": "California Certified Organic Farmers",
+     "path": "graph/organization/bd/organization-california-certified-organic-farmers-bdb95201.json",
+     "edge_id": "edge:226319c57ebf5db36891d22419b007041906d6044775c1225eb080bb6e7cc895",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-00528",
+     "name": "registered_agent_of",
+     "path": "graph/fact/14/fact-eppl-00528-140efb04.json",
+     "edge_id": "edge:0ef27c45a4d17f9b33c5902be2c4e9d75bd34a303ee55a3bf960cec89aa1123f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00529",
+     "name": "officer_of",
+     "path": "graph/fact/fc/fact-eppl-00529-fc797fbc.json",
+     "edge_id": "edge:9ede567feda4afc02ffd206cc3e73f1355d7bbaabfea6e02ed4b1dcdc69c0c4b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00530",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/25/fact-eppl-00530-25c3b7de.json",
+     "edge_id": "edge:89320a56a9fab2ec64e516fcd684c86525b7d49f7dd7eb72021bcf9c557f6de4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0257",
+     "name": "registered_agent_of",
+     "path": "graph/fact/eb/fact-f-s0257-eb5f9055.json",
+     "edge_id": "edge:e3383edaa3207f11260a269cc6db7b13711b16fe0e538a2c66e12f77dd938116",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0259",
+     "name": "officer_of",
+     "path": "graph/fact/ac/fact-f-s0259-aceb47f3.json",
+     "edge_id": "edge:9de302e977ceb5d0eae7b075328fc8033db7d3d10bd26ffdac8492b0a549f346",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

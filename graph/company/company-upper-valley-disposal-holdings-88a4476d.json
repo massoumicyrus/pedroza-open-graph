@@ -1,0 +1,431 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:upper-valley-disposal-holdings",
+ "type": "company",
+ "name": "Upper Valley Disposal Holdings, Inc. (Delaware)",
+ "md": "graph/company/company-upper-valley-disposal-holdings-88a4476d.md",
+ "json": "graph/company/company-upper-valley-disposal-holdings-88a4476d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-upper-valley-disposal-holdings-88a4476d.json",
+ "aliases": [
+  "Upper Valley Disposal Holdings, Inc.",
+  "upper-valley-disposal-holdings-inc"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:upper-valley-disposal-holdings",
+  "kind": "company",
+  "name": "Upper Valley Disposal Holdings, Inc. (Delaware)",
+  "props": {
+   "_sources": [
+    "population/05",
+    "laneA",
+    "laneB",
+    "laneD"
+   ],
+   "first_seen_story_idx": 70,
+   "merged_alias_ids": [
+    "Upper Valley Disposal Holdings, Inc.",
+    "upper-valley-disposal-holdings-inc"
+   ],
+   "note": "Delaware acquisition vehicle. First appears in WCN's FY2022 Exhibit 21.1 (absent FY2021) — formed/existing in 2022; bought all stock of Whitehall Corporation (close after Dec 31, 2022; reported Feb 2023). Still listed unchanged through FY2025 Exhibit 21.1. Delaware formation date/file number/officers NOT publicly retrieved (paid state records; OpenCorporates bot-blocked).",
+   "owner_vm": "VM05",
+   "population_file": "population/05-waste-utilities.jsonl",
+   "props": {
+    "agent_address": "2710 GATEWAY OAKS DRIVE, SACRAMENTO, CA, 95833",
+    "agent_name": "CORPORATION SERVICE COMPANY WHICH WILL DO BUSINESS IN CALIFORNIA AS CSC - LAWYERS INCORPORATING SERV",
+    "formation_date": "2022-10-18",
+    "mailing_address": "3 WATERWAY SQUARE PLACE, SUITE 110, THE WOODLANDS, TX, 77380, United States",
+    "managers_members_officers": "MARY ANNE WHITNEY; PATRICK J. SHEA; RONALD J MITTELSTAEDT",
+    "principal_address": "3 WATERWAY SQUARE PLACE, SUITE 110, THE WOODLANDS, TX, 77380",
+    "sos_entity_number": "C5296445",
+    "sos_entity_type": "Stock Corporation - Out of State - Stock",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND-VARIANT",
+    "sos_source_url": "https://www.bizapedia.com/upper-valley-disposal-holdings-inc.html",
+    "sos_status": "Active"
+   },
+   "source_url": "https://d12v9rtnomnebu.cloudfront.net/diveimages/UpperValley101722.pdf",
+   "why_material": "Delaware acquisition vehicle (wholly owned subsidiary of Waste Connections US, Inc.) that bought all Whitehall Corporation stock in the UVDS transaction per Resolution #22-06; absent from the canonical list."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1435",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "acquired": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:whitehall-corporation",
+     "name": "Whitehall Corporation",
+     "path": "graph/company/company-whitehall-corporation-93523f01.json",
+     "edge_id": "edge:2d63d67a017086081ec3cb20b0e00580ebeb3bc67710150ed9ef7be46b2d00fe",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "acquired all stock of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:whitehall-corporation",
+     "name": "Whitehall Corporation",
+     "path": "graph/company/company-whitehall-corporation-93523f01.json",
+     "edge_id": "edge:dd2c207752aba5ccde3ffff29c2886fa4eda32c5951913eb89c9dead2fac4893",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "acquired_all_stock_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:whitehall-corporation",
+     "name": "Whitehall Corporation",
+     "path": "graph/company/company-whitehall-corporation-93523f01.json",
+     "edge_id": "edge:748f0bad0646c0fbeb740b31765e3255bfdb36a44ecec4051f28d839489298a6",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "owned_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:waste-connections",
+     "name": "Waste Connections, Inc. / Waste Connections US, Inc.",
+     "path": "graph/company/company-waste-connections-318a0cb2.json",
+     "edge_id": "edge:ff4540efa9044fd86f1727efe18d96a8fda3f0ebc5d860cfac7305c0322a7e30",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "subsidiary_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:waste-connections-us-inc",
+     "name": "Waste Connections US, Inc.",
+     "path": "graph/company/company-waste-connections-us-inc-f8da5bf1.json",
+     "edge_id": "edge:67d9f7559eb8263cda92a5f46b205790829652c1f916d3073bef148c83ef89ec",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 30,
+   "listed": 30,
+   "items": [
+    {
+     "id": "fact:AT01-F350",
+     "name": "alias_of",
+     "path": "graph/fact/f8/fact-at01-f350-f87fbf39.json",
+     "edge_id": "edge:43988ec082a483eec19b4f6f798cb42a15653daa742d6d103362dec8dd371eb3",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EORG-0942",
+     "name": "entity_number",
+     "path": "graph/fact/bf/fact-eorg-0942-bf3c762e.json",
+     "edge_id": "edge:d4d25831a1cf2ab10d963fb59657f7aded214407375a178bf654a3c9f9b0fd74",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0943",
+     "name": "sos_status",
+     "path": "graph/fact/6a/fact-eorg-0943-6a5bfbba.json",
+     "edge_id": "edge:e4048d7d8f432d613aae974d6f15d54072d430ad8d4d5a11588006a7caaaf275",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0944",
+     "name": "entity_type",
+     "path": "graph/fact/69/fact-eorg-0944-69939fca.json",
+     "edge_id": "edge:e513a573dd2d552642ea3b74f304e0c51f26d4a382e85a07c4c3e2e3cec082e6",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0945",
+     "name": "formation_date",
+     "path": "graph/fact/b0/fact-eorg-0945-b0fd352d.json",
+     "edge_id": "edge:02835fc81c322c961236640b757f03a18b0966d66c02687f887c94e196e4c62f",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0946",
+     "name": "principal_address",
+     "path": "graph/fact/dc/fact-eorg-0946-dcda74e8.json",
+     "edge_id": "edge:343db3185232d520fc9fa91fc39727cfffe158fdfc8d8a446c60f98d4a40c45a",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0947",
+     "name": "mailing_address",
+     "path": "graph/fact/04/fact-eorg-0947-04a2f3f4.json",
+     "edge_id": "edge:538fd7820f99bbabcb4be76c6654809f74bfe052ed2acff4000bbdc08724c7a3",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0948",
+     "name": "agent_for_service",
+     "path": "graph/fact/b4/fact-eorg-0948-b400a712.json",
+     "edge_id": "edge:3302956d4b10f8e063fde6e170259f95dde08515d3e35a92976b83f5497209ce",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0949",
+     "name": "agent_address",
+     "path": "graph/fact/19/fact-eorg-0949-19bf581d.json",
+     "edge_id": "edge:54cf61db67a801cb89ede5e547d7fda9cd6fac60816127857670eb1a97b1c817",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1894",
+     "name": "entity_number",
+     "path": "graph/fact/ec/fact-eorg-1894-ec3d96a5.json",
+     "edge_id": "edge:2984a3233191f08617d8da34477a8b11c5e1437573b79b6552e321b058d423c2",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1895",
+     "name": "sos_status",
+     "path": "graph/fact/65/fact-eorg-1895-65252fe5.json",
+     "edge_id": "edge:237de032480d941bf90084deb407af5650df81b7b8cb10bdb8a57e314f1d204d",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1896",
+     "name": "entity_type",
+     "path": "graph/fact/79/fact-eorg-1896-796c2755.json",
+     "edge_id": "edge:3d22198a1345849001af406644565e6857a29fcf039ed4613d7821c61a1d690e",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1897",
+     "name": "formation_date",
+     "path": "graph/fact/3f/fact-eorg-1897-3f16a818.json",
+     "edge_id": "edge:b48a29907a0f234b75cbd08c9dfbddf95caa17c79ee1e28dc884f2276d9257f7",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1898",
+     "name": "principal_address",
+     "path": "graph/fact/2d/fact-eorg-1898-2df35801.json",
+     "edge_id": "edge:af7e8e21f874cfea6ed7615baed61e6688b2a9420bcd8c1917f4f39e43e5bf9a",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1899",
+     "name": "mailing_address",
+     "path": "graph/fact/55/fact-eorg-1899-5563a476.json",
+     "edge_id": "edge:97ced900f65f88b68e4f243a284a45a3068644d92dcba317aacb20459212f1be",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1900",
+     "name": "agent_for_service",
+     "path": "graph/fact/dc/fact-eorg-1900-dc37fab4.json",
+     "edge_id": "edge:0422badc3c60cecf9f9831d5770abcfd6ffab008ca8e00045e6237451ec6a37e",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1901",
+     "name": "agent_address",
+     "path": "graph/fact/c6/fact-eorg-1901-c65daf2a.json",
+     "edge_id": "edge:a1601804297d1a42c270767fe34ba5f65101a2b13bf48650f5847a4d00d62408",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1455",
+     "name": "sos_entity_number",
+     "path": "graph/fact/76/fact-f-s1455-76e77647.json",
+     "edge_id": "edge:e4c5b5da38cafc9de12ab370ce91659504864adb46dff6a30de10fc00848fc10",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1456",
+     "name": "sos_status",
+     "path": "graph/fact/3a/fact-f-s1456-3ad6e3f8.json",
+     "edge_id": "edge:2e1a89877b06eb73467f3e33636383008c4f85d78f36acf4506a0ef758aceeb3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1457",
+     "name": "formation_date",
+     "path": "graph/fact/97/fact-f-s1457-9717d15d.json",
+     "edge_id": "edge:0f6dd9648c2027460706c54b0b12c0954326ce978c959740f2035567059a85e5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1458",
+     "name": "principal_address",
+     "path": "graph/fact/8e/fact-f-s1458-8e24bb2d.json",
+     "edge_id": "edge:a71b08126a6572227aa3bf6cad9188750499f09ef3bb3cf47628f5506bc24b5f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2557",
+     "name": "sos_entity_number",
+     "path": "graph/fact/80/fact-f-s2557-80731988.json",
+     "edge_id": "edge:68bc4e9d08ef30cb564119f1600e6ce2ef4dea4ac44a657bd8c805a363f39c54",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2558",
+     "name": "sos_status",
+     "path": "graph/fact/a6/fact-f-s2558-a6e7bec8.json",
+     "edge_id": "edge:a2d2fb598976671c4d239b37e5ac7ee0975edd9f22ee70a2245a6b5ebc5a0b1e",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2559",
+     "name": "formation_date",
+     "path": "graph/fact/9d/fact-f-s2559-9dddb4cc.json",
+     "edge_id": "edge:70ada3f3019e5783b8a5956f735f02b34fe8c6e7ced13e64619af8d79c0e6985",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2560",
+     "name": "principal_address",
+     "path": "graph/fact/05/fact-f-s2560-05d98ba5.json",
+     "edge_id": "edge:365e24508b5a6e5db89a0f35045513e7e7dc38a03fc33425e2df90f3e7666579",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:5306f59061c61931d01067265d2ab68cd8d014821de5731c7a7a3f6196ffe292",
+     "name": "fact:sha256:5306f59061c61931d01067265d2ab68cd8d014821de5731c7a7a3f6196ffe292",
+     "path": "graph/fact/f2/fact-sha256-5306f59061c61931d01067265d2ab68cd8d014821de5731c-f2eac012.json",
+     "edge_id": "edge:16b3068cebaea8e1e0d35a974c6406f2c5ac6258de061fc684d0ab7ea635f0f2",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:b134c8fc5138fe98628bbe6613b063500cd1bd66e7a215c2793e6e75fc1a1ca2",
+     "name": "fact:sha256:b134c8fc5138fe98628bbe6613b063500cd1bd66e7a215c2793e6e75fc1a1ca2",
+     "path": "graph/fact/39/fact-sha256-b134c8fc5138fe98628bbe6613b063500cd1bd66e7a215c2-39289c96.json",
+     "edge_id": "edge:d44d18737286f14fe16f5ac137b914ae44fa7ed783c693a95daf07dce4a6c445",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:feedf2b27240359d12a14d213caca4d7dff705421b81c78210585f898267c1fc",
+     "name": "existence and parent confirmed; Delaware details open",
+     "path": "graph/fact/42/fact-sha256-feedf2b27240359d12a14d213caca4d7dff705421b81c782-4290b796.json",
+     "edge_id": "edge:429ab690e9e75d07a80bdf82fff1f3d538ba961ba9a52674eb617c1d7b4b0cca",
+     "evidence_status": "PRIMARY (existence) / see lane for formation details"
+    },
+    {
+     "id": "fact:vm16-laneA-00244",
+     "name": "abc_license_search",
+     "path": "graph/fact/b7/fact-vm16-lanea-00244-b7a7c48e.json",
+     "edge_id": "edge:4a3d8bade6b92b0c78cfb6e63aa13edb8727f867e597ccb5969f96ab1912ce14",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-00446",
+     "name": "abc_license_search",
+     "path": "graph/fact/9e/fact-vm16-lanea-00446-9eaf067b.json",
+     "edge_id": "edge:8727903e95a513d75e3ff67a49760e22d2b2bb334f3c4a303316ebe64043187d",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "person:mary-anne-whitney",
+     "name": "Mary Anne Whitney",
+     "path": "graph/person/b0/person-mary-anne-whitney-b047f4ff.json",
+     "edge_id": "edge:8d95d87b831b3177770fdf3bcec15899b4cf762cc119b62c57f5230c58132161",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:patrick-j-shea",
+     "name": "Patrick J. Shea",
+     "path": "graph/person/6a/person-patrick-j-shea-6aee0797.json",
+     "edge_id": "edge:adfba8004c65ce5a73b958862691e0fcf3e1fdbc6df132aaee3a212c8069f851",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:ronald-j-mittelstaedt",
+     "name": "Ronald J. Mittelstaedt",
+     "path": "graph/person/73/person-ronald-j-mittelstaedt-736eea46.json",
+     "edge_id": "edge:f3c6fcb605f34a82d38e2fe37f77463a03afbc7a3f90d6f157d623b7b2840872",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "owns": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:waste-connections",
+     "name": "Waste Connections, Inc. / Waste Connections US, Inc.",
+     "path": "graph/company/company-waste-connections-318a0cb2.json",
+     "edge_id": "edge:c28bb688a78d8699a7908cbe983bf4eac470fe7aa85fe110d3d2dcca5e965845",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:corporation-service-company-which-will-do-business-in-california-as-csc-lawyers-incorporating-serv",
+     "name": "Corporation Service Company Which Will Do Business In California As Csc - Lawyers Incorporating Serv",
+     "path": "graph/company/company-corporation-service-company-which-will-do-business-i-f2e8732a.json",
+     "edge_id": "edge:a59b71ba0dc6e1a1ddce81a02aed5c780fc4be41bd1de04e8f0e4fa8b45a21df",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "sold_to": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company:uvds",
+     "name": "Upper Valley Disposal Service (UVDS) / Upper Valley Disposal & Recycling",
+     "path": "graph/company/company-uvds-ee6856d7.json",
+     "edge_id": "edge:50a743754974dc8c369a569c4ecccda97312f6d52d6da593a6a4986bd651875f",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "company:whitehall-corporation",
+     "name": "Whitehall Corporation",
+     "path": "graph/company/company-whitehall-corporation-93523f01.json",
+     "edge_id": "edge:c46be2829cf909dae4c9a8b91d9a66a27e0541f1b90a637be6212c51d562acff",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "wholly owned parent of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:waste-connections-us-inc",
+     "name": "Waste Connections US, Inc.",
+     "path": "graph/company/company-waste-connections-us-inc-f8da5bf1.json",
+     "edge_id": "edge:9efebef3d67c40f036d762cc2739856d1688a5c66c35a234c9851ca44c084a57",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

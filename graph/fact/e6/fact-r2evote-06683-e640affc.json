@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06683",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/e6/fact-r2evote-06683-e640affc.md",
+ "json": "graph/fact/e6/fact-r2evote-06683-e640affc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e6/fact-r2evote-06683-e640affc.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06683",
+  "name": "board_action_recorded",
+  "observed_at": "2023-05-02",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20258",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Continue the public hearing to June 6, 2023 Board of Supervisors regular meeting at 9:00 a.m. — Result: Passed",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=6831&GUID=85D393B3-FE30-4172-8D02-90CAF370422C | lane5-bos-2023-2024.jsonl date=2023-05-02 file=23-0729",
+  "subject": "matter:2023-05-02-23-0729-cc34ecf5",
+  "text": "Continue the public hearing to June 6, 2023 Board of Supervisors regular meeting at 9:00 a.m. — Result: Passed",
+  "type": "fact",
+  "value": {
+   "date": "2023-05-02",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06683",
+   "object": "Continue the public hearing to June 6, 2023 Board of Supervisors regular meeting at 9:00 a.m. — Result: Passed",
+   "predicate": "board_action_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=6831&GUID=85D393B3-FE30-4172-8D02-90CAF370422C | lane5-bos-2023-2024.jsonl date=2023-05-02 file=23-0729",
+   "subject": "matter:2023-05-02-23-0729"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2023-05-02-23-0729-cc34ecf5",
+     "name": "PUBLIC HEARING 9:00 AM - Introduction of Ordinance Interim County Executive Officer requests introduction and intention to adopt an Ordinance amending Section 2",
+     "path": "graph/matter/3f/matter-2023-05-02-23-0729-cc34ecf5-3f5ce906.json",
+     "edge_id": "edge:5109279abdcec9bfd42129ed9f231389b71fc7edbb4b97ec604077fd8328d6f5",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

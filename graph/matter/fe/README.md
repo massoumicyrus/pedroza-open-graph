@@ -1,0 +1,47 @@
+# matter, group fe
+
+43 objects.
+
+- [Approval of plans and specifications for the “South Campus Building A&B Maintenance Project,” PW 21-37B and authorization to advertise for sealed bids, and open](matter-2024-12-17-24-2111-db4ed612-fe19d397.md) `matter:2024-12-17-24-2111-db4ed612`
+- [Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the Napa Valley Tourism Improvement District Annual Report for the fi](matter-2023-05-16-23-0765-12dc005a-fe9f7c44.md) `matter:2023-05-16-23-0765-12dc005a`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representative: Alice Hughey, Acting](matter-2015-11-24-15b-2bb30600-fed44ed7.md) `matter:2015-11-24-15b-2bb30600`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (2 cases) One case. Closed se](matter-2017-12-19-15b-d7494ef7-fe21a9a9.md) `matter:2017-12-19-15b-d7494ef7`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (One case) Significant exposu](matter-2017-05-16-15a-7736c3c7-fe289c6c.md) `matter:2017-05-16-15a-7736c3c7`
+- [CONSENT ITEMS](matter-2022-07-12-x-690e2aaf-fe37b761.md) `matter:2022-07-12-x-690e2aaf`
+- [County Executive Officer acting as the Director of Emergency Services requests adoption of a resolution continuing the Local Emergency and Local Health Emergenc](matter-2020-04-07-6h-93b03abb-fe1b4e87.md) `matter:2020-04-07-6h-93b03abb`
+- [Director of Human Resources requests adoption of a resolution amending the Table and Index to reflect a salary increase of 1.36% for members of the Board of Sup](matter-2016-10-18-6ee-27151939-fee441b2.md) `matter:2016-10-18-6ee-27151939`
+- [Director of Human Resources requests adoption of a Resolution rescinding and replacing Resolution No. 2022-74, adopted June 7, 2022, correcting an administrativ](matter-2022-07-12-22-1382-517365d2-fea08a93.md) `matter:2022-07-12-22-1382-517365d2`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2017-06-06-4b-bc08f82f-fefc0390.md) `matter:2017-06-06-4b-bc08f82f`
+- [Director of Library Services and Community Outreach requests approval for the following actions related to the purchase of capital assets for three library loca](matter-2022-12-06-22-2145-f677a7d3-fe99d1bd.md) `matter:2022-12-06-22-2145-f677a7d3`
+- [Director of Public Works requests approval of a Budget Transfer for the following regarding the “Hall of Justice Improvements for Long Term Court Holding,” PW 2](matter-2023-09-12-23-1371-e1fb836e-fe1201ad.md) `matter:2023-09-12-23-1371-e1fb836e`
+- [Director of Public Works requests approval of plans and specifications for the “Carneros Fire Station 210, PW 20-27”, and authorization to advertise for sealed ](matter-2021-05-18-21-186-7d68f4a6-fe32c6dc.md) `matter:2021-05-18-21-186-7d68f4a6`
+- [Director of Public Works requests the following regarding the 2022 HSIP Cycle 11 Project: 1. Approval of the following budget transfer (4/5 vote required): a. I](matter-2022-08-23-22-1571-aa157939-fe3c60ee.md) `matter:2022-08-23-22-1571-aa157939`
+- [District Attorney requests authorization for out-of-state travel to Washington state, to attend the National District Attorney’s Association Public Information ](matter-2022-07-26-22-1310-16cd57a2-fee77b5e.md) `matter:2022-07-26-22-1310-16cd57a2`
+- [District Engineer requests approval of the following actions related to American Rescue Plan Act (ARPA) grant funding: 1. Approval of and authorization for the ](matter-2022-02-08-21-1417-57d7d5a8-fe250ab3.md) `matter:2022-02-08-21-1417-57d7d5a8`
+- [Interim Director of Health and Human Services requests authorization to accept a donation to the Children's Trust Fund in the Health and Human Services Agency f](matter-2018-12-18-6d-7821cf12-fe9a8980.md) `matter:2018-12-18-6d-7821cf12`
+- [matter:2014-01-21-hist-9945-da8dc20d](matter-2014-01-21-hist-9945-da8dc20d-fe4c2149.md) `matter:2014-01-21-hist-9945-da8dc20d`
+- [matter:2015-03-03-6j-89921426](matter-2015-03-03-6j-89921426-fe386cb1.md) `matter:2015-03-03-6j-89921426`
+- [matter:2015-06-16-6f-9fd1a84d](matter-2015-06-16-6f-9fd1a84d-fe746878.md) `matter:2015-06-16-6f-9fd1a84d`
+- [matter:2015-07-14-10A](matter-2015-07-14-10a-fed2becc.md) `matter:2015-07-14-10A`
+- [matter:2017-07-11-6J](matter-2017-07-11-6j-fe6d38d0.md) `matter:2017-07-11-6J`
+- [matter:2017-07-18-9D](matter-2017-07-18-9d-fea87ab0.md) `matter:2017-07-18-9D`
+- [matter:2017-09-26-6T](matter-2017-09-26-6t-feb5959d.md) `matter:2017-09-26-6T`
+- [matter:2017-10-12-6N](matter-2017-10-12-6n-fef016bf.md) `matter:2017-10-12-6N`
+- [matter:2018-01-30-6M](matter-2018-01-30-6m-fe84d0e3.md) `matter:2018-01-30-6M`
+- [matter:2018-03-20-11B](matter-2018-03-20-11b-fed6ec96.md) `matter:2018-03-20-11B`
+- [matter:2018-09-18-9B](matter-2018-09-18-9b-feda4a91.md) `matter:2018-09-18-9B`
+- [matter:2019-02-05-6C](matter-2019-02-05-6c-fe08593d.md) `matter:2019-02-05-6C`
+- [matter:2019-06-18-6Y](matter-2019-06-18-6y-fec9f0a1.md) `matter:2019-06-18-6Y`
+- [matter:2022-07-26-22-1389-53c91050](matter-2022-07-26-22-1389-53c91050-fec0542f.md) `matter:2022-07-26-22-1389-53c91050`
+- [matter:2023-06-26-23-1142-5549a37f](matter-2023-06-26-23-1142-5549a37f-fe202a7b.md) `matter:2023-06-26-23-1142-5549a37f`
+- [matter:2026-03-24-26-827](matter-2026-03-24-26-827-feec7904.md) `matter:2026-03-24-26-827`
+- [Napa County Child Abuse Prevention Council (CAPC) to present their annual report for Fiscal Year 2014-2015, and a report on the status of children and families ](matter-2016-04-19-9c-04945eed-fe4ab96a.md) `matter:2016-04-19-9c-04945eed`
+- [PROCLAMATION Presentation of a proclamation to Kris Brown, Deputy Director of Health and Human Services/ Comprehensive Services for Older Adults, declaring June](matter-2021-06-08-21-312-45e4d497-fe4c6496.md) `matter:2021-06-08-21-312-45e4d497`
+- [PUBLIC HEARING 2:00 PM - County Service Area No. 4 (CSA No. 4) - Farmworker Housing Assessment District Budget Conduct a Public Hearing to consider testimony on](matter-2024-06-11-24-633-6afbe7fe-fe563832.md) `matter:2024-06-11-24-633-6afbe7fe`
+- [PUBLIC HEARING 9:00 AM Director of Public Works requests an introduction and intention to adopt an ordinance adding Chapter 10.18 to the Napa County Code prohib](matter-2022-11-29-22-2045-aaf7bc85-fec05589.md) `matter:2022-11-29-22-2045-aaf7bc85`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (See LBRID Minutes).](matter-2015-11-03-9a-559b14a3-fe8df4f6.md) `matter:2015-11-03-9a-559b14a3`
+- [Recess to the Monticello Public Cemetery District (MPCD) meeting (See MPCD Minutes).](matter-2016-06-21-9j-a47833fd-fe7a37fd.md) `matter:2016-06-21-9j-a47833fd`
+- [Request for Outside Water Service](matter-2013-12-17-hist-9918-ced75e50-fef2df4d.md) `matter:2013-12-17-hist-9918-ced75e50`
+- [Sheriff requests approval of the following actions: 1. A Budget Adjustment increasing appropriations by $120,915 in Equipment (Fund 1000, Subdivison 1360000, Ac](matter-2023-10-10-23-1150-28d7248a-fe76ed74.md) `matter:2023-10-10-23-1150-28d7248a`
+- [Sheriff requests the following actions regarding FY 21/22 Boating Safety and Enforcement Financial Aid Program: 1. Adoption of a Resolution to accept a grant aw](matter-2021-05-18-21-124-c302cc01-fe9ce77c.md) `matter:2021-05-18-21-124-c302cc01`
+- [Sheriff requests the following actions regarding the State Department of Boating Safety and Enforcement Financial Aid Program: 1. Approval of and authorization ](matter-2015-04-07-6a-04209a21-fe521f28.md) `matter:2015-04-07-6a-04209a21`

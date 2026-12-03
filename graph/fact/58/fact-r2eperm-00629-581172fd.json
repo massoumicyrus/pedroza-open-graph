@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00629",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/58/fact-r2eperm-00629-581172fd.md",
+ "json": "graph/fact/58/fact-r2eperm-00629-581172fd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/58/fact-r2eperm-00629-581172fd.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00629",
+  "name": "calag_site_latest_record",
+  "observed_at": "2025-12-02",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13277",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 6D-1 SODA CREEK; permit 2801073; permittee RIOS FARMING COMPANY; permit_yr 2025; status Issued; version 3; effective 2025-12-02; expiry 2025-12-31; reported size 15 ACRES; geometry calc_acres 12.65652144; crop GRAPE, WINE; location 4050 SILVERADO TRAIL; permit_num_site_id 28010736D-1; pk_permit 1268291; pk_site_id 14217775; version rows in service for this site: 12",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801073' AND site_id='6D-1' (latest of 12 version rows, live fetch 2026-11-16)",
+  "subject": "site:6D-1-SODA-CREEK",
+  "text": "site 6D-1 SODA CREEK; permit 2801073; permittee RIOS FARMING COMPANY; permit_yr 2025; status Issued; version 3; effective 2025-12-02; expiry 2025-12-31; reported size 15 ACRES; geometry calc_acres 12.65652144; crop GRAPE, WINE; location 4050 SILVERADO TRAIL; permit_num_site_id 28010736D-1; pk_permit 1268291; pk_site_id 14217775; version rows in service for this site: 12",
+  "type": "fact",
+  "value": {
+   "date": "2025-12-02",
+   "grade": "RECORD",
+   "id": "R2EPERM-00629",
+   "object": "site 6D-1 SODA CREEK; permit 2801073; permittee RIOS FARMING COMPANY; permit_yr 2025; status Issued; version 3; effective 2025-12-02; expiry 2025-12-31; reported size 15 ACRES; geometry calc_acres 12.65652144; crop GRAPE, WINE; location 4050 SILVERADO TRAIL; permit_num_site_id 28010736D-1; pk_permit 1268291; pk_site_id 14217775; version rows in service for this site: 12",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801073' AND site_id='6D-1' (latest of 12 version rows, live fetch 2026-11-16)",
+   "subject": "site:6D-1-SODA-CREEK"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:6D-1-SODA-CREEK",
+     "name": "site:6D-1-SODA-CREEK",
+     "path": "graph/site/site-6d-1-soda-creek-1d01650f.json",
+     "edge_id": "edge:14309f02e8e0ff99fb121556332df7e053d8f1237ab4a48f3f5d9f3c806d3f3b",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

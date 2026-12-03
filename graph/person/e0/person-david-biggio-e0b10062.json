@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:david-biggio",
+ "type": "person",
+ "name": "David Biggio",
+ "md": "graph/person/e0/person-david-biggio-e0b10062.md",
+ "json": "graph/person/e0/person-david-biggio-e0b10062.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/e0/person-david-biggio-e0b10062.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:david-biggio",
+  "kind": "person",
+  "name": "David Biggio",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9927",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:mill-valley-refuse",
+     "name": "Mill Valley Refuse Service",
+     "path": "graph/company/company-mill-valley-refuse-932dc33c.json",
+     "edge_id": "edge:002b9abea8402991a9d4753b746d7c8ddfda15b05c890c0a1f28c7d9e536526b",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01189",
+     "name": "officer_of",
+     "path": "graph/fact/8a/fact-eppl-01189-8a6c5a36.json",
+     "edge_id": "edge:9c7ff42ccad2ed7656d667aaae9f6910f82c095e2481db37c5df11d87379f055",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01190",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/c4/fact-eppl-01190-c4b5de5f.json",
+     "edge_id": "edge:36e6db7b175749fe445dd1946785e2fbecaff56d133ee735530774e209959cbd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1645",
+     "name": "officer_of",
+     "path": "graph/fact/dd/fact-f-s1645-dd402c4a.json",
+     "edge_id": "edge:663aefd505671f80483cb89039ca1bd8cf251609e3cf02c6a7cf45421293d649",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1646",
+     "name": "officer_of",
+     "path": "graph/fact/6f/fact-f-s1646-6fa1e1cc.json",
+     "edge_id": "edge:2a8bdc59f9dbafcf82423eb21f78cb669af2e51ddaa2f5ed22436b0cd350f19f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

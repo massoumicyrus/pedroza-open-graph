@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-6e-a3fd9b52",
+ "type": "matter",
+ "name": "Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to an agreement (formerly No. AUD 6330) with ",
+ "md": "graph/matter/cb/matter-2015-07-14-6e-a3fd9b52-cbb729e2.md",
+ "json": "graph/matter/cb/matter-2015-07-14-6e-a3fd9b52-cbb729e2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/cb/matter-2015-07-14-6e-a3fd9b52-cbb729e2.json",
+ "aliases": [
+  "matter:2015-07-14-6E"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-6e-a3fd9b52",
+  "kind": "matter",
+  "name": "Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to an agreement (formerly No. AUD 6330) with Gina Kramer, MFT, rescinding the provisi",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "6E",
+   "merged_alias_ids": [
+    "matter:2015-07-14-6E"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12991",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:e7f04aa6757afe928e881aace12d8c6ba182c9c1b6aedb1c331527117e730887",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00223",
+     "name": "board_action_recorded",
+     "path": "graph/fact/27/fact-r2evote-00223-27693d5c.json",
+     "edge_id": "edge:708196cd85227e06e5fdab9c942397d97de464fe447bf4186372e909c1bf6d83",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00224",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/5e/fact-r2evote-00224-5e965296.json",
+     "edge_id": "edge:3ca29ccdc2580f3524e3ca5fcce745ab108f507e581763112b0f91f444d25c26",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:ca5b1405f970cbaf0678ae7f2fd1276e4ca2147de09bc1fe806d4d6508423807",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:93ef6a0b269d90a8a55d6a6e4ede0e18f5e8c5a9761bdfa420692cad01db4a19",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

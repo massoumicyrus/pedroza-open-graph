@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1850",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/70/fact-eorg-1850-703418cc.md",
+ "json": "graph/fact/70/fact-eorg-1850-703418cc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/70/fact-eorg-1850-703418cc.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1850",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6460",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "12437 LEWIS ST. STE 203, GARDEN GROVE, CA, 92840",
+  "src": "https://www.bizapedia.com/sorrento-inc.html | objects.jsonl id=org:sorrento-inc props.sos_* (match=FOUND)",
+  "subject": "org:sorrento-inc",
+  "text": "12437 LEWIS ST. STE 203, GARDEN GROVE, CA, 92840",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1850",
+   "object": "12437 LEWIS ST. STE 203, GARDEN GROVE, CA, 92840",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/sorrento-inc.html | objects.jsonl id=org:sorrento-inc props.sos_* (match=FOUND)",
+   "subject": "org:sorrento-inc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:sorrento-inc",
+     "name": "Sorrento Inc.",
+     "path": "graph/organization/ac/org-sorrento-inc-ac7ec9e1.json",
+     "edge_id": "edge:5d317945fa9cec94d38203378ee9441908ead7bf5f1b357c19bff4b7ca14b8ad",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

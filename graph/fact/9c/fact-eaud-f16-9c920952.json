@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EAUD-F16",
+ "type": "fact",
+ "name": "facility_opened",
+ "md": "graph/fact/9c/fact-eaud-f16-9c920952.md",
+ "json": "graph/fact/9c/fact-eaud-f16-9c920952.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/9c/fact-eaud-f16-9c920952.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY-GRAND-JURY",
+  "id": "fact:EAUD-F16",
+  "name": "facility_opened",
+  "observed_at": "2025-08-20",
+  "predicate": "facility_opened",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2104",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "New detention facility opened 2025-08-20; 304 beds + 28-bed medical unit; 109,300 sf; $96.6M construction figure restated by 2024-25 and 2025-26 Grand Jury statements",
+  "src": "https://www.napa.courts.ca.gov/system/files/general/rem-detention-statement.pdf | 2025-26 GJ Statement on Corrections Facilities",
+  "subject": "org-broward-builders",
+  "text": "New detention facility opened 2025-08-20; 304 beds + 28-bed medical unit; 109,300 sf; $96.6M construction figure restated by 2024-25 and 2025-26 Grand Jury statements",
+  "type": "fact",
+  "value": {
+   "date": "2025-08-20",
+   "grade": "PRIMARY-GRAND-JURY",
+   "id": "EAUD-F16",
+   "object": "New detention facility opened 2025-08-20; 304 beds + 28-bed medical unit; 109,300 sf; $96.6M construction figure restated by 2024-25 and 2025-26 Grand Jury statements",
+   "predicate": "facility_opened",
+   "source": "https://www.napa.courts.ca.gov/system/files/general/rem-detention-statement.pdf | 2025-26 GJ Statement on Corrections Facilities",
+   "subject": "company-broward-builders-inc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-broward-builders",
+     "name": "Broward Builders, Inc.",
+     "path": "graph/organization/b8/org-broward-builders-b8725b97.json",
+     "edge_id": "edge:d63a81077f79d38d1985ec70044a13983f9eead4fe54b7eecfbea8126b402096",
+     "evidence_status": "PRIMARY-GRAND-JURY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01440",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/e9/fact-eppl-01440-e993347d.md",
+ "json": "graph/fact/e9/fact-eppl-01440-e993347d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e9/fact-eppl-01440-e993347d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01440",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9801",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> Foss Meadow LLC",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:meriwether-farms-llc rel=member_of dst=organization:FOSS MEADOW LLC",
+  "subject": "person:meriwether-farms-llc",
+  "text": "member_of -> Foss Meadow LLC",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01440",
+   "object": "member_of -> Foss Meadow LLC",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:meriwether-farms-llc rel=member_of dst=organization:FOSS MEADOW LLC",
+   "subject": "person:meriwether-farms-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:meriwether-farms-llc",
+     "name": "Meriwether Farms Llc",
+     "path": "graph/person/c3/person-meriwether-farms-llc-c3b077b2.json",
+     "edge_id": "edge:ff63b9a14a35b328f6b474a0b19f19d24de57cc89037d836bc36025b30ea9ff8",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

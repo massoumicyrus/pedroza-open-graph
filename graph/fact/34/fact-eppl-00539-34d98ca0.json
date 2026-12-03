@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00539",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/34/fact-eppl-00539-34d98ca0.md",
+ "json": "graph/fact/34/fact-eppl-00539-34d98ca0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/34/fact-eppl-00539-34d98ca0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00539",
+  "name": "officer_of",
+  "observed_at": "1986-10-06",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8900",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:safeway",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0274 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/safeway-inc.html",
+  "subject": "person:carina-tai",
+  "text": "company:safeway",
+  "type": "fact",
+  "value": {
+   "date": "1986-10-06",
+   "grade": "SOURCED",
+   "id": "EPPL-00539",
+   "object": "company:safeway",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0274 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/safeway-inc.html",
+   "subject": "person:carina-tai"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:carina-tai",
+     "name": "Carina Tai",
+     "path": "graph/person/18/person-carina-tai-184e4dcf.json",
+     "edge_id": "edge:0d7f843bd1ed55c7f44d1b166134d4cd5991f24349bd757de85937c47e5cb36c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

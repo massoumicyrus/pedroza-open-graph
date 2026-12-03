@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EW-049",
+ "type": "fact",
+ "name": "whitehall_lane_conflict",
+ "md": "graph/fact/08/fact-ew-049-08296957.md",
+ "json": "graph/fact/08/fact-ew-049-08296957.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/08/fact-ew-049-08296957.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "DOCUMENTED",
+  "id": "fact:EW-049",
+  "name": "whitehall_lane_conflict",
+  "observed_at": "2025-03-03",
+  "predicate": "whitehall_lane_conflict",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10823",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "County FAQ classifies the Upper Valley Recycling Facility (Whitehall Lane) as a permitted transfer/processing operation under a registration-tier permit issued Mar 3 2025 (no public hearing required, LEA-approved); Waste Connections regional manager stated Dec 15 2025 the site is NOT a Transfer Station",
+  "src": "local:county-audit/lanes/A4-infrastructure.md | §2.3 item 15",
+  "subject": "facility:clover-flat-landfill",
+  "text": "County FAQ classifies the Upper Valley Recycling Facility (Whitehall Lane) as a permitted transfer/processing operation under a registration-tier permit issued Mar 3 2025 (no public hearing required, LEA-approved); Waste Connections regional manager stated Dec 15 2025 the site is NOT a Transfer Station",
+  "type": "fact",
+  "value": {
+   "date": "2025-03-03",
+   "grade": "DOCUMENTED",
+   "id": "EW-049",
+   "object": "County FAQ classifies the Upper Valley Recycling Facility (Whitehall Lane) as a permitted transfer/processing operation under a registration-tier permit issued Mar 3 2025 (no public hearing required, LEA-approved); Waste Connections regional manager stated Dec 15 2025 the site is NOT a Transfer Station",
+   "predicate": "whitehall_lane_conflict",
+   "source": "local:county-audit/lanes/A4-infrastructure.md | §2.3 item 15",
+   "subject": "facility:clover-flat-landfill"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "facility:clover-flat-landfill",
+     "name": "Clover Flat Landfill",
+     "path": "graph/facility/facility-clover-flat-landfill-9291ec23.json",
+     "edge_id": "edge:96ec336e760439856df33e0b688fd7a00f3176b2a4a9bd3b9357d321b73de2ff",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

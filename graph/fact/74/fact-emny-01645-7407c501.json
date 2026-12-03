@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01645",
+ "type": "fact",
+ "name": "schedule_E_line",
+ "md": "graph/fact/74/fact-emny-01645-7407c501.md",
+ "json": "graph/fact/74/fact-emny-01645-7407c501.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/74/fact-emny-01645-7407c501.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01645",
+  "name": "schedule_E_line",
+  "observed_at": "2023-03-08",
+  "predicate": "schedule_E_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4447",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Taxpayers for Fire Prevention Supporting Measure L | $4753.81 | Tran_ID EXP118 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | napa-residents_460-T_2023-0101-0309.xlsx period Taxpayers for Fire Prevention Supporting Measure L Sch E Tran_ID EXP118",
+  "subject": "committee:1454118",
+  "text": "Taxpayers for Fire Prevention Supporting Measure L | $4753.81 | Tran_ID EXP118 |",
+  "type": "fact",
+  "value": {
+   "date": "2023-03-08",
+   "grade": "PRIMARY",
+   "id": "EMNY-01645",
+   "object": "Taxpayers for Fire Prevention Supporting Measure L | $4753.81 | Tran_ID EXP118 |",
+   "predicate": "schedule_E_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | napa-residents_460-T_2023-0101-0309.xlsx period Taxpayers for Fire Prevention Supporting Measure L Sch E Tran_ID EXP118",
+   "subject": "committee:1454118"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:055b0f04022625534681f039c5118070eed49bdd6fdc744e762d3e25f14dd811",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

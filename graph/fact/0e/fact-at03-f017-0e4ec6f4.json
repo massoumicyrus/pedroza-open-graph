@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT03-F017",
+ "type": "fact",
+ "name": "ucc_financing_statement",
+ "md": "graph/fact/0e/fact-at03-f017-0e4ec6f4.md",
+ "json": "graph/fact/0e/fact-at03-f017-0e4ec6f4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/0e/fact-at03-f017-0e4ec6f4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:AT03-F017",
+  "name": "ucc_financing_statement",
+  "observed_at": "2024-08-30",
+  "predicate": "ucc_financing_statement",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29953",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "UCC filing U240068844838: secured party AMERICAN AGCREDIT, FLCA (Santa Rosa, CA); status Active; filed 2024-08-30; lapse 2029-08-30",
+  "src": "CA Secretary of State UCC portal debtor-name search, bizfileonline.sos.ca.gov/search/ucc, run 2026-11-10 (portal: documents processed through 2026-11-05; free, no login; portal states its data is not a complete or certified record)",
+  "subject": "company:vinedos-ap-llc",
+  "text": "UCC filing U240068844838: secured party AMERICAN AGCREDIT, FLCA (Santa Rosa, CA); status Active; filed 2024-08-30; lapse 2029-08-30",
+  "type": "fact",
+  "value": {
+   "date": "2024-08-30",
+   "grade": "PRIMARY",
+   "id": "AT03-F017",
+   "object": "UCC filing U240068844838: secured party AMERICAN AGCREDIT, FLCA (Santa Rosa, CA); status Active; filed 2024-08-30; lapse 2029-08-30",
+   "predicate": "ucc_financing_statement",
+   "source": "CA Secretary of State UCC portal debtor-name search, bizfileonline.sos.ca.gov/search/ucc, run 2026-11-10 (portal: documents processed through 2026-11-05; free, no login; portal states its data is not a complete or certified record)",
+   "subject": "company:vinedos-ap-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:28965fa38978f349def05d1c9216d1d379819d80e4158f1a6b97d7747b746e7d",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,172 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-12-19-6p-8e4bc820",
+ "type": "matter",
+ "name": "matter:2017-12-19-6p-8e4bc820",
+ "md": "graph/matter/ea/matter-2017-12-19-6p-8e4bc820-ead9dd57.md",
+ "json": "graph/matter/ea/matter-2017-12-19-6p-8e4bc820-ead9dd57.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/ea/matter-2017-12-19-6p-8e4bc820-ead9dd57.json",
+ "aliases": [
+  "dec-2017-12-19-napa-6p",
+  "matter:2017-12-19-6P"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-12-19-6p-8e4bc820",
+  "kind": "matter",
+  "name": "matter:2017-12-19-6p-8e4bc820",
+  "props": {
+   "action": "consent calendar, passed as block, no individual vote recorded",
+   "amounts_in_title": [
+    25176
+   ],
+   "beneficiary_candidates": [
+    "Yamaha Motor Corporation U.S.A",
+    "Yamaha Motor Corporation"
+   ],
+   "body": "lane2-bos-2017-2018.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2017-12-19",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6P",
+   "flags": [],
+   "linked_entities": [
+    "Airport (Napa County Airport / FBO process)"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2017-12-19-napa-6p",
+    "matter:2017-12-19-6P"
+   ],
+   "mover": "",
+   "notes": "document no(s): A-180217B | Pedroza excused during consent items per the roll call in the minutes | block motion: moved by Diane Dillon, seconded by Brad Wagenknecht, to approve consent items as amended by roll call vote — passed 4-0",
+   "pedroza_disposition": "absent",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=44883",
+   "vote_tally": "4-0",
+   "why_included": [
+    "linked_entity:Airport (Napa County Airport / FBO process)"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8215",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:yamaha-motor-corporation-u",
+     "name": "Yamaha Motor Corporation U",
+     "path": "graph/organization/ec/org-yamaha-motor-corporation-u-ec96da4d.json",
+     "edge_id": "edge:e9131ddbd240f0756a9589822ddb1fa2f4f6980d300f18b949b14889f54fa756",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "org:yamaha-motor-corporation-u-s-a",
+     "name": "Yamaha Motor Corporation U.S.A",
+     "path": "graph/organization/cc/org-yamaha-motor-corporation-u-s-a-cc97279f.json",
+     "edge_id": "edge:b55cd0614466b2df1475d47f73961128f786c0eeb8ce6bbb26800575c7a04b0c",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:4d400e9be6a01b494c44d8115ae8949c39b7ef1b8a56f48f759c84d8e0d006be",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-02268",
+     "name": "board_action_recorded",
+     "path": "graph/fact/0d/fact-r2evote-02268-0d8525f9.json",
+     "edge_id": "edge:d806d9e7d647922b5e0cd4974aaf6184e10964c2c7994b910cf70ec1b97e33d9",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-02269",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/9d/fact-r2evote-02269-9d673666.json",
+     "edge_id": "edge:40dbde75215eebb61e245ff28d284e19c938964bac534f04f8fb4bfd1a630a5e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:e54e17c5c5dd7e1413f9766e3ff74e929dd02f835944f9d89d8cbb5a2ba49ef4",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:0da04b4918d3db9d151fb347a6cbd3e24f20e4961e11ff234c81eefa64673188",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a3be27c4ab5bb604b164daa0b38bb483d2683e405534bc3cb239e01189d151c7",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:1a85c6df2f8772d43eac2af55341417c2797b2f457dffa18f0e4df1e098c3411",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

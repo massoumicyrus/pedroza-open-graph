@@ -1,0 +1,80 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G004",
+ "type": "proposed_evidence_acquisition",
+ "name": "Amended, rescinded and superseded decisions",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g004-1ab24c1d.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g004-1ab24c1d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g004-1ab24c1d.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / BOS",
+  "domain": "Decision universe",
+  "id": "acquisition:G004",
+  "name": "Amended, rescinded and superseded decisions",
+  "priority_as_reported": "P2",
+  "proposal_ref": "sha256:22db1d4423ccc00ea6579d9d52bbf4e12fa40023c5e5e4926a8854a9da6a19be",
+  "provenance": [
+   {
+    "locator": "acquisitions/G004",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Amended, rescinded and superseded decisions",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G004"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:6c5bedaf9f5d9961ad6e9cc028efc29da61935e719923a8fbb368ad942316821",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:22db1d4423ccc00ea6579d9d52bbf4e12fa40023c5e5e4926a8854a9da6a19be",
+     "name": "Source content 22db1d4423cc",
+     "path": "graph/source_content/19/sha256-22db1d4423ccc00ea6579d9d52bbf4e12fa40023c5e5e4926a885-19d608e4.json",
+     "edge_id": "edge:9b5fb11aaf1b6435263c0835666b353fafed4f52705a3f75f50c650ea95aa3ec",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-03",
+     "name": "City Council actions and appointments, 2012–January 2, 2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-03-4f3c062f.json",
+     "edge_id": "edge:4b7fc6ee529f6bc359a9872f89012cf0ceeddb6ab580d56608c242b73c03b1c0",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1586",
+     "name": "Board action register and official assignments, 2015–January 2025",
+     "path": "graph/public_records_request/request-napa-county-26-1586-f71c7c9d.json",
+     "edge_id": "edge:812bd3f2e6c044c2526e4d69821df32f8a4bd5e23b6d97520f1959c12e1e7e33",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

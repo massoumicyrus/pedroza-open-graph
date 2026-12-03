@@ -1,0 +1,47 @@
+# matter, group 13
+
+43 objects.
+
+- [11:00 AM PUBLIC HEARING Deny an appeal filed by Amalia Palmaz Living Trust to a decision by the Napa County Planning Commission on September 6, 2017, to deny th](matter-2018-08-14-9c-ccb535da-132f2ecf.md) `matter:2018-08-14-9c-ccb535da`
+- [8:00 AM](matter-2019-05-21-9a-0b309ed6-13635d15.md) `matter:2019-05-21-9a-0b309ed6`
+- [Approve and authorize Amendment No. 1 to Agreement No. 170682B with the California Department of Food and Agriculture (CDFA), increasing the contract maximum by](matter-2024-05-21-24-861-0232ba73-1316b0c9.md) `matter:2024-05-21-24-861-0232ba73`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-06-14-6b-330ddabe-13310be0.md) `matter:2016-06-14-6b-330ddabe`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (One case) Closed session hel](matter-2017-07-11-15b-011d5d4a-13d2a77b.md) `matter:2017-07-11-15b-011d5d4a`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Napa County vs. Caymus Vineyards, et al. Napa County S](matter-2015-05-19-15a-2d6e530e-139d745b.md) `matter:2015-05-19-15a-2d6e530e`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-301-019 Negotiating Party: Richard Thomasser, Flood District Mana](matter-2024-09-17-24-1461-3c7bdbf2-1371f516.md) `matter:2024-09-17-24-1461-3c7bdbf2`
+- [County Executive Officer requests authorization for the Chair to sign a letter transmitting the responses to the 2014-2015 Grand Jury Report on Management of Gr](matter-2015-08-11-6bb-93be81fa-13263a66.md) `matter:2015-08-11-6bb-93be81fa`
+- [County Executive Officer/Director of Emergency Services requests adoption of a resolution approving participation in the federally funded Fiscal Year 2018 Emerg](matter-2018-12-04-6u-988069d4-1348e585.md) `matter:2018-12-04-6u-988069d4`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-01-26-6c-9b203e63-13e7db82.md) `matter:2016-01-26-6c-9b203e63`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-21-6n-5d1335bb-1354d063.md) `matter:2016-06-21-6n-5d1335bb`
+- [Director of Housing and Intergovernmental Affairs seeks discussion and possible direction regarding the Master Plan for the County owned property on Old Sonoma ](matter-2016-10-18-9g-75ca8fb7-13438046.md) `matter:2016-10-18-9g-75ca8fb7`
+- [Director of Planning, Building, and Environmental Services requests the adoption of a Resolution updating the Napa County Schedule of Fines and Penalties to ref](matter-2023-12-19-23-2027-5a668987-13f90c5f.md) `matter:2023-12-19-23-2027-5a668987`
+- [Director of Public Works requests adoption of a resolution permitting parking of vehicles on the east side of South Kelly Road, between State Route 29 and Fagan](matter-2016-01-05-6f-afb5c8d0-138b9f65.md) `matter:2016-01-05-6f-afb5c8d0`
+- [Director of Public Works requests approval of the following: Accept a Public Road Easement for right of way and public road purposes over a portion of APN 025-3](matter-2016-03-08-6dd-ac5ae9ad-13e54287.md) `matter:2016-03-08-6dd-ac5ae9ad`
+- [Director of Public Works requests authorization for the](matter-2016-12-20-6u-cda907a5-13d13d39.md) `matter:2016-12-20-6u-cda907a5`
+- [Director of Public Works requests award of the contract for the Install Metal Beam Guard Rail at Three Locations Project, RDS 15-04 Federal Project No. (HSIPL-5](matter-2016-06-14-6l-3a84a51d-13bde0d1.md) `matter:2016-06-14-6l-3a84a51d`
+- [General Plan Amendment and Rezone to reclassify the property at 1620/1624 Main Street from Traditional Residential Infill to Local Commercial.](matter-2014-04-15-hist-10268-9359b2de-136ae904.md) `matter:2014-04-15-hist-10268-9359b2de`
+- [matter:2016-06-14-10A](matter-2016-06-14-10a-130e1693.md) `matter:2016-06-14-10A`
+- [matter:2016-09-20-10B](matter-2016-09-20-10b-13aabcd0.md) `matter:2016-09-20-10B`
+- [matter:2017-04-04-6S](matter-2017-04-04-6s-135c77c7.md) `matter:2017-04-04-6S`
+- [matter:2017-04-18-6O](matter-2017-04-18-6o-13658951.md) `matter:2017-04-18-6O`
+- [matter:2017-05-16-11B](matter-2017-05-16-11b-131e3bae.md) `matter:2017-05-16-11B`
+- [matter:2017-07-11-6H](matter-2017-07-11-6h-13c687f0.md) `matter:2017-07-11-6H`
+- [matter:2017-08-15-6E](matter-2017-08-15-6e-138a74ea.md) `matter:2017-08-15-6E`
+- [matter:2018-02-06-6H](matter-2018-02-06-6h-133b5b39.md) `matter:2018-02-06-6H`
+- [matter:2018-04-10-6c-81c6cebe](matter-2018-04-10-6c-81c6cebe-13bb3d71.md) `matter:2018-04-10-6c-81c6cebe`
+- [matter:2019-01-29-9B](matter-2019-01-29-9b-1329a2d2.md) `matter:2019-01-29-9B`
+- [matter:2019-06-04-6E](matter-2019-06-04-6e-13598cfe.md) `matter:2019-06-04-6E`
+- [matter:2019-09-10-6H](matter-2019-09-10-6h-13a224e1.md) `matter:2019-09-10-6H`
+- [matter:2020-06-23-6CC](matter-2020-06-23-6cc-130bd5b4.md) `matter:2020-06-23-6CC`
+- [matter:2020-10-06-6L](matter-2020-10-06-6l-13463959.md) `matter:2020-10-06-6L`
+- [matter:2022-05-03-22-727-890adc3f](matter-2022-05-03-22-727-890adc3f-13abb4db.md) `matter:2022-05-03-22-727-890adc3f`
+- [matter:2023-01-10-22-2287-3d0ab758](matter-2023-01-10-22-2287-3d0ab758-13792fa6.md) `matter:2023-01-10-22-2287-3d0ab758`
+- [matter:2024-04-23-24-543-c5380ac8](matter-2024-04-23-24-543-c5380ac8-13681f6b.md) `matter:2024-04-23-24-543-c5380ac8`
+- [matter:2024-08-06-24-1253-00d2e96b](matter-2024-08-06-24-1253-00d2e96b-135be014.md) `matter:2024-08-06-24-1253-00d2e96b`
+- [Police Department Budget Allocation from the Office of Traffic Safety (OTS) Grant Funds](matter-2014-10-21-hist-11429-743b6dc3-133b7ed7.md) `matter:2014-10-21-hist-11429-743b6dc3`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Child Support Services Closed session held. No reportable action.](matter-2018-05-08-15a-e19fb735-1353655e.md) `matter:2018-05-08-15a-e19fb735`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Library Services and Community Outreach](matter-2022-12-06-22-2054-57a30ae3-1366c879.md) `matter:2022-12-06-22-2054-57a30ae3`
+- [PUBLIC HEARING 2:00 PM - Fiscal Year 2024-25 Napa County Housing Authority Budget Conduct a Public Hearing to consider testimony on the Fiscal Year 2024-25 reco](matter-2024-06-11-24-626-a42567db-13b5c872.md) `matter:2024-06-11-24-626-a42567db`
+- [Recess to the Silverado Community Services District (SCSD) meeting (See SCSD Minutes).](matter-2015-06-16-9g-3d006d2e-13e3ac55.md) `matter:2015-06-16-9g-3d006d2e`
+- [Recognition to Mrs. Janice Schmutz for donation to the City of Napa.](matter-2013-02-19-hist-8483-f3e3f4ca-137313e3.md) `matter:2013-02-19-hist-8483-f3e3f4ca`
+- [Second Reading and Final Adoption of an Ordinance Amending Napa Municipal Code Chapter 13.10 Moderate Water Shortage Regulations](matter-2014-10-07-hist-11407-9388c1e1-13282fb0.md) `matter:2014-10-07-hist-11407-9388c1e1`

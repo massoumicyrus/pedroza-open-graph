@@ -1,0 +1,75 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:rancho-caymus-inn",
+ "type": "organization",
+ "name": "Rancho Caymus Inn",
+ "md": "graph/organization/93/org-rancho-caymus-inn-93d2b991.md",
+ "json": "graph/organization/93/org-rancho-caymus-inn-93d2b991.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/93/org-rancho-caymus-inn-93d2b991.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:rancho-caymus-inn",
+  "kind": "organization",
+  "name": "Rancho Caymus Inn",
+  "props": {
+   "disposition": "new",
+   "lanes": [
+    3
+   ],
+   "note": "Rutherford inn owned/restored by George Altamura Jr.; reopened Jul 2017; sold to Stonehouse Capital (announced 2021-11-01). No county discretionary approval for the renovation found."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1632",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00632786",
+     "name": "CA ABC License 00632786 (LH MANAGER NORTHEAST LLC)",
+     "path": "graph/license/0a/license-abc-00632786-0ad8b528.json",
+     "edge_id": "edge:627d64581037bdc4bf8a24ab25168bf5e27b29318d0c4894d6e04f3e50239a3b",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-04709",
+     "name": "holds_license",
+     "path": "graph/fact/f1/fact-vm16-lanea-04709-f141eb4b.json",
+     "edge_id": "edge:0e5d60095ad7b653bef04cab2a0e194139fbd453c632dfc562fab2620182e227",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "owner_then_seller_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:george-altamura-jr",
+     "name": "George Altamura Jr.",
+     "path": "graph/person/6a/person-george-altamura-jr-6a6f81e5.json",
+     "edge_id": "edge:d29ce842511273c328326f072161e53fba3accfdbf39125c27dcd203b1c31475",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

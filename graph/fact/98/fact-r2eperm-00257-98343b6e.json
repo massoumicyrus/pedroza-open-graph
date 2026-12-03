@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00257",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/98/fact-r2eperm-00257-98343b6e.md",
+ "json": "graph/fact/98/fact-r2eperm-00257-98343b6e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/98/fact-r2eperm-00257-98343b6e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00257",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12905",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 10C-1 CRISCIONE; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Issued; version 7; effective 2026-12-30; expiry 2026-12-31; reported size 8.48 ACRES; geometry calc_acres 9.51939372; crop GRAPE, WINE; location 391 CRYSTAL SPRINGS; permit_num_site_id 280047510C-1; pk_permit 1303399; pk_site_id 14824485; version rows in service for this site: 10",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800475' AND site_id='10C-1' (latest of 10 version rows, live fetch 2026-11-16)",
+  "subject": "site:10C-1-CRISCIONE",
+  "text": "site 10C-1 CRISCIONE; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Issued; version 7; effective 2026-12-30; expiry 2026-12-31; reported size 8.48 ACRES; geometry calc_acres 9.51939372; crop GRAPE, WINE; location 391 CRYSTAL SPRINGS; permit_num_site_id 280047510C-1; pk_permit 1303399; pk_site_id 14824485; version rows in service for this site: 10",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00257",
+   "object": "site 10C-1 CRISCIONE; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Issued; version 7; effective 2026-12-30; expiry 2026-12-31; reported size 8.48 ACRES; geometry calc_acres 9.51939372; crop GRAPE, WINE; location 391 CRYSTAL SPRINGS; permit_num_site_id 280047510C-1; pk_permit 1303399; pk_site_id 14824485; version rows in service for this site: 10",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800475' AND site_id='10C-1' (latest of 10 version rows, live fetch 2026-11-16)",
+   "subject": "site:10C-1-CRISCIONE"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:10C-1-CRISCIONE",
+     "name": "site:10C-1-CRISCIONE",
+     "path": "graph/site/site-10c-1-criscione-f3bdf6ec.json",
+     "edge_id": "edge:0ceceb3444e22019bcd30aeeccd0a4075d7d03c61fe4480209b1e0d8ee74ce65",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

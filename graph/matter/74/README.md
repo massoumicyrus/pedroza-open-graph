@@ -1,0 +1,46 @@
+# matter, group 74
+
+42 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Agenda). The Board recessed into Closed Session at approximately 8:00AM.](matter-2018-07-10-9a-3cbba85f-748da2bd.md) `matter:2018-07-10-9a-3cbba85f`
+- [9:00 AM](matter-2019-06-18-9i-ce063442-745a4586.md) `matter:2019-06-18-9i-ce063442`
+- [9:40 AM Post-Grant Presentation by the Arts Council Napa Valley and update on Napa County Cultural Plan goals: 1. A financial overview and long-term strategic i](matter-2017-05-09-9e-8d54401a-74f8a322.md) `matter:2017-05-09-9e-8d54401a`
+- [Acting County Executive Officer requests adoption of a Resolution taking the following actions related to the sale of 70.6-acres of County owned land commonly k](matter-2022-10-18-22-1868-b50809b9-748c2951.md) `matter:2022-10-18-22-1868-b50809b9`
+- [Auditor-Controller requests adoption of a resolution establishing the tax rates for the Fiscal Year 2018-2019 Secured Tax Roll.](matter-2018-09-11-6i-ee410241-74e7ac7e.md) `matter:2018-09-11-6i-ee410241`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code section 54956.9(d)(1)) Alexis Davenport v. County of Napa California CRD Case No. 202312-22](matter-2024-12-17-24-2137-55b578f5-74bc73dc.md) `matter:2024-12-17-24-2137-55b578f5`
+- [CONFERENCE WITH LEGAL COUNSEL - POTENTIAL INITIATION OF LITIGATION Potential initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 matt](matter-2022-05-03-22-966-aac83666-74599474.md) `matter:2022-05-03-22-966-aac83666`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-314-003 Negotiating Party: Richard Thomasser, Flood District Mana](matter-2024-09-17-24-1462-32314cc1-746be71e.md) `matter:2024-09-17-24-1462-32314cc1`
+- [CONSENT ITEMS](matter-2022-08-23-x-9d3111f0-742d9843.md) `matter:2022-08-23-x-9d3111f0`
+- [County Executive Officer requests appointment of one of the following new applicants to the Napa County Arts and Culture Advisory Committee representing the are](matter-2018-02-27-10c-daea4cb3-7402a478.md) `matter:2018-02-27-10c-daea4cb3`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Revenue Agreement No. 180334B with the Cal](matter-2022-02-08-22-250-080b97cc-7496f6f1.md) `matter:2022-02-08-22-250-080b97cc`
+- [Director of Human Resources requests adoption of a Resolution approving the retirement cost sharing contributions for Napa County employees effective June 25, 2](matter-2022-06-21-22-1141-3d88bb9f-742e8c7b.md) `matter:2022-06-21-22-1141-3d88bb9f`
+- [Director of Human Resources requests adoption of a resolution to implement salary adjustments for vacant management positions at the Department of Corrections, ](matter-2016-09-13-6l-aacac65b-74377fb9.md) `matter:2016-09-13-6l-aacac65b`
+- [Director of Library Services and Community Outreach requests the Board accept the nomination of the Arts Council of Napa Valley and reappoint Jeremy Benson as N](matter-2019-07-30-6c-44474662-741a45f3.md) `matter:2019-07-30-6c-44474662`
+- [Director of Public Works recommends approval of and authorization for the Chair to sign the following documents related to a Caltrans project to replace the bri](matter-2015-05-05-6p-7b3ed6ce-74373d55.md) `matter:2015-05-05-6p-7b3ed6ce`
+- [Interim County Executive Officer requests the approval of a Budget Transfer increasing appropriations by $200,000 in Central Services (1052000-52490), offset by](matter-2023-06-06-23-0980-78105e5c-749a2368.md) `matter:2023-06-06-23-0980-78105e5c`
+- [matter:2015-01-27-6b-17be7787](matter-2015-01-27-6b-17be7787-746aaeda.md) `matter:2015-01-27-6b-17be7787`
+- [matter:2017-06-20-6JJ](matter-2017-06-20-6jj-74598a09.md) `matter:2017-06-20-6JJ`
+- [matter:2017-07-11-6Y](matter-2017-07-11-6y-74830e4f.md) `matter:2017-07-11-6Y`
+- [matter:2017-08-15-6X](matter-2017-08-15-6x-742e3d56.md) `matter:2017-08-15-6X`
+- [matter:2018-05-08-6F](matter-2018-05-08-6f-748082a2.md) `matter:2018-05-08-6F`
+- [matter:2018-07-31-10B](matter-2018-07-31-10b-74b9b179.md) `matter:2018-07-31-10B`
+- [matter:2019-11-12-6E](matter-2019-11-12-6e-74efdc4f.md) `matter:2019-11-12-6E`
+- [matter:2019-12-17-6C](matter-2019-12-17-6c-74eeb648.md) `matter:2019-12-17-6C`
+- [matter:2020-01-28-6F](matter-2020-01-28-6f-74faf14b.md) `matter:2020-01-28-6F`
+- [matter:2020-03-10-6S](matter-2020-03-10-6s-742f8adc.md) `matter:2020-03-10-6S`
+- [matter:2020-05-12-6c-543b5d24](matter-2020-05-12-6c-543b5d24-7403f570.md) `matter:2020-05-12-6c-543b5d24`
+- [matter:2020-06-23-6JJ](matter-2020-06-23-6jj-748fde6a.md) `matter:2020-06-23-6JJ`
+- [matter:2020-06-23-6MM](matter-2020-06-23-6mm-74e9dcfc.md) `matter:2020-06-23-6MM`
+- [matter:2020-07-14-10B](matter-2020-07-14-10b-74e96fb4.md) `matter:2020-07-14-10B`
+- [matter:2020-07-21-6J](matter-2020-07-21-6j-747fa578.md) `matter:2020-07-21-6J`
+- [matter:2020-09-01-6B](matter-2020-09-01-6b-745f2bd7.md) `matter:2020-09-01-6B`
+- [matter:2020-11-17-6N](matter-2020-11-17-6n-748b4a50.md) `matter:2020-11-17-6N`
+- [matter:2020-12-08-9H](matter-2020-12-08-9h-7414dfed.md) `matter:2020-12-08-9H`
+- [matter:2024-04-23-24-677](matter-2024-04-23-24-677-7449b38c.md) `matter:2024-04-23-24-677`
+- [matter:2024-05-07-24-762-19511dc5](matter-2024-05-07-24-762-19511dc5-74f66095.md) `matter:2024-05-07-24-762-19511dc5`
+- [matter:2024-08-20-24-1341-c389d07d](matter-2024-08-20-24-1341-c389d07d-744b3934.md) `matter:2024-08-20-24-1341-c389d07d`
+- [matter:2024-09-24-24-1634](matter-2024-09-24-24-1634-74a4524a.md) `matter:2024-09-24-24-1634`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Corrections Closed session not held.](matter-2018-05-18-15d-2adce5f0-748155bf.md) `matter:2018-05-18-15d-2adce5f0`
+- [Reappoint Michael Basayne, for a third term, to the Napa County Assessment Appeals Board to represent the Board of Supervisor’s Appointee and Philip Husby, for ](matter-2024-10-29-24-1821-1bc1c0e9-74a82c3b.md) `matter:2024-10-29-24-1821-1bc1c0e9`
+- [Summary Abandonment and Quit Claim of a portion of Hartle Court](matter-2014-05-06-hist-10551-1d7124ea-7478dcea.md) `matter:2014-05-06-hist-10551-1d7124ea`
+- [Treasurer-Tax Collector requests confirmation of the following nominees to serve on the Napa County Treasury Oversight Committee with the term of office to expi](matter-2015-03-17-6f-25b27a6f-747fe219.md) `matter:2015-03-17-6f-25b27a6f`

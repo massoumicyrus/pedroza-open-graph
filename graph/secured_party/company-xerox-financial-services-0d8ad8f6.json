@@ -1,0 +1,47 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:xerox-financial-services",
+ "type": "secured-party",
+ "name": "Xerox Financial Services",
+ "md": "graph/secured_party/company-xerox-financial-services-0d8ad8f6.md",
+ "json": "graph/secured_party/company-xerox-financial-services-0d8ad8f6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/secured_party/company-xerox-financial-services-0d8ad8f6.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:xerox-financial-services",
+  "kind": "secured-party",
+  "name": "Xerox Financial Services",
+  "props": {
+   "props": {
+    "source": "CA Secretary of State UCC portal debtor-name search, bizfileonline.sos.ca.gov/search/ucc, run 2026-11-10 (portal: documents processed through 2026-11-05; free, no login; portal states its data is not a complete or certified record)",
+    "task": "AT-03"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12500",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "secured-party",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "ucc_secured_party__U230002801415": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:upper-valley-disposal-service",
+     "name": "Upper Valley Disposal Service",
+     "path": "graph/company/company-upper-valley-disposal-service-e7f8b462.json",
+     "edge_id": "edge:88bcfada01e6532d1589e8e08e5f8ed101a3ae977aa54fd52b3352ded8085d4f",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

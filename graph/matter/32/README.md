@@ -1,0 +1,49 @@
+# matter, group 32
+
+45 objects.
+
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2017-06-06-9g-f321cbfc-32ed774d.md) `matter:2017-06-06-9g-f321cbfc`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) special meeting (see NBRID Agenda).](matter-2020-09-15-9d-dd10d9a2-3267a5cc.md) `matter:2020-09-15-9d-dd10d9a2`
+- [__ Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign a revenue agreement with the California Department](matter-2018-10-09-6c-a2e7998a-32df1538.md) `matter:2018-10-09-6c-a2e7998a`
+- [Adoption of Classification Specification and Salary Range in the Classified Service for Senior Development Project Coordinator](matter-2014-07-22-hist-11264-d889785d-32719e29.md) `matter:2014-07-22-hist-11264-d889785d`
+- [APPROVAL OF MINUTES REQUESTED ACTION: Approval of the February 6, 2023 Special meeting minutes.](matter-2023-04-17-23-0349-74f595f0-328c8b2e.md) `matter:2023-04-17-23-0349-74f595f0`
+- [Approve City Materials Diversion Facility Gate Fees to become effective July 1, 2014.](matter-2014-05-06-hist-10419-31e6138a-321dbcbf.md) `matter:2014-05-06-hist-10419-31e6138a`
+- [Chief Information Officer requests the following: 1. Declare certain items of personal property as surplus and no longer required for public use; and 2. Authori](matter-2023-06-27-23-1127-e79579c7-32d022f2.md) `matter:2023-06-27-23-1127-e79579c7`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-08-30-6a-3487a7ab-3204260c.md) `matter:2016-08-30-6a-3487a7ab`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Mishewal Wappo Tribe of Alexander Valley v. Ken Salaza](matter-2015-04-07-15a-58e75e50-32948a9f.md) `matter:2015-04-07-15a-58e75e50`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2020-02-11-15b-3480f9ba-32601eae.md) `matter:2020-02-11-15b-3480f9ba`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-230-005 Negotiating Party: Richard Thomasser, Flood District Mana](matter-2024-09-17-24-1425-ea00d948-32b97aea.md) `matter:2024-09-17-24-1425-ea00d948`
+- [County Executive Officer and Chief Probation Officer request appointment of the following applicant to serve on the Napa County Community Corrections Partnershi](matter-2018-12-04-6y-8c5b4a55-32c1212a.md) `matter:2018-12-04-6y-8c5b4a55`
+- [County Executive Officer requests approval of and authorization for the](matter-2016-12-06-6n-cb212028-32394550.md) `matter:2016-12-06-6n-cb212028`
+- [County Executive Officer requests ratification of out-of-state travel for](matter-2016-07-12-6ff-0c52eb30-32f6fcee.md) `matter:2016-07-12-6ff-0c52eb30`
+- [Director of Corrections and County Executive Officer request approval of and authorization for the Chair to sign two agreements with the California Department o](matter-2017-02-15-6a-65b1a464-32e01212.md) `matter:2017-02-15-6a-65b1a464`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Revenue Agreement No. 240176B with the Californ](matter-2023-11-07-23-1699-6e740958-32f40391.md) `matter:2023-11-07-23-1699-6e740958`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a Memorandum of Understanding between Catholic Charities of t](matter-2015-02-10-6e-8aff9fa1-32ded1af.md) `matter:2015-02-10-6e-8aff9fa1`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 5 to Agreement No. 7052 with Kathleen Boyd, MFT](matter-2015-06-16-6b-b9dcab06-3236ad68.md) `matter:2015-06-16-6b-b9dcab06`
+- [Director of Human Resources and Auditor-Controller request adoption of a resolution amending Departmental Allocation Lists for the Auditor-Controller's Office, ](matter-2016-09-13-6h-e820df2a-322ec8f7.md) `matter:2016-09-13-6h-e820df2a`
+- [Director of Planning, Building and Environmental Services and the County Fire Chief request second reading and adoption of an ordinance to adopt the 2016 Califo](matter-2016-11-22-6k-6c29910e-32fa1a5b.md) `matter:2016-11-22-6k-6c29910e`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No.1 to Agreement No. 170527B (formerly Agreement No. 7418) with](matter-2021-11-16-21-1194-92f76448-32a9ef8e.md) `matter:2021-11-16-21-1194-92f76448`
+- [Director of Public Works requests approval of Budget Transfer No. DPW002 making the necessary adjustments to the following Roads Budgets: 1.](matter-2015-09-15-6v-cc49a216-327a96a2.md) `matter:2015-09-15-6v-cc49a216`
+- [District Attorney requests authorization for the Chair to sign a revised Certification of Assurance of Compliance that authorizes the District Attorney to apply](matter-2015-09-15-6c-2c4ff041-32b2be89.md) `matter:2015-09-15-6c-2c4ff041`
+- [District Manager requests staff provide the Board an update on the annual water supply outlook for Napa County and its communities and discussion with possible ](matter-2021-08-17-21-761-83c3bbe1-329f07bf.md) `matter:2021-08-17-21-761-83c3bbe1`
+- [Interim County Executive Officer requests the reappointment of Kerry Ahearn to represent Community-based Drug & Alcohol Treatment Program on the Napa County Juv](matter-2023-01-10-22-1941-1dca4bdb-32f6783f.md) `matter:2023-01-10-22-1941-1dca4bdb`
+- [matter:2015-02-10-6n-c0c3defb](matter-2015-02-10-6n-c0c3defb-32c3dc2e.md) `matter:2015-02-10-6n-c0c3defb`
+- [matter:2015-08-11-10A](matter-2015-08-11-10a-32d30210.md) `matter:2015-08-11-10A`
+- [matter:2017-01-31-6C](matter-2017-01-31-6c-32d56c8b.md) `matter:2017-01-31-6C`
+- [matter:2017-05-16-3A](matter-2017-05-16-3a-32c1dd40.md) `matter:2017-05-16-3A`
+- [matter:2017-07-11-6M](matter-2017-07-11-6m-32498a29.md) `matter:2017-07-11-6M`
+- [matter:2017-08-15-9D](matter-2017-08-15-9d-32b7ca9d.md) `matter:2017-08-15-9D`
+- [matter:2017-08-29-6L](matter-2017-08-29-6l-32afe681.md) `matter:2017-08-29-6L`
+- [matter:2017-09-26-6BB](matter-2017-09-26-6bb-32210758.md) `matter:2017-09-26-6BB`
+- [matter:2018-02-27-3A](matter-2018-02-27-3a-3224b72a.md) `matter:2018-02-27-3A`
+- [matter:2019-02-26-6E](matter-2019-02-26-6e-322c1115.md) `matter:2019-02-26-6E`
+- [matter:2019-04-09-10B](matter-2019-04-09-10b-320ded06.md) `matter:2019-04-09-10B`
+- [matter:2020-07-14-6S](matter-2020-07-14-6s-326b5fd1.md) `matter:2020-07-14-6S`
+- [matter:2020-11-17-6G](matter-2020-11-17-6g-32971ea2.md) `matter:2020-11-17-6G`
+- [matter:2021-11-16-21-1099-7d3cbdee](matter-2021-11-16-21-1099-7d3cbdee-32909581.md) `matter:2021-11-16-21-1099-7d3cbdee`
+- [matter:2022-02-01-22-167-8413ce32](matter-2022-02-01-22-167-8413ce32-328a7751.md) `matter:2022-02-01-22-167-8413ce32`
+- [Memorandum of Understanding and Agreement (MOU) between Napa County and City of Napa on the Napa Pipe Property](matter-2013-09-17-hist-9444-16d647f0-32bc1173.md) `matter:2013-09-17-hist-9444-16d647f0`
+- [Presentation of a Proclamation recognizing May 2024 as “Historic Preservation Month” in Napa County. (No Fiscal Impact)](matter-2024-05-07-24-571-18d38a9f-32bf3c60.md) `matter:2024-05-07-24-571-18d38a9f`
+- [Presentation of a proclamation to Kara Vernor, Executive Director of Napa County Bicycle Coalition, declaring May 2022 as “Bike Month” and May 20, 2022 as “Bike](matter-2022-05-03-22-738-cad4ca3a-3225b65d.md) `matter:2022-05-03-22-738-cad4ca3a`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Planning, Building and Environmental Services Closed session held. No ](matter-2018-01-23-15a-72422996-32080d2c.md) `matter:2018-01-23-15a-72422996`
+- [Treasurer-Tax Collector requests the following related to the purchase of a Remittance Processor: 1. Approval of Budget Transfer No. TTC001 establishing a fixed](matter-2016-05-10-6aa-847c5392-32cc7b3a.md) `matter:2016-05-10-6aa-847c5392`

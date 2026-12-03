@@ -1,0 +1,128 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-10-24-6L",
+ "type": "matter",
+ "name": "matter:2017-10-24-6L",
+ "md": "graph/matter/c8/matter-2017-10-24-6l-c820abf3.md",
+ "json": "graph/matter/c8/matter-2017-10-24-6l-c820abf3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/c8/matter-2017-10-24-6l-c820abf3.json",
+ "aliases": [
+  "dec-2017-10-24-napa-6l",
+  "matter:2017-10-24-6l-ab64bd06"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-10-24-6L",
+  "kind": "matter",
+  "name": "matter:2017-10-24-6L",
+  "props": {
+   "action": "consent calendar, passed as block, no individual vote recorded",
+   "amounts_in_title": [
+    35323,
+    35323,
+    35323,
+    25322.51
+   ],
+   "beneficiary_candidates": [],
+   "body": "Napa County Board of Supervisors",
+   "competition": "amendment_or_extension_of_prior_award",
+   "date": "2017-10-24",
+   "disposition_basis": "no individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6L",
+   "flags": [
+    "amendment_or_extension"
+   ],
+   "linked_entities": [
+    "Airport (Napa County Airport / FBO process)"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2017-10-24-napa-6l",
+    "matter:2017-10-24-6l-ab64bd06"
+   ],
+   "mover": "",
+   "notes": "document no(s): A-180167B | block motion: moved by Ryan Gregory, seconded by Diane Dillon, to approve consent items as amended — passed 5-0",
+   "pedroza_disposition": "not_recorded",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=44158",
+   "vote_tally": "5-0",
+   "why_included": [
+    "linked_entity:Airport (Napa County Airport / FBO process)"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:4532",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:8e3539365c24095a97c6e0ff564a4b152e880554f1aeee1a2719d2a5d0386683",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-02094",
+     "name": "board_action_recorded",
+     "path": "graph/fact/28/fact-r2evote-02094-28412fee.json",
+     "edge_id": "edge:649b2930bf3ef34b2b07aab3b1529f8e5f88c501ba6002b0a8095268992615a7",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-02095",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/cc/fact-r2evote-02095-ccc823a7.json",
+     "edge_id": "edge:188f23f4f1f21b11f06e1226ff9ab1ee1ca14b65f8b9c68527a1ac050a25e5be",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:67877c153222fd99d7043d6bd52aa45cff0265b9b9bb0dce50101dd462e6f1e0",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:2fe59e57caf3437a05846626a8859e220c54d20899bfe4ac70d970763d096922",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

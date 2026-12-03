@@ -1,0 +1,46 @@
+# matter, group b3
+
+42 objects.
+
+- [Acting County Executive Officer requests the following actions regarding the 2021-22 Grand Jury Final Report: 1. Approve transmittal of the responses to the Gra](matter-2022-08-23-22-1597-9a5206eb-b338482d.md) `matter:2022-08-23-22-1597-9a5206eb`
+- [Adopt a Resolution regarding the assessments for County Service Area No. 4 (CSA No. 4) to accept the Engineer’s Report; set a public hearing for June 4, 2024; d](matter-2024-05-07-24-457-e82b96d7-b39a6da2.md) `matter:2024-05-07-24-457-e82b96d7`
+- [Agricultural Commissioner requests adoption of a resolution providing for the following: Acceptance of the Engineer's Report for the Napa County Winegrape Pest ](matter-2015-06-02-6i-64f53028-b339a9ef.md) `matter:2015-06-02-6i-64f53028`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign Amendment No.1 to Revenue Agreement No. 21](matter-2021-06-08-21-383-327f7fc5-b39d84fb.md) `matter:2021-06-08-21-383-327f7fc5`
+- [Award of Construction Contract for Second & Juarez Streets Drainage Improvements](matter-2014-09-16-hist-11364-ca1f8a15-b32ee35c.md) `matter:2014-09-16-hist-11364-ca1f8a15`
+- [CLOSED SESSION CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d)(2): (20 ](matter-2015-10-06-9f-5e595fcc-b34ff08b.md) `matter:2015-10-06-9f-5e595fcc`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2). (1 Case)](matter-2022-07-28-22-1523-b71dadf6-b31202dd.md) `matter:2022-07-28-22-1523-b71dadf6`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2022-02-01-22-271-fa1d7809-b3debcd2.md) `matter:2022-02-01-22-271-fa1d7809`
+- [County Counsel requests approval of and authorization for the](matter-2016-10-18-6bb-df57b4c8-b3465165.md) `matter:2016-10-18-6bb-df57b4c8`
+- [County Executive Officer and Agricultural Commissioner/Sealer of Weights and Measures request two (2) new appointments to the Napa County Local Food Advisory Co](matter-2016-06-07-6z-f5c1061e-b3acd4fb.md) `matter:2016-06-07-6z-f5c1061e`
+- [County Executive Officer recommends the Board jointly convene with stakeholder representatives from the Napa County Commission on Aging, Napa Valley Transportat](matter-2022-03-24-22-647-4739d1e4-b3667381.md) `matter:2022-03-24-22-647-4739d1e4`
+- [County Executive Officer requests approval of and authorization for the Chair to sign Amendment No. 3 to Agreement No. 230252B with Universal Protection Service](matter-2023-10-17-23-1703-00862e6b-b38d4710.md) `matter:2023-10-17-23-1703-00862e6b`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-01-26-6e-10d8d88f-b3a93432.md) `matter:2016-01-26-6e-10d8d88f`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Agreement No. 210002B with the California Depa](matter-2021-05-18-21-125-996459a9-b3a11faf.md) `matter:2021-05-18-21-125-996459a9`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of revenue Agreement No. 8253 with First 5 Napa C](matter-2015-08-11-6f-d7b2a6b5-b36eabeb.md) `matter:2015-08-11-6f-d7b2a6b5`
+- [Director of Housing and Intergovernmental Affairs, on behalf of the Napa Valley Community Foundation, requests that the Board of Supervisors recognize the new U](matter-2015-11-24-4a-6afcda85-b350049c.md) `matter:2015-11-24-4a-6afcda85`
+- [Director of Human Resources request adoption of a Resolution amending the Departmental Allocation List for the Human Resources Division of the County Executive ](matter-2022-07-12-22-1342-9e915f05-b3239329.md) `matter:2022-07-12-22-1342-9e915f05`
+- [Director of Human Resources requests adoption of a Resolution increasing the Board of Supervisor’s salary amending the Table and Index of Classes to reflect a s](matter-2023-09-26-23-1578-4df4233b-b3ea53da.md) `matter:2023-09-26-23-1578-4df4233b`
+- [Director of Library Services and Community Outreach requests approval of Budget Transfer No. LIB005 increasing appropriations in the Community Outreach (Fund 10](matter-2021-06-22-21-480-8948f42d-b3b3fea6.md) `matter:2021-06-22-21-480-8948f42d`
+- [Director of Library Services and Community Outreach requests authorization to accept a donation to the Napa County Library from an anonymous donor in the amount](matter-2018-12-18-6g-bb4853ae-b3743e7c.md) `matter:2018-12-18-6g-bb4853ae`
+- [Director of Planning, Building and Environmental Services requests discussion and direction regarding the Housing Sites Analysis and Inventory for the 2023-2031](matter-2022-05-03-22-889-1c9a2e6b-b3712300.md) `matter:2022-05-03-22-889-1c9a2e6b`
+- [Director of Public Works requests authorization for acceptance of and approval for the Chair to sign a letter of appreciation for a donation of 11 Kuranda Dog B](matter-2015-03-24-6h-ef82db76-b375e213.md) `matter:2015-03-24-6h-ef82db76`
+- [Director of Public Works requests the following actions concerning County Service Area No. 3: Adoption of a resolution approving a service plan in accordance wi](matter-2020-05-19-6r-da4c147b-b3250d05.md) `matter:2020-05-19-6r-da4c147b`
+- [matter:2015-01-13-10D](matter-2015-01-13-10d-b3622f25.md) `matter:2015-01-13-10D`
+- [matter:2015-09-15-10A](matter-2015-09-15-10a-b3b3db46.md) `matter:2015-09-15-10A`
+- [matter:2017-06-06-6P](matter-2017-06-06-6p-b327fefd.md) `matter:2017-06-06-6P`
+- [matter:2018-06-19-6q-2267ea42](matter-2018-06-19-6q-2267ea42-b311c53f.md) `matter:2018-06-19-6q-2267ea42`
+- [matter:2018-10-30-6D](matter-2018-10-30-6d-b359307b.md) `matter:2018-10-30-6D`
+- [matter:2019-04-09-6H](matter-2019-04-09-6h-b39f090b.md) `matter:2019-04-09-6H`
+- [matter:2019-08-27-6K](matter-2019-08-27-6k-b34cdba7.md) `matter:2019-08-27-6K`
+- [matter:2020-01-28-11B](matter-2020-01-28-11b-b3901d51.md) `matter:2020-01-28-11B`
+- [matter:2020-01-28-6L](matter-2020-01-28-6l-b36df4ba.md) `matter:2020-01-28-6L`
+- [matter:2020-06-23-9O](matter-2020-06-23-9o-b3f486e0.md) `matter:2020-06-23-9O`
+- [matter:2020-09-01-6F](matter-2020-09-01-6f-b36a5bda.md) `matter:2020-09-01-6F`
+- [matter:2020-09-15-6m-bed9d873](matter-2020-09-15-6m-bed9d873-b3bcaed6.md) `matter:2020-09-15-6m-bed9d873`
+- [matter:2023-06-06-23-0737-95d9fa7e](matter-2023-06-06-23-0737-95d9fa7e-b3e79593.md) `matter:2023-06-06-23-0737-95d9fa7e`
+- [matter:2023-06-27-23-1055](matter-2023-06-27-23-1055-b36017bb.md) `matter:2023-06-27-23-1055`
+- [matter:2024-08-20-24-1413-c12d7328](matter-2024-08-20-24-1413-c12d7328-b3c16b38.md) `matter:2024-08-20-24-1413-c12d7328`
+- [Napa Special Investigations Bureau (NSIB) Governing Board requests approval of a distribution in the amount of $10,000 from Community Services Trust account to ](matter-2021-06-22-21-534-36afe62d-b3ae9fd0.md) `matter:2021-06-22-21-534-36afe62d`
+- [Presentation of a proclamation to the Latino Heritage Month Committee declaring September 15 - October 15, 2015 as the 4th Annual Latino Heritage Month in Napa ](matter-2015-08-25-4b-5118dd82-b3b60441.md) `matter:2015-08-25-4b-5118dd82`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Public Defender Closed session held. No reportable action.](matter-2018-10-09-15a-2e94ccf7-b386cbff.md) `matter:2018-10-09-15a-2e94ccf7`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2016-05-24-9a-d7453483-b3e33d53.md) `matter:2016-05-24-9a-d7453483`

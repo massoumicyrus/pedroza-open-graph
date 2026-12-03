@@ -1,0 +1,41 @@
+# matter, group ee
+
+37 objects.
+
+- [Auditor-Controller requests adoption of a Resolution establishing the fiscal year 2022-23 appropriation limit and estimated revenues subject to the limit for th](matter-2022-10-04-22-1370-10648618-ee4f7373.md) `matter:2022-10-04-22-1370-10648618`
+- [CONFERENCE WITH LEGAL COUNSEL - POTENTIAL LITIGATION Significant exposure to litigation pursuant to subdivision (b) of Government Code Section 54956.9(d)(2): (O](matter-2018-09-18-15a-3c4ae79d-ee17f728.md) `matter:2018-09-18-15a-3c4ae79d`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Airport, Napa, California (APN 057-050-009) Agency Negotiator: ](matter-2021-05-04-21-285-9e478938-ee643a8f.md) `matter:2021-05-04-21-285-9e478938`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2022-05-17-x-ace03424-ee918c31.md) `matter:2022-05-17-x-ace03424`
+- [County Executive Officer, acting as the Director of Emergency Services, requests adoption of a Resolution declaring a State of Local Emergency due to the 2021-2](matter-2022-03-08-22-491-0514bbb6-ee7288a1.md) `matter:2022-03-08-22-491-0514bbb6`
+- [County Executive Officer/Director of Emergency Services to provide a report on the Valley Fire/Calistoga Shelter. Risk and Emergency Services Manager Kerry Whit](matter-2016-02-09-9i-de222f67-eeaadc47.md) `matter:2016-02-09-9i-de222f67`
+- [County Executive Officer/Purchasing Agent and County Fire Chief request the following: 1. Declare Asset No. 26683, a Hurst extrication tool, which is a fixed as](matter-2015-11-24-6r-a047c7e6-eeb1b22f.md) `matter:2015-11-24-6r-a047c7e6`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-12-20-6d-440604de-eeace5e0.md) `matter:2016-12-20-6d-440604de`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign certification statements for the Child Health and Disability ](matter-2021-12-14-21-1187-e228c369-ee525604.md) `matter:2021-12-14-21-1187-e228c369`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal Revenue Agreement No.](matter-2015-05-05-6e-af165306-eed4795c.md) `matter:2015-05-05-6e-af165306`
+- [Director of Public Works requests approval of the plans and specifications for the “2023 Dry Creek Phase II Reconstruction”, PW 23-17 and authorization to adver](matter-2023-04-18-23-0424-2b0ab471-eec2d3f2.md) `matter:2023-04-18-23-0424-2b0ab471`
+- [Director of Public Works requests the following actions related to the Milton Road Flapgate Project, PW 18-21: 1. Approval of plans and specifications; and 2. A](matter-2018-07-24-6j-03a74d59-ee0c9f23.md) `matter:2018-07-24-6j-03a74d59`
+- [Interim County Executive Officer and Risk and Emergency Services Manager recommend the Board of Supervisors receive a presentation from the County’s Excess Insu](matter-2023-02-28-23-0101-b987d3e5-ee9d304e.md) `matter:2023-02-28-23-0101-b987d3e5`
+- [Interim County Executive Officer will provide a report on pending future agenda items requested at the Board meetings of January 24, 2023, and January 31, 2023,](matter-2023-02-07-23-0209-8d1594d2-ee3bf4e0.md) `matter:2023-02-07-23-0209-8d1594d2`
+- [matter:2015-08-11-9E](matter-2015-08-11-9e-ee5b413a.md) `matter:2015-08-11-9E`
+- [matter:2016-08-02-6I](matter-2016-08-02-6i-eeeee870.md) `matter:2016-08-02-6I`
+- [matter:2017-03-21-6N](matter-2017-03-21-6n-ee3c183e.md) `matter:2017-03-21-6N`
+- [matter:2017-06-06-9H](matter-2017-06-06-9h-ee7329d5.md) `matter:2017-06-06-9H`
+- [matter:2017-07-18-6H](matter-2017-07-18-6h-ee893d41.md) `matter:2017-07-18-6H`
+- [matter:2017-08-01-6R](matter-2017-08-01-6r-ee4cc9d7.md) `matter:2017-08-01-6R`
+- [matter:2018-10-30-10D](matter-2018-10-30-10d-eef3cc63.md) `matter:2018-10-30-10D`
+- [matter:2019-05-21-6G](matter-2019-05-21-6g-ee9b613a.md) `matter:2019-05-21-6G`
+- [matter:2019-07-09-6Y](matter-2019-07-09-6y-ee73cec5.md) `matter:2019-07-09-6Y`
+- [matter:2019-12-17-9E](matter-2019-12-17-9e-eef9127a.md) `matter:2019-12-17-9E`
+- [matter:2020-06-09-6Y](matter-2020-06-09-6y-ee91d361.md) `matter:2020-06-09-6Y`
+- [matter:2020-06-16-9E](matter-2020-06-16-9e-ee0f05a7.md) `matter:2020-06-16-9E`
+- [matter:2020-09-22-6C](matter-2020-09-22-6c-ee3c6aa7.md) `matter:2020-09-22-6C`
+- [matter:2022-02-01-22-34-02ee34ec](matter-2022-02-01-22-34-02ee34ec-eee494f5.md) `matter:2022-02-01-22-34-02ee34ec`
+- [matter:2024-03-12-24-385-f1eafc52](matter-2024-03-12-24-385-f1eafc52-ee83ef3b.md) `matter:2024-03-12-24-385-f1eafc52`
+- [Proclamation "Small Business Saturday, November 29, 2014"](matter-2014-11-18-hist-11470-da6c8e54-ee246869.md) `matter:2014-11-18-hist-11470-da6c8e54`
+- [Proclamation recognizing Ronald Abernethy for his service and contributions as Public Defender for Napa County.](matter-2024-06-11-24-1051-f1c7411d-eefe8d4a.md) `matter:2024-06-11-24-1051-f1c7411d`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: County Counsel](matter-2022-11-21-22-2114-86848027-eee2c96d.md) `matter:2022-11-21-22-2114-86848027`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Library Services and Community Outreach Closed session held. No report](matter-2017-01-24-15a-23491ceb-ee4d98eb.md) `matter:2017-01-24-15a-23491ceb`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (See LBRID Minutes).](matter-2015-08-11-9a-a2ed64fd-eeec3961.md) `matter:2015-08-11-9a-a2ed64fd`
+- [Recess to the Silverado Community Services District (SCSD) special meeting (See SCSD Minutes).](matter-2015-04-07-9a-2a441748-ee4adb42.md) `matter:2015-04-07-9a-2a441748`
+- [Sheriff requests the following actions regarding the California Department of Parks and Recreation, Division of Boating and Waterways, Boating Safety and Enforc](matter-2022-12-06-22-2209-2d6d87dc-eef7fe67.md) `matter:2022-12-06-22-2209-2d6d87dc`
+- [Statement of Investment Policy](matter-2013-06-18-hist-8798-07b1be97-ee85ce6b.md) `matter:2013-06-18-hist-8798-07b1be97`

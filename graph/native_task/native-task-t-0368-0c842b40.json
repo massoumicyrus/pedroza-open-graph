@@ -1,0 +1,102 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "native-task:T-0368",
+ "type": "native_task",
+ "name": "Pedroza AT-01 | Identity Resolution Layer",
+ "md": "graph/native_task/native-task-t-0368-0c842b40.md",
+ "json": "graph/native_task/native-task-t-0368-0c842b40.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/native_task/native-task-t-0368-0c842b40.json",
+ "aliases": [],
+ "record": {
+  "case_snapshot_ref": "sha256:04563b6cbcb8bb4d5ae427b2686f4579b268c090483decdb240ee6d1a1ddb2f6",
+  "current_state": "taken",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:25:29.919Z",
+    "previous_hash": "ce4e61821573cb689a5d699be6f111fbe414696913d565026dcafd333c2ce8eb",
+    "reason": "Reconcile current request and task evidence without changing underlying agency or native task states."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:40:06.155Z",
+    "previous_hash": "11fea9e417f239401aa19a8db9bdf261e99bd6a890eb50666b17cf3fc39b25a0",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "native-task:T-0368",
+  "name": "Pedroza AT-01 | Identity Resolution Layer",
+  "native_id": "T-0368",
+  "owning_api": "/api/tasks/T-0368",
+  "owning_api_hash": "sha256:bb87a447b456d97e785a61627e99dcf43604137b7facd95d0ee385411e1c6d29",
+  "owning_api_verified_at": "2026-11-21T02:39:43Z",
+  "provenance": [
+   {
+    "locator": "T-0368",
+    "source_id": "source:build:native-tasks"
+   }
+  ],
+  "source": "build native task API",
+  "source_state_note": "Current state and November 20 evidence verified through the owning task API.",
+  "title": "Pedroza AT-01 | Identity Resolution Layer",
+  "type": "native_task",
+  "updated": "2026-11-21T02:39:41.147Z",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:992dec4357eb7106f05e392cbffb2812301508e92a9347f41cf6b11b37610ce5",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:04563b6cbcb8bb4d5ae427b2686f4579b268c090483decdb240ee6d1a1ddb2f6",
+     "name": "Pedroza AT-01 | Identity Resolution Layer",
+     "path": "graph/source_content/8f/sha256-04563b6cbcb8bb4d5ae427b2686f4579b268c090483decdb240ee-8f21f62f.json",
+     "edge_id": "edge:5ab2b2da7b5bb12839c96af0109053409be45b79f34df2ff8470b3bec2932a0c",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "has_case_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:90146bda102b97e717cbf0ae07229c84419aa8258e1db7149daf3735d48d3550",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "linked_to_native_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:AT-01",
+     "name": "Identity Resolution Layer",
+     "path": "graph/protocol_task/protocol-task-task-at-01-3ca6a31a.json",
+     "edge_id": "edge:926638b145b356917b0ec55608e768bd9fe62307d67b4e373d7c3b434535b9d0",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

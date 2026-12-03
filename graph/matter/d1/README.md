@@ -1,0 +1,48 @@
+# matter, group d1
+
+44 objects.
+
+- [9:00 AM](matter-2020-04-07-9a-2f351c77-d1f12512.md) `matter:2020-04-07-9a-2f351c77`
+- [Agricultural Commissioner/Sealer of Weights & Measures requests approval of and authorization for the Chair to sign the following renewal agreements for the ter](matter-2015-08-11-6k-6810b214-d1eae899.md) `matter:2015-08-11-6k-6810b214`
+- [Appointment of qualified candidates to those special district boards in the County where the number of candidates does not exceed the number of offices to be fi](matter-2024-11-12-24-1916-691f1299-d10e57cd.md) `matter:2024-11-12-24-1916-691f1299`
+- [Approve City Council Minutes for the Regular City Council Meeting](matter-2013-04-02-hist-8596-7d16fd93-d1b2d703.md) `matter:2013-04-02-hist-8596-7d16fd93`
+- [Auditor-Controller requests adoption of a Resolution establishing the Fiscal Year 2023-24 appropriation limit and revenues subject to the limit for the Lake Ber](matter-2023-09-26-23-1379-326f0395-d1a53641.md) `matter:2023-09-26-23-1379-326f0395`
+- [Auditor-Controller requests authorization to prepare the necessary accounting entries to close the financial books for the fiscal year ended June 30, 2022. (4/5](matter-2022-08-23-22-1595-64b4eca2-d1d87480.md) `matter:2022-08-23-22-1595-64b4eca2`
+- [Auditor-Controller requests authorization to process an Assessor Division reduction in assessed value in excess of the $10,000,000 limit set forth in Resolution](matter-2016-12-06-6h-00d947b2-d1faff3b.md) `matter:2016-12-06-6h-00d947b2`
+- [Chief Information Officer and County Executive Officer/Purchasing Agent request the following: 1 . Declare certain items of personal property as surplus and no ](matter-2017-11-14-6j-c2789f50-d175dfdf.md) `matter:2017-11-14-6j-c2789f50`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 200140B with Therapy Associates of Solano/](matter-2022-06-07-22-1048-edf2dc73-d14530e5.md) `matter:2022-06-07-22-1048-edf2dc73`
+- [County Executive Officer and Risk and Emergency Services Manager requests approval of Budget Transfer No. CEO022 increasing appropriations in the amount of $256](matter-2021-05-04-21-130-3718a71d-d191b3aa.md) `matter:2021-05-04-21-130-3718a71d`
+- [County Executive Officer requests adoption of a resolution, pursuant to Sections 9314 and 9316 of the Public Resources Code, appointing Ashley Anderson Bennett,](matter-2016-11-08-6ee-7997a9f5-d1ed146a.md) `matter:2016-11-08-6ee-7997a9f5`
+- [County Executive Officer requests approval of the following actions regarding the 2015-2016 Grand Jury Final Reports:Accept, file and respond to "Facility Manag](matter-2016-05-24-6gg-d7753963-d14ecc17.md) `matter:2016-05-24-6gg-d7753963`
+- [County Executive Officer requests discussion and possible action authorizing the Chair of the Board of Supervisors to sign on behalf of the Board of Supervisors](matter-2018-08-14-10f-7156c665-d180c7b7.md) `matter:2018-08-14-10f-7156c665`
+- [County Executive Officer/Purchasing Agent and Purchasing Manager request the following: 1. Declare certain capital asset vehicles and equipment as surplus and n](matter-2016-11-22-6v-8237ff20-d143e344.md) `matter:2016-11-22-6v-8237ff20`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Revenue Agreement No. 230466B with California D](matter-2023-06-27-23-0901-af3883c2-d190fb9a.md) `matter:2023-06-27-23-0901-af3883c2`
+- [Director of Health and Human Services requests adoption of a resolution approving the Mental Health Services Act (MHSA) Fiscal Year 2014-2015 to Fiscal Year 201](matter-2015-05-19-6l-9d54bb88-d1ad2b12.md) `matter:2015-05-19-6l-9d54bb88`
+- [Director of Housing and Intergovernmental Affairs requests the Board of Supervisors receive a report and provide input to staff on drafting a First Source Hire ](matter-2016-08-30-9e-9f082be5-d1f09bae.md) `matter:2016-08-30-9e-9f082be5`
+- [Director of Human Resources and Director of Health and Human Services Agency request adoption of a resolution amending the Table and Index of Classes, the Depar](matter-2016-09-13-6k-5fd3a8a2-d18abedf.md) `matter:2016-09-13-6k-5fd3a8a2`
+- [Director of Human Resources and Director of Planning, Building and Environmental Services request adoption of a resolution amending the Table and Index of Class](matter-2015-02-10-6v-5c84747e-d112085f.md) `matter:2015-02-10-6v-5c84747e`
+- [Director of Library Services and Community Outreach requests the following: 1. A waiver of competitive bidding requirements and sole source award from Dr. Guill](matter-2018-06-19-6x-b01a89ff-d1c362cb.md) `matter:2018-06-19-6x-b01a89ff`
+- [Director of Planning, Building and Environmental Services will provide an update on the current drought and requests the following actions to address the contin](matter-2022-02-08-22-333-88b45cf0-d1da3a5f.md) `matter:2022-02-08-22-333-88b45cf0`
+- [Director of Public Works requests award of a construction contract for the East Central Paving Project, RDS 21-25 to Argonaut Constructors of Santa Rosa, Califo](matter-2021-08-10-21-710-534809c1-d1caec6b.md) `matter:2021-08-10-21-710-534809c1`
+- [Director of Public Works requests award of the contract for the “Redwood Road MPM 4.5 Slide Repair Project”, RDS 23-25 to E.E. Gilbert Construction, Inc. of Mar](matter-2023-08-22-23-1369-4f3f215c-d1c32983.md) `matter:2023-08-22-23-1369-4f3f215c`
+- [District Manager requests discussion of, and possible action regarding the format of the Napa County Flood Control and Water Conservation District (District) Bo](matter-2022-03-01-22-415-598335ad-d168f4ed.md) `matter:2022-03-01-22-415-598335ad`
+- [matter:2015-03-10-9A](matter-2015-03-10-9a-d181f6a7.md) `matter:2015-03-10-9A`
+- [matter:2016-11-08-9D](matter-2016-11-08-9d-d14df24e.md) `matter:2016-11-08-9D`
+- [matter:2017-02-28-6X](matter-2017-02-28-6x-d18d82c6.md) `matter:2017-02-28-6X`
+- [matter:2017-04-18-6DD](matter-2017-04-18-6dd-d13f4240.md) `matter:2017-04-18-6DD`
+- [matter:2017-06-20-6W](matter-2017-06-20-6w-d1a9743a.md) `matter:2017-06-20-6W`
+- [matter:2017-07-11-9D](matter-2017-07-11-9d-d13fe063.md) `matter:2017-07-11-9D`
+- [matter:2017-08-29-6g-3161c4b2](matter-2017-08-29-6g-3161c4b2-d11dcb27.md) `matter:2017-08-29-6g-3161c4b2`
+- [matter:2017-09-26-6X](matter-2017-09-26-6x-d10fbf27.md) `matter:2017-09-26-6X`
+- [matter:2019-01-08-6U](matter-2019-01-08-6u-d15e1931.md) `matter:2019-01-08-6U`
+- [matter:2019-07-09-6CC](matter-2019-07-09-6cc-d1156a4a.md) `matter:2019-07-09-6CC`
+- [matter:2019-10-08-6F](matter-2019-10-08-6f-d1710dfd.md) `matter:2019-10-08-6F`
+- [matter:2020-12-15-10A](matter-2020-12-15-10a-d1129d98.md) `matter:2020-12-15-10A`
+- [matter:2021-09-28-21-888-95adfc2d](matter-2021-09-28-21-888-95adfc2d-d1851f1b.md) `matter:2021-09-28-21-888-95adfc2d`
+- [matter:2024-04-23-24-654-6964689d](matter-2024-04-23-24-654-6964689d-d1d45586.md) `matter:2024-04-23-24-654-6964689d`
+- [matter:2024-12-03-24-1968](matter-2024-12-03-24-1968-d14e1990.md) `matter:2024-12-03-24-1968`
+- [Napa County Flood Control and Water Conservation District Board’s organization for 2022: Election of Officers (Chairperson and Vice-Chairperson).](matter-2022-01-04-21-1432-51051aeb-d1f81a14.md) `matter:2022-01-04-21-1432-51051aeb`
+- [Receive presentation from MCE Clean Energy staff on program updates and future projects affecting Napa County. (No Fiscal Impact, Discretionary)](matter-2024-02-06-24-171-c11495da-d1e10845.md) `matter:2024-02-06-24-171-c11495da`
+- [Second Reading and Final Adoption of Ordinance Repealing the Medical Marijuana Dispensary Ordinance](matter-2013-12-17-hist-9928-e22c7344-d13d4563.md) `matter:2013-12-17-hist-9928-e22c7344`
+- [SET MATTER 11:00 AM - 15 Minutes Director of Health and Human Services to provide a presentation regarding the Assisted Outpatient Treatment Program (AOT) also ](matter-2021-05-18-21-311-55585d98-d1800145.md) `matter:2021-05-18-21-311-55585d98`
+- [Treasurer-Tax Collector requests the following actions regarding the County's investments: 1. Adoption of a resolution renewing the delegation of investment/rei](matter-2015-03-24-6o-42db1680-d1d2ede0.md) `matter:2015-03-24-6o-42db1680`

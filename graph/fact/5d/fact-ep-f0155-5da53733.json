@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0155",
+ "type": "fact",
+ "name": "press_claim_topic",
+ "md": "graph/fact/5d/fact-ep-f0155-5da53733.md",
+ "json": "graph/fact/5d/fact-ep-f0155-5da53733.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5d/fact-ep-f0155-5da53733.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0155",
+  "name": "press_claim_topic",
+  "observed_at": "2024-02-15",
+  "predicate": "press_claim_topic",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10325",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Federal subpoenas",
+  "src": "https://sf.eater.com/2024/2/15/24074372/napa-valley-wineries-subpoena-federal-investigation-alfredo-pedroza | MASTER-stories.tsv S101 Topic field",
+  "subject": "agency:fbi",
+  "text": "Federal subpoenas",
+  "type": "fact",
+  "value": {
+   "date": "2024-02-15",
+   "grade": "SOURCED",
+   "id": "EP-F0155",
+   "object": "Federal subpoenas",
+   "predicate": "press_claim_topic",
+   "source": "https://sf.eater.com/2024/2/15/24074372/napa-valley-wineries-subpoena-federal-investigation-alfredo-pedroza | MASTER-stories.tsv S101 Topic field",
+   "subject": "agency:fbi"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:fbi",
+     "name": "FBI",
+     "path": "graph/agency/agency-fbi-38422a88.json",
+     "edge_id": "edge:bac1cbd0ac32ec3675b68bd8da5a7b7aa351c58eef3befc6544a841b3e8f9311",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

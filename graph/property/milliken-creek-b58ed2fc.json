@@ -1,0 +1,86 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "milliken-creek",
+ "type": "property",
+ "name": "Milliken Creek",
+ "md": "graph/property/milliken-creek-b58ed2fc.md",
+ "json": "graph/property/milliken-creek-b58ed2fc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/property/milliken-creek-b58ed2fc.json",
+ "aliases": [
+  "place:milliken-creek"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "milliken-creek",
+  "kind": "property",
+  "name": "Milliken Creek",
+  "props": {
+   "appearances_stories": "1",
+   "lanes": [
+    "a"
+   ],
+   "merged_alias_ids": [
+    "place:milliken-creek"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1788",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "property",
+  "visibility": "public"
+ },
+ "out": {
+  "flows_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "milliken-reservoir",
+     "name": "Milliken Reservoir (City of Napa)",
+     "path": "graph/property/milliken-reservoir-fb514899.json",
+     "edge_id": "edge:94a690d1c2f6c955951ef84a6f0e1aa8809c5b62d2a6bf6e5b478dab37af8e69",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "diverts_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "wr-a003172",
+     "name": "Water Right A003172 / Permit 1821 / License 5208 (City of Napa, Milliken Creek)",
+     "path": "graph/water_right/wr-a003172-f637c0ec.json",
+     "edge_id": "edge:06f707697d3ecb23c8f6d22e94bf68813248a8c5ebd591c804f6641e57dcc674",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "wr-a025712",
+     "name": "Water Right A025712 / Permit 18448 (City of Napa, Milliken Creek)",
+     "path": "graph/water_right/wr-a025712-caeaa4a5.json",
+     "edge_id": "edge:2ad042890f56d959adc1df2c5c0c6e999c59208972a8243fa0a7cc1a517f2273",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "drains_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "property:walt-ranch",
+     "name": "Walt Ranch / Osos Ridge Preserve",
+     "path": "graph/property/property-walt-ranch-cdc21da0.json",
+     "edge_id": "edge:16d857cb09dd6ce8d79a57fa2ba968134d0968d0e0b1bba9843c48d48150b46d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G075",
+ "type": "proposed_evidence_acquisition",
+ "name": "OLE award approval vs payment and recusal",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g075-53386490.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g075-53386490.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g075-53386490.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / finance",
+  "domain": "High-value tracks",
+  "id": "acquisition:G075",
+  "name": "OLE award approval vs payment and recusal",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:367ddcfc9c4f065760e3d8aab0b5dcae9afc969bf2df04b8d9288cdebc6fe453",
+  "provenance": [
+   {
+    "locator": "acquisitions/G075",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts verified | Existing OLE award/payment scope; federal gap requires award ID",
+  "success_not_inferred": true,
+  "title": "OLE award approval vs payment and recusal",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G075"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:napa-county:26-1544",
+     "name": "OLE Health disbursements",
+     "path": "graph/public_records_request/request-napa-county-26-1544-d180e94a.json",
+     "edge_id": "edge:def22778ec72597970eafdd287d8444009f10b47582681ea921a50fb476b0f04",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1572",
+     "name": "OLE Health award, contract and recusal records",
+     "path": "graph/public_records_request/request-napa-county-26-1572-d4c44a36.json",
+     "edge_id": "edge:c825e4b4004607e7a087a6539a79a7b68f60e35409ec2b8dc138d64fb7e4dafe",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:98fae580b90a94034007639fb738020444e57e4db08ce241fe2b1273ffda885d",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:367ddcfc9c4f065760e3d8aab0b5dcae9afc969bf2df04b8d9288cdebc6fe453",
+     "name": "Source content 367ddcfc9c4f",
+     "path": "graph/source_content/3d/sha256-367ddcfc9c4f065760e3d8aab0b5dcae9afc969bf2df04b8d9288-3d01393c.json",
+     "edge_id": "edge:aeab65127513eb35b24bea0282e4a7855ba9f390e0b9da22b05743cb0765fc67",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1589",
+     "name": "Prior request scope and release-index reconciliation",
+     "path": "graph/public_records_request/request-napa-county-26-1589-3f88ae1b.json",
+     "edge_id": "edge:a8ec815b863902c3d26a34389bce809193b3b072e354c9fb548e5ede49b3389b",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

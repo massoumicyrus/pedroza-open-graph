@@ -1,0 +1,206 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:stagecoach-vineyard",
+ "type": "company",
+ "name": "Stagecoach Vineyard",
+ "md": "graph/company/company-stagecoach-vineyard-fdfdc717.md",
+ "json": "graph/company/company-stagecoach-vineyard-fdfdc717.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-stagecoach-vineyard-fdfdc717.json",
+ "aliases": [
+  "org:stagecoach-vineyard"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:stagecoach-vineyard",
+  "kind": "company",
+  "name": "Stagecoach Vineyard",
+  "props": {
+   "appearances_stories": "3",
+   "disposition": "updated",
+   "lanes": [
+    1,
+    5
+   ],
+   "merged_alias_ids": [
+    "org:stagecoach-vineyard"
+   ],
+   "note": "Atlas Peak; developed by the Krupp brothers from 1995; sold to Gallo Apr 13, 2017 ($180M per recorded deeds)",
+   "props": {
+    "aliases": [
+     "Stagecoach Vineyards"
+    ],
+    "branch_ids": [
+     "B2-046"
+    ],
+    "degree_out": [
+     {
+      "name": "E. & J. Gallo Winery",
+      "rel": "owner_parent (acquired 2017)",
+      "source_url": "http://www.gallo.com/press/2017-03-23-stagecoach-vineyard"
+     },
+     {
+      "name": "Jan Krupp",
+      "rel": "founder_and_seller",
+      "source_url": "http://www.gallo.com/press/2017-03-23-stagecoach-vineyard"
+     },
+     {
+      "name": "Krupp Brothers Winery",
+      "rel": "founding_partnership",
+      "source_url": "https://www.napawineproject.com/krupp-brothers-winery/"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Largest contiguous vineyard in Napa Valley: 1,300+ acres across Atlas Peak and Pritchard Hill, 600+ acres planted; developed from 1995 by Dr. Jan Krupp (Krupp Brothers); sold to E. & J. Gallo Winery in March 2017 (terms undisclosed; Gallo honored existing grape contracts)",
+      "source_url": "http://www.gallo.com/press/2017-03-23-stagecoach-vineyard"
+     }
+    ],
+    "links": [
+     {
+      "title": "The Story of Stagecoach — official site",
+      "type": "official_site",
+      "url": "https://www.stagecoachvineyard.com/our_story/the_story_of_stagecoach.php"
+     },
+     {
+      "title": "Our Vineyard — Stagecoach Vineyard official site",
+      "type": "official_site",
+      "url": "https://www.stagecoachvineyard.com/estate/our_vineyards.php"
+     },
+     {
+      "title": "E. & J. Gallo Winery acquires iconic Stagecoach Vineyard in Napa Valley — Gallo press release, March 23, 2017",
+      "type": "news",
+      "url": "http://www.gallo.com/press/2017-03-23-stagecoach-vineyard"
+     },
+     {
+      "title": "Stagecoach Vineyard company profile & ownership — Mergr (acquired by E. & J. Gallo Winery, 2017-03-23; 3555 Soda Canyon Road, Napa)",
+      "type": "registry",
+      "url": "https://mergr.com/company/stagecoach-vineyard"
+     }
+    ],
+    "searches": [
+     "Stagecoach Vineyard Atlas Peak Gallo Napa"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:102",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "founder_and_seller": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:jan-krupp",
+     "name": "Jan Krupp",
+     "path": "graph/person/c8/person-jan-krupp-c83551bb.json",
+     "edge_id": "edge:71d574a0fe9891f1a5b7b74855d977cbeea4aed859b1dd8997a5ad7aa57a8e86",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "founding_partnership": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Krupp Brothers Winery",
+     "name": "Krupp Brothers Winery",
+     "path": "graph/entity/krupp-brothers-winery-a0f32d15.json",
+     "edge_id": "edge:72e30c304fa68327b9323efd5959eba261c487e9038aaf4a7fc10634cfff9769",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "owner_parent (acquired 2017)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:e-j-gallo-winery",
+     "name": "E. & J. Gallo Winery",
+     "path": "graph/company/company-e-j-gallo-winery-f572e569.json",
+     "edge_id": "edge:f096f5730a129c8f5aff487380383a44dceaf811aaad244cdae6cf8b37eedb44",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:AT01-F151",
+     "name": "alias_of",
+     "path": "graph/fact/fe/fact-at01-f151-fe2b3a8a.json",
+     "edge_id": "edge:e090855cf0caaac6425c7ca70fb0eabdc5feada45f339583dd2f334882f53635",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:F241",
+     "name": "gallo_sale",
+     "path": "graph/fact/08/fact-f241-082d3dd8.json",
+     "edge_id": "edge:7a3ce2b794499cec71787e8a09572c6c33af0aec6691e49d74a3077b67237f38",
+     "evidence_status": "INDEPENDENT-SECONDARY"
+    },
+    {
+     "id": "fact:vm16-laneA-00025",
+     "name": "abc_license_search",
+     "path": "graph/fact/a4/fact-vm16-lanea-00025-a45937db.json",
+     "edge_id": "edge:e120c8d8f5dac310f2952a0fa0860adadecac0f5bbddb43258fc789807378af5",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "co-founder": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:jan-krupp",
+     "name": "Jan Krupp",
+     "path": "graph/person/c8/person-jan-krupp-c83551bb.json",
+     "edge_id": "edge:4831e421c5a61b7e880c647e40397a1afe12dd148b63fe5514aed1fafc0716a6",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "owns": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:e-j-gallo-winery",
+     "name": "E. & J. Gallo Winery",
+     "path": "graph/company/company-e-j-gallo-winery-f572e569.json",
+     "edge_id": "edge:40dbfe5c739b820decadc9fab5d97904e55e31ef65da7b76cc48ba2d1854591f",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "vineyard manager": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:esteban-llamas",
+     "name": "Esteban Llamas",
+     "path": "graph/person/8a/person-esteban-llamas-8a1b2705.json",
+     "edge_id": "edge:55aeeeb32ff7c15862f2593f5f6d89034d3b7a0f212997b82ac19c55b78f6d7d",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,12 @@
+# source_content, group 58
+
+8 objects.
+
+- [Cross-check waste-related donated wine, in-kind contributions and monetary donations for duplicate reporting](sha256-2f746e3efdc6d51a8e30a6e90096619681ed2e1fad48504c5b848-58f577e2.md) `sha256:2f746e3efdc6d51a8e30a6e90096619681ed2e1fad48504c5b8487cc09140efe`
+- [Pedroza original export manifest](sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.md) `sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69`
+- [Retrieve each annual Form 700 disclosure for service tenure](sha256-4f5430dc6e6d34db89ba985588adfe2fc1b7f0a55fea9f61ff98e-58f23973.md) `sha256:4f5430dc6e6d34db89ba985588adfe2fc1b7f0a55fea9f61ff98ef6f7fab1b4b`
+- [Source content 7bce3ddf4f46](sha256-7bce3ddf4f463059f6b084da8f5f147e9d7cd3a4304c772c4983e-589603fe.md) `sha256:7bce3ddf4f463059f6b084da8f5f147e9d7cd3a4304c772c4983e5d9fca7292d`
+- [Source content 89a689517563](sha256-89a6895175631898e581b7fde1cede4c13e2314216f213ffc65a3-587a5c6e.md) `sha256:89a6895175631898e581b7fde1cede4c13e2314216f213ffc65a36b2f7756888`
+- [Source content a2f671f94288](sha256-a2f671f942880be9e104f1cbee3cd38419bf762d2a491a26c99d6-58cff588.md) `sha256:a2f671f942880be9e104f1cbee3cd38419bf762d2a491a26c99d6533bf68d897`
+- [Source content a70381a5187a](sha256-a70381a5187a1389a9ccbbbefc68dc3b105ff7136e179ac7e0c8f-584b550c.md) `sha256:a70381a5187a1389a9ccbbbefc68dc3b105ff7136e179ac7e0c8f8bb5b95ea5c`
+- [Source content fe197f593d22](sha256-fe197f593d2288a84a2b62301459c7218dc4846eb6dd09494efb7-58073a87.md) `sha256:fe197f593d2288a84a2b62301459c7218dc4846eb6dd09494efb73d316d07541`

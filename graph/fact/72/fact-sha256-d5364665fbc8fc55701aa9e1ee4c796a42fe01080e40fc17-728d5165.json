@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:d5364665fbc8fc55701aa9e1ee4c796a42fe01080e40fc17138eb28709c3320f",
+ "type": "fact",
+ "name": "money_flow",
+ "md": "graph/fact/72/fact-sha256-d5364665fbc8fc55701aa9e1ee4c796a42fe01080e40fc17-728d5165.md",
+ "json": "graph/fact/72/fact-sha256-d5364665fbc8fc55701aa9e1ee4c796a42fe01080e40fc17-728d5165.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/72/fact-sha256-d5364665fbc8fc55701aa9e1ee4c796a42fe01080e40fc17-728d5165.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:sha256:d5364665fbc8fc55701aa9e1ee4c796a42fe01080e40fc17138eb28709c3320f",
+  "name": "money_flow",
+  "observed_at": "FYE2025",
+  "predicate": "money_flow",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:32587",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "{\"date\": \"FYE2025\", \"payer\": \"OLE Health\", \"payee\": \"OCHIN (top contractor)\", \"amount\": \"2848955.00\", \"instrument_or_source\": \"Form 990 contractor table via f3-money-out.md\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Yes\", \"duplicate_or_overlap\": \"Largest of 25 contractor rows extracted\"}",
+  "src": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+  "subject": "organization:ole-health",
+  "text": "{\"date\": \"FYE2025\", \"payer\": \"OLE Health\", \"payee\": \"OCHIN (top contractor)\", \"amount\": \"2848955.00\", \"instrument_or_source\": \"Form 990 contractor table via f3-money-out.md\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Yes\", \"duplicate_or_overlap\": \"Largest of 25 contractor rows extracted\"}",
+  "type": "fact",
+  "value": {
+   "date": "FYE2025",
+   "grade": "",
+   "id": "",
+   "object": "{\"date\": \"FYE2025\", \"payer\": \"OLE Health\", \"payee\": \"OCHIN (top contractor)\", \"amount\": \"2848955.00\", \"instrument_or_source\": \"Form 990 contractor table via f3-money-out.md\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Yes\", \"duplicate_or_overlap\": \"Largest of 25 contractor rows extracted\"}",
+   "predicate": "money_flow",
+   "source": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+   "subject": "OLE Health"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:bf9c04fc03732fb21a7837200a35a49fe561e8edc870fb45b8d6df66b2a48b71",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

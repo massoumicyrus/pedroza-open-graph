@@ -1,0 +1,44 @@
+# matter, group 14
+
+40 objects.
+
+- [9:00 AM Recess to the Napa County Public Improvement Corporation (NCPIC) special meeting (see NCPIC Minutes). Cc. 9:00 AM Recess to the Silverado Community Serv](matter-2018-01-09-9b-2c2c1580-14029d0b.md) `matter:2018-01-09-9b-2c2c1580`
+- [Approve and Adopt the Tentative Agreement dated July 17, 2014, between the City of Napa and the Napa Police Officers™ Association](matter-2014-08-19-hist-11285-5e935335-14c3af20.md) `matter:2014-08-19-hist-11285-5e935335`
+- [Auditor-Controller to present and request acceptance of the Annual Comprehensive Financial Report (ACFR) and the Single Audit Report - Schedule of Expenditures ](matter-2022-01-25-22-02-311f935d-143f1570.md) `matter:2022-01-25-22-02-311f935d`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2015-02-10-9a-1826b1a0-142939ca.md) `matter:2015-02-10-9a-1826b1a0`
+- [Clerk of the Board requests approval of minutes from the following regular and special meetings: August 18, 2020, October 20, 2020, and November 10, 2020.](matter-2021-11-16-21-1202-7dcf750e-14f786ad.md) `matter:2021-11-16-21-1202-7dcf750e`
+- [Clerk of the Board requests approval of minutes from the May 3, 2022 meeting.](matter-2022-05-17-22-1009-0483c63b-144840c4.md) `matter:2022-05-17-22-1009-0483c63b`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representative: Alice Hughey, Acting](matter-2015-09-22-15a-171ae3a6-144ccf92.md) `matter:2015-09-22-15a-171ae3a6`
+- [County Counsel requests approval of and authorization for the](matter-2016-01-26-6k-8b0dd5aa-14d1b8b5.md) `matter:2016-01-26-6k-8b0dd5aa`
+- [County Counsel requests approval of Budget Transfer No. PDE001 appropriating $40,000 in the Conflict Public Defender Budget and reducing the General Fund Contin](matter-2021-05-18-21-207-1eda6371-14b90ac9.md) `matter:2021-05-18-21-207-1eda6371`
+- [County Executive Officer requests appointment of the County Executive Officer (CEO) or, in his/her absence, the Assistant CEO to the Napa Redevelopment Oversigh](matter-2016-10-04-6dd-2b43c2cf-14575534.md) `matter:2016-10-04-6dd-2b43c2cf`
+- [County Executive Officer requests approval of Budget Transfer No. CEOO14 in the Affordable Housing Fund increasing appropriations in the Affordable Housing- VVo](matter-2018-04-10-6bb-46927417-1473c967.md) `matter:2018-04-10-6bb-46927417`
+- [County Executive Officer requests approval of the following actions regarding the 2015-2016 Grand Jury Final Reports: 1. Accept, file and respond to "Napa Count](matter-2016-06-07-6x-1e36f8df-142431f5.md) `matter:2016-06-07-6x-1e36f8df`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-02-6c-0f5aef72-14bd3bea.md) `matter:2016-08-02-6c-0f5aef72`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-09-20-6a-5ae396bf-14d3f36c.md) `matter:2016-09-20-6a-5ae396bf`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a revenue agreement with the California Department of Public ](matter-2015-05-19-6j-6bfbdf4a-14a67f53.md) `matter:2015-05-19-6j-6bfbdf4a`
+- [Director of Human Resources and Director of Public Works request adoption of a resolution amending the Departmental Allocation List for the Public Works Departm](matter-2018-12-04-6q-7217aff2-1474a7da.md) `matter:2018-12-04-6q-7217aff2`
+- [Director of Human Resources to introduce new County employees.](matter-2023-02-07-23-0208-51710ecc-144d0831.md) `matter:2023-02-07-23-0208-51710ecc`
+- [Health Reimbursement Arrangement Trust “ Replacement of Administrator and Termination of Trustee Agreement](matter-2013-05-07-hist-8614-2db40ef3-146e6dd0.md) `matter:2013-05-07-hist-8614-2db40ef3`
+- [Kennedy Park Master Plan Update](matter-2014-12-16-hist-11566-2f6ee0cd-142274e3.md) `matter:2014-12-16-hist-11566-2f6ee0cd`
+- [matter:2013-11-05-hist-9674-769bde95](matter-2013-11-05-hist-9674-769bde95-14b8e9d7.md) `matter:2013-11-05-hist-9674-769bde95`
+- [matter:2015-04-07-11A](matter-2015-04-07-11a-14a2b9ef.md) `matter:2015-04-07-11A`
+- [matter:2015-08-11-9B](matter-2015-08-11-9b-146adf06.md) `matter:2015-08-11-9B`
+- [matter:2016-06-21-9Q](matter-2016-06-21-9q-14b72786.md) `matter:2016-06-21-9Q`
+- [matter:2017-05-16-6F](matter-2017-05-16-6f-1476f00c.md) `matter:2017-05-16-6F`
+- [matter:2017-08-01-6P](matter-2017-08-01-6p-14d24931.md) `matter:2017-08-01-6P`
+- [matter:2018-01-09-3A](matter-2018-01-09-3a-148ac7b3.md) `matter:2018-01-09-3A`
+- [matter:2019-03-19-10D](matter-2019-03-19-10d-14b89c76.md) `matter:2019-03-19-10D`
+- [matter:2019-03-26-6I](matter-2019-03-26-6i-145c95f6.md) `matter:2019-03-26-6I`
+- [matter:2019-05-21-6Y](matter-2019-05-21-6y-1420b7cd.md) `matter:2019-05-21-6Y`
+- [matter:2019-07-23-6D](matter-2019-07-23-6d-14718d94.md) `matter:2019-07-23-6D`
+- [matter:2019-10-15-10D](matter-2019-10-15-10d-1453a510.md) `matter:2019-10-15-10D`
+- [matter:2019-11-12-6W](matter-2019-11-12-6w-143bf5da.md) `matter:2019-11-12-6W`
+- [matter:2020-01-14-6N](matter-2020-01-14-6n-144c93c3.md) `matter:2020-01-14-6N`
+- [matter:2020-07-14-6C](matter-2020-07-14-6c-1498bfcf.md) `matter:2020-07-14-6C`
+- [matter:2021-06-15-21-564-7e7ba416](matter-2021-06-15-21-564-7e7ba416-1413aa28.md) `matter:2021-06-15-21-564-7e7ba416`
+- [matter:2022-07-12-22-1383-c386f192](matter-2022-07-12-22-1383-c386f192-14a3725d.md) `matter:2022-07-12-22-1383-c386f192`
+- [matter:2023-01-10-23-0053-967c8cb1](matter-2023-01-10-23-0053-967c8cb1-14419962.md) `matter:2023-01-10-23-0053-967c8cb1`
+- [matter:2024-07-23-24-1050-8f5b2c5e](matter-2024-07-23-24-1050-8f5b2c5e-149e412e.md) `matter:2024-07-23-24-1050-8f5b2c5e`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2016-07-19-15b-b318cbe6-14fc97e1.md) `matter:2016-07-19-15b-b318cbe6`
+- [SET MATTER 1:30 PM - Arts Council Napa Valley Interim County Executive Officer requests the following actions regarding Arts Council Napa Valley: 1. Receive an ](matter-2023-07-25-23-1184-e40ae5dc-148d0c96.md) `matter:2023-07-25-23-1184-e40ae5dc`

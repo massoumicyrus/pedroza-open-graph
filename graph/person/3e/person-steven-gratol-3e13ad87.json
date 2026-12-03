@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:steven-gratol",
+ "type": "person",
+ "name": "Steven Gratol",
+ "md": "graph/person/3e/person-steven-gratol-3e13ad87.md",
+ "json": "graph/person/3e/person-steven-gratol-3e13ad87.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/3e/person-steven-gratol-3e13ad87.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:steven-gratol",
+  "kind": "person",
+  "name": "Steven Gratol",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10025",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:inde-architecture",
+     "name": "INDE Architecture (San Francisco)",
+     "path": "graph/organization/cd/org-inde-architecture-cd28a40f.json",
+     "edge_id": "edge:44d780ec5dd985a455520a6778adf49341695eebc497a5b43817c0bfcb96452a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01414",
+     "name": "officer_of",
+     "path": "graph/fact/64/fact-eppl-01414-64cf6018.json",
+     "edge_id": "edge:0e6403a667c986be56c444b135536d10096a3658b3ce9a8b0488d6955c1eb1bd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01415",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/6c/fact-eppl-01415-6cb1ded1.json",
+     "edge_id": "edge:cf8098f6ba1e316c513d06aacdc47d269d323e363c1c8e3365e6b8bf6a48999e",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2146",
+     "name": "officer_of",
+     "path": "graph/fact/02/fact-f-s2146-025f313e.json",
+     "edge_id": "edge:442165dfa2a857da22832cc3ddd2ff0cb4a06bc3e3b2268cb1ba0797bb7480e1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

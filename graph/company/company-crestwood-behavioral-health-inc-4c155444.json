@@ -1,0 +1,314 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:crestwood-behavioral-health-inc",
+ "type": "company",
+ "name": "company:crestwood-behavioral-health-inc",
+ "md": "graph/company/company-crestwood-behavioral-health-inc-4c155444.md",
+ "json": "graph/company/company-crestwood-behavioral-health-inc-4c155444.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-crestwood-behavioral-health-inc-4c155444.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:crestwood-behavioral-health-inc",
+  "kind": "company",
+  "name": "company:crestwood-behavioral-health-inc",
+  "props": {
+   "population_file": "population/04-contracts.jsonl",
+   "props": {
+    "agent_address": "520 CAPITOL MALL STE 800, SACRAMENTO, CA, 95814",
+    "agent_name": "LAURIE BELL SCHRUM",
+    "formation_date": "1997-11-12",
+    "mailing_address": "520 CAPITOL MALL, STE 800, SACRAMENTO, CA, 95814-4716, United States",
+    "managers_members_officers": "DEREK DOBBINS; GEORGE C LYTAL; LAURIE BELL SCHRUM; MARIA STEFANOU",
+    "principal_address": "520 CAPITOL MALL, STE 800, SACRAMENTO, CA, 95814-4716",
+    "sos_entity_number": "C2060552",
+    "sos_entity_type": "Stock Corporation - Out of State - Stock",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND",
+    "sos_source_url": "https://www.bizapedia.com/crestwood-behavioral-health-inc.html",
+    "sos_status": "Active"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:2420",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "REFERRAL_SOURCE_FOR": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:progress-foundation",
+     "name": "org:progress-foundation",
+     "path": "graph/org/org-progress-foundation-186ae04f.json",
+     "edge_id": "edge:9f093451d50df7f27d7dace40a167c78d78bd5876f98ea594084697bf756c3a1",
+     "evidence_status": "PROPOSED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 17,
+   "listed": 17,
+   "items": [
+    {
+     "id": "fact:EAUD-F19",
+     "name": "mobile_crisis_growth",
+     "path": "graph/fact/b6/fact-eaud-f19-b6edf246.json",
+     "edge_id": "edge:3868eff9729f5ec750487d11e3a9b5ec50f02e4444de6753a7301e4a6a6aec12",
+     "evidence_status": "PRIMARY-AGENDA"
+    },
+    {
+     "id": "fact:EAUD-F20",
+     "name": "referral_link_documented",
+     "path": "graph/fact/d0/fact-eaud-f20-d06cc874.json",
+     "edge_id": "edge:471436330563ae19443d40d39b5379173fa7e7c0a7731f4dd49d405c4c331f65",
+     "evidence_status": "PRIMARY-CONTRACT"
+    },
+    {
+     "id": "fact:EORG-1942",
+     "name": "entity_number",
+     "path": "graph/fact/ca/fact-eorg-1942-ca4283c2.json",
+     "edge_id": "edge:42536af6a58b1b7e4faa08f24ab4f28c6f71d37d337b073748aa60e4991db061",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1943",
+     "name": "sos_status",
+     "path": "graph/fact/22/fact-eorg-1943-223fc7df.json",
+     "edge_id": "edge:2fcdf2733730505bf55ac52e05ac378a616f184b788c1778fd950319f6bf48cb",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1944",
+     "name": "entity_type",
+     "path": "graph/fact/80/fact-eorg-1944-802d9be1.json",
+     "edge_id": "edge:76e61650e273f14e2c79ff06f9a6aa6100899abaf4fb3ebc3a01d09347d85394",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1945",
+     "name": "formation_date",
+     "path": "graph/fact/f7/fact-eorg-1945-f7e0d251.json",
+     "edge_id": "edge:3a819cf2e36bee80c956a02feebe610db957a0e492c22bf788580ac8f08e9c1a",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1946",
+     "name": "principal_address",
+     "path": "graph/fact/9f/fact-eorg-1946-9ff7f56c.json",
+     "edge_id": "edge:4f19ed9731df90a2f17403ec27f31c355565960da53a5dc51f4adbd9fbfb193b",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1947",
+     "name": "mailing_address",
+     "path": "graph/fact/79/fact-eorg-1947-798d03f0.json",
+     "edge_id": "edge:b4f0ffbe023526cb63a7ee62d7fa9351639c1c25442037284dca33ae6c909138",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1948",
+     "name": "agent_for_service",
+     "path": "graph/fact/5a/fact-eorg-1948-5a94a451.json",
+     "edge_id": "edge:9286b88505847a0dd2f50082a5df71962cbcaa3908b6449dd2bcbf387eb77f99",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1949",
+     "name": "agent_address",
+     "path": "graph/fact/dd/fact-eorg-1949-dda69b07.json",
+     "edge_id": "edge:031571a018f428782ed7e21db3b5d572a240c742f53b2002e10899353892ad6d",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S2610",
+     "name": "sos_entity_number",
+     "path": "graph/fact/42/fact-f-s2610-424d2536.json",
+     "edge_id": "edge:ed58814ec6182ed6b3f167df26d4681e7c7eeb469a239fadf6ca860f8f6f48a0",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2611",
+     "name": "sos_status",
+     "path": "graph/fact/2e/fact-f-s2611-2e0ce27c.json",
+     "edge_id": "edge:88f20d95ee3036c9f08ac023c2b2edf42e42b9b72ae1d0f192b5214d5f30fd5d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2612",
+     "name": "formation_date",
+     "path": "graph/fact/2a/fact-f-s2612-2af4b3f4.json",
+     "edge_id": "edge:64302ab9f34299a14938facb7bc609296236d20a37d2e569da2c634f601f2dac",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2613",
+     "name": "principal_address",
+     "path": "graph/fact/31/fact-f-s2613-31d29d2c.json",
+     "edge_id": "edge:81a9aaf0ae6b45a7160053a8a27514315669880d2391068975d9c2c2532bfbb2",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:R2EAUD-00009",
+     "name": "amendment3_executed_form",
+     "path": "graph/fact/7a/fact-r2eaud-00009-7a8259b6.json",
+     "edge_id": "edge:9d6cbf2f9599a050b9d69488621a837359d5a29f43c4b8964b0169584dec7541",
+     "evidence_status": "PRIMARY-CONTRACT"
+    },
+    {
+     "id": "fact:R2EAUD-00010",
+     "name": "mobile_crisis_scope",
+     "path": "graph/fact/79/fact-r2eaud-00010-79dceb98.json",
+     "edge_id": "edge:8589f9f3e3b0c870bd95bc09966e3718d2260375a982beb087502bcfcc5145bf",
+     "evidence_status": "PRIMARY-CONTRACT"
+    },
+    {
+     "id": "fact:vm16-laneA-00461",
+     "name": "abc_license_search",
+     "path": "graph/fact/2b/fact-vm16-lanea-00461-2b974423.json",
+     "edge_id": "edge:774223f84272f7268b9bbab005f112b0a931377975523097299a23cb8a7a6f85",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "benefited_from": {
+   "count": 11,
+   "listed": 11,
+   "items": [
+    {
+     "id": "matter:2016-01-26-6b-29b4804e",
+     "name": "matter:2016-01-26-6b-29b4804e",
+     "path": "graph/matter/b2/matter-2016-01-26-6b-29b4804e-b22c1bcb.json",
+     "edge_id": "edge:29458ec66a4a08019132bec735a45ab20189b07d2426e3fdcbe3281c1f27c25a",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2017-05-23-6D",
+     "name": "matter:2017-05-23-6D",
+     "path": "graph/matter/6b/matter-2017-05-23-6d-6b9533af.json",
+     "edge_id": "edge:be15c3410a89c2dd5022b372dbfee6d4466958324537dcc4c47a1e82492fbe3b",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2017-06-20-6E",
+     "name": "matter:2017-06-20-6E",
+     "path": "graph/matter/70/matter-2017-06-20-6e-708e7127.json",
+     "edge_id": "edge:92cd533556eb92a67ce9c80de93bd19977489220387cb6912db010c5b14f1637",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2018-01-23-6B",
+     "name": "matter:2018-01-23-6B",
+     "path": "graph/matter/48/matter-2018-01-23-6b-48d5de4a.json",
+     "edge_id": "edge:829d9d3a33b07167798b597e63c8658fc1792ad3abd6c206e9c7052b241eb1df",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2019-05-21-6G",
+     "name": "matter:2019-05-21-6G",
+     "path": "graph/matter/ee/matter-2019-05-21-6g-ee9b613a.json",
+     "edge_id": "edge:099dad93c7dc97d07d38b25d20bfa7f474c314d79b60e99eb00469ea3c24f4f7",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2021-06-15-21-467-f54bb999",
+     "name": "matter:2021-06-15-21-467-f54bb999",
+     "path": "graph/matter/e7/matter-2021-06-15-21-467-f54bb999-e71971d5.json",
+     "edge_id": "edge:6dfe96518c308412be810a646550a8844eb3c86da65ce7e5e621fd0b6695d656",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2022-02-08-21-1266-933c9b85",
+     "name": "matter:2022-02-08-21-1266-933c9b85",
+     "path": "graph/matter/88/matter-2022-02-08-21-1266-933c9b85-8865a029.json",
+     "edge_id": "edge:f875a4239f4df0e32005d96173007587a73e2672aacaf6cd619bdfeee3756cfa",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2022-07-12-22-1390-a632b910",
+     "name": "matter:2022-07-12-22-1390-a632b910",
+     "path": "graph/matter/5c/matter-2022-07-12-22-1390-a632b910-5c83f5f5.json",
+     "edge_id": "edge:74f9be57efdaa8a3cdbb07b66a1c34c4d15a2bdc6bbd303536be0ce23b92c7c6",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2023-04-04-23-0442-f720b4b5",
+     "name": "matter:2023-04-04-23-0442-f720b4b5",
+     "path": "graph/matter/ec/matter-2023-04-04-23-0442-f720b4b5-ecd29600.json",
+     "edge_id": "edge:d18f7373d3f6b0d7955b8c72ad6ebdb1e6390e221eab3b6be02e0ded249fc500",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2023-12-19-23-1868-b77ca69f",
+     "name": "matter:2023-12-19-23-1868-b77ca69f",
+     "path": "graph/matter/3e/matter-2023-12-19-23-1868-b77ca69f-3e9cdebf.json",
+     "edge_id": "edge:094c2311983b49e519f25d64c5abf9d9335e15db1f6b2c2e7f4c5eea3595df8c",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2024-12-17-24-1991-01291a2f",
+     "name": "matter:2024-12-17-24-1991-01291a2f",
+     "path": "graph/matter/de/matter-2024-12-17-24-1991-01291a2f-de79f678.json",
+     "edge_id": "edge:6c5101463b91f9aa3b1a0be16f21e0f1a3425f78aa8e1d6f68b7b57b6d31b5c5",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "person:derek-dobbins",
+     "name": "Derek Dobbins",
+     "path": "graph/person/a2/person-derek-dobbins-a265e20e.json",
+     "edge_id": "edge:60bb1596dd27d70935694fdcdbb9231f6afc2e7355cc91ae98e266848c9f8833",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:george-c-lytal",
+     "name": "George C Lytal",
+     "path": "graph/person/22/person-george-c-lytal-2235daf6.json",
+     "edge_id": "edge:dbdff17ff7ef84a2935316c8fafa5f0e85a26a5b7a55ec7e4ce7d1d549eb2844",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:laurie-bell-schrum",
+     "name": "Laurie Bell Schrum",
+     "path": "graph/person/fd/person-laurie-bell-schrum-fde19012.json",
+     "edge_id": "edge:0332d0d1e991a4c486c71ef06650a18cd11111b5ed89a261754278043a2c0cd9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:maria-stefanou",
+     "name": "Maria Stefanou",
+     "path": "graph/person/7e/person-maria-stefanou-7ea5cb12.json",
+     "edge_id": "edge:1947a4d7e31dcc5cbf8130485a6562ba16a7ce1bfce583064e1c66a7351ed7e6",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:laurie-bell-schrum",
+     "name": "Laurie Bell Schrum",
+     "path": "graph/person/fd/person-laurie-bell-schrum-fde19012.json",
+     "edge_id": "edge:e32106fac4dfd99634b59e7a51e02017efb98916e10173afbc690326e4f7120d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

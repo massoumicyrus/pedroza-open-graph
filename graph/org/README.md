@@ -1,0 +1,55 @@
+# Type: org
+
+51 objects.
+
+- [org:altamura-entities](org-altamura-entities-346605c0.md) `org:altamura-entities`
+- [org:american-canyon-fire-protection-district](org-american-canyon-fire-protection-district-82e03064.md) `org:american-canyon-fire-protection-district`
+- [org:arbuckle-family-trust](org-arbuckle-family-trust-299a6c43.md) `org:arbuckle-family-trust`
+- [org:bianco-winegrowing](org-bianco-winegrowing-be0c4bcf.md) `org:bianco-winegrowing`
+- [org:burbank-housing-development-corporation](org-burbank-housing-development-corporation-91a7ef9e.md) `org:burbank-housing-development-corporation`
+- [org:carestar-foundation](org-carestar-foundation-1a0e87d5.md) `org:carestar-foundation`
+- [org:caritas-corporation](org-caritas-corporation-4d600588.md) `org:caritas-corporation`
+- [org:circle-r-ranch-llc / org:rocking-r-ranch-llc / org:foss-valley-ranch-llc](org-circle-r-ranch-llc-org-rocking-r-ranch-llc-org-foss-vall-4b81cf30.md) `org:circle-r-ranch-llc / org:rocking-r-ranch-llc / org:foss-valley-ranch-llc`
+- [org:communicare-health-centers; org:friends-of-communicare](org-communicare-health-centers-org-friends-of-communicare-c7afc0ed.md) `org:communicare-health-centers; org:friends-of-communicare`
+- [org:dhcs-bhcip](org-dhcs-bhcip-c5964657.md) `org:dhcs-bhcip`
+- [org:first-street-napa-team](org-first-street-napa-team-f8dfa765.md) `org:first-street-napa-team`
+- [org:gasser-foundation](org-gasser-foundation-0b648ba4.md) `org:gasser-foundation`
+- [org:goldvista-holdings-llc](org-goldvista-holdings-llc-4208d38d.md) `org:goldvista-holdings-llc`
+- [org:grand-jury / Mt. Veeder case](org-grand-jury-mt-veeder-case-73161368.md) `org:grand-jury / Mt. Veeder case`
+- [org:here-comes-the-sun-llc](org-here-comes-the-sun-llc-7ac25efc.md) `org:here-comes-the-sun-llc`
+- [org:heritage-vineyard-management](org-heritage-vineyard-management-f52bde38.md) `org:heritage-vineyard-management`
+- [org:hotel-yountville-llc + org:altamura-family-llc + org:george-altamura-jr-llc](org-hotel-yountville-llc-org-altamura-family-llc-org-george-80d62b6b.md) `org:hotel-yountville-llc + org:altamura-family-llc + org:george-altamura-jr-llc`
+- [org:humanitas-wines -> org:good-life-wine-collective](org-humanitas-wines-org-good-life-wine-collective-d0604a05.md) `org:humanitas-wines -> org:good-life-wine-collective`
+- [org:jessup-cellars + handwritten-wines](org-jessup-cellars-handwritten-wines-41cef14c.md) `org:jessup-cellars + handwritten-wines`
+- [org:kg-planning-partners](org-kg-planning-partners-ff37b37a.md) `org:kg-planning-partners`
+- [org:l-d-photography](org-l-d-photography-2956a212.md) `org:l-d-photography`
+- [org:le-colline-llc-cold-springs-llc](org-le-colline-llc-cold-springs-llc-d022a977.md) `org:le-colline-llc-cold-springs-llc`
+- [org:llamas-family-wines](org-llamas-family-wines-f01310fe.md) `org:llamas-family-wines`
+- [org:mead-hunt](org-mead-hunt-ede2bf6f.md) `org:mead-hunt`
+- [org:napa-bos and county agencies (26 county-conduct)](org-napa-bos-and-county-agencies-26-county-conduct-6cb40e45.md) `org:napa-bos and county agencies (26 county-conduct)`
+- [org:napa-residents-against-recalling-pedroza](org-napa-residents-against-recalling-pedroza-531bcc3d.md) `org:napa-residents-against-recalling-pedroza`
+- [org:napa-valley-investment-properties](org-napa-valley-investment-properties-8e7350f1.md) `org:napa-valley-investment-properties`
+- [org:napa-valley-worm-farm-llc](org-napa-valley-worm-farm-llc-00374338.md) `org:napa-valley-worm-farm-llc`
+- [org:news-napa](org-news-napa-30c94130.md) `org:news-napa`
+- [org:nvv-community-health-center (President) + org:ole-health-nmtc (Chair FYE2020) + org:ole-health (director)](org-nvv-community-health-center-president-org-ole-health-nmt-7cb33ce0.md) `org:nvv-community-health-center (President) + org:ole-health-nmtc (Chair FYE2020) + org:ole-health (director)`
+- [org:nvv-community-health-center + org:ole-health-nmtc](org-nvv-community-health-center-org-ole-health-nmtc-7b73c5b8.md) `org:nvv-community-health-center + org:ole-health-nmtc`
+- [org:ole-health / org:ole-health-foundation](org-ole-health-org-ole-health-foundation-03fcc890.md) `org:ole-health / org:ole-health-foundation`
+- [org:pacific-hospitality-group / Meritage](org-pacific-hospitality-group-meritage-b0fd32d9.md) `org:pacific-hospitality-group / Meritage`
+- [org:pacific-hospitality-group / org:lenawee-trust](org-pacific-hospitality-group-org-lenawee-trust-258cd4b4.md) `org:pacific-hospitality-group / org:lenawee-trust`
+- [org:peak-napa-street-associates-llc](org-peak-napa-street-associates-llc-99e9744f.md) `org:peak-napa-street-associates-llc`
+- [org:pestoni-family-estates](org-pestoni-family-estates-0056ddfd.md) `org:pestoni-family-estates`
+- [org:progress-foundation](org-progress-foundation-186ae04f.md) `org:progress-foundation`
+- [org:r3-consulting-group](org-r3-consulting-group-d1ecb0c0.md) `org:r3-consulting-group`
+- [org:robert-keenan-winery / atlas-peak-vineyard](org-robert-keenan-winery-atlas-peak-vineyard-a09afcf3.md) `org:robert-keenan-winery / atlas-peak-vineyard`
+- [org:rsa-plus](org-rsa-plus-c8b253be.md) `org:rsa-plus`
+- [org:silver-trail-management-llc](org-silver-trail-management-llc-e8b9a29f.md) `org:silver-trail-management-llc`
+- [org:silverado-investment-group-llc-2023](org-silverado-investment-group-llc-2023-66684753.md) `org:silverado-investment-group-llc-2023`
+- [org:solano-napa-commission-on-medical-care](org-solano-napa-commission-on-medical-care-2738a7e3.md) `org:solano-napa-commission-on-medical-care`
+- [org:taplin-road-associates-llc](org-taplin-road-associates-llc-bce273c3.md) `org:taplin-road-associates-llc`
+- [org:timothy-busch-committee](org-timothy-busch-committee-1eee9ef8.md) `org:timothy-busch-committee`
+- [org:town-of-yountville (2006 Workforce Housing Agreement)](org-town-of-yountville-2006-workforce-housing-agreement-8365e65d.md) `org:town-of-yountville (2006 Workforce Housing Agreement)`
+- [org:transdev](org-transdev-ab3f161b.md) `org:transdev`
+- [org:uptown-theatre + org:gordon-building + org:cayetano-juarez-adobe](org-uptown-theatre-org-gordon-building-org-cayetano-juarez-a-a12bac7a.md) `org:uptown-theatre + org:gordon-building + org:cayetano-juarez-adobe`
+- [org:us-doj](org-us-doj-da81a2c9.md) `org:us-doj`
+- [org:us-doj-antitrust-division](org-us-doj-antitrust-division-a1cfcf38.md) `org:us-doj-antitrust-division`
+- [org:yolo-county](org-yolo-county-e6d56a1d.md) `org:yolo-county`

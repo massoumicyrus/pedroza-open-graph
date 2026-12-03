@@ -1,0 +1,192 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:redwood-empire-disposal",
+ "type": "company",
+ "name": "Redwood Empire Disposal",
+ "md": "graph/company/company-redwood-empire-disposal-2a85017d.md",
+ "json": "graph/company/company-redwood-empire-disposal-2a85017d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-redwood-empire-disposal-2a85017d.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:redwood-empire-disposal",
+  "kind": "company",
+  "name": "Redwood Empire Disposal",
+  "props": {
+   "_sources": [
+    "laneC"
+   ],
+   "note": "Sonoma County hauler; its Sep 29, 2009 agreement was assigned to Recology Dec 22, 2017",
+   "props": {
+    "agent_address": "2025 HURLEY WAY SUITE 100, SACRAMENTO, CA, 95825",
+    "agent_name": "JACK S. JOHAL",
+    "formation_date": "2007-06-06",
+    "mailing_address": "1313 MCDONALD AVENUE, SANTA ROSA, CA, 95404, United States",
+    "managers_members_officers": "LOUIS RATTO; RICHARD POWELL; RICHARD POWELL; RICHARD POWELL",
+    "principal_address": "1313 MCDONALD AVENUE, SANTA ROSA, CA, 95404",
+    "sos_entity_number": "C3000903",
+    "sos_entity_type": "Stock Corporation - General",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND-VARIANT",
+    "sos_source_url": "https://www.bizapedia.com/redwood-empire-disposal-inc.html",
+    "sos_status": "Terminated"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1471",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "agreement_assigned_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:recology-sonoma-marin",
+     "name": "Recology Sonoma Marin",
+     "path": "graph/company/company-recology-sonoma-marin-38b2716a.json",
+     "edge_id": "edge:db231f52f41bdc58ff820f15b75aa3e402c07f5d5b507fa590102e8a84c77517",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 13,
+   "listed": 13,
+   "items": [
+    {
+     "id": "fact:EORG-1079",
+     "name": "entity_number",
+     "path": "graph/fact/68/fact-eorg-1079-6856a6a2.json",
+     "edge_id": "edge:79fb3b6c3f5d3cb741b132fe846a85457a9fed60574466691074c46b4ffff0d9",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1080",
+     "name": "sos_status",
+     "path": "graph/fact/e0/fact-eorg-1080-e01da3e4.json",
+     "edge_id": "edge:7269c27e34bec10fad7b8b90b9ac4f3222f0dacdfe0a80ce88113d351c6f75c2",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1081",
+     "name": "entity_type",
+     "path": "graph/fact/df/fact-eorg-1081-dfd247a5.json",
+     "edge_id": "edge:df374ed62b2b6785b3a1d37238f97661b8282ad9066245a776eb7de982f45a1a",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1082",
+     "name": "formation_date",
+     "path": "graph/fact/4c/fact-eorg-1082-4c9ee250.json",
+     "edge_id": "edge:684bc13dae9e15d27601956d4cc51469d86bd32f3f038d1471adaf13c175b7ab",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1083",
+     "name": "principal_address",
+     "path": "graph/fact/6a/fact-eorg-1083-6a109445.json",
+     "edge_id": "edge:b9849d6b88244c2d251ae744812fc18df2cf0934df61adcaf688263f6586d9f7",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1084",
+     "name": "mailing_address",
+     "path": "graph/fact/f7/fact-eorg-1084-f767cd0e.json",
+     "edge_id": "edge:0ba06a2ed1b72be1fa32522d33c8e3e6de7328368681febb8b8962af97833e0e",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1085",
+     "name": "agent_for_service",
+     "path": "graph/fact/d1/fact-eorg-1085-d15833dc.json",
+     "edge_id": "edge:b242007d16a1c5ecb702596276486e2ab8ef9ef2daad01c29c42dc10ec91ca97",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1086",
+     "name": "agent_address",
+     "path": "graph/fact/d4/fact-eorg-1086-d415d850.json",
+     "edge_id": "edge:a2308314ac1f1b3738edf6126b4f50286e9995f6843abd17673e0f976dd99f97",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1602",
+     "name": "sos_entity_number",
+     "path": "graph/fact/40/fact-f-s1602-403ec063.json",
+     "edge_id": "edge:dca04645a0509fd3018bbd6e46ee258123a03615eb4fc9e7993a025e79c6abf6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1603",
+     "name": "sos_status",
+     "path": "graph/fact/65/fact-f-s1603-650bedf6.json",
+     "edge_id": "edge:394c34b759cfcd656824ce40895c00e0a44c838c8bb5452dc58edbe42222dadb",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1604",
+     "name": "formation_date",
+     "path": "graph/fact/f0/fact-f-s1604-f0322150.json",
+     "edge_id": "edge:b7fede38437bd04019d731504a4d96a0dd7228868aaff5a96df3403e9f0641e0",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1605",
+     "name": "principal_address",
+     "path": "graph/fact/0f/fact-f-s1605-0ff0fce0.json",
+     "edge_id": "edge:c190e2f0971f3f042933ee1538cfcaaff8f95957e9538cd8d6e95b15a9e28b56",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00267",
+     "name": "abc_license_search",
+     "path": "graph/fact/9e/fact-vm16-lanea-00267-9e979161.json",
+     "edge_id": "edge:47acbef9633a932a4a508e3ed7635e0a56f5adf3200d62a7304d183657d48d7b",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "person:louis-ratto",
+     "name": "Louis Ratto",
+     "path": "graph/person/b7/person-louis-ratto-b76cc310.json",
+     "edge_id": "edge:15afce9e2a8f9b56b0230f227d47a001f408daffcb22b4ee40b3bcf76a24098b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:richard-powell",
+     "name": "Richard Powell",
+     "path": "graph/person/16/person-richard-powell-168039f4.json",
+     "edge_id": "edge:77838709d954ca43186ad584623d5c834201b4874bf6cd37883e477a06e20af9",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:jack-s-johal",
+     "name": "Jack S. Johal",
+     "path": "graph/person/c0/person-jack-s-johal-c075eae0.json",
+     "edge_id": "edge:08b183f24296faf0e3fce40ab2a10f16ef22633887955c63d74ab89fdea74e99",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

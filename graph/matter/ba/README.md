@@ -1,0 +1,42 @@
+# matter, group ba
+
+38 objects.
+
+- [9:20 AM PUBLIC HEARING](matter-2019-12-10-9b-25fd6fc8-baa318f3.md) `matter:2019-12-10-9b-25fd6fc8`
+- [Approve a Budget Amendment to appropriate funding from Accumulated Capital Outlay (ACO), plans and specifications for “Oakville Grade Road MPM 1.35 Storm Repair](matter-2024-02-06-24-161-3d041eed-ba344415.md) `matter:2024-02-06-24-161-3d041eed`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Airport, Napa, California (APN 057-050-009) Agency Negotiator: ](matter-2021-09-14-21-819-1a88dc4f-ba505ca2.md) `matter:2021-09-14-21-819-1a88dc4f`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-10-04-6c-9e9364e3-ba8f5c3f.md) `matter:2016-10-04-6c-9e9364e3`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the Chair to sign Amendment No. 3 to Lease Agreement No.](matter-2015-04-21-6n-ac6ad24a-bac13032.md) `matter:2015-04-21-6n-ac6ad24a`
+- [Director of Human Resources and County Executive Officer request adoption of a Resolution amending the Departmental Allocation List for Emergency Services Divis](matter-2021-12-07-21-1304-39ae45dd-ba60ea47.md) `matter:2021-12-07-21-1304-39ae45dd`
+- [Director of Planning, Building and Environmental Services requests acknowledgement of the withdrawal filed on July 10, 2021 by Rob Anglin, Esq. on behalf of Sta](matter-2021-09-28-21-734-f912ed18-baee4d85.md) `matter:2021-09-28-21-734-f912ed18`
+- [Director of Public Works requests adoption of a Resolution amending the County’s Policy Manual Part III, Fees, Part 30 Airport, effective January 1, 2023, amend](matter-2022-12-06-22-2218-add3abb1-ba907c61.md) `matter:2022-12-06-22-2218-add3abb1`
+- [Director of Public Works requests approval to establish a new non-operating special revenue fund (Fund 2440, Division 24402, Sub-Division 12200-55), Well Monito](matter-2018-10-16-6g-9f58a6c6-ba960981.md) `matter:2018-10-16-6g-9f58a6c6`
+- [Director of Public Works requests the following related to the use of a portion of County-owned property in the County of Napa (APN 041-100-001) by the Pacific ](matter-2021-05-18-21-335-ff71f173-ba9ae2f3.md) `matter:2021-05-18-21-335-ff71f173`
+- [Director of Public Works requests the following: 1. Award of the contract to the lowest bidder, Team Ghilotti, Inc. of Petaluma, California for their base bid o](matter-2020-04-14-6l-fe8c0c61-baf7882a.md) `matter:2020-04-14-6l-fe8c0c61`
+- [DISCUSSION OF ITEMS PULLED FROM CONSENT CALENDARS](matter-2021-08-10-x-e7e1eb32-bacf976d.md) `matter:2021-08-10-x-e7e1eb32`
+- [matter:2014-06-17-hist-10961-c8fdcfd8](matter-2014-06-17-hist-10961-c8fdcfd8-ba87fd76.md) `matter:2014-06-17-hist-10961-c8fdcfd8`
+- [matter:2015-06-23-6x-3d6646fa](matter-2015-06-23-6x-3d6646fa-ba22f681.md) `matter:2015-06-23-6x-3d6646fa`
+- [matter:2017-04-04-6J](matter-2017-04-04-6j-ba090bb4.md) `matter:2017-04-04-6J`
+- [matter:2017-06-06-6R](matter-2017-06-06-6r-ba2ff908.md) `matter:2017-06-06-6R`
+- [matter:2017-10-24-6P](matter-2017-10-24-6p-babfbd27.md) `matter:2017-10-24-6P`
+- [matter:2018-02-27-6K](matter-2018-02-27-6k-bac7ce77.md) `matter:2018-02-27-6K`
+- [matter:2018-06-05-6J](matter-2018-06-05-6j-bacb6ce3.md) `matter:2018-06-05-6J`
+- [matter:2019-02-05-10B](matter-2019-02-05-10b-bafc4fcf.md) `matter:2019-02-05-10B`
+- [matter:2019-06-04-6M](matter-2019-06-04-6m-ba44fa00.md) `matter:2019-06-04-6M`
+- [matter:2019-06-04-6Y](matter-2019-06-04-6y-ba381b12.md) `matter:2019-06-04-6Y`
+- [matter:2019-08-20-6V](matter-2019-08-20-6v-bab130b8.md) `matter:2019-08-20-6V`
+- [matter:2019-09-10-6G](matter-2019-09-10-6g-ba906b97.md) `matter:2019-09-10-6G`
+- [matter:2019-09-10-6L](matter-2019-09-10-6l-ba6b9106.md) `matter:2019-09-10-6L`
+- [matter:2019-10-22-6H](matter-2019-10-22-6h-ba0e0ef0.md) `matter:2019-10-22-6H`
+- [matter:2019-12-17-9B](matter-2019-12-17-9b-bac59a6b.md) `matter:2019-12-17-9B`
+- [matter:2020-02-11-6J](matter-2020-02-11-6j-ba66f535.md) `matter:2020-02-11-6J`
+- [matter:2020-05-05-6c-e7c0ef6d](matter-2020-05-05-6c-e7c0ef6d-bafed3ff.md) `matter:2020-05-05-6c-e7c0ef6d`
+- [matter:2021-09-14-21-640-6b3c365a](matter-2021-09-14-21-640-6b3c365a-bad3e7e3.md) `matter:2021-09-14-21-640-6b3c365a`
+- [matter:2021-12-14-21-1176-bac72240](matter-2021-12-14-21-1176-bac72240-ba55e75d.md) `matter:2021-12-14-21-1176-bac72240`
+- [matter:2022-01-25-22-152-8b1bb0c5](matter-2022-01-25-22-152-8b1bb0c5-ba46451f.md) `matter:2022-01-25-22-152-8b1bb0c5`
+- [matter:2023-01-10-22-2286](matter-2023-01-10-22-2286-ba9d4512.md) `matter:2023-01-10-22-2286`
+- [matter:2023-12-19-23-2055-3bbc465e](matter-2023-12-19-23-2055-3bbc465e-baec80b1.md) `matter:2023-12-19-23-2055-3bbc465e`
+- [Presentation of a Proclamation to Joelle Gallagher, Executive](matter-2015-04-07-4b-d66ce21b-bafdc343.md) `matter:2015-04-07-4b-d66ce21b`
+- [Presentation of a Proclamation to the Napa County Suicide Prevention Council (NCSPC), to Deputy Director of Health and Human Services Agency (HHSA) - Behavioral](matter-2023-09-12-23-1334-b65e548e-ba081b1b.md) `matter:2023-09-12-23-1334-b65e548e`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Planning, Building and Environmental Services Closed session held. Con](matter-2017-04-18-15a-a2880a26-ba21e5da.md) `matter:2017-04-18-15a-a2880a26`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2015-05-05-9e-5be5a859-ba11559f.md) `matter:2015-05-05-9e-5be5a859`

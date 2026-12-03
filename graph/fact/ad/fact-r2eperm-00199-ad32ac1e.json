@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00199",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/ad/fact-r2eperm-00199-ad32ac1e.md",
+ "json": "graph/fact/ad/fact-r2eperm-00199-ad32ac1e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ad/fact-r2eperm-00199-ad32ac1e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00199",
+  "name": "calag_site_latest_record",
+  "observed_at": "2022-05-03",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12847",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 8C-6 FRANK FAMILY RUTHERFORD; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2022; status Revised; version 3; effective 2022-05-03; expiry 2022-12-31; reported size 80 ACRES; geometry calc_acres 72.42894717; crop GRAPE, WINE; location 8895 CONN CREEK ROAD; permit_num_site_id 28001918C-6; pk_permit 1131683; pk_site_id 11763880; version rows in service for this site: 3",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191' AND site_id='8C-6' (latest of 3 version rows, live fetch 2026-11-16)",
+  "subject": "site:8C-6-FRANK-FAMILY-RUTHERFORD",
+  "text": "site 8C-6 FRANK FAMILY RUTHERFORD; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2022; status Revised; version 3; effective 2022-05-03; expiry 2022-12-31; reported size 80 ACRES; geometry calc_acres 72.42894717; crop GRAPE, WINE; location 8895 CONN CREEK ROAD; permit_num_site_id 28001918C-6; pk_permit 1131683; pk_site_id 11763880; version rows in service for this site: 3",
+  "type": "fact",
+  "value": {
+   "date": "2022-05-03",
+   "grade": "RECORD",
+   "id": "R2EPERM-00199",
+   "object": "site 8C-6 FRANK FAMILY RUTHERFORD; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2022; status Revised; version 3; effective 2022-05-03; expiry 2022-12-31; reported size 80 ACRES; geometry calc_acres 72.42894717; crop GRAPE, WINE; location 8895 CONN CREEK ROAD; permit_num_site_id 28001918C-6; pk_permit 1131683; pk_site_id 11763880; version rows in service for this site: 3",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191' AND site_id='8C-6' (latest of 3 version rows, live fetch 2026-11-16)",
+   "subject": "site:8C-6-FRANK-FAMILY-RUTHERFORD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:8C-6-FRANK-FAMILY-RUTHERFORD",
+     "name": "site:8C-6-FRANK-FAMILY-RUTHERFORD",
+     "path": "graph/site/site-8c-6-frank-family-rutherford-2f334bc0.json",
+     "edge_id": "edge:f207446961d16c36c1d38387b766c74e13926edf9cb70b4628aa77c64967fbc2",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

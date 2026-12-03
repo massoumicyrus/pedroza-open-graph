@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00332",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/b8/fact-eppl-00332-b87b2b20.md",
+ "json": "graph/fact/b8/fact-eppl-00332-b87b2b20.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b8/fact-eppl-00332-b87b2b20.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00332",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8693",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> Mountain Peak Vineyards, LLC",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=hua-yuan rel=member_of dst=mountain-peak-vineyards-llc",
+  "subject": "hua-yuan",
+  "text": "member_of -> Mountain Peak Vineyards, LLC",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00332",
+   "object": "member_of -> Mountain Peak Vineyards, LLC",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=hua-yuan rel=member_of dst=mountain-peak-vineyards-llc",
+   "subject": "hua-yuan"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "hua-yuan",
+     "name": "Hua Yuan",
+     "path": "graph/person/29/hua-yuan-29f8791f.json",
+     "edge_id": "edge:e9772d048033f79ab7f932cf31d7849b2ea6df16eec543e668796ef5ec532ee8",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

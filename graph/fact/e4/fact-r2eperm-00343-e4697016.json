@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00343",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/e4/fact-r2eperm-00343-e4697016.md",
+ "json": "graph/fact/e4/fact-r2eperm-00343-e4697016.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e4/fact-r2eperm-00343-e4697016.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00343",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12991",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 8D-3 OVID; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 33.9 ACRES; geometry calc_acres 33.31825565; crop GRAPE, WINE; location 255 LONG RANCH ROAD; permit_num_site_id 28004878D-3; pk_permit 1303003; pk_site_id 14809443; version rows in service for this site: 21",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800487' AND site_id='8D-3' (latest of 21 version rows, live fetch 2026-11-16)",
+  "subject": "site:8D-3-OVID",
+  "text": "site 8D-3 OVID; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 33.9 ACRES; geometry calc_acres 33.31825565; crop GRAPE, WINE; location 255 LONG RANCH ROAD; permit_num_site_id 28004878D-3; pk_permit 1303003; pk_site_id 14809443; version rows in service for this site: 21",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00343",
+   "object": "site 8D-3 OVID; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 33.9 ACRES; geometry calc_acres 33.31825565; crop GRAPE, WINE; location 255 LONG RANCH ROAD; permit_num_site_id 28004878D-3; pk_permit 1303003; pk_site_id 14809443; version rows in service for this site: 21",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800487' AND site_id='8D-3' (latest of 21 version rows, live fetch 2026-11-16)",
+   "subject": "site:8D-3-OVID"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:8D-3-OVID",
+     "name": "site:8D-3-OVID",
+     "path": "graph/site/site-8d-3-ovid-0e278ec9.json",
+     "edge_id": "edge:61729c91119d5e1d460eb454ba7d271b91fe57bb426b9e497337a85ed1ba49e3",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

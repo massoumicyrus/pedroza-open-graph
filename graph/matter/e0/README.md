@@ -1,0 +1,51 @@
+# matter, group e0
+
+47 objects.
+
+- [1:45 PM](matter-2020-06-16-9n-9d834cf7-e0ffc822.md) `matter:2020-06-16-9n-9d834cf7`
+- [Alternatives to Reduce Use of Plastic Bags](matter-2013-03-19-hist-8551-692e81e9-e0e98400.md) `matter:2013-03-19-hist-8551-692e81e9`
+- [Approval of City Council Meeting Minutes](matter-2014-05-06-hist-10443-1fe66cd6-e09967bc.md) `matter:2014-05-06-hist-10443-1fe66cd6`
+- [Approve and authorize the disposal of eight county surplus vehicles and four county surplus equipment units, authorize removal from the capital asset listing, a](matter-2024-03-12-24-370-ae5d2973-e02855b3.md) `matter:2024-03-12-24-370-ae5d2973`
+- [Auditor-Controller requests acceptance of the Financial Audit Report for Fiscal Year 2020-21 performed by Brown Armstrong, CPAs.](matter-2022-02-01-22-20-61f38975-e066f042.md) `matter:2022-02-01-22-20-61f38975`
+- [Clerk of the Board requests approval of minutes from the April 19, 2022 regular meeting.](matter-2022-05-03-22-900-1542ed93-e067fa7c.md) `matter:2022-05-03-22-900-1542ed93`
+- [Clerk of the Board requests approval of minutes from the following meetings: Regular Meeting of Tuesday, January 5, 2021; Regular Meeting of Tuesday, January 12](matter-2021-09-14-21-880-59e825ff-e029cac5.md) `matter:2021-09-14-21-880-59e825ff`
+- [Clerk of the Board requests approval of minutes from the following meetings: Regular Meeting of Tuesday, January 5, 2021; Regular Meeting of Tuesday, January 12](matter-2021-09-28-21-926-1f9fd2fd-e09e3bcd.md) `matter:2021-09-28-21-926-1f9fd2fd`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-314-005 Negotiating Party: Richard Thomasser, Flood District Mana](matter-2024-07-16-24-1170-94678ac8-e06c03cc.md) `matter:2024-07-16-24-1170-94678ac8`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2018-09-11-15c-24d66215-e044d69d.md) `matter:2018-09-11-15c-24d66215`
+- [County Executive Officer requests one reappointment, two new appointments to the Napa County Tobacco Advisory Board with the terms of office to commence immedia](matter-2015-03-10-6m-c307b0e9-e0244178.md) `matter:2015-03-10-6m-c307b0e9`
+- [Director of Health and Human Services requests adoption of a resolution appointing Victor Aaen, M.D., to serve as the Interim County Health Officer, at the will](matter-2015-04-07-6g-66b27d4a-e0c60ee4.md) `matter:2015-04-07-6g-66b27d4a`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-21-6e-ddd4b89c-e032d3ef.md) `matter:2016-06-21-6e-ddd4b89c`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-21-6q-d4c72740-e089c717.md) `matter:2016-06-21-6q-d4c72740`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the following Mental Health Services Act Innovation Project a](matter-2018-04-10-6l-083fcb21-e0b21e8f.md) `matter:2018-04-10-6l-083fcb21`
+- [Director of Public Works requests approval of plans and specifications for “Fifth Street Parking Garage Charging Stations,” PW 22-24, authorization to advertise](matter-2023-06-27-23-0998-2d65cc67-e070eb83.md) `matter:2023-06-27-23-0998-2d65cc67`
+- [Director of Public Works requests approval of the following actions regarding the Imola Pocket Paving and ADA Ramp Project (4/5 vote required): 1. Authorization](matter-2018-07-31-6i-aa732f80-e0d8d446.md) `matter:2018-07-31-6i-aa732f80`
+- [Director of Public Works requests award of the contract for the "Calistoga Area Paving Phase I Project”, RDS 22-03 to JV Lucas Paving, Inc. of Martinez, Califor](matter-2022-06-14-22-1186-aa23e422-e07a2d5e.md) `matter:2022-06-14-22-1186-aa23e422`
+- [Director of Public Works requests the Board take the following actions for the "2017 Fire Complex - Wooden Valley Road Guardrail Replacement Project," RDS 17-21](matter-2018-08-28-6k-61c49441-e036b01e.md) `matter:2018-08-28-6k-61c49441`
+- [Director of Public Works requests the following for the “Silverado Trail, Petrified Forest, Whitehall Lane Pavement Repair Project,” RDS 23-13: 1. Award of the ](matter-2023-06-27-23-1161-94b8d942-e084c64a.md) `matter:2023-06-27-23-1161-94b8d942`
+- [District Manager requests a discussion at the request of the Flood District Board with Napa area reservoir managers regarding reservoir capacity. Discussion wil](matter-2023-05-02-23-0278-ea93bf11-e05916ab.md) `matter:2023-05-02-23-0278-ea93bf11`
+- [Grant of Reciprocal Easements Agreement with Napa County Flood Control and Water Conservation District Related to the Borreo Property](matter-2013-12-17-hist-9890-a8c8b33e-e004f8b6.md) `matter:2013-12-17-hist-9890-a8c8b33e`
+- [matter:2015-03-10-10A](matter-2015-03-10-10a-e064728b.md) `matter:2015-03-10-10A`
+- [matter:2015-04-14-11A](matter-2015-04-14-11a-e0e5a4be.md) `matter:2015-04-14-11A`
+- [matter:2015-06-16-6l-6e33495c](matter-2015-06-16-6l-6e33495c-e0a8e997.md) `matter:2015-06-16-6l-6e33495c`
+- [matter:2015-06-23-9D](matter-2015-06-23-9d-e0bdcbc0.md) `matter:2015-06-23-9D`
+- [matter:2015-08-25-6q-9b11d24f](matter-2015-08-25-6q-9b11d24f-e03dce34.md) `matter:2015-08-25-6q-9b11d24f`
+- [matter:2016-02-09-9F](matter-2016-02-09-9f-e0789ff2.md) `matter:2016-02-09-9F`
+- [matter:2017-01-10-6DD](matter-2017-01-10-6dd-e00fc769.md) `matter:2017-01-10-6DD`
+- [matter:2017-04-04-10D](matter-2017-04-04-10d-e043868c.md) `matter:2017-04-04-10D`
+- [matter:2017-10-24-6G](matter-2017-10-24-6g-e07cd8fe.md) `matter:2017-10-24-6G`
+- [matter:2017-12-05-6Q](matter-2017-12-05-6q-e04c49fa.md) `matter:2017-12-05-6Q`
+- [matter:2019-01-08-6J](matter-2019-01-08-6j-e081536c.md) `matter:2019-01-08-6J`
+- [matter:2019-06-04-10B](matter-2019-06-04-10b-e0c4b695.md) `matter:2019-06-04-10B`
+- [matter:2019-10-22-6U](matter-2019-10-22-6u-e0a5dc42.md) `matter:2019-10-22-6U`
+- [matter:2020-06-09-6Q](matter-2020-06-09-6q-e03aa004.md) `matter:2020-06-09-6Q`
+- [matter:2020-12-08-6V](matter-2020-12-08-6v-e0303271.md) `matter:2020-12-08-6V`
+- [matter:2020-12-15-6E](matter-2020-12-15-6e-e0df170b.md) `matter:2020-12-15-6E`
+- [matter:2022-05-03-22-584-23d31755](matter-2022-05-03-22-584-23d31755-e03b6fbc.md) `matter:2022-05-03-22-584-23d31755`
+- [matter:2024-11-12-24-1852-838b57af](matter-2024-11-12-24-1852-838b57af-e0354a66.md) `matter:2024-11-12-24-1852-838b57af`
+- [Police Department Budget Allocation from the Office of Traffic Safety (OTS) Grant Funds](matter-2013-10-01-hist-9462-6ba0b4cf-e0156d19.md) `matter:2013-10-01-hist-9462-6ba0b4cf`
+- [Presentation of a proclamation to the District Attorney’s Office, Victim Services declaring April 19 - 25, 2015, as "National Crime Victims’ Rights Week". Prese](matter-2015-04-14-4a-d5ec2d65-e0d3e49f.md) `matter:2015-04-14-4a-d5ec2d65`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Interim County Executive Officer](matter-2023-04-18-23-0439-a4e9e2f9-e04029ca.md) `matter:2023-04-18-23-0439-a4e9e2f9`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Public Defender](matter-2024-12-02-24-1949-ecbf052b-e00bcfa9.md) `matter:2024-12-02-24-1949-ecbf052b`
+- [Receive a presentation regarding Napa County’s participation in the U.S. Army Partnership for Your Success (PaYS) Program. (No Fiscal Impact)](matter-2024-11-12-24-1883-bc977305-e0ab90cb.md) `matter:2024-11-12-24-1883-bc977305`
+- [SUPPLEMENTAL ITEM PUBLIC EMPLOYEE DISCIPLINE/DISMISSAL/RELEASE (Government Code Section 54957)](matter-2022-07-26-22-1503-3726009b-e09b0c1a.md) `matter:2022-07-26-22-1503-3726009b`
+- [Treasurer-Tax Collector requests the following actions regarding the County's investments: Adoption of a resolution renewing the delegation of investment/reinve](matter-2016-03-08-6x-0bd2d856-e0861452.md) `matter:2016-03-08-6x-0bd2d856`

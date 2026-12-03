@@ -1,0 +1,98 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "task:build-google-storage-cutover-20261116",
+ "type": "task",
+ "name": "Finish the approved Google database and storage cutover",
+ "md": "graph/task/task-build-google-storage-cutover-20261116-3f7c608b.md",
+ "json": "graph/task/task-build-google-storage-cutover-20261116-3f7c608b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/task/task-build-google-storage-cutover-20261116-3f7c608b.json",
+ "aliases": [],
+ "record": {
+  "acceptance_condition": "Live records and bytes reconciled; production site, API, MCP, Atlas and atomic correspondence verified with Supabase disabled; existing graph IDs, source widgets and Google head/live/parts preserved.",
+  "created_at": "2026-11-16T12:34:10.539Z",
+  "delivery_status": "Separate chat active; production Google-only cutover not yet verified",
+  "execution_chat": {
+   "id": "01a1e429-0f04-7b60-a484-7b553ac81c58",
+   "observed_at": "2026-11-16T12:33:44.573Z",
+   "status": "active",
+   "title": "Finish Google database and storage cutover"
+  },
+  "history": [
+   {
+    "action": "take",
+    "at": "2026-11-16T12:34:12.378Z",
+    "evidence": [
+     "Separate chat creation, active execution and owner-authorized coordination verified"
+    ],
+    "worker": "codex:01a1e429-0f04-7b60-a484-7b553ac81c58"
+   }
+  ],
+  "id": "task:build-google-storage-cutover-20261116",
+  "provenance": [
+   {
+    "conversation_id": "01a1dc8d-8a7d-7443-901a-867d96e1f26a",
+    "source": "Direct owner instruction"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "Owner requested the separate cutover chat; creation and active execution verified.",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "request_class": "owner_instruction",
+  "requested_on": "2026-11-16",
+  "spec": "The database should be using Google file store - Not supabase - if you can get another session set up to finalize that switch -",
+  "state": "taken",
+  "timezone": "America/Los_Angeles",
+  "title": "Finish the approved Google database and storage cutover",
+  "type": "task",
+  "visibility": "public",
+  "worker": "codex:01a1e429-0f04-7b60-a484-7b553ac81c58"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:fb6fa741f4eac656a9531c8b4a214637a343c6a89ce136553958ca65646d1de4",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "document:napa-investigation-delivery-20261116",
+     "name": "Napa investigation — complete delivery register and remaining evidence requirements",
+     "path": "graph/document/bc/document-napa-investigation-delivery-20261116-bc940b6c.json",
+     "edge_id": "edge:c699f5867cebc68280b2fc592c4c750beb667255c09a1bcf425d37aff6c8fbd6",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "document:pedroza-request-register-2026-11-15",
+     "name": "Pedroza requests, statuses, returns and object graph explanation",
+     "path": "graph/document/52/document-pedroza-request-register-2026-11-15-52c04556.json",
+     "edge_id": "edge:cc046eae7f9735d30cfd582007c16270bf05188d92cf56ba3d58ffa3ec536221",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:14224ac2ce08a3d54c3573a0a37ed1374ac6e9363cb77db9700877d718f0f318",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00247",
+ "type": "fact",
+ "name": "schedule_D_payment_made",
+ "md": "graph/fact/a3/fact-emny-00247-a30f662e.md",
+ "json": "graph/fact/a3/fact-emny-00247-a30f662e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a3/fact-emny-00247-a30f662e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00247",
+  "name": "schedule_D_payment_made",
+  "observed_at": "2020-10-06",
+  "predicate": "schedule_D_payment_made",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3049",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Dave Cortese for Senate 2020 | $1000.0 | Tran_ID DEX1916 | code MON |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2020-H2.xlsx period Dave Cortese for Senate 2020 Sch D Tran_ID DEX1916",
+  "subject": "committee:1374964",
+  "text": "Dave Cortese for Senate 2020 | $1000.0 | Tran_ID DEX1916 | code MON |",
+  "type": "fact",
+  "value": {
+   "date": "2020-10-06",
+   "grade": "PRIMARY",
+   "id": "EMNY-00247",
+   "object": "Dave Cortese for Senate 2020 | $1000.0 | Tran_ID DEX1916 | code MON |",
+   "predicate": "schedule_D_payment_made",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2020-H2.xlsx period Dave Cortese for Senate 2020 Sch D Tran_ID DEX1916",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:11edaf5bd598b72808be94d51d80aa11c5e765010e94bf43b47669c141eb898c",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

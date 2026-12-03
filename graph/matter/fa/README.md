@@ -1,0 +1,48 @@
+# matter, group fa
+
+44 objects.
+
+- [1:30 PM Agricultural Commissioner/Sealer of Weights and Measures to present the Crop Report Plus.](matter-2020-07-28-9c-cf8cbbea-fa73f2df.md) `matter:2020-07-28-9c-cf8cbbea`
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (please see Special 8:00 AM BOS Agenda).](matter-2019-10-15-9a-30443cb7-fa97cd50.md) `matter:2019-10-15-9a-30443cb7`
+- [9:15 AM Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Board direction](matter-2020-11-17-9a-355d7b02-faad2626.md) `matter:2020-11-17-9a-355d7b02`
+- [9:30 AM Recess to the Napa County Housing Authority (NCHA) meeting (see NCHA Minutes).](matter-2017-06-13-9m-4c55c2f1-fa72be69.md) `matter:2017-06-13-9m-4c55c2f1`
+- [Acting Director of Human Resources and Napa County Sheriff request adoption of a resolution amending the Departmental Allocation List for the Sheriff's Departme](matter-2015-10-13-6g-29b9c49a-fa93428e.md) `matter:2015-10-13-6g-29b9c49a`
+- [Adopt a Resolution appointing Kristen Keeley as the Napa County Public Defender effective June 22, 2024, to serve at the will of the Board of Supervisors. (No F](matter-2024-06-11-24-971-113a7d54-faa1a2da.md) `matter:2024-06-11-24-971-113a7d54`
+- [Adopt a Resolution to amend the Table and Index of Classes to reflect a salary increase for members of the Board of Supervisors, effective July 1, 2023, as auth](matter-2024-01-23-24-26-611a9c0b-fa0c9f9d.md) `matter:2024-01-23-24-26-611a9c0b`
+- [Approve the Regular Meeting Minutes of the Housing Authority.](matter-2013-03-05-hist-8543-8949591c-fa0c876b.md) `matter:2013-03-05-hist-8543-8949591c`
+- [Award of 2013 Water Main Freeway Crossings Project](matter-2013-05-07-hist-8615-847e273c-fa804b38.md) `matter:2013-05-07-hist-8615-847e273c`
+- [Chief Information Officer and Director of Library Services and Community Outreach request approval of and authorization for the](matter-2016-12-06-6i-42461d39-fa5c75bf.md) `matter:2016-12-06-6i-42461d39`
+- [Chief Information Officer requests the following: 1. Declare certain items of personal property as surplus and no longer required for public use; and 2. Authori](matter-2023-05-16-23-0803-b76d4296-fa520137.md) `matter:2023-05-16-23-0803-b76d4296`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: (Lydia Nagal, et al. v. County of Napa, NCSC #26-58207) Clos](matter-2015-05-19-15b-de5d59c8-faad61fe.md) `matter:2015-05-19-15b-de5d59c8`
+- [County Executive Officer requests appointment of Anne Sutkowi-Hemstreet to the Napa County Advisory Board on Alcohol and Drug Programs representing the category](matter-2015-11-03-6p-1a31bd98-fa110791.md) `matter:2015-11-03-6p-1a31bd98`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-07-6g-936a9b0d-fabe6ee3.md) `matter:2016-06-07-6g-936a9b0d`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the Chair to sign a revenue agreement with Napa County Transportati](matter-2015-08-11-6y-f2acbc86-fa9196e3.md) `matter:2015-08-11-6y-f2acbc86`
+- [Director of Human Resources and Director of Health and Human Services request adoption of a resolution amending the Departmental Allocation List for the Operati](matter-2017-03-07-6k-0bc01d1f-fa2b3006.md) `matter:2017-03-07-6k-0bc01d1f`
+- [Director of Human Resources to introduce new County employees.](matter-2022-10-18-22-1864-e6194bf2-fad1d35f.md) `matter:2022-10-18-22-1864-e6194bf2`
+- [Director of Planning, Building, and Environmental Services seeks direction on possible endorsement of the Bay Adapt Joint Platform.](matter-2022-03-08-22-494-45f5664f-fadd7d70.md) `matter:2022-03-08-22-494-45f5664f`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-05-24-6v-637be768-fa2316f2.md) `matter:2016-05-24-6v-637be768`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-08-30-6m-ba0c3239-fa381fe5.md) `matter:2016-08-30-6m-ba0c3239`
+- [Director of Public Works requests the following (4/5 vote required): 1. Declare the 1999 Ford F450 Stencil Truck as surplus and no longer required for public us](matter-2023-05-02-23-0719-abb2dc97-fa2974d6.md) `matter:2023-05-02-23-0719-abb2dc97`
+- [Director of Public Works requests the following: 3/27/2015 1. Receive staff report/presentation regarding the Sustainable Groundwater Management Act (SGMA); and](matter-2015-03-03-9f-f482e0bb-fa84f8ad.md) `matter:2015-03-03-9f-f482e0bb`
+- [Interim County Executive Officer requests adoption of a Resolution proclaiming the termination of the state of local emergency and the local health emergency du](matter-2023-03-14-23-0322-07207e07-fa8cc69d.md) `matter:2023-03-14-23-0322-07207e07`
+- [Interim County Executive Officer requests the reappointment of Jose (Manuel) Iniguez representing Probation, Chase Haag representing Law Enforcement, and Catali](matter-2023-01-24-22-2172-d14a5143-fa85d0f7.md) `matter:2023-01-24-22-2172-d14a5143`
+- [matter:2015-10-20-6f-fb95162d](matter-2015-10-20-6f-fb95162d-faffd27f.md) `matter:2015-10-20-6f-fb95162d`
+- [matter:2017-06-13-9E](matter-2017-06-13-9e-faa83e3a.md) `matter:2017-06-13-9E`
+- [matter:2018-01-30-6A](matter-2018-01-30-6a-fad9f2e1.md) `matter:2018-01-30-6A`
+- [matter:2018-02-27-6W](matter-2018-02-27-6w-fad764ea.md) `matter:2018-02-27-6W`
+- [matter:2018-03-20-6n-19a86d57](matter-2018-03-20-6n-19a86d57-fa75363a.md) `matter:2018-03-20-6n-19a86d57`
+- [matter:2019-05-07-6L](matter-2019-05-07-6l-faf0498a.md) `matter:2019-05-07-6L`
+- [matter:2019-05-14-6G](matter-2019-05-14-6g-fa647b4d.md) `matter:2019-05-14-6G`
+- [matter:2020-02-11-6M](matter-2020-02-11-6m-fa16a2d3.md) `matter:2020-02-11-6M`
+- [matter:2020-03-10-6FF](matter-2020-03-10-6ff-fa2efacd.md) `matter:2020-03-10-6FF`
+- [matter:2020-03-26-6A](matter-2020-03-26-6a-fae19234.md) `matter:2020-03-26-6A`
+- [matter:2020-10-06-6B](matter-2020-10-06-6b-fa285ff1.md) `matter:2020-10-06-6B`
+- [matter:2020-11-17-6S](matter-2020-11-17-6s-fadf9b8b.md) `matter:2020-11-17-6S`
+- [matter:2023-01-10-22-2224-0d6c3b52](matter-2023-01-10-22-2224-0d6c3b52-fa8b3627.md) `matter:2023-01-10-22-2224-0d6c3b52`
+- [matter:2023-08-08-23-1328-4814ba91](matter-2023-08-08-23-1328-4814ba91-faa8b6dc.md) `matter:2023-08-08-23-1328-4814ba91`
+- [matter:2023-09-12-23-1326](matter-2023-09-12-23-1326-fa989d00.md) `matter:2023-09-12-23-1326`
+- [matter:2024-03-12-24-314-2956bc67](matter-2024-03-12-24-314-2956bc67-faadfb25.md) `matter:2024-03-12-24-314-2956bc67`
+- [Presentation of a Proclamation to Pastor Lee Neish recognizing Napa Methodist Church for the operation of the Hope Resource Center. Presented Proclamation to Na](matter-2018-06-19-4a-048379c0-faa1c02a.md) `matter:2018-06-19-4a-048379c0`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Planning, Building, and Environmental Services](matter-2024-04-23-24-697-ade83214-fade45ec.md) `matter:2024-04-23-24-697-ade83214`
+- [PUBLIC HEARING 9:00 AM County Executive Officer and Auditor-Controller request the following pertaining to the Fiscal Year 2022-23 Napa Valley Tourism Improveme](matter-2022-06-14-22-1020-8bb65798-fa71daae.md) `matter:2022-06-14-22-1020-8bb65798`
+- [SUPPLEMENTAL ITEM County Executive Officer will provide a report on pending future agenda items requested by individual Board members at the last Board meeting ](matter-2021-12-13-21-1382-bb6d87be-faf0754f.md) `matter:2021-12-13-21-1382-bb6d87be`

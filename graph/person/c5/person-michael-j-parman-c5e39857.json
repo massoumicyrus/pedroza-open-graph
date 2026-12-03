@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:michael-j-parman",
+ "type": "person",
+ "name": "Michael J Parman",
+ "md": "graph/person/c5/person-michael-j-parman-c5e39857.md",
+ "json": "graph/person/c5/person-michael-j-parman-c5e39857.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/c5/person-michael-j-parman-c5e39857.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:michael-j-parman",
+  "kind": "person",
+  "name": "Michael J Parman",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9601",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:santa-rosa-press-democrat",
+     "name": "Santa Rosa Press Democrat",
+     "path": "graph/organization/e3/organization-santa-rosa-press-democrat-e3f53378.json",
+     "edge_id": "edge:8d4b82472394f4d5ea4fbb6fcd02fe57fcfde9e62c097a05de1d462fc87056f4",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00444",
+     "name": "officer_of",
+     "path": "graph/fact/c4/fact-eppl-00444-c46c8921.json",
+     "edge_id": "edge:3a0a070807f97c0590f4f85874ee970dff62595b9fea41818618c354fa5ca4e1",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00445",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/67/fact-eppl-00445-6767691a.json",
+     "edge_id": "edge:46da3fccc100f43353be8da49075ce63acc9286ce5398f468bbe2617607b04eb",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0128",
+     "name": "officer_of",
+     "path": "graph/fact/39/fact-f-s0128-398c4fd2.json",
+     "edge_id": "edge:4a73125e698512d889427fab55757d76bf22a9a9ab1e4f3c35350e2ea4de8650",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

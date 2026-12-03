@@ -1,0 +1,63 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "facility:upper-valley-recycling-facility",
+ "type": "facility",
+ "name": "facility:upper-valley-recycling-facility",
+ "md": "graph/facility/facility-upper-valley-recycling-facility-cbb0c5e7.md",
+ "json": "graph/facility/facility-upper-valley-recycling-facility-cbb0c5e7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/facility/facility-upper-valley-recycling-facility-cbb0c5e7.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "facility:upper-valley-recycling-facility",
+  "kind": "facility",
+  "name": "facility:upper-valley-recycling-facility",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6903",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "facility",
+  "visibility": "public"
+ },
+ "out": {
+  "permitted_swis_28-AA-0026": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:calrecycle",
+     "name": "CalRecycle",
+     "path": "graph/agency/agency-calrecycle-83f753e9.json",
+     "edge_id": "edge:2e3a83c80af367b5440e829370f3bca04ae0fd8dc8b7cfdec52353570faf1ead",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EWASTE-00027",
+     "name": "swis_28AA0026_revised_permit_2020",
+     "path": "graph/fact/00/fact-r2ewaste-00027-0037c8aa.json",
+     "edge_id": "edge:b8fe97a3cbf7755b1d480569d147b3e316aea99de6cdfdae142dace20ff6e999",
+     "evidence_status": "DOCUMENTED"
+    },
+    {
+     "id": "fact:R2EWASTE-00028",
+     "name": "registration_tier_permit_2025-03-03",
+     "path": "graph/fact/5d/fact-r2ewaste-00028-5d19d58c.json",
+     "edge_id": "edge:7ee1f53453db1c8c83d4c60fb600aa31f282f9fa0e29ad5988219f05f2d86ea3",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ }
+}

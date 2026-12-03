@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:facd92d0b21025086bfd7630c1d6baa4e3691933215ba3a3c886095bdd6e5bac",
+ "type": "source_content",
+ "name": "Map public procurement complaints or bid protests to resulting decisions",
+ "md": "graph/source_content/9e/sha256-facd92d0b21025086bfd7630c1d6baa4e3691933215ba3a3c8860-9e95d15c.md",
+ "json": "graph/source_content/9e/sha256-facd92d0b21025086bfd7630c1d6baa4e3691933215ba3a3c8860-9e95d15c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/9e/sha256-facd92d0b21025086bfd7630c1d6baa4e3691933215ba3a3c8860-9e95d15c.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:facd92d0b21025086bfd7630c1d6baa4e3691933215ba3a3c886095bdd6e5bac",
+  "name": "Map public procurement complaints or bid protests to resulting decisions",
+  "provenance": [
+   {
+    "locator": "content/sha256:facd92d0b21025086bfd7630c1d6baa4e3691933215ba3a3c886095bdd6e5bac",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T20:15:00-08:00",
+   "completion_criteria": "Complaint and disposition linked",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T20:15:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T156",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 7",
+   "source_row": 157,
+   "source_state": "COMPLETED",
+   "source_where": "Agency protest files, litigation dockets",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Map public procurement complaints or bid protests to resulting decisions",
+   "type": "task",
+   "work_id": "T156"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:be5610211277fd51c71c8d87732bf06b32737b69e6b3a2619dbd075419604b11",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T156",
+     "name": "Map public procurement complaints or bid protests to resulting decisions",
+     "path": "graph/protocol_task/protocol-task-task-t156-5ccb52f8.json",
+     "edge_id": "edge:b1669605b4242b341ee4b084acfafe8469db62b5fbbcf3476684d37c1f55065b",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:trader-joe-s",
+ "type": "company",
+ "name": "Trader Joe's",
+ "md": "graph/company/company-trader-joe-s-9a450312.md",
+ "json": "graph/company/company-trader-joe-s-9a450312.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-trader-joe-s-9a450312.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:trader-joe-s",
+  "kind": "company",
+  "name": "Trader Joe's",
+  "props": {
+   "appearances_stories": "1"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:534",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00633223",
+     "name": "CA ABC License 00633223 (TRADER JOES COMPANY)",
+     "path": "graph/license/54/license-abc-00633223-54ddb973.json",
+     "edge_id": "edge:493e5a45f2eb1bcf524b32cb57a695492314fb99ecd77e1c622e48950631af0e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-04717",
+     "name": "holds_license",
+     "path": "graph/fact/c1/fact-vm16-lanea-04717-c1033ca4.json",
+     "edge_id": "edge:5c515a850167579f7f7e09f91db4e82a02f05a78f382d0b41bad9aea6198295a",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

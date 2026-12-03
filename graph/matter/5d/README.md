@@ -1,0 +1,53 @@
+# matter, group 5d
+
+49 objects.
+
+- [10:15 AM Report by Napa County Office of Education Director of Continuous Improvement and Academic Support Lucy Edwards regarding the results of the Williams Mo](matter-2017-11-21-9e-5b4092a1-5d3bc57e.md) `matter:2017-11-21-9e-5b4092a1`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No.](matter-2015-10-13-6b-898e5dba-5d0c8485.md) `matter:2015-10-13-6b-898e5dba`
+- [Approve a Budget Amendment for increased operating costs and unfunded carryforward expense in Farmworker Centers for $112,810 (Fiscal Impact $112,810 Expense an](matter-2024-03-12-24-405-c6e4202d-5d9376fd.md) `matter:2024-03-12-24-405-c6e4202d`
+- [Approve and authorize the Director of Child Support Services to sign the revised Plan of Cooperation Agreement No. 8677 with the California Department of Child ](matter-2024-08-20-24-1416-a29d8d12-5d0b1e9b.md) `matter:2024-08-20-24-1416-a29d8d12`
+- [Approve minutes from the November 26, 2024 meeting.](matter-2024-12-10-24-2071-9e3789a2-5d3fc11f.md) `matter:2024-12-10-24-2071-9e3789a2`
+- [Auditor-Controller requests the Board to accept and instruct the Clerk of the Board to file the quarterly report of donations received for the quarter ended Sep](matter-2020-11-10-6l-5c3c44e6-5d177905.md) `matter:2020-11-10-6l-5c3c44e6`
+- [Clerk of the Board requests approval of minutes from the following regular and special meetings: September 28, 2021, October 19, 2021, January 4, 2022 and Janua](matter-2022-01-25-22-01-75b852c3-5d5bd041.md) `matter:2022-01-25-22-01-75b852c3`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the November 7, 2023 meeting.](matter-2023-12-05-23-1948-1fa602cb-5d1da78c.md) `matter:2023-12-05-23-1948-1fa602cb`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-06-20-15b-151c8fda-5da47630.md) `matter:2017-06-20-15b-151c8fda`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Napa County vs. Caymus Vineyards, et al. Napa County S](matter-2015-06-02-15c-96ac12dc-5d3e076d.md) `matter:2015-06-02-15c-96ac12dc`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-220-024 Negotiating Party: Richard Thomasser, Flood District Mana](matter-2024-05-14-24-740-aa6a1a7a-5dfc442a.md) `matter:2024-05-14-24-740-aa6a1a7a`
+- [County Counsel and County Executive Officer/Director of Emergency Services request the affirmation of Resolution No. 2015-36 extending the Proclamation of Local](matter-2015-08-25-6w-5c58b7b0-5d4ef4f6.md) `matter:2015-08-25-6w-5c58b7b0`
+- [County Executive Officer requests approval of the following actions regarding the 2018-2019 Grand Jury Final Report: 1. Accept and file the 2018-2019 Grand Jury](matter-2019-04-23-6t-c075d918-5d3b6720.md) `matter:2019-04-23-6t-c075d918`
+- [County Executive Officer requests the Board review and continue the Local Health Emergency which began on October 13, 2017 related to the 201 7 Napa Fire Comple](matter-2017-11-14-6m-7c22e80e-5d6eca14.md) `matter:2017-11-14-6m-7c22e80e`
+- [County Executive Officer requests the following actions regarding the Tobacco Master Settlement Agreement (MSA) Fund Balance: Approval of a staff recommendation](matter-2016-10-18-6gg-8c7c3b65-5d54fa90.md) `matter:2016-10-18-6gg-8c7c3b65`
+- [County Executive Officer, on behalf of the Napa County Arts & Culture Advisory Committee (ACAC), seeks discussion and possible action on the Committee’s FY 2021](matter-2021-05-18-21-274-d481b70c-5de0f16f.md) `matter:2021-05-18-21-274-d481b70c`
+- [County Fire Chief requests approval of and authorization for the Chair to sign the annual revenue agreement with the California Department of Veterans Affairs f](matter-2022-05-03-22-915-817c0058-5de881fc.md) `matter:2022-05-03-22-915-817c0058`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 3 to Agreement No.](matter-2015-05-19-6f-6aaddf14-5d5ca0a4.md) `matter:2015-05-19-6f-6aaddf14`
+- [Director of Human Resources and Director of Public Works request adoption of a Resolution amending the Departmental Allocation List for the Public Works Departm](matter-2023-11-28-23-1907-1ecf4d2b-5ddcd353.md) `matter:2023-11-28-23-1907-1ecf4d2b`
+- [Director of Human Resources to introduce new County employees.](matter-2022-01-11-21-1405-e8eb6dd7-5d56fa3c.md) `matter:2022-01-11-21-1405-e8eb6dd7`
+- [Director of Library Services and Community Outreach requests acceptance of the California Library Literacy Services (CLLS) additional funding in the amount of $](matter-2022-05-17-22-988-1c5e525b-5d6b14d5.md) `matter:2022-05-17-22-988-1c5e525b`
+- [Director of Library Services and Community Outreach requests authorization to accept a donation to the Napa County Library from an anonymous donor in the amount](matter-2015-11-24-6d-3a4969d5-5d96f736.md) `matter:2015-11-24-6d-3a4969d5`
+- [Director of Planning, Building and Environmental Services requests adoption of resolution establishing bylaws for the conduct of business by the Housing Element](matter-2021-11-16-21-1174-1df9af9f-5dda1a12.md) `matter:2021-11-16-21-1174-1df9af9f`
+- [Director of Planning, Building and Environmental Services requests approval and authorization for the Chairperson to sign a resolution to amend the bylaws of th](matter-2021-12-14-21-1380-2081eda0-5df42d1e.md) `matter:2021-12-14-21-1380-2081eda0`
+- [Director of Public Works requests adoption of a resolution temporarily closing a portion of Silverado Trail from Lake Street in Calistoga to Crystal Springs Roa](matter-2015-10-20-6m-8cd8e993-5d333f6a.md) `matter:2015-10-20-6m-8cd8e993`
+- [Director of Public Works requests approval of a Budget Transfer for the following regarding the "2022 Napa County Road Seal Projects”, RDS 22-14 (4/5 vote requi](matter-2022-12-06-22-2024-f07ed345-5d7c9270.md) `matter:2022-12-06-22-2024-f07ed345`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-03-01-6e-f15d53fd-5d2d394e.md) `matter:2016-03-01-6e-f15d53fd`
+- [Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign an agreement with the County of Sonoma on behalf of t](matter-2018-10-09-6d-229d5c2c-5d856bd1.md) `matter:2018-10-09-6d-229d5c2c`
+- [matter:2015-06-16-6e-870b6093](matter-2015-06-16-6e-870b6093-5d26bfb2.md) `matter:2015-06-16-6e-870b6093`
+- [matter:2015-08-11-6m-4df2dcd8](matter-2015-08-11-6m-4df2dcd8-5dfa290a.md) `matter:2015-08-11-6m-4df2dcd8`
+- [matter:2016-04-26-9A](matter-2016-04-26-9a-5dfd3c98.md) `matter:2016-04-26-9A`
+- [matter:2017-02-28-10A](matter-2017-02-28-10a-5de6e044.md) `matter:2017-02-28-10A`
+- [matter:2017-04-18-6A](matter-2017-04-18-6a-5db0773b.md) `matter:2017-04-18-6A`
+- [matter:2018-02-27-6X](matter-2018-02-27-6x-5dad9ef2.md) `matter:2018-02-27-6X`
+- [matter:2019-04-16-6B](matter-2019-04-16-6b-5da785e1.md) `matter:2019-04-16-6B`
+- [matter:2019-06-18-6K](matter-2019-06-18-6k-5da0e12e.md) `matter:2019-06-18-6K`
+- [matter:2019-09-10-6F](matter-2019-09-10-6f-5dd32cbf.md) `matter:2019-09-10-6F`
+- [matter:2019-09-24-6F](matter-2019-09-24-6f-5da89667.md) `matter:2019-09-24-6F`
+- [matter:2020-04-07-6g-b550e43a](matter-2020-04-07-6g-b550e43a-5dbc2881.md) `matter:2020-04-07-6g-b550e43a`
+- [matter:2020-04-14-6h-7e404e52](matter-2020-04-14-6h-7e404e52-5d6f45b0.md) `matter:2020-04-14-6h-7e404e52`
+- [matter:2020-08-18-6L](matter-2020-08-18-6l-5dd90d66.md) `matter:2020-08-18-6L`
+- [matter:2022-01-11-21-1196-c173c689](matter-2022-01-11-21-1196-c173c689-5decaaa0.md) `matter:2022-01-11-21-1196-c173c689`
+- [matter:2022-04-19-22-706-b402c773](matter-2022-04-19-22-706-b402c773-5dbdc054.md) `matter:2022-04-19-22-706-b402c773`
+- [matter:2022-11-08-22-1869-dbe6e000](matter-2022-11-08-22-1869-dbe6e000-5d082cd5.md) `matter:2022-11-08-22-1869-dbe6e000`
+- [matter:2023-02-07-23-0168-b71176e2](matter-2023-02-07-23-0168-b71176e2-5db45f56.md) `matter:2023-02-07-23-0168-b71176e2`
+- [Presentation of a proclamation to Coach Bernie Ochoa and Manager Debbie Weston for the Napa United Academy Red Soccer Team, comprised of Napa County's best socc](matter-2015-08-11-4c-bbaa2ba7-5dcf3178.md) `matter:2015-08-11-4c-bbaa2ba7`
+- [PUBLIC EMPLOYEE DISCIPLINE/DISMISSAL/RELEASE (Government Code Section 54957)](matter-2022-07-28-22-1524-9dbd709f-5d208b23.md) `matter:2022-07-28-22-1524-9dbd709f`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2019-03-26-15a-53662717-5d6fa967.md) `matter:2019-03-26-15a-53662717`
+- [Second reading and adoption of an ordinance amending Chapter 2.102 of the Napa County Code reorganizing the composition of the Napa County Housing Commission an](matter-2015-08-25-6gg-aaa9de0c-5dcd21e8.md) `matter:2015-08-25-6gg-aaa9de0c`

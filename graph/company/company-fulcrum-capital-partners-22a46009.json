@@ -1,0 +1,165 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-fulcrum-capital-partners",
+ "type": "company",
+ "name": "Fulcrum Capital Partners",
+ "md": "graph/company/company-fulcrum-capital-partners-22a46009.md",
+ "json": "graph/company/company-fulcrum-capital-partners-22a46009.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-fulcrum-capital-partners-22a46009.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company-fulcrum-capital-partners",
+  "kind": "company",
+  "name": "Fulcrum Capital Partners",
+  "props": {
+   "note": "Backed Skyservice's Dec 2012 management buyout with $22M; exited on InstarAGF's Sep 2017 majority acquisition.",
+   "props": {
+    "agent_address": "28 LIBERTY STREET, NEW YORK, NY, 10005",
+    "agent_name": "C T CORPORATION SYSTEM",
+    "formation_date": "2000-12-21",
+    "mailing_address": "",
+    "managers_members_officers": "",
+    "principal_address": "300 CORPORATE POINTE SUITE 380, CULVER CITY, CA, 90230",
+    "sos_entity_number": "200036500076",
+    "sos_entity_type": "Limited Partnership",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND-VARIANT",
+    "sos_source_url": "https://www.bizapedia.com/fulcrum-capital-partners-lp.html",
+    "sos_status": "Terminated"
+   },
+   "sources": [
+    "lanes/laneA-history-ownership.md facts 49-50"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1549",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "backer_2012_to_2017": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-skyservice-investments-inc",
+     "name": "Skyservice Investments Inc.",
+     "path": "graph/company/company-skyservice-investments-inc-83ceec54.json",
+     "edge_id": "edge:8f65c7c64e6447882e7282b87512bbfcee6bd22a7718a2964ef2e95702d03e6e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 12,
+   "listed": 12,
+   "items": [
+    {
+     "id": "fact:EORG-1265",
+     "name": "entity_number",
+     "path": "graph/fact/3b/fact-eorg-1265-3bf7741a.json",
+     "edge_id": "edge:7bda594ae48c772f476e54bf1aa9fcc16a957c398051f16eb4d7f592db0619ca",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1266",
+     "name": "sos_status",
+     "path": "graph/fact/4e/fact-eorg-1266-4e7ec5e7.json",
+     "edge_id": "edge:6d0af7d58f5cbe87ea7258767a461810643cd0715a456788033b0053e53804ab",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1267",
+     "name": "entity_type",
+     "path": "graph/fact/1b/fact-eorg-1267-1b6c2fc0.json",
+     "edge_id": "edge:d083a56fb6fcb3a5a61a6fd4dc992d85bae5647ff65c0f618f8fa6dcc2e9d6af",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1268",
+     "name": "formation_date",
+     "path": "graph/fact/de/fact-eorg-1268-de7d49a3.json",
+     "edge_id": "edge:33312dc0cda9b865c6fef3b05758be24740ee9569be6ecb5f9865c6d8f847961",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1269",
+     "name": "principal_address",
+     "path": "graph/fact/75/fact-eorg-1269-7523b778.json",
+     "edge_id": "edge:2f1241b7b9c4846fec33cf5eb1ff51153fe69a6f95530ad417cbee07bfbc1ead",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1270",
+     "name": "agent_for_service",
+     "path": "graph/fact/ed/fact-eorg-1270-ed6e663d.json",
+     "edge_id": "edge:eb6f443a8a45e5266d71a24f77a1a8ee0b5fcef78e833c55e506a106d41bcabf",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1271",
+     "name": "agent_address",
+     "path": "graph/fact/ed/fact-eorg-1271-ed8b883a.json",
+     "edge_id": "edge:7b8eed276e0cb9dba1f0ec3000a3ae6441003639cf67279e88e07321a4a42c2c",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1821",
+     "name": "sos_entity_number",
+     "path": "graph/fact/25/fact-f-s1821-25d8edbe.json",
+     "edge_id": "edge:27b912c4b5290062e432ae165b5f542cbf215d5075d5d20315ae6d04844025a3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1822",
+     "name": "sos_status",
+     "path": "graph/fact/17/fact-f-s1822-17a59980.json",
+     "edge_id": "edge:fe467389261ce2984e04ffb38497b5c979dc4a5c27fa4efab01bd42b0d338074",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1823",
+     "name": "formation_date",
+     "path": "graph/fact/75/fact-f-s1823-75e12941.json",
+     "edge_id": "edge:8eede2733f5fa28aa658d5dc5e4685e91e2384e9ba0700e0c9dc344a19c16553",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1824",
+     "name": "principal_address",
+     "path": "graph/fact/62/fact-f-s1824-625d21fe.json",
+     "edge_id": "edge:eec88286e32de8aa51f79d2473cb6fd8744d120155f38a184f5335ef945c1779",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00311",
+     "name": "abc_license_search",
+     "path": "graph/fact/83/fact-vm16-lanea-00311-835aae3c.json",
+     "edge_id": "edge:99f58b632d68b539b5381e012fdc9d3749ba1a27bbc091ddef37d92401fae578",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:c-t-corporation-system",
+     "name": "C T Corporation System",
+     "path": "graph/company/company-c-t-corporation-system-47a339b4.json",
+     "edge_id": "edge:5a90145886050da8288332130a40a2501d0f9f1506486af472596be0bfbae726",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

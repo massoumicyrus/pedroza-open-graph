@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2021-12-13-21-1352-98876ce3",
+ "type": "matter",
+ "name": "PUBLIC HEARING 9:00 AM - 30 Minutes Registrar of Voters requests approval of a resolution adopting the final maps of supervisorial districts based on 2020 Feder",
+ "md": "graph/matter/c2/matter-2021-12-13-21-1352-98876ce3-c2f9569a.md",
+ "json": "graph/matter/c2/matter-2021-12-13-21-1352-98876ce3-c2f9569a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/c2/matter-2021-12-13-21-1352-98876ce3-c2f9569a.json",
+ "aliases": [
+  "matter:2021-12-13-21-1352"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2021-12-13-21-1352-98876ce3",
+  "kind": "matter",
+  "name": "PUBLIC HEARING 9:00 AM - 30 Minutes Registrar of Voters requests approval of a resolution adopting the final maps of supervisorial districts based on 2020 Federal Census data. RESCHEDULED FROM DECEMBE",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2021-12-13",
+   "file": "21-1352",
+   "merged_alias_ids": [
+    "matter:2021-12-13-21-1352"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=3603&GUID=98FB22D2-4A75-4576-B41B-D4FF54B17ECE"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15875",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:b8471e73c5b289b2ddeae08024bd0ab7d457e292d15b5fda81309608be48e0c3",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06253",
+     "name": "board_action_recorded",
+     "path": "graph/fact/83/fact-r2evote-06253-83d79ac3.json",
+     "edge_id": "edge:ed633ed84c6bb3b809d78e40344ccb2148e00b1180d00ab7a2a9be187fbfef67",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06254",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/66/fact-r2evote-06254-66862400.json",
+     "edge_id": "edge:c80df0fc0773d8761ffa7c0f086881094f5bd1ea5f3d56c383f65e85ab0271e6",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:53c0e103308f24e71985c9c38a49f6c21c96bdb3c46677170dff876dd7be684f",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:614df5d03fb56d508e4293ada5415f2b5082576b3962008ed5c2e75696bee7a8",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

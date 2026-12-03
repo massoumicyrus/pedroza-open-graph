@@ -1,0 +1,54 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:solano-legal",
+ "type": "person",
+ "name": "Solano Legal",
+ "md": "graph/person/ea/person-solano-legal-ead7f369.md",
+ "json": "graph/person/ea/person-solano-legal-ead7f369.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/ea/person-solano-legal-ead7f369.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:solano-legal",
+  "kind": "person",
+  "name": "Solano Legal",
+  "props": {
+   "props": {
+    "identified_via": "title-extraction",
+    "source": "vm04-beneficiaries"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:7004",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "matter:2015-06-23-6l-4f088136",
+     "name": "matter:2015-06-23-6l-4f088136",
+     "path": "graph/matter/0e/matter-2015-06-23-6l-4f088136-0e2bdbc8.json",
+     "edge_id": "edge:6f6025c61d1878f6cb1497e80b2d426a91e13a88c29f1f96db2181e85a82055d",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2020-06-23-6J",
+     "name": "matter:2020-06-23-6J",
+     "path": "graph/matter/6d/matter-2020-06-23-6j-6d835dcb.json",
+     "edge_id": "edge:4849f22cdb394b9870685975dd20adb00564e64ab4840876aca1b1e2fed47d92",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  }
+ }
+}

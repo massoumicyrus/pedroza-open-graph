@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EL-0506",
+ "type": "fact",
+ "name": "conservation_easement_overlay_cced",
+ "md": "graph/fact/44/fact-el-0506-444f1ac1.md",
+ "json": "graph/fact/44/fact-el-0506-444f1ac1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/44/fact-el-0506-444f1ac1.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "DATABASE",
+  "id": "fact:EL-0506",
+  "name": "conservation_easement_overlay_cced",
+  "observed_at": "2017",
+  "predicate": "conservation_easement_overlay_cced",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2747",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Land Trust of Napa County conservation easement (CCED record 'Circle R Ranch', NCED UID 30675, est. 2017, Permanent, Closed access): 24.28 ac overlap (whole-parcel resolution, current fabric)",
+  "src": "California Conservation Easement Database (CCED 2026a, CNRA ArcGIS Boundaries/CCED_AccessType), attributes sourced from Easement Holding Agency | ~/workspace/napa-graph/walt-area-census/fleet-easement/easement.md §§1-2",
+  "subject": "parcel:032-160-085",
+  "text": "Land Trust of Napa County conservation easement (CCED record 'Circle R Ranch', NCED UID 30675, est. 2017, Permanent, Closed access): 24.28 ac overlap (whole-parcel resolution, current fabric)",
+  "type": "fact",
+  "value": {
+   "date": "2017",
+   "grade": "DATABASE",
+   "id": "EL-0506",
+   "object": "Land Trust of Napa County conservation easement (CCED record 'Circle R Ranch', NCED UID 30675, est. 2017, Permanent, Closed access): 24.28 ac overlap (whole-parcel resolution, current fabric)",
+   "predicate": "conservation_easement_overlay_cced",
+   "source": "California Conservation Easement Database (CCED 2026a, CNRA ArcGIS Boundaries/CCED_AccessType), attributes sourced from Easement Holding Agency | ~/workspace/napa-graph/walt-area-census/fleet-easement/easement.md §§1-2",
+   "subject": "parcel:032-160-085"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-160-085",
+     "name": "APN 032-160-085",
+     "path": "graph/parcel/parcel-032-160-085-284321bc.json",
+     "edge_id": "edge:7d4df5a2eb8b40fdea8e98e17938bd9d2c83943e3742f9d75f7b75e5afd41b06",
+     "evidence_status": "DATABASE"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

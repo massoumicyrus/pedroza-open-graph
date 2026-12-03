@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:S14",
+ "type": "fact",
+ "name": "civil_dockets_as_plaintiff",
+ "md": "graph/fact/f7/fact-s14-f7853128.md",
+ "json": "graph/fact/f7/fact-s14-f7853128.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f7/fact-s14-f7853128.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "DOCKET RECORD — CIVIL",
+  "id": "fact:S14",
+  "name": "civil_dockets_as_plaintiff",
+  "observed_at": "2026-11-10",
+  "predicate": "civil_dockets_as_plaintiff",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20922",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Civil dockets naming network parties as PLAINTIFFS (not charges): Double Vee Properties LLC et al v. County of Napa, N.D. Cal. 3:2023cv04546 (filed Sep 5, 2023; dismissed as unripe Sep 2024); Hundred Acre entities and Woodbridge as plaintiffs in 4:26-cv-08354-HSG (2026). Pickett Fire reporting: 'Neither Woodbridge nor Hundred Acre has faced criminal charges.'",
+  "src": "VM01 docket-verification.md §4; facts.jsonl F45",
+  "subject": "person:jayson-woodbridge",
+  "text": "Civil dockets naming network parties as PLAINTIFFS (not charges): Double Vee Properties LLC et al v. County of Napa, N.D. Cal. 3:2023cv04546 (filed Sep 5, 2023; dismissed as unripe Sep 2024); Hundred Acre entities and Woodbridge as plaintiffs in 4:26-cv-08354-HSG (2026). Pickett Fire reporting: 'Neither Woodbridge nor Hundred Acre has faced criminal charges.'",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-10",
+   "grade": "DOCKET RECORD — CIVIL",
+   "id": "S14",
+   "object": "Civil dockets naming network parties as PLAINTIFFS (not charges): Double Vee Properties LLC et al v. County of Napa, N.D. Cal. 3:2023cv04546 (filed Sep 5, 2023; dismissed as unripe Sep 2024); Hundred Acre entities and Woodbridge as plaintiffs in 4:26-cv-08354-HSG (2026). Pickett Fire reporting: 'Neither Woodbridge nor Hundred Acre has faced criminal charges.'",
+   "predicate": "civil_dockets_as_plaintiff",
+   "source": "VM01 docket-verification.md §4; facts.jsonl F45",
+   "subject": "person:jayson-woodbridge"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:jayson-woodbridge",
+     "name": "Jayson Woodbridge",
+     "path": "graph/person/4f/person-jayson-woodbridge-4f6c5e8d.json",
+     "edge_id": "edge:dbbcc7cb2117e52f72e960ff7c76a177c83be7f093597b55e51e86b6debf428e",
+     "evidence_status": "DOCKET RECORD — CIVIL"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

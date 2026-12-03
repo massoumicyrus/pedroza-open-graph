@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:richard-wollack",
+ "type": "person",
+ "name": "Richard Wollack",
+ "md": "graph/person/c9/person-richard-wollack-c988dcee.md",
+ "json": "graph/person/c9/person-richard-wollack-c988dcee.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/c9/person-richard-wollack-c988dcee.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:richard-wollack",
+  "kind": "person",
+  "name": "Richard Wollack",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9871",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:premier-pacific-vineyards",
+     "name": "Premier Pacific Vineyards",
+     "path": "graph/organization/11/org-premier-pacific-vineyards-1109a6cc.json",
+     "edge_id": "edge:615843383fdf60dc86e005a6f75873f09d35dd0cb6fa1c4192d3610da6cfe012",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:premier-pacific-vineyards",
+     "name": "Premier Pacific Vineyards",
+     "path": "graph/organization/11/org-premier-pacific-vineyards-1109a6cc.json",
+     "edge_id": "edge:f7c2e953a0b2c2ce4f8d5de8d321ccefa4e453494f0fe13c7c2a9313656c0409",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01042",
+     "name": "registered_agent_of",
+     "path": "graph/fact/ad/fact-eppl-01042-ad89c95d.json",
+     "edge_id": "edge:bd3b96a10584e7b9b2ea4c604cc12a6f65a3efc64152989ed08321e1c48409b6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01043",
+     "name": "officer_of",
+     "path": "graph/fact/59/fact-eppl-01043-59994f43.json",
+     "edge_id": "edge:2da2f9789984098790a2395c6817caf1ba4baec1320729f9b8e2bc753b2b28b3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01044",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/00/fact-eppl-01044-00d64601.json",
+     "edge_id": "edge:e06957f35bc03333bc02d3895954fc67e561f82ea6c7330b23cf438276258bf5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1161",
+     "name": "registered_agent_of",
+     "path": "graph/fact/b9/fact-f-s1161-b9181e1c.json",
+     "edge_id": "edge:86c684916eecee1219e3108dcc658002eea341fba7e3a5eb81f8a8743c7ea08b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1162",
+     "name": "officer_of",
+     "path": "graph/fact/b3/fact-f-s1162-b33a78bc.json",
+     "edge_id": "edge:3ad57b8d4118802d67a9fa7bbf5cf93ec7a2fc7c4020bc95e554246106e8f249",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

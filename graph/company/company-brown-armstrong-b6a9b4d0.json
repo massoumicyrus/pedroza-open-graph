@@ -1,0 +1,61 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:brown-armstrong",
+ "type": "company",
+ "name": "Brown Armstrong",
+ "md": "graph/company/company-brown-armstrong-b6a9b4d0.md",
+ "json": "graph/company/company-brown-armstrong-b6a9b4d0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-brown-armstrong-b6a9b4d0.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:brown-armstrong",
+  "kind": "company",
+  "name": "Brown Armstrong",
+  "props": {
+   "_sources": [
+    "laneC"
+   ],
+   "note": "UVWMA auditor of record for FY2024 financial statements (fee defined there as 3% of UVDS gross revenue)"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1477",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "auditor_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:28df16bc67073f41f50037d0e33daf0f87c2dc1b7a80de5b3db8bc71879a269d",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00273",
+     "name": "abc_license_search",
+     "path": "graph/fact/30/fact-vm16-lanea-00273-3053fb14.json",
+     "edge_id": "edge:add30d37d6c9f3e3da03603a16f1ef393af1e2ef48d317401be53fef90c2f72a",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

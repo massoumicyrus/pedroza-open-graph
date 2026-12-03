@@ -1,0 +1,108 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:william-gallaher",
+ "type": "person",
+ "name": "William Gallaher",
+ "md": "graph/person/69/person-william-gallaher-69b2ed60.md",
+ "json": "graph/person/69/person-william-gallaher-69b2ed60.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/69/person-william-gallaher-69b2ed60.json",
+ "aliases": [
+  "person:william-p-gallaher"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:william-gallaher",
+  "kind": "person",
+  "name": "William Gallaher",
+  "props": {
+   "description": "Founder & chairman, Poppy Bank; Gallaher Companies / Oakmont Senior Living",
+   "merged_alias_ids": [
+    "person:william-p-gallaher"
+   ],
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9584",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company:poppy-bank",
+     "name": "Poppy Bank",
+     "path": "graph/company/company-poppy-bank-3ca43cd3.json",
+     "edge_id": "edge:08367ea74542314bad11ec8a802c525257f809b1680829b5ab4e9c1b557a27a4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "org:big-poppy-holdings",
+     "name": "Big Poppy Holdings Inc",
+     "path": "graph/organization/49/org-big-poppy-holdings-49106e5e.json",
+     "edge_id": "edge:d81d20cec2912d828a417c7bc992c8d4d6ce1e1f1edba8c0d75fd99bfcd80f4d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 6,
+   "listed": 6,
+   "items": [
+    {
+     "id": "fact:EPPL-00172",
+     "name": "role_or_description",
+     "path": "graph/fact/db/fact-eppl-00172-dbb29070.json",
+     "edge_id": "edge:1d28178571ec8be88d12b78b15b57536d6073b88646b3604c3430796fc7a938e",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-00401",
+     "name": "officer_of",
+     "path": "graph/fact/5a/fact-eppl-00401-5a27e140.json",
+     "edge_id": "edge:080afb709b97def5b5407b952c6d766f8e1b9c5f0a21667bec329f07b6087e12",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00402",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/7b/fact-eppl-00402-7b6d2949.json",
+     "edge_id": "edge:a6380c07af58c9fb25187a2f87913a78f4d528041ebab368f8c883cc48cbd102",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00403",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/6e/fact-eppl-00403-6effc6bc.json",
+     "edge_id": "edge:ae429438e07f3c9d39a9113b0dfafe0056aac6ec75a1558d7af354f2466904fd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0066",
+     "name": "officer_of",
+     "path": "graph/fact/56/fact-f-s0066-56532ba6.json",
+     "edge_id": "edge:069dafc85204c9ec85cac47d9864d2c2093f7921fc2265ede62567ce1c62d119",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1182",
+     "name": "officer_of",
+     "path": "graph/fact/3c/fact-f-s1182-3cd10479.json",
+     "edge_id": "edge:6497ea44a0c188c7b79a061bb1e363c50f81186f67580dbd6801c3b78b342242",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

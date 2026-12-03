@@ -1,0 +1,54 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:st-helena-hospital-foundation",
+ "type": "organization",
+ "name": "St. Helena Hospital Foundation",
+ "md": "graph/organization/e9/org-st-helena-hospital-foundation-e992f170.md",
+ "json": "graph/organization/e9/org-st-helena-hospital-foundation-e992f170.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/e9/org-st-helena-hospital-foundation-e992f170.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "org:st-helena-hospital-foundation",
+  "kind": "organization",
+  "name": "St. Helena Hospital Foundation",
+  "props": {
+   "props": {
+    "identified_via": "title-extraction",
+    "source": "vm04-beneficiaries"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:7643",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "matter:2022-01-11-21-1196-c173c689",
+     "name": "matter:2022-01-11-21-1196-c173c689",
+     "path": "graph/matter/5d/matter-2022-01-11-21-1196-c173c689-5decaaa0.json",
+     "edge_id": "edge:3071dfd47d8c3ad76ec5994199d70e304ba4ef03495833977abe950081c74757",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2023-12-05-23-1702-41fe5436",
+     "name": "matter:2023-12-05-23-1702-41fe5436",
+     "path": "graph/matter/6d/matter-2023-12-05-23-1702-41fe5436-6d96f33f.json",
+     "edge_id": "edge:9f90a49cc2ce0b721c551215d79042aa247e0f6e00e937ebaac5ab051f4b1f3c",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  }
+ }
+}

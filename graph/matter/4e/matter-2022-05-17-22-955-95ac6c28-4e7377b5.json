@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-05-17-22-955-95ac6c28",
+ "type": "matter",
+ "name": "County Counsel and the Deferred Compensation Board of Control request the Board appoint one of the following applicants to fill the At-Large vacancy on the Napa",
+ "md": "graph/matter/4e/matter-2022-05-17-22-955-95ac6c28-4e7377b5.md",
+ "json": "graph/matter/4e/matter-2022-05-17-22-955-95ac6c28-4e7377b5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/4e/matter-2022-05-17-22-955-95ac6c28-4e7377b5.json",
+ "aliases": [
+  "matter:2022-05-17-22-955"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-05-17-22-955-95ac6c28",
+  "kind": "matter",
+  "name": "County Counsel and the Deferred Compensation Board of Control request the Board appoint one of the following applicants to fill the At-Large vacancy on the Napa County Deferred Compensation Board of C",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-05-17",
+   "file": "22-955",
+   "merged_alias_ids": [
+    "matter:2022-05-17-22-955"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=4729&GUID=DC86FDF5-94E3-4FCE-BF59-BCEF6DBD0F6B"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16234",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:c56bfbda41ee14a92fc61a4677ea570ff801ebf8c99d6026a516609a33ad0254",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06375",
+     "name": "board_action_recorded",
+     "path": "graph/fact/50/fact-r2evote-06375-5035c2be.json",
+     "edge_id": "edge:feaf630e8e822b1ccce97c0eda7c87df62da590aeba035d47099e9f427ad0bdc",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06376",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/f1/fact-r2evote-06376-f103f2a8.json",
+     "edge_id": "edge:112b9d81f40786f8871e276d9c622943e146920b77ba5686195a6a568f11764d",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:7a0c6328db63da53744701f8f5eaa5cf75b9b95084cde4b56edae58a21ba311b",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9c0475131063a082037b1fe68d146565786e4b24898b6dbae8db0a9e9ba546d3",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

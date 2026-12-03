@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00713",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/23/fact-r2eperm-00713-2330f85f.md",
+ "json": "graph/fact/23/fact-r2eperm-00713-2330f85f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/23/fact-r2eperm-00713-2330f85f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00713",
+  "name": "calag_site_latest_record",
+  "observed_at": "2025-01-01",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13361",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 5D-2 RANCH 7; permit 2801423; permittee NAPA SELECT VINEYARD SERVICES INC.; permit_yr 2025; status Revised; version 2; effective 2025-01-01; expiry 2025-12-31; reported size 85 ACRES; geometry calc_acres 92.46842944; crop GRAPE, WINE; location 1134 OLIVE HILL LN.; permit_num_site_id 28014235D-2; pk_permit 1244456; pk_site_id 13771441; version rows in service for this site: 18",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801423' AND site_id='5D-2' (latest of 18 version rows, live fetch 2026-11-16)",
+  "subject": "site:5D-2-RANCH-7",
+  "text": "site 5D-2 RANCH 7; permit 2801423; permittee NAPA SELECT VINEYARD SERVICES INC.; permit_yr 2025; status Revised; version 2; effective 2025-01-01; expiry 2025-12-31; reported size 85 ACRES; geometry calc_acres 92.46842944; crop GRAPE, WINE; location 1134 OLIVE HILL LN.; permit_num_site_id 28014235D-2; pk_permit 1244456; pk_site_id 13771441; version rows in service for this site: 18",
+  "type": "fact",
+  "value": {
+   "date": "2025-01-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00713",
+   "object": "site 5D-2 RANCH 7; permit 2801423; permittee NAPA SELECT VINEYARD SERVICES INC.; permit_yr 2025; status Revised; version 2; effective 2025-01-01; expiry 2025-12-31; reported size 85 ACRES; geometry calc_acres 92.46842944; crop GRAPE, WINE; location 1134 OLIVE HILL LN.; permit_num_site_id 28014235D-2; pk_permit 1244456; pk_site_id 13771441; version rows in service for this site: 18",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801423' AND site_id='5D-2' (latest of 18 version rows, live fetch 2026-11-16)",
+   "subject": "site:5D-2-RANCH-7"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:5D-2-RANCH-7",
+     "name": "site:5D-2-RANCH-7",
+     "path": "graph/site/site-5d-2-ranch-7-94014064.json",
+     "edge_id": "edge:182f132fb7961a28ac8f9263dd33c6c62b77a4d53503a0de6841ab56e5bfa1f1",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

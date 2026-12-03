@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT08-F003",
+ "type": "fact",
+ "name": "temporal_proximity_to_leaving_office",
+ "md": "graph/fact/3b/fact-at08-f003-3b2c1494.md",
+ "json": "graph/fact/3b/fact-at08-f003-3b2c1494.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/3b/fact-at08-f003-3b2c1494.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:AT08-F003",
+  "name": "temporal_proximity_to_leaving_office",
+  "observed_at": "2025-01-23",
+  "predicate": "temporal_proximity_to_leaving_office",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:30071",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "SOI filed 22 days after leaving office; the entity is the first documented post-office income vehicle",
+  "src": "AT08-F001 + AT08-F002 (computed)",
+  "subject": "org:provecho-wine-company-llc",
+  "text": "SOI filed 22 days after leaving office; the entity is the first documented post-office income vehicle",
+  "type": "fact",
+  "value": {
+   "date": "2025-01-23",
+   "grade": "",
+   "id": "AT08-F003",
+   "object": "SOI filed 22 days after leaving office; the entity is the first documented post-office income vehicle",
+   "predicate": "temporal_proximity_to_leaving_office",
+   "source": "AT08-F001 + AT08-F002 (computed)",
+   "subject": "company:provecho-wine-company-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:provecho-wine-company-llc",
+     "name": "Provecho Wine Company LLC",
+     "path": "graph/organization/74/org-provecho-wine-company-llc-74d5612a.json",
+     "edge_id": "edge:1a30188b6a50dff07dbcc7111b8448ea5d90717347ba401226a64a7a54fb14df",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

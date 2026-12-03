@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00268",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/e9/fact-r2eperm-00268-e9be3f97.md",
+ "json": "graph/fact/e9/fact-r2eperm-00268-e9be3f97.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e9/fact-r2eperm-00268-e9be3f97.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00268",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12916",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 5C-1 ELLMAN FAMILY VINEYARD; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Issued; version 7; effective 2026-12-30; expiry 2026-12-31; reported size 12 ACRES; geometry calc_acres 10.05940545; crop GRAPE, WINE; location 3286 SILVERADO TRAIL; permit_num_site_id 28004755C-1; pk_permit 1303399; pk_site_id 14824493; version rows in service for this site: 10",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800475' AND site_id='5C-1' (latest of 10 version rows, live fetch 2026-11-16)",
+  "subject": "site:5C-1-ELLMAN-FAMILY-VINEYARD",
+  "text": "site 5C-1 ELLMAN FAMILY VINEYARD; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Issued; version 7; effective 2026-12-30; expiry 2026-12-31; reported size 12 ACRES; geometry calc_acres 10.05940545; crop GRAPE, WINE; location 3286 SILVERADO TRAIL; permit_num_site_id 28004755C-1; pk_permit 1303399; pk_site_id 14824493; version rows in service for this site: 10",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00268",
+   "object": "site 5C-1 ELLMAN FAMILY VINEYARD; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Issued; version 7; effective 2026-12-30; expiry 2026-12-31; reported size 12 ACRES; geometry calc_acres 10.05940545; crop GRAPE, WINE; location 3286 SILVERADO TRAIL; permit_num_site_id 28004755C-1; pk_permit 1303399; pk_site_id 14824493; version rows in service for this site: 10",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800475' AND site_id='5C-1' (latest of 10 version rows, live fetch 2026-11-16)",
+   "subject": "site:5C-1-ELLMAN-FAMILY-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:5C-1-ELLMAN-FAMILY-VINEYARD",
+     "name": "site:5C-1-ELLMAN-FAMILY-VINEYARD",
+     "path": "graph/site/site-5c-1-ellman-family-vineyard-cfb40fcf.json",
+     "edge_id": "edge:fab06e167dff00067296e4865040e648f0fceb594c0240ea17bb2db436c85d37",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

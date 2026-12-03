@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0069",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/f8/fact-ep-f0069-f8683813.md",
+ "json": "graph/fact/f8/fact-ep-f0069-f8683813.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f8/fact-ep-f0069-f8683813.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "CLAIMED",
+  "id": "fact:EP-F0069",
+  "name": "press_story_published",
+  "observed_at": "2022-02-15",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10239",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Napa Valley Register (letter to the editor) published 'Pedroza stands to benefit from Walt Ranch (letter, Lisa Seran)' (2022-02-15)",
+  "src": "https://napavalleyregister.com/opinion/letters/letter-pedroza-stands-to-benefit-from-walt-ranch/article_0c4992ee-77d3-5ff6-85ba-21724642de58.html | MASTER-stories.tsv S041; Topic: URL completed for existing row",
+  "subject": "project:walt-ranch",
+  "text": "Napa Valley Register (letter to the editor) published 'Pedroza stands to benefit from Walt Ranch (letter, Lisa Seran)' (2022-02-15)",
+  "type": "fact",
+  "value": {
+   "date": "2022-02-15",
+   "grade": "CLAIMED",
+   "id": "EP-F0069",
+   "object": "Napa Valley Register (letter to the editor) published 'Pedroza stands to benefit from Walt Ranch (letter, Lisa Seran)' (2022-02-15)",
+   "predicate": "press_story_published",
+   "source": "https://napavalleyregister.com/opinion/letters/letter-pedroza-stands-to-benefit-from-walt-ranch/article_0c4992ee-77d3-5ff6-85ba-21724642de58.html | MASTER-stories.tsv S041; Topic: URL completed for existing row",
+   "subject": "project:walt-ranch"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "project:walt-ranch",
+     "name": "Walt Ranch",
+     "path": "graph/project/project-walt-ranch-c9d84eef.json",
+     "edge_id": "edge:579b07fcc0bf865ab8aa18519e1df22d65509952f32d103d410fa44ee942da71",
+     "evidence_status": "CLAIMED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

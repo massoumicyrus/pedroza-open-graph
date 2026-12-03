@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1463",
+ "type": "fact",
+ "name": "mailing_address",
+ "md": "graph/fact/8b/fact-eorg-1463-8bc21d31.md",
+ "json": "graph/fact/8b/fact-eorg-1463-8bc21d31.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8b/fact-eorg-1463-8bc21d31.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1463",
+  "name": "mailing_address",
+  "observed_at": "",
+  "predicate": "mailing_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6073",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "500 NORTH BRAND BOULEVARD, SUITE 890, GLENDALE, CA, 91203, United States",
+  "src": "https://www.bizapedia.com/united-states-corporation-agents-inc.html | objects.jsonl id=org:legalzoom-uscai props.sos_* (match=FOUND-VARIANT)",
+  "subject": "org:legalzoom-uscai",
+  "text": "500 NORTH BRAND BOULEVARD, SUITE 890, GLENDALE, CA, 91203, United States",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1463",
+   "object": "500 NORTH BRAND BOULEVARD, SUITE 890, GLENDALE, CA, 91203, United States",
+   "predicate": "mailing_address",
+   "source": "https://www.bizapedia.com/united-states-corporation-agents-inc.html | objects.jsonl id=org:legalzoom-uscai props.sos_* (match=FOUND-VARIANT)",
+   "subject": "org:legalzoom-uscai"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:legalzoom-uscai",
+     "name": "LegalZoom / United States Corporation Agents, Inc.",
+     "path": "graph/organization/21/org-legalzoom-uscai-210aac41.json",
+     "edge_id": "edge:99539585230ae798b63cf7725bcef56bb870f92bcfe08988d01d2602997e7887",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

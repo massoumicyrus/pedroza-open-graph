@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00665",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/f0/fact-r2eperm-00665-f079b406.md",
+ "json": "graph/fact/f0/fact-r2eperm-00665-f079b406.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f0/fact-r2eperm-00665-f079b406.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00665",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13313",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 6C-1 OAK ROW VINEYARD; permit 2801310; permittee LOPEZ VINEYARD MANAGEMENT; permit_yr 2026; status In Progress; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 6.67 ACRES; geometry calc_acres 6.80002488; crop GRAPE, WINE; location 2055 HOFFMAN LANE; permit_num_site_id 28013106C-1; pk_permit 1304032; pk_site_id 14848665; version rows in service for this site: 2",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801310' AND site_id='6C-1' (latest of 2 version rows, live fetch 2026-11-16)",
+  "subject": "site:6C-1-OAK-ROW-VINEYARD",
+  "text": "site 6C-1 OAK ROW VINEYARD; permit 2801310; permittee LOPEZ VINEYARD MANAGEMENT; permit_yr 2026; status In Progress; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 6.67 ACRES; geometry calc_acres 6.80002488; crop GRAPE, WINE; location 2055 HOFFMAN LANE; permit_num_site_id 28013106C-1; pk_permit 1304032; pk_site_id 14848665; version rows in service for this site: 2",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00665",
+   "object": "site 6C-1 OAK ROW VINEYARD; permit 2801310; permittee LOPEZ VINEYARD MANAGEMENT; permit_yr 2026; status In Progress; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 6.67 ACRES; geometry calc_acres 6.80002488; crop GRAPE, WINE; location 2055 HOFFMAN LANE; permit_num_site_id 28013106C-1; pk_permit 1304032; pk_site_id 14848665; version rows in service for this site: 2",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801310' AND site_id='6C-1' (latest of 2 version rows, live fetch 2026-11-16)",
+   "subject": "site:6C-1-OAK-ROW-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:6C-1-OAK-ROW-VINEYARD",
+     "name": "site:6C-1-OAK-ROW-VINEYARD",
+     "path": "graph/site/site-6c-1-oak-row-vineyard-58508f58.json",
+     "edge_id": "edge:8f53990e33fdf5c5bca170713b2ee3d31fb853592fc37a36fe4811e7d1fecfb1",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

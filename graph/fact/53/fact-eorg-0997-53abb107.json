@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0997",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/53/fact-eorg-0997-53abb107.md",
+ "json": "graph/fact/53/fact-eorg-0997-53abb107.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/53/fact-eorg-0997-53abb107.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0997",
+  "name": "entity_type",
+  "observed_at": "2000-06-09",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5607",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Stock Corporation - Out of State - Stock",
+  "src": "https://www.bizapedia.com/waste-connections-management-services-inc.html | objects.jsonl id=company:waste-connections-management-services-inc props.sos_* (match=FOUND)",
+  "subject": "company:waste-connections-management-services-inc",
+  "text": "Stock Corporation - Out of State - Stock",
+  "type": "fact",
+  "value": {
+   "date": "2000-06-09",
+   "grade": "LEAD",
+   "id": "EORG-0997",
+   "object": "Stock Corporation - Out of State - Stock",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/waste-connections-management-services-inc.html | objects.jsonl id=company:waste-connections-management-services-inc props.sos_* (match=FOUND)",
+   "subject": "company:waste-connections-management-services-inc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:waste-connections-management-services-inc",
+     "name": "Waste Connections Management Services, Inc.",
+     "path": "graph/company/company-waste-connections-management-services-inc-aa7edd52.json",
+     "edge_id": "edge:7dbaa1661e983bd097039248ef90a60a32888d288e1b29af17535af83333101a",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

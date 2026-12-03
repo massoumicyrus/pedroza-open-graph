@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00047",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/4b/fact-r2eperm-00047-4bfbd9d5.md",
+ "json": "graph/fact/4b/fact-r2eperm-00047-4bfbd9d5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4b/fact-r2eperm-00047-4bfbd9d5.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00047",
+  "name": "calag_site_latest_record",
+  "observed_at": "2022-05-26",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12695",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 6C-1 BELL CELLARS; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2022; status Revised; version 7; effective 2022-05-26; expiry 2022-12-31; reported size 5.5 ACRES; geometry calc_acres 4.75391141; crop GRAPE, WINE; location 6200 WASHINGTON; permit_num_site_id 28000456C-1; pk_permit 1133451; pk_site_id 11800372; version rows in service for this site: 7",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='6C-1' (latest of 7 version rows, live fetch 2026-11-16)",
+  "subject": "site:6C-1-BELL-CELLARS",
+  "text": "site 6C-1 BELL CELLARS; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2022; status Revised; version 7; effective 2022-05-26; expiry 2022-12-31; reported size 5.5 ACRES; geometry calc_acres 4.75391141; crop GRAPE, WINE; location 6200 WASHINGTON; permit_num_site_id 28000456C-1; pk_permit 1133451; pk_site_id 11800372; version rows in service for this site: 7",
+  "type": "fact",
+  "value": {
+   "date": "2022-05-26",
+   "grade": "RECORD",
+   "id": "R2EPERM-00047",
+   "object": "site 6C-1 BELL CELLARS; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2022; status Revised; version 7; effective 2022-05-26; expiry 2022-12-31; reported size 5.5 ACRES; geometry calc_acres 4.75391141; crop GRAPE, WINE; location 6200 WASHINGTON; permit_num_site_id 28000456C-1; pk_permit 1133451; pk_site_id 11800372; version rows in service for this site: 7",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='6C-1' (latest of 7 version rows, live fetch 2026-11-16)",
+   "subject": "site:6C-1-BELL-CELLARS"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:6C-1-BELL-CELLARS",
+     "name": "site:6C-1-BELL-CELLARS",
+     "path": "graph/site/site-6c-1-bell-cellars-b1320232.json",
+     "edge_id": "edge:c2ab5d47c35d4289ea41babda5de882f8e2825d82dc9d64a0df99aafee6af370",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

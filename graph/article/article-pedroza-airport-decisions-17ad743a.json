@@ -1,0 +1,151 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "article:pedroza-airport-decisions",
+ "type": "article",
+ "name": "Pedroza was absent for the airport awards and voted on a later lease amendment",
+ "md": "graph/article/article-pedroza-airport-decisions-17ad743a.md",
+ "json": "graph/article/article-pedroza-airport-decisions-17ad743a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/article/article-pedroza-airport-decisions-17ad743a.json",
+ "aliases": [],
+ "record": {
+  "body": [
+   "[Napa County Airport](https://commons.wikimedia.org/wiki/File:Napa_County_Airport_-_California.jpg), USGS orthophoto (public domain).",
+   "Alfredo Pedroza was absent for the December 2022 airport operator awards. He voted to approve an Atlantic Aviation lease amendment in August 2024.",
+   "For item 22-2044 on December 6, 2022, the county’s Legistar record lists Pedroza absent and Ryan Gregory, Brad Wagenknecht, Diane Dillon and Belia Ramos voting yes.",
+   {
+    "id": "airportvotes",
+    "type": "source"
+   },
+   "The later decision occurred on August 6, 2024. Item 24-957 approved Amendment No. 1 to Lease Agreement 230232B with Napa Jet Center, Inc., doing business as Atlantic Aviation. The amendment addressed lease areas and compensation, base-rent adjustments, fuel-farm infrastructure reimbursement, development timelines and exhibits. The minutes describe a $201,990 revenue fiscal impact.",
+   "The amendment was pulled from consent as item 6L. The separate vote lists Gregory, Anne Cottrell, Pedroza and Joelle Gallagher voting yes, with Ramos excused and no recusals. It passed 4–0.",
+   {
+    "id": "airport2024",
+    "type": "source"
+   }
+  ],
+  "created_at": "2026-11-16T06:04:18.275Z",
+  "fact_ids": [
+   "fact:e6c7ff33a8a00d5a",
+   "fact:9b466c6881278d07"
+  ],
+  "hero": "https://upload.wikimedia.org/wikipedia/commons/0/08/Napa_County_Airport_-_California.jpg",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-17T19:39:36.694Z",
+    "previous_hash": "9e8b740fe8b94bf9a6551abe43a1e8461965e0097c6a408e65760b9b8209758f",
+    "reason": "Align the article with the cited records."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-18T08:08:09.718Z",
+    "previous_hash": "e61ad2453b46f599d55f58a1aca317a817aca86171a6dae6b1676b40296b74b9",
+    "reason": "Add a licensed cover photograph and its attribution to the published article."
+   }
+  ],
+  "id": "article:pedroza-airport-decisions",
+  "kind": "article",
+  "name": "Pedroza was absent for the airport awards and voted on a later lease amendment",
+  "provenance": [
+   {
+    "source_id": "fact:e6c7ff33a8a00d5a"
+   },
+   {
+    "source_id": "fact:9b466c6881278d07"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "https://webapi.legistar.com/v1/napa/eventitems/233993/votes",
+    "evidence_status": "verified_primary_record",
+    "relation": "about",
+    "to": "person-alfredo-pedroza"
+   },
+   {
+    "evidence": "fact:e6c7ff33a8a00d5a",
+    "evidence_status": "verified_primary_record",
+    "relation": "sourced_from",
+    "to": "fact:e6c7ff33a8a00d5a"
+   },
+   {
+    "evidence": "fact:9b466c6881278d07",
+    "evidence_status": "verified_primary_record",
+    "relation": "sourced_from",
+    "to": "fact:9b466c6881278d07"
+   }
+  ],
+  "sources": [
+   {
+    "id": "airportvotes",
+    "publisher": "Napa County",
+    "source_type": "government",
+    "title": "Napa County vote data, December 6, 2022, item 22-2044",
+    "url": "https://webapi.legistar.com/v1/napa/eventitems/233993/votes"
+   },
+   {
+    "id": "airport2024",
+    "locator": "pp. 5 and 7, item 6L / 24-957",
+    "publisher": "Napa County",
+    "source_type": "government",
+    "title": "Napa County minutes, August 6, 2024",
+    "url": "https://napa.granicus.com/MinutesViewer.php?clip_id=5513&doc_id=159f4cac-6562-11ef-9b71-005056a89546&view_id=2"
+   }
+  ],
+  "src": "https://webapi.legistar.com/v1/napa/eventitems/233993/votes",
+  "status": "published",
+  "summary": "The December 2022 operator awards and August 2024 Atlantic Aviation amendment are separate county decisions.",
+  "title": "Pedroza was absent for the airport awards and voted on a later lease amendment",
+  "type": "article",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:4cf3022dee38bd3dba2d03147104caa93da8c9210ccd704511c6c4e725d55641",
+     "evidence_status": "verified_primary_record"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:9b466c6881278d07",
+     "name": "Voted yes on the separate Atlantic Aviation lease amendment, item 24-957. The Board approved it 4–0.",
+     "path": "graph/fact/a3/fact-9b466c6881278d07-a3968246.json",
+     "edge_id": "edge:70a85462639784078cab6b02cf9f15ab1960c2ab137db07698ff67892586510a",
+     "evidence_status": "verified_primary_record"
+    },
+    {
+     "id": "fact:e6c7ff33a8a00d5a",
+     "name": "Absent and excused at the original operator awards, item 22-2044. The Board approved the item 4–0.",
+     "path": "graph/fact/5c/fact-e6c7ff33a8a00d5a-5c0214e6.json",
+     "edge_id": "edge:c4b1196bab39108e87488f2f09b8470befbcf62ae9bf9eab7c32b24b80b181a1",
+     "evidence_status": "verified_primary_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:aac418e93cdad5f56f18b4f30510ab62c6a7f40c274717bff967cb4cdefe8546",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

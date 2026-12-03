@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00319",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/3b/fact-r2eperm-00319-3b0f03ac.md",
+ "json": "graph/fact/3b/fact-r2eperm-00319-3b0f03ac.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/3b/fact-r2eperm-00319-3b0f03ac.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00319",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12967",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 6C-3 SLEEPING LADY VINEYARD; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 55 ACRES; geometry calc_acres 52.51552611; crop OLIVE, GRAPE, WINE, UNCUL NON-AG; location 5537 SOLANO AVENUE; permit_num_site_id 28004876C-3; pk_permit 1303003; pk_site_id 14809432; version rows in service for this site: 17",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800487' AND site_id='6C-3' (latest of 17 version rows, live fetch 2026-11-16)",
+  "subject": "site:6C-3-SLEEPING-LADY-VINEYARD",
+  "text": "site 6C-3 SLEEPING LADY VINEYARD; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 55 ACRES; geometry calc_acres 52.51552611; crop OLIVE, GRAPE, WINE, UNCUL NON-AG; location 5537 SOLANO AVENUE; permit_num_site_id 28004876C-3; pk_permit 1303003; pk_site_id 14809432; version rows in service for this site: 17",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00319",
+   "object": "site 6C-3 SLEEPING LADY VINEYARD; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 55 ACRES; geometry calc_acres 52.51552611; crop OLIVE, GRAPE, WINE, UNCUL NON-AG; location 5537 SOLANO AVENUE; permit_num_site_id 28004876C-3; pk_permit 1303003; pk_site_id 14809432; version rows in service for this site: 17",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800487' AND site_id='6C-3' (latest of 17 version rows, live fetch 2026-11-16)",
+   "subject": "site:6C-3-SLEEPING-LADY-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:6C-3-SLEEPING-LADY-VINEYARD",
+     "name": "site:6C-3-SLEEPING-LADY-VINEYARD",
+     "path": "graph/site/site-6c-3-sleeping-lady-vineyard-44dc0d00.json",
+     "edge_id": "edge:27858d5f00113b71fe9970cf4e9d506e0a14256fbbf42b6be22d4296f26e4fb7",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

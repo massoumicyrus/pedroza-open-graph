@@ -1,0 +1,110 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:robert-minahen",
+ "type": "person",
+ "name": "Robert Minahen",
+ "md": "graph/person/25/person-robert-minahen-25a890f6.md",
+ "json": "graph/person/25/person-robert-minahen-25a890f6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/25/person-robert-minahen-25a890f6.json",
+ "aliases": [
+  "person:bob-minahen"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:robert-minahen",
+  "kind": "person",
+  "name": "Robert Minahen",
+  "props": {
+   "appearances_stories": "1",
+   "cluster": "wiretap-recipients",
+   "confidence": "medium",
+   "county_nexus": "",
+   "date": "2024-09-18",
+   "donor_or_financial_note": "—",
+   "evidentiary_status": "sourced-press; letter not obtained",
+   "merged_alias_ids": [
+    "person:bob-minahen"
+   ],
+   "role_in_network": "Napa Treasurer-Tax Collector; named recipient of Sep 18 2024 wiretap notification letter; PD published text of copy sent to tax collector (per genealogy)",
+   "source": "Register Sep 25 2024; PD Sep 25 2024 (genealogy G131)"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:336",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "holder_of_office (recipient of notice in that capacity; PD published his copy's text)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "office:napa-county-treasurer-tax-collector",
+     "name": "Napa County Treasurer-Tax Collector (office)",
+     "path": "graph/office/office-napa-county-treasurer-tax-collector-fda43f22.json",
+     "edge_id": "edge:b727ebeacdfb4f7b75cb84c86aec3aa7252f127cd43ac96d21ee16f1887d1e2e",
+     "evidence_status": "REPORTING"
+    }
+   ]
+  },
+  "interlocutor_of (communications intercepted on Pedroza's lines, Oct 26 - Dec 19 2023; interlocutor, NOT a target)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:43393f277aae9153cf1ad70bb31f6b968de216fed6232a54a1da0dc7755a1ef8",
+     "evidence_status": "REPORTING"
+    }
+   ]
+  }
+ },
+ "in": {
+  "noticed_by_title_iii_letter (overheard interlocutor, NOT a target; PD published text of his copy)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:patrick-robbins",
+     "name": "Patrick Robbins",
+     "path": "graph/person/b4/person-patrick-robbins-b4537da4.json",
+     "edge_id": "edge:f9cac3c31e6a7857f740af4e222f873dfea639b39dcc22c49cf267775f09d471",
+     "evidence_status": "REPORTING"
+    }
+   ]
+  },
+  "notification_recipient": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "case:title-iii-wiretap-of-pedroza-s-county-cellphone",
+     "name": "case:title-iii-wiretap-of-pedroza-s-county-cellphone",
+     "path": "graph/case/case-title-iii-wiretap-of-pedroza-s-county-cellphone-714eb2aa.json",
+     "edge_id": "edge:ae105b1624bdfe6373cdac028bb4734013ac4bc791dc4a34288bd6e17626cbfa",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "sent_wiretap_notification_letter Sep 18 2024": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:patrick-robbins",
+     "name": "Patrick Robbins",
+     "path": "graph/person/b4/person-patrick-robbins-b4537da4.json",
+     "edge_id": "edge:f12a550ec41895c76ada9e6dbbd3e94d2aa57b73acdc5b18aebefda173c74748",
+     "evidence_status": "letter not obtained"
+    }
+   ]
+  }
+ }
+}

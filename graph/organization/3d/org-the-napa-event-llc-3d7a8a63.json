@@ -1,0 +1,65 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:the-napa-event-llc",
+ "type": "organization",
+ "name": "The Napa Event LLC",
+ "md": "graph/organization/3d/org-the-napa-event-llc-3d7a8a63.md",
+ "json": "graph/organization/3d/org-the-napa-event-llc-3d7a8a63.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/3d/org-the-napa-event-llc-3d7a8a63.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:the-napa-event-llc",
+  "kind": "organization",
+  "name": "The Napa Event LLC",
+  "props": {
+   "cluster": "coombs",
+   "role_in_network": "1207 Coombs St registrant from the baseline record; profiled in Lane B's census. Address-cluster member; no Pedroza link beyond the shared building is documented."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1993",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:sha256:37a63280d9d2b173ac455e1acea5d88862e828377322b5a10173b720e0567b64",
+     "name": "entity_record_at_address",
+     "path": "graph/fact/56/fact-sha256-37a63280d9d2b173ac455e1acea5d88862e828377322b5a1-56e66f67.json",
+     "edge_id": "edge:c901110c54e92849cf2847d88649f6634586be0ba518658ea7372259e8c1ab45",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:66b16d7434d2651691ae8715985c38a0753332de5c5fd5870420b77184023b60",
+     "name": "business_activity",
+     "path": "graph/fact/b2/fact-sha256-66b16d7434d2651691ae8715985c38a0753332de5c5fd587-b24c5205.json",
+     "edge_id": "edge:673dc905d145124d7826639e2c49266cd72abce1f3da3dd9df918b78be842086",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "shares_registered_agent_andrew_mazotti_with": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:silverado-investment-group-llc",
+     "name": "Silverado Investment Group LLC",
+     "path": "graph/organization/63/org-silverado-investment-group-llc-63707461.json",
+     "edge_id": "edge:43d93d52dbf6cdb89e4c72c8cd68efd9f636cdb653e489f55ae7697f8d012dd4",
+     "evidence_status": "SOURCED (SOS census, AT-02)"
+    }
+   ]
+  }
+ }
+}

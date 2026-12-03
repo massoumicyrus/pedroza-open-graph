@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:stuart-brockman",
+ "type": "person",
+ "name": "Stuart Brockman",
+ "md": "graph/person/8e/person-stuart-brockman-8e395515.md",
+ "json": "graph/person/8e/person-stuart-brockman-8e395515.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/8e/person-stuart-brockman-8e395515.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:stuart-brockman",
+  "kind": "person",
+  "name": "Stuart Brockman",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9820",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:napa-valley-cando",
+     "name": "Napa Valley CanDo",
+     "path": "graph/organization/ca/organization-napa-valley-cando-ca4c421c.json",
+     "edge_id": "edge:215fcad16dfd4871ba612cb733b0c195e78339f09f81bd836e3b49018e52455c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:napa-valley-cando",
+     "name": "Napa Valley CanDo",
+     "path": "graph/organization/ca/organization-napa-valley-cando-ca4c421c.json",
+     "edge_id": "edge:a58de2020979d1cf33add156ca13228f32a42ec294745dc59be1d5976c95b7bf",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-00927",
+     "name": "registered_agent_of",
+     "path": "graph/fact/ab/fact-eppl-00927-ab238764.json",
+     "edge_id": "edge:da3803b51861e0a95d25a1793672ae9686871ab9154c59a14e1d7ef3b0a91e9d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00928",
+     "name": "officer_of",
+     "path": "graph/fact/f8/fact-eppl-00928-f8b67c65.json",
+     "edge_id": "edge:7f71ed33eac92639a8bc2505b0d74ba91dab38450008ba7aa186cc336ca335ed",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00929",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/50/fact-eppl-00929-50e54a1c.json",
+     "edge_id": "edge:cb70f95536f82cc6ab41099eaf9a17cf190eececf630c18ca39bc9b3f4fe7ca3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0955",
+     "name": "registered_agent_of",
+     "path": "graph/fact/71/fact-f-s0955-7135de75.json",
+     "edge_id": "edge:bb4df01edd56e56243023398474eda2c79a2490c55f1a2809268e59a08643beb",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0959",
+     "name": "officer_of",
+     "path": "graph/fact/ac/fact-f-s0959-acf29161.json",
+     "edge_id": "edge:663361e4993113679668d26555d40dcc194ccf3458ebfbcdc2199811c855b67b",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

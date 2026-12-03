@@ -1,0 +1,44 @@
+# matter, group 37
+
+40 objects.
+
+- [9:00 AM County Executive Officer requests discussion and adoption of the County's proposed Three Year Strategic Plan (2019-2022). Chair Wagenknecht provided ope](matter-2018-12-18-9b-f6155e91-37c98606.md) `matter:2018-12-18-9b-f6155e91`
+- [9:05 AM Presentation by Elba Gonzalez, Executive Director, Community Health Initiative Napa County, on efforts to increase Medi-Cal awareness. Community Health ](matter-2017-06-06-9b-c3234014-37d4d9b5.md) `matter:2017-06-06-9b-c3234014`
+- [9:15 AM](matter-2019-11-19-9a-98826c95-378a2add.md) `matter:2019-11-19-9a-98826c95`
+- [9:15 AM Napa County Mental Health Board to present its annual report covering July 1, 2016 through June 30, 2017. Napa County Mental Health Board Chair Theresa ](matter-2017-09-26-8b-70a572cb-37549139.md) `matter:2017-09-26-8b-70a572cb`
+- [9:40 AM Napa County Advisory Board on Alcohol and Drug Programs to present its annual report. Alcohol and Drug Advisory Board Chair Tom Holstein and Deputy Dire](matter-2017-01-10-9j-e5a801b1-379a0930.md) `matter:2017-01-10-9j-e5a801b1`
+- [Adopt a Resolution establishing the Fiscal Year 2024-25 appropriation limit and estimated revenue subject to the limit for the County of Napa as required by Art](matter-2024-09-24-24-1470-ca72b8a8-3722c6eb.md) `matter:2024-09-24-24-1470-ca72b8a8`
+- [Approve and authorize Amendment No. 1 to Agreement No. 230316B with A&A Health Services, LLC, to increase the contract maximum by $250,000 for a new annual cont](matter-2024-05-21-24-747-c312bda1-37960c2f.md) `matter:2024-05-21-24-747-c312bda1`
+- [Auditor-Controller requests adoption of a resolution establishing the Fiscal Year 2021-22 appropriation limit and revenues subject to the limit for the Napa Ber](matter-2021-09-28-21-830-c42f9b47-37faf29c.md) `matter:2021-09-28-21-830-c42f9b47`
+- [County Executive Officer and Acting Director of Human Resources request authority for the County Executive Officer to implement the remainder of the management ](matter-2018-07-10-6v-6d9d8bd0-375766b0.md) `matter:2018-07-10-6v-6d9d8bd0`
+- [County Executive Officer requests acceptance of resignation from Tamie Frasier, the duly elected Treasurer-Tax Collector of Napa County, effective at the close ](matter-2018-09-11-6t-4edf6cea-3734f1de.md) `matter:2018-09-11-6t-4edf6cea`
+- [County Executive Officer requests the following: 1. Acceptance of resignation from John Robertson, the duly elected Sheriff of Napa County, effective at the clo](matter-2021-05-18-21-375-e2ac81eb-3766cf9f.md) `matter:2021-05-18-21-375-e2ac81eb`
+- [County Executive Officer will provide an update on the potential impacts on County revenue due to the COVID-19 crisis and request direction from the Board.](matter-2020-05-19-10b-daeb6dc3-37082bca.md) `matter:2020-05-19-10b-daeb6dc3`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Agreement No. 180020B with St. Joseph Health N](matter-2020-09-15-6d-7c2ff695-37f74b9b.md) `matter:2020-09-15-6d-7c2ff695`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 7955 with the California](matter-2015-01-06-6d-5cb6a3a8-37173e4c.md) `matter:2015-01-06-6d-5cb6a3a8`
+- [Director of Public Works requests adoption of a resolution temporarily closing a portion of Berryessa Knoxville Road on Saturday, April 9, 2016 from 7:00 A.M. t](matter-2016-03-08-6t-c02d1525-37816b07.md) `matter:2016-03-08-6t-c02d1525`
+- [Director of Public Works requests the following: 1. Acceptance of a San Francisco Bay Water Quality Improvement Fund grant, including an initial allocation of $](matter-2015-01-06-6j-f022a66e-3769b2bd.md) `matter:2015-01-06-6j-f022a66e`
+- [District Engineer to present status of the District’s operating budget, including a review of 5-year forecasts and potential options that may be available to ad](matter-2023-04-18-23-0246-bed41ac7-376c9c20.md) `matter:2023-04-18-23-0246-bed41ac7`
+- [matter:2015-04-07-11B](matter-2015-04-07-11b-37217716.md) `matter:2015-04-07-11B`
+- [matter:2017-10-24-10C](matter-2017-10-24-10c-378d7324.md) `matter:2017-10-24-10C`
+- [matter:2017-10-24-6S](matter-2017-10-24-6s-37a6d31f.md) `matter:2017-10-24-6S`
+- [matter:2018-08-28-6i-3a133918](matter-2018-08-28-6i-3a133918-37d8327e.md) `matter:2018-08-28-6i-3a133918`
+- [matter:2018-09-25-6N](matter-2018-09-25-6n-3738789f.md) `matter:2018-09-25-6N`
+- [matter:2019-02-26-6D](matter-2019-02-26-6d-3737bec4.md) `matter:2019-02-26-6D`
+- [matter:2019-04-09-6N](matter-2019-04-09-6n-37711fcb.md) `matter:2019-04-09-6N`
+- [matter:2019-05-07-6A](matter-2019-05-07-6a-37597751.md) `matter:2019-05-07-6A`
+- [matter:2019-05-14-6D](matter-2019-05-14-6d-37ead5f2.md) `matter:2019-05-14-6D`
+- [matter:2019-09-10-6E](matter-2019-09-10-6e-37e7faa5.md) `matter:2019-09-10-6E`
+- [matter:2020-09-22-6A](matter-2020-09-22-6a-370ddd5c.md) `matter:2020-09-22-6A`
+- [matter:2021-06-22-21-535-f26785f2](matter-2021-06-22-21-535-f26785f2-374a3fed.md) `matter:2021-06-22-21-535-f26785f2`
+- [matter:2021-08-10-21-713-d7b19785](matter-2021-08-10-21-713-d7b19785-37b65c42.md) `matter:2021-08-10-21-713-d7b19785`
+- [matter:2021-09-14-21-788-163f50b5](matter-2021-09-14-21-788-163f50b5-37f2ba57.md) `matter:2021-09-14-21-788-163f50b5`
+- [matter:2022-02-01-22-06-1db089e2](matter-2022-02-01-22-06-1db089e2-37d431fd.md) `matter:2022-02-01-22-06-1db089e2`
+- [matter:2022-10-18-22-1765-e54093e4](matter-2022-10-18-22-1765-e54093e4-37e89373.md) `matter:2022-10-18-22-1765-e54093e4`
+- [matter:2022-12-13-22-2226-17e439d2](matter-2022-12-13-22-2226-17e439d2-3745732d.md) `matter:2022-12-13-22-2226-17e439d2`
+- [matter:2023-06-13-23-0888-0ff1da63](matter-2023-06-13-23-0888-0ff1da63-37dc592c.md) `matter:2023-06-13-23-0888-0ff1da63`
+- [matter:2023-06-13-23-1024](matter-2023-06-13-23-1024-37a1b044.md) `matter:2023-06-13-23-1024`
+- [matter:2024-09-10-24-1303](matter-2024-09-10-24-1303-378cc648.md) `matter:2024-09-10-24-1303`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title:](matter-2016-09-13-15a-89bfa54f-37e5f02a.md) `matter:2016-09-13-15a-89bfa54f`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Public Works](matter-2024-12-03-24-1950-9493f982-37655b93.md) `matter:2024-12-03-24-1950-9493f982`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Auditor-Controller requests the following: 1. Approval of a resolution adopting the recommended budget for the County of Napa](matter-2021-06-22-21-502-4e1c76b8-37770f28.md) `matter:2021-06-22-21-502-4e1c76b8`

@@ -1,0 +1,41 @@
+# matter, group 49
+
+37 objects.
+
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2020-10-06-9d-f085832a-49fbdab2.md) `matter:2020-10-06-9d-f085832a`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests the Board receive a presentation on the various programs of the department.](matter-2019-02-05-10a-cf72dc5a-49260ae1.md) `matter:2019-02-05-10a-cf72dc5a`
+- [ANNUAL FINANCIAL AUDIT REQUESTED ACTION: Approval and Acceptance of the Authority’s annual June 30, 2022 financial audit.](matter-2023-02-06-23-0167-2f3c45b6-49e44199.md) `matter:2023-02-06-23-0167-2f3c45b6`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Revenue Agreement No. 180246B with the Dep](matter-2018-06-19-6t-c32b0bec-494bbaa0.md) `matter:2018-06-19-6t-c32b0bec`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution: 1. Authorizing the submission of an application to the California D](matter-2015-03-24-6a-f6295300-49e4556d.md) `matter:2015-03-24-6a-f6295300`
+- [Director of Public Works requests adoption of a resolution temporarily closing a portion of Duhig Road from 2170 Duhig Road (the last home in Napa County) to th](matter-2017-11-14-6e-0a0f1f1f-493af580.md) `matter:2017-11-14-6e-0a0f1f1f`
+- [Director of Public Works requests adoption of a Resolution temporarily closing portions of Atlas Peak Road, Monticello Road, Silverado Trail and Hardman Avenue ](matter-2022-07-12-22-1364-3ebee17a-495917f9.md) `matter:2022-07-12-22-1364-3ebee17a`
+- [Director of Public Works requests approval of and authorization for the Chair to sign an amendment to agreement 210324B with GHD increasing the agreement by $30](matter-2023-01-24-23-0081-8f37fa12-493ade7f.md) `matter:2023-01-24-23-0081-8f37fa12`
+- [Director of Public Works requests award of the contract for the “Partrick and Dry Creek Road Reconstruction, RDS 21-18" to Granite Construction Company of Ukiah](matter-2021-07-20-21-610-d68975cb-49484d68.md) `matter:2021-07-20-21-610-d68975cb`
+- [Director of Public Works requests the first reading and the intention to adopt an ordinance amending Article I of Chapter 12.04 of the Napa County Code regardin](matter-2021-06-15-21-440-50d323f9-49cbb014.md) `matter:2021-06-15-21-440-50d323f9`
+- [Interim County Executive Officer requests authorization to initiate the application process for the American Rescue Plan Act State and Local Fiscal Recovery Fun](matter-2023-04-04-23-0488-b25a15bc-4952227b.md) `matter:2023-04-04-23-0488-b25a15bc`
+- [Interim County Executive Officer, acting as the Director of Emergency Services, requests adoption of a Resolution continuing the State of Local Emergency due to](matter-2023-02-07-22-1213-59c767c3-49f7f2d1.md) `matter:2023-02-07-22-1213-59c767c3`
+- [matter:2016-10-18-10C](matter-2016-10-18-10c-49a16fcf.md) `matter:2016-10-18-10C`
+- [matter:2017-05-23-9B](matter-2017-05-23-9b-49130556.md) `matter:2017-05-23-9B`
+- [matter:2017-09-12-6P](matter-2017-09-12-6p-49d01ab4.md) `matter:2017-09-12-6P`
+- [matter:2017-09-26-6H](matter-2017-09-26-6h-4919c2c9.md) `matter:2017-09-26-6H`
+- [matter:2017-10-24-6I](matter-2017-10-24-6i-49c81d31.md) `matter:2017-10-24-6I`
+- [matter:2017-11-14-6k-c73716f8](matter-2017-11-14-6k-c73716f8-499c134c.md) `matter:2017-11-14-6k-c73716f8`
+- [matter:2018-03-20-11C](matter-2018-03-20-11c-49c36ede.md) `matter:2018-03-20-11C`
+- [matter:2018-05-22-9C](matter-2018-05-22-9c-49faeb64.md) `matter:2018-05-22-9C`
+- [matter:2018-11-13-6F](matter-2018-11-13-6f-49503542.md) `matter:2018-11-13-6F`
+- [matter:2019-02-26-6A](matter-2019-02-26-6a-49e733d0.md) `matter:2019-02-26-6A`
+- [matter:2019-03-26-6C](matter-2019-03-26-6c-49ca0a96.md) `matter:2019-03-26-6C`
+- [matter:2020-06-09-6AA](matter-2020-06-09-6aa-495ef1be.md) `matter:2020-06-09-6AA`
+- [matter:2020-06-16-6A](matter-2020-06-16-6a-491741ca.md) `matter:2020-06-16-6A`
+- [matter:2020-06-16-6B](matter-2020-06-16-6b-49c84353.md) `matter:2020-06-16-6B`
+- [matter:2020-06-23-6H](matter-2020-06-23-6h-495f18d8.md) `matter:2020-06-23-6H`
+- [matter:2020-12-08-6X](matter-2020-12-08-6x-49b45160.md) `matter:2020-12-08-6X`
+- [matter:2022-12-13-22-2219-6300d0dc](matter-2022-12-13-22-2219-6300d0dc-49aa0e4d.md) `matter:2022-12-13-22-2219-6300d0dc`
+- [Presentation and demonstration of the Library's newspaper database. Presentation made.](matter-2015-09-15-4b-a0d598e4-49fd0855.md) `matter:2015-09-15-4b-a0d598e4`
+- [Presentation of a Proclamation to Bill Carter, Mental Health Director, and Zachariah Geyer, Community Representative, declaring May as "Mental Health Month" in ](matter-2015-05-05-4b-4f59ced1-49453590.md) `matter:2015-05-05-4b-4f59ced1`
+- [Presentation of a proclamation to Jon Gjestvang, Chief Information Officer, declaring October 2021 as “Cybersecurity Awareness Month” in Napa County.](matter-2021-10-19-21-1061-6851f2ea-49fbcfcb.md) `matter:2021-10-19-21-1061-6851f2ea`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Library Director Closed session held. No reportable action.](matter-2015-01-27-15a-26dc2f22-494226fc.md) `matter:2015-01-27-15a-26dc2f22`
+- [Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (See NCFPWIA Minutes).](matter-2015-06-23-9n-dfb3d587-495141f4.md) `matter:2015-06-23-9n-dfb3d587`
+- [Resolution Approving Revisions to Benefits for City Executive Staff](matter-2014-04-01-hist-10009-cb133892-4973cca0.md) `matter:2014-04-01-hist-10009-cb133892`
+- [SET MATTER 9:05 AM Napa County Child Abuse Prevention Council (CAPC) to present their annual report for 2021 on the status of children and families in the commu](matter-2022-04-05-22-712-83135b15-49ae5a63.md) `matter:2022-04-05-22-712-83135b15`
+- [Summary Abandonment of a Portion of an Easement for Public Utility, Storm Drain, Water Line, and Sanitary Sewer Purposes Within Former Ash Street](matter-2014-06-17-hist-10615-ef8ea9e7-494e6a3c.md) `matter:2014-06-17-hist-10615-ef8ea9e7`

@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:shannon-douglass",
+ "type": "person",
+ "name": "Shannon Douglass",
+ "md": "graph/person/9e/person-shannon-douglass-9e56e5b1.md",
+ "json": "graph/person/9e/person-shannon-douglass-9e56e5b1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/9e/person-shannon-douglass-9e56e5b1.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:shannon-douglass",
+  "kind": "person",
+  "name": "Shannon Douglass",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9704",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:california-farm-bureau-federation",
+     "name": "California Farm Bureau Federation",
+     "path": "graph/organization/3d/organization-california-farm-bureau-federation-3da6f1ad.json",
+     "edge_id": "edge:6611ec8f3f2a1f73263e5a0d727863f85742ee8973ea069fcb5866c285882e84",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00684",
+     "name": "officer_of",
+     "path": "graph/fact/bc/fact-eppl-00684-bc8340b6.json",
+     "edge_id": "edge:b370953b27f01b734494e99e1059eafcd673c5a152d5e9e2a9f3c40cff1f0979",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00685",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/5c/fact-eppl-00685-5cf748af.json",
+     "edge_id": "edge:d23c3b9f11f8fb6541b789e18e07b14995b686a35aefece38cb07352221dc046",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0512",
+     "name": "officer_of",
+     "path": "graph/fact/6a/fact-f-s0512-6a3284c5.json",
+     "edge_id": "edge:cd06db20273d9bf36029900bfdce989cd17f15827412162b65479d680950bf58",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G086",
+ "type": "proposed_evidence_acquisition",
+ "name": "Audit remediation and compliance",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g086-9807cbfa.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g086-9807cbfa.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g086-9807cbfa.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / Auditor",
+  "domain": "Discovery infrastructure",
+  "id": "acquisition:G086",
+  "name": "Audit remediation and compliance",
+  "priority_as_reported": "P2",
+  "proposal_ref": "sha256:9f9ba1d24ec9fbef5310e79c553f1731b46171aeb42181e5f2627b311847abed",
+  "provenance": [
+   {
+    "locator": "acquisitions/G086",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Sent by email — agency IDs pending | Other compliance gaps require agreement IDs",
+  "success_not_inferred": true,
+  "title": "Audit remediation and compliance",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G086"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:c6c716f9a50b4aba0d403f3325afff35ddcd2f543a90411faf46792b98b99d7e",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:9f9ba1d24ec9fbef5310e79c553f1731b46171aeb42181e5f2627b311847abed",
+     "name": "Source content 9f9ba1d24ec9",
+     "path": "graph/source_content/30/sha256-9f9ba1d24ec9fbef5310e79c553f1731b46171aeb42181e5f2627-304e5f6d.json",
+     "edge_id": "edge:acca8d398b353371ec414ef764ecdedd6dcb2f52153f910cc0ba2433b583a379",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:calrecycle:PX-20",
+     "name": "Clover Flat state solid-waste permit and compliance file",
+     "path": "graph/public_records_request/request-calrecycle-px-20-066c5d19.json",
+     "edge_id": "edge:fc17ec310837bdee0de3e0fa420e0948dde678959cd0016823f6e84a2952b817",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:san-francisco-bay-regional-water-quality-control-board:PX-19",
+     "name": "Clover Flat state permit, inspections and final compliance",
+     "path": "graph/public_records_request/request-san-francisco-bay-regional-water-quality-control-boa-ec70947c.json",
+     "edge_id": "edge:4b5ebcf17a9e12d50810c6efc63b5467b96f084807311f79439c7f5f647517ff",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

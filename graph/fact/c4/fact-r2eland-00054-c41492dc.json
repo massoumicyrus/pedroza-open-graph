@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2ELAND-00054",
+ "type": "fact",
+ "name": "assessor_land_use_description_live_r2",
+ "md": "graph/fact/c4/fact-r2eland-00054-c41492dc.md",
+ "json": "graph/fact/c4/fact-r2eland-00054-c41492dc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c4/fact-r2eland-00054-c41492dc.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2ELAND-00054",
+  "name": "assessor_land_use_description_live_r2",
+  "observed_at": "",
+  "predicate": "assessor_land_use_description_live_r2",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10998",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "CONTRACT LAND-VINEYARD",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Parcels_Public/FeatureServer/0 | live query 2026-11-16, attribute descr (landuse1=35  )",
+  "subject": "parcel:032-030-072",
+  "text": "CONTRACT LAND-VINEYARD",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "R2ELAND-00054",
+   "object": "CONTRACT LAND-VINEYARD",
+   "predicate": "assessor_land_use_description_live_r2",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Parcels_Public/FeatureServer/0 | live query 2026-11-16, attribute descr (landuse1=35  )",
+   "subject": "parcel:032-030-072"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-030-072",
+     "name": "parcel:032-030-072",
+     "path": "graph/parcel/parcel-032-030-072-b00760f2.json",
+     "edge_id": "edge:51291162a6e7b3d96e263778bb5ee8c0f67be83b95ab94ba23b5b141c39756b3",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

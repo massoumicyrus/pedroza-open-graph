@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2024-01-09-24-45-3ea39a4f",
+ "type": "matter",
+ "name": "Present a proclamation recognizing Supervisor Belia Ramos for her service and accomplishments as Board Chair in 2023.",
+ "md": "graph/matter/b8/matter-2024-01-09-24-45-3ea39a4f-b8443b37.md",
+ "json": "graph/matter/b8/matter-2024-01-09-24-45-3ea39a4f-b8443b37.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/b8/matter-2024-01-09-24-45-3ea39a4f-b8443b37.json",
+ "aliases": [
+  "matter:2024-01-09-24-45"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2024-01-09-24-45-3ea39a4f",
+  "kind": "matter",
+  "name": "Present a proclamation recognizing Supervisor Belia Ramos for her service and accomplishments as Board Chair in 2023.",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2024-01-09",
+   "file": "24-45",
+   "merged_alias_ids": [
+    "matter:2024-01-09-24-45"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=8208&GUID=FCDAA715-42E0-4529-9EA3-E287019B666D"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:17460",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:58efc2b2abb4cf21d34ca3723275a5e3477ac4cc5150b102a59e8d96a3550909",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06895",
+     "name": "board_action_recorded",
+     "path": "graph/fact/8e/fact-r2evote-06895-8ecf4490.json",
+     "edge_id": "edge:2e68e289c0efbdccef0f55aad49528d4ab1849dab638a6ca61d7dc69677cfe5b",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06896",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/11/fact-r2evote-06896-11d4f50e.json",
+     "edge_id": "edge:b4d0ba78dc0bb7b27d812f096a4aaaa1b51b033b765d4adbf9755afa30d0e7df",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:ade2b879397e2e92728adcd651670089d3a079b87438c25c0869c5939f00e907",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:c8843965a99c7e6af920789f4cd76a4aa0204ef2194fe81fcc41eb3f5b5b6280",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:c-edwin-farver",
+ "type": "person",
+ "name": "C Edwin Farver",
+ "md": "graph/person/9c/person-c-edwin-farver-9c56480e.md",
+ "json": "graph/person/9c/person-c-edwin-farver-9c56480e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/9c/person-c-edwin-farver-9c56480e.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:c-edwin-farver",
+  "kind": "person",
+  "name": "C Edwin Farver",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10018",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:nvv-community-health-center",
+     "name": "Napa Valley Vintners Community Health Center (NVV CHC)",
+     "path": "graph/organization/69/org-nvv-community-health-center-69a27fcd.json",
+     "edge_id": "edge:57f09a02a701cb866223ea5ed09160cac643dc38124a5e074626b7d4b32305f6",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01400",
+     "name": "officer_of",
+     "path": "graph/fact/d2/fact-eppl-01400-d21bf10d.json",
+     "edge_id": "edge:24e262240ada0617b6ca4a56ba55e7092d390810d91c994af9f3dd6eedf19c3b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01401",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/66/fact-eppl-01401-6609f88c.json",
+     "edge_id": "edge:50b95e39a8ec203f486e8c5663a0df93408cd4bfc4c56d8319d3abbf5a9c2f05",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2110",
+     "name": "officer_of",
+     "path": "graph/fact/22/fact-f-s2110-222015c1.json",
+     "edge_id": "edge:406f7956fb92082cc05d4f734592f5c0d2297aa6b87e3ed3ce0d5ca464dd13c1",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2111",
+     "name": "officer_of",
+     "path": "graph/fact/56/fact-f-s2111-56f4fe2e.json",
+     "edge_id": "edge:885043532d9b25d928051a85aae615198493d4b96501a4e3a8319caf574eb404",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

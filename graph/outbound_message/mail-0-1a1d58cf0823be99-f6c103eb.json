@@ -1,0 +1,97 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "mail:0:1a1d58cf0823be99",
+ "type": "outbound_message",
+ "name": "mail:0:1a1d58cf0823be99",
+ "md": "graph/outbound_message/mail-0-1a1d58cf0823be99-f6c103eb.md",
+ "json": "graph/outbound_message/mail-0-1a1d58cf0823be99-f6c103eb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/outbound_message/mail-0-1a1d58cf0823be99-f6c103eb.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-13T15:35:46.000Z",
+  "attachment_metadata": [],
+  "body_ref": "sha256:0e733bab02a9f90596e708fa3793a38dbbbec117d9230c7d2b0914905c25149c",
+  "cc": "",
+  "date_note": "Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:21.699Z",
+    "previous_hash": "bfd7e5c96814e2025f7d00fd4d47ac067028fe75396c3e6025b6b4ffb2b99003",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:49:48.404Z",
+    "previous_hash": "f9df0c58b3b1320848f8935fac7c3ea3d9e6d787619995b1b473710a1e0df026",
+    "reason": "Reconcile current evidence dates and missing request-return edges."
+   }
+  ],
+  "id": "mail:0:1a1d58cf0823be99",
+  "labels": [
+   "SENT"
+  ],
+  "name": "mail:0:1a1d58cf0823be99",
+  "observed_at": null,
+  "observed_request_state": "Sent — provider message observed",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "source_id": "source:mail:0:1a1d58cf0823be99"
+   }
+  ],
+  "provider_message_id": "1a1d58cf0823be99",
+  "public_text": "To the California State Coastal Conservancy records custodian:\n\nFor Walt Ranch Acquisition project 22-092-01, April 6, 2023 authorization, please provide the executed grant agreement and amendments, existing closing or settlement statement in releasable form, disbursement approvals and actual dates/amounts, recorded easement or deed instrument references, and final grant compliance or closeout records through November 11, 2026. Please provide posted staff recommendation by exact link and exclude confidential appraisal drafts, bank details and identical posted materials.\n\nPlease acknowledge receipt and provide a tracking number. Please provide existing, reasonably segregable, nonexempt electronic records in the native or routinely exported format where available. Exact links to complete records are welcome. Please identify any withheld categories and the basis for withholding, and refer me to the correct custodian for records you do not hold. No fees are authorized. If a fee might apply, please give an estimate and a free electronic or inspection alternative before incurring any charge. Please omit nonpublic personal information and produce readily available records in batches where practical. This request does not seek a new report or custom programming.\n\nThank you,\nCyrus Massoumi\n[email omitted]",
+  "recipient": "taylor.samuelson@scc.ca.gov",
+  "representation": "text/plain",
+  "request_id": "request:california-state-coastal-conservancy:PX-23",
+  "sender": "Cyrus Massoumi <[requester email]>",
+  "source_id": "source:mail:0:1a1d58cf0823be99",
+  "subject": "California Public Records Act request PX-23 — Walt Ranch acquisition grant 22-092-01, execution and disbursement",
+  "type": "outbound_message",
+  "verified_at": "2026-11-16T08:49:45.141Z",
+  "visibility": "public"
+ },
+ "out": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:california-state-coastal-conservancy:PX-23",
+     "name": "Walt Ranch acquisition grant 22-092-01, execution and disbursement",
+     "path": "graph/public_records_request/request-california-state-coastal-conservancy-px-23-17a1fd30.json",
+     "edge_id": "edge:e493082565a2c92c98ce815f90e870cab7a7374af01afb994f1dd695eb37e467",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:935294b793b0c24a5a4ecbe4fc83c2a4ba3923508e24ad582b45ff4631018f21",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:0e733bab02a9f90596e708fa3793a38dbbbec117d9230c7d2b0914905c25149c",
+     "name": "Source content 0e733bab02a9",
+     "path": "graph/source_content/d6/sha256-0e733bab02a9f90596e708fa3793a38dbbbec117d9230c7d2b091-d6cac750.json",
+     "edge_id": "edge:9ba2868952ce4348c01976f6905d115088d203f153800060c2ca0665bfdcc2b4",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

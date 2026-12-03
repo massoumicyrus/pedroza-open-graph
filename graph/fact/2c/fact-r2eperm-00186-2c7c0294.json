@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00186",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/2c/fact-r2eperm-00186-2c7c0294.md",
+ "json": "graph/fact/2c/fact-r2eperm-00186-2c7c0294.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2c/fact-r2eperm-00186-2c7c0294.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00186",
+  "name": "calag_site_latest_record",
+  "observed_at": "2025-03-24",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12834",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 7C-6 WILKINSON; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2025; status Revised; version 2; effective 2025-03-24; expiry 2025-12-31; reported size 13 ACRES; geometry calc_acres 14.41578483; crop GRAPE, WINE; location 1179 STATE LANE; permit_num_site_id 28001917C-6; pk_permit 1249514; pk_site_id 13838518; version rows in service for this site: 17",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191' AND site_id='7C-6' (latest of 17 version rows, live fetch 2026-11-16)",
+  "subject": "site:7C-6-WILKINSON",
+  "text": "site 7C-6 WILKINSON; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2025; status Revised; version 2; effective 2025-03-24; expiry 2025-12-31; reported size 13 ACRES; geometry calc_acres 14.41578483; crop GRAPE, WINE; location 1179 STATE LANE; permit_num_site_id 28001917C-6; pk_permit 1249514; pk_site_id 13838518; version rows in service for this site: 17",
+  "type": "fact",
+  "value": {
+   "date": "2025-03-24",
+   "grade": "RECORD",
+   "id": "R2EPERM-00186",
+   "object": "site 7C-6 WILKINSON; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2025; status Revised; version 2; effective 2025-03-24; expiry 2025-12-31; reported size 13 ACRES; geometry calc_acres 14.41578483; crop GRAPE, WINE; location 1179 STATE LANE; permit_num_site_id 28001917C-6; pk_permit 1249514; pk_site_id 13838518; version rows in service for this site: 17",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191' AND site_id='7C-6' (latest of 17 version rows, live fetch 2026-11-16)",
+   "subject": "site:7C-6-WILKINSON"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:7C-6-WILKINSON",
+     "name": "site:7C-6-WILKINSON",
+     "path": "graph/site/site-7c-6-wilkinson-32c4cd2b.json",
+     "edge_id": "edge:0b2e150a29a4bf7fefea18f220700dcdc843a73bb714033923130d584b8dfc45",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

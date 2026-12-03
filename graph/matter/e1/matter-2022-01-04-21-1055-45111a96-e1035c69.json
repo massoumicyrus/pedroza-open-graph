@@ -1,0 +1,122 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-01-04-21-1055-45111a96",
+ "type": "matter",
+ "name": "County Executive Officer requests appointment of one of the applicants, Geoffrey Gorsuch or Steve Epstein, to represent the General Public on the Napa County Ai",
+ "md": "graph/matter/e1/matter-2022-01-04-21-1055-45111a96-e1035c69.md",
+ "json": "graph/matter/e1/matter-2022-01-04-21-1055-45111a96-e1035c69.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/e1/matter-2022-01-04-21-1055-45111a96-e1035c69.json",
+ "aliases": [
+  "dec-2022-01-04-napa-21-1055",
+  "matter:2022-01-04-21-1055"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-01-04-21-1055-45111a96",
+  "kind": "matter",
+  "name": "County Executive Officer requests appointment of one of the applicants, Geoffrey Gorsuch or Steve Epstein, to represent the General Public on the Napa County Airport Advisory Commission (AAC) to fill ",
+  "props": {
+   "action": "Approved the requested action",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [],
+   "body": "lane4-bos-2021-2022.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2022-01-04",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "21-1055",
+   "flags": [],
+   "linked_entities": [
+    "Airport (Napa County Airport / FBO process)"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2022-01-04-napa-21-1055",
+    "matter:2022-01-04-21-1055"
+   ],
+   "mover": "",
+   "notes": "Result: Pass; Motion: Motion Text: To appoint Geoff Gorsuch to represent General Public on the Airport Advisory Commission.; Agenda item A.",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=3306&GUID=D05406CF-5E85-4444-91AB-2C9A032C4E17",
+   "vote_tally": "5 Yes (Alfredo Pedroza, Belia Ramos, Brad Wagenknecht, Diane Dillon, Ryan Gregory)",
+   "why_included": [
+    "aye+decision+counterparty/amount/link",
+    "linked_entity:Airport (Napa County Airport / FBO process)"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15923",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:2596ca297a53fa52e5f5c1116c29ce47ac391b8459a5c4b785453851f6e90703",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06275",
+     "name": "board_action_recorded",
+     "path": "graph/fact/fa/fact-r2evote-06275-fa48abe8.json",
+     "edge_id": "edge:6b0d9f6b8d633d527becaa23f2dee45c69fc04bb597feba20c2f617f2cb8c6ee",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06276",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/45/fact-r2evote-06276-45a7fb36.json",
+     "edge_id": "edge:d66aa3a2cdaf05049c8f8b718d443daca7975c820440d61089050fa211e506ac",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:63bf2a6feb7384e8a295e477e9dd0c3fbe239dfe225b52a8dc1d7bed6205cb06",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d83ae8e7cbbce273a05885754b03cdb4b947f8109e6d3045e90ac462c9c5e9e4",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

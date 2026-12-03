@@ -1,0 +1,133 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:don-munk",
+ "type": "person",
+ "name": "Don Munk",
+ "md": "graph/person/2c/person-don-munk-2cc2276f.md",
+ "json": "graph/person/2c/person-don-munk-2cc2276f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/2c/person-don-munk-2cc2276f.json",
+ "aliases": [
+  "donor:munk-don"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:don-munk",
+  "kind": "person",
+  "name": "Don Munk",
+  "props": {
+   "merged_alias_ids": [
+    "donor:munk-don"
+   ],
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9569",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:ba5844073ff1ad48cc4622e926e228e96289e6c562f48d32a463efee2ccdbe50",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:489cbf7e0d640b37fc5249965706a6ff76b0ed62bda2797bbbb52686b375d513",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "organization:napa-county-farm-bureau",
+     "name": "Napa County Farm Bureau",
+     "path": "graph/organization/c3/organization-napa-county-farm-bureau-c302089d.json",
+     "edge_id": "edge:50a845d2be71dfe8c43bafee19df1a274ac69effdccd5f43db0c453106f3cf82",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "organization:napa-county-farm-bureau-foundation",
+     "name": "Napa County Farm Bureau Foundation",
+     "path": "graph/organization/9d/organization-napa-county-farm-bureau-foundation-9db03e7b.json",
+     "edge_id": "edge:e9d33e9cdfb3095fdc595c3e1081765fd93d4fefb902f671ab98a829f086ef18",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 6,
+   "listed": 6,
+   "items": [
+    {
+     "id": "fact:EPPL-00356",
+     "name": "officer_of",
+     "path": "graph/fact/c9/fact-eppl-00356-c9c1c00a.json",
+     "edge_id": "edge:774ead68b794fa59de56a6ab585a297e748b9b12385d012a67eaae50616e80fd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00357",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/0c/fact-eppl-00357-0ce82c3a.json",
+     "edge_id": "edge:34959240bfef315cafeefbf4b79f52e3c238f49ff4b7b003d9daa186cedb601d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00358",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/e2/fact-eppl-00358-e2ee3312.json",
+     "edge_id": "edge:4a262162462b9e4518271c1a9a433f861b08542ea2cc6c817d7dc5c97f620b4b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0027",
+     "name": "officer_of",
+     "path": "graph/fact/41/fact-f-s0027-41920462.json",
+     "edge_id": "edge:2fdd145656031dd0068a984c5a9eb5e4d19df2955fe4156929709ebc9d0390b5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0345",
+     "name": "officer_of",
+     "path": "graph/fact/d9/fact-f-s0345-d953ed2e.json",
+     "edge_id": "edge:72f15ae151dbe1d3404f2d93aa7ff9c7cdd3bf02f5b65b5f3ea8a054e6d16f37",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:R2EMNY-00042",
+     "name": "contribution_as_filed",
+     "path": "graph/fact/62/fact-r2emny-00042-62378c07.json",
+     "edge_id": "edge:80b7bcc5f3ab2da6585e3e8b99c64f818a21bc67219e7164fa2edf1e6ae36d7f",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

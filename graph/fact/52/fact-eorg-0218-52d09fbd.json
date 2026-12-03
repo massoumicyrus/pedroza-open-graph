@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0218",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/52/fact-eorg-0218-52d09fbd.md",
+ "json": "graph/fact/52/fact-eorg-0218-52d09fbd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/52/fact-eorg-0218-52d09fbd.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0218",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4828",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1111 CIVIC DRIVE, WALNUT CREEK, CA, 94596",
+  "src": "https://www.bizapedia.com/mechanics-bank.html | objects.jsonl id=company:mechanics-bank props.sos_* (match=FOUND)",
+  "subject": "company:mechanics-bank",
+  "text": "1111 CIVIC DRIVE, WALNUT CREEK, CA, 94596",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0218",
+   "object": "1111 CIVIC DRIVE, WALNUT CREEK, CA, 94596",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/mechanics-bank.html | objects.jsonl id=company:mechanics-bank props.sos_* (match=FOUND)",
+   "subject": "company:mechanics-bank"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:mechanics-bank",
+     "name": "Mechanics Bank",
+     "path": "graph/company/company-mechanics-bank-b1a1037e.json",
+     "edge_id": "edge:82d6500cfe586f95cfa5b48a7df8eff402c75d82a3ee5311b9e9d033516d9a06",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

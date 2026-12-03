@@ -1,0 +1,93 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "media outlet:eater-sf",
+ "type": "media outlet",
+ "name": "Eater SF",
+ "md": "graph/media_outlet/media-outlet-eater-sf-e919490e.md",
+ "json": "graph/media_outlet/media-outlet-eater-sf-e919490e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/media_outlet/media-outlet-eater-sf-e919490e.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "media outlet:eater-sf",
+  "kind": "media outlet",
+  "name": "Eater SF",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B4-015"
+    ],
+    "degree_out": [
+     {
+      "name": "Vox Media",
+      "rel": "owner (acquired Eater with Curbed Network, late 2013)",
+      "source_url": "https://en.wikipedia.org/wiki/Eater_(website)"
+     },
+     {
+      "name": "PMX Global, LLC (Penske Media Corporation)",
+      "rel": "owner since 2026 per Wikipedia",
+      "source_url": "https://en.wikipedia.org/wiki/Eater_(website)"
+     }
+    ],
+    "interests": [],
+    "links": [
+     {
+      "title": "Eater (website) - Wikipedia: Eater network incl. Eater SF, ownership history",
+      "type": "other",
+      "url": "https://en.wikipedia.org/wiki/Eater_(website)"
+     },
+     {
+      "title": "Vox Media - Wikipedia",
+      "type": "other",
+      "url": "https://en.wikipedia.org/wiki/Vox_Media,_Inc"
+     }
+    ],
+    "searches": [
+     "Eater SF Vox Media official site about Masthead"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:612",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "media outlet",
+  "visibility": "public"
+ },
+ "out": {
+  "owner (acquired Eater with Curbed Network, late 2013)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Vox Media",
+     "name": "Vox Media",
+     "path": "graph/entity/vox-media-288de153.json",
+     "edge_id": "edge:589b934e4e1a41eda68368f9c84ffe9f2715fe3b1a4c75371a7933be7b7caef6",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "owner since 2026 per Wikipedia": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "PMX Global, LLC (Penske Media Corporation)",
+     "name": "PMX Global, LLC (Penske Media Corporation)",
+     "path": "graph/entity/pmx-global-llc-penske-media-corporation-95bd56d6.json",
+     "edge_id": "edge:a07c2dc0a84c82fe50887870fb03bdfecd7b72621a0963e84d256121a4f1384a",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

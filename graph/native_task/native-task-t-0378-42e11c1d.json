@@ -1,0 +1,115 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "native-task:T-0378",
+ "type": "native_task",
+ "name": "Pedroza AT-11 | Campaign Expenditure Side",
+ "md": "graph/native_task/native-task-t-0378-42e11c1d.md",
+ "json": "graph/native_task/native-task-t-0378-42e11c1d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/native_task/native-task-t-0378-42e11c1d.json",
+ "aliases": [],
+ "record": {
+  "case_snapshot_ref": "sha256:1f6f905c079f89200588e3fe19ed453140e04cc99b5c58673d1a9264bbac5091",
+  "current_state": "taken",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:26:29.926Z",
+    "previous_hash": "de17657ca47431dabd391498d01d42ee4a003c46cdfc245cf3aedab292bc2dfb",
+    "reason": "Reconcile current request and task evidence without changing underlying agency or native task states."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:30:20.753Z",
+    "previous_hash": "f6ff96667fdc6875b2967f0e45115908c1f89e9268a0a63bbfb3cba0c39c2043",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "native-task:T-0378",
+  "name": "Pedroza AT-11 | Campaign Expenditure Side",
+  "native_id": "T-0378",
+  "owning_api": "/api/tasks/T-0378",
+  "owning_api_hash": "sha256:639716d121921e069717c5c7a295eb3ed67e2eb61323fd4ecafa8bb79377df94",
+  "owning_api_verified_at": "2026-11-21T02:22:27Z",
+  "provenance": [
+   {
+    "locator": "T-0378",
+    "source_id": "source:build:native-tasks"
+   }
+  ],
+  "source": "build native task API",
+  "source_state_note": "Current state and November 20 evidence verified through the owning task API.",
+  "title": "Pedroza AT-11 | Campaign Expenditure Side",
+  "type": "native_task",
+  "updated": "2026-11-21T02:22:25.483Z",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:96f566bd4a17277a579c514fa01206ca7b967f7f35a419bdc82388b1679ce847",
+     "evidence_status": null
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:california-secretary-of-state-political-reform-division:PX-16",
+     "name": "State-held campaign filings and independent expenditure indexes",
+     "path": "graph/public_records_request/request-california-secretary-of-state-political-reform-divis-77b0b6aa.json",
+     "edge_id": "edge:a5469d2ffd58a5e07d5b786f3f4ab21679e5655dfbc8979b7dd2a198b6d8489b",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:1f6f905c079f89200588e3fe19ed453140e04cc99b5c58673d1a9264bbac5091",
+     "name": "Pedroza AT-11 | Campaign Expenditure Side",
+     "path": "graph/source_content/9a/sha256-1f6f905c079f89200588e3fe19ed453140e04cc99b5c58673d1a9-9aed2ab2.json",
+     "edge_id": "edge:f77ded0d0ae2e9aba1a7c818ffde5825631d38a0d54cb6e72e2dcd54b1623f91",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "has_case_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:259a02967f987afa5bd1f41d218941456e79ba91c91ae49c4f678dd7fd09ea83",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "linked_to_native_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:AT-11",
+     "name": "Campaign Expenditure Side",
+     "path": "graph/protocol_task/protocol-task-task-at-11-f10d1860.json",
+     "edge_id": "edge:83a806116e4b1bfd638efde8c99ff783a975380239ea9884e78412b05d93dbef",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

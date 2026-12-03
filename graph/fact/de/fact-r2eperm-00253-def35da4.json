@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00253",
+ "type": "fact",
+ "name": "calag_operator_history_summary",
+ "md": "graph/fact/de/fact-r2eperm-00253-def35da4.md",
+ "json": "graph/fact/de/fact-r2eperm-00253-def35da4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/de/fact-r2eperm-00253-def35da4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00253",
+  "name": "calag_operator_history_summary",
+  "observed_at": "2026-02-05",
+  "predicate": "calag_operator_history_summary",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12901",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "permit 2800216; permittee: ELAN COMPANY; CalAg records 7; distinct sites 2; permit years 2022-2026; latest record: site 8F-1 ELAN COMPANY, status Issued, effective 2026-02-05, expiry 2026-12-31",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800216'&returnGeometry=false (live fetch 2026-11-16, 7 records)",
+  "subject": "operator:2800216",
+  "text": "permit 2800216; permittee: ELAN COMPANY; CalAg records 7; distinct sites 2; permit years 2022-2026; latest record: site 8F-1 ELAN COMPANY, status Issued, effective 2026-02-05, expiry 2026-12-31",
+  "type": "fact",
+  "value": {
+   "date": "2026-02-05",
+   "grade": "RECORD",
+   "id": "R2EPERM-00253",
+   "object": "permit 2800216; permittee: ELAN COMPANY; CalAg records 7; distinct sites 2; permit years 2022-2026; latest record: site 8F-1 ELAN COMPANY, status Issued, effective 2026-02-05, expiry 2026-12-31",
+   "predicate": "calag_operator_history_summary",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800216'&returnGeometry=false (live fetch 2026-11-16, 7 records)",
+   "subject": "operator:2800216"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "operator:2800216",
+     "name": "operator:2800216",
+     "path": "graph/operator/operator-2800216-cd495620.json",
+     "edge_id": "edge:ba94903cd45922b114c7319b4c0c56e95c3fb60f6f7118518926e149f128f78c",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00435",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/8b/fact-eppl-00435-8bf45dfd.md",
+ "json": "graph/fact/8b/fact-eppl-00435-8bf45dfd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8b/fact-eppl-00435-8bf45dfd.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00435",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8796",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Sierra Club (Napa Group / Redwood Chapter)",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:david-scott rel=officer_of dst=organization:sierra-club-napa-group-redwood-chapter",
+  "subject": "person:david-scott",
+  "text": "officer_of -> Sierra Club (Napa Group / Redwood Chapter)",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00435",
+   "object": "officer_of -> Sierra Club (Napa Group / Redwood Chapter)",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:david-scott rel=officer_of dst=organization:sierra-club-napa-group-redwood-chapter",
+   "subject": "person:david-scott"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:david-scott",
+     "name": "David Scott",
+     "path": "graph/person/96/person-david-scott-96fce0c0.json",
+     "edge_id": "edge:b8b81b13a85363ccbed9b50b2bad35aa50a947853457f992e4d8c9349df67a3b",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

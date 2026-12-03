@@ -1,0 +1,75 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:b2f63894fb5bfae632d235916c1a9411b473b7f0881da7f5191c92c886fcd33f",
+ "type": "source_content",
+ "name": "Source content b2f63894fb5b",
+ "md": "graph/source_content/d6/sha256-b2f63894fb5bfae632d235916c1a9411b473b7f0881da7f5191c9-d6ae0f13.md",
+ "json": "graph/source_content/d6/sha256-b2f63894fb5bfae632d235916c1a9411b473b7f0881da7f5191c9-d6ae0f13.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/d6/sha256-b2f63894fb5bfae632d235916c1a9411b473b7f0881da7f5191c9-d6ae0f13.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:b2f63894fb5bfae632d235916c1a9411b473b7f0881da7f5191c92c886fcd33f",
+  "name": "Source content b2f63894fb5b",
+  "provenance": [
+   {
+    "locator": "content/sha256:b2f63894fb5bfae632d235916c1a9411b473b7f0881da7f5191c92c886fcd33f",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "about": "organization:olehealth.org",
+   "evidence_status": "verified_primary_record",
+   "id": "fact:94b2aaea4add100f",
+   "locator": "ProPublica Nonprofit Explorer XML object 202501359349315165, read 2026-11-10",
+   "observed_at": "2026-11-11T07:35:00.000Z",
+   "predicate": "fye2024_contractor_census",
+   "source_date": "2024-06-30",
+   "source_ids": [
+    "page:https://projects.propublica.org/nonprofits/"
+   ],
+   "src": "https://projects.propublica.org/nonprofits/",
+   "subject": "organization:olehealth.org",
+   "text": "OLE Health Form 990 for the year ending June 30, 2024 (total revenue $86,629,327): the five highest independent contractors are OCHIN (IT/EHR) $1,098,227; COMPHEALTH (staffing) $1,036,934; TASHCON CORPORATION (construction) $825,582; E CLINICAL WORKS LLC (IT/EHR) $622,561; FALCON CLEANING & JANITORIAL SERVICES $374,098. No top-five contractor is a Pedroza-connected party. CEO Alicia Hardy's total compensation was $424,240.",
+   "type": "fact"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:d44a063f88b9440ca6c5d8c97c801694f3a78a80bfea7f74fec8f1580df9544d",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:94b2aaea4add100f",
+     "name": "The retained transcription of OLE Health's Form 990 for the year ending June 30, 2024 reports revenue of $86,629,327 and five highest independent cont",
+     "path": "graph/fact/6b/fact-94b2aaea4add100f-6b4047ea.json",
+     "edge_id": "edge:ab14b75339267db3361268da50ea78c30150034b6e0aa0a774082bafdd7456d9",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:cb8d3f05f8e6b010554ba6b03ae8919712b91a88c6bd968be7b109b3840e0867",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,48 @@
+# matter, group 95
+
+44 objects.
+
+- [9:00 AM Recess to the Board of Equalization meeting (see BOE Minutes).](matter-2018-03-20-9b-e197b03e-95de8d8f.md) `matter:2018-03-20-9b-e197b03e`
+- [9:15 AM](matter-2020-03-24-9a-fb04a391-953b5f32.md) `matter:2020-03-24-9a-fb04a391`
+- [9:20 AM Director of Health and Human Services requests the following regarding Napa County Emergency Medical Services (EMS): 1. Presentation by Michael Oliveri,](matter-2017-06-06-9d-d9099e18-95de68f0.md) `matter:2017-06-06-9d-d9099e18`
+- [9:30 AM Recess to the Napa County Housing Authority (NCHA) meeting (see NCHA Minutes).](matter-2018-06-19-9m-9a4e9880-95ad105c.md) `matter:2018-06-19-9m-9a4e9880`
+- [Adopt a Resolution to renew delegation of investment/reinvestment authority to the Treasurer-Tax Collector for an additional one-year period beginning April 1, ](matter-2024-03-12-24-250-78d815b3-95227b0c.md) `matter:2024-03-12-24-250-78d815b3`
+- [Approve a Budget Amendment to increase the Greenwood Station Construction Services appropriation to replace the current flooring. (Fiscal Impact: $1,000 expense](matter-2024-02-06-24-168-c1f238f2-95f696c8.md) `matter:2024-02-06-24-168-c1f238f2`
+- [Approve the Regular Meeting Minutes of the Housing Authority](matter-2013-06-18-hist-9157-16e61290-957470a5.md) `matter:2013-06-18-hist-9157-16e61290`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to Iitigation pursuant to Government Code Section 54956.9(d) (,q (1 case) Closed ses](matter-2018-04-10-15c-b07de419-9534c4b7.md) `matter:2018-04-10-15c-b07de419`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 2344 Old Sonoma Road, Napa, California Agency Negotiator: Steve Lederer, Di](matter-2018-04-24-15a-1233bbd3-95c08925.md) `matter:2018-04-24-15a-1233bbd3`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 876 and 933 Water Street, Napa, California (APN 003-242-001) Agency Negotia](matter-2016-12-13-15b-0bff6897-95e9a8ef.md) `matter:2016-12-13-15b-0bff6897`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Samaritan House, 2521 Old Sonoma Road, Napa, California (APN 004- 372-024) ](matter-2017-10-24-15b-2ac5a638-951d6d7a.md) `matter:2017-10-24-15b-2ac5a638`
+- [County Counsel requests adoption of a resolution authorizing the Napa Valley Unified School District to borrow funds for Fiscal Year 2016-2017 and for the issua](matter-2016-08-09-6u-f2b734d2-955ca4e7.md) `matter:2016-08-09-6u-f2b734d2`
+- [County Executive Officer and Clerk of the Board request review and acceptance of the 2024 Board of Supervisors meeting calendar.](matter-2023-10-17-23-1707-45dc6568-95579481.md) `matter:2023-10-17-23-1707-45dc6568`
+- [County Executive Officer and Director of Emergency Services request adoption of a resolution terminating the Proclamation of Local Emergency effective at 9 AM O](matter-2015-10-06-6p-4fbb80d2-95d858dc.md) `matter:2015-10-06-6p-4fbb80d2`
+- [County Executive Officer and the Director of Human Resources requests adoption of a resolution for the Chair to delegate the authority to make industrial disabi](matter-2020-04-21-6j-7a2d5af7-95555d19.md) `matter:2020-04-21-6j-7a2d5af7`
+- [County Executive Officer request the adoption of a resolution amending the Departmental Allocation List and Table and Index for Human Resources, effective April](matter-2015-04-14-6i-25cea13e-955f9244.md) `matter:2015-04-14-6i-25cea13e`
+- [County Executive Officer, on behalf of the Legislative Subcommittee, requests discussion and possible approval of Napa County's 2019 State Legislative & Policy ](matter-2018-12-04-11b-e150efea-95d717c6.md) `matter:2018-12-04-11b-e150efea`
+- [Director of Corrections requests adoption of a resolution amending the fees for Work Furlough, Electronic Technology, and Corrections Conservation Corp programs](matter-2016-09-13-6a-54cefc0b-95023cf8.md) `matter:2016-09-13-6a-54cefc0b`
+- [Director of Human Resources and Assessor-Recorder-County Clerk request adoption of a Resolution amending the Departmental Allocation List for Assessor’s Divisio](matter-2021-08-24-21-803-c7ce0822-9505742c.md) `matter:2021-08-24-21-803-c7ce0822`
+- [Director of Library Services and Community Outreach requests acceptance of a donation in the amount of $10,000 from the Winiarski Family Foundation and authoriz](matter-2016-12-20-6m-9377ef20-95db334c.md) `matter:2016-12-20-6m-9377ef20`
+- [Director of Public Works requests authorization to accept a donation of $5,760 from Etude Wines to assist in the removal of trees adjacent to the winery’s prope](matter-2015-04-14-6d-35b2a000-95e39fdc.md) `matter:2015-04-14-6d-35b2a000`
+- [Director of Public Works requests the Board of Supervisors: 1. Receive an update on the planning and design of the 1127 First Street HVAC Replacement Project, P](matter-2023-03-14-23-0335-155139ec-95032ed8.md) `matter:2023-03-14-23-0335-155139ec`
+- [matter:2015-03-03-10B](matter-2015-03-03-10b-95a95813.md) `matter:2015-03-03-10B`
+- [matter:2015-08-25-6cc-f6cc7592](matter-2015-08-25-6cc-f6cc7592-95b40c0a.md) `matter:2015-08-25-6cc-f6cc7592`
+- [matter:2017-06-06-6H](matter-2017-06-06-6h-959ca08b.md) `matter:2017-06-06-6H`
+- [matter:2017-08-15-6O](matter-2017-08-15-6o-951e6347.md) `matter:2017-08-15-6O`
+- [matter:2017-09-12-6U](matter-2017-09-12-6u-95749118.md) `matter:2017-09-12-6U`
+- [matter:2018-01-23-6N](matter-2018-01-23-6n-957f24ca.md) `matter:2018-01-23-6N`
+- [matter:2018-05-18-6N](matter-2018-05-18-6n-9547881b.md) `matter:2018-05-18-6N`
+- [matter:2018-07-10-6aa-552c216b](matter-2018-07-10-6aa-552c216b-95fdd0e5.md) `matter:2018-07-10-6aa-552c216b`
+- [matter:2018-10-09-6f-fcb84990](matter-2018-10-09-6f-fcb84990-95699bb2.md) `matter:2018-10-09-6f-fcb84990`
+- [matter:2019-04-16-10A](matter-2019-04-16-10a-952b1939.md) `matter:2019-04-16-10A`
+- [matter:2020-02-11-6X](matter-2020-02-11-6x-9571ec95.md) `matter:2020-02-11-6X`
+- [matter:2021-05-18-21-275-3eb0bb43](matter-2021-05-18-21-275-3eb0bb43-9515643a.md) `matter:2021-05-18-21-275-3eb0bb43`
+- [matter:2022-07-12-22-1096-0840acb9](matter-2022-07-12-22-1096-0840acb9-95393d81.md) `matter:2022-07-12-22-1096-0840acb9`
+- [matter:2023-02-28-23-0332-4a6847dd](matter-2023-02-28-23-0332-4a6847dd-95f1f09b.md) `matter:2023-02-28-23-0332-4a6847dd`
+- [matter:2024-01-23-24-33-4ce02462](matter-2024-01-23-24-33-4ce02462-95ab5aee.md) `matter:2024-01-23-24-33-4ce02462`
+- [matter:2025-09-23-25-1515](matter-2025-09-23-25-1515-95989eb8.md) `matter:2025-09-23-25-1515`
+- [Proclamation honoring Senator Bill Dodd, Senate District 3. (No Fiscal Impact)](matter-2024-12-03-24-1999-f4ea5c80-95a599a1.md) `matter:2024-12-03-24-1999-f4ea5c80`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2019-02-26-15a-e0a0f27a-950da238.md) `matter:2019-02-26-15a-e0a0f27a`
+- [Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (See NBRID Minutes).](matter-2015-06-16-9k-ec4d3031-9598d493.md) `matter:2015-06-16-9k-ec4d3031`
+- [Terminate Agreement No. 190134C and Approve and authorize Agreement No. 250203B with Shaunna Edwards, LCSW, for $80,200 for Fiscal Year 2024-2025, and each subs](matter-2024-11-05-24-1771-d8b2f0ff-95a0c500.md) `matter:2024-11-05-24-1771-d8b2f0ff`
+- [Treasurer-Tax Collector requests the following actions regarding the Napa County Investment Pool: 1. Adoption of a resolution renewing the delegation of investm](matter-2022-03-22-22-547-c3829d87-9569d110.md) `matter:2022-03-22-22-547-c3829d87`
+- [Treasurer-Tax Collector requests the following regarding tax-defaulted properties: 1. Consideration of Resolution “A” approving the sale of sixty-five (65) tax-](matter-2023-06-06-23-0830-5252e30e-95160208.md) `matter:2023-06-06-23-0830-5252e30e`

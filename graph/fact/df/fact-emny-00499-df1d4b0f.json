@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00499",
+ "type": "fact",
+ "name": "schedule_F_line",
+ "md": "graph/fact/df/fact-emny-00499-df1d4b0f.md",
+ "json": "graph/fact/df/fact-emny-00499-df1d4b0f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/df/fact-emny-00499-df1d4b0f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00499",
+  "name": "schedule_F_line",
+  "observed_at": "",
+  "predicate": "schedule_F_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3301",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "King and Spalding, LLP | $ | Tran_ID PAY344 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_460-A_2024-0101-0217.xlsx period F Sch F Tran_ID PAY344",
+  "subject": "committee:1416219",
+  "text": "King and Spalding, LLP | $ | Tran_ID PAY344 |",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "PRIMARY",
+   "id": "EMNY-00499",
+   "object": "King and Spalding, LLP | $ | Tran_ID PAY344 |",
+   "predicate": "schedule_F_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_460-A_2024-0101-0217.xlsx period F Sch F Tran_ID PAY344",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:c4792ff00143d7e9f5f5bc970f34d5252ad3da42c5c22f28badb109a0a482d35",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

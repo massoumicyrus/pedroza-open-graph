@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:7c23ba6c4ad120c3",
+ "type": "fact",
+ "name": "Identity resolved at high confidence: the William H. Phelps named as manager in CA SOS records for Taplin Road Associates LLC and the other Suite #3 entities at",
+ "md": "graph/fact/b0/fact-7c23ba6c4ad120c3-b0f897cc.md",
+ "json": "graph/fact/b0/fact-7c23ba6c4ad120c3-b0f897cc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b0/fact-7c23ba6c4ad120c3-b0f897cc.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "verified_secondary_sources",
+  "id": "fact:7c23ba6c4ad120c3",
+  "locator": "Decanter producer profile, Phelps family timeline; Napa Wine Project, Hensel West Wine profile",
+  "name": "Identity resolved at high confidence: the William H. Phelps named as manager in CA SOS records for Taplin Road Associates LLC and the other Suite #3 entities at",
+  "observed_at": "2026-11-11T07:18:27.000Z",
+  "predicate": "identity_resolution",
+  "provenance": [
+   {
+    "locator": "records/fact:7c23ba6c4ad120c3",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:7c23ba6c4ad120c3",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "quote": "son William (Bill) Phelps, president then executive chairman of Joseph Phelps Vineyards; Hensel is the middle name of Will Phelps and also of his father Bill",
+  "source_date": "",
+  "source_ids": [
+   "page:https://www.decanter.com/premium/joseph-phelps-vineyards-producer-profile-442440/",
+   "page:https://www.napawineproject.com/hensel-west-wine/"
+  ],
+  "source_versions": {
+   "archive-v8": "sha256:e4404eb9519bade2e4bdb2a0f52a455c65ed0d11caaa0047402c043e616647ad",
+   "build-v9": "sha256:e4404eb9519bade2e4bdb2a0f52a455c65ed0d11caaa0047402c043e616647ad"
+  },
+  "src": "https://www.decanter.com/premium/joseph-phelps-vineyards-producer-profile-442440/",
+  "subject": "ENT-PERSON-WILLIAM-H-PHELPS",
+  "text": "Identity resolved at high confidence: the William H. Phelps named as manager in CA SOS records for Taplin Road Associates LLC and the other Suite #3 entities at [street address omitted], Napa is William (Bill) Phelps of Joseph Phelps Vineyards — Decanter names Joseph Phelps's son as William (Bill), president then executive chairman; the Hensel West profile gives Bill's middle name as Hensel (William H. Phelps); the winery sits at [street address omitted], St. Helena. No SOS document itself prints the equation, so the join is recorded as high-confidence, not primary-proven.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-WILLIAM-H-PHELPS",
+     "name": "William H. Phelps (Bill Phelps)",
+     "path": "graph/person/14/ent-person-william-h-phelps-148e5d44.json",
+     "edge_id": "edge:d9a80f1efdfa506701d818020f145fe963e7d757b6912bb4e507a6ef64d2d81f",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:80428db813afdbbc2b06973088ba4b9302b7c40aff0c78f5ba3565042efd7aa1",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:e4404eb9519bade2e4bdb2a0f52a455c65ed0d11caaa0047402c043e616647ad",
+     "name": "Source content e4404eb9519b",
+     "path": "graph/source_content/85/sha256-e4404eb9519bade2e4bdb2a0f52a455c65ed0d11caaa0047402c0-85bd462c.json",
+     "edge_id": "edge:f45d49708d4e04be32e504fce88f2cef94186fcf33bc780f2d328379ef97e6da",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "page:https://www.decanter.com/premium/joseph-phelps-vineyards-producer-profile-442440/",
+     "name": "Joseph Phelps Vineyards: producer profile (Decanter)",
+     "path": "graph/web_page/page-https-www-decanter-com-premium-joseph-phelps-vineyards-ec72f2cd.json",
+     "edge_id": "edge:534ce553aac2d887909f4cec2a07e21a9354a5bd78a85e05fb9c70d72d7312d9",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "page:https://www.napawineproject.com/hensel-west-wine/",
+     "name": "Hensel West Wine (Napa Wine Project)",
+     "path": "graph/web_page/page-https-www-napawineproject-com-hensel-west-wine-9bd644bd.json",
+     "edge_id": "edge:24251fccf6d91357fa5a7d6bc03d5041a7e761dae90e34c19f071fa9a40c175b",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:7200edb0b2697398dc02e9b71bcb85e58b7fd4b38062f72570b3a761a622542e",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

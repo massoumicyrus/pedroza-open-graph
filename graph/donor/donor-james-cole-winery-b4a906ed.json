@@ -1,0 +1,98 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:james-cole-winery",
+ "type": "donor",
+ "name": "James Cole Winery",
+ "md": "graph/donor/donor-james-cole-winery-b4a906ed.md",
+ "json": "graph/donor/donor-james-cole-winery-b4a906ed.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-james-cole-winery-b4a906ed.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:james-cole-winery",
+  "kind": "donor",
+  "name": "James Cole Winery",
+  "props": {
+   "note": "County committee donor; printed forms: James Cole Winery"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:849",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:e01b3a723f451e3e0ef6ad82247a72ca28676c3a8d3ce4fbaa8a03352a3466bc",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:d9162dc39e0f345ec1ea9d346e52ee7af2dc2fd4fdf8a77bdcad8440acb26297",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:fdd512512ca39b0e0d5290c627c0ed440c4562db13e7494b3e5404ec74b4ea73",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "temporal_proximity_90d": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "dec-2021-12-14-napa-21-1269",
+     "name": "PUBLIC HEARING 2:00 P.M. - 2 Hours (Walt Ranch Appeal) Consideration and possible action regarding an appeal filed by Center for Biological Diversity (Appellant",
+     "path": "graph/decision/dec-2021-12-14-napa-21-1269-20117cc5.json",
+     "edge_id": "edge:d7f78f4aca39daa179d958e814f80efde41eacdc3757ade0dcd5c8f274720427",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision:poppy-refi-2021-10-12",
+     "name": "Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 (332 Troon)",
+     "path": "graph/decision/decision-poppy-refi-2021-10-12-76e190f1.json",
+     "edge_id": "edge:c2fb40590f1f43bd2b9518282d19b4a57e85551be961fe452be5a1549f701f95",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:33e450047851b6b8d5ec43c85dfe989ddfd4bc730baea5433f7ceee116bf9755",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/0f/fact-sha256-33e450047851b6b8d5ec43c85dfe989ddfd4bc730baea543-0ffe14e9.json",
+     "edge_id": "edge:da494d580c78c756b8dbe709d33b4b4694eb4a52b079b2cb8539def64a3e4545",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

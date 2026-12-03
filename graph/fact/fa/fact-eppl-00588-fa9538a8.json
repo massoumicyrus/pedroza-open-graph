@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00588",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/fa/fact-eppl-00588-fa9538a8.md",
+ "json": "graph/fact/fa/fact-eppl-00588-fa9538a8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/fa/fact-eppl-00588-fa9538a8.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00588",
+  "name": "officer_of",
+  "observed_at": "1982-10-14",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8949",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:spottswoode-winery",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0353 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/spottswoode-winery-inc.h",
+  "subject": "person:elizabeth-novak",
+  "text": "company:spottswoode-winery",
+  "type": "fact",
+  "value": {
+   "date": "1982-10-14",
+   "grade": "SOURCED",
+   "id": "EPPL-00588",
+   "object": "company:spottswoode-winery",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0353 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/spottswoode-winery-inc.h",
+   "subject": "person:elizabeth-novak"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:elizabeth-novak",
+     "name": "Elizabeth Novak",
+     "path": "graph/person/e5/person-elizabeth-novak-e55289af.json",
+     "edge_id": "edge:9fcd4045446580cf7ab9c5fbd757de0bd17ce3ef791df1095ac21b97b726743a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

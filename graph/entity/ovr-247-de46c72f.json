@@ -1,0 +1,70 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "OVR-247",
+ "type": "entity",
+ "name": "OVR-247",
+ "md": "graph/entity/ovr-247-de46c72f.md",
+ "json": "graph/entity/ovr-247-de46c72f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/entity/ovr-247-de46c72f.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "OVR-247",
+  "kind": "entity",
+  "name": "OVR-247",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6794",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "entity",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "State Water Board",
+     "name": "State Water Board",
+     "path": "graph/entity/state-water-board-e73912ab.json",
+     "edge_id": "edge:a60cd5fcbe7f5cf669e2d58398e4151bdb8f0ff94c1e75b0f3ca4e6486d8e19f",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EOVR-F0506",
+     "name": "holds_role",
+     "path": "graph/fact/23/fact-eovr-f0506-23c7114a.json",
+     "edge_id": "edge:49bf75bbcc86db89b0d548301c535ec443619f849e7dcebc8d12dc362a89b0ec",
+     "evidence_status": "INVENTORY-VERIFIED-2026-11-14"
+    },
+    {
+     "id": "fact:EOVR-F0507",
+     "name": "published_intake_route",
+     "path": "graph/fact/42/fact-eovr-f0507-42f0d468.json",
+     "edge_id": "edge:e5983b403616586f7ee8ef130c8ceb03deb420aac81b3ee5f51546024e4da411",
+     "evidence_status": "INVENTORY-VERIFIED-2026-11-14"
+    },
+    {
+     "id": "fact:R2EOVR-00032",
+     "name": "holds_role",
+     "path": "graph/fact/b0/fact-r2eovr-00032-b0209cf4.json",
+     "edge_id": "edge:b0a2ad2c55e2fa311be06943f0f99a0f4ec5ce5a1c2e0dd4268f47baee5e0e44",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ }
+}

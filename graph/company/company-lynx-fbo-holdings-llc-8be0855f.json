@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-lynx-fbo-holdings-llc",
+ "type": "company",
+ "name": "Lynx FBO Holdings, LLC",
+ "md": "graph/company/company-lynx-fbo-holdings-llc-8be0855f.md",
+ "json": "graph/company/company-lynx-fbo-holdings-llc-8be0855f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-lynx-fbo-holdings-llc-8be0855f.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company-lynx-fbo-holdings-llc",
+  "kind": "company",
+  "name": "Lynx FBO Holdings, LLC",
+  "props": {
+   "note": "Lynx platform holding company; Transferor in FCC transfer-of-control application 0009744092 (Nov 15, 2021) for NJC radio license WQQB433 to KKR Apple Holdings Corporation.",
+   "sources": [
+    "lanes/laneD-donations-decisions.md §5 fact 2 (FCC DOC-378125A1)"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1539",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "platform_holding_company_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "donor:lynx-fbo-operating-llc",
+     "name": "Lynx FBO Operating LLC",
+     "path": "graph/donor/donor-lynx-fbo-operating-llc-1ac957b5.json",
+     "edge_id": "edge:43dc3a5c09d0b49a75d9d0234861b1eef35d49cf388217a4b50e0df80ee43ea3",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "transferred_fcc_license_control_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-kkr-apple-holdings-corporation",
+     "name": "KKR Apple Holdings Corporation",
+     "path": "graph/company/company-kkr-apple-holdings-corporation-bc9b0ca7.json",
+     "edge_id": "edge:bf8b4a0b4dc9a7a7a8c81d0bcd1ea2bdb379ec8186049eef1f518207554dea30",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00301",
+     "name": "abc_license_search",
+     "path": "graph/fact/40/fact-vm16-lanea-00301-4042fb5e.json",
+     "edge_id": "edge:37fb805e5282904c5d7d039fd35b70c0b43989b6cc80a9270c1e67f27824b501",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

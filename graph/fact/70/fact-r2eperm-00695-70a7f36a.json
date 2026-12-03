@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00695",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/70/fact-r2eperm-00695-70a7f36a.md",
+ "json": "graph/fact/70/fact-r2eperm-00695-70a7f36a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/70/fact-r2eperm-00695-70a7f36a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00695",
+  "name": "calag_site_latest_record",
+  "observed_at": "2025-01-01",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13343",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 11B-3 RANCH 117; permit 2801423; permittee NAPA SELECT VINEYARD SERVICES INC.; permit_yr 2025; status Revised; version 2; effective 2025-01-01; expiry 2025-12-31; reported size 46 ACRES; geometry calc_acres 46.57372071; crop GRAPE, WINE; location 1979 GREENWOOD AVE; permit_num_site_id 280142311B-3; pk_permit 1244456; pk_site_id 13771456; version rows in service for this site: 18",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801423' AND site_id='11B-3' (latest of 18 version rows, live fetch 2026-11-16)",
+  "subject": "site:11B-3-RANCH-117",
+  "text": "site 11B-3 RANCH 117; permit 2801423; permittee NAPA SELECT VINEYARD SERVICES INC.; permit_yr 2025; status Revised; version 2; effective 2025-01-01; expiry 2025-12-31; reported size 46 ACRES; geometry calc_acres 46.57372071; crop GRAPE, WINE; location 1979 GREENWOOD AVE; permit_num_site_id 280142311B-3; pk_permit 1244456; pk_site_id 13771456; version rows in service for this site: 18",
+  "type": "fact",
+  "value": {
+   "date": "2025-01-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00695",
+   "object": "site 11B-3 RANCH 117; permit 2801423; permittee NAPA SELECT VINEYARD SERVICES INC.; permit_yr 2025; status Revised; version 2; effective 2025-01-01; expiry 2025-12-31; reported size 46 ACRES; geometry calc_acres 46.57372071; crop GRAPE, WINE; location 1979 GREENWOOD AVE; permit_num_site_id 280142311B-3; pk_permit 1244456; pk_site_id 13771456; version rows in service for this site: 18",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801423' AND site_id='11B-3' (latest of 18 version rows, live fetch 2026-11-16)",
+   "subject": "site:11B-3-RANCH-117"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:11B-3-RANCH-117",
+     "name": "site:11B-3-RANCH-117",
+     "path": "graph/site/site-11b-3-ranch-117-eb51424d.json",
+     "edge_id": "edge:ede7457ea4a81b4009e2e0184068332de30ebc2323a7630d9ea72fd533fcec0d",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

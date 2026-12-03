@@ -1,0 +1,164 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "facility:mountain-peak-winery",
+ "type": "facility",
+ "name": "Mountain Peak Winery",
+ "md": "graph/facility/facility-mountain-peak-winery-6a296d32.md",
+ "json": "graph/facility/facility-mountain-peak-winery-6a296d32.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/facility/facility-mountain-peak-winery-6a296d32.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "facility:mountain-peak-winery",
+  "kind": "facility",
+  "name": "Mountain Peak Winery",
+  "props": {
+   "appearances_stories": "3",
+   "props": {
+    "aliases": [
+     "Mountain Peak Vineyards, LLC"
+    ],
+    "branch_ids": [
+     "B5-063"
+    ],
+    "degree_out": [
+     {
+      "name": "Mountain Peak Vineyards, LLC",
+      "rel": "applicant company",
+      "source_url": "http://services.countyofnapa.org/AgendaNetDocs/Agendas/PlanningAgenda/10-19-2016/Agenda.pdf"
+     },
+     {
+      "name": "Steven Rea",
+      "rel": "applicant / property owner contact of record",
+      "source_url": "https://services.countyofnapa.org/AgendaNetDocs/Agendas/PlanningAgenda/1-4-2017/Agenda.pdf"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Proposed 100,000 gallon/year winery at 3265 Soda Canyon Road, Napa (APN 032-500-033); use permit approved Jan 4, 2017 and upheld Aug 22, 2017; approval set aside by Napa Superior Court writ; the Board of Supervisors rescinded the permit Nov 8, 2022",
+      "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=6349205&GUID=37CC0505-1D64-43E0-A357-7AFFEB0BF242&Options=&Search=&FullText=1"
+     }
+    ],
+    "links": [
+     {
+      "title": "Napa County Planning Commission agenda, Oct 19, 2016 — Mountain Peak Winery / Mountain Peak Vineyards, LLC, Use Permit P13-00320-UP",
+      "type": "project_record",
+      "url": "http://services.countyofnapa.org/AgendaNetDocs/Agendas/PlanningAgenda/10-19-2016/Agenda.pdf"
+     },
+     {
+      "title": "Napa County Planning Commission agenda, Jan 4, 2017 — Mountain Peak Winery (applicant/property owner contact: Steven Rea)",
+      "type": "project_record",
+      "url": "https://services.countyofnapa.org/AgendaNetDocs/Agendas/PlanningAgenda/1-4-2017/Agenda.pdf"
+     },
+     {
+      "title": "Legistar File 22-1943 — Mountain Peak Winery: compliance with Superior Court writ of mandate (permit set aside)",
+      "type": "project_record",
+      "url": "https://napa.legistar.com/LegislationDetail.aspx?ID=6349205&GUID=37CC0505-1D64-43E0-A357-7AFFEB0BF242&Options=&Search=&FullText=1"
+     },
+     {
+      "title": "Soda Canyon Road — Mountain Peak Winery project archive",
+      "type": "other",
+      "url": "https://sodacanyonroad.org/forum.php?t=1"
+     }
+    ],
+    "searches": [
+     "Mountain Peak Winery Napa County use permit Atlas Peak Jason Stephens EIR"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:124",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "facility",
+  "visibility": "public"
+ },
+ "out": {
+  "applicant / property owner contact of record": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:rea-steven",
+     "name": "Rea, Steven",
+     "path": "graph/person/2e/person-rea-steven-2eba4003.json",
+     "edge_id": "edge:6b0fc9f5723c04e3022d671d61ecf38f498499366f070e7c382f2b8937c9090f",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "applicant company": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "mountain-peak-vineyards-llc",
+     "name": "Mountain Peak Vineyards, LLC",
+     "path": "graph/organization/af/mountain-peak-vineyards-llc-af7228cf.json",
+     "edge_id": "edge:3c667609b804e15c401970409ed1bb281873705bd17b46c72cf1f9cf5a1ec379",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:R2EPRESS-00005",
+     "name": "bos_vote_press_reported",
+     "path": "graph/fact/0c/fact-r2epress-00005-0c981bee.json",
+     "edge_id": "edge:e62fbb9500515280d9eac7856f191ca5b9db165fe8675678c4148779b7959ebd",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "benefited_from": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "matter:2021-05-18-21-275-3eb0bb43",
+     "name": "matter:2021-05-18-21-275-3eb0bb43",
+     "path": "graph/matter/95/matter-2021-05-18-21-275-3eb0bb43-9515643a.json",
+     "edge_id": "edge:efc57a51238320338912b8e218b6380e7b72e76ec98867be4565e1670bd331a6",
+     "evidence_status": "researched"
+    },
+    {
+     "id": "matter:2021-07-13-21-576-f3ba51d1",
+     "name": "matter:2021-07-13-21-576-f3ba51d1",
+     "path": "graph/matter/85/matter-2021-07-13-21-576-f3ba51d1-853ff09a.json",
+     "edge_id": "edge:77fc09015fcecedc6f3620d301f86bd5d718e4c9b5af4632ffe86f847abca1d9",
+     "evidence_status": "researched"
+    },
+    {
+     "id": "matter:2022-11-08-22-1943-fd9e3a0b",
+     "name": "matter:2022-11-08-22-1943-fd9e3a0b",
+     "path": "graph/matter/da/matter-2022-11-08-22-1943-fd9e3a0b-da17671d.json",
+     "edge_id": "edge:6e658ab58fa872231d340b86c81ca7f3832b383a83061ab1b304d6675036c14a",
+     "evidence_status": "researched"
+    }
+   ]
+  },
+  "voted_to_uphold_use_permit_press_reported": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9d438756c684ca0cef9fd7e3db51b0f34d4b5c8431e75c8fa160723ee3ccd7a7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

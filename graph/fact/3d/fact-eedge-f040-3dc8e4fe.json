@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EEDGE-F040",
+ "type": "fact",
+ "name": "paid_vendor",
+ "md": "graph/fact/3d/fact-eedge-f040-3dc8e4fe.md",
+ "json": "graph/fact/3d/fact-eedge-f040-3dc8e4fe.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/3d/fact-eedge-f040-3dc8e4fe.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY (filed Schedule E census)",
+  "id": "fact:EEDGE-F040",
+  "name": "paid_vendor",
+  "observed_at": "2022",
+  "predicate": "paid_vendor",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2164",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "org:e-fundraising-connections",
+  "src": "graph/inbox/murray-06/network.tsv | murray-06 network.tsv §9.2 census",
+  "subject": "committee:1454118",
+  "text": "org:e-fundraising-connections",
+  "type": "fact",
+  "value": {
+   "date": "2022",
+   "grade": "PRIMARY (filed Schedule E census)",
+   "id": "EEDGE-F040",
+   "object": "org:e-fundraising-connections",
+   "predicate": "paid_vendor",
+   "source": "graph/inbox/murray-06/network.tsv | murray-06 network.tsv §9.2 census",
+   "subject": "committee:napa-residents-against-recalling-pedroza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:408cd63e11c05fb4a28116d609737ccceca8d02df1eb0a4ead71a586580974b1",
+     "evidence_status": "PRIMARY (filed Schedule E census)"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

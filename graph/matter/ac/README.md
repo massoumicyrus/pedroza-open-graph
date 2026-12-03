@@ -1,0 +1,45 @@
+# matter, group ac
+
+41 objects.
+
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2017-09-12-9a-e98c944a-ac9f3143.md) `matter:2017-09-12-9a-e98c944a`
+- [Agreement for Fire Station No. 5 Architectural and Engineering Design Services](matter-2014-03-04-hist-10006-1993c4bb-aca6861e.md) `matter:2014-03-04-hist-10006-1993c4bb`
+- [Approve a Budget Amendment to fund the “Juvenile Justice Center (JJC) Security System Maintenance Project.” (Fiscal Impact: $150,000 Expense; Capital Projects F](matter-2024-05-21-24-768-3f436b68-ac57c1a5.md) `matter:2024-05-21-24-768-3f436b68`
+- [Approve and authorize out of state travel for Supervisors Ryan Gregory and Anne Cottrell to attend the National Association of Counties (NACo) Annual Legislativ](matter-2024-02-06-24-143-c5658244-acda9408.md) `matter:2024-02-06-24-143-c5658244`
+- [Approve minutes from the October 22, 2024 meeting.](matter-2024-11-26-24-1958-50b23442-ac5d30a9.md) `matter:2024-11-26-24-1958-50b23442`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-06-21-6a-b530775b-ac113e2b.md) `matter:2016-06-21-6a-b530775b`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code section 54956.9(d)(1)) Name of case: Claremont Canyon Conservancy, et al. v. The Regents of](matter-2022-11-08-22-2070-568c4970-ac5319e0.md) `matter:2022-11-08-22-2070-568c4970`
+- [CONSENT ITEMS](matter-2021-12-14-x-13899fc6-ac2fe851.md) `matter:2021-12-14-x-13899fc6`
+- [County Executive Officer requests adoption of a resolution designating certain emergency interim successors for each member of the Board of Supervisors pursuant](matter-2015-05-12-6j-fe7e453f-ac869c3e.md) `matter:2015-05-12-6j-fe7e453f`
+- [County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, for Boar](matter-2022-02-08-22-280-97a283fa-acad3804.md) `matter:2022-02-08-22-280-97a283fa`
+- [County Executive Officer requests five (5) reappointments to the Napa County Airport Advisory Commission with the terms of office to commence immediately and ex](matter-2015-12-15-6y-cc1d07d4-ac58562e.md) `matter:2015-12-15-6y-cc1d07d4`
+- [County Executive Officer/Director of Emergency Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 190210B wi](matter-2021-09-14-21-787-8747de28-ace94549.md) `matter:2021-09-14-21-787-8747de28`
+- [County Executive Officer/Director of Emergency Services requests the following actions regarding the 2020 Emergency Management Performance grant funding: 1. App](matter-2022-06-07-22-1149-4ae2313a-acb6faa0.md) `matter:2022-06-07-22-1149-4ae2313a`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Revenue Agreement No. 200130B with the Cal](matter-2021-05-18-21-180-b5199b10-acb42c86.md) `matter:2021-05-18-21-180-b5199b10`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the Acceptance of Initial Real-Time Allotment with the Califo](matter-2018-04-10-6n-8eb4ac20-ac87c514.md) `matter:2018-04-10-6n-8eb4ac20`
+- [Director of Housing and Homeless Services requests the following actions: 1. Acceptance of funding in the amount of $23,130 for one hundred and twenty (120) mat](matter-2022-05-03-22-744-23d38049-ac0393f9.md) `matter:2022-05-03-22-744-23d38049`
+- [Director of Human Resources requests adoption of a resolution amending Napa County Policy Manual Part I: Section 37C-3, Management Compensation Plan - Managemen](matter-2021-05-04-21-191-cd63df44-ac0cfb1a.md) `matter:2021-05-04-21-191-cd63df44`
+- [Director of Public Works requests the adoption of resolution accepting $800,000 from the State Water Resources Control Board and authorizing the Director of Pub](matter-2021-05-04-21-177-e1bfb972-ac7048ef.md) `matter:2021-05-04-21-177-e1bfb972`
+- [District Manager requests the Board of Directors approve and authorize the following items for the Chair to sign: 1. Adoption of a Resolution Electing to Become](matter-2021-10-05-21-876-792f3cc3-acf51eb0.md) `matter:2021-10-05-21-876-792f3cc3`
+- [Interviews and Appointments to the Planning Commission](matter-2013-12-17-hist-9923-35c820c0-ace5437a.md) `matter:2013-12-17-hist-9923-35c820c0`
+- [MANAGER'S REPORT DISCUSSION AND POSSIBLE ACTION: Manager to provide an update on the status of current activities.](matter-2023-10-16-23-1745-a92db399-accae925.md) `matter:2023-10-16-23-1745-a92db399`
+- [matter:2015-04-07-6j-8c24b459](matter-2015-04-07-6j-8c24b459-ac854d9e.md) `matter:2015-04-07-6j-8c24b459`
+- [matter:2017-01-31-11A](matter-2017-01-31-11a-ac132feb.md) `matter:2017-01-31-11A`
+- [matter:2018-01-23-10A](matter-2018-01-23-10a-acac890f.md) `matter:2018-01-23-10A`
+- [matter:2018-02-27-11B](matter-2018-02-27-11b-ac6a1a40.md) `matter:2018-02-27-11B`
+- [matter:2018-02-27-6N](matter-2018-02-27-6n-acf1364d.md) `matter:2018-02-27-6N`
+- [matter:2018-03-20-6E](matter-2018-03-20-6e-acee2175.md) `matter:2018-03-20-6E`
+- [matter:2018-09-18-6C](matter-2018-09-18-6c-ac8e70f4.md) `matter:2018-09-18-6C`
+- [matter:2019-04-23-6f-503fddcb](matter-2019-04-23-6f-503fddcb-acba80a3.md) `matter:2019-04-23-6f-503fddcb`
+- [matter:2023-01-10-22-2194-9fa6a9d9](matter-2023-01-10-22-2194-9fa6a9d9-ac7ceb72.md) `matter:2023-01-10-22-2194-9fa6a9d9`
+- [matter:2023-06-27-23-1060](matter-2023-06-27-23-1060-ac04900b.md) `matter:2023-06-27-23-1060`
+- [matter:2024-06-25-24-1023](matter-2024-06-25-24-1023-ac535cb8.md) `matter:2024-06-25-24-1023`
+- [matter:2024-10-22-24-1714-7b453444](matter-2024-10-22-24-1714-7b453444-ace7fefd.md) `matter:2024-10-22-24-1714-7b453444`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2015-05-05-15b-924b65a4-ac6db522.md) `matter:2015-05-05-15b-924b65a4`
+- [PUBLIC HEARING 2:00 PM - 5 minutes (Benjamin Ranch Winery) Consideration and possible action regarding an appeal filed by Michael Honig/Keep Rutherford Rural (A](matter-2021-09-14-21-669-2ef7822d-acf3fea1.md) `matter:2021-09-14-21-669-2ef7822d`
+- [PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the Silverado Community Services District for Fi](matter-2022-06-21-22-1144-8951eb4b-ac6482f3.md) `matter:2022-06-21-22-1144-8951eb4b`
+- [Recess to the Board of Equalization meeting (See BOE Agenda).](matter-2015-05-19-9a-ff32f587-aca2d6a4.md) `matter:2015-05-19-9a-ff32f587`
+- [Second reading and adoption of an ordinance for Organic Waste Recycling and Food Recovery regarding Senate Bill 1383 (also known as Mandatory Organic Waste Disp](matter-2021-12-14-21-1347-c8e093a5-ac8056d2.md) `matter:2021-12-14-21-1347-c8e093a5`
+- [SET MATTER 11:00 AM Dr. Robert Eyler, Sonoma State University Economist, will provide the Board an update on the economic outlook for Napa County.](matter-2022-01-11-21-1318-cbf28552-ac7e84d8.md) `matter:2022-01-11-21-1318-cbf28552`
+- [SET MATTER 9:30 AM - 20 Minutes (PG&E) Pacific Gas & Electric representatives will provide an update on vegetation management activities in Napa County.](matter-2021-12-07-21-1297-b2f05a51-ac264f1c.md) `matter:2021-12-07-21-1297-b2f05a51`
+- [Water Meter Purchases from National Meter and Automation](matter-2013-06-18-hist-8842-31b01454-ac99702c.md) `matter:2013-06-18-hist-8842-31b01454`

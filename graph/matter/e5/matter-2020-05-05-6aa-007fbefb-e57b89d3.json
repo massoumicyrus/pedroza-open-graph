@@ -1,0 +1,112 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-05-05-6aa-007fbefb",
+ "type": "matter",
+ "name": "County Executive Officer requests appointment of the following applicant to serve on the Napa County Planning Commission with the term of office to commence imm",
+ "md": "graph/matter/e5/matter-2020-05-05-6aa-007fbefb-e57b89d3.md",
+ "json": "graph/matter/e5/matter-2020-05-05-6aa-007fbefb-e57b89d3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/e5/matter-2020-05-05-6aa-007fbefb-e57b89d3.json",
+ "aliases": [
+  "matter:2020-05-05-6AA"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-05-05-6aa-007fbefb",
+  "kind": "matter",
+  "name": "County Executive Officer requests appointment of the following applicant to serve on the Napa County Planning Commission with the term of office to commence immediately and run coterminous with the te",
+  "props": {
+   "body": "lane3-bos-2019-2020.jsonl",
+   "date": "2020-05-05",
+   "file": "6AA",
+   "merged_alias_ids": [
+    "matter:2020-05-05-6AA"
+   ],
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4563"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15169",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:038a6415111b2522a41cdaa8210e299004ea92bb4ded3a7e5970924f4d8d1e4c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05120",
+     "name": "board_action_recorded",
+     "path": "graph/fact/c7/fact-r2evote-05120-c7d934c4.json",
+     "edge_id": "edge:5a80cc54f31d1632773d1752d15d153b43c7356934c88c6ef6beb89928cec293",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05121",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/33/fact-r2evote-05121-3309560e.json",
+     "edge_id": "edge:30e8ab9a72850f26d06ff227d44f4571b27699f5f8d0f47126e5510fc292d5c3",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:63130f65ad8b2bcb6bfe32a77db09162c000f8cc14f316e6bce8a73a225356fa",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:9c7beeb9906577be5caf4f827edd75ea75d40d871419e0ca530959674de5a2cd",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:fd32f3bb2943b21f30e1f8e4acbded7f4a31e13110ca0b4b4e9e3d41a09454a0",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

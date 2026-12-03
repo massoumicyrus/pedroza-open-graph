@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-lynx-fbo-enterprise-llc",
+ "type": "company",
+ "name": "Lynx FBO Enterprise, LLC",
+ "md": "graph/company/company-lynx-fbo-enterprise-llc-dcf80546.md",
+ "json": "graph/company/company-lynx-fbo-enterprise-llc-dcf80546.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-lynx-fbo-enterprise-llc-dcf80546.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company-lynx-fbo-enterprise-llc",
+  "kind": "company",
+  "name": "Lynx FBO Enterprise, LLC",
+  "props": {
+   "note": "Delaware LLC, DE #6852335, agent The Corporation Trust Company; acquisition vehicle that bought Corporate Airpark Inc. effective Jun 5, 2018; County's closed-session counterparty (APN 057-050-009); never a donor.",
+   "sources": [
+    "round2/08-airport/laneB-entities.md §1.3"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1538",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "acquired_stock_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-corporate-airpark-inc",
+     "name": "Corporate Airpark Inc.",
+     "path": "graph/company/company-corporate-airpark-inc-18f5631b.json",
+     "edge_id": "edge:8486dc04b804e55b89bb8d9357451d1466b2ac4a19a918682220cab6de359fd7",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00300",
+     "name": "abc_license_search",
+     "path": "graph/fact/6d/fact-vm16-lanea-00300-6d56ba6b.json",
+     "edge_id": "edge:3bf898db43c4fc7d8e735ea4a361c464f1a8947a39cecbe30545b4dbe3c1b5b4",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "owns_platform": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:sterling-group",
+     "name": "The Sterling Group",
+     "path": "graph/organization/cf/org-sterling-group-cf3f71a6.json",
+     "edge_id": "edge:120e009d916500cef75457ca34ca7b44fb51fa6054e10f0666741a39ed006072",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

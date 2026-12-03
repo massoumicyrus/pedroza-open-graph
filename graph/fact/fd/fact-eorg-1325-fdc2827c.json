@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1325",
+ "type": "fact",
+ "name": "agent_address",
+ "md": "graph/fact/fd/fact-eorg-1325-fdc2827c.md",
+ "json": "graph/fact/fd/fact-eorg-1325-fdc2827c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/fd/fact-eorg-1325-fdc2827c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1325",
+  "name": "agent_address",
+  "observed_at": "",
+  "predicate": "agent_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5935",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "3048 SUNFLOWER STREET, THOUSAND OAKS, CA, 91360",
+  "src": "https://www.bizapedia.com/aviation-management-consulting-group-inc.html | objects.jsonl id=company-amcg props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company-amcg",
+  "text": "3048 SUNFLOWER STREET, THOUSAND OAKS, CA, 91360",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1325",
+   "object": "3048 SUNFLOWER STREET, THOUSAND OAKS, CA, 91360",
+   "predicate": "agent_address",
+   "source": "https://www.bizapedia.com/aviation-management-consulting-group-inc.html | objects.jsonl id=company-amcg props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company-amcg"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-amcg",
+     "name": "Aviation Management Consulting Group, Inc. (AMCG)",
+     "path": "graph/company/company-amcg-77e59b95.json",
+     "edge_id": "edge:f1eb9cfcdd4267bf4e023a36d68bac0f3f7974030d79c3a0e3ed70b829a3113a",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1006",
+ "type": "fact",
+ "name": "formation_date",
+ "md": "graph/fact/d1/fact-eorg-1006-d17a70a4.md",
+ "json": "graph/fact/d1/fact-eorg-1006-d17a70a4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/d1/fact-eorg-1006-d17a70a4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1006",
+  "name": "formation_date",
+  "observed_at": "1999-07-30",
+  "predicate": "formation_date",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5616",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1999-07-30",
+  "src": "https://www.bizapedia.com/pestoni-brothers-llc.html | objects.jsonl id=company:pestoni-brothers-llc props.sos_* (match=FOUND)",
+  "subject": "company:pestoni-brothers-llc",
+  "text": "1999-07-30",
+  "type": "fact",
+  "value": {
+   "date": "1999-07-30",
+   "grade": "LEAD",
+   "id": "EORG-1006",
+   "object": "1999-07-30",
+   "predicate": "formation_date",
+   "source": "https://www.bizapedia.com/pestoni-brothers-llc.html | objects.jsonl id=company:pestoni-brothers-llc props.sos_* (match=FOUND)",
+   "subject": "company:pestoni-brothers-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:pestoni-brothers-llc",
+     "name": "Pestoni Brothers, LLC",
+     "path": "graph/company/company-pestoni-brothers-llc-2140b37a.json",
+     "edge_id": "edge:93f74d7ff2760c02476f25ed8e2ef270e3e7a081ece41229367f2c1477a2026e",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

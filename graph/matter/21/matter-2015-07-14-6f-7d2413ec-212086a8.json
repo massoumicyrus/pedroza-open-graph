@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-6f-7d2413ec",
+ "type": "matter",
+ "name": "Agricultural Commissioner/Sealer of Weights & Measures requests approval of and authorization for the Chair to sign the renewal of the following revenue agreeme",
+ "md": "graph/matter/21/matter-2015-07-14-6f-7d2413ec-212086a8.md",
+ "json": "graph/matter/21/matter-2015-07-14-6f-7d2413ec-212086a8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/21/matter-2015-07-14-6f-7d2413ec-212086a8.json",
+ "aliases": [
+  "matter:2015-07-14-6F"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-6f-7d2413ec",
+  "kind": "matter",
+  "name": "Agricultural Commissioner/Sealer of Weights & Measures requests approval of and authorization for the Chair to sign the renewal of the following revenue agreements: 1. Agreement No.",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "6F",
+   "merged_alias_ids": [
+    "matter:2015-07-14-6F"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12992",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:fe623b003bebaa61fa12e853077a377f40a98a654e00fcc61d10ca3645e95c7f",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00225",
+     "name": "board_action_recorded",
+     "path": "graph/fact/e8/fact-r2evote-00225-e8d6c4f4.json",
+     "edge_id": "edge:e16f5dbd777ce589ecc30f19648959c2d2548492994de8de4593ec4ba65e3554",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00226",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/fc/fact-r2evote-00226-fc56d504.json",
+     "edge_id": "edge:f550920ce271f8a39c3d79fe81893eb4773ff1a0120650ad2b52247b130cae76",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:5a34b2e640dcf0a5620d943f216ea19baa463cb22c344fdd0ed11bc94dd7d19a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9c33c7e4c0ca5eb002829f4783b158076f246438576843fd0a0aba6fb70ba5ee",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:thomas-doyle",
+ "type": "person",
+ "name": "Thomas Doyle",
+ "md": "graph/person/a0/person-thomas-doyle-a0292317.md",
+ "json": "graph/person/a0/person-thomas-doyle-a0292317.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/a0/person-thomas-doyle-a0292317.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:thomas-doyle",
+  "kind": "person",
+  "name": "Thomas Doyle",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10021",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:friends-of-communicare",
+     "name": "Friends of CommuniCare Health Centers",
+     "path": "graph/organization/46/org-friends-of-communicare-46678897.json",
+     "edge_id": "edge:5581b5abc8f46b86af687599365d57d9b9c2ada62924d4c24bc7250d3cf4a4de",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01407",
+     "name": "officer_of",
+     "path": "graph/fact/92/fact-eppl-01407-928f44c0.json",
+     "edge_id": "edge:97086cbc7fac1893156fb32ae1fbecdf1ef82512c3f083139be5988f73549e6c",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01408",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/f1/fact-eppl-01408-f18fbba5.json",
+     "edge_id": "edge:68aa79e75d8d1db82d01eb84e5bd9e6981ddcd1e53f5738ef4c10175044895d2",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2120",
+     "name": "officer_of",
+     "path": "graph/fact/92/fact-f-s2120-92148213.json",
+     "edge_id": "edge:a5d9bc43443b97b8ddcd795e862ed610b935c065b13ee769aa2f723b73ce266d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

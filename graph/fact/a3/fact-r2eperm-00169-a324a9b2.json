@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00169",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/a3/fact-r2eperm-00169-a324a9b2.md",
+ "json": "graph/fact/a3/fact-r2eperm-00169-a324a9b2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a3/fact-r2eperm-00169-a324a9b2.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00169",
+  "name": "calag_site_latest_record",
+  "observed_at": "2025-03-24",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12817",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 5F-1 TEN EIGHTY VINEYARDS; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2025; status Revised; version 2; effective 2025-03-24; expiry 2025-12-31; reported size 3 ACRES; geometry calc_acres 3.04622305; crop GRAPE, WINE; location 1080 WOODEN VALLEY CROSSROAD; permit_num_site_id 28001915F-1; pk_permit 1249514; pk_site_id 13838512; version rows in service for this site: 17",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191' AND site_id='5F-1' (latest of 17 version rows, live fetch 2026-11-16)",
+  "subject": "site:5F-1-TEN-EIGHTY-VINEYARDS",
+  "text": "site 5F-1 TEN EIGHTY VINEYARDS; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2025; status Revised; version 2; effective 2025-03-24; expiry 2025-12-31; reported size 3 ACRES; geometry calc_acres 3.04622305; crop GRAPE, WINE; location 1080 WOODEN VALLEY CROSSROAD; permit_num_site_id 28001915F-1; pk_permit 1249514; pk_site_id 13838512; version rows in service for this site: 17",
+  "type": "fact",
+  "value": {
+   "date": "2025-03-24",
+   "grade": "RECORD",
+   "id": "R2EPERM-00169",
+   "object": "site 5F-1 TEN EIGHTY VINEYARDS; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2025; status Revised; version 2; effective 2025-03-24; expiry 2025-12-31; reported size 3 ACRES; geometry calc_acres 3.04622305; crop GRAPE, WINE; location 1080 WOODEN VALLEY CROSSROAD; permit_num_site_id 28001915F-1; pk_permit 1249514; pk_site_id 13838512; version rows in service for this site: 17",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191' AND site_id='5F-1' (latest of 17 version rows, live fetch 2026-11-16)",
+   "subject": "site:5F-1-TEN-EIGHTY-VINEYARDS"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:5F-1-TEN-EIGHTY-VINEYARDS",
+     "name": "site:5F-1-TEN-EIGHTY-VINEYARDS",
+     "path": "graph/site/site-5f-1-ten-eighty-vineyards-69a2e9c5.json",
+     "edge_id": "edge:baf09829dc7652b74980141300a946e614448ec5c2446f72716a7c2761bb2689",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

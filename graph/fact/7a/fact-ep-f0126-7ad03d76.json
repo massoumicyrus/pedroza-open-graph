@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0126",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/7a/fact-ep-f0126-7ad03d76.md",
+ "json": "graph/fact/7a/fact-ep-f0126-7ad03d76.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7a/fact-ep-f0126-7ad03d76.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0126",
+  "name": "press_story_published",
+  "observed_at": "2023-03-30",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10296",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Napa Valley Register published 'Napa County Supervisor Alfredo Pedroza won't face recall' (2023-03-30)",
+  "src": "https://napavalleyregister.com/news/local/govt-and-politics/napa-county-supervisor-alfredo-pedroza-wont-face-recall/article_450c2c38-a8cb-11ed-a17c-7716a748a211.html | MASTER-stories.tsv S082; Topic: Recall",
+  "subject": "matter:pedroza-recall-2022-23",
+  "text": "Napa Valley Register published 'Napa County Supervisor Alfredo Pedroza won't face recall' (2023-03-30)",
+  "type": "fact",
+  "value": {
+   "date": "2023-03-30",
+   "grade": "SOURCED",
+   "id": "EP-F0126",
+   "object": "Napa Valley Register published 'Napa County Supervisor Alfredo Pedroza won't face recall' (2023-03-30)",
+   "predicate": "press_story_published",
+   "source": "https://napavalleyregister.com/news/local/govt-and-politics/napa-county-supervisor-alfredo-pedroza-wont-face-recall/article_450c2c38-a8cb-11ed-a17c-7716a748a211.html | MASTER-stories.tsv S082; Topic: Recall",
+   "subject": "matter:pedroza-recall-2022-23"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:pedroza-recall-2022-23",
+     "name": "Recall of Supervisor Alfredo Pedroza (2022-2023)",
+     "path": "graph/recall_effort/matter-pedroza-recall-2022-23-1f6312db.json",
+     "edge_id": "edge:0e7501d8c6e0b5afd03a178cff3eabfbe9ae694edd60bc5bd7f5360246428fdf",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2013-08-06-hist-9181-7c493d86",
+ "type": "matter",
+ "name": "matter:2013-08-06-hist-9181-7c493d86",
+ "md": "graph/matter/21/matter-2013-08-06-hist-9181-7c493d86-2128238d.md",
+ "json": "graph/matter/21/matter-2013-08-06-hist-9181-7c493d86-2128238d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/21/matter-2013-08-06-hist-9181-7c493d86-2128238d.json",
+ "aliases": [
+  "dec-2013-08-06-napa-hist-9181"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2013-08-06-hist-9181-7c493d86",
+  "kind": "matter",
+  "name": "matter:2013-08-06-hist-9181-7c493d86",
+  "props": {
+   "action": "adopted",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [],
+   "body": "lane6-other-bodies.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2013-08-06",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "HIST-9181",
+   "flags": [],
+   "linked_entities": [
+    "Community Action Napa Valley"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2013-08-06-napa-hist-9181"
+   ],
+   "mover": "",
+   "notes": "matter status: Historical | Pedroza vote from City Council minutes (draft minutes PDF in Legistar), item 4D: Moved, seconded and carried (Mott/Sedgley) approval of the Consent Calendar with the exception of the Item 4G. — https://napacity.legistar1.com/napacity/attachments/7316.pdf",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napacity.legistar.com/MeetingDetail.aspx?ID=1415&GUID=9a6aa684-2be0-4f42-83f7-37505b8a90dd",
+   "vote_tally": "AYES: 5",
+   "why_included": [
+    "aye+decision+counterparty/amount/link",
+    "linked_entity:Community Action Napa Valley",
+    "non_bos_body_recorded_decision"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9255",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "entity-community-action-napa-valley",
+     "name": "Community Action Napa Valley",
+     "path": "graph/entity/entity-community-action-napa-valley-52fd5eb9.json",
+     "edge_id": "edge:e289c6de95409fbe11f72c589cebb21c7e2fdc1f0b2437f2528a03db8c108dd2",
+     "evidence_status": "title-verified"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:61bf3a15a03bd8882ccd0fba677658785dab198fc33196623f09c33dffc58268",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:612baf37d68ca20b707fa17b46534cdda46fcbecb6894661ca64d2d9f97239fd",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+# matter, group 73
+
+50 objects.
+
+- [2/4/2015 Director of Human Resources requests adoption of the following resolutions defining the County's implementation plan as it relates to the Patient Prote](matter-2015-01-06-6k-2187a71e-73b3d183.md) `matter:2015-01-06-6k-2187a71e`
+- [8:00 AM CLOSED SESSION PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: Napa County Fire Chief](matter-2021-09-28-21-905-0fc54e0b-73709c35.md) `matter:2021-09-28-21-905-0fc54e0b`
+- [9:20 AM Napa County Child Abuse Prevention Council (CAPC) to present their annual report for 2018 on the status of children and families in the community. COPE ](matter-2018-04-24-9c-d65ed2e0-733fb1d6.md) `matter:2018-04-24-9c-d65ed2e0`
+- [Adopt a Resolution approving the County’s Mental Health Services Act Fiscal Year 2024-2025 Annual Update to the Three-Year Plan for Fiscal Year 2023-2024 to Fis](matter-2024-10-15-24-1676-7891c5ac-73d1d5dd.md) `matter:2024-10-15-24-1676-7891c5ac`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests the following related to Budget Transfer No. AGC001 (4/5 vote required): Increase appropriatio](matter-2016-10-18-6k-0fe2be3a-73b7ed88.md) `matter:2016-10-18-6k-0fe2be3a`
+- [Approve a Budget Amendment to appropriate funding from SB-1 Non-Operating Special Revenue Fund, approve the Plans and Specifications for the “Berryessa Estates ](matter-2024-03-12-24-327-976b2aa6-73ccc5e3.md) `matter:2024-03-12-24-327-976b2aa6`
+- [Auditor-Controller requests acceptance of the internal audit quarterly monitoring report to the Napa County Housing Authority for the quarter ending December 31](matter-2023-05-16-23-0610-ae485f20-73c1449f.md) `matter:2023-05-16-23-0610-ae485f20`
+- [Auditor-Controller requests the adoption of a resolution establishing the fiscal year 2015-16 appropriation limit and estimated revenue subject to the limit for](matter-2015-09-22-6i-c7adf0a4-73cc65f1.md) `matter:2015-09-22-6i-c7adf0a4`
+- [California Emergency Management Agency Grant Award](matter-2013-04-02-hist-8554-6c2db7f0-732f90dc.md) `matter:2013-04-02-hist-8554-6c2db7f0`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representative: Heather Ruiz, Human Resources Director Employee Organizatio](matter-2016-06-07-15a-8b59dc15-73747058.md) `matter:2016-06-07-15a-8b59dc15`
+- [County Counsel and County Executive Officer/Director of Emergency Services request the affirmation of Resolution No. 2015-36 extending the Proclamation of Local](matter-2015-04-21-6m-3e948869-73710945.md) `matter:2015-04-21-6m-3e948869`
+- [County Executive Officer requests the following actions regarding the Homeless Action Plan, in compliance with the Homeless Housing, Assistance and Prevention R](matter-2022-05-03-22-341-ec989784-73b635a0.md) `matter:2022-05-03-22-341-ec989784`
+- [Director of Corrections requests the Board accept and instruct the Clerk of the Board to file the letter of expenditures of the Inmate Welfare Fund for Fiscal Y](matter-2020-11-10-6f-128ed9bc-73aa0caf.md) `matter:2020-11-10-6f-128ed9bc`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 3 to Revenue Agreement No. 220359](matter-2023-05-02-23-0597-a582e602-73d91880.md) `matter:2023-05-02-23-0597-a582e602`
+- [Director of Health and Human Services requests approval and authorization for the](matter-2016-05-24-6o-30b8f573-7362bb1b.md) `matter:2016-05-24-6o-30b8f573`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the California Mutual Aid County and Intra-Medical Health Reg](matter-2020-05-05-6h-2ff7ba9d-736d430d.md) `matter:2020-05-05-6h-2ff7ba9d`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No.](matter-2015-01-06-6b-c6894d13-738418a0.md) `matter:2015-01-06-6b-c6894d13`
+- [Director of Housing and Intergovernmental Affairs requests the following: 1. The Board receive a presentation by Supervisors Luce and Wagenknecht on Napa County](matter-2015-01-27-10c-ab72b544-73c3036e.md) `matter:2015-01-27-10c-ab72b544`
+- [Director of Public Works requests adoption of and authorization for the Chair to sign two resolutions: 1. Certifying to the State Department of Transportation, ](matter-2021-05-04-21-100-806e764e-7398642a.md) `matter:2021-05-04-21-100-806e764e`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-01-26-6i-4f030aed-73a568b8.md) `matter:2016-01-26-6i-4f030aed`
+- [Director of Public Works requests approval of and authorization for the Chair to sign a Certificate of Acceptance for an Avigation and Hazard Easement Deed from](matter-2023-10-10-23-1676-617bcc2e-73ac4a2f.md) `matter:2023-10-10-23-1676-617bcc2e`
+- [Director of Public Works requests approval of and authorization for the Chair to sign amendments to the following agreements for a new annual maximum of $25,000](matter-2023-11-07-23-1818-dfcf1967-7340094f.md) `matter:2023-11-07-23-1818-dfcf1967`
+- [Director of Public Works requests approval of Budget Transfer No. AIR001 increasing appropriations in the Capital Asset account by $800 with an offsetting decre](matter-2016-05-24-6z-b3ac2967-7344bcfe.md) `matter:2016-05-24-6z-b3ac2967`
+- [Director of Public Works requests approval of the following actions regarding the 2020 Glass Fire Guardrail Repair Project, RDS 20-48: 1. Approval of plans and ](matter-2021-08-24-21-792-6c1422db-73a71d13.md) `matter:2021-08-24-21-792-6c1422db`
+- [Director of Public Works requests authorization for the Chair to sign Certificate of Acceptance of Avigation and Hazard Easement Deeds for Shawn W. Hacker (Asse](matter-2022-11-08-22-2018-d294ef8d-734d7a94.md) `matter:2022-11-08-22-2018-d294ef8d`
+- [Interim County Executive Officer requests the reappointment of James Hudak to represent Public Member on the Napa County Treasury Oversight Committee with the t](matter-2023-05-02-23-0674-b5926ae0-7317d273.md) `matter:2023-05-02-23-0674-b5926ae0`
+- [Interim County Executive Officer, acting as the Director of Emergency Services, requests adoption of a Resolution continuing the State of Local Emergency due to](matter-2022-11-08-22-2058-e845d34d-73b7eb16.md) `matter:2022-11-08-22-2058-e845d34d`
+- [matter:2015-01-27-9F](matter-2015-01-27-9f-73253cf7.md) `matter:2015-01-27-9F`
+- [matter:2017-03-07-6c-fd912099](matter-2017-03-07-6c-fd912099-736ada6c.md) `matter:2017-03-07-6c-fd912099`
+- [matter:2017-04-18-6P](matter-2017-04-18-6p-735f1c1b.md) `matter:2017-04-18-6P`
+- [matter:2017-10-12-6A](matter-2017-10-12-6a-73eed13d.md) `matter:2017-10-12-6A`
+- [matter:2018-06-12-6C](matter-2018-06-12-6c-733e076d.md) `matter:2018-06-12-6C`
+- [matter:2018-12-04-6m-20c44a63](matter-2018-12-04-6m-20c44a63-73222bc9.md) `matter:2018-12-04-6m-20c44a63`
+- [matter:2019-07-09-6Q](matter-2019-07-09-6q-73131cfe.md) `matter:2019-07-09-6Q`
+- [matter:2019-09-17-6B](matter-2019-09-17-6b-73b0d6c1.md) `matter:2019-09-17-6B`
+- [matter:2019-10-22-10C](matter-2019-10-22-10c-73dcdbfe.md) `matter:2019-10-22-10C`
+- [matter:2020-06-23-6C](matter-2020-06-23-6c-73a5897f.md) `matter:2020-06-23-6C`
+- [matter:2020-09-01-6L](matter-2020-09-01-6l-734fa85c.md) `matter:2020-09-01-6L`
+- [matter:2020-10-06-6H](matter-2020-10-06-6h-73e19494.md) `matter:2020-10-06-6H`
+- [matter:2023-02-28-23-0233-a5f6c5cd](matter-2023-02-28-23-0233-a5f6c5cd-735550a8.md) `matter:2023-02-28-23-0233-a5f6c5cd`
+- [matter:2024-04-09-24-563](matter-2024-04-09-24-563-73fbe032.md) `matter:2024-04-09-24-563`
+- [Presentation of a Proclamation to Chief Probation Officer Amanda Gibbs declaring the week of July 17, 2023 as "Probation and Community Supervision Week" in Napa](matter-2023-07-18-23-1193-3bc30d34-734ecac1.md) `matter:2023-07-18-23-1193-3bc30d34`
+- [PUBLIC EMPLOYEE DISCIPLINE/DISMISSAL/RELEASE (Government Code Section 54957)](matter-2022-10-18-22-1950-cea81bd5-739612b5.md) `matter:2022-10-18-22-1950-cea81bd5`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Agricultural Commissioner/Sealer of Weights & Measures Closed session held. No rep](matter-2017-01-31-15b-ddb23280-73bcc971.md) `matter:2017-01-31-15b-ddb23280`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2016-05-24-15c-4a7791d0-73ac8668.md) `matter:2016-05-24-15c-4a7791d0`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Public Defender Closed session held. No reportable action.](matter-2017-11-14-15a-b85cfd95-738b2301.md) `matter:2017-11-14-15a-b85cfd95`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Public Authority Program Manager requests the following: 1. Open Public Hearing to accept testimony on the Fiscal Year 2021-2](matter-2021-06-15-21-557-2a068bd7-73d6f941.md) `matter:2021-06-15-21-557-2a068bd7`
+- [Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (See NCFPWIA Minutes).](matter-2016-06-21-9o-e24c3be0-732dcce9.md) `matter:2016-06-21-9o-e24c3be0`
+- [SET MATTER 11:15 AM - 40 Minutes County Executive Officer and Director of Health and Human Services request approval of the review panel’s recommendations for T](matter-2021-05-18-21-252-8809c54b-7377b44f.md) `matter:2021-05-18-21-252-8809c54b`
+- [SET MATTER 1:45 PM Director of Planning, Building and Environmental Services requests that the Napa County Groundwater Sustainability Agency (NCGSA): 1. Authori](matter-2022-05-17-22-1049-f6dd47ae-7390ba52.md) `matter:2022-05-17-22-1049-f6dd47ae`

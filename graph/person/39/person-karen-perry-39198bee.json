@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:karen-perry",
+ "type": "person",
+ "name": "Karen Perry",
+ "md": "graph/person/39/person-karen-perry-39198bee.md",
+ "json": "graph/person/39/person-karen-perry-39198bee.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/39/person-karen-perry-39198bee.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:karen-perry",
+  "kind": "person",
+  "name": "Karen Perry",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9571",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:caymus-vineyards",
+     "name": "Caymus Vineyards",
+     "path": "graph/organization/b0/org-caymus-vineyards-b0c1ae88.json",
+     "edge_id": "edge:a7b6a1b328712a4e6ab10c48cc28f1c09cc99c3648598e64f8825e43aadd5eb9",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-00365",
+     "name": "officer_of",
+     "path": "graph/fact/ac/fact-eppl-00365-acbc0daf.json",
+     "edge_id": "edge:0136f7efc58e9ea336734d3060bcdd7b5a37c0b3d56ec21517a60cd695494010",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00366",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/91/fact-eppl-00366-91231887.json",
+     "edge_id": "edge:681eeabc1f088b07dab9c8f474eedc4749c3021bf9ad584d217040104cafb302",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0039",
+     "name": "officer_of",
+     "path": "graph/fact/50/fact-f-s0039-500e97a0.json",
+     "edge_id": "edge:96c651293a227f02f37883d4dc5dcc2477a6fbe484caafd568ecfa32433a0eb1",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0040",
+     "name": "officer_of",
+     "path": "graph/fact/ca/fact-f-s0040-ca1c1ac1.json",
+     "edge_id": "edge:204f18bd88e3b60f8d06a17cbb7229813c0cbb3cf7d253278efceb1a1a724912",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

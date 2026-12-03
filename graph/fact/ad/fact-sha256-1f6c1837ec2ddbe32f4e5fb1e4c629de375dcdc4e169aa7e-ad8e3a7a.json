@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:1f6c1837ec2ddbe32f4e5fb1e4c629de375dcdc4e169aa7e234641a76e9d085b",
+ "type": "fact",
+ "name": "county_footprint_event",
+ "md": "graph/fact/ad/fact-sha256-1f6c1837ec2ddbe32f4e5fb1e4c629de375dcdc4e169aa7e-ad8e3a7a.md",
+ "json": "graph/fact/ad/fact-sha256-1f6c1837ec2ddbe32f4e5fb1e4c629de375dcdc4e169aa7e-ad8e3a7a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ad/fact-sha256-1f6c1837ec2ddbe32f4e5fb1e4c629de375dcdc4e169aa7e-ad8e3a7a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:sha256:1f6c1837ec2ddbe32f4e5fb1e4c629de375dcdc4e169aa7e234641a76e9d085b",
+  "name": "county_footprint_event",
+  "observed_at": "2025-12-12",
+  "predicate": "county_footprint_event",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20955",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "State Water Board Division of Water Rights investigated a May 19, 2025 complaint (out-of-season diversion, Nash Creek) and concluded Castello was NOT in violation; no Water Code violations documented - a state enforcement outcome in the holder's favor, post-tenure | Donor: filed giving $3,500.00, 2019-09-27 to 2021-11-12 (2 lines).",
+  "src": "population/07-water-fire.jsonl (SWRCB letter in county Legistar attachment)",
+  "subject": "company:castello-di-amorosa",
+  "text": "State Water Board Division of Water Rights investigated a May 19, 2025 complaint (out-of-season diversion, Nash Creek) and concluded Castello was NOT in violation; no Water Code violations documented - a state enforcement outcome in the holder's favor, post-tenure | Donor: filed giving $3,500.00, 2019-09-27 to 2021-11-12 (2 lines).",
+  "type": "fact",
+  "value": {
+   "date": "2025-12-12",
+   "grade": "PRIMARY",
+   "id": "F32",
+   "object": "State Water Board Division of Water Rights investigated a May 19, 2025 complaint (out-of-season diversion, Nash Creek) and concluded Castello was NOT in violation; no Water Code violations documented - a state enforcement outcome in the holder's favor, post-tenure | Donor: filed giving $3,500.00, 2019-09-27 to 2021-11-12 (2 lines).",
+   "predicate": "county_footprint_event",
+   "source": "population/07-water-fire.jsonl (SWRCB letter in county Legistar attachment)",
+   "subject": "donor:castello-di-amorosa"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:castello-di-amorosa",
+     "name": "Castello di Amorosa",
+     "path": "graph/company/company-castello-di-amorosa-48740d83.json",
+     "edge_id": "edge:1a78b76996bddd1dbb81ad6af53a0b7ff36a84152ded6d73215d38096a453855",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

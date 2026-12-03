@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06304",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/db/fact-r2evote-06304-db759f04.md",
+ "json": "graph/fact/db/fact-r2evote-06304-db759f04.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/db/fact-r2evote-06304-db759f04.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06304",
+  "name": "vote_tally_recorded",
+  "observed_at": "2022-02-08",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:19879",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "4 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Belia Ramos) / 1 Recused (Alfredo Pedroza)",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=3628&GUID=D443E6FF-8C8E-45FB-88E7-18FE8A21CB58 | lane4-bos-2021-2022.jsonl date=2022-02-08 file=21-1377",
+  "subject": "matter:2022-02-08-21-1377-6603e5b5",
+  "text": "4 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Belia Ramos) / 1 Recused (Alfredo Pedroza)",
+  "type": "fact",
+  "value": {
+   "date": "2022-02-08",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06304",
+   "object": "4 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Belia Ramos) / 1 Recused (Alfredo Pedroza)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=3628&GUID=D443E6FF-8C8E-45FB-88E7-18FE8A21CB58 | lane4-bos-2021-2022.jsonl date=2022-02-08 file=21-1377",
+   "subject": "matter:2022-02-08-21-1377"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2022-02-08-21-1377-6603e5b5",
+     "name": "matter:2022-02-08-21-1377-6603e5b5",
+     "path": "graph/matter/52/matter-2022-02-08-21-1377-6603e5b5-52bcce8e.json",
+     "edge_id": "edge:9d8c53e1aa2f128ecf1f866784f8ef24cd121fe9f268fbfe706fd3a9b612528d",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

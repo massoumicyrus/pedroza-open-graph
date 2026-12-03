@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01586",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/0a/fact-eppl-01586-0a434559.md",
+ "json": "graph/fact/0a/fact-eppl-01586-0a434559.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/0a/fact-eppl-01586-0a434559.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01586",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9947",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> Caritas Related, LLC",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:robert-r-redwitz rel=member_of dst=org:caritas-related-llc",
+  "subject": "person:robert-r-redwitz",
+  "text": "member_of -> Caritas Related, LLC",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01586",
+   "object": "member_of -> Caritas Related, LLC",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:robert-r-redwitz rel=member_of dst=org:caritas-related-llc",
+   "subject": "person:robert-r-redwitz"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:robert-r-redwitz",
+     "name": "Robert R Redwitz",
+     "path": "graph/person/a0/person-robert-r-redwitz-a05c3638.json",
+     "edge_id": "edge:9a1ec0798cf7d8e55aabd3d458b60bfb962a5d5420c6aa22dfefb951636563d1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

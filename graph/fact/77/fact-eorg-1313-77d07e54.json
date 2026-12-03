@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1313",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/77/fact-eorg-1313-77d07e54.md",
+ "json": "graph/fact/77/fact-eorg-1313-77d07e54.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/77/fact-eorg-1313-77d07e54.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1313",
+  "name": "entity_type",
+  "observed_at": "1994-01-31",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5923",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Stock Corporation - Out of State - Stock",
+  "src": "https://www.bizapedia.com/mead-and-hunt-inc.html | objects.jsonl id=company-mead-and-hunt props.sos_* (match=FOUND)",
+  "subject": "company-mead-and-hunt",
+  "text": "Stock Corporation - Out of State - Stock",
+  "type": "fact",
+  "value": {
+   "date": "1994-01-31",
+   "grade": "LEAD",
+   "id": "EORG-1313",
+   "object": "Stock Corporation - Out of State - Stock",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/mead-and-hunt-inc.html | objects.jsonl id=company-mead-and-hunt props.sos_* (match=FOUND)",
+   "subject": "company-mead-and-hunt"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-mead-and-hunt",
+     "name": "Mead & Hunt, Inc.",
+     "path": "graph/company/company-mead-and-hunt-b812b63f.json",
+     "edge_id": "edge:b843ecd3ae0a68f1502348274551637883f0e2b3f60285b46f1142ace2a07e5c",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

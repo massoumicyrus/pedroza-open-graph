@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0208",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/c8/fact-ep-f0208-c8f7c35a.md",
+ "json": "graph/fact/c8/fact-ep-f0208-c8f7c35a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c8/fact-ep-f0208-c8f7c35a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EP-F0208",
+  "name": "press_story_published",
+  "observed_at": "2024-09-25",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10378",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Soda Canyon Road published 'DOJ Investigates Napa — linked media chronology' (2024-09-25)",
+  "src": "https://sodacanyonroad.org/forum.php?t=2309 | MASTER-stories.tsv S135; Topic: Recursive article index",
+  "subject": "agency:fbi",
+  "text": "Soda Canyon Road published 'DOJ Investigates Napa — linked media chronology' (2024-09-25)",
+  "type": "fact",
+  "value": {
+   "date": "2024-09-25",
+   "grade": "LEAD",
+   "id": "EP-F0208",
+   "object": "Soda Canyon Road published 'DOJ Investigates Napa — linked media chronology' (2024-09-25)",
+   "predicate": "press_story_published",
+   "source": "https://sodacanyonroad.org/forum.php?t=2309 | MASTER-stories.tsv S135; Topic: Recursive article index",
+   "subject": "agency:fbi"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:fbi",
+     "name": "FBI",
+     "path": "graph/agency/agency-fbi-38422a88.json",
+     "edge_id": "edge:45ef372b1e85b559b91fa5b8f088703534fc84cfd222eeb6d2c3b528e0d8fb12",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

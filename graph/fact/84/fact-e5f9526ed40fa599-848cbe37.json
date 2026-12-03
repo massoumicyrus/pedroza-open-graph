@@ -1,0 +1,87 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:e5f9526ed40fa599",
+ "type": "fact",
+ "name": "Mike Reynolds is listed as HALL president",
+ "md": "graph/fact/84/fact-e5f9526ed40fa599-848cbe37.md",
+ "json": "graph/fact/84/fact-e5f9526ed40fa599-848cbe37.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/84/fact-e5f9526ed40fa599-848cbe37.json",
+ "aliases": [
+  "fact:hall-wines:mike-reynolds:president"
+ ],
+ "record": {
+  "at": "2026-11-15T00:41:59.570Z",
+  "created_at": "2026-11-15T00:55:02.821Z",
+  "evidence_status": "verified_primary_source",
+  "id": "fact:e5f9526ed40fa599",
+  "name": "Mike Reynolds is listed as HALL president",
+  "observed_at": "2026-11-15T00:41:59.570Z",
+  "quote": "Mike was the founding winemaker at HALL and was promoted to President in 2006.",
+  "relations": [
+   {
+    "evidence": "https://hallwines.com/pages/our-hall-team",
+    "relation": "about",
+    "to": "person-mike-reynolds"
+   },
+   {
+    "evidence": "https://hallwines.com/pages/our-hall-team",
+    "relation": "about",
+    "to": "company-hall-wines"
+   }
+  ],
+  "src": "https://hallwines.com/pages/our-hall-team",
+  "text": "HALL Wines lists Mike Reynolds as President and says he was promoted in 2006.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company-hall-wines",
+     "name": "Hall Wines",
+     "path": "graph/business/company-hall-wines-9271577d.json",
+     "edge_id": "edge:c91fa94c14cced78d3c4027bff8f3c90f3f97d03be34c75a1eaaa56a2fdc0f38",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "person-mike-reynolds",
+     "name": "Mike Reynolds",
+     "path": "graph/person/38/person-mike-reynolds-38e11ee4.json",
+     "edge_id": "edge:0a9e4f98403b0fff8a32705a926a7d763bc62102fb312cff6e803fc33b3c18e3",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:ec6aa073ad9ea78e4915f9f87e9739967561eedd974c6e6821ac666e9f89b03f",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:hall-wines-ownership",
+     "name": "HALL Wines and its owners",
+     "path": "graph/article/article-hall-wines-ownership-12aaabb7.json",
+     "edge_id": "edge:5312359f5c6acd904fef36b94594cbe4a9c0a9af9fd6fb25d1de26ce67e07742",
+     "evidence_status": "verified_primary_source"
+    }
+   ]
+  }
+ }
+}

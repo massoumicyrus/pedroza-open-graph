@@ -1,0 +1,112 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-05-05-6t-25f621dd",
+ "type": "matter",
+ "name": "Auditor-Controller requests authorization to deny four State assessed unitary property tax refund claims for return of 2015-16 taxes paid on Assessor Parcel Num",
+ "md": "graph/matter/94/matter-2020-05-05-6t-25f621dd-946fe14e.md",
+ "json": "graph/matter/94/matter-2020-05-05-6t-25f621dd-946fe14e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/94/matter-2020-05-05-6t-25f621dd-946fe14e.json",
+ "aliases": [
+  "matter:2020-05-05-6T"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-05-05-6t-25f621dd",
+  "kind": "matter",
+  "name": "Auditor-Controller requests authorization to deny four State assessed unitary property tax refund claims for return of 2015-16 taxes paid on Assessor Parcel Numbers 799-000-162, 799-000-218, 799-000-2",
+  "props": {
+   "body": "lane3-bos-2019-2020.jsonl",
+   "date": "2020-05-05",
+   "file": "6T",
+   "merged_alias_ids": [
+    "matter:2020-05-05-6T"
+   ],
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4563"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15180",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:6c1a973af0694c48e2ac715faf472a0d409da0bed3cabde2742cae405b555b5a",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05160",
+     "name": "board_action_recorded",
+     "path": "graph/fact/c6/fact-r2evote-05160-c6db94b3.json",
+     "edge_id": "edge:574b69af1bcb8ae3fd8f3f5dff6fe6b0816bc45c49d4912b958c941846f89ee9",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05161",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/4d/fact-r2evote-05161-4d2fc066.json",
+     "edge_id": "edge:e46763c9820f91bcf492c10e9e4c1d5be8312ffba47da537a3441608c9f82a8f",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:bf32ae203005d6e7f7eee27186fddfb80b7910cf67e3fd7ed12d40a0b0d5c956",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:ed12d1ddfffcd0ac10e84b55ded64e79fbd2a51270f7b0d7b04706869b492df2",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:92a315d9cd6c530de610507a1b77f828f9f1d1320b49166137dbfd50b9c15c8e",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

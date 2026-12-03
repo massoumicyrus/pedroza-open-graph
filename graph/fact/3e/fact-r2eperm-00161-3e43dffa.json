@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00161",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/3e/fact-r2eperm-00161-3e43dffa.md",
+ "json": "graph/fact/3e/fact-r2eperm-00161-3e43dffa.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/3e/fact-r2eperm-00161-3e43dffa.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00161",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12809",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 3B-1 LOS CARNEROS VINEYARD; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 6.92 ACRES; geometry calc_acres 6.33036252; crop GRAPE, WINE; location 1575 LOS CARNEROS; permit_num_site_id 28001913B-1; pk_permit 1304664; pk_site_id 14866852; version rows in service for this site: 23",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191' AND site_id='3B-1' (latest of 23 version rows, live fetch 2026-11-16)",
+  "subject": "site:3B-1-LOS-CARNEROS-VINEYARD",
+  "text": "site 3B-1 LOS CARNEROS VINEYARD; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 6.92 ACRES; geometry calc_acres 6.33036252; crop GRAPE, WINE; location 1575 LOS CARNEROS; permit_num_site_id 28001913B-1; pk_permit 1304664; pk_site_id 14866852; version rows in service for this site: 23",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00161",
+   "object": "site 3B-1 LOS CARNEROS VINEYARD; permit 2800191; permittee PINA VINEYARD MANAGEMENT, L; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 6.92 ACRES; geometry calc_acres 6.33036252; crop GRAPE, WINE; location 1575 LOS CARNEROS; permit_num_site_id 28001913B-1; pk_permit 1304664; pk_site_id 14866852; version rows in service for this site: 23",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800191' AND site_id='3B-1' (latest of 23 version rows, live fetch 2026-11-16)",
+   "subject": "site:3B-1-LOS-CARNEROS-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:3B-1-LOS-CARNEROS-VINEYARD",
+     "name": "site:3B-1-LOS-CARNEROS-VINEYARD",
+     "path": "graph/site/site-3b-1-los-carneros-vineyard-57da6d30.json",
+     "edge_id": "edge:3d9be07dd90b912a9a1a4ab68f09f25aa7462e26b6a5dc5ad325d95be9653c2d",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

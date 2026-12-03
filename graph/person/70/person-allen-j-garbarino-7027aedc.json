@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:allen-j-garbarino",
+ "type": "person",
+ "name": "Allen J Garbarino",
+ "md": "graph/person/70/person-allen-j-garbarino-7027aedc.md",
+ "json": "graph/person/70/person-allen-j-garbarino-7027aedc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/70/person-allen-j-garbarino-7027aedc.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:allen-j-garbarino",
+  "kind": "person",
+  "name": "Allen J Garbarino",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9919",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:marin-sanitary-service",
+     "name": "Marin Sanitary Service",
+     "path": "graph/company/company-marin-sanitary-service-e65dbeda.json",
+     "edge_id": "edge:89e1a77e6959d855ee4adcb0fa563dde2fe4bc465f539239e34a3cf58b4ce2e5",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01170",
+     "name": "officer_of",
+     "path": "graph/fact/73/fact-eppl-01170-73757ef2.json",
+     "edge_id": "edge:c56c92b7f6a1c88e9cf7671fe55af8c6689341348d66b621b507154463512e48",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01171",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/b7/fact-eppl-01171-b722109f.json",
+     "edge_id": "edge:fc0c678f661bb4b2cbb1e3558dbc40784b40a12248f3a0d8d64bb977ec4aad7b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1629",
+     "name": "officer_of",
+     "path": "graph/fact/c0/fact-f-s1629-c08039b1.json",
+     "edge_id": "edge:f8333c70f9cba4c9f661fe8b2c4554c9cf2ec5ab0bd8a93fee7d05ff53b617e5",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

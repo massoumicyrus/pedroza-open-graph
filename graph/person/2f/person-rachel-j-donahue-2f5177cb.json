@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:rachel-j-donahue",
+ "type": "person",
+ "name": "Rachel J Donahue",
+ "md": "graph/person/2f/person-rachel-j-donahue-2f5177cb.md",
+ "json": "graph/person/2f/person-rachel-j-donahue-2f5177cb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/2f/person-rachel-j-donahue-2f5177cb.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:rachel-j-donahue",
+  "kind": "person",
+  "name": "Rachel J Donahue",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9850",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:massachusetts-institute-of-technology-mit",
+     "name": "Massachusetts Institute of Technology (MIT)",
+     "path": "graph/organization/1e/organization-massachusetts-institute-of-technology-mit-1e6d8565.json",
+     "edge_id": "edge:69f6c397e6e28b6f16d3ed726137184b0568de9a9e029076450c107d35d64d19",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00986",
+     "name": "officer_of",
+     "path": "graph/fact/b1/fact-eppl-00986-b1294352.json",
+     "edge_id": "edge:01a0094cb30a43f31e4ec02feee081351b52862027016e51d30cfcd25dd77f69",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00987",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/41/fact-eppl-00987-41722cd3.json",
+     "edge_id": "edge:8cc02ed512a45f5a4ac1eed44a0749c3cdef1f66a2118a2e8d567a366e88b316",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0995",
+     "name": "officer_of",
+     "path": "graph/fact/77/fact-f-s0995-77688c84.json",
+     "edge_id": "edge:e0fb18c13da081c1319a1487758474dba628791bb619f1c4a31a893fd9a24492",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

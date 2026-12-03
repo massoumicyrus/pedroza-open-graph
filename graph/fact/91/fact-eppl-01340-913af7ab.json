@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01340",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/91/fact-eppl-01340-913af7ab.md",
+ "json": "graph/fact/91/fact-eppl-01340-913af7ab.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/91/fact-eppl-01340-913af7ab.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01340",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9701",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> SBE",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:yi-su rel=officer_of dst=org:sbe",
+  "subject": "person:yi-su",
+  "text": "officer_of -> SBE",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01340",
+   "object": "officer_of -> SBE",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:yi-su rel=officer_of dst=org:sbe",
+   "subject": "person:yi-su"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:yi-su",
+     "name": "Yi Su",
+     "path": "graph/person/83/person-yi-su-833677cc.json",
+     "edge_id": "edge:206ab5d1cee4e5c36946e362168020eeabb18b650979b7d5ac1f64afe16640a9",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

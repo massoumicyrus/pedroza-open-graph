@@ -1,0 +1,47 @@
+# matter, group a6
+
+43 objects.
+
+- [9:15 AM](matter-2019-08-20-9a-f6075af5-a6ed7487.md) `matter:2019-08-20-9a-f6075af5`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign Amendment No.1 to Agreement No.](matter-2015-07-21-6c-986075ea-a623b412.md) `matter:2015-07-21-6c-986075ea`
+- [Allocation of funds for the Napa Special Investigations Bureau (NSIB) management](matter-2013-04-16-hist-8595-8e2bbd3b-a655e655.md) `matter:2013-04-16-hist-8595-8e2bbd3b`
+- [Approve a Budget Amendment and increase Capital Improvement Project 24006, “Board Chambers A/V Upgrade” PW 23-36 in the amount of $75,000 to purchase additional](matter-2024-05-07-24-736-22be10b8-a69b08ba.md) `matter:2024-05-07-24-736-22be10b8`
+- [Approve and authorize Site Use Agreements for: Angwin Volunteer Fire Department (Agreement No. 240237B), Deer Park Volunteer Fire Department (Agreement No. 2402](matter-2024-02-06-23-1897-9cc1401f-a6e75ed4.md) `matter:2024-02-06-23-1897-9cc1401f`
+- [Assessor-Recorder-County Clerk ex officio Registrar of Voters requests adoption of a Resolution consolidating municipal elections for American Canyon, Calistoga](matter-2022-08-09-22-1555-1e0f7216-a6af3c68.md) `matter:2022-08-09-22-1555-1e0f7216`
+- [Assessor-Recorder-County Clerk requests the adoption of a resolution authorizing the Assessor to apply for State Supplementation for County Assessors Program wh](matter-2018-08-28-6r-1d323995-a67593d7.md) `matter:2018-08-28-6r-1d323995`
+- [Chief Information Officer requests the following: 1. Declare certain items of personal property as surplus and no longer required for public use; and 2. Authori](matter-2023-02-28-23-0181-f57605b9-a6960c80.md) `matter:2023-02-28-23-0181-f57605b9`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2020-05-05-15a-e0188216-a681e272.md) `matter:2020-05-05-15a-e0188216`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APNs 044-242-004, 044-242-003 and 044-242-007 Negotiating Party: Richard ](matter-2024-11-26-24-1970-2d95233b-a61e45a9.md) `matter:2024-11-26-24-1970-2d95233b`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 2751 Napa Valley Corporate Drive, Napa 3/27/2015 Agency Negotiator: Steve L](matter-2015-03-03-15c-b8556fce-a6814191.md) `matter:2015-03-03-15c-b8556fce`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 6235 Dry Creek Road, Napa, California (APN 027-330-015) Agency Negotiator: ](matter-2023-06-06-23-1008-f3a91ded-a6f1b856.md) `matter:2023-06-06-23-1008-f3a91ded`
+- [CONSENT ITEMS](matter-2021-10-19-x-4058db03-a6cb0574.md) `matter:2021-10-19-x-4058db03`
+- [County Executive Officer requests the Board receive a presentation and project update regarding the Jail replacement facility.](matter-2019-04-23-10c-95ef3527-a6d4e5d1.md) `matter:2019-04-23-10c-95ef3527`
+- [County Executive Officer requests the following action regarding the Napa County Library Commission: 1. Appointment of one of the following applicants to repres](matter-2022-06-07-22-1074-430b5f32-a67cdfeb.md) `matter:2022-06-07-22-1074-430b5f32`
+- [County Executive Officer will provide an update on the potential impacts on County revenue due to the COVID-19 crisis and request direction from the Board.](matter-2020-04-07-10b-a79ef3cb-a69e0d02.md) `matter:2020-04-07-10b-a79ef3cb`
+- [County Fire Chief requests approval of and authorization to sign an Assistance by Hire Agreement with the California Department of Forestry and Fire Protection ](matter-2016-07-12-6e-afe64249-a62211c6.md) `matter:2016-07-12-6e-afe64249`
+- [County Fire Chief requests discussion and direction regarding the Wildfire Early Detection System and direction regarding the current Request for Proposal (RFP)](matter-2022-04-19-22-854-49ea78d2-a6de4384.md) `matter:2022-04-19-22-854-49ea78d2`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of the following agreements for the term July 1 ,](matter-2018-04-10-6i-622acf2a-a693f9b7.md) `matter:2018-04-10-6i-622acf2a`
+- [Director of Housing and Intergovernmental Affairs requests the following related to Napa Pipe: 2/10/2015 1. Approval of and authorization for the Chair to sign ](matter-2015-02-03-6g-b164a19e-a6ec7496.md) `matter:2015-02-03-6g-b164a19e`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution nominating the “South Napa Priority Production Area” to the Associat](matter-2019-12-17-10a-76045bdc-a6b95f34.md) `matter:2019-12-17-10a-76045bdc`
+- [Director of Public Works requests acceptance of a donation in the amount of $1,000 from Napa State Hospital Community Advisory Board to the Napa County Animal S](matter-2016-09-13-6g-63472558-a675e24d.md) `matter:2016-09-13-6g-63472558`
+- [Director of Public Works requests adoption of a resolution authorizing the](matter-2016-03-08-6r-88038a75-a63e2547.md) `matter:2016-03-08-6r-88038a75`
+- [Director of Public Works requests adoption of a resolution regulating parking of County owned parking lots for the special event known as Bottle Rock, May 29 - ](matter-2015-03-24-6g-f5f5b967-a64d6071.md) `matter:2015-03-24-6g-f5f5b967`
+- [Establish modified dates to City Council Summer Recess](matter-2013-03-05-hist-8545-f79fe393-a6fea544.md) `matter:2013-03-05-hist-8545-f79fe393`
+- [Interim County Executive Officer and Deputy Fire Chief request the following: 1. Declare certain capital asset vehicle as surplus and no longer required for pub](matter-2022-11-08-22-1964-999371c2-a698e8e5.md) `matter:2022-11-08-22-1964-999371c2`
+- [matter:2015-03-10-6g-9b0475e7](matter-2015-03-10-6g-9b0475e7-a659556a.md) `matter:2015-03-10-6g-9b0475e7`
+- [matter:2017-05-16-6K](matter-2017-05-16-6k-a6c85bcc.md) `matter:2017-05-16-6K`
+- [matter:2017-09-12-9C](matter-2017-09-12-9c-a6be10a8.md) `matter:2017-09-12-9C`
+- [matter:2019-07-23-6V](matter-2019-07-23-6v-a6049ec4.md) `matter:2019-07-23-6V`
+- [matter:2019-08-27-6N](matter-2019-08-27-6n-a6e8a0d5.md) `matter:2019-08-27-6N`
+- [matter:2020-02-11-6L](matter-2020-02-11-6l-a60a6cca.md) `matter:2020-02-11-6L`
+- [matter:2020-11-17-6U](matter-2020-11-17-6u-a6fbd716.md) `matter:2020-11-17-6U`
+- [matter:2022-07-26-22-1401-58765f84](matter-2022-07-26-22-1401-58765f84-a6314b85.md) `matter:2022-07-26-22-1401-58765f84`
+- [matter:2022-09-13-22-1737-e8c878da](matter-2022-09-13-22-1737-e8c878da-a69db333.md) `matter:2022-09-13-22-1737-e8c878da`
+- [matter:2023-04-04-23-0410-b7e9dfbd](matter-2023-04-04-23-0410-b7e9dfbd-a6bdf1b9.md) `matter:2023-04-04-23-0410-b7e9dfbd`
+- [matter:2024-07-23-24-1195-52c072e2](matter-2024-07-23-24-1195-52c072e2-a6470376.md) `matter:2024-07-23-24-1195-52c072e2`
+- [matter:2024-09-10-24-1457-ac68f13d](matter-2024-09-10-24-1457-ac68f13d-a637cf25.md) `matter:2024-09-10-24-1457-ac68f13d`
+- [PUBLIC HEARING 1:30 PM District Manager requests the following regarding the Joint Zone Project 96-1 Assessment: 1. Acceptance of the Engineer’s Report for Fisc](matter-2023-04-04-23-0440-a83b316d-a6b2e215.md) `matter:2023-04-04-23-0440-a83b316d`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Napa Valley Tourism Improvement District (NVTID) County Executive Officer and Auditor-Controller request the following relati](matter-2021-06-15-21-553-173e8ae8-a68c908d.md) `matter:2021-06-15-21-553-173e8ae8`
+- [Reappointment of Tim M. Borman, for a sixth term, to represent Public Member, on the Napa County Fire Services Advisory Committee with term of office to commenc](matter-2024-02-27-24-299-9b979ed5-a6a761fe.md) `matter:2024-02-27-24-299-9b979ed5`
+- [Recommend Appointment to the Measure "A" Financial Oversight Committee](matter-2014-08-19-hist-11317-3eef7b9f-a659ded0.md) `matter:2014-08-19-hist-11317-3eef7b9f`
+- [SET MATTER 9:15 AM - Facilities Master Plan Update Director of Public Works requests the Board receive a Facilities Master Plan update from Gensler.](matter-2023-07-25-23-1245-7d7f39f4-a6ae71c5.md) `matter:2023-07-25-23-1245-7d7f39f4`

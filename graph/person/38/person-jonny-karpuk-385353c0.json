@@ -1,0 +1,88 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:jonny-karpuk",
+ "type": "person",
+ "name": "Jonny Karpuk",
+ "md": "graph/person/38/person-jonny-karpuk-385353c0.md",
+ "json": "graph/person/38/person-jonny-karpuk-385353c0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/38/person-jonny-karpuk-385353c0.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:jonny-karpuk",
+  "kind": "person",
+  "name": "Jonny Karpuk",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9882",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:first-american-title-napa",
+     "name": "First American Title Company of Napa",
+     "path": "graph/organization/ea/org-first-american-title-napa-ea594f3e.json",
+     "edge_id": "edge:ce221be94b65a544293b0deea9e357e959c4c5d0098e3c43cef4f9e9c77d6e5d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01063",
+     "name": "officer_of",
+     "path": "graph/fact/be/fact-eppl-01063-be638b33.json",
+     "edge_id": "edge:ae4c3328373527542c05d0bf6c75594c7176fcde920a3cbc04eb58aeef2f02b7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01064",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/ce/fact-eppl-01064-ce5fef27.json",
+     "edge_id": "edge:bdb9a9b6a83dbbe3cd05a4e1d88c336e6ef3783cd6a2b325b83ce185fa984bf9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1203",
+     "name": "officer_of",
+     "path": "graph/fact/a7/fact-f-s1203-a7a770b9.json",
+     "edge_id": "edge:758bded5ac2c31a68c160e7c75e305fe934d2e929aa8894a9f9113bd95431c5a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1204",
+     "name": "officer_of",
+     "path": "graph/fact/2c/fact-f-s1204-2c07ddd1.json",
+     "edge_id": "edge:0f6bd397e9befb3588e794343991028c9419baf9d7e2b6421f7681406a897661",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1205",
+     "name": "officer_of",
+     "path": "graph/fact/0a/fact-f-s1205-0a2cc2f6.json",
+     "edge_id": "edge:8bfc6f25321abaf52fc0b4710c9fe2be8bf1187d6980da1d1dd72339c455f60a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,9 @@
+# source_content, group 75
+
+5 objects.
+
+- [Napa Valley Register](sha256-a5ad527003eda5c4d97cf0c306b65f7a70bd65ff781c48fdebde7-7580af39.md) `sha256:a5ad527003eda5c4d97cf0c306b65f7a70bd65ff781c48fdebde7a0cc6b7823d`
+- [Re-examine Vinedos price/financing with alternative innocent explanations](sha256-a53f72f541d81c0f976657553dcf81a0fd603c34fabfce0554cb9-7526f254.md) `sha256:a53f72f541d81c0f976657553dcf81a0fd603c34fabfce0554cb9d9aa230fbef`
+- [Source content 3c150765cc6a](sha256-3c150765cc6a5b900eb0e343e22e33ce978b0258fdb2ef5c07b07-758b439e.md) `sha256:3c150765cc6a5b900eb0e343e22e33ce978b0258fdb2ef5c07b0713f12deab08`
+- [Source content 468a2f37d8fa](sha256-468a2f37d8fab6249a26174b060c3a87cd4b7033e1ad6b61a9593-751c5dde.md) `sha256:468a2f37d8fab6249a26174b060c3a87cd4b7033e1ad6b61a959327c41a37607`
+- [Source content 906d5bebf98d](sha256-906d5bebf98d12958067ef28be5e118fa13133510f0d2dc9d9493-75f48297.md) `sha256:906d5bebf98d12958067ef28be5e118fa13133510f0d2dc9d9493d42959b1e6e`

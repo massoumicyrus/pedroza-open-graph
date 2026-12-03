@@ -1,0 +1,51 @@
+# registered_agent_of
+
+`fact:F-S1218` · type `fact` · [JSON](fact-f-s1218-937f3fea.json)
+
+## Record
+
+- **id**: fact:F-S1218
+- **type**: fact
+- **name**: registered_agent_of
+- **text**: org:uptown-theatre-llc
+- **quote**: org:uptown-theatre-llc
+- **src**: Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/uptown-theatre-llc.html
+- **evidence_status**: SOURCED
+- **observed_at**: 2000-08-03
+- **predicate**: registered_agent_of
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "facts.jsonl:22609",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+ }
+]
+```
+
+- **subject**: person:jason-s-luros
+- **visibility**: public
+
+- **value**: 
+
+```json
+{
+ "date": "2000-08-03",
+ "grade": "SOURCED",
+ "id": "F-S1218",
+ "object": "org:uptown-theatre-llc",
+ "predicate": "registered_agent_of",
+ "source": "Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/uptown-theatre-llc.html",
+ "subject": "person:jason-s-luros"
+}
+```
+
+
+## Links out (this → other)
+
+**about** (1)
+
+- [Jason S Luros](../../person/ef/person-jason-s-luros-ef89b6d3.md) `person:jason-s-luros`
+

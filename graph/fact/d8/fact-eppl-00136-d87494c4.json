@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00136",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/d8/fact-eppl-00136-d87494c4.md",
+ "json": "graph/fact/d8/fact-eppl-00136-d87494c4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/d8/fact-eppl-00136-d87494c4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00136",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8497",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Napa Green",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:michelle-novi rel=officer_of dst=organization:napa-green",
+  "subject": "person:michelle-novi",
+  "text": "officer_of -> Napa Green",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00136",
+   "object": "officer_of -> Napa Green",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:michelle-novi rel=officer_of dst=organization:napa-green",
+   "subject": "person:michelle-novi"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:michelle-novi",
+     "name": "Michelle Novi",
+     "path": "graph/person/9b/person-michelle-novi-9bd99a5e.json",
+     "edge_id": "edge:5d0ab8a1fd12375ca8d539bff669c3deaa8235b2dfa50c232dd77635baa973e7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

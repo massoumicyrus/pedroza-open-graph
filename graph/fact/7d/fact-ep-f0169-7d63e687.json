@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0169",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/7d/fact-ep-f0169-7d63e687.md",
+ "json": "graph/fact/7d/fact-ep-f0169-7d63e687.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7d/fact-ep-f0169-7d63e687.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0169",
+  "name": "press_story_published",
+  "observed_at": "2024-03-03",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10339",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Press Democrat published 'Tangled web of connections in DOJ's investigation in Napa (Phil Barber)' (2024-03-03)",
+  "src": "https://www.pressdemocrat.com/article/napa/tangled-web-of-connections-in-dojs-investigation-in-napa/ (pressdemocrat.com blocked on direct fetch attempt; via Soda Canyon Road t=2309 and WineBerserkers) | MASTER-stories.tsv S111; Topic: Web of donor/official connections in the DOJ probe",
+  "subject": "agency:fbi",
+  "text": "Press Democrat published 'Tangled web of connections in DOJ's investigation in Napa (Phil Barber)' (2024-03-03)",
+  "type": "fact",
+  "value": {
+   "date": "2024-03-03",
+   "grade": "SOURCED",
+   "id": "EP-F0169",
+   "object": "Press Democrat published 'Tangled web of connections in DOJ's investigation in Napa (Phil Barber)' (2024-03-03)",
+   "predicate": "press_story_published",
+   "source": "https://www.pressdemocrat.com/article/napa/tangled-web-of-connections-in-dojs-investigation-in-napa/ (pressdemocrat.com blocked on direct fetch attempt; via Soda Canyon Road t=2309 and WineBerserkers) | MASTER-stories.tsv S111; Topic: Web of donor/official connections in the DOJ probe",
+   "subject": "agency:fbi"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:fbi",
+     "name": "FBI",
+     "path": "graph/agency/agency-fbi-38422a88.json",
+     "edge_id": "edge:c38a58c998bf62efc35cf2ba28aee5d81f203709181a16ddd81cd223b7aaa257",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

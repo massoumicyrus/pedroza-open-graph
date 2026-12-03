@@ -1,0 +1,54 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:midpen-housing",
+ "type": "person",
+ "name": "MidPen Housing",
+ "md": "graph/person/c7/person-midpen-housing-c7c8f567.md",
+ "json": "graph/person/c7/person-midpen-housing-c7c8f567.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/c7/person-midpen-housing-c7c8f567.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:midpen-housing",
+  "kind": "person",
+  "name": "MidPen Housing",
+  "props": {
+   "props": {
+    "identified_via": "title-extraction",
+    "source": "vm04-beneficiaries"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:7534",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "matter:2020-10-06-6H",
+     "name": "matter:2020-10-06-6H",
+     "path": "graph/matter/73/matter-2020-10-06-6h-73e19494.json",
+     "edge_id": "edge:1781f45c46d637cc32fa3a41f68d395d82c598a2f9a906adf9e843fb298d63cc",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2020-12-08-6S",
+     "name": "matter:2020-12-08-6S",
+     "path": "graph/matter/83/matter-2020-12-08-6s-83b756a8.json",
+     "edge_id": "edge:0f1d9626dba1937ff34f7dcea83697e262048779d3183d38a9f124e3b118b56c",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  }
+ }
+}

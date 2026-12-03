@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01295",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/59/fact-eppl-01295-59e7902f.md",
+ "json": "graph/fact/59/fact-eppl-01295-59e7902f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/59/fact-eppl-01295-59e7902f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01295",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9656",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Columbia Helicopters",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:melanie-bergier rel=officer_of dst=company-columbia-helicopters",
+  "subject": "person:melanie-bergier",
+  "text": "officer_of -> Columbia Helicopters",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01295",
+   "object": "officer_of -> Columbia Helicopters",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:melanie-bergier rel=officer_of dst=company-columbia-helicopters",
+   "subject": "person:melanie-bergier"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:melanie-bergier",
+     "name": "Melanie Bergier",
+     "path": "graph/person/b2/person-melanie-bergier-b20742c9.json",
+     "edge_id": "edge:4334f931c94c93017c21e176b962ccd06d730346db3bdb47a3cc65154add3a3e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

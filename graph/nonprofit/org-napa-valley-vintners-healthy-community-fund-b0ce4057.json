@@ -1,0 +1,61 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:napa-valley-vintners-healthy-community-fund",
+ "type": "nonprofit",
+ "name": "Napa Valley Vintners Healthy Community Fund",
+ "md": "graph/nonprofit/org-napa-valley-vintners-healthy-community-fund-b0ce4057.md",
+ "json": "graph/nonprofit/org-napa-valley-vintners-healthy-community-fund-b0ce4057.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/nonprofit/org-napa-valley-vintners-healthy-community-fund-b0ce4057.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:napa-valley-vintners-healthy-community-fund",
+  "kind": "nonprofit",
+  "name": "Napa Valley Vintners Healthy Community Fund",
+  "props": {
+   "props": {
+    "role": "Grantor: $5,895,000 to 25 Napa nonprofits, tax year 2023",
+    "task": "AT-04"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12509",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "nonprofit",
+  "visibility": "public"
+ },
+ "out": {
+  "grantor_class": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:300671edf1df5d4b6f885e519ad138488d72738e954b4bd5c782eada730f835c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:AT04-F012",
+     "name": "grantor_class",
+     "path": "graph/fact/1b/fact-at04-f012-1b4dab4c.json",
+     "edge_id": "edge:82c5149c47c3b093ea8a3d7a1dc6218601593f1947f990734d7e539c0e2227b4",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

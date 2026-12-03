@@ -1,0 +1,126 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "property:vinedos-six-parcels",
+ "type": "property",
+ "name": "property:vinedos-six-parcels",
+ "md": "graph/property/property-vinedos-six-parcels-10deeea3.md",
+ "json": "graph/property/property-vinedos-six-parcels-10deeea3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/property/property-vinedos-six-parcels-10deeea3.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "property:vinedos-six-parcels",
+  "kind": "property",
+  "name": "property:vinedos-six-parcels",
+  "props": {
+   "source": "round2/01-vinedos/lane-allocation.md (2015 instruments $3,838,000 Foss Valley / $12,296,500 Circle R / $6,666,500 Rocking R; per-acre allocation within instrument)"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6634",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "property",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:AT10-F010",
+     "name": "discount_claim_corrected",
+     "path": "graph/fact/e3/fact-at10-f010-e36039d1.json",
+     "edge_id": "edge:2f3c4aa5369dfbcca1c25801f882ab5701b52dd231c7d1af3b41774566fa5b0e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:EL-0504",
+     "name": "assessed_vs_sale_price",
+     "path": "graph/fact/68/fact-el-0504-68481139.json",
+     "edge_id": "edge:f55841161b03e328ce152f1471d5ebe4b8c7252ece6631e85c91ddef39e0947e",
+     "evidence_status": "DOCUMENT"
+    },
+    {
+     "id": "fact:EPERM-0838",
+     "name": "ag_layer_mapped_vineyard_acres_by_year",
+     "path": "graph/fact/a9/fact-eperm-0838-a904767b.json",
+     "edge_id": "edge:1be93a73b86b64397e6bf7b8df8a365157eeb5a12597f0daa062c5c0c2de37f2",
+     "evidence_status": "COMPUTED"
+    },
+    {
+     "id": "fact:EPERM-0839",
+     "name": "ag_layer_mapped_vineyard_acres_by_year",
+     "path": "graph/fact/8a/fact-eperm-0839-8a23478b.json",
+     "edge_id": "edge:723e1440a349673f2327a15f14e7d338266ee746c2781f2ee6280c2058120bbd",
+     "evidence_status": "COMPUTED"
+    }
+   ]
+  },
+  "acquired_parcels": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:0cbb90e4f5420d8be74c7c69bd32590213f163359718a1f00e85186daf57bcdb",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "member_of_census_set": {
+   "count": 6,
+   "listed": 6,
+   "items": [
+    {
+     "id": "parcel:032-160-072",
+     "name": "APN 032-160-072",
+     "path": "graph/parcel/parcel-032-160-072-0309f392.json",
+     "edge_id": "edge:0ea582ed000af672201700a113f22ef8f3bcbb1340f8a9f75eb30c451cbb2daa",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "parcel:032-160-084",
+     "name": "APN 032-160-084",
+     "path": "graph/parcel/parcel-032-160-084-8e2a88d3.json",
+     "edge_id": "edge:053fe3f00c7c4810715105f4de17f5a72bb8da488bf4a3caa5d491dafdea3e3b",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "parcel:032-160-085",
+     "name": "APN 032-160-085",
+     "path": "graph/parcel/parcel-032-160-085-284321bc.json",
+     "edge_id": "edge:6aff9e202abe98a26c801bedf8cb9666deaa77cf9e2b53e61d64eee932648c92",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "parcel:032-160-086",
+     "name": "APN 032-160-086",
+     "path": "graph/parcel/parcel-032-160-086-75c57271.json",
+     "edge_id": "edge:6f8bbb4f05e38f3468a66220b7ce5020f86487f35cef8269bcda31b2b81a4698",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "parcel:032-160-087",
+     "name": "APN 032-160-087",
+     "path": "graph/parcel/parcel-032-160-087-966e423b.json",
+     "edge_id": "edge:5349bf6f700bc764f58a0c99a5950c921cfc15a7816ede92b86a47b57e131b6f",
+     "evidence_status": "RECORD"
+    },
+    {
+     "id": "parcel:032-160-088",
+     "name": "APN 032-160-088",
+     "path": "graph/parcel/parcel-032-160-088-e85320f8.json",
+     "edge_id": "edge:85b67edb67b9f62f5c7480d31e3f5955ebdf8b3a0021adcaebe5221f80431018",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ }
+}

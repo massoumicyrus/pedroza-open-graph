@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT-14-F002",
+ "type": "fact",
+ "name": "beneficiary_coverage",
+ "md": "graph/fact/b1/fact-at-14-f002-b1b8d22f.md",
+ "json": "graph/fact/b1/fact-at-14-f002-b1b8d22f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b1/fact-at-14-f002-b1b8d22f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:AT-14-F002",
+  "name": "beneficiary_coverage",
+  "observed_at": "2026-11-10",
+  "predicate": "beneficiary_coverage",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:30239",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "VM04 beneficiary pass over voting matters: {'no_external_beneficiary': 7045, 'beneficiary_identified': 2087, 'beneficiary:unidentified': 1663} (of 10795 matter rows classified). 'beneficiary:unidentified' and unclassified matters are the open beneficiary queue",
+  "src": "graph/inbox/vm04/coverage.tsv counted this session",
+  "subject": "graph:pedroza",
+  "text": "VM04 beneficiary pass over voting matters: {'no_external_beneficiary': 7045, 'beneficiary_identified': 2087, 'beneficiary:unidentified': 1663} (of 10795 matter rows classified). 'beneficiary:unidentified' and unclassified matters are the open beneficiary queue",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-10",
+   "grade": "",
+   "id": "AT-14-F002",
+   "object": "VM04 beneficiary pass over voting matters: {'no_external_beneficiary': 7045, 'beneficiary_identified': 2087, 'beneficiary:unidentified': 1663} (of 10795 matter rows classified). 'beneficiary:unidentified' and unclassified matters are the open beneficiary queue",
+   "predicate": "beneficiary_coverage",
+   "source": "graph/inbox/vm04/coverage.tsv counted this session",
+   "subject": "graph:pedroza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "graph:pedroza",
+     "name": "Pedroza machine graph v1",
+     "path": "graph/graph/graph-pedroza-deb5c06f.json",
+     "edge_id": "edge:8dfd0595d0bd343268c9cec5f48efc73f31b92009109b15c42be998ddeae7a4a",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01590",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/e8/fact-eppl-01590-e83bc132.md",
+ "json": "graph/fact/e8/fact-eppl-01590-e83bc132.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e8/fact-eppl-01590-e83bc132.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01590",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9951",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Clif Family Foundation",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:kathleen-f-crawford rel=officer_of dst=org:clif-family-foundation",
+  "subject": "person:kathleen-f-crawford",
+  "text": "officer_of -> Clif Family Foundation",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01590",
+   "object": "officer_of -> Clif Family Foundation",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:kathleen-f-crawford rel=officer_of dst=org:clif-family-foundation",
+   "subject": "person:kathleen-f-crawford"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:kathleen-f-crawford",
+     "name": "Kathleen F Crawford",
+     "path": "graph/person/a5/person-kathleen-f-crawford-a5397c74.json",
+     "edge_id": "edge:30bb9bf381140fa189e0a1538b8b4f8f1f925a910b3443776d41c6f587b5b5e3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

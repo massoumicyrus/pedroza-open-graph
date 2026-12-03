@@ -1,0 +1,185 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-kkr",
+ "type": "company",
+ "name": "KKR & Co.",
+ "md": "graph/company/company-kkr-18d7a6ef.md",
+ "json": "graph/company/company-kkr-18d7a6ef.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-kkr-18d7a6ef.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company-kkr",
+  "kind": "company",
+  "name": "KKR & Co.",
+  "props": {
+   "note": "Acquired Atlantic Aviation from Macquarie Infrastructure Corp: signed Jun 7, 2021 at $4.475B incl. ~$1.0B debt; closed Sep 23-24, 2021; merged Ross Aviation's 19 locations into Atlantic; Apollo-managed funds took a significant interest Aug 2026 at ~$10B valuation, KKR remaining a substantial shareholder.",
+   "props": {
+    "agent_address": "181 ANDRIEUX ST, SONOMA, CA, 95476",
+    "agent_name": "AMSONYN PENALOZA ALMANZA",
+    "formation_date": "2026-09-20",
+    "mailing_address": "181 ANDRIEUX ST, STE 206, SONOMA, CA, 95476, United States",
+    "managers_members_officers": "AMSONYN PENALOZA ALMANZA",
+    "principal_address": "181 ANDRIEUX ST STE 206, SONOMA, CA, 95476",
+    "sos_entity_number": "B20260426848",
+    "sos_entity_type": "Limited Liability Company",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND-VARIANT",
+    "sos_source_url": "https://www.bizapedia.com/kkr-and-co-llc.html",
+    "sos_status": "Active"
+   },
+   "sources": [
+    "lanes/laneA-history-ownership.md facts 42-46"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1541",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "acquired_2021": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-atlantic-aviation-fbo-inc",
+     "name": "Atlantic Aviation FBO, Inc. (guarantor, Atlantic lease)",
+     "path": "graph/company/company-atlantic-aviation-fbo-inc-1d9fec99.json",
+     "edge_id": "edge:78b0079e9d213b332eedda8f5551be27b4681558f0873b00cc87023063b56d31",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 13,
+   "listed": 13,
+   "items": [
+    {
+     "id": "fact:EORG-1241",
+     "name": "entity_number",
+     "path": "graph/fact/d7/fact-eorg-1241-d77fc184.json",
+     "edge_id": "edge:cec7293ffe3ab72fab3d9cfda0885ff47beab788f1e75bc557a6a0d36da628a6",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1242",
+     "name": "sos_status",
+     "path": "graph/fact/5a/fact-eorg-1242-5a2b144d.json",
+     "edge_id": "edge:c792e4b898b69cc744fef2c0e8d0f7756bf6c64441e7b86a235d79ebfc702462",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1243",
+     "name": "entity_type",
+     "path": "graph/fact/c2/fact-eorg-1243-c20df67a.json",
+     "edge_id": "edge:15b8e72ce2d6e3248d52e233d825d927257de66a100b66e92ad9fc789809c142",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1244",
+     "name": "formation_date",
+     "path": "graph/fact/cc/fact-eorg-1244-ccdb0abf.json",
+     "edge_id": "edge:ed8c56aeb2da670234e31f6a374da659de793580945dfff2708e8b4d44ea1f9d",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1245",
+     "name": "principal_address",
+     "path": "graph/fact/c5/fact-eorg-1245-c586a55d.json",
+     "edge_id": "edge:753bb9c92db6922d979670ca2edee927a3097e4eb3c9137f6d8bc142573f5cea",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1246",
+     "name": "mailing_address",
+     "path": "graph/fact/88/fact-eorg-1246-889e00b5.json",
+     "edge_id": "edge:61891e2f787fee414e63185909d0dd384f8d57b135198e858e5699f06f02233d",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1247",
+     "name": "agent_for_service",
+     "path": "graph/fact/1b/fact-eorg-1247-1b3c8831.json",
+     "edge_id": "edge:49040d586745ff8499cf971b68ba7bd92f0b26503343e438b25056940acd9e2c",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1248",
+     "name": "agent_address",
+     "path": "graph/fact/47/fact-eorg-1248-47de9f8f.json",
+     "edge_id": "edge:2498d04fbf4321618c85a36795d8c7f10d1d251538e2a22b9a23365f96bf6dd4",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1804",
+     "name": "sos_entity_number",
+     "path": "graph/fact/02/fact-f-s1804-0281c017.json",
+     "edge_id": "edge:930eb2b89894914adba473b3a22660e7a4b269cd8c56a4a379aaa807b3aa0e3d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1805",
+     "name": "sos_status",
+     "path": "graph/fact/61/fact-f-s1805-618f853b.json",
+     "edge_id": "edge:47d53ebf9e5db1ec782e7327941ff50729dab2ca386d24d2fb3447a373f1f976",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1806",
+     "name": "formation_date",
+     "path": "graph/fact/16/fact-f-s1806-1661ecbd.json",
+     "edge_id": "edge:4fc55a510ebe74c0cc7bc0a68ed6538053050c5a90044b5d03e54ae626e0faec",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1807",
+     "name": "principal_address",
+     "path": "graph/fact/ea/fact-f-s1807-eae7306c.json",
+     "edge_id": "edge:73c73ddf052b557694b8016d80b38800bb07bb9ef908b7638bb57a50ebb3c671",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00303",
+     "name": "abc_license_search",
+     "path": "graph/fact/46/fact-vm16-lanea-00303-461278b2.json",
+     "edge_id": "edge:5f37238ef13bdbb37c67b218758ced1a053037347e0f6661fe185859d0a05cde",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:amsonyn-penaloza-almanza",
+     "name": "Amsonyn Penaloza Almanza",
+     "path": "graph/person/9c/person-amsonyn-penaloza-almanza-9c7ce99d.json",
+     "edge_id": "edge:7ca8bc878f4087d64e6204977c0a1e3268c6e7a302f32cc0aaecba90ee69e5ba",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:amsonyn-penaloza-almanza",
+     "name": "Amsonyn Penaloza Almanza",
+     "path": "graph/person/9c/person-amsonyn-penaloza-almanza-9c7ce99d.json",
+     "edge_id": "edge:045d98e6a62026818aa4b8eadfa7a09b9e07a55d0839ef7abd46bd026bd219dc",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

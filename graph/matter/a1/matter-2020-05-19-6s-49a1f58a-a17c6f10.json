@@ -1,0 +1,112 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-05-19-6s-49a1f58a",
+ "type": "matter",
+ "name": "Director of Public Works requests adoption of a resolution certifying to the State Department of Transportation, the total mileage of Napa County maintained roa",
+ "md": "graph/matter/a1/matter-2020-05-19-6s-49a1f58a-a17c6f10.md",
+ "json": "graph/matter/a1/matter-2020-05-19-6s-49a1f58a-a17c6f10.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/a1/matter-2020-05-19-6s-49a1f58a-a17c6f10.json",
+ "aliases": [
+  "matter:2020-05-19-6S"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-05-19-6s-49a1f58a",
+  "kind": "matter",
+  "name": "Director of Public Works requests adoption of a resolution certifying to the State Department of Transportation, the total mileage of Napa County maintained roads as of May 2020 in accordance with the",
+  "props": {
+   "body": "lane3-bos-2019-2020.jsonl",
+   "date": "2020-05-19",
+   "file": "6S",
+   "merged_alias_ids": [
+    "matter:2020-05-19-6S"
+   ],
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4570"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15207",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a60a0f27a2bd3f5b63f6b8944c68c7e699db6128def9adadad294719cf678471",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05237",
+     "name": "board_action_recorded",
+     "path": "graph/fact/b8/fact-r2evote-05237-b8fcf497.json",
+     "edge_id": "edge:26a815c424d5663db95ee3ab6ae23998d223896490ae8d5cce89b4686cad9cde",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05238",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/f4/fact-r2evote-05238-f4d4a9f4.json",
+     "edge_id": "edge:7fa5a51e0bb81f3ed93bf339ed567c66e31eb0b1b5fc3692c8c372eb8bc07e81",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:cca8c901c7ca33ff88d8637c6d984472ad3fc5c03c9491f494782b3e20bca31d",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:497df42aedaa36be8110959aade09b79868b723fb743c587fef73ba00df616f5",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:eee6ef6012653f256925d0b2b3f5bdf8633ca89c960ccfd6451d95f61db82cf1",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

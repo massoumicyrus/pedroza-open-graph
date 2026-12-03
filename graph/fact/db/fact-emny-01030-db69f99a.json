@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01030",
+ "type": "fact",
+ "name": "schedule_F497P2_line",
+ "md": "graph/fact/db/fact-emny-01030-db69f99a.md",
+ "json": "graph/fact/db/fact-emny-01030-db69f99a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/db/fact-emny-01030-db69f99a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01030",
+  "name": "schedule_F497P2_line",
+  "observed_at": "2020-01-08",
+  "predicate": "schedule_F497P2_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3832",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Mariam Aboudamous for Supervisor 2020 | $5000.0 | Tran_ID EXP63 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_497_2020-0108.xlsx period F497P2 Sch F497P2 Tran_ID EXP63",
+  "subject": "committee:1416219",
+  "text": "Mariam Aboudamous for Supervisor 2020 | $5000.0 | Tran_ID EXP63 |",
+  "type": "fact",
+  "value": {
+   "date": "2020-01-08",
+   "grade": "PRIMARY",
+   "id": "EMNY-01030",
+   "object": "Mariam Aboudamous for Supervisor 2020 | $5000.0 | Tran_ID EXP63 |",
+   "predicate": "schedule_F497P2_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_497_2020-0108.xlsx period F497P2 Sch F497P2 Tran_ID EXP63",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:c010cfcf1afe078a8cfefa33e4f50cad6ac94e37aa2ee14b0500971956021fae",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

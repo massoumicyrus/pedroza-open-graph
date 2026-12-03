@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0178",
+ "type": "fact",
+ "name": "formation_date",
+ "md": "graph/fact/f8/fact-eorg-0178-f85d03a9.md",
+ "json": "graph/fact/f8/fact-eorg-0178-f85d03a9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f8/fact-eorg-0178-f85d03a9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0178",
+  "name": "formation_date",
+  "observed_at": "1999-01-01",
+  "predicate": "formation_date",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4788",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1999-01-01",
+  "src": "https://www.bizapedia.com/mer-et-soleil-llc.html | objects.jsonl id=company:mer-et-soleil props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:mer-et-soleil",
+  "text": "1999-01-01",
+  "type": "fact",
+  "value": {
+   "date": "1999-01-01",
+   "grade": "LEAD",
+   "id": "EORG-0178",
+   "object": "1999-01-01",
+   "predicate": "formation_date",
+   "source": "https://www.bizapedia.com/mer-et-soleil-llc.html | objects.jsonl id=company:mer-et-soleil props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:mer-et-soleil"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:mer-et-soleil",
+     "name": "Mer et Soleil",
+     "path": "graph/company/company-mer-et-soleil-eb277102.json",
+     "edge_id": "edge:a20a60c2e86c6e39b537007d9fd9ebc3730c303c916cc81d197129f1200c20d7",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

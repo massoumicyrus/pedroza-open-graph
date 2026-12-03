@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:bb4d467f9eea6296af44dca059334a5cdb1e9451413027cfe1c399cecbb76151",
+ "type": "fact",
+ "name": "money_flow",
+ "md": "graph/fact/bb/fact-sha256-bb4d467f9eea6296af44dca059334a5cdb1e9451413027cf-bb2dace0.md",
+ "json": "graph/fact/bb/fact-sha256-bb4d467f9eea6296af44dca059334a5cdb1e9451413027cf-bb2dace0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/bb/fact-sha256-bb4d467f9eea6296af44dca059334a5cdb1e9451413027cf-bb2dace0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:sha256:bb4d467f9eea6296af44dca059334a5cdb1e9451413027cfe1c399cecbb76151",
+  "name": "money_flow",
+  "observed_at": "2019+2021",
+  "predicate": "money_flow",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:32509",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "{\"date\": \"2019+2021\", \"payer\": \"Peter Read\", \"payee\": \"Pedroza for Supervisor, FPPC 1374964\", \"amount\": \"9900.00\", \"instrument_or_source\": \"Form 460 Schedule A: 5000 (2019) + 4900 (2021); county-filings-460.md\", \"ontology\": \"04 Campaign money\", \"evidence_grade\": \"PRIMARY (filing-based)\", \"independently_verified\": \"Partial\", \"duplicate_or_overlap\": \"Conflicts with Chronicle 23100 claim (next row). Circle R Ranch LLC gave a separate 5000 (nine-at-5000 list)\"}",
+  "src": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+  "subject": "person:peter-read",
+  "text": "{\"date\": \"2019+2021\", \"payer\": \"Peter Read\", \"payee\": \"Pedroza for Supervisor, FPPC 1374964\", \"amount\": \"9900.00\", \"instrument_or_source\": \"Form 460 Schedule A: 5000 (2019) + 4900 (2021); county-filings-460.md\", \"ontology\": \"04 Campaign money\", \"evidence_grade\": \"PRIMARY (filing-based)\", \"independently_verified\": \"Partial\", \"duplicate_or_overlap\": \"Conflicts with Chronicle 23100 claim (next row). Circle R Ranch LLC gave a separate 5000 (nine-at-5000 list)\"}",
+  "type": "fact",
+  "value": {
+   "date": "2019+2021",
+   "grade": "",
+   "id": "",
+   "object": "{\"date\": \"2019+2021\", \"payer\": \"Peter Read\", \"payee\": \"Pedroza for Supervisor, FPPC 1374964\", \"amount\": \"9900.00\", \"instrument_or_source\": \"Form 460 Schedule A: 5000 (2019) + 4900 (2021); county-filings-460.md\", \"ontology\": \"04 Campaign money\", \"evidence_grade\": \"PRIMARY (filing-based)\", \"independently_verified\": \"Partial\", \"duplicate_or_overlap\": \"Conflicts with Chronicle 23100 claim (next row). Circle R Ranch LLC gave a separate 5000 (nine-at-5000 list)\"}",
+   "predicate": "money_flow",
+   "source": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+   "subject": "Peter Read"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:peter-read",
+     "name": "Peter Read",
+     "path": "graph/person/5b/person-peter-read-5b84cbf2.json",
+     "edge_id": "edge:b2307eae58ba190fda3bd3b8f3a1505fe20a0bd05973b53710815b7b8da161c8",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

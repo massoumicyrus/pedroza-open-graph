@@ -1,0 +1,131 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:margie-mohler",
+ "type": "person",
+ "name": "Margie Mohler",
+ "md": "graph/person/86/person-margie-mohler-86255950.md",
+ "json": "graph/person/86/person-margie-mohler-86255950.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/86/person-margie-mohler-86255950.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:margie-mohler",
+  "kind": "person",
+  "name": "Margie Mohler",
+  "props": {
+   "appearances_stories": "3",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B1-058",
+     "B5-093"
+    ],
+    "degree_out": [
+     {
+      "name": "Town of Yountville",
+      "rel": "mayor",
+      "source_url": "https://nvta.ca.gov/biography-of-margie-mohler-mayor-of-yountville/"
+     },
+     {
+      "name": "Napa Valley Transportation Authority",
+      "rel": "commissioner / board member",
+      "source_url": "https://nvta.ca.gov/biography-of-margie-mohler-mayor-of-yountville/"
+     },
+     {
+      "name": "Ciencia Group, LLC",
+      "rel": "founder",
+      "source_url": "https://nvta.ca.gov/biography-of-margie-mohler-mayor-of-yountville/"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Founder, Ciencia Group, LLC (pharmaceutical consulting, founded 1999), per NVTA's published biography",
+      "source_url": "https://nvta.ca.gov/biography-of-margie-mohler-mayor-of-yountville/"
+     }
+    ],
+    "links": [
+     {
+      "title": "NVTA published biography: Margie Mohler, Mayor of Yountville (elected Nov 2022; council member since 2008); NVTA board 2008-2014 and 2020-present; founded Ciencia Group, LLC (pharmaceutical consulting, 1999)",
+      "type": "official_site",
+      "url": "https://nvta.ca.gov/biography-of-margie-mohler-mayor-of-yountville/"
+     },
+     {
+      "title": "Town of Yountville meeting portal: July 7, 2026 council minutes with Mohler as Mayor",
+      "type": "other",
+      "url": "https://townofyountville.primegov.com/api/compilemeetingattachmenthistory/historyattachment/?historyId=a0822113-a334-4031-a7df-4cf50b92f6d6"
+     }
+    ],
+    "searches": [
+     "Margie Mohler Yountville mayor council official"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:93",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "commissioner / board member": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-valley-transportation-authority",
+     "name": "Napa Valley Transportation Authority",
+     "path": "graph/agency/agency-napa-valley-transportation-authority-c06a4e1a.json",
+     "edge_id": "edge:58e2e519c76bf5acf057a57eb136e28489781a3ceed7081f485aee4dc36b6554",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "founder": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Ciencia Group, LLC",
+     "name": "Ciencia Group, LLC",
+     "path": "graph/entity/ciencia-group-llc-4bcf7412.json",
+     "edge_id": "edge:30628752f0f64c585b5c5d4f7b0641f63ca3d780bba3f3c7568ef17d7cd01d5b",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "mayor": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "place:town-of-yountville",
+     "name": "Town of Yountville",
+     "path": "graph/place/place-town-of-yountville-50a85d46.json",
+     "edge_id": "edge:d15288a4f7fa15c86aec702680dcc346aa049a113f4fb1b6f5cc10e6eb310180",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:0441afa87a80f6a35cb9a2250d4461a4283e86eeb623c7959b2c4f489fd3d807",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

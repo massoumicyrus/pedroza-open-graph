@@ -1,0 +1,77 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:50aea298370e32652436404409f5e5e0a4441684667c51cc52065543f7e77748",
+ "type": "source_content",
+ "name": "Generate query: donor -> controls company -> sought award -> decision -> funds disbursed",
+ "md": "graph/source_content/b7/sha256-50aea298370e32652436404409f5e5e0a4441684667c51cc52065-b7598a37.md",
+ "json": "graph/source_content/b7/sha256-50aea298370e32652436404409f5e5e0a4441684667c51cc52065-b7598a37.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/b7/sha256-50aea298370e32652436404409f5e5e0a4441684667c51cc52065-b7598a37.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:50aea298370e32652436404409f5e5e0a4441684667c51cc52065543f7e77748",
+  "name": "Generate query: donor -> controls company -> sought award -> decision -> funds disbursed",
+  "provenance": [
+   {
+    "locator": "content/sha256:50aea298370e32652436404409f5e5e0a4441684667c51cc52065543f7e77748",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": null,
+   "completion_criteria": "Returned paths with time bounds, null results and provenance",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    }
+   ],
+   "id": "task:T105",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 5",
+   "source_row": 106,
+   "source_state": "DELEGATED",
+   "source_where": "Campaign contributions, firm registry, contracts",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Generate query: donor -> controls company -> sought award -> decision -> funds disbursed",
+   "type": "task",
+   "work_id": "T105"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:b7e3d696af224c96dc586709bc41bfde18b399ddb62bf305e5507ebfe4bcf693",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T105",
+     "name": "Generate query: donor -> controls company -> sought award -> decision -> funds disbursed",
+     "path": "graph/protocol_task/protocol-task-task-t105-fec31290.json",
+     "edge_id": "edge:5341f1d022bd2dc55adf522d01f9698854718856f4b739ddd8d609c8555b52c6",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

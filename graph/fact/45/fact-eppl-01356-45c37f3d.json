@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01356",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/45/fact-eppl-01356-45c37f3d.md",
+ "json": "graph/fact/45/fact-eppl-01356-45c37f3d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/45/fact-eppl-01356-45c37f3d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01356",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9717",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> J. Moss Wines",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:james-moss rel=member_of dst=org:j-moss-wines",
+  "subject": "person:james-moss",
+  "text": "member_of -> J. Moss Wines",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01356",
+   "object": "member_of -> J. Moss Wines",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:james-moss rel=member_of dst=org:j-moss-wines",
+   "subject": "person:james-moss"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:james-moss",
+     "name": "James Moss",
+     "path": "graph/person/86/person-james-moss-861ec0c7.json",
+     "edge_id": "edge:1c59cc59073de766bf7794da7160d91935f3928c9a8c6d7362e6b962c3026a89",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

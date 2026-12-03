@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01382",
+ "type": "fact",
+ "name": "schedule_A_line",
+ "md": "graph/fact/08/fact-emny-01382-08075659.md",
+ "json": "graph/fact/08/fact-emny-01382-08075659.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/08/fact-emny-01382-08075659.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01382",
+  "name": "schedule_A_line",
+  "observed_at": "2021-06-18",
+  "predicate": "schedule_A_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4184",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Van Winden Nursery, LLC(Theresa Staggs) | $200.0 | Tran_ID INC147 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | farm-bureau_460_2021-H1.xlsx period Van Winden Nursery, LLC(Theresa Staggs) Sch A Tran_ID INC147",
+  "subject": "committee:1416219",
+  "text": "Van Winden Nursery, LLC(Theresa Staggs) | $200.0 | Tran_ID INC147 |",
+  "type": "fact",
+  "value": {
+   "date": "2021-06-18",
+   "grade": "PRIMARY",
+   "id": "EMNY-01382",
+   "object": "Van Winden Nursery, LLC(Theresa Staggs) | $200.0 | Tran_ID INC147 |",
+   "predicate": "schedule_A_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | farm-bureau_460_2021-H1.xlsx period Van Winden Nursery, LLC(Theresa Staggs) Sch A Tran_ID INC147",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:e8ae8f6f85d3c46a3ca858858fa0b0cc1e917ad5a81669e7e0b531a667834b5f",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

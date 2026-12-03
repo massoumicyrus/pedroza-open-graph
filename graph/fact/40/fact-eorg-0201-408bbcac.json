@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0201",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/40/fact-eorg-0201-408bbcac.md",
+ "json": "graph/fact/40/fact-eorg-0201-408bbcac.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/40/fact-eorg-0201-408bbcac.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0201",
+  "name": "entity_type",
+  "observed_at": "1947-04-26",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4811",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Stock Corporation - General",
+  "src": "https://www.bizapedia.com/napa-jet-center-inc.html | objects.jsonl id=company:napa-jet-center props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company-napa-jet-center-inc-atlantic",
+  "text": "Stock Corporation - General",
+  "type": "fact",
+  "value": {
+   "date": "1947-04-26",
+   "grade": "LEAD",
+   "id": "EORG-0201",
+   "object": "Stock Corporation - General",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/napa-jet-center-inc.html | objects.jsonl id=company:napa-jet-center props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:napa-jet-center"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-napa-jet-center-inc-atlantic",
+     "name": "Napa Jet Center, Inc. dba Atlantic Aviation",
+     "path": "graph/company/company-napa-jet-center-inc-atlantic-c43075ec.json",
+     "edge_id": "edge:e5e0ea5d65f04be72a52e775c97d82774cd196a1fd235177aa96d09a8dc75a63",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

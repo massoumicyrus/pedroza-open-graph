@@ -1,0 +1,58 @@
+# matter, group 97
+
+54 objects.
+
+- [9:00 AM Recess to the Board of Equalization special meeting (see BOE Minutes).](matter-2017-11-27-8b-b79b3b22-970dfa78.md) `matter:2017-11-27-8b-b79b3b22`
+- [9:35 AM](matter-2019-02-26-9e-5522990a-973c2bf5.md) `matter:2019-02-26-9e-5522990a`
+- [9:35 AM County Executive Officer requests that the Board receive a report from the County's State legislative advocate, Shaw/Yoder/Antwih, Inc., on the 2017 Sta](matter-2017-11-21-9c-2c3bed94-97e1c489.md) `matter:2017-11-21-9c-2c3bed94`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign renewal of Revenue Agreement No. 170682B w](matter-2018-10-23-6e-126aac0d-974576cb.md) `matter:2018-10-23-6e-126aac0d`
+- [APPROVAL OF MINUTES REQUESTED ACTION: Approval of the February 05, 2024 special meeting minutes.](matter-2024-06-24-24-990-8a8b581c-97c2bb09.md) `matter:2024-06-24-24-990-8a8b581c`
+- [Approve 2014-2015 CDBG Annual Plan](matter-2014-05-06-hist-10429-1ff86d68-9787ff9b.md) `matter:2014-05-06-hist-10429-1ff86d68`
+- [Approve and authorize Amendment No. 2 to Agreement No. 190166B with Ever Well Health Systems, LLC, to increase the contract maximum by $350,000 for a new annual](matter-2024-05-07-24-336-92ac888d-9752048d.md) `matter:2024-05-07-24-336-92ac888d`
+- [Approve minutes from the April 16, 2024 meeting.](matter-2024-05-14-24-820-d944243a-97ec2be7.md) `matter:2024-05-14-24-820-d944243a`
+- [Audited Comprehensive Annual Financial Report (CAFR) and Auditor™s Memorandum on Internal Controls (MOIC) for the Fiscal Year ended June 30, 2013](matter-2014-03-04-hist-10269-92df4ab6-97a73ca7.md) `matter:2014-03-04-hist-10269-92df4ab6`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the May 2, 2023 meeting.](matter-2023-06-13-23-0849-f26d5916-976e4f8c.md) `matter:2023-06-13-23-0849-f26d5916`
+- [County Counsel and County Executive Officer/Director of Emergency Services request the affirmation of Resolution No. 2015-36 extending the Proclamation of Local](matter-2015-11-03-6j-a87f85b8-97046caf.md) `matter:2015-11-03-6j-a87f85b8`
+- [County Counsel requests approval of and authorization to execute a conflict waiver with Burke, Williams & Sorensen, LLP as part of contracting for specialized l](matter-2018-10-16-6j-2cb5a7d3-978f796d.md) `matter:2018-10-16-6j-2cb5a7d3`
+- [County Fire Chief requests approval of and authorization for the Chair to sign renewal of revenue Agreement No. 6089-1 with the California Department of Veteran](matter-2015-03-03-6a-cb79b37b-9754baa0.md) `matter:2015-03-03-6a-cb79b37b`
+- [Director of Child Support Services requests approval of and authorization for the Chair to sign the renewal of Agreement No. 190005B with American Eagle Attorne](matter-2021-07-13-21-438-80da0526-97392099.md) `matter:2021-07-13-21-438-80da0526`
+- [Director of Child Support Services requests approval of and authorization to sign a renewal of the Plan of Cooperation with the Superior Court of California, Co](matter-2021-09-28-21-869-d2763e98-973637ed.md) `matter:2021-09-28-21-869-d2763e98`
+- [Director of Health and Human Services and](matter-2015-06-23-6m-e321879c-97bd755b.md) `matter:2015-06-23-6m-e321879c`
+- [Director of Health and Human Services requests adoption of a resolution updating the Bylaws of the Napa County Emergency Medical Care Committee (EMCC). R-2016-1](matter-2016-11-08-6l-0e66e8df-971ebe82.md) `matter:2016-11-08-6l-0e66e8df`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-07-6h-fb730120-97e9a33a.md) `matter:2016-06-07-6h-fb730120`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Renewal Agreement No. 190203B (formerly 190203C) with Richard](matter-2021-08-17-21-678-33716acf-975b2108.md) `matter:2021-08-17-21-678-33716acf`
+- [Director of Human Resources to introduce new County employees.](matter-2019-12-10-4a-8d9730f3-97c9908e.md) `matter:2019-12-10-4a-8d9730f3`
+- [Director of Public Works and Director of Library Services request the following actions regarding the Napa County Library Modular Conference Room (Project, PW 2](matter-2022-07-26-22-1446-0dd34d89-97f711b7.md) `matter:2022-07-26-22-1446-0dd34d89`
+- [Director of Public Works requests adoption of a resolution authorizing the](matter-2015-04-07-6p-081b710f-97ccb9ad.md) `matter:2015-04-07-6p-081b710f`
+- [Director of Public Works requests the following actions for the "Spanish Flat Equipment Yard Repair Project", RDS 20-53: 1. Award of the contract for the "Spani](matter-2022-06-07-22-1152-9f64eaf7-97b9bcf5.md) `matter:2022-06-07-22-1152-9f64eaf7`
+- [Director of Public Works requests the following actions regarding the Annual Roads Striping/Guardrail Project 2021: 1. Approval to create a new Roads CIP Projec](matter-2021-09-14-21-846-a5cfdc69-978fe51a.md) `matter:2021-09-14-21-846-a5cfdc69`
+- [Director of Public Works requests the following related to upgrading the HVAC management system for County facilities: 1. Approval of a Budget Transfer increasi](matter-2021-10-19-21-958-f203b738-9794e167.md) `matter:2021-10-19-21-958-f203b738`
+- [Interim County Executive Officer, acting as the Director of Emergency Services, requests adoption of a Resolution continuing the State of Local Emergency due to](matter-2022-12-13-22-2240-1d6ab5a4-97d123f5.md) `matter:2022-12-13-22-2240-1d6ab5a4`
+- [matter:2014-09-16-hist-11338-8389d1a3](matter-2014-09-16-hist-11338-8389d1a3-9718267a.md) `matter:2014-09-16-hist-11338-8389d1a3`
+- [matter:2015-04-07-6c-3f980b7d](matter-2015-04-07-6c-3f980b7d-97af5d99.md) `matter:2015-04-07-6c-3f980b7d`
+- [matter:2015-10-20-6e-730ca1bb](matter-2015-10-20-6e-730ca1bb-97438a4d.md) `matter:2015-10-20-6e-730ca1bb`
+- [matter:2016-02-02-9C](matter-2016-02-02-9c-976f2426.md) `matter:2016-02-02-9C`
+- [matter:2017-01-24-9B](matter-2017-01-24-9b-973c7fc7.md) `matter:2017-01-24-9B`
+- [matter:2017-06-06-6N](matter-2017-06-06-6n-97848e81.md) `matter:2017-06-06-6N`
+- [matter:2017-06-20-6LL](matter-2017-06-20-6ll-9762a1f4.md) `matter:2017-06-20-6LL`
+- [matter:2017-08-01-9B](matter-2017-08-01-9b-974c0d45.md) `matter:2017-08-01-9B`
+- [matter:2018-02-06-6A](matter-2018-02-06-6a-9776cd78.md) `matter:2018-02-06-6A`
+- [matter:2018-04-10-6y-2695d42f](matter-2018-04-10-6y-2695d42f-97dbb9be.md) `matter:2018-04-10-6y-2695d42f`
+- [matter:2018-06-05-6M](matter-2018-06-05-6m-97967d6b.md) `matter:2018-06-05-6M`
+- [matter:2019-03-12-6K](matter-2019-03-12-6k-9746b7a4.md) `matter:2019-03-12-6K`
+- [matter:2019-07-09-6II](matter-2019-07-09-6ii-975926b6.md) `matter:2019-07-09-6II`
+- [matter:2019-07-09-6U](matter-2019-07-09-6u-97a53ca0.md) `matter:2019-07-09-6U`
+- [matter:2019-09-24-6N](matter-2019-09-24-6n-975a7eff.md) `matter:2019-09-24-6N`
+- [matter:2019-10-08-6L](matter-2019-10-08-6l-970d3c30.md) `matter:2019-10-08-6L`
+- [matter:2020-01-14-10A](matter-2020-01-14-10a-97d42376.md) `matter:2020-01-14-10A`
+- [matter:2020-06-16-6I](matter-2020-06-16-6i-97daa476.md) `matter:2020-06-16-6I`
+- [matter:2020-06-23-6M](matter-2020-06-23-6m-9793f6a8.md) `matter:2020-06-23-6M`
+- [matter:2021-09-28-21-899-5dd9974f](matter-2021-09-28-21-899-5dd9974f-97cb77c1.md) `matter:2021-09-28-21-899-5dd9974f`
+- [matter:2021-12-17-21-1399-3e641b4a](matter-2021-12-17-21-1399-3e641b4a-9741d010.md) `matter:2021-12-17-21-1399-3e641b4a`
+- [matter:2023-11-28-23-1838-49afbe8e](matter-2023-11-28-23-1838-49afbe8e-9757077e.md) `matter:2023-11-28-23-1838-49afbe8e`
+- [Petition for Decertification “ Non-Safety Bargaining Unit Represented by Napa City Employees Association/SEIU Local 1021](matter-2014-04-15-hist-10433-1c251313-97ecd721.md) `matter:2014-04-15-hist-10433-1c251313`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2017-06-06-15a-4b8d8730-97c3384c.md) `matter:2017-06-06-15a-4b8d8730`
+- [Recess to the Silverado Community Services District (SCSD) meeting (See SCSD Minutes).](matter-2015-06-23-9h-6d2dacf6-97df8129.md) `matter:2015-06-23-9h-6d2dacf6`
+- [Sheriff requests approval of Budget Transfer No. SHE008 appropriating $45,050 in the Sheriff’s budget with offsetting revenues from the State of California, Dep](matter-2015-04-07-6b-34ec69bc-976ab65f.md) `matter:2015-04-07-6b-34ec69bc`
+- [Transportation Development Act Article 3 Pedestrian/Bicycle Project Funding for Tulocay Bridge and Trail Paving](matter-2013-08-06-hist-9282-f3922de7-97818daa.md) `matter:2013-08-06-hist-9282-f3922de7`
+- [Treasurer-Tax Collector requests approval of and authorization for the Chair to sign a Sale and Purchase Agreement No. 240128B with the Napa County Land Trust D](matter-2023-08-22-23-1451-bb20d929-97189546.md) `matter:2023-08-22-23-1451-bb20d929`

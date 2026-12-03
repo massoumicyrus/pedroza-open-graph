@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:1103c80e3bd21abd024b4dbfac4dec1f22d5aa0b3886a81029e692839e4d8344",
+ "type": "fact",
+ "name": "schedule_f_debt_balances",
+ "md": "graph/fact/7c/fact-sha256-1103c80e3bd21abd024b4dbfac4dec1f22d5aa0b3886a810-7c4b7cea.md",
+ "json": "graph/fact/7c/fact-sha256-1103c80e3bd21abd024b4dbfac4dec1f22d5aa0b3886a810-7c4b7cea.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7c/fact-sha256-1103c80e3bd21abd024b4dbfac4dec1f22d5aa0b3886a810-7c4b7cea.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:sha256:1103c80e3bd21abd024b4dbfac4dec1f22d5aa0b3886a81029e692839e4d8344",
+  "name": "schedule_f_debt_balances",
+  "observed_at": "2023-07-18",
+  "predicate": "schedule_f_debt_balances",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20938",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Line 19 outstanding debts by filing: A12 $1,069.40; A11 $27,636.55; A10 $31,638.87; A9 $0.00 (a prior accrual of $31,638.87 reversed); A8-A7-A6 $0.00; A5 $25,180.00; A4 (the only amendment) $54,142.63 - the amendment raises accrued expenditures/debts by exactly $28,962.63 (vendor invoice received 2022-04-06) and changes no contribution figure; A3 $31,462.63; A2 $0.00; A1 $0.00.",
+  "src": "round2/04-money/county-forms-inventory.tsv via VM 03 phase 2",
+  "subject": "committee:1374964",
+  "text": "Line 19 outstanding debts by filing: A12 $1,069.40; A11 $27,636.55; A10 $31,638.87; A9 $0.00 (a prior accrual of $31,638.87 reversed); A8-A7-A6 $0.00; A5 $25,180.00; A4 (the only amendment) $54,142.63 - the amendment raises accrued expenditures/debts by exactly $28,962.63 (vendor invoice received 2022-04-06) and changes no contribution figure; A3 $31,462.63; A2 $0.00; A1 $0.00.",
+  "type": "fact",
+  "value": {
+   "date": "2023-07-18",
+   "grade": "PRIMARY",
+   "id": "F15",
+   "object": "Line 19 outstanding debts by filing: A12 $1,069.40; A11 $27,636.55; A10 $31,638.87; A9 $0.00 (a prior accrual of $31,638.87 reversed); A8-A7-A6 $0.00; A5 $25,180.00; A4 (the only amendment) $54,142.63 - the amendment raises accrued expenditures/debts by exactly $28,962.63 (vendor invoice received 2022-04-06) and changes no contribution figure; A3 $31,462.63; A2 $0.00; A1 $0.00.",
+   "predicate": "schedule_f_debt_balances",
+   "source": "round2/04-money/county-forms-inventory.tsv via VM 03 phase 2",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:9fe1be0789d3387cb5bc682391ee6c6e25bc76ebd5103998ac69494ee792f30c",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

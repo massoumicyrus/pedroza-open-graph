@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:82768fefaedfdc7bcaeaabe858b95664426e63ef10af6db6206dffb15fdad831",
+ "type": "source_content",
+ "name": "Reconstruct recall allegations from actual filings and decisions",
+ "md": "graph/source_content/53/sha256-82768fefaedfdc7bcaeaabe858b95664426e63ef10af6db6206df-53d46ce2.md",
+ "json": "graph/source_content/53/sha256-82768fefaedfdc7bcaeaabe858b95664426e63ef10af6db6206df-53d46ce2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/53/sha256-82768fefaedfdc7bcaeaabe858b95664426e63ef10af6db6206df-53d46ce2.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:82768fefaedfdc7bcaeaabe858b95664426e63ef10af6db6206dffb15fdad831",
+  "name": "Reconstruct recall allegations from actual filings and decisions",
+  "provenance": [
+   {
+    "locator": "content/sha256:82768fefaedfdc7bcaeaabe858b95664426e63ef10af6db6206dffb15fdad831",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T16:32:00-08:00",
+   "completion_criteria": "Claim-by-claim findings",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T16:32:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T062",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 3",
+   "source_row": 63,
+   "source_state": "COMPLETED",
+   "source_where": "Recall documents, BOS minutes",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "timestamp_conflict": "source reports completion before its recorded assignment",
+   "title": "Reconstruct recall allegations from actual filings and decisions",
+   "type": "task",
+   "work_id": "T062"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:0eaf3c41e9573a7f13efda76acc2126e644883dddeca0a02846553a8204f6e66",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T062",
+     "name": "Reconstruct recall allegations from actual filings and decisions",
+     "path": "graph/protocol_task/protocol-task-task-t062-b97a83b6.json",
+     "edge_id": "edge:abba74c8e177bde2685d3aa53532b9d311d04276dad61c11f68adc0656701f20",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

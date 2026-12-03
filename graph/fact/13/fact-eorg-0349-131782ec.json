@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0349",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/13/fact-eorg-0349-131782ec.md",
+ "json": "graph/fact/13/fact-eorg-0349-131782ec.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/13/fact-eorg-0349-131782ec.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0349",
+  "name": "entity_type",
+  "observed_at": "2016-02-10",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4959",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Limited Liability Company - Out of State",
+  "src": "https://www.bizapedia.com/the-prisoner-wine-company-llc.html | objects.jsonl id=company:prisoner-wine-company props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:prisoner-wine-company",
+  "text": "Limited Liability Company - Out of State",
+  "type": "fact",
+  "value": {
+   "date": "2016-02-10",
+   "grade": "LEAD",
+   "id": "EORG-0349",
+   "object": "Limited Liability Company - Out of State",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/the-prisoner-wine-company-llc.html | objects.jsonl id=company:prisoner-wine-company props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:prisoner-wine-company"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:prisoner-wine-company",
+     "name": "Prisoner Wine Company",
+     "path": "graph/company/company-prisoner-wine-company-0b93ff74.json",
+     "edge_id": "edge:32ab7a1af5d2eae3c7b41acd9fc585e738f2a70d29c499802ae7ba2584885cc3",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

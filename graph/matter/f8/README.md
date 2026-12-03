@@ -1,0 +1,41 @@
+# matter, group f8
+
+37 objects.
+
+- [9:00 AM Recess to the Board of Equalization meeting (see BOE Minutes).](matter-2018-02-27-9a-7d3e5ff0-f8f3f9f5.md) `matter:2018-02-27-9a-7d3e5ff0`
+- [Approve and authorize Amendment No. 1 to Agreement No. 230007B (FC) with the Napa County Resource Conservation District (RCD), to increase the maximum amount of](matter-2024-07-16-24-1093-f8394307-f81c16ac.md) `matter:2024-07-16-24-1093-f8394307`
+- [Approve City Council Minutes for the Regular City Council Meetings and the Special City Council Meeting.](matter-2013-01-15-hist-8231-3a35f6f5-f84db8cd.md) `matter:2013-01-15-hist-8231-3a35f6f5`
+- [Auditor-Controller requests authorization to prepare the necessary accounting entries to close the financial books for the fiscal year ended June 30, 2023. (4/5](matter-2023-08-22-23-1471-4e26bfc9-f8747571.md) `matter:2023-08-22-23-1471-4e26bfc9`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the February 7, 2023 meeting.](matter-2023-03-14-23-0288-6b6ea0a3-f8dbaaf5.md) `matter:2023-03-14-23-0288-6b6ea0a3`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-04-24-15c-f320c846-f85f9c50.md) `matter:2017-04-24-15c-f320c846`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (2 cases) Closed s](matter-2015-01-06-15a-e79620fe-f88d09c5.md) `matter:2015-01-06-15a-e79620fe`
+- [CONSENT ITEMS](matter-2022-03-01-x-4c18d538-f8076fab.md) `matter:2022-03-01-x-4c18d538`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a renewal of Agreement No. 180001B with California State Univ](matter-2018-06-19-6r-a92685e2-f8a26e2c.md) `matter:2018-06-19-6r-a92685e2`
+- [Director of Health and Human Services requests authorization to utilize Tobacco Master Settlement Agreement funds in the amount of $108,500 for one-time funding](matter-2020-05-05-6k-25626161-f80ef2c7.md) `matter:2020-05-05-6k-25626161`
+- [Director of Human Resources requests adoption of a Resolution approving adjustments for certain management and confidential classifications based on a classific](matter-2022-12-13-22-2245-d0bcf75c-f8e9ec59.md) `matter:2022-12-13-22-2245-d0bcf75c`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2018-11-13-4a-960046c5-f8d58d98.md) `matter:2018-11-13-4a-960046c5`
+- [Director of Public Works requests adoption of a resolution temporarily closing portions of Silverado Trail, Oak Knoll Avenue, Big Ranch Road and El Centro Avenu](matter-2016-02-02-6c-4adc51a8-f8732c41.md) `matter:2016-02-02-6c-4adc51a8`
+- [Director of Public Works requests approval of a $700,000 Budget Transfer from County Service Area No. 3 (CSA No. 3) fire available fund balance (Fund 2800, Sub-](matter-2023-08-08-23-1366-1205c228-f8e36ed3.md) `matter:2023-08-08-23-1366-1205c228`
+- [Director of Public Works requests the following actions related to the Napa River Restoration Oakville to Oak Knoll, Group A Sites Revegetation Project", PW 17-](matter-2016-11-08-6q-4feda70a-f8e8bbcd.md) `matter:2016-11-08-6q-4feda70a`
+- [matter:2013-03-05-hist-8538-4c5565e3](matter-2013-03-05-hist-8538-4c5565e3-f8bb9d49.md) `matter:2013-03-05-hist-8538-4c5565e3`
+- [matter:2015-01-27-6c-b37fb96f](matter-2015-01-27-6c-b37fb96f-f846f829.md) `matter:2015-01-27-6c-b37fb96f`
+- [matter:2016-07-12-9E](matter-2016-07-12-9e-f808e868.md) `matter:2016-07-12-9E`
+- [matter:2017-01-10-6AA](matter-2017-01-10-6aa-f8056988.md) `matter:2017-01-10-6AA`
+- [matter:2017-07-18-6K](matter-2017-07-18-6k-f89c3362.md) `matter:2017-07-18-6K`
+- [matter:2017-10-24-6D](matter-2017-10-24-6d-f8071a7b.md) `matter:2017-10-24-6D`
+- [matter:2017-12-05-9F](matter-2017-12-05-9f-f8359a64.md) `matter:2017-12-05-9F`
+- [matter:2018-06-05-6H](matter-2018-06-05-6h-f828c534.md) `matter:2018-06-05-6H`
+- [matter:2019-05-14-9D](matter-2019-05-14-9d-f8a283eb.md) `matter:2019-05-14-9D`
+- [matter:2019-09-17-9C](matter-2019-09-17-9c-f89b267c.md) `matter:2019-09-17-9C`
+- [matter:2019-10-22-6G](matter-2019-10-22-6g-f879637c.md) `matter:2019-10-22-6G`
+- [matter:2020-03-10-6H](matter-2020-03-10-6h-f8cdd69d.md) `matter:2020-03-10-6H`
+- [matter:2020-06-23-6G](matter-2020-06-23-6g-f87eb9ad.md) `matter:2020-06-23-6G`
+- [matter:2021-06-22-21-409-0a72b03a](matter-2021-06-22-21-409-0a72b03a-f8b93914.md) `matter:2021-06-22-21-409-0a72b03a`
+- [matter:2022-01-04-](matter-2022-01-04-f8d8e675.md) `matter:2022-01-04-`
+- [matter:2024-12-17-24-2109](matter-2024-12-17-24-2109-f8660f99.md) `matter:2024-12-17-24-2109`
+- [Parks and Recreation Advisory Commission Recruitment Efforts](matter-2013-03-19-hist-8583-0f7e6262-f834712c.md) `matter:2013-03-19-hist-8583-0f7e6262`
+- [Presentation of a proclamation commemorating the 50th Anniversary of Robert Mondavi Winery. Presented proclamation.](matter-2016-07-19-4a-a77cd34f-f85dc0c9.md) `matter:2016-07-19-4a-a77cd34f`
+- [Second Reading and Final Adoption Ordinance for Establishment of Assistant City Attorney Position](matter-2013-08-20-hist-9319-4f32a485-f8464cc1.md) `matter:2013-08-20-hist-9319-4f32a485`
+- [SET MATTER 8:00 AM PUBLIC EMPLOYEE DISCIPLINE/DISMISSAL/RELEASE (Government Code Section 54957)](matter-2023-01-24-23-0112-e98e4b9b-f8dd951c.md) `matter:2023-01-24-23-0112-e98e4b9b`
+- [SET MATTER 9:30 AM - 5 Minutes Auditor-Controller requests authorization to carry forward estimated Fiscal Year 2020-21 remaining budget and related contract en](matter-2021-06-22-21-567-aaac73d6-f8b63fa0.md) `matter:2021-06-22-21-567-aaac73d6`
+- [SUPPLEMENTAL ITEM Receive and review report of emergency Public Works actions in response to the administration building emergency sewer repair accomplished wit](matter-2024-03-12-24-441-bee1803a-f849c595.md) `matter:2024-03-12-24-441-bee1803a`

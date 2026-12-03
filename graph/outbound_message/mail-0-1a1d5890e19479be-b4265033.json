@@ -1,0 +1,97 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "mail:0:1a1d5890e19479be",
+ "type": "outbound_message",
+ "name": "mail:0:1a1d5890e19479be",
+ "md": "graph/outbound_message/mail-0-1a1d5890e19479be-b4265033.md",
+ "json": "graph/outbound_message/mail-0-1a1d5890e19479be-b4265033.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/outbound_message/mail-0-1a1d5890e19479be-b4265033.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-13T15:31:31.000Z",
+  "attachment_metadata": [],
+  "body_ref": "sha256:cc2b38bf701b161f225cb74cc2ae157c0dc8a61404191ae1756ce3f4fbb0f79d",
+  "cc": "",
+  "date_note": "Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:24.435Z",
+    "previous_hash": "9b5068942b9433dca4c03e5c6a440a05aae9fe73c66fcbbcf2c656362f5e34ad",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:49:24.375Z",
+    "previous_hash": "17869e66a200d4133622d88bffe2e9dd7e9bcb808c5220711432c3772685863a",
+    "reason": "Reconcile current evidence dates and missing request-return edges."
+   }
+  ],
+  "id": "mail:0:1a1d5890e19479be",
+  "labels": [
+   "SENT"
+  ],
+  "name": "mail:0:1a1d5890e19479be",
+  "observed_at": null,
+  "observed_request_state": "Sent — provider message observed",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "source_id": "source:mail:0:1a1d5890e19479be"
+   }
+  ],
+  "provider_message_id": "1a1d5890e19479be",
+  "public_text": "To the City of Napa — City Clerk and local filing officer records custodian:\n\nFor Alfredo Pedroza’s City Council tenure and associated City-filed committees, please provide the existing campaign and economic-interest filing index with committee ID, filing/schedule and amendment history. Exclude the actual Forms 410/460/470/497 and Form 700 already requested in 26-617. Provide only missing public filing receipts or schedules outside that scope, and any applicable public Form 496, ticket/gift/appointment compensation and behested-payment reports, recorded recusals, and public written conflict disclosures not already covered by 26-618 or supplied. Please identify exact public links and filing periods. No personal financial or contact records are requested.\n\nPlease acknowledge receipt and provide a tracking number. Please provide existing, reasonably segregable, nonexempt electronic records in the native or routinely exported format where available. Exact links to complete records are welcome. Please identify any withheld categories and the basis for withholding, and refer me to the correct custodian for records you do not hold. No fees are authorized. If a fee might apply, please give an estimate and a free electronic or inspection alternative before incurring any charge. Please omit nonpublic personal information and produce readily available records in batches where practical. This request does not seek a new report or custom programming.\n\nThank you,\nCyrus Massoumi\n[email omitted]",
+  "recipient": "clerk@cityofnapa.org",
+  "representation": "text/plain",
+  "request_id": "request:city-of-napa:PX-07",
+  "sender": "Cyrus Massoumi <[requester email]>",
+  "source_id": "source:mail:0:1a1d5890e19479be",
+  "subject": "California Public Records Act request PX-07 — Public disclosures and political-finance filing index",
+  "type": "outbound_message",
+  "verified_at": "2026-11-16T08:49:23.387Z",
+  "visibility": "public"
+ },
+ "out": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-07",
+     "name": "Public disclosures and political-finance filing index",
+     "path": "graph/public_records_request/request-city-of-napa-px-07-3a3334d0.json",
+     "edge_id": "edge:ed4405b7f240f54becd0b690bc913fb2a085a30aab2114131973d5cc19decba6",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:af04cf3bfa0dfafd22570ceef6efbb70b7bb33b2fb0f670cac9a0d2a65b04e9b",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:cc2b38bf701b161f225cb74cc2ae157c0dc8a61404191ae1756ce3f4fbb0f79d",
+     "name": "Source content cc2b38bf701b",
+     "path": "graph/source_content/d6/sha256-cc2b38bf701b161f225cb74cc2ae157c0dc8a61404191ae1756ce-d6c44ae2.json",
+     "edge_id": "edge:c87a2670f7e1ad2be5e71a271022cff78114a0c4fbdeb2c324aa7a1400c5a84c",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

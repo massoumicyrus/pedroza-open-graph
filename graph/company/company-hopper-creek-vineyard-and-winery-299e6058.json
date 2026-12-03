@@ -1,0 +1,111 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:hopper-creek-vineyard-and-winery",
+ "type": "company",
+ "name": "Hopper Creek Vineyard and Winery",
+ "md": "graph/company/company-hopper-creek-vineyard-and-winery-299e6058.md",
+ "json": "graph/company/company-hopper-creek-vineyard-and-winery-299e6058.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-hopper-creek-vineyard-and-winery-299e6058.json",
+ "aliases": [
+  "hopper-creek-vineyard-and-winery"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:hopper-creek-vineyard-and-winery",
+  "kind": "company",
+  "name": "Hopper Creek Vineyard and Winery",
+  "props": {
+   "appearances_stories": "1",
+   "first_seen_story_idx": 119,
+   "merged_alias_ids": [
+    "hopper-creek-vineyard-and-winery"
+   ],
+   "owner_vm": "VM10",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B3-077"
+    ],
+    "degree_out": [
+     {
+      "name": "Hoopes Vineyard",
+      "rel": "acquirer (September 2017)",
+      "source_url": "https://www.wineenthusiast.com/culture/industry-news/wine-industry-sees-cross-continental-consolidation-and-local-deals/"
+     }
+    ],
+    "interests": [
+     {
+      "description": "6204 Washington St, Yountville; 8 acres (Cabernet Sauvignon, Merlot); prior proprietor Dieter Tede (acquired 1996); acquired by Hoopes Vineyard (Lindsay Hoopes) in September 2017 and now Hoopes' winery home (Oasis by Hoopes); the property/permit dispute with Napa County (small-winery exemption certificate prohibiting public tastings; county suit 2022) is the B3-077 context",
+      "source_url": "https://www.wineenthusiast.com/culture/industry-news/wine-industry-sees-cross-continental-consolidation-and-local-deals/"
+     }
+    ],
+    "links": [
+     {
+      "title": "Hopper Creek Winery — Napa Wine Project",
+      "type": "other",
+      "url": "https://www.napawineproject.com/hopper-creek-winery/"
+     },
+     {
+      "title": "Wine Enthusiast industry news — Hoopes acquisition of Hopper Creek (September 2017)",
+      "type": "news",
+      "url": "https://www.wineenthusiast.com/culture/industry-news/wine-industry-sees-cross-continental-consolidation-and-local-deals/"
+     }
+    ],
+    "searches": [
+     "Hopper Creek Vineyard Winery Yountville Hoopes acquisition",
+     "Hopper Creek Winery Dieter Tede Napa Wine Project"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   },
+   "source_url": "https://www.winespectator.com/articles/napa-valley-versus-napa-valley",
+   "why_material": "The Yountville property Lindsay Hoopes acquired in 2017 whose 1984 small winery certificate of exemption (no public tastings) is the document at the center of Napa County v. Hoopes; canonical list holds 'Hoopes Vineyard' but not Hopper Creek."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:408",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "acquirer (September 2017)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:hoopes-vineyard",
+     "name": "Hoopes Vineyard",
+     "path": "graph/company/company-hoopes-vineyard-2edb0158.json",
+     "edge_id": "edge:6c332e41e61c871a7c0aa9dfdefbff890bf3f8e03ef4f3b5b7b877cbc948552d",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:AT01-F086",
+     "name": "alias_of",
+     "path": "graph/fact/59/fact-at01-f086-5965068f.json",
+     "edge_id": "edge:af91942eee6882e5f59ce9035579d1fe85d06849237130495bd31d01b06e8326",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:vm16-laneA-00092",
+     "name": "abc_license_search",
+     "path": "graph/fact/bf/fact-vm16-lanea-00092-bf42c417.json",
+     "edge_id": "edge:379129e9d6f98f1a62d34956d179238abd3c29d60b378b4e9825a99483504e09",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

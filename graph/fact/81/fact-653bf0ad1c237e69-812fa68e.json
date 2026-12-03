@@ -1,0 +1,129 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:653bf0ad1c237e69",
+ "type": "fact",
+ "name": "The retained portal search reported one Form 803 filing: Belia Ramos's July 15, 2020 report of a $25,000 Hansen + Miller payment to Browns Valley Fami",
+ "md": "graph/fact/81/fact-653bf0ad1c237e69-812fa68e.md",
+ "json": "graph/fact/81/fact-653bf0ad1c237e69-812fa68e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/81/fact-653bf0ad1c237e69-812fa68e.json",
+ "aliases": [],
+ "record": {
+  "about": "ENT-PERSON-PEDROZA",
+  "evidence_status": "historical_search_observation",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:00:17.480Z",
+    "previous_hash": "6f8a8cceb4fa3489616b19a8e0c6a70ed2a196246a0e091009486840b84d067d",
+    "reason": "Reconcile canonical statement and evidence scope against original source or retained source limits."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:19:47.233Z",
+    "previous_hash": "d3237f862d91000df966a628f358273bc9a5c37cb7f069d1db2b91a0c7dc90b4",
+    "reason": "Keep the displayed canonical name consistent with its corrected statement."
+   }
+  ],
+  "id": "fact:653bf0ad1c237e69",
+  "locator": "CampaignDocs portal Filed Form search, 2026-11-10",
+  "name": "The retained portal search reported one Form 803 filing: Belia Ramos's July 15, 2020 report of a $25,000 Hansen + Miller payment to Browns Valley Fami",
+  "observed_at": "2026-11-11T07:35:00.000Z",
+  "predicate": "only_form803_filer",
+  "provenance": [
+   {
+    "locator": "records/fact:653bf0ad1c237e69",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:653bf0ad1c237e69",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "reconciliation": {
+   "checked_at": "2026-11-16T06:00:16.991Z",
+   "note": "Original portal-search receipt and current exhaustive search not independently reproduced in this reconciliation."
+  },
+  "source_date": "2020-07-15",
+  "source_ids": [
+   "page:https://www.southtechhosting.com/NapaCounty/CampaignDocsWebRetrieval/"
+  ],
+  "source_versions": {
+   "archive-v8": "sha256:cfac9221fa3de5e09b31529edd9ee5c9ce5ee2da34b26830a2944c2ad8de4b81",
+   "build-v9": "sha256:cfac9221fa3de5e09b31529edd9ee5c9ce5ee2da34b26830a2944c2ad8de4b81"
+  },
+  "src": "page:https://www.southtechhosting.com/NapaCounty/CampaignDocsWebRetrieval/",
+  "subject": "PERSON-BELIA-RAMOS",
+  "text": "The retained portal search reported one Form 803 filing: Belia Ramos's July 15, 2020 report of a $25,000 Hansen + Miller payment to Browns Valley Family Club. It reported no Pedroza Form 803 in that search. This is a bounded historical search result, not proof that no other report exists or that current portal contents are unchanged.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:18f2ce6013db8cef405a9c9acdde148e027b5e7e3da6c9295a4d2f3417bc829e",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:d2b588eaac53cb1dfe234d7cd5e4e521b70347678f929da06aba83fcacef53b2",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:cfac9221fa3de5e09b31529edd9ee5c9ce5ee2da34b26830a2944c2ad8de4b81",
+     "name": "Source content cfac9221fa3d",
+     "path": "graph/source_content/cc/sha256-cfac9221fa3de5e09b31529edd9ee5c9ce5ee2da34b26830a2944-cc08a3e3.json",
+     "edge_id": "edge:3d2304dc67b0e51fd80d9740cd6712d1971075b051a5728dd37ca919b6064e23",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "page:https://www.southtechhosting.com/NapaCounty/CampaignDocsWebRetrieval/",
+     "name": "CampaignDocs Napa",
+     "path": "graph/web_page/page-https-www-southtechhosting-com-napacounty-campaigndocsw-cfe75ede.json",
+     "edge_id": "edge:73dc9b2157d475f99fc033a2dee1afc52d7722756fdc9e920cee79951743e86e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:2963176925202770ef376ded50477920fbb1250cda4fe3f9bcccaec651996334",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

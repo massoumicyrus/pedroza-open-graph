@@ -1,0 +1,51 @@
+# matter, group 55
+
+47 objects.
+
+- [1:30 PM](matter-2020-02-11-9d-f6cdd34b-55545ac4.md) `matter:2020-02-11-9d-f6cdd34b`
+- [9:00 AM PUBLIC HEARING](matter-2019-06-10-9a-b14aef2f-55128e0c.md) `matter:2019-06-10-9a-b14aef2f`
+- [9:15 AM PUBLIC HEARING Director of Planning, Building and Environmental Services and County Counsel request that the Board take public comment and provide direc](matter-2018-10-30-9b-e0c26bb3-55b7abd7.md) `matter:2018-10-30-9b-e0c26bb3`
+- [9:40 AM Presentation by Visit Napa Valley on the 2016 Visitor Profile Study and the 2016 Economic Impact Report. Visit Napa Valley President Clay Gregory made p](matter-2017-07-18-9c-7eb0bb75-55fa22cd.md) `matter:2017-07-18-9c-7eb0bb75`
+- [Appoint a member of the Senior Advisory Commission as a "senior area agency representative"](matter-2013-05-07-hist-8764-4ba01d11-55687dc6.md) `matter:2013-05-07-hist-8764-4ba01d11`
+- [Appoint Jennifer K. Putnam representing Member Interested/Experienced in Affordable Housing and/or Farmworker Housing on the Napa County Housing Commission with](matter-2024-09-10-24-1380-ce05146d-55039082.md) `matter:2024-09-10-24-1380-ce05146d`
+- [Appropriate Additional Funds to the Saratoga Drive Extension Project](matter-2013-04-16-hist-8540-6f5a50c5-557c06ad.md) `matter:2013-04-16-hist-8540-6f5a50c5`
+- [Appropriate Additional Funds to the Saratoga Drive Extension Project](matter-2013-11-05-hist-9648-7e768d41-550f30b5.md) `matter:2013-11-05-hist-9648-7e768d41`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representative: Heather Ruiz, Human Resources Director Employee Organizatio](matter-2016-06-21-15a-49f1f100-55af11cc.md) `matter:2016-06-21-15a-49f1f100`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-01-24-15a-57631f0b-55e1cc1e.md) `matter:2017-01-24-15a-57631f0b`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Airport, Napa, California (APN 057- 050-009) Agency Negotiator:](matter-2020-10-20-15a-00879449-558ec177.md) `matter:2020-10-20-15a-00879449`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2022-01-25-22-236-847f8e3b-55681675.md) `matter:2022-01-25-22-236-847f8e3b`
+- [County Counsel and Director of Human Resources request approval and authorization for the Chair to sign Agreement No. 240172B with Sloan, Sakai, Young & Wong (“](matter-2023-09-26-23-1607-1109fee8-5559a9ca.md) `matter:2023-09-26-23-1607-1109fee8`
+- [County Executive Officer will provide a report on pending future agenda items and request discussion and direction on whether to file an appeal of a decision of](matter-2021-06-15-21-532-f01be810-556d6a45.md) `matter:2021-06-15-21-532-f01be810`
+- [Director of Health and Human Services Agency (HHSA) requests authorization to accept an anonymous donation in the amount of $12,500 to the County Children’s Tru](matter-2023-02-07-23-0210-67b9526d-5551747b.md) `matter:2023-02-07-23-0210-67b9526d`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-14-6d-1079cc4b-55eb46e3.md) `matter:2016-06-14-6d-1079cc4b`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-10-04-6h-5329ba62-552f3546.md) `matter:2016-10-04-6h-5329ba62`
+- [Director of Human Resources requests approval of and authorization for the Chair to sign the following amendments increasing the hourly invoiced rate for tempor](matter-2015-03-03-6m-c0735255-55573ff0.md) `matter:2015-03-03-6m-c0735255`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Agreement No. 230080B to reimburse SPP Napa Vineyards LLC for costs incurr](matter-2022-07-12-22-1012-7c6491c7-55a76ff1.md) `matter:2022-07-12-22-1012-7c6491c7`
+- [Director of Public Works requests the Board accept a report on Space License Agreements and Lease Agreements executed by the County Executive Officer during the](matter-2022-07-26-22-1373-6a38c14c-5587618b.md) `matter:2022-07-26-22-1373-6a38c14c`
+- [Discussion and possible direction to staff regarding a Living Wage Ordinance proposed as a Future Agenda Item by](matter-2015-04-21-10b-c7a6ddc7-55a23fbe.md) `matter:2015-04-21-10b-c7a6ddc7`
+- [Interim Director of Human Resources and Director of Library Services and Community Outreach request adoption of a resolution amending the Departmental Allocatio](matter-2019-04-23-6o-e2a20275-55404b89.md) `matter:2019-04-23-6o-e2a20275`
+- [Interviews and Appointments to the Senior Advisory Commission](matter-2014-10-21-hist-11307-ab0f2cb0-559309b3.md) `matter:2014-10-21-hist-11307-ab0f2cb0`
+- [matter:2017-01-24-6F](matter-2017-01-24-6f-5521381f.md) `matter:2017-01-24-6F`
+- [matter:2017-02-07-6N](matter-2017-02-07-6n-5568b992.md) `matter:2017-02-07-6N`
+- [matter:2017-02-28-6J](matter-2017-02-28-6j-559aa45c.md) `matter:2017-02-28-6J`
+- [matter:2017-10-12-6D](matter-2017-10-12-6d-550c53d9.md) `matter:2017-10-12-6D`
+- [matter:2017-10-12-6I](matter-2017-10-12-6i-55a580e8.md) `matter:2017-10-12-6I`
+- [matter:2018-01-09-10D](matter-2018-01-09-10d-556ceba3.md) `matter:2018-01-09-10D`
+- [matter:2018-04-24-6L](matter-2018-04-24-6l-55ce6e01.md) `matter:2018-04-24-6L`
+- [matter:2018-10-09-6a-fa44032a](matter-2018-10-09-6a-fa44032a-553eeca1.md) `matter:2018-10-09-6a-fa44032a`
+- [matter:2018-10-30-6B](matter-2018-10-30-6b-55a0a62c.md) `matter:2018-10-30-6B`
+- [matter:2019-03-19-6D](matter-2019-03-19-6d-553f852b.md) `matter:2019-03-19-6D`
+- [matter:2019-05-07-6Q](matter-2019-05-07-6q-557f3490.md) `matter:2019-05-07-6Q`
+- [matter:2019-07-30-6B](matter-2019-07-30-6b-55854f40.md) `matter:2019-07-30-6B`
+- [matter:2020-11-17-6T](matter-2020-11-17-6t-55b393ce.md) `matter:2020-11-17-6T`
+- [matter:2021-05-18-21-341-2e5f3be9](matter-2021-05-18-21-341-2e5f3be9-5534dd4d.md) `matter:2021-05-18-21-341-2e5f3be9`
+- [matter:2021-11-16-](matter-2021-11-16-55ebbb6a.md) `matter:2021-11-16-`
+- [matter:2021-12-14-21-1345-fbc89ce4](matter-2021-12-14-21-1345-fbc89ce4-553abf04.md) `matter:2021-12-14-21-1345-fbc89ce4`
+- [matter:2022-05-03-22-774-3d308df0](matter-2022-05-03-22-774-3d308df0-55c00e1d.md) `matter:2022-05-03-22-774-3d308df0`
+- [matter:2022-05-03-22-855-e8074ef6](matter-2022-05-03-22-855-e8074ef6-55b22eab.md) `matter:2022-05-03-22-855-e8074ef6`
+- [matter:2023-03-14-23-0387-de2be580](matter-2023-03-14-23-0387-de2be580-557ea581.md) `matter:2023-03-14-23-0387-de2be580`
+- [matter:2024-08-06-24-1320](matter-2024-08-06-24-1320-55c410a6.md) `matter:2024-08-06-24-1320`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2020-02-04-15a-45741679-55c63676.md) `matter:2020-02-04-15a-45741679`
+- [Report on Emergency Authorization for Shoring and Excavating for Water Transmission Main Repairs to Address Earthquake Damage,](matter-2014-10-07-hist-11412-ce76e483-55b9f042.md) `matter:2014-10-07-hist-11412-ce76e483`
+- [SET MATTER 10:00 AM (PG&E) Representatives from PG&E will provide on an update on the Enhanced Powerline Safety Settings (EPSS) program and the fire wood remova](matter-2022-07-26-22-1381-3309b01a-55bbed70.md) `matter:2022-07-26-22-1381-3309b01a`
+- [WASTE MANAGEMENT COMPANIES' ISSUES DISCUSSION ITEM: This is an opportunity for the franchisee(s) to discuss/raise any items of concern they may wish the UVA to ](matter-2024-12-16-24-2101-c8b06256-55c34f91.md) `matter:2024-12-16-24-2101-c8b06256`

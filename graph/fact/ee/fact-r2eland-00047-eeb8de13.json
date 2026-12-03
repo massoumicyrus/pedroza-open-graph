@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2ELAND-00047",
+ "type": "fact",
+ "name": "ag_layer_vineyard_acres_by_epoch_r2",
+ "md": "graph/fact/ee/fact-r2eland-00047-eeb8de13.md",
+ "json": "graph/fact/ee/fact-r2eland-00047-eeb8de13.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ee/fact-r2eland-00047-eeb8de13.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "COMPUTED",
+  "id": "fact:R2ELAND-00047",
+  "name": "ag_layer_vineyard_acres_by_epoch_r2",
+  "observed_at": "",
+  "predicate": "ag_layer_vineyard_acres_by_epoch_r2",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10991",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1993: 0.00; 2002: 29.72; 2005: 29.72; 2007: 29.72; 2010: 34.85; 2014: 35.05; 2016: 37.06; 2018: 37.06; 2021: 34.26; 2022: 34.26; 2024: 37.06",
+  "src": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Agriculture_Public/FeatureServer/0 | live spatial query 2026-11-16, YEAR_* attributes of intersecting polygons, OBJECTIDs: 68265,68267,73574,74311,74351,74409,74739,75731",
+  "subject": "parcel:032-030-059",
+  "text": "1993: 0.00; 2002: 29.72; 2005: 29.72; 2007: 29.72; 2010: 34.85; 2014: 35.05; 2016: 37.06; 2018: 37.06; 2021: 34.26; 2022: 34.26; 2024: 37.06",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "COMPUTED",
+   "id": "R2ELAND-00047",
+   "object": "1993: 0.00; 2002: 29.72; 2005: 29.72; 2007: 29.72; 2010: 34.85; 2014: 35.05; 2016: 37.06; 2018: 37.06; 2021: 34.26; 2022: 34.26; 2024: 37.06",
+   "predicate": "ag_layer_vineyard_acres_by_epoch_r2",
+   "source": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Agriculture_Public/FeatureServer/0 | live spatial query 2026-11-16, YEAR_* attributes of intersecting polygons, OBJECTIDs: 68265,68267,73574,74311,74351,74409,74739,75731",
+   "subject": "parcel:032-030-059"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-030-059",
+     "name": "parcel:032-030-059",
+     "path": "graph/parcel/parcel-032-030-059-7b115fa8.json",
+     "edge_id": "edge:9033ab538d6e987b7d2191e59d9e93ba40c6a1d8b83e127aa0dddfa142bd905c",
+     "evidence_status": "COMPUTED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00579",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/17/fact-eppl-00579-17fc7bf9.md",
+ "json": "graph/fact/17/fact-eppl-00579-17fc7bf9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/17/fact-eppl-00579-17fc7bf9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00579",
+  "name": "officer_of",
+  "observed_at": "1961-08-14",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8940",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:grocery-outlet",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0334 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/grocery-outlet-inc.html",
+  "subject": "person:jason-potter",
+  "text": "company:grocery-outlet",
+  "type": "fact",
+  "value": {
+   "date": "1961-08-14",
+   "grade": "SOURCED",
+   "id": "EPPL-00579",
+   "object": "company:grocery-outlet",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0334 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/grocery-outlet-inc.html",
+   "subject": "person:jason-potter"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:jason-potter",
+     "name": "Jason Potter",
+     "path": "graph/person/55/person-jason-potter-552b2654.json",
+     "edge_id": "edge:06f066ba3e061f4a4a2b2de292de0a1e2606e677e358b67930b46795880402c3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

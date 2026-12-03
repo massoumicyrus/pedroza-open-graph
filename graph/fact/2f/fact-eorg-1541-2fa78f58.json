@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1541",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/2f/fact-eorg-1541-2fa78f58.md",
+ "json": "graph/fact/2f/fact-eorg-1541-2fa78f58.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2f/fact-eorg-1541-2fa78f58.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1541",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6151",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1590 DREW AVENUE SUITE 210, DAVIS, CA, 95618",
+  "src": "https://www.bizapedia.com/communicare-health-centers.html | objects.jsonl id=org:communicare-health-centers props.sos_* (match=FOUND)",
+  "subject": "org:communicare-health-centers",
+  "text": "1590 DREW AVENUE SUITE 210, DAVIS, CA, 95618",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1541",
+   "object": "1590 DREW AVENUE SUITE 210, DAVIS, CA, 95618",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/communicare-health-centers.html | objects.jsonl id=org:communicare-health-centers props.sos_* (match=FOUND)",
+   "subject": "org:communicare-health-centers"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:communicare-health-centers",
+     "name": "CommuniCare Health Centers",
+     "path": "graph/organization/cd/org-communicare-health-centers-cd74b3d3.json",
+     "edge_id": "edge:52d423496af7095e143f706053ac2faa8dad4ab8d456ad04da0aa2e576e99128",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

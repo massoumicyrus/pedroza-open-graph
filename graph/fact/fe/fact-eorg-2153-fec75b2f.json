@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-2153",
+ "type": "fact",
+ "name": "usdot",
+ "md": "graph/fact/fe/fact-eorg-2153-fec75b2f.md",
+ "json": "graph/fact/fe/fact-eorg-2153-fec75b2f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/fe/fact-eorg-2153-fec75b2f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EORG-2153",
+  "name": "usdot",
+  "observed_at": "2017-04-13",
+  "predicate": "usdot",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6763",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "USDOT 2749171, FMCSA status ACTIVE (SAFER snapshot, MCS-150 form date 2017-04-13)",
+  "src": "https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=2749171 | Company Snapshot — NAPA RECYCLING & WASTE SERVICES LLC",
+  "subject": "company:napa-recycling-waste-services",
+  "text": "USDOT 2749171, FMCSA status ACTIVE (SAFER snapshot, MCS-150 form date 2017-04-13)",
+  "type": "fact",
+  "value": {
+   "date": "2017-04-13",
+   "grade": "SOURCED",
+   "id": "EORG-2153",
+   "object": "USDOT 2749171, FMCSA status ACTIVE (SAFER snapshot, MCS-150 form date 2017-04-13)",
+   "predicate": "usdot",
+   "source": "https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=2749171 | Company Snapshot — NAPA RECYCLING & WASTE SERVICES LLC",
+   "subject": "company:napa-recycling-waste-services"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:napa-recycling-waste-services",
+     "name": "Napa Recycling & Waste Services",
+     "path": "graph/company/company-napa-recycling-waste-services-ed55b611.json",
+     "edge_id": "edge:263656ac8930796c17382ecae6ed45c8f1c922c0ccd159b30e97e09baf2782ca",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00045",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/2b/fact-eppl-00045-2bb5a24a.md",
+ "json": "graph/fact/2b/fact-eppl-00045-2bb5a24a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2b/fact-eppl-00045-2bb5a24a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00045",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8406",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> Circle R Ranch",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:peter-read rel=member_of dst=company:circle-r-ranch",
+  "subject": "person:peter-read",
+  "text": "member_of -> Circle R Ranch",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00045",
+   "object": "member_of -> Circle R Ranch",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:peter-read rel=member_of dst=company:circle-r-ranch",
+   "subject": "person:peter-read"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:peter-read",
+     "name": "Peter Read",
+     "path": "graph/person/5b/person-peter-read-5b84cbf2.json",
+     "edge_id": "edge:5395b954c849ec7dde07d7ff00d3e29285c9759813662e2a8b628a138107d310",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

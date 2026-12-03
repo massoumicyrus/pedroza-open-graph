@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPERM-0858",
+ "type": "fact",
+ "name": "acreage_measure_permit_geometry_acres",
+ "md": "graph/fact/51/fact-eperm-0858-51d82701.md",
+ "json": "graph/fact/51/fact-eperm-0858-51d82701.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/51/fact-eperm-0858-51d82701.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:EPERM-0858",
+  "name": "acreage_measure_permit_geometry_acres",
+  "observed_at": "2026-06-08",
+  "predicate": "acreage_measure_permit_geometry_acres",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8338",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "15.46",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | CalAg permit 2800650 site 7E-2 LA FE VINEYARD calc_acres 15.4616; computed intersection 15.453 ac on 032-160-084 + 0.007 ac fringe on 032-160-085 (cv-aglayer/verdicts.md sec.4)",
+  "subject": "parcel:032-160-084",
+  "text": "15.46",
+  "type": "fact",
+  "value": {
+   "date": "2026-06-08",
+   "grade": "RECORD",
+   "id": "EPERM-0858",
+   "object": "15.46",
+   "predicate": "acreage_measure_permit_geometry_acres",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | CalAg permit 2800650 site 7E-2 LA FE VINEYARD calc_acres 15.4616; computed intersection 15.453 ac on 032-160-084 + 0.007 ac fringe on 032-160-085 (cv-aglayer/verdicts.md sec.4)",
+   "subject": "parcel:032-160-084-000"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-160-084",
+     "name": "APN 032-160-084",
+     "path": "graph/parcel/parcel-032-160-084-8e2a88d3.json",
+     "edge_id": "edge:ceae3975f4117f2bfa81f50cb25f502e49a7822aae97f6faa0d1317b3c74ebef",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01596",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/c5/fact-eppl-01596-c57bf87f.md",
+ "json": "graph/fact/c5/fact-eppl-01596-c57bf87f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c5/fact-eppl-01596-c57bf87f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01596",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9957",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> KJS Investment Properties",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:william-c-scott rel=member_of dst=org:kjs-investment-properties",
+  "subject": "person:william-c-scott",
+  "text": "member_of -> KJS Investment Properties",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01596",
+   "object": "member_of -> KJS Investment Properties",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:william-c-scott rel=member_of dst=org:kjs-investment-properties",
+   "subject": "person:william-c-scott"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:william-c-scott",
+     "name": "William C Scott",
+     "path": "graph/person/2b/person-william-c-scott-2b2803c2.json",
+     "edge_id": "edge:0e22996515ddb7ff7b2c57a1b847f0b6d7abf0a2b29efa63c7e121c079e6322f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,70 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "OVR-258",
+ "type": "entity",
+ "name": "OVR-258",
+ "md": "graph/entity/ovr-258-157211f1.md",
+ "json": "graph/entity/ovr-258-157211f1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/entity/ovr-258-157211f1.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "OVR-258",
+  "kind": "entity",
+  "name": "OVR-258",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6801",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "entity",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:state-coastal-conservancy",
+     "name": "State Coastal Conservancy",
+     "path": "graph/organization/ac/org-state-coastal-conservancy-aca253f5.json",
+     "edge_id": "edge:1d531a41565434f306e53c3fe70d3610401c7c0f30855542b4e1434b6222cbea",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EOVR-F0529",
+     "name": "holds_role",
+     "path": "graph/fact/28/fact-eovr-f0529-283c4f21.json",
+     "edge_id": "edge:75471ffa7d723b355f44e571982cf7df6657d604e71a9c9da9eff1c37c529ed4",
+     "evidence_status": "INVENTORY-VERIFIED-2026-11-14"
+    },
+    {
+     "id": "fact:EOVR-F0530",
+     "name": "published_intake_route",
+     "path": "graph/fact/f2/fact-eovr-f0530-f2ff8633.json",
+     "edge_id": "edge:b39c900721083b2d3fce34875ae0c7de997afe152ea6478954f2355985e6c20d",
+     "evidence_status": "INVENTORY-VERIFIED-2026-11-14"
+    },
+    {
+     "id": "fact:R2EOVR-00039",
+     "name": "holds_role",
+     "path": "graph/fact/23/fact-r2eovr-00039-23f9af84.json",
+     "edge_id": "edge:577113241123ef85d91477c53691d24d454c1f7ae5f453acaba5fc29f6057618",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ }
+}

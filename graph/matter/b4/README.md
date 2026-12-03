@@ -1,0 +1,53 @@
+# matter, group b4
+
+49 objects.
+
+- [9:15 AM Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Board direction](matter-2020-09-01-9a-bb266924-b459f825.md) `matter:2020-09-01-9a-bb266924`
+- [Acting County Executive Officer requests approval of and authorization to sign the sub-application Local Match Commitment letter to commit up to $15,000,000 non](matter-2022-10-04-22-1818-3da712d6-b4973fc9.md) `matter:2022-10-04-22-1818-3da712d6`
+- [Approve and authorize Revenue Agreement No. 250228B with the California Department of Public Health for Fiscal Year 2024-2025 for a maximum of $300,000 to fund ](matter-2024-12-17-24-1861-746dbb1f-b407dd47.md) `matter:2024-12-17-24-1861-746dbb1f`
+- [Assessor-Recorder-County Clerk requests approval of and authorization for the Chair to sign Addendum No. 18 to Memorandum of Understanding (MOU) Agreement No. 1](matter-2023-09-12-23-1531-ccd66b98-b4389ab9.md) `matter:2023-09-12-23-1531-ccd66b98`
+- [Chief Probation Officer request approval of and authorization for the](matter-2016-01-12-6a-f9f95d89-b440f5d0.md) `matter:2016-01-12-6a-f9f95d89`
+- [County Executive Officer/Purchasing Agent and Purchasing Manager request the following: 1. Declare certain fixed assets vehicles as surplus and no longer requir](matter-2015-04-14-6g-f3fdfafe-b4abd7c3.md) `matter:2015-04-14-6g-f3fdfafe`
+- [County Executive Officer/Purchasing Agent and Purchasing Manager request the following: 1. Declare certain vehicles and equipment, which are fixed assets, as su](matter-2016-04-26-6f-74e26e41-b4d78dc2.md) `matter:2016-04-26-6f-74e26e41`
+- [Deputy Fire Chief requests the following actions regarding purchasing fire apparatus in the Capell Valley Station subdivision: 1. Approval of a Budget Transfer ](matter-2022-11-08-22-2015-f9fd56d4-b4ff0dfc.md) `matter:2022-11-08-22-2015-f9fd56d4`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign the below agreements with Regents of the Univer](matter-2023-06-27-23-0460-6b5c6438-b44582f6.md) `matter:2023-06-27-23-0460-6b5c6438`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-07-6f-46b27938-b49d94f9.md) `matter:2016-06-07-6f-46b27938`
+- [Director of Housing and Intergovernmental Affairs requests adoption of a resolution designating the Arts Council of Napa Valley (ACNV) as the County’s local art](matter-2015-06-02-6p-d0cefbee-b48c1c9f.md) `matter:2015-06-02-6p-d0cefbee`
+- [Director of Library Services and Community Outreach requests the following: 1. Acceptance of a donation in the amount of $3,400 from the Robert and Ellen Streic](matter-2023-02-28-23-0280-ca5082c3-b4997476.md) `matter:2023-02-28-23-0280-ca5082c3`
+- [Director of Public Works requests adoption of a Resolution temporarily closing portion of Duhig Road from 6:00 A.M. to 11:00 A.M. on Sunday, July 17, 2022, for ](matter-2022-06-07-22-1161-d685ecec-b4a14da4.md) `matter:2022-06-07-22-1161-d685ecec`
+- [Director of Public Works requests approval and authorization for the Chair to sign an Agreement with Napa County Resource Conservation District for a maximum of](matter-2021-09-28-21-856-8dc45180-b4c6ef76.md) `matter:2021-09-28-21-856-8dc45180`
+- [Director of Public Works requests approval of a Budget Transfer for the following actions to reconstruct and improve 4.9 miles of Berryessa Knoxville Road (4/5 ](matter-2023-08-22-23-1399-1ed72174-b40a7788.md) `matter:2023-08-22-23-1399-1ed72174`
+- [District Engineer requests adoption of a Resolution approving and submitting an argument in favor of LBRID Measure “U,” establishing the appropriations limit of](matter-2023-12-05-23-1938-ea2277d7-b44302cd.md) `matter:2023-12-05-23-1938-ea2277d7`
+- [matter:2013-06-18-hist-8782-9816d528](matter-2013-06-18-hist-8782-9816d528-b4d86dc1.md) `matter:2013-06-18-hist-8782-9816d528`
+- [matter:2014-05-06-hist-10403-29385c27](matter-2014-05-06-hist-10403-29385c27-b4d9e183.md) `matter:2014-05-06-hist-10403-29385c27`
+- [matter:2015-03-17-10B](matter-2015-03-17-10b-b4cd2767.md) `matter:2015-03-17-10B`
+- [matter:2015-08-11-3A](matter-2015-08-11-3a-b4594053.md) `matter:2015-08-11-3A`
+- [matter:2015-12-08-9D](matter-2015-12-08-9d-b430391b.md) `matter:2015-12-08-9D`
+- [matter:2016-02-09-15A](matter-2016-02-09-15a-b4f7d751.md) `matter:2016-02-09-15A`
+- [matter:2016-03-08-9B](matter-2016-03-08-9b-b483e584.md) `matter:2016-03-08-9B`
+- [matter:2017-04-18-6U](matter-2017-04-18-6u-b4ce9979.md) `matter:2017-04-18-6U`
+- [matter:2017-06-06-6T](matter-2017-06-06-6t-b4f1b6d8.md) `matter:2017-06-06-6T`
+- [matter:2017-06-13-6S](matter-2017-06-13-6s-b467318e.md) `matter:2017-06-13-6S`
+- [matter:2017-07-18-6J](matter-2017-07-18-6j-b42828ef.md) `matter:2017-07-18-6J`
+- [matter:2018-03-28-11A](matter-2018-03-28-11a-b4f4075b.md) `matter:2018-03-28-11A`
+- [matter:2018-06-19-9O](matter-2018-06-19-9o-b44369a0.md) `matter:2018-06-19-9O`
+- [matter:2019-07-23-6Q](matter-2019-07-23-6q-b41fbffe.md) `matter:2019-07-23-6Q`
+- [matter:2019-10-08-6Q](matter-2019-10-08-6q-b40f2fa3.md) `matter:2019-10-08-6Q`
+- [matter:2019-11-19-9B](matter-2019-11-19-9b-b4b6f107.md) `matter:2019-11-19-9B`
+- [matter:2019-12-10-9C](matter-2019-12-10-9c-b4ee81f1.md) `matter:2019-12-10-9C`
+- [matter:2020-03-17-6H](matter-2020-03-17-6h-b4d16265.md) `matter:2020-03-17-6H`
+- [matter:2020-03-24-6G](matter-2020-03-24-6g-b435afeb.md) `matter:2020-03-24-6G`
+- [matter:2020-06-09-6V](matter-2020-06-09-6v-b4a0beeb.md) `matter:2020-06-09-6V`
+- [matter:2020-07-14-6M](matter-2020-07-14-6m-b4012c59.md) `matter:2020-07-14-6M`
+- [matter:2021-09-14-21-831-9b9065b0](matter-2021-09-14-21-831-9b9065b0-b4a8fe6c.md) `matter:2021-09-14-21-831-9b9065b0`
+- [matter:2021-11-16-21-1173-e8061d42](matter-2021-11-16-21-1173-e8061d42-b4928106.md) `matter:2021-11-16-21-1173-e8061d42`
+- [matter:2022-05-17-22-974-81f6b424](matter-2022-05-17-22-974-81f6b424-b46ad1db.md) `matter:2022-05-17-22-974-81f6b424`
+- [matter:2023-01-24-23-0061](matter-2023-01-24-23-0061-b49a7cfa.md) `matter:2023-01-24-23-0061`
+- [matter:2024-06-25-24-1080-d94b2f54](matter-2024-06-25-24-1080-d94b2f54-b44cdb31.md) `matter:2024-06-25-24-1080-d94b2f54`
+- [Presentation of a proclamation to Jon Gjestvang, Chief Information Officer, declaring October 2020 as “Cybersecurity Awareness Month” in Napa County.](matter-2020-10-06-4a-70c57060-b4bae674.md) `matter:2020-10-06-4a-70c57060`
+- [Reappointment of Frank J. Cabral, for a third term, to serve as the Napa County representative on the Napa County Mosquito Abatement District Board of Trustees ](matter-2024-02-27-24-221-1db34572-b4f5149c.md) `matter:2024-02-27-24-221-1db34572`
+- [Reject all bids received for the Lift Station A - Sewer Collection Tank Replacement Project, LB 22-03r, pursuant to Section 20150.9 of the Public Contract Code,](matter-2024-06-25-24-978-459f1e81-b4cf9995.md) `matter:2024-06-25-24-978-459f1e81`
+- [Rural Urban Limit (œRUL) Line Amendment to the City™s Charter and General Plan](matter-2014-07-22-hist-11261-30882981-b4848637.md) `matter:2014-07-22-hist-11261-30882981`
+- [SET MATTER - 11:30 AM (Proclamations) Presentation of proclamations to retiring Supervisors Brad Wagenknecht, District 1, and Diane Dillon, District 3, after a ](matter-2022-12-13-22-2201-03741665-b47b89e5.md) `matter:2022-12-13-22-2201-03741665`
+- [SET MATTER 2:00 PM Introduction and intention to adopt an Ordinance amending the Napa County Floodplain Management Ordinance, Chapter 16.04 of the County Code, ](matter-2022-04-05-22-483-7a100e6d-b47d256a.md) `matter:2022-04-05-22-483-7a100e6d`
+- [State Lands Lease Agreement for a Project to Dredge, Operate, and Maintain the John F. Kennedy Park Boat Ramp](matter-2013-09-17-hist-9398-53c20fd8-b43c735c.md) `matter:2013-09-17-hist-9398-53c20fd8`

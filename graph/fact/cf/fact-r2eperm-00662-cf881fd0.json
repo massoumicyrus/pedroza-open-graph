@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00662",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/cf/fact-r2eperm-00662-cf881fd0.md",
+ "json": "graph/fact/cf/fact-r2eperm-00662-cf881fd0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/cf/fact-r2eperm-00662-cf881fd0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00662",
+  "name": "calag_site_latest_record",
+  "observed_at": "2024-01-01",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13310",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 11D-1 ROBERT FOLEY VINEYARDS; permit 2801310; permittee LOPEZ VINEYARD MANAGEMENT; permit_yr 2024; status Issued; version 1; effective 2024-01-01; expiry 2024-12-31; reported size 2 ACRES; geometry calc_acres 1.90367085; crop GRAPE, WINE; location 1300 SUMMIT LAKE DRIVE; permit_num_site_id 280131011D-1; pk_permit 1198240; pk_site_id 12988446; version rows in service for this site: 4",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801310' AND site_id='11D-1' (latest of 4 version rows, live fetch 2026-11-16)",
+  "subject": "site:11D-1-ROBERT-FOLEY-VINEYARDS",
+  "text": "site 11D-1 ROBERT FOLEY VINEYARDS; permit 2801310; permittee LOPEZ VINEYARD MANAGEMENT; permit_yr 2024; status Issued; version 1; effective 2024-01-01; expiry 2024-12-31; reported size 2 ACRES; geometry calc_acres 1.90367085; crop GRAPE, WINE; location 1300 SUMMIT LAKE DRIVE; permit_num_site_id 280131011D-1; pk_permit 1198240; pk_site_id 12988446; version rows in service for this site: 4",
+  "type": "fact",
+  "value": {
+   "date": "2024-01-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00662",
+   "object": "site 11D-1 ROBERT FOLEY VINEYARDS; permit 2801310; permittee LOPEZ VINEYARD MANAGEMENT; permit_yr 2024; status Issued; version 1; effective 2024-01-01; expiry 2024-12-31; reported size 2 ACRES; geometry calc_acres 1.90367085; crop GRAPE, WINE; location 1300 SUMMIT LAKE DRIVE; permit_num_site_id 280131011D-1; pk_permit 1198240; pk_site_id 12988446; version rows in service for this site: 4",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801310' AND site_id='11D-1' (latest of 4 version rows, live fetch 2026-11-16)",
+   "subject": "site:11D-1-ROBERT-FOLEY-VINEYARDS"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:11D-1-ROBERT-FOLEY-VINEYARDS",
+     "name": "site:11D-1-ROBERT-FOLEY-VINEYARDS",
+     "path": "graph/site/site-11d-1-robert-foley-vineyards-d4e304a3.json",
+     "edge_id": "edge:543ad1f5b4646b277745c94efc9fc79c8ee0182492fc9666b71bae13ae1430bc",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

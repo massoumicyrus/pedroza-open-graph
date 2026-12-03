@@ -1,0 +1,89 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:incorp-services-inc",
+ "type": "company",
+ "name": "Incorp Services, Inc.",
+ "md": "graph/company/company-incorp-services-inc-86d8562d.md",
+ "json": "graph/company/company-incorp-services-inc-86d8562d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-incorp-services-inc-86d8562d.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "company:incorp-services-inc",
+  "kind": "company",
+  "name": "Incorp Services, Inc.",
+  "props": {
+   "props": {
+    "role": "registered agent (corporate)",
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9789",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "organization:MONARCH EMPRESS NOVA ENTERPRISES LLC",
+     "name": "Monarch Empress Nova Enterprises LLC",
+     "path": "graph/organization/10/organization-monarch-empress-nova-enterprises-llc-103e199c.json",
+     "edge_id": "edge:535b6af92e4a9f28729c0003a914232135c6b637da80357747a5299f7b3c3b54",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "organization:california-association-of-realtors",
+     "name": "California Association of Realtors",
+     "path": "graph/organization/a1/organization-california-association-of-realtors-a1f0d6aa.json",
+     "edge_id": "edge:478cda9ba1c57f8d7c3aed7715e5c33702204834d8fad98432dd5ac11b697f97",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "organization:protect-rural-napa",
+     "name": "Protect Rural Napa",
+     "path": "graph/organization/35/organization-protect-rural-napa-35bd83ea.json",
+     "edge_id": "edge:b570516901b5e40e134fd2ea65504384e44334778838588aaef1683cec7ae122",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:F-S0825",
+     "name": "registered_agent_of",
+     "path": "graph/fact/b2/fact-f-s0825-b22d5dec.json",
+     "edge_id": "edge:6714a4be4c22bb9eec369bf14dc684456718df8d23dc61aef5cf45bf21170e68",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1023",
+     "name": "registered_agent_of",
+     "path": "graph/fact/ad/fact-f-s1023-add7a456.json",
+     "edge_id": "edge:625b22899d96a5e7af9316e6c5481a7d5ee48a06711f94e8f45b96c47d40ce0b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2589",
+     "name": "registered_agent_of",
+     "path": "graph/fact/0a/fact-f-s2589-0a5af65d.json",
+     "edge_id": "edge:873e92433b5bd7965c00aea95eae3beb3fe6ed3fdb8d1108ad13ca8219364ae5",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:80680f6d8baf487b19bbace0c654a228c962ff0f5cb1e63587a7ea060186b8c5",
+ "type": "source_content",
+ "name": "California Secretary of State bizfile",
+ "md": "graph/source_content/2b/sha256-80680f6d8baf487b19bbace0c654a228c962ff0f5cb1e63587a7e-2bafb74e.md",
+ "json": "graph/source_content/2b/sha256-80680f6d8baf487b19bbace0c654a228c962ff0f5cb1e63587a7e-2bafb74e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/2b/sha256-80680f6d8baf487b19bbace0c654a228c962ff0f5cb1e63587a7e-2bafb74e.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:80680f6d8baf487b19bbace0c654a228c962ff0f5cb1e63587a7ea060186b8c5",
+  "name": "California Secretary of State bizfile",
+  "provenance": [
+   {
+    "locator": "content/sha256:80680f6d8baf487b19bbace0c654a228c962ff0f5cb1e63587a7ea060186b8c5",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "reference",
+   "id": "web_page:resource:ca-bizfile",
+   "title": "California Secretary of State bizfile",
+   "type": "web_page",
+   "url": "https://bizfileonline.sos.ca.gov/"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:1ead1c897f260056cb66dfeb071577109fe1c712e140519a104b589c505eea35",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:c8a5102e4f71177a294eb97fefc709418eb341d8ced55bf28a47ff328302b062",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "web_page:resource:ca-bizfile",
+     "name": "California Secretary of State bizfile",
+     "path": "graph/web_page/web-page-resource-ca-bizfile-de9b371e.json",
+     "edge_id": "edge:d07d1d4a24628203428c63cac7d0da4b703a318c4bbc419e582a85172e01ed78",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

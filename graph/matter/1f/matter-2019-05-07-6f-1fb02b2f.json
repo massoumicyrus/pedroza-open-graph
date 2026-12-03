@@ -1,0 +1,132 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2019-05-07-6F",
+ "type": "matter",
+ "name": "matter:2019-05-07-6F",
+ "md": "graph/matter/1f/matter-2019-05-07-6f-1fb02b2f.md",
+ "json": "graph/matter/1f/matter-2019-05-07-6f-1fb02b2f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/1f/matter-2019-05-07-6f-1fb02b2f.json",
+ "aliases": [
+  "matter:2019-05-07-6f-439b81e6"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2019-05-07-6F",
+  "kind": "matter",
+  "name": "matter:2019-05-07-6F",
+  "props": {
+   "body": "lane3-bos-2019-2020.jsonl",
+   "date": "2019-05-07",
+   "file": "6F",
+   "merged_alias_ids": [
+    "matter:2019-05-07-6f-439b81e6"
+   ],
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4322"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:5257",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:1e08c179981ab31eadc2ae62058d990cc3b1fb4a272cba5eba0b7ecca68ce506",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-03591",
+     "name": "board_action_recorded",
+     "path": "graph/fact/f5/fact-r2evote-03591-f50bb2f9.json",
+     "edge_id": "edge:6130f0f4a4f65a1a92667509ea5d2e9ec219b5ba1f6330710dcf9cddd62114c8",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-03592",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/0e/fact-r2evote-03592-0e57317f.json",
+     "edge_id": "edge:6a6efbda60c5e9930eea89f1188880a6a2e884b6fc67b0f5ef9c0eb8e5c53c30",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:40cdffa577984f722726cca3de1320a610c3cc4124760656483e07a43200cfc8",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:7807c7fccd67537434853902f302d9568a47eabf8826c9f5cca3093d9a3d1860",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:70d2b5c08b307c975dbe7a1a6687e711e7f0c5e25bda887437e9c934a2b17dd1",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:06a601f61cd3f75519810c78fc0fb0afca7530d4424a9d25886c74dcc7fa646e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:e7e53291901118ddf9fd592e0e1d2b0c95400661271ea0e2010021c20dba3b33",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

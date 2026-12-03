@@ -1,0 +1,58 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:the-prisoner-wine-brand",
+ "type": "company",
+ "name": "The Prisoner (wine brand)",
+ "md": "graph/company/company-the-prisoner-wine-brand-e9666f41.md",
+ "json": "graph/company/company-the-prisoner-wine-brand-e9666f41.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-the-prisoner-wine-brand-e9666f41.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:the-prisoner-wine-brand",
+  "kind": "company",
+  "name": "The Prisoner (wine brand)",
+  "props": {
+   "appearances_stories": "1"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:231",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00080779",
+     "name": "CA ABC License 00080779 (TPWC INC.)",
+     "path": "graph/license/50/license-abc-00080779-50b07340.json",
+     "edge_id": "edge:892428db6fe2598b305a4eea82a1c91b0e1f77ed66beb38ad4e022992401095d",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00504",
+     "name": "holds_license",
+     "path": "graph/fact/44/fact-vm16-lanea-00504-44c50017.json",
+     "edge_id": "edge:22d4ce4764637c0936455a9de6597f0013943d92bd3c684f1c2b16ecb8ff905f",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,395 @@
+# Type: public_records_request
+
+391 objects.
+
+- [2018 Napa organics processing proposal and evaluation file](request-sonoma-county-waste-management-agency-new-091-81e57279.md) `request:sonoma-county-waste-management-agency:NEW-091`
+- [AAB adopted Findings of Fact, connected subset / AAB adopted Findings of Fact, full Murray tenure](request-napa-county-26-1655-bd1fdf19.md) `request:napa-county:26-1655`
+- [AAB application forms BOE-305-AH, connected subset / AAB application forms BOE-305-AH, full Murray tenure](request-napa-county-26-1656-5dabe13e.md) `request:napa-county:26-1656`
+- [AAB applications 24-003 through 24-018, complete files](request-napa-county-26-1683-133134cf.md) `request:napa-county:26-1683`
+- [AAB minutes, attendance, and recusal records, 2018–2026](request-napa-county-26-1652-dff76743.md) `request:napa-county:26-1652`
+- [AAB participation, financial disclosures, campaign filings and agency-held transaction support](request-napa-county-26-1607-01e0daaf.md) `request:napa-county:26-1607`
+- [AAB signed stipulations, connected subset / AAB signed stipulations, full Murray tenure](request-napa-county-26-1654-eb2f28a2.md) `request:napa-county:26-1654`
+- [ABC licensing, officer records and transfers for named entities](request-california-department-of-alcoholic-beverage-control-98a5fc5f.md) `request:california-department-of-alcoholic-beverage-control:NEW-099`
+- [Accounting, budget execution, procurement, public assets and financing](request-napa-county-26-1618-6284c1cb.md) `request:napa-county:26-1618`
+- [Agreement 8687 and MOU 6430 accounting, invoices, payment ledgers, audits and rate model inputs](request-city-of-napa-26-639-220cc561.md) `request:city-of-napa:26-639`
+- [AIRPA001 proposal log and scoring records](request-napa-county-26-1545-4848559a.md) `request:napa-county:26-1545`
+- [Airport evaluation records and BA Group payments](request-napa-county-26-1526-2ca1c681.md) `request:napa-county:26-1526`
+- [Airport fixed-base operator selection and 2019–2022 bid history](request-napa-county-26-1573-0ca803de.md) `request:napa-county:26-1573`
+- [Airport historical land, operations, procurement and financial records](request-napa-county-26-1617-2f4d54cc.md) `request:napa-county:26-1617`
+- [Airport leasehold fair-market-rent appraisals, 2019–2023](request-napa-county-26-1671-024cd3e5.md) `request:napa-county:26-1671`
+- [Airport operator executed agreements, amendments and payment terms](request-napa-county-26-1574-4b99fe54.md) `request:napa-county:26-1574`
+- [Airport procurement and Pedroza official calendars](request-napa-county-26-1525-a993c831.md) `request:napa-county:26-1525`
+- [Airport proposal log and scoring sheets](request-napa-county-26-1529-50a33ed7.md) `request:napa-county:26-1529`
+- [Amber Manfree — complete retained City records](request-city-of-napa-26-655-a1d40b36.md) `request:city-of-napa:26-655`
+- [Amber Manfree — complete retained public records](request-napa-county-26-1611-29154eb9.md) `request:napa-county:26-1611`
+- [American Canyon campaign filer index and specified public filings](request-city-of-american-canyon-new-092-amc-fbab3270.md) `request:city-of-american-canyon:NEW-092-AMC`
+- [AMR exclusive ambulance procurement file, Agreement 220120B](request-napa-county-26-1707-fc5d57be.md) `request:napa-county:26-1707`
+- [AP / warrant register, FY2015–2026](request-napa-county-26-1660-4e6ec398.md) `request:napa-county:26-1660`
+- [APN identification by situs and owner: Caymus, Covert, Stags Ridge](request-napa-county-26-1715-859b0159.md) `request:napa-county:26-1715`
+- [Appointment and decision record for documented LAFCO participation](request-napa-lafco-prr-2026-113-e89ebab1.md) `request:napa-lafco:PRR-2026-113`
+- [Appointment files, Planning Commission and Assessment Appeals Board, 2015–2026 / Legistar File 23-1658, AAB reappointment record](request-napa-county-26-1658-40d3d6b5.md) `request:napa-county:26-1658`
+- [Archive lookup — April 3, 2022 Napa Valley Register print edition (Murray-Archive)](request-napa-county-library-murray-archive-44e8c584.md) `request:napa-county-library:Murray-Archive`
+- [Assessor appraisal and stipulation workpapers, connected subset](request-napa-county-26-1684-635cc91f.md) `request:napa-county:26-1684`
+- [Auditor-Controller accounts-payable system migration and archival records](request-napa-county-26-1717-ada5dd97.md) `request:napa-county:26-1717`
+- [BAHFA Older Adult Rental Assistance award and County funding records](request-napa-county-26-1575-23a3db7e.md) `request:napa-county:26-1575`
+- [Ballot-measure committee donor schedules, 2016–2026](request-napa-county-26-1699-516b5604.md) `request:napa-county:26-1699`
+- [Bay Area Air District — DODD-BAAQMD-ALL](request-dodd-baaqmd-all-db81d8cf.md) `request:dodd-baaqmd-all`
+- [Board action register and official assignments, 2015–January 2025](request-napa-county-26-1586-f71c7c9d.md) `request:napa-county:26-1586`
+- [Budget-unit budget-vs-actual exports, FY2015–2026](request-napa-county-26-1662-136a0650.md) `request:napa-county:26-1662`
+- [Bureau of Land Management — DODD-BLM-ALL](request-dodd-blm-all-3825d7a0.md) `request:dodd-blm-all`
+- [Bureau of Reclamation — DODD-RECLAMATION-ALL](request-dodd-reclamation-all-b1b3f63d.md) `request:dodd-reclamation-all`
+- [Business Entities records outside the public BizFile document images](request-california-secretary-of-state-business-programs-new-7a0145b3.md) `request:california-secretary-of-state-business-programs:NEW-095_096`
+- [CAL FIRE agreement exhibits and actual billings](request-napa-county-26-1713-65b72589.md) `request:napa-county:26-1713`
+- [CAL FIRE payments](request-napa-county-26-1546-d6c42249.md) `request:napa-county:26-1546`
+- [Cal/OSHA inspection files for specified Napa waste-facility inspections](request-cal-osha-new-107-9e23454f.md) `request:cal-osha:NEW-107`
+- [California Assembly Rules Committee — DODD-ASSEMBLY-ALL](request-dodd-assembly-all-7c675004.md) `request:dodd-assembly-all`
+- [California Board of Accountancy CPA license 63590 and related firm registrations](request-california-board-of-accountancy-new-104-dbadc63d.md) `request:california-board-of-accountancy:NEW-104`
+- [California Board of Equalization — DODD-BOE-ALL](request-dodd-boe-all-338fbe65.md) `request:dodd-boe-all`
+- [California Department of Alcoholic Beverage Control — DODD-ABC-ALL](request-dodd-abc-all-a670dbf0.md) `request:dodd-abc-all`
+- [California Department of Conservation — DODD-CONSERVATION-ALL](request-dodd-conservation-all-e655a8ba.md) `request:dodd-conservation-all`
+- [California Department of Consumer Affairs — DODD-DCA-ALL](request-dodd-dca-all-43bf0aa3.md) `request:dodd-dca-all`
+- [California Department of Education — DODD-CDE-ALL](request-dodd-cde-all-0006e4ab.md) `request:dodd-cde-all`
+- [California Department of Finance — DODD-FINANCE-ALL](request-dodd-finance-all-912a91f6.md) `request:dodd-finance-all`
+- [California Department of Fish and Wildlife, FGC and WCB — DODD-CDFW-ALL](request-dodd-cdfw-all-e93acbd0.md) `request:dodd-cdfw-all`
+- [California Department of Food and Agriculture — DODD-CDFA-ALL](request-dodd-cdfa-all-fbb7e1f6.md) `request:dodd-cdfa-all`
+- [California Department of Forestry and Fire Protection — DODD-CALFIRE-ALL](request-dodd-calfire-all-c030dd5a.md) `request:dodd-calfire-all`
+- [California Department of General Services — DODD-DGS-ALL](request-dodd-dgs-all-0b2efca9.md) `request:dodd-dgs-all`
+- [California Department of Housing and Community Development — DODD-HCD-ALL](request-dodd-hcd-all-23d30b8d.md) `request:dodd-hcd-all`
+- [California Department of Industrial Relations — DODD-DIR-ALL](request-dodd-dir-all-09544e28.md) `request:dodd-dir-all`
+- [California Department of Insurance — DODD-INSURANCE-ALL](request-dodd-insurance-all-ef78c37c.md) `request:dodd-insurance-all`
+- [California Department of Justice / Attorney General — DODD-DOJ-ALL](request-dodd-doj-all-39ef2340.md) `request:dodd-doj-all`
+- [California Department of Motor Vehicles — DODD-DMV-ALL](request-dodd-dmv-all-0e5a79bf.md) `request:dodd-dmv-all`
+- [California Department of Parks and Recreation — DODD-PARKS-ALL](request-dodd-parks-all-cf2c93e7.md) `request:dodd-parks-all`
+- [California Department of Resources Recycling and Recovery — DODD-CALRECYCLE-ALL](request-dodd-calrecycle-all-3fce3e86.md) `request:dodd-calrecycle-all`
+- [California Department of Tax and Fee Administration — DODD-CDTFA-ALL](request-dodd-cdtfa-all-bd84372a.md) `request:dodd-cdtfa-all`
+- [California Department of Transportation — DODD-CALTRANS-ALL](request-dodd-caltrans-all-8891e0b9.md) `request:dodd-caltrans-all`
+- [California Department of Water Resources — DODD-DWR-ALL](request-dodd-dwr-all-bae4b17f.md) `request:dodd-dwr-all`
+- [California Energy Commission — DODD-CEC-ALL](request-dodd-cec-all-eb26eea8.md) `request:dodd-cec-all`
+- [California Environmental Protection Agency — DODD-CALEPA-ALL](request-dodd-calepa-all-46d37ebc.md) `request:dodd-calepa-all`
+- [California Fair Political Practices Commission — DODD-FPPC-ALL](request-dodd-fppc-all-057cb377.md) `request:dodd-fppc-all`
+- [California Gambling Control Commission — DODD-CGCC-ALL](request-dodd-cgcc-all-2d852cc9.md) `request:dodd-cgcc-all`
+- [California Government Operations Agency — DODD-GOVOPS-ALL](request-dodd-govops-all-fd68799c.md) `request:dodd-govops-all`
+- [California Governor's Office of Business and Economic Development — DODD-GOBIZ-ALL](request-dodd-gobiz-all-17b72283.md) `request:dodd-gobiz-all`
+- [California Governor's Office of Emergency Services — DODD-CALOES-ALL](request-dodd-caloes-all-d2c23407.md) `request:dodd-caloes-all`
+- [California Governor's Office — DODD-GOVERNOR-ALL](request-dodd-governor-all-fb122494.md) `request:dodd-governor-all`
+- [California Health and Human Services Agency — DODD-CALHHS-ALL](request-dodd-calhhs-all-67f618d9.md) `request:dodd-calhhs-all`
+- [California Housing and Homelessness Agency — DODD-CHHA-ALL](request-dodd-chha-all-af2b1101.md) `request:dodd-chha-all`
+- [California Housing Finance Agency — DODD-CALHFA-ALL](request-dodd-calhfa-all-e12f9087.md) `request:dodd-calhfa-all`
+- [California Labor and Workforce Development Agency — DODD-LWDA-ALL](request-dodd-lwda-all-3e321e13.md) `request:dodd-lwda-all`
+- [California Legislative Analyst's Office — DODD-LAO-ALL](request-dodd-lao-all-27ca14f2.md) `request:dodd-lao-all`
+- [California Lieutenant Governor — DODD-LTG-ALL](request-dodd-ltg-all-871791e2.md) `request:dodd-ltg-all`
+- [California Natural Resources Agency — DODD-CNRA-ALL](request-dodd-cnra-all-de607c98.md) `request:dodd-cnra-all`
+- [California Office of Legislative Counsel — DODD-OLC-ALL](request-dodd-olc-all-de891eca.md) `request:dodd-olc-all`
+- [California Public Utilities Commission — DODD-CPUC-ALL](request-dodd-cpuc-all-32e89e08.md) `request:dodd-cpuc-all`
+- [California Secretary of State — DODD-SOS-ALL](request-dodd-sos-all-97f92e49.md) `request:dodd-sos-all`
+- [California Senate Rules Committee — DODD-SENATE-ALL](request-dodd-senate-all-389d13e4.md) `request:dodd-senate-all`
+- [California State Archives — DODD-ARCHIVES-01](request-dodd-archives-01-6e32b215.md) `request:dodd-archives-01`
+- [California State Archives — DODD-ARCHIVES-ALL](request-dodd-archives-all-4439b91e.md) `request:dodd-archives-all`
+- [California State Auditor — DODD-AUDITOR-ALL](request-dodd-auditor-all-eddb5437.md) `request:dodd-auditor-all`
+- [California State Coastal Conservancy — DODD-COASTALCONSERVANCY-ALL](request-dodd-coastalconservancy-all-ebec42df.md) `request:dodd-coastalconservancy-all`
+- [California State Controller — DODD-CONTROLLER-ALL](request-dodd-controller-all-3855f2db.md) `request:dodd-controller-all`
+- [California State Lands Commission — DODD-STATELANDS-ALL](request-dodd-statelands-all-576f6beb.md) `request:dodd-statelands-all`
+- [California State Library — DODD-STATELIBRARY-ALL](request-dodd-statelibrary-all-864f89eb.md) `request:dodd-statelibrary-all`
+- [California State Lottery — DODD-LOTTERY-ALL](request-dodd-lottery-all-392cc645.md) `request:dodd-lottery-all`
+- [California State Treasurer and administered boards/commissions/authorities — DODD-TREASURER-ALL](request-dodd-treasurer-all-993a6c7c.md) `request:dodd-treasurer-all`
+- [California State University Office of the Chancellor — DODD-CSU-ALL](request-dodd-csu-all-8df5f0c2.md) `request:dodd-csu-all`
+- [California Transportation Commission — DODD-CTC-ALL](request-dodd-ctc-all-e67e57f6.md) `request:dodd-ctc-all`
+- [Calistoga campaign filer index and specified public filings](request-city-of-calistoga-new-092-cal-5cfaf74b.md) `request:city-of-calistoga:NEW-092-CAL`
+- [Calistoga Joint Unified School District — DODD-CALISTOGAUSD-ALL](request-dodd-calistogausd-all-a1ab1aa2.md) `request:dodd-calistogausd-all`
+- [Campaign filing records](request-napa-county-26-1547-0cd22fcd.md) `request:napa-county:26-1547`
+- [Central Valley Regional Water Quality Control Board — DODD-WATER-R5-ALL](request-dodd-water-r5-all-fa5ae2cf.md) `request:dodd-water-r5-all`
+- [CEO / Purchasing Agent contract log and department contract registers, 2015–2026](request-napa-county-26-1689-8d11ebe2.md) `request:napa-county:26-1689`
+- [CEO performance evaluations and December 9, 2025 extension packet](request-napa-county-26-1695-7178a718.md) `request:napa-county:26-1695`
+- [Change-in-ownership appraisal, Doc 2021-0018502](request-napa-county-26-1686-82d572fb.md) `request:napa-county:26-1686`
+- [Circle Oaks County Water District — DODD-CIRCLEOAKS-ALL](request-dodd-circleoaks-all-1d59d1b7.md) `request:dodd-circleoaks-all`
+- [City 2017–18 waste contract extension and ownership disclosures](request-city-of-napa-26-625-1d9997b6.md) `request:city-of-napa:26-625`
+- [City correspondence with NRWS / Murray, 2015–2024](request-city-of-napa-26-688-bb30b84f.md) `request:city-of-napa:26-688`
+- [City Council actions and appointments, 2012–January 2, 2015](request-city-of-napa-px-03-4f3c062f.md) `request:city-of-napa:PX-03`
+- [City discretionary benefits, recipient and payment indexes, 2012–2015](request-city-of-napa-px-05-8e6eddeb.md) `request:city-of-napa:PX-05`
+- [City filer index and pre-2019 committee records](request-city-of-napa-26-691-091e19d6.md) `request:city-of-napa:26-691`
+- [City franchise Agreement 8687: executed original and full amendment chain](request-city-of-napa-26-685-405371f6.md) `request:city-of-napa:26-685`
+- [City franchise audits and annual compliance reports, 2005–2025](request-city-of-napa-26-687-dbb6e1ff.md) `request:city-of-napa:26-687`
+- [City of American Canyon — DODD-AMCANYON-ALL](request-dodd-amcanyon-all-94c0a3e1.md) `request:dodd-amcanyon-all`
+- [City of Calistoga — DODD-CALISTOGA-ALL](request-dodd-calistoga-all-5a1b9202.md) `request:dodd-calistoga-all`
+- [City of Napa — all custodians — DODD-CITYNAPA-ALL](request-city-of-napa-26-653-a0925745.md) `request:city-of-napa:26-653`
+- [City of St. Helena — DODD-STHELENA-ALL](request-dodd-sthelena-all-e0dd046a.md) `request:dodd-sthelena-all`
+- [City OLE Health capital contribution proposal and disposition](request-city-of-napa-26-631-f622bd5c.md) `request:city-of-napa:26-631`
+- [City planning and permit files, NRWS / NCRWS facilities](request-city-of-napa-26-690-5eb775bd.md) `request:city-of-napa:26-690`
+- [City Public Works bid files: Ghilotti awards](request-city-of-napa-26-692-cb322be4.md) `request:city-of-napa:26-692`
+- [City rate studies, applications, packets, and minutes, 2016–2025](request-city-of-napa-26-686-671fb6e0.md) `request:city-of-napa:26-686`
+- [City waste contract 8687, MOU 6430 and County gate-fee allocations](request-city-of-napa-26-623-b3aa034b.md) `request:city-of-napa:26-623`
+- [City-held Clover Flat funding records and City representatives’ participation](request-city-of-napa-26-624-fdf50e25.md) `request:city-of-napa:26-624`
+- [City-held Devlin Road C&D project board and procurement records](request-city-of-napa-26-626-1c67e8d9.md) `request:city-of-napa:26-626`
+- [City-held Walt Ranch environmental review correspondence](request-city-of-napa-26-630-d8264a5b.md) `request:city-of-napa:26-630`
+- [City–County dispatch agreement C2013-363 / 170779B, Amendment 7](request-city-of-napa-26-621-73349449.md) `request:city-of-napa:26-621`
+- [Civil case index and public case files](request-napa-county-superior-court-new-086-fb26f068.md) `request:napa-county-superior-court:NEW-086`
+- [Claims and settlement register; § 8K delegation log, 2015–2026](request-napa-county-26-1692-0c524ed3.md) `request:napa-county:26-1692`
+- [Clarification and supplement to City of Napa requests 26-656 and 26-660: retained application lifecycle and status histories](request-city-of-napa-26-663-2db2d440.md) `request:city-of-napa:26-663`
+- [Clarification and supplement to Napa County requests 26-1620 and 26-1614: retained application lifecycle and status histories](request-napa-county-26-1625-3792618b.md) `request:napa-county:26-1625`
+- [Clarification of Napa County request 26-1607: source scope, Assessor response and segregable public records](request-napa-county-26-1626-27298e89.md) `request:napa-county:26-1626`
+- [Closed-session confidentiality training records, 2022–2023](request-napa-county-26-1693-239d7837.md) `request:napa-county:26-1693`
+- [Closed-session disclosure logs, airport items, 2021–2022](request-napa-county-26-1657-cad26df0.md) `request:napa-county:26-1657`
+- [Clover Flat / Upper Valley Disposal executed assignment](request-napa-county-26-1551-91955492.md) `request:napa-county:26-1551`
+- [Clover Flat and Upper Valley Disposal executed assignments and closing records](request-upper-valley-waste-management-agency-px-01-320c01fc.md) `request:upper-valley-waste-management-agency:PX-01`
+- [Clover Flat and Upper Valley Disposal transfer closing and consent conditions](request-napa-county-26-1562-5510edb6.md) `request:napa-county:26-1562`
+- [Clover Flat inspection and closure records held by Napa LEA](request-napa-county-26-1716-63f30cd6.md) `request:napa-county:26-1716`
+- [Clover Flat quitclaim decision, executed instruments and conditions](request-napa-county-26-1561-394a3d56.md) `request:napa-county:26-1561`
+- [Clover Flat regulatory decisions and civil settlement compliance](request-napa-county-26-1564-2daf5a01.md) `request:napa-county:26-1564`
+- [Clover Flat right of first refusal, restoration funding and payment trail](request-napa-county-26-1563-fc344243.md) `request:napa-county:26-1563`
+- [Clover Flat state inspection and closure-plan records outside PX-20](request-calrecycle-new-106-state-fc9a5c55.md) `request:calrecycle:NEW-106-STATE`
+- [Clover Flat state permit, inspections and final compliance](request-san-francisco-bay-regional-water-quality-control-boa-ec70947c.md) `request:san-francisco-bay-regional-water-quality-control-board:PX-19`
+- [Clover Flat state solid-waste permit and compliance file](request-calrecycle-px-20-066c5d19.md) `request:calrecycle:PX-20`
+- [Colusa County — DODD-COLUSA-ALL](request-dodd-colusa-all-7637c670.md) `request:dodd-colusa-all`
+- [Commission transportation allocations for named Napa projects](request-california-transportation-commission-px-22-3a574e50.md) `request:california-transportation-commission:PX-22`
+- [Complete Form 460 series: Gregory, Dillon, Ramos, Wagenknecht, 2016–2022](request-napa-county-26-1697-afc13707.md) `request:napa-county:26-1697`
+- [Congress Valley Water District — DODD-CONGRESSVALLEY-ALL](request-dodd-congressvalley-all-d29a012d.md) `request:dodd-congressvalley-all`
+- [Contra Costa County Airports Director Greg Baer appointment records](request-contra-costa-county-new-088-e8ce6640.md) `request:contra-costa-county:NEW-088`
+- [Contra Costa County — DODD-CONTRACOSTA-ALL](request-dodd-contracosta-all-1e8268da.md) `request:dodd-contracosta-all`
+- [Contractors State License Board — DODD-CSLB-ALL](request-dodd-cslb-all-be53ad99.md) `request:dodd-cslb-all`
+- [Contributor filing originals: Herrera, Kelley, Pestoni, Garaventa, Garbarino, Wagner, Baggett, Fulton](request-napa-county-26-1700-66561303.md) `request:napa-county:26-1700`
+- [CORA request — Centennial Airport Hangars 9/10 and Signature South leasehold records](request-arapahoe-county-public-airport-authority-new-090-0718d870.md) `request:arapahoe-county-public-airport-authority:NEW-090`
+- [County award, payment, entitlement and fee registers, 2015–2024](request-napa-county-26-1587-21c04083.md) `request:napa-county:26-1587`
+- [County campaign-ordinance contribution limit in force in 2022](request-napa-county-26-1696-cf6ebb41.md) `request:napa-county:26-1696`
+- [County correspondence with NRWS / NCRWS / Murray, 2015–2024](request-napa-county-26-1676-ef0a7e38.md) `request:napa-county:26-1676`
+- [CPCFA/CDLAC Application 07-057 and NRWS director filings](request-california-state-treasurer-new-102-491332bc.md) `request:california-state-treasurer:NEW-102`
+- [CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · City of Calistoga, City Clerk](request-city-of-calistoga-t-01-8cd56e27.md) `request:city-of-calistoga:T-01`
+- [CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · City of St. Helena, City Clerk](request-city-of-st-helena-t-01-92cc9fe0.md) `request:city-of-st-helena:T-01`
+- [CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · Town of Yountville, Town Clerk](request-town-of-yountville-t-01-eaa38675.md) `request:town-of-yountville:T-01`
+- [CPRA Request · T-02 · County side of Napa Pipe](request-napa-county-t-02-a82f7d4f.md) `request:napa-county:T-02`
+- [CPRA Request · T-03 · County side of the Walt Ranch grants](request-napa-county-t-03-c1c34bee.md) `request:napa-county:T-03`
+- [CPRA Request · T-05 · Reusable payment-register request for related bodies · Napa County Office of Education](request-napa-county-office-of-education-t-05-06b9e33e.md) `request:napa-county-office-of-education:T-05`
+- [CPRA Request · T-05 · Reusable payment-register request for related bodies · Napa Sanitation District (NapaSan)](request-napa-sanitation-district-t-05-dc43dff1.md) `request:napa-sanitation-district:T-05`
+- [CPRA Request · T-05 · Reusable payment-register request for related bodies · Napa Valley Community College District](request-napa-valley-community-college-district-t-05-f59c45bd.md) `request:napa-valley-community-college-district:T-05`
+- [CPRA Request · T-05 · Reusable payment-register request for related bodies · Napa Valley Transportation Authority (NVTA)](request-napa-valley-transportation-authority-and-napa-valley-ba0c1d6d.md) `request:napa-valley-transportation-authority-and-napa-valley-transportation-authority-tax-agency:T-05`
+- [CPRA Request · W3-01 · Official–franchisee email, custodian + domain + window](request-napa-county-w3-01-298743fe.md) `request:napa-county:W3-01`
+- [CPRA Request · W3-02 · Official–franchisee email, custodian + domain + window](request-city-of-napa-w3-02-78bb9478.md) `request:city-of-napa:W3-02`
+- [CPRA Request · W3-03 · Calendar entries with named outside parties](request-napa-county-w3-03-304ca0f7.md) `request:napa-county:W3-03`
+- [CPRA Request · W3-04 · Texts and app messages, same custodians and windows · City of Napa](request-city-of-napa-w3-04-044bbd39.md) `request:city-of-napa:W3-04`
+- [CPRA Request · W3-04 · Texts and app messages, same custodians and windows · Napa County](request-napa-county-w3-04-ce39b0f5.md) `request:napa-county:W3-04`
+- [CPRA request — Database inventories, identifier documentation, and existing audit-report catalogs](request-city-of-napa-26-664-cadee657.md) `request:city-of-napa:26-664`
+- [CPRA request — Database inventories, identifier documentation, and existing audit-report catalogs](request-napa-county-26-1627-11acf9ae.md) `request:napa-county:26-1627`
+- [Crawford settlement instrument](request-napa-county-26-1543-1691f466.md) `request:napa-county:26-1543`
+- [Crawford settlement public approval and actual payment](request-napa-county-26-1593-f48159fd.md) `request:napa-county:26-1593`
+- [CSLB license files 1052382 and 648601](request-contractors-state-license-board-new-100-bf41ea62.md) `request:contractors-state-license-board:NEW-100`
+- [Current supervisors Gallagher, Alessio, Cottrell and Ramos — retained records](request-napa-county-26-1612-497ade8d.md) `request:napa-county:26-1612`
+- [Delta Stewardship Council — DODD-DELTA-ALL](request-dodd-delta-all-f8a418d7.md) `request:dodd-delta-all`
+- [Devlin Road C&D facility procurement, financing and change orders](request-napa-county-26-1567-08de30b2.md) `request:napa-county:26-1567`
+- [Devlin Road project 17810 procurement, financing, and change orders](request-napa-vallejo-waste-management-authority-px-02-fd83b276.md) `request:napa-vallejo-waste-management-authority:PX-02`
+- [Direct-negotiation record, APN 057-050-009, unproduced remainder / Signature Flight Support exit record, March–June 2022](request-napa-county-26-1667-12113412.md) `request:napa-county:26-1667`
+- [Disclosures and participation records for named waste decisions](request-napa-county-26-1565-64217511.md) `request:napa-county:26-1565`
+- [District 4 appointment records for Alfredo Pedroza](request-napa-county-26-1718-b3aed051.md) `request:napa-county:26-1718`
+- [Earlier FAA request for Napa County Airport records](request-faa-faa-foia-2026-11-10-b7c20792.md) `request:faa:FAA-FOIA-2026-11-10`
+- [Electronic records systems, retention, searches and disclosure governance](request-napa-county-26-1615-aa5a8bf7.md) `request:napa-county:26-1615`
+- [Electronic systems, retention, disclosure searches and data governance](request-city-of-napa-26-660-1fca3ee0.md) `request:city-of-napa:26-660`
+- [Environmental Protection Agency — DODD-EPA-ALL](request-dodd-epa-all-348d0932.md) `request:dodd-epa-all`
+- [EOUSA records request draft](request-eousa-eousa-draft-2026-11-10-c89ea243.md) `request:eousa:EOUSA-draft-2026-11-10`
+- [Existing UCC filing records outside the public index](request-california-secretary-of-state-business-programs-new-d565380b.md) `request:california-secretary-of-state-business-programs:NEW-097`
+- [FAA Grant 038 county grant file](request-napa-county-26-1672-f7299820.md) `request:napa-county:26-1672`
+- [FBI records request concerning Pedroza](request-fbi-fbi-efoipa-2026-11-10-24d068ef.md) `request:fbi:FBI-eFOIPA-2026-11-10`
+- [Federal Aviation Administration — DODD-FAA-ALL](request-dodd-faa-all-ed479444.md) `request:dodd-faa-all`
+- [Federal Emergency Management Agency — DODD-FEMA-ALL](request-dodd-fema-all-b99b067b.md) `request:dodd-fema-all`
+- [Federal Highway Administration — DODD-FHWA-ALL](request-dodd-fhwa-all-96d1d94f.md) `request:dodd-fhwa-all`
+- [Federal Transit Administration — DODD-FTA-ALL](request-dodd-fta-all-3428f625.md) `request:dodd-fta-all`
+- [File 24-1281 package: procurement and paid actuals for 36 agreements](request-napa-county-26-1706-b2d443a1.md) `request:napa-county:26-1706`
+- [Financial accounting, procurement, budget execution, assets and financing](request-city-of-napa-26-658-e44ca570.md) `request:city-of-napa:26-658`
+- [Flood District role, awards and property action indexes](request-napa-county-26-1590-9b7ba473.md) `request:napa-county:26-1590`
+- [Form 700 filer index and filing-date stamps, 2019–2025](request-napa-county-26-1703-42cd7e88.md) `request:napa-county:26-1703`
+- [Form 700 off-portal years: Murray and Pedroza / Form 700 off-portal years: Supervisors, CEO, County Counsel, 2015–2026 / Form 700s and conflict disclosures: AAB](request-napa-county-26-1702-bcc055d0.md) `request:napa-county:26-1702`
+- [Form 803 paper index and files, all county officials, 2015–2025](request-napa-county-26-1701-8969d455.md) `request:napa-county:26-1701`
+- [Four unposted source documents](request-napa-county-26-1552-1f5b40f1.md) `request:napa-county:26-1552`
+- [FPPC closed enforcement and advice files](request-california-fair-political-practices-commission-new-1-669b9086.md) `request:california-fair-political-practices-commission:NEW-103`
+- [Fuel farm valuation and surplus-asset disposal file](request-napa-county-26-1665-18f20c13.md) `request:napa-county:26-1665`
+- [Garbage Zone One 2025 projected overcollection and carryforward](request-napa-county-26-1568-c8e54561.md) `request:napa-county:26-1568`
+- [GO-Biz organizational and CalBIS records, California Competes Napa awards](request-go-biz-new-094-4c217f50.md) `request:go-biz:NEW-094`
+- [Gregory and current County supervisors — City-held official records](request-city-of-napa-26-657-888c2484.md) `request:city-of-napa:26-657`
+- [Health incumbent vendors: procurement and rate history](request-napa-county-26-1708-a46fe886.md) `request:napa-county:26-1708`
+- [Historical City decision inventory, authority and interagency decision records](request-city-of-napa-26-656-03745e07.md) `request:city-of-napa:26-656`
+- [Historical government decision inventory and delegated authority](request-napa-county-26-1614-9b74ac51.md) `request:napa-county:26-1614`
+- [Historical roll extract, book 032, roll year 2021](request-napa-county-26-1714-e02fee83.md) `request:napa-county:26-1714`
+- [Historical roll extract, Hall / Walt Ranch parcels, 2018–2023](request-napa-county-26-1685-989cf3c8.md) `request:napa-county:26-1685`
+- [Howell Mountain Elementary School District — DODD-HOWELLMOUNTAIN-ALL](request-dodd-howellmountain-all-5a741eb4.md) `request:dodd-howellmountain-all`
+- [Incumbent complete-campus proposal and May 26, 2020 meeting record](request-napa-county-26-1669-e200bdf8.md) `request:napa-county:26-1669`
+- [Interagency authority, franchises and public-private decision instruments](request-napa-county-26-1622-2899b775.md) `request:napa-county:26-1622`
+- [Internal Audit plans and reports, 2015–2026](request-napa-county-26-1661-5aeb194b.md) `request:napa-county:26-1661`
+- [Investigations, litigation, liability and institutional oversight](request-napa-county-26-1619-459e5619.md) `request:napa-county:26-1619`
+- [Investigations, litigation, liability, complaints and oversight](request-city-of-napa-26-659-930509f4.md) `request:city-of-napa:26-659`
+- [J3 financial-vetting and selection memoranda](request-napa-county-26-1668-d48017ef.md) `request:napa-county:26-1668`
+- [Jail health procurement and actuals, Agreement 190201B](request-napa-county-26-1709-be5454d5.md) `request:napa-county:26-1709`
+- [Joint dispatch agreement 170779B / C2013-363, FY 2021–22](request-napa-county-26-1556-90e957f9.md) `request:napa-county:26-1556`
+- [Judicial administrative records under rule 10.500 — Grand Jury transmittal and archive records](request-napa-county-superior-court-new-085-155c41ae.md) `request:napa-county-superior-court:NEW-085`
+- [Judicial Council of California — DODD-JUDICIALCOUNCIL-ALL](request-dodd-judicialcouncil-all-87c87e21.md) `request:dodd-judicialcouncil-all`
+- [July 2023 electric vehicle charging meeting and 2024 travel authorization](request-napa-county-26-1558-3fd2b33e.md) `request:napa-county:26-1558`
+- [Juvenile Hall utilization and Skyline Academy file](request-napa-county-26-1711-8e68a035.md) `request:napa-county:26-1711`
+- [Lake County — DODD-LAKE-ALL](request-dodd-lake-all-37ac532b.md) `request:dodd-lake-all`
+- [Land-use, environmental, enforcement and tax decision registers](request-napa-county-26-1620-6c7cc709.md) `request:napa-county:26-1620`
+- [Levine Act (§ 84308) disclosure forms, 2023–2026](request-napa-county-26-1704-9702f094.md) `request:napa-county:26-1704`
+- [Los Carneros Water District — DODD-CARNEROS-ALL](request-dodd-carneros-all-26b4b5e8.md) `request:dodd-carneros-all`
+- [MCE (Marin Clean Energy) — DODD-MCE-ALL](request-dodd-mce-all-3ed87a57.md) `request:dodd-mce-all`
+- [Mead & Hunt agreements, invoices, deliverables, 2018–2020](request-napa-county-26-1670-c177a072.md) `request:napa-county:26-1670`
+- [Measure U / Measure T and Napa transportation coordination](request-city-of-napa-26-622-29237c6b.md) `request:city-of-napa:26-622`
+- [Meyers Nave agreement 170640B actual disbursements and public approvals](request-napa-county-26-1592-72e4bbcb.md) `request:napa-county:26-1592`
+- [Meyers Nave investigation invoices](request-napa-county-26-1542-5e3f1f5d.md) `request:napa-county:26-1542`
+- [MTC and BAHFA action, allocation and grant records](request-metropolitan-transportation-commission-bay-area-hous-cc770be9.md) `request:metropolitan-transportation-commission-bay-area-housing-finance-authority:PX-10`
+- [MTC, ABAG and affiliated authorities — DODD-MTC-ALL](request-dodd-mtc-all-d5fa5026.md) `request:dodd-mtc-all`
+- [Murray City Planning Commission file and City Form 700s](request-city-of-napa-26-689-f770b1c8.md) `request:city-of-napa:26-689`
+- [Named entities and matched affiliates: contracts, ownership, payments, permits and related correspondence](request-city-of-napa-26-641-1be88673.md) `request:city-of-napa:26-641`
+- [Named entities and matched affiliates: contracts, ownership, payments, permits and related correspondence](request-napa-county-26-1606-e4b8313c.md) `request:napa-county:26-1606`
+- [Napa County Airport actual receipts and lease implementation records](request-napa-county-26-1719-b7e99783.md) `request:napa-county:26-1719`
+- [Napa County Airport and AIRPA001 records, 2018–2021](request-go-biz-50148-8749f4ce.md) `request:go-biz:50148`
+- [Napa County Airport APC federal grants and FBO compliance](request-faa-px-18-ec665666.md) `request:faa:PX-18`
+- [Napa County Mosquito Abatement District — DODD-MOSQUITO-ALL](request-dodd-mosquito-all-b7e022c0.md) `request:dodd-mosquito-all`
+- [Napa County Office of Education — DODD-NCOE-ALL](request-dodd-ncoe-all-80ef0822.md) `request:dodd-ncoe-all`
+- [Napa County records request 26-1651](request-napa-county-26-1651-555a52f7.md) `request:napa-county:26-1651`
+- [Napa County Regional Park and Open Space District — DODD-NAPAPARKS-ALL](request-dodd-napaparks-all-86bc3eff.md) `request:dodd-napaparks-all`
+- [Napa County Resource Conservation District — DODD-NAPARCD-ALL](request-dodd-naparcd-all-0f31ff90.md) `request:dodd-naparcd-all`
+- [Napa County — all custodians — DODD-NAPA-ALL](request-napa-county-26-1610-d6d05855.md) `request:napa-county:26-1610`
+- [Napa County — initial request — DODD-NAPA-01](request-napa-county-26-1609-086d5fe8.md) `request:napa-county:26-1609`
+- [Napa Juvenile Hall and jail inspection reports and Grand Jury annual statements](request-board-of-state-and-community-corrections-new-108-b02259d4.md) `request:board-of-state-and-community-corrections:NEW-108`
+- [Napa LAFCO annexation, service and contribution-disclosure records](request-napa-lafco-new-084-03143841.md) `request:napa-lafco:NEW-084`
+- [Napa Local Agency Formation Commission — DODD-LAFCO-ALL](request-dodd-lafco-all-2773d717.md) `request:dodd-lafco-all`
+- [Napa Pipe City-side assignments, phase approvals and payments](request-city-of-napa-px-26-1c3397c4.md) `request:city-of-napa:PX-26`
+- [Napa Pipe City–County Two by Two Committee and agreements](request-city-of-napa-26-619-4d0e5cf7.md) `request:city-of-napa:26-619`
+- [Napa Pipe implementation, assignments and actual reimbursements](request-napa-county-26-1591-bc6c6632.md) `request:napa-county:26-1591`
+- [Napa Pipe Two by Two Committee appointment and County transmittals](request-napa-county-26-1555-a9630e60.md) `request:napa-county:26-1555`
+- [Napa River Reclamation District 2109 — DODD-NAPARIVER-ALL](request-dodd-napariver-all-0e93e364.md) `request:dodd-napariver-all`
+- [Napa Sanitation District — DODD-NAPASAN-ALL](request-dodd-napasan-all-ac3cd339.md) `request:dodd-napasan-all`
+- [Napa Superior Court — judicial administrative records — DODD-NAPACOURT-ALL](request-dodd-napacourt-all-64876134.md) `request:dodd-napacourt-all`
+- [Napa Valley Community College District — DODD-NVC-ALL](request-dodd-nvc-all-23b2d165.md) `request:dodd-nvc-all`
+- [Napa Valley Transportation Authority — DODD-NVTA-ALL](request-dodd-nvta-all-b59fefa5.md) `request:dodd-nvta-all`
+- [Napa Valley Unified School District — DODD-NVUSD-ALL](request-dodd-nvusd-all-4934afdc.md) `request:dodd-nvusd-all`
+- [Napa-Vallejo Waste Management Authority — DODD-NVWMA-ALL](request-dodd-nvwma-all-56c99f19.md) `request:dodd-nvwma-all`
+- [National Archives and Records Administration — archival records — DODD-NARA-ALL](request-dodd-nara-all-7fdf36fd.md) `request:dodd-nara-all`
+- [North Coast Regional Water Quality Control Board — DODD-WATER-R1-ALL](request-dodd-water-r1-all-f7c5ea9d.md) `request:dodd-water-r1-all`
+- [NVTA and Tax Agency action and allocation records](request-napa-valley-transportation-authority-and-napa-valley-51159c8c.md) `request:napa-valley-transportation-authority-and-napa-valley-transportation-authority-tax-agency:PX-12`
+- [NVTA Transdev Agreement 21-12 evaluation file](request-napa-valley-transportation-authority-new-083-adff1272.md) `request:napa-valley-transportation-authority:NEW-083`
+- [OLE Health award, contract and recusal records](request-napa-county-26-1572-d4c44a36.md) `request:napa-county:26-1572`
+- [OLE Health disbursements](request-napa-county-26-1544-d180e94a.md) `request:napa-county:26-1544`
+- [OLE Health payment and monitoring files, agreements outside 26-1544](request-napa-county-26-1705-f5147722.md) `request:napa-county:26-1705`
+- [Original 2017 selection of Business Aviation Group, Inc. for Napa County Airport Agreement 170894B](request-napa-county-26-1720-d38394d8.md) `request:napa-county:26-1720`
+- [Original scope unavailable](request-napa-county-26-1530-d928b129.md) `request:napa-county:26-1530`
+- [Original scope unavailable](request-napa-county-26-1531-5d45deab.md) `request:napa-county:26-1531`
+- [Original scope unavailable](request-napa-county-26-1532-2454ef9f.md) `request:napa-county:26-1532`
+- [Original scope unavailable](request-napa-county-26-1533-628299ef.md) `request:napa-county:26-1533`
+- [Original scope unavailable](request-napa-county-26-1534-e2e030fb.md) `request:napa-county:26-1534`
+- [Original scope unavailable](request-napa-county-26-1535-cc095612.md) `request:napa-county:26-1535`
+- [Original scope unavailable](request-napa-county-26-1536-94f486f1.md) `request:napa-county:26-1536`
+- [Original scope unavailable](request-napa-county-26-1537-85506b18.md) `request:napa-county:26-1537`
+- [Original scope unavailable](request-napa-county-26-1538-90b57148.md) `request:napa-county:26-1538`
+- [Original scope unavailable](request-napa-county-26-1539-c29e6d98.md) `request:napa-county:26-1539`
+- [Original scope unavailable](request-napa-county-26-1540-69f4e8e2.md) `request:napa-county:26-1540`
+- [Original scope unavailable](request-napa-county-26-1541-a1d4aa6a.md) `request:napa-county:26-1541`
+- [Original scope unavailable](request-napa-county-26-1548-e2654795.md) `request:napa-county:26-1548`
+- [Original scope unavailable](request-napa-county-26-1549-e3e03c9a.md) `request:napa-county:26-1549`
+- [Original scope unavailable](request-napa-county-26-1553-1860597c.md) `request:napa-county:26-1553`
+- [Original scope unavailable](request-napa-county-26-1554-aad526f7.md) `request:napa-county:26-1554`
+- [Outside-counsel panels: procurement, rates, billings, 2015–2026](request-napa-county-26-1691-d9a48639.md) `request:napa-county:26-1691`
+- [P-card transactions and travel reimbursements, FY2022–2026](request-napa-county-26-1664-caafe7a4.md) `request:napa-county:26-1664`
+- [PBES application index export, 2015–2026](request-napa-county-26-1682-3f663f56.md) `request:napa-county:26-1682`
+- [PBES file P06-01508, complete](request-napa-county-26-1678-057e5818.md) `request:napa-county:26-1678`
+- [PBES file P21-00066-ECPA (Goldvista), complete](request-napa-county-26-1681-578144df.md) `request:napa-county:26-1681`
+- [Pearls Farm Labor CalAgPermits records, Circle R](request-california-department-of-pesticide-regulation-26-117-382a2ef8.md) `request:california-department-of-pesticide-regulation:26-1175`
+- [Pearls Farm Labor contractor license file FLC000214972](request-california-labor-commissioner-new-101-lco-b5032e40.md) `request:california-labor-commissioner:NEW-101-LCO`
+- [Pedroza ABAG service and RHNA action records](request-association-of-bay-area-governments-px-11-78dfe77a.md) `request:association-of-bay-area-governments:PX-11`
+- [Pedroza City Council compensation and expenses](request-city-of-napa-26-618-cf5c5128.md) `request:city-of-napa:26-618`
+- [Pedroza City Council election, campaign filings and vacancy](request-city-of-napa-26-617-bc501618.md) `request:city-of-napa:26-617`
+- [Pedroza committee filing originals, 2015–2023](request-napa-county-26-1698-3034e85e.md) `request:napa-county:26-1698`
+- [Pedroza County appointment instrument and transmittal](request-california-state-archives-px-17-42ccc35b.md) `request:california-state-archives:PX-17`
+- [Pedroza County elections, recall filings and financial disclosure record](request-napa-county-26-1576-54f5a440.md) `request:napa-county:26-1576`
+- [Pedroza MTC appointments and County transit policy records](request-napa-county-26-1557-e75b3771.md) `request:napa-county:26-1557`
+- [Permit index and files by address and APN, Circle R / Vinedos / retained parcels](request-napa-county-26-1679-8af0decf.md) `request:napa-county:26-1679`
+- [Planning Commission participation, financial disclosures, matched approvals and decision correspondence](request-city-of-napa-26-642-d741d534.md) `request:city-of-napa:26-642`
+- [Political finance, public financial interests, appointments and influence](request-napa-county-26-1621-06c3b62e.md) `request:napa-county:26-1621`
+- [Political Reform Division campaign filing originals outside PX-16](request-california-secretary-of-state-political-reform-divis-afa6c393.md) `request:california-secretary-of-state-political-reform-division:NEW-098`
+- [Pope Valley Cemetery District — DODD-POPECEMETERY-ALL](request-dodd-popecemetery-all-1bced7e7.md) `request:dodd-popecemetery-all`
+- [Pope Valley Union Elementary School District — DODD-POPEVALLEYUSD-ALL](request-dodd-popevalleyusd-all-8e7f3490.md) `request:dodd-popevalleyusd-all`
+- [Post-tenure County consulting contracts, payments and appointments](request-napa-county-26-1597-9f1507b2.md) `request:napa-county:26-1597`
+- [Prior request scope and release-index reconciliation](request-napa-county-26-1589-3f88ae1b.md) `request:napa-county:26-1589`
+- [Project authorizations and official contact records outside prior requests](request-napa-county-26-1595-cc383326.md) `request:napa-county:26-1595`
+- [Public disclosures and political-finance filing index](request-city-of-napa-px-07-3a3334d0.md) `request:city-of-napa:PX-07`
+- [Public Records Act Request — County campaign filing index for Michael A. Murray and Mark Luce for Supervisor 2016 (Murray-FilingIndex)](request-napa-county-murray-filingindex-94f2e5ed.md) `request:napa-county:Murray-FilingIndex`
+- [Public Records Act Request — County extension decision support and filed recusals (Murray-CountyDecisionGaps)](request-napa-county-murray-countydecisiongaps-3a1881ea.md) `request:napa-county:Murray-CountyDecisionGaps`
+- [Public Records Act Request — Devlin Road operator Agreement 07-03 (Murray-NVWMA)](request-napa-vallejo-waste-management-authority-murray-nvwma-475d7e37.md) `request:napa-vallejo-waste-management-authority:Murray-NVWMA`
+- [Public Records Act Request — Napa and Northern Recycling financing applications 915(SB), 965 and 07-057 (Murray-Treasurer)](request-california-state-treasurer-murray-treasurer-4533871c.md) `request:california-state-treasurer:Murray-Treasurer`
+- [Public Records Act Request — Napa Materials Diversion and Devlin Road permits 28-AA-0030 and 28-AA-0027 (Murray-CalRecycle)](request-calrecycle-murray-calrecycle-12cee333.md) `request:calrecycle:Murray-CalRecycle`
+- [Public Records Act Request — Napa Recycling & Waste Services LLC, CSLB License 1052382 (Murray-CSLB)](request-contractors-state-license-board-murray-cslb-919ef4b0.md) `request:contractors-state-license-board:Murray-CSLB`
+- [Public Records Act Request — Northern Recycling & Waste Services franchise, Paradise (Murray-Paradise)](request-town-of-paradise-murray-paradise-362b8f4d.md) `request:town-of-paradise:Murray-Paradise`
+- [Public Records Act Request — Public investment adviser representative history, CRD 8190731 (Murray-DFPI)](request-california-dfpi-murray-dfpi-943e62bf.md) `request:california-dfpi:Murray-DFPI`
+- [Public records of case 2022-00267 and office-specific disclosures](request-california-fair-political-practices-commission-px-15-2610241d.md) `request:california-fair-political-practices-commission:PX-15`
+- [Public records request 26-643](request-city-of-napa-26-643-46a57712.md) `request:city-of-napa:26-643`
+- [Public records request 26-644](request-city-of-napa-26-644-b8a1b24a.md) `request:city-of-napa:26-644`
+- [Public records request 26-645](request-city-of-napa-26-645-bdc9ccfb.md) `request:city-of-napa:26-645`
+- [Public records request 26-646](request-city-of-napa-26-646-4d078ecb.md) `request:city-of-napa:26-646`
+- [Public records request 26-647](request-city-of-napa-26-647-dd03f5f4.md) `request:city-of-napa:26-647`
+- [Public records request — 2018 organics procurement for Napa Recycling & Waste Services (Murray-Sonoma)](request-sonoma-county-waste-management-agency-murray-sonoma-b1e06b19.md) `request:sonoma-county-waste-management-agency:Murray-Sonoma`
+- [Public records request — Agreement 8687, waste rates, Planning Commission and permits (Murray-City)](request-city-of-napa-murray-city-0ba5ee3c.md) `request:city-of-napa:Murray-City`
+- [Public records request — Business entity and UCC public filing histories (Murray-Bizfile)](request-california-secretary-of-state-business-programs-murr-980db3ca.md) `request:california-secretary-of-state-business-programs:Murray-Bizfile`
+- [Public records request — FBN, public roll, deeds and facility land-use records (Murray-CountyProperty)](request-napa-county-murray-countyproperty-f48b9a75.md) `request:napa-county:Murray-CountyProperty`
+- [Public records request — Local People filings and campaign disclosure gaps (Murray-Elections)](request-napa-county-murray-elections-848ef91a.md) `request:napa-county:Murray-Elections`
+- [Public records request — Local People Form 410 amendments and campaign filing gaps (Murray-PRD)](request-california-secretary-of-state-political-reform-divis-e664c458.md) `request:california-secretary-of-state-political-reform-division:Murray-PRD`
+- [Public records request — Murray appointment, disclosures and Assessment Appeals Board records (Murray-CountyOffices)](request-napa-county-murray-countyoffices-582b5afc.md) `request:napa-county:Murray-CountyOffices`
+- [Public records request — Public case and advice records for Local People and Murray 14/1317 (Murray-FPPC)](request-california-fair-political-practices-commission-murra-fa36d3ba.md) `request:california-fair-political-practices-commission:Murray-FPPC`
+- [Public records request — Public license history for California CPA 63590 (Murray-CBA)](request-california-board-of-accountancy-murray-cba-5f2fd0a8.md) `request:california-board-of-accountancy:Murray-CBA`
+- [Public records request — Public service-area records for Napa solid waste franchises (Murray-LAFCO)](request-napa-lafco-murray-lafco-8236f7ea.md) `request:napa-lafco:Murray-LAFCO`
+- [Public records request — Zone One franchise, rate models and 2013 R3 audit (Murray-CountyFranchise)](request-napa-county-murray-countyfranchise-f53c3ccf.md) `request:napa-county:Murray-CountyFranchise`
+- [Public Sonoma County job title and tenure records for Omar Daaboul](request-sonoma-county-new-089-38721b50.md) `request:sonoma-county:NEW-089`
+- [Public Works procurement files: Ghilotti, HDR, LSCE, NCFF](request-napa-county-26-1677-45e7e872.md) `request:napa-county:26-1677`
+- [Public-business correspondence, SMS, calendars, meeting files and decision drafts](request-city-of-napa-26-640-2c0a4446.md) `request:city-of-napa:26-640`
+- [Public-business correspondence, SMS, calendars, meeting files and decision drafts](request-napa-county-26-1605-41262de1.md) `request:napa-county:26-1605`
+- [Public-business messaging retention and Walt Ranch channel-specific residual](request-napa-county-26-1596-8852fe8f.md) `request:napa-county:26-1596`
+- [R3 franchise-audit reports, 2009 / 2013 / 2020](request-napa-county-26-1653-c47b0fdc.md) `request:napa-county:26-1653`
+- [Regional Measure 4 ballot submittal, withdrawal and County costs](request-napa-county-26-1578-7f6cf097.md) `request:napa-county:26-1578`
+- [Remaining public campaign and disclosure indexes and amendments](request-napa-county-26-1588-75aa8e12.md) `request:napa-county:26-1588`
+- [Replacement Jail, Project 19005: final ledger and bond file](request-napa-county-26-1710-c55d1d00.md) `request:napa-county:26-1710`
+- [Roll data: Murray Form 700 parcels and NRWS facility parcels](request-napa-county-26-1688-0fb16cc5.md) `request:napa-county:26-1688`
+- [Ryan Gregory — complete retained public records and recusals](request-napa-county-26-1613-ce00762a.md) `request:napa-county:26-1613`
+- [Sacramento Airport FBO lease assignment and consent records](request-sacramento-county-department-of-airports-new-087-74e768a6.md) `request:sacramento-county-department-of-airports:NEW-087`
+- [Sacramento County — DODD-SACRAMENTO-ALL](request-dodd-sacramento-all-503f8cb9.md) `request:dodd-sacramento-all`
+- [Sacramento-San Joaquin Delta Conservancy — DODD-DELTACONSERVANCY-ALL](request-dodd-deltaconservancy-all-8cf6f344.md) `request:dodd-deltaconservancy-all`
+- [SAFE-BIDCO Board role and archive custody](request-california-department-of-financial-protection-and-in-13b6ce33.md) `request:california-department-of-financial-protection-and-innovation:SAFE-BIDCO-ROLE-01`
+- [San Francisco Bay Conservation and Development Commission — DODD-BCDC-ALL](request-dodd-bcdc-all-fc8eee36.md) `request:dodd-bcdc-all`
+- [San Francisco Bay Regional Water Quality Control Board — DODD-WATER-R2-ALL](request-dodd-water-r2-all-559a4831.md) `request:dodd-water-r2-all`
+- [Schulze review: report, transmittal, workpapers](request-napa-county-26-1659-6b4f17ed.md) `request:napa-county:26-1659`
+- [Section 115 trust statements and pension/OPEB workpapers, 2015–2026](request-napa-county-26-1666-b39dc7f3.md) `request:napa-county:26-1666`
+- [Sheriff contract-city cost studies; allocation and vacancy records](request-napa-county-26-1712-f364d182.md) `request:napa-county:26-1712`
+- [Solano County — DODD-SOLANO-ALL](request-dodd-solano-all-4b6ff042.md) `request:dodd-solano-all`
+- [Sole-source justification forms and waiver files, 2015–2026](request-napa-county-26-1690-96cec89d.md) `request:napa-county:26-1690`
+- [Sonoma County — DODD-SONOMA-ALL](request-dodd-sonoma-all-4a96072a.md) `request:dodd-sonoma-all`
+- [Sonoma State University — DODD-SONOMASTATE-ALL](request-dodd-sonomastate-all-387c9db5.md) `request:dodd-sonomastate-all`
+- [South Napa Garbage Zone One franchise extension and amendment file](request-napa-county-26-1559-e10a4da2.md) `request:napa-county:26-1559`
+- [Spanish Flat Water District — DODD-SPANISHFLAT-ALL](request-dodd-spanishflat-all-2c47e48d.md) `request:dodd-spanishflat-all`
+- [St. Helena campaign filer index and specified public filings](request-city-of-st-helena-new-092-sth-681d19db.md) `request:city-of-st-helena:NEW-092-STH`
+- [St. Helena Unified School District — DODD-STHELENAUSD-ALL](request-dodd-sthelenausd-all-1289d17a.md) `request:dodd-sthelenausd-all`
+- [Staff appointment and role records: McDowell, Sharp, Pehl, Baer, 2016–2021](request-napa-county-26-1694-900a31a4.md) `request:napa-county:26-1694`
+- [State Water Board water-rights files and existing Napa enforcement records](request-state-water-resources-control-board-new-105-a99292d6.md) `request:state-water-resources-control-board:NEW-105`
+- [State Water Resources Control Board — DODD-SWRCB-ALL](request-dodd-swrcb-all-30793048.md) `request:dodd-swrcb-all`
+- [State-held campaign filings and independent expenditure indexes](request-california-secretary-of-state-political-reform-divis-77b0b6aa.md) `request:california-secretary-of-state-political-reform-division:PX-16`
+- [State-held NVTA and Napa transportation project files](request-caltrans-district-4-px-21-ab949dc6.md) `request:caltrans-district-4:PX-21`
+- [Subpoenas, production index and 2016 campaign filings](request-napa-county-26-1527-86b0ba43.md) `request:napa-county:26-1527`
+- [Three City Council legislative files involving Pedroza](request-city-of-napa-26-620-ada79d78.md) `request:city-of-napa:26-620`
+- [Town of Yountville — DODD-YOUNTVILLE-ALL](request-dodd-yountville-all-3c723dea.md) `request:dodd-yountville-all`
+- [Treasury holdings and Oversight Committee minutes, 2015–2026](request-napa-county-26-1663-42e626ee.md) `request:napa-county:26-1663`
+- [U.S. Army Corps of Engineers — South Pacific Division, San Francisco and Sacramento Districts — DODD-USACE-ALL](request-dodd-usace-all-adafb09f.md) `request:dodd-usace-all`
+- [University of California Davis — DODD-UCDAVIS-ALL](request-dodd-ucdavis-all-a3fe63d6.md) `request:dodd-ucdavis-all`
+- [University of California Office of the President — DODD-UCOP-ALL](request-dodd-ucop-all-5622980c.md) `request:dodd-ucop-all`
+- [Upper Valley waste franchise and Clover Flat records](request-upper-valley-waste-management-agency-new-080-081-c40b21a7.md) `request:upper-valley-waste-management-agency:NEW-080_081`
+- [Upper Valley Waste Management Agency — DODD-UVWMA-ALL](request-dodd-uvwma-all-a0c30d79.md) `request:dodd-uvwma-all`
+- [USDA — Office of General Counsel for department-wide routing — DODD-USDA-ALL](request-dodd-usda-all-09e35782.md) `request:dodd-usda-all`
+- [Vine Transit Maintenance Facility procurement file](request-napa-valley-transportation-authority-new-082-ed4a8e1c.md) `request:napa-valley-transportation-authority:NEW-082`
+- [Vinedos parcel approvals and reported acreage near Walt Ranch](request-napa-county-26-1616-6077ffdf.md) `request:napa-county:26-1616`
+- [Vinedos recorded instruments — NAPA-REC-20261116](request-napa-recorder-napa-rec-20261116-084aa7d2.md) `request:napa-recorder:napa-rec-20261116`
+- [Walt Ranch acquisition grant 22-092-01, execution and disbursement](request-california-state-coastal-conservancy-px-23-17a1fd30.md) `request:california-state-coastal-conservancy:PX-23`
+- [Walt Ranch appeal administrative record and Pedroza communications](request-napa-county-26-1570-d23b5fa5.md) `request:napa-county:26-1570`
+- [Walt Ranch August 2023 grant, terms and actual payment](request-california-wildlife-conservation-board-px-24-e6dcf645.md) `request:california-wildlife-conservation-board:PX-24`
+- [Walt Ranch file P11-00205-ECPA, post-approval compliance](request-napa-county-26-1680-2fb6d278.md) `request:napa-county:26-1680`
+- [Walt Ranch mitigation decision support and implementation records](request-napa-county-26-1577-f8e5e4cb.md) `request:napa-county:26-1577`
+- [Walt Ranch participation and FPPC case 2022-00267](request-napa-county-26-1571-d90869a7.md) `request:napa-county:26-1571`
+- [Walt Ranch public assessment appeal and recorded instrument indexes](request-napa-county-26-1594-e0367a78.md) `request:napa-county:26-1594`
+- [Williamson Act valuation worksheets and contract files, 2015–2026](request-napa-county-26-1687-2206bec2.md) `request:napa-county:26-1687`
+- [Yolo County — DODD-YOLO-ALL](request-dodd-yolo-all-a4f692eb.md) `request:dodd-yolo-all`
+- [Yountville campaign filer index and specified public filings](request-town-of-yountville-new-092-you-43b20c93.md) `request:town-of-yountville:NEW-092-YOU`
+- [Zone One and MOU 6430 accounting, invoices, payment ledgers, audits and rate model inputs](request-napa-county-26-1604-54fab81a.md) `request:napa-county:26-1604`
+- [Zone One executed agreement chain, text-readable](request-napa-county-26-1675-c1c654c1.md) `request:napa-county:26-1675`
+- [Zone One franchise ownership, assignments and related-party disclosures](request-napa-county-26-1566-198d1081.md) `request:napa-county:26-1566`
+- [Zone One franchise-fee reports, audited financials, compliance reports, 2005–2025](request-napa-county-26-1674-ea3fd9e0.md) `request:napa-county:26-1674`
+- [Zone One rates, franchise payments, audits and cross-agency allocation](request-napa-county-26-1560-a6eeec75.md) `request:napa-county:26-1560`
+- [Zone One signed rate applications and hearing packets, 2016–2024](request-napa-county-26-1673-9b72d10e.md) `request:napa-county:26-1673`

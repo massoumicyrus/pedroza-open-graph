@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0079",
+ "type": "fact",
+ "name": "agent_address",
+ "md": "graph/fact/b1/fact-eorg-0079-b13331eb.md",
+ "json": "graph/fact/b1/fact-eorg-0079-b13331eb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b1/fact-eorg-0079-b13331eb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0079",
+  "name": "agent_address",
+  "observed_at": "",
+  "predicate": "agent_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4689",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "330 N BRAND BLVD STE # 700, GLENDALE, CA, 91203",
+  "src": "https://www.bizapedia.com/safeway-inc.html | objects.jsonl id=company:safeway props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:safeway",
+  "text": "330 N BRAND BLVD STE # 700, GLENDALE, CA, 91203",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0079",
+   "object": "330 N BRAND BLVD STE # 700, GLENDALE, CA, 91203",
+   "predicate": "agent_address",
+   "source": "https://www.bizapedia.com/safeway-inc.html | objects.jsonl id=company:safeway props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:safeway"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:safeway",
+     "name": "Safeway",
+     "path": "graph/company/company-safeway-115a410a.json",
+     "edge_id": "edge:590874df7ede851c614e7809f82451b18d7155e338a8f10e52033e60ba786355",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

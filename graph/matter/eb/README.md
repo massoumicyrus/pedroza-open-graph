@@ -1,0 +1,41 @@
+# matter, group eb
+
+37 objects.
+
+- [Acting Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2015-08-11-4a-f9b2a020-ebdc128c.md) `matter:2015-08-11-4a-f9b2a020`
+- [Affordable Housing Task Force Multi-Year Action Plan](matter-2013-09-17-hist-9325-e8985555-ebc7a585.md) `matter:2013-09-17-hist-9325-e8985555`
+- [Agreement with the County of Napa for Residential Alliance and Integrated Network (TRAIN) Rental Assistance Program](matter-2013-04-02-hist-8598-685a58d3-eb9c9207.md) `matter:2013-04-02-hist-8598-685a58d3`
+- [Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the report for the property tax administrative fee cost allocation to](matter-2016-04-19-6y-bddc644c-eb6a7191.md) `matter:2016-04-19-6y-bddc644c`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2015-10-06-9a-f8f37cae-ebefa996.md) `matter:2015-10-06-9a-f8f37cae`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Amendment No. 5 to revenue Agreement No. 180023B with the Napa County Offic](matter-2022-06-07-22-991-b1fd9f94-eb475ef7.md) `matter:2022-06-07-22-991-b1fd9f94`
+- [CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Human Resources Employee O](matter-2024-05-07-24-782-aebdd9c1-eb5f8824.md) `matter:2024-05-07-24-782-aebdd9c1`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (One case) Closed session hel](matter-2016-06-14-15c-f1011160-ebbf11ef.md) `matter:2016-06-14-15c-f1011160`
+- [CONFERENCE WITH LEGAL COUNSEL - POTENTIAL INITIATION OF LITIGATION Potential initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 matt](matter-2021-10-05-21-904-c7ee8374-ebc6b33f.md) `matter:2021-10-05-21-904-c7ee8374`
+- [County Executive Officer and Chief Information Officer request the following: 1. Declare certain items of personal property as surplus and no longer required fo](matter-2022-02-08-21-1323-66a8e44e-eb707c6e.md) `matter:2022-02-08-21-1323-66a8e44e`
+- [County Executive Officer requests discussion and possible action on whether to seek inclusion of Napa County in AB 632 (Aguiar-Curry), a bill that amends the Go](matter-2019-03-19-11a-c9e9ebcf-ebd05b8b.md) `matter:2019-03-19-11a-c9e9ebcf`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-30-6f-ba002292-eb144600.md) `matter:2016-08-30-6f-ba002292`
+- [Director of Health and Human Services requests that the Board of Supervisors receive the 2019 annual report from Napa County Veterans Services Officer, Patrick ](matter-2019-11-12-10a-42e9e1da-eb793d0f.md) `matter:2019-11-12-10a-42e9e1da`
+- [Director of Library Services and Community Outreach requests authorization to accept a Federal Library Services and Technology Act (LSTA) grant in the amount of](matter-2015-11-03-6d-467ec1d7-ebc98c08.md) `matter:2015-11-03-6d-467ec1d7`
+- [Director of Library Services and Community Outreach requests the Board accept, and instruct the Clerk of the Board to file a report of donations in the amount o](matter-2016-12-20-6n-d513094a-ebbf2e55.md) `matter:2016-12-20-6n-d513094a`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the Chair to sign Joint Powers Agreement No. 230100B with t](matter-2022-08-09-22-1481-f24ba997-eb0afffc.md) `matter:2022-08-09-22-1481-f24ba997`
+- [Discussion and possible direction to staff regarding a Water Conservation and Drought Reduction Ordinance proposed by Chair Diane Dillon on April 14, 2015. Item](matter-2015-05-12-10c-6205266f-eb593e66.md) `matter:2015-05-12-10c-6205266f`
+- [Levy Taxes for 2014 in the Napa Parking and Business Improvement Area 1, Benefit Zone 2](matter-2014-04-01-hist-10310-b63e957b-ebbf5e5b.md) `matter:2014-04-01-hist-10310-b63e957b`
+- [matter:2016-01-12-6B](matter-2016-01-12-6b-ebadcd9d.md) `matter:2016-01-12-6B`
+- [matter:2016-12-20-10C](matter-2016-12-20-10c-eb8e1c06.md) `matter:2016-12-20-10C`
+- [matter:2017-04-11-6A](matter-2017-04-11-6a-eb4c7a1f.md) `matter:2017-04-11-6A`
+- [matter:2017-06-20-6RR](matter-2017-06-20-6rr-eb62dcef.md) `matter:2017-06-20-6RR`
+- [matter:2017-06-20-9H](matter-2017-06-20-9h-ebfcbbca.md) `matter:2017-06-20-9H`
+- [matter:2017-07-18-6R](matter-2017-07-18-6r-eb8bc4bd.md) `matter:2017-07-18-6R`
+- [matter:2017-08-15-6F](matter-2017-08-15-6f-ebc5ebeb.md) `matter:2017-08-15-6F`
+- [matter:2017-12-05-11A](matter-2017-12-05-11a-eb263bf9.md) `matter:2017-12-05-11A`
+- [matter:2018-02-06-6C](matter-2018-02-06-6c-ebffcca7.md) `matter:2018-02-06-6C`
+- [matter:2019-12-17-6E](matter-2019-12-17-6e-eb28098b.md) `matter:2019-12-17-6E`
+- [matter:2020-10-20-6I](matter-2020-10-20-6i-ebd9d377.md) `matter:2020-10-20-6I`
+- [matter:2024-01-09-24-31](matter-2024-01-09-24-31-eb777f0b.md) `matter:2024-01-09-24-31`
+- [Napa Special Investigations Bureau (NSIB) Governing Board requests approval of a distribution totaling $92,027 from funds held in the Napa Special Investigation](matter-2016-03-22-6c-188d0ccd-ebb222c3.md) `matter:2016-03-22-6c-188d0ccd`
+- [Presentation of a proclamation to Larry Bettinelli for being named the 2016 Napa Valley Grower of the Year by the Napa Valley Grapegrowers. Presented proclamati](matter-2016-05-24-4b-da7d6b17-eb8d3c7b.md) `matter:2016-05-24-4b-da7d6b17`
+- [Presentation of a proclamation to Lynn Perez, Deputy Director of Health and Human Services Agency (HHSA) Self-Sufficiency Services Division (SSSD) declaring May](matter-2023-05-16-23-0826-43a0af90-eb21039e.md) `matter:2023-05-16-23-0826-43a0af90`
+- [PUBLIC HEARING 10:00 AM - 5 Minutes Agricultural Commissioner/Sealer of Weights and Measures requests the following actions to the Napa County Winegrape Pest an](matter-2021-05-18-21-159-5732725f-eb361c3c.md) `matter:2021-05-18-21-159-5732725f`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (See LBRID Agenda).](matter-2015-03-03-9b-57345c20-ebe1f203.md) `matter:2015-03-03-9b-57345c20`
+- [SET MATTER - 8:00 AM PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Health and Human Services Agency](matter-2023-04-18-23-0438-ce348770-eb6a28e0.md) `matter:2023-04-18-23-0438-ce348770`
+- [Sheriff requests authorization to sign the State of California, Department of Parks and Recreation grant application for Fiscal Year 2016-2017 in the amount of ](matter-2016-02-09-6c-4b209f6a-eb560b0f.md) `matter:2016-02-09-6c-4b209f6a`

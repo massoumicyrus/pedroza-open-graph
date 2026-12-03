@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:4850b1c605f54c49ad29021005f833df927751b183bac46f74501c85cdf50a9d",
+ "type": "source_content",
+ "name": "Test whether a beneficiary's ultimate controller changed before a large grant or contract",
+ "md": "graph/source_content/48/sha256-4850b1c605f54c49ad29021005f833df927751b183bac46f74501-4816cc68.md",
+ "json": "graph/source_content/48/sha256-4850b1c605f54c49ad29021005f833df927751b183bac46f74501-4816cc68.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/48/sha256-4850b1c605f54c49ad29021005f833df927751b183bac46f74501-4816cc68.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:4850b1c605f54c49ad29021005f833df927751b183bac46f74501c85cdf50a9d",
+  "name": "Test whether a beneficiary's ultimate controller changed before a large grant or contract",
+  "provenance": [
+   {
+    "locator": "content/sha256:4850b1c605f54c49ad29021005f833df927751b183bac46f74501c85cdf50a9d",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T20:15:00-08:00",
+   "completion_criteria": "Dated control chronology",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T20:15:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T160",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 7",
+   "source_row": 161,
+   "source_state": "COMPLETED",
+   "source_where": "Historical SOS and recipient agreements",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Test whether a beneficiary's ultimate controller changed before a large grant or contract",
+   "type": "task",
+   "work_id": "T160"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:39a762bfc6da01386fd37c8bf3b19a4a1d96970a27ccb6c18a2a70544d20e978",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T160",
+     "name": "Test whether a beneficiary's ultimate controller changed before a large grant or contract",
+     "path": "graph/protocol_task/protocol-task-task-t160-734871b8.json",
+     "edge_id": "edge:18284fc66e707812e6ca7386f7f70e3daf09441a04973606eb25f8ff7247c30e",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

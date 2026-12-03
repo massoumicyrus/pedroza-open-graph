@@ -1,0 +1,43 @@
+# matter, group db
+
+39 objects.
+
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2017-11-14-9c-299cb297-db9dd314.md) `matter:2017-11-14-9c-299cb297`
+- [9:35 AM PUBLIC HEARING](matter-2020-06-09-9f-7c1ec58e-dbb50907.md) `matter:2020-06-09-9f-7c1ec58e`
+- [Acceptance of Grant Deed for Hartle Court](matter-2013-09-17-hist-9419-abd8592f-db47601a.md) `matter:2013-09-17-hist-9419-abd8592f`
+- [Adopt a Resolution and approve a Budget Amendment accepting the Federal Environmental Protection Agency, 2022-23 Diesel Emission Reduction Act National Grant Fu](matter-2024-09-24-24-1271-42c99b71-db1c6bfc.md) `matter:2024-09-24-24-1271-42c99b71`
+- [Approval of minutes from the June 4, 2024 regular meeting. (No Fiscal Impact)](matter-2024-06-11-24-925-2dbc0b7b-db14acf2.md) `matter:2024-06-11-24-925-2dbc0b7b`
+- [Approve the Parks and Recreation Commission's recommendation for a site location for the new skate park.](matter-2013-04-02-hist-8577-a1d6d59e-dbad19be.md) `matter:2013-04-02-hist-8577-a1d6d59e`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2). (1 Case)](matter-2022-07-12-22-1379-785b5faa-dbb34453.md) `matter:2022-07-12-22-1379-785b5faa`
+- [CONSENT ITEMS](matter-2022-06-14-x-5f5a7891-db4208b5.md) `matter:2022-06-14-x-5f5a7891`
+- [County Executive Officer requests approval of and authorization for the Chair to sign Agreement No. 240187B with Matrix Consulting Group, Ltd. for a maximum of ](matter-2023-11-07-23-1726-275045b0-db2b0804.md) `matter:2023-11-07-23-1726-275045b0`
+- [County Executive Officer requests authorization for out of state travel for Supervisor Belia Ramos to Washington, DC from September 4 through 6, 2018 to represe](matter-2018-08-28-6x-eba5c7b2-dbe467e2.md) `matter:2018-08-28-6x-eba5c7b2`
+- [County Executive Officer requests reappointment of Katey Taylor to the Napa County Winegrape Pest and Disease Control District Board of Directors, representing ](matter-2020-05-05-6bb-6a9d0179-db455637.md) `matter:2020-05-05-6bb-6a9d0179`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-05-24-6f-18f33270-db94d887.md) `matter:2016-05-24-6f-18f33270`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-14-6i-dbcb2357-dbf85f11.md) `matter:2016-06-14-6i-dbcb2357`
+- [Director of Public Works and County Executive Officer request that the Board review the status of the "Napa County HOJ Emergency Freight Elevator Repair, PW 16-](matter-2016-10-04-6q-6b9a059e-dbb23ea2.md) `matter:2016-10-04-6q-6b9a059e`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-04-19-6q-3926b5e4-db148f53.md) `matter:2016-04-19-6q-3926b5e4`
+- [Director of Public Works requests the following actions regarding the Oakville to Oak Knoll "OVOK" Group C Revegetation Project PW 18-05: 1. Present the results](matter-2018-04-24-10a-94d3c19d-db8c46a6.md) `matter:2018-04-24-10a-94d3c19d`
+- [Family Self Sufficiency Presentation](matter-2012-12-04-hist-8167-d9be6ef0-dbd40f6e.md) `matter:2012-12-04-hist-8167-d9be6ef0`
+- [matter:2015-01-06-9J](matter-2015-01-06-9j-db18ae0a.md) `matter:2015-01-06-9J`
+- [matter:2017-12-19-6AA](matter-2017-12-19-6aa-db782170.md) `matter:2017-12-19-6AA`
+- [matter:2018-01-16-9A](matter-2018-01-16-9a-db13c5f0.md) `matter:2018-01-16-9A`
+- [matter:2019-05-21-6B](matter-2019-05-21-6b-dbe94321.md) `matter:2019-05-21-6B`
+- [matter:2019-05-21-6I](matter-2019-05-21-6i-db40f5ae.md) `matter:2019-05-21-6I`
+- [matter:2019-06-18-6H](matter-2019-06-18-6h-dbc6ae27.md) `matter:2019-06-18-6H`
+- [matter:2019-07-09-6BB](matter-2019-07-09-6bb-dba195e5.md) `matter:2019-07-09-6BB`
+- [matter:2019-09-10-6M](matter-2019-09-10-6m-dbf0a6aa.md) `matter:2019-09-10-6M`
+- [matter:2019-10-08-6N](matter-2019-10-08-6n-db07f093.md) `matter:2019-10-08-6N`
+- [matter:2020-03-17-6K](matter-2020-03-17-6k-dbc8a8b6.md) `matter:2020-03-17-6K`
+- [matter:2026-03-10-26-368](matter-2026-03-10-26-368-db9d6ac3.md) `matter:2026-03-10-26-368`
+- [Petition for Decertification of Napa City Employees™ Association](matter-2013-11-19-hist-9684-a08b7ea2-db0c90dd.md) `matter:2013-11-19-hist-9684-a08b7ea2`
+- [Presentation of a proclamation designating June 2023 as PRIDE Month in Napa County.](matter-2023-06-27-23-1091-9dad9ed4-db8f8d25.md) `matter:2023-06-27-23-1091-9dad9ed4`
+- [Presentation of a proclamation to Mary Poeck, President of the Board of Trustees for the Napa Valley Center for Spiritual Living, declaring Napa County as a Com](matter-2015-06-09-4a-a66cb743-dbda4cfe.md) `matter:2015-06-09-4a-a66cb743`
+- [Presentation of a proclamation to the Chair of the Napa County Mental Health Board, Robert Palmer, Vice Chair of the Napa County Mental Health Board, Kristine H](matter-2023-05-02-23-0746-d6cea75f-db3de981.md) `matter:2023-05-02-23-0746-d6cea75f`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action. B. CONFERENCE WITH LEGAL ](matter-2017-09-19-15a-9b26c958-dbd4bb16.md) `matter:2017-09-19-15a-9b26c958`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Planning, Building and Environmental Services Closed session not held.](matter-2017-05-16-15b-86d89da7-db083c4c.md) `matter:2017-05-16-15b-86d89da7`
+- [PUBLIC HEARING 9:20 AM - 15 Minutes District Engineer requests adoption of a resolution increasing user rates for water and sewer service effective December 1, ](matter-2021-11-02-21-929-ce1f3038-db737c5d.md) `matter:2021-11-02-21-929-ce1f3038`
+- [Reappointment of Gregory Matsumoto, for a third term, and Kimberly Richard, for a fourth term, to represent the Public At Large to the Napa County Wildlife Cons](matter-2024-02-27-24-298-0101d23b-dbd22a33.md) `matter:2024-02-27-24-298-0101d23b`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2015-04-21-9h-f02b56cb-db341fdf.md) `matter:2015-04-21-9h-f02b56cb`
+- [SET MATTER 11:45 AM CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2):](matter-2023-01-24-23-0124-f304d074-dbbecd0d.md) `matter:2023-01-24-23-0124-f304d074`
+- [SUPPLEMENTAL ITEM CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: In re National Prescription Opiate L](matter-2021-12-13-21-1378-3c8d62d5-db9ed930.md) `matter:2021-12-13-21-1378-3c8d62d5`

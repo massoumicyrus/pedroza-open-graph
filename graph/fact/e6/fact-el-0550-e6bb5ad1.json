@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EL-0550",
+ "type": "fact",
+ "name": "calag_permit_lasdamas",
+ "md": "graph/fact/e6/fact-el-0550-e6bb5ad1.md",
+ "json": "graph/fact/e6/fact-el-0550-e6bb5ad1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e6/fact-el-0550-e6bb5ad1.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:EL-0550",
+  "name": "calag_permit_lasdamas",
+  "observed_at": "2026-06-08",
+  "predicate": "calag_permit_lasdamas",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2791",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "CalAg permit 2800650 site 7E-1 'LAS DAMAS', permittee VINEDOS AP LLC, 4110 Atlas Peak Rd: reported 5.5 ACRES; boundary 5.743 ac computed entirely on APN 032-160-089 — a seventh Vinedos-permitted parcel OUTSIDE the six-parcel deed set",
+  "src": "Napa County CalAgPermits_Field_Boundaries layer | codex-verify/cv-aglayer/verdicts.md §5",
+  "subject": "parcel:032-160-089",
+  "text": "CalAg permit 2800650 site 7E-1 'LAS DAMAS', permittee VINEDOS AP LLC, 4110 Atlas Peak Rd: reported 5.5 ACRES; boundary 5.743 ac computed entirely on APN 032-160-089 — a seventh Vinedos-permitted parcel OUTSIDE the six-parcel deed set",
+  "type": "fact",
+  "value": {
+   "date": "2026-06-08",
+   "grade": "RECORD",
+   "id": "EL-0550",
+   "object": "CalAg permit 2800650 site 7E-1 'LAS DAMAS', permittee VINEDOS AP LLC, 4110 Atlas Peak Rd: reported 5.5 ACRES; boundary 5.743 ac computed entirely on APN 032-160-089 — a seventh Vinedos-permitted parcel OUTSIDE the six-parcel deed set",
+   "predicate": "calag_permit_lasdamas",
+   "source": "Napa County CalAgPermits_Field_Boundaries layer | codex-verify/cv-aglayer/verdicts.md §5",
+   "subject": "parcel:032-160-089"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-160-089",
+     "name": "parcel:032-160-089",
+     "path": "graph/parcel/parcel-032-160-089-770d1285.json",
+     "edge_id": "edge:7094ea0c2d63575d0cd73d4bfd765801c4dc3abf40cfd994cfd063a0c7235dba",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,42 @@
+# matter, group e6
+
+38 objects.
+
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Agenda).](matter-2020-12-08-9c-40ba7459-e6efcd2f.md) `matter:2020-12-08-9c-40ba7459`
+- [Adopt a Resolution authorizing the submittal of an application to the Department of Resources Recycling and Recovery for a solid waste Local Enforcement Agency ](matter-2024-12-17-24-2052-f961960e-e671a62e.md) `matter:2024-12-17-24-2052-f961960e`
+- [County Executive Officer requests approval of and authorization for the Chair to sign five agreements with training providers for the term January 1, 2019 throu](matter-2018-12-18-6u-19555025-e6ab3fb4.md) `matter:2018-12-18-6u-19555025`
+- [County Fire Chief requests adoption of a resolution ratifying Ordinance No. 2016-01 of the American Canyon Fire Protection District adopting the 2016 California](matter-2016-12-20-6b-d2eea097-e6e4babc.md) `matter:2016-12-20-6b-d2eea097`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 3 to Agreement No.](matter-2015-03-03-6c-78860f12-e6de5622.md) `matter:2015-03-03-6c-78860f12`
+- [Director of Housing and Intergovernmental Affairs requests adoption of a resolution for the following: Reserving $280,000 from the Affordable Housing Fund to as](matter-2016-04-19-6bb-11589bbc-e609bdb9.md) `matter:2016-04-19-6bb-11589bbc`
+- [Director of Human Resources requests adoption of a Resolution amending the Table and Index of Classes and the Departmental Allocation List for multiple departme](matter-2023-08-08-23-1341-20b6b55f-e68e2496.md) `matter:2023-08-08-23-1341-20b6b55f`
+- [Director of Human Resources will present and seek direction regarding the recruitment process for County Counsel.](matter-2022-09-13-22-1700-d051b31e-e63b6527.md) `matter:2022-09-13-22-1700-d051b31e`
+- [Director of Planning, Building, and Environmental Services requests that the Board of Supervisors receive an update regarding the Napa Pipe project.](matter-2019-06-18-10b-e48a0bbe-e6fd9cac.md) `matter:2019-06-18-10b-e48a0bbe`
+- [Director of Public Works requests award of the contract for the Install High Friction Surfacing at Three Locations Project, RDS 15-05, Federal Project no. (HSIP](matter-2016-06-14-6m-5afba466-e6c2335d.md) `matter:2016-06-14-6m-5afba466`
+- [INSURANCE DISCUSSION AND REQUESTED ACTION: Approval and acceptance of the Agency's proposed insurance coverage.](matter-2024-06-24-24-998-52fbbecd-e61082b7.md) `matter:2024-06-24-24-998-52fbbecd`
+- [Interim Director of Health and Human Services and Chief Probation Officer request approval of and authorization for the Chair to sign the following for submissi](matter-2018-07-10-6e-20d808f2-e6bbd05e.md) `matter:2018-07-10-6e-20d808f2`
+- [matter:2015-06-09-6b-7f246439](matter-2015-06-09-6b-7f246439-e616d753.md) `matter:2015-06-09-6b-7f246439`
+- [matter:2015-06-16-6i-13497192](matter-2015-06-16-6i-13497192-e64520e5.md) `matter:2015-06-16-6i-13497192`
+- [matter:2016-08-30-6P](matter-2016-08-30-6p-e63b482a.md) `matter:2016-08-30-6P`
+- [matter:2018-05-08-6M](matter-2018-05-08-6m-e6536793.md) `matter:2018-05-08-6M`
+- [matter:2018-05-22-6C](matter-2018-05-22-6c-e6ae5d56.md) `matter:2018-05-22-6C`
+- [matter:2018-06-05-6C](matter-2018-06-05-6c-e6399eb4.md) `matter:2018-06-05-6C`
+- [matter:2020-06-16-6H](matter-2020-06-16-6h-e6317503.md) `matter:2020-06-16-6H`
+- [matter:2020-07-21-6K](matter-2020-07-21-6k-e67f6fa5.md) `matter:2020-07-21-6K`
+- [matter:2020-09-22-6M](matter-2020-09-22-6m-e698e033.md) `matter:2020-09-22-6M`
+- [matter:2020-12-15-9F](matter-2020-12-15-9f-e652737b.md) `matter:2020-12-15-9F`
+- [matter:2022-06-07-22-930-3ce6a9ad](matter-2022-06-07-22-930-3ce6a9ad-e64d16c5.md) `matter:2022-06-07-22-930-3ce6a9ad`
+- [matter:2022-06-14-21-810-470d354a](matter-2022-06-14-21-810-470d354a-e6bcd4e9.md) `matter:2022-06-14-21-810-470d354a`
+- [matter:2022-10-18-22-1605-9733f66c](matter-2022-10-18-22-1605-9733f66c-e6ebdf8b.md) `matter:2022-10-18-22-1605-9733f66c`
+- [matter:2023-05-02-23-0591](matter-2023-05-02-23-0591-e6de6da3.md) `matter:2023-05-02-23-0591`
+- [matter:2023-05-02-23-0603-c1b050da](matter-2023-05-02-23-0603-c1b050da-e6a46b89.md) `matter:2023-05-02-23-0603-c1b050da`
+- [matter:2023-06-27-23-0874-51c041f7](matter-2023-06-27-23-0874-51c041f7-e621bc37.md) `matter:2023-06-27-23-0874-51c041f7`
+- [matter:2023-09-12-23-1512-4ecf8412](matter-2023-09-12-23-1512-4ecf8412-e6933bc0.md) `matter:2023-09-12-23-1512-4ecf8412`
+- [matter:2024-10-15-24-1721-14e6168e](matter-2024-10-15-24-1721-14e6168e-e68c3838.md) `matter:2024-10-15-24-1721-14e6168e`
+- [matter:2026-03-10-26-296](matter-2026-03-10-26-296-e6af5960.md) `matter:2026-03-10-26-296`
+- [Proclamation "Mayor's Day of Recognition for National Service"](matter-2014-04-01-hist-10373-291cda84-e67837f9.md) `matter:2014-04-01-hist-10373-291cda84`
+- [PUBLIC HEARING 9:00 AM (2022 California Building Code Adoption) Interim Director of Planning, Building and Environmental Services and the Deputy Fire Chief requ](matter-2022-11-08-22-1861-62bc354c-e6047349.md) `matter:2022-11-08-22-1861-62bc354c`
+- [PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the Napa Berryessa Resort Improvement District f](matter-2022-06-21-22-1157-10fa024e-e6b601eb.md) `matter:2022-06-21-22-1157-10fa024e`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2016-11-08-9e-d962b4b3-e61a0895.md) `matter:2016-11-08-9e-d962b4b3`
+- [Recess to the Napa County Housing Authority (NCHA) meeting (See NCHA Minutes).](matter-2015-01-27-9e-a1f4c720-e6dd245a.md) `matter:2015-01-27-9e-a1f4c720`
+- [Saratoga Drive Subdivision Final Map](matter-2014-04-15-hist-10398-33fdaf7c-e6bb8783.md) `matter:2014-04-15-hist-10398-33fdaf7c`
+- [Update on the progress of the Napa River/Napa Creek Flood Protection Project. (No Fiscal Impact; Discretionary)](matter-2024-07-16-24-1185-70641bf3-e67c07fd.md) `matter:2024-07-16-24-1185-70641bf3`

@@ -1,0 +1,41 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPERM-0873",
+ "type": "fact",
+ "name": "live_service_record_count_check",
+ "md": "graph/fact/93/fact-eperm-0873-9332a51d.md",
+ "json": "graph/fact/93/fact-eperm-0873-9332a51d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/93/fact-eperm-0873-9332a51d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:EPERM-0873",
+  "name": "live_service_record_count_check",
+  "observed_at": "2026-11-16",
+  "predicate": "live_service_record_count_check",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8353",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Erosion_Control_Plans_public live count for PermitNum=P11-00205 on 2026-11-16: 0 records",
+  "src": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Erosion_Control_Plans_public/FeatureServer/0/query?where=PermitNum='<num>'&returnCountOnly=true | Live query executed 2026-11-16 for this lane (public FeatureServer, no login)",
+  "subject": "ecp:P11-00205",
+  "text": "Erosion_Control_Plans_public live count for PermitNum=P11-00205 on 2026-11-16: 0 records",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-16",
+   "grade": "RECORD",
+   "id": "EPERM-0873",
+   "object": "Erosion_Control_Plans_public live count for PermitNum=P11-00205 on 2026-11-16: 0 records",
+   "predicate": "live_service_record_count_check",
+   "source": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Erosion_Control_Plans_public/FeatureServer/0/query?where=PermitNum='<num>'&returnCountOnly=true | Live query executed 2026-11-16 for this lane (public FeatureServer, no login)",
+   "subject": "ecp:P11-00205"
+  },
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {}
+}

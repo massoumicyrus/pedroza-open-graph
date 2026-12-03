@@ -1,0 +1,444 @@
+# Walmart
+
+`company:walmart` · type `company` · [JSON](company-walmart-eaf28449.json)
+
+## Record
+
+- **id**: company:walmart
+- **type**: company
+- **name**: Walmart
+- **degree**: `1`
+- **kind**: company
+- **props**: 
+
+```json
+{
+ "appearances_stories": "1"
+}
+```
+
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "objects.jsonl:535",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+ }
+]
+```
+
+- **visibility**: public
+
+## Links out (this → other)
+
+**holds_license** (286, first 200 listed)
+
+- [CA ABC License 00349873 (WALMART INC.)](../license/07/license-abc-00349873-07906cd4.md) `license:abc-00349873`
+- [CA ABC License 00349883 (WALMART INC.)](../license/27/license-abc-00349883-2771bd99.md) `license:abc-00349883`
+- [CA ABC License 00350594 (WALMART INC.)](../license/34/license-abc-00350594-349f770e.md) `license:abc-00350594`
+- [CA ABC License 00350597 (WALMART INC.)](../license/d3/license-abc-00350597-d341067f.md) `license:abc-00350597`
+- [CA ABC License 00350609 (WALMART INC.)](../license/93/license-abc-00350609-93360298.md) `license:abc-00350609`
+- [CA ABC License 00350628 (WALMART INC.)](../license/f9/license-abc-00350628-f9aa3297.md) `license:abc-00350628`
+- [CA ABC License 00372076 (WALMART INC.)](../license/4a/license-abc-00372076-4a7e43ed.md) `license:abc-00372076`
+- [CA ABC License 00374152 (WALMART INC.)](../license/dd/license-abc-00374152-dda8b626.md) `license:abc-00374152`
+- [CA ABC License 00374562 (WALMART INC.)](../license/70/license-abc-00374562-70788446.md) `license:abc-00374562`
+- [CA ABC License 00376489 (WALMART INC.)](../license/c8/license-abc-00376489-c8da20d1.md) `license:abc-00376489`
+- [CA ABC License 00384620 (WALMART INC.)](../license/dd/license-abc-00384620-dd8dd2fa.md) `license:abc-00384620`
+- [CA ABC License 00386597 (WALMART INC.)](../license/99/license-abc-00386597-998cf8dc.md) `license:abc-00386597`
+- [CA ABC License 00387824 (WALMART INC.)](../license/b4/license-abc-00387824-b4ceffc3.md) `license:abc-00387824`
+- [CA ABC License 00391994 (WALMART INC.)](../license/f6/license-abc-00391994-f65df3e2.md) `license:abc-00391994`
+- [CA ABC License 00392317 (WALMART INC.)](../license/b1/license-abc-00392317-b14adf72.md) `license:abc-00392317`
+- [CA ABC License 00400587 (WALMART INC.)](../license/19/license-abc-00400587-192ba62b.md) `license:abc-00400587`
+- [CA ABC License 00400787 (WALMART INC.)](../license/64/license-abc-00400787-6458fd07.md) `license:abc-00400787`
+- [CA ABC License 00400968 (WALMART INC.)](../license/1b/license-abc-00400968-1b2761ac.md) `license:abc-00400968`
+- [CA ABC License 00402059 (WALMART INC.)](../license/15/license-abc-00402059-15fd52e3.md) `license:abc-00402059`
+- [CA ABC License 00402083 (WALMART INC.)](../license/ea/license-abc-00402083-eaa993db.md) `license:abc-00402083`
+- [CA ABC License 00405341 (WALMART INC.)](../license/d0/license-abc-00405341-d03c04bb.md) `license:abc-00405341`
+- [CA ABC License 00405347 (WALMART INC.)](../license/81/license-abc-00405347-811e10d5.md) `license:abc-00405347`
+- [CA ABC License 00405374 (WALMART INC.)](../license/15/license-abc-00405374-15b0a163.md) `license:abc-00405374`
+- [CA ABC License 00405381 (WALMART INC.)](../license/67/license-abc-00405381-67500ca0.md) `license:abc-00405381`
+- [CA ABC License 00405799 (WALMART INC.)](../license/b1/license-abc-00405799-b1192bac.md) `license:abc-00405799`
+- [CA ABC License 00406856 (WALMART INC.)](../license/78/license-abc-00406856-784d3f6c.md) `license:abc-00406856`
+- [CA ABC License 00410416 (WALMART INC.)](../license/df/license-abc-00410416-dfc4a570.md) `license:abc-00410416`
+- [CA ABC License 00410937 (WALMART INC.)](../license/68/license-abc-00410937-68195a34.md) `license:abc-00410937`
+- [CA ABC License 00414954 (WALMART INC.)](../license/05/license-abc-00414954-050f76f9.md) `license:abc-00414954`
+- [CA ABC License 00415398 (WALMART INC.)](../license/13/license-abc-00415398-13aeecef.md) `license:abc-00415398`
+- [CA ABC License 00416864 (WALMART INC.)](../license/dc/license-abc-00416864-dc162d78.md) `license:abc-00416864`
+- [CA ABC License 00417169 (WALMART INC.)](../license/e5/license-abc-00417169-e5e8f5d4.md) `license:abc-00417169`
+- [CA ABC License 00419418 (WALMART INC.)](../license/13/license-abc-00419418-135a6b7b.md) `license:abc-00419418`
+- [CA ABC License 00425298 (WALMART INC.)](../license/64/license-abc-00425298-64e1c7a4.md) `license:abc-00425298`
+- [CA ABC License 00425910 (WALMART INC.)](../license/4b/license-abc-00425910-4bbaeae6.md) `license:abc-00425910`
+- [CA ABC License 00426551 (WALMART INC.)](../license/85/license-abc-00426551-85edfe1d.md) `license:abc-00426551`
+- [CA ABC License 00427306 (WALMART INC.)](../license/71/license-abc-00427306-71cf5f1d.md) `license:abc-00427306`
+- [CA ABC License 00427949 (WALMART INC.)](../license/f6/license-abc-00427949-f6281f1b.md) `license:abc-00427949`
+- [CA ABC License 00428593 (WALMART INC.)](../license/ae/license-abc-00428593-ae99d2dd.md) `license:abc-00428593`
+- [CA ABC License 00428827 (WALMART INC.)](../license/09/license-abc-00428827-096cc9f2.md) `license:abc-00428827`
+- [CA ABC License 00428939 (WALMART INC.)](../license/e7/license-abc-00428939-e70602bf.md) `license:abc-00428939`
+- [CA ABC License 00428976 (WALMART INC.)](../license/9c/license-abc-00428976-9c055b2f.md) `license:abc-00428976`
+- [CA ABC License 00431265 (WALMART INC.)](../license/de/license-abc-00431265-de0449ae.md) `license:abc-00431265`
+- [CA ABC License 00431452 (WALMART INC.)](../license/d9/license-abc-00431452-d988c2ae.md) `license:abc-00431452`
+- [CA ABC License 00431887 (WALMART INC.)](../license/2a/license-abc-00431887-2af2363e.md) `license:abc-00431887`
+- [CA ABC License 00431895 (WALMART INC.)](../license/fd/license-abc-00431895-fd2bc236.md) `license:abc-00431895`
+- [CA ABC License 00432427 (WALMART INC.)](../license/47/license-abc-00432427-4775156b.md) `license:abc-00432427`
+- [CA ABC License 00433278 (WALMART INC.)](../license/2a/license-abc-00433278-2a13f90a.md) `license:abc-00433278`
+- [CA ABC License 00433665 (WALMART INC.)](../license/47/license-abc-00433665-47dcb5fd.md) `license:abc-00433665`
+- [CA ABC License 00440581 (WALMART INC.)](../license/94/license-abc-00440581-94ad88a5.md) `license:abc-00440581`
+- [CA ABC License 00441314 (WALMART INC.)](../license/79/license-abc-00441314-79abf6b6.md) `license:abc-00441314`
+- [CA ABC License 00443587 (WALMART INC.)](../license/66/license-abc-00443587-664fae15.md) `license:abc-00443587`
+- [CA ABC License 00445822 (WALMART INC.)](../license/48/license-abc-00445822-48521631.md) `license:abc-00445822`
+- [CA ABC License 00461660 (WALMART INC.)](../license/1b/license-abc-00461660-1be6d1f1.md) `license:abc-00461660`
+- [CA ABC License 00462942 (WALMART INC.)](../license/6f/license-abc-00462942-6f1fb23a.md) `license:abc-00462942`
+- [CA ABC License 00463068 (WALMART INC.)](../license/93/license-abc-00463068-93b342fb.md) `license:abc-00463068`
+- [CA ABC License 00463267 (WALMART INC.)](../license/70/license-abc-00463267-702420ad.md) `license:abc-00463267`
+- [CA ABC License 00463285 (WALMART INC.)](../license/7a/license-abc-00463285-7acd737b.md) `license:abc-00463285`
+- [CA ABC License 00463304 (WALMART INC.)](../license/e0/license-abc-00463304-e01e3263.md) `license:abc-00463304`
+- [CA ABC License 00463319 (WALMART INC.)](../license/9f/license-abc-00463319-9fc2e7f4.md) `license:abc-00463319`
+- [CA ABC License 00463355 (WALMART INC.)](../license/cf/license-abc-00463355-cffc8c7d.md) `license:abc-00463355`
+- [CA ABC License 00463374 (WALMART INC.)](../license/60/license-abc-00463374-602a860e.md) `license:abc-00463374`
+- [CA ABC License 00463486 (WALMART INC.)](../license/b9/license-abc-00463486-b9268aaa.md) `license:abc-00463486`
+- [CA ABC License 00463511 (WALMART INC.)](../license/ae/license-abc-00463511-aedd6f54.md) `license:abc-00463511`
+- [CA ABC License 00463768 (WALMART INC.)](../license/b0/license-abc-00463768-b056f06d.md) `license:abc-00463768`
+- [CA ABC License 00463775 (WALMART INC.)](../license/be/license-abc-00463775-bed8e8ce.md) `license:abc-00463775`
+- [CA ABC License 00464115 (WALMART INC.)](../license/96/license-abc-00464115-969beaa1.md) `license:abc-00464115`
+- [CA ABC License 00464470 (WALMART INC.)](../license/22/license-abc-00464470-227dc001.md) `license:abc-00464470`
+- [CA ABC License 00466134 (WALMART INC.)](../license/60/license-abc-00466134-60c82aee.md) `license:abc-00466134`
+- [CA ABC License 00466137 (WALMART INC.)](../license/a2/license-abc-00466137-a22676c5.md) `license:abc-00466137`
+- [CA ABC License 00466388 (WALMART INC.)](../license/bd/license-abc-00466388-bd9d7dc1.md) `license:abc-00466388`
+- [CA ABC License 00467316 (WALMART INC.)](../license/21/license-abc-00467316-2185cb46.md) `license:abc-00467316`
+- [CA ABC License 00470336 (WALMART INC.)](../license/dd/license-abc-00470336-dde2a4e4.md) `license:abc-00470336`
+- [CA ABC License 00475893 (WALMART INC.)](../license/ab/license-abc-00475893-abdfa8a2.md) `license:abc-00475893`
+- [CA ABC License 00478532 (WALMART INC.)](../license/b2/license-abc-00478532-b26a1964.md) `license:abc-00478532`
+- [CA ABC License 00481038 (WALMART INC.)](../license/11/license-abc-00481038-110ad38a.md) `license:abc-00481038`
+- [CA ABC License 00481054 (WALMART INC.)](../license/4f/license-abc-00481054-4fcf4da1.md) `license:abc-00481054`
+- [CA ABC License 00485944 (WALMART INC.)](../license/86/license-abc-00485944-8614917c.md) `license:abc-00485944`
+- [CA ABC License 00486473 (WALMART INC.)](../license/09/license-abc-00486473-092d35ea.md) `license:abc-00486473`
+- [CA ABC License 00500627 (WALMART INC.)](../license/07/license-abc-00500627-075e9f6b.md) `license:abc-00500627`
+- [CA ABC License 00500742 (WALMART INC.)](../license/be/license-abc-00500742-be4467ee.md) `license:abc-00500742`
+- [CA ABC License 00500761 (WALMART INC.)](../license/b3/license-abc-00500761-b38eef2d.md) `license:abc-00500761`
+- [CA ABC License 00501853 (WALMART INC.)](../license/2b/license-abc-00501853-2b12615b.md) `license:abc-00501853`
+- [CA ABC License 00503077 (WALMART INC.)](../license/4b/license-abc-00503077-4bddd524.md) `license:abc-00503077`
+- [CA ABC License 00503301 (WALMART INC.)](../license/af/license-abc-00503301-afae2d78.md) `license:abc-00503301`
+- [CA ABC License 00503696 (WALMART INC.)](../license/66/license-abc-00503696-66053b10.md) `license:abc-00503696`
+- [CA ABC License 00503747 (WALMART INC.)](../license/a3/license-abc-00503747-a3855b4c.md) `license:abc-00503747`
+- [CA ABC License 00503893 (WALMART INC.)](../license/73/license-abc-00503893-73f62050.md) `license:abc-00503893`
+- [CA ABC License 00504007 (WALMART INC.)](../license/8d/license-abc-00504007-8d209bb5.md) `license:abc-00504007`
+- [CA ABC License 00504015 (WALMART INC.)](../license/51/license-abc-00504015-51d6fb45.md) `license:abc-00504015`
+- [CA ABC License 00504033 (WALMART INC.)](../license/75/license-abc-00504033-757c623f.md) `license:abc-00504033`
+- [CA ABC License 00504048 (WALMART INC.)](../license/94/license-abc-00504048-94865c40.md) `license:abc-00504048`
+- [CA ABC License 00504080 (WALMART INC.)](../license/0c/license-abc-00504080-0cbb2a36.md) `license:abc-00504080`
+- [CA ABC License 00504090 (WALMART INC.)](../license/1e/license-abc-00504090-1ed3e4da.md) `license:abc-00504090`
+- [CA ABC License 00504116 (WALMART INC.)](../license/6e/license-abc-00504116-6e557e77.md) `license:abc-00504116`
+- [CA ABC License 00505319 (WALMART INC.)](../license/9d/license-abc-00505319-9d4cfd8f.md) `license:abc-00505319`
+- [CA ABC License 00505408 (WALMART INC.)](../license/99/license-abc-00505408-990bddf6.md) `license:abc-00505408`
+- [CA ABC License 00505657 (WALMART INC.)](../license/58/license-abc-00505657-586c69a7.md) `license:abc-00505657`
+- [CA ABC License 00506689 (WALMART INC.)](../license/47/license-abc-00506689-4780f696.md) `license:abc-00506689`
+- [CA ABC License 00506786 (WALMART INC.)](../license/6d/license-abc-00506786-6de2ac8d.md) `license:abc-00506786`
+- [CA ABC License 00506825 (WALMART INC.)](../license/f2/license-abc-00506825-f2d28909.md) `license:abc-00506825`
+- [CA ABC License 00506868 (WALMART INC.)](../license/8a/license-abc-00506868-8a2f5e6a.md) `license:abc-00506868`
+- [CA ABC License 00507124 (WALMART INC.)](../license/22/license-abc-00507124-22640aa0.md) `license:abc-00507124`
+- [CA ABC License 00507191 (WALMART INC.)](../license/83/license-abc-00507191-83a3a2a1.md) `license:abc-00507191`
+- [CA ABC License 00507523 (WALMART INC.)](../license/df/license-abc-00507523-df6d41a1.md) `license:abc-00507523`
+- [CA ABC License 00507558 (WALMART INC.)](../license/1d/license-abc-00507558-1dffd6a1.md) `license:abc-00507558`
+- [CA ABC License 00507696 (WALMART INC.)](../license/88/license-abc-00507696-88afcb07.md) `license:abc-00507696`
+- [CA ABC License 00507707 (WALMART INC.)](../license/d9/license-abc-00507707-d9cc735f.md) `license:abc-00507707`
+- [CA ABC License 00507748 (WALMART INC.)](../license/48/license-abc-00507748-48231288.md) `license:abc-00507748`
+- [CA ABC License 00507780 (WALMART INC.)](../license/f2/license-abc-00507780-f2f409b6.md) `license:abc-00507780`
+- [CA ABC License 00508018 (WALMART INC.)](../license/31/license-abc-00508018-3130d19a.md) `license:abc-00508018`
+- [CA ABC License 00508042 (WALMART INC.)](../license/57/license-abc-00508042-570fd2a9.md) `license:abc-00508042`
+- [CA ABC License 00508082 (WALMART INC.)](../license/30/license-abc-00508082-30f4fe13.md) `license:abc-00508082`
+- [CA ABC License 00508117 (WALMART INC.)](../license/8c/license-abc-00508117-8c061f5c.md) `license:abc-00508117`
+- [CA ABC License 00508301 (WALMART INC.)](../license/93/license-abc-00508301-93e5f6a5.md) `license:abc-00508301`
+- [CA ABC License 00508414 (WALMART INC.)](../license/4b/license-abc-00508414-4b25a051.md) `license:abc-00508414`
+- [CA ABC License 00508490 (WALMART INC.)](../license/d4/license-abc-00508490-d4c84e8d.md) `license:abc-00508490`
+- [CA ABC License 00508529 (WALMART INC.)](../license/bc/license-abc-00508529-bc1aed6f.md) `license:abc-00508529`
+- [CA ABC License 00508541 (WALMART INC.)](../license/49/license-abc-00508541-49e85ffc.md) `license:abc-00508541`
+- [CA ABC License 00509856 (WALMART INC.)](../license/e5/license-abc-00509856-e5ca891c.md) `license:abc-00509856`
+- [CA ABC License 00510931 (WALMART INC.)](../license/b3/license-abc-00510931-b3474d58.md) `license:abc-00510931`
+- [CA ABC License 00511030 (WALMART INC.)](../license/db/license-abc-00511030-db60dfef.md) `license:abc-00511030`
+- [CA ABC License 00511746 (WALMART INC.)](../license/54/license-abc-00511746-54e0da1a.md) `license:abc-00511746`
+- [CA ABC License 00512309 (WALMART INC.)](../license/89/license-abc-00512309-89a643b7.md) `license:abc-00512309`
+- [CA ABC License 00512442 (WALMART INC.)](../license/a9/license-abc-00512442-a97dd1c3.md) `license:abc-00512442`
+- [CA ABC License 00512809 (WALMART INC.)](../license/ff/license-abc-00512809-ff38e70c.md) `license:abc-00512809`
+- [CA ABC License 00513158 (WALMART INC.)](../license/86/license-abc-00513158-8630af8d.md) `license:abc-00513158`
+- [CA ABC License 00513243 (WALMART INC.)](../license/50/license-abc-00513243-509031ba.md) `license:abc-00513243`
+- [CA ABC License 00513413 (WALMART INC.)](../license/1a/license-abc-00513413-1a6986a4.md) `license:abc-00513413`
+- [CA ABC License 00513419 (WALMART INC.)](../license/77/license-abc-00513419-77d138b6.md) `license:abc-00513419`
+- [CA ABC License 00513841 (WALMART INC.)](../license/e8/license-abc-00513841-e8adfffa.md) `license:abc-00513841`
+- [CA ABC License 00514306 (WALMART INC.)](../license/44/license-abc-00514306-4413931a.md) `license:abc-00514306`
+- [CA ABC License 00514775 (WALMART INC.)](../license/a3/license-abc-00514775-a3e07b26.md) `license:abc-00514775`
+- [CA ABC License 00514781 (WALMART INC.)](../license/e8/license-abc-00514781-e87cb2d9.md) `license:abc-00514781`
+- [CA ABC License 00514833 (WALMART INC.)](../license/26/license-abc-00514833-26693942.md) `license:abc-00514833`
+- [CA ABC License 00514837 (WALMART INC.)](../license/81/license-abc-00514837-81463ca5.md) `license:abc-00514837`
+- [CA ABC License 00514853 (WALMART INC.)](../license/ce/license-abc-00514853-ce1010aa.md) `license:abc-00514853`
+- [CA ABC License 00514873 (WALMART INC.)](../license/56/license-abc-00514873-56cd6355.md) `license:abc-00514873`
+- [CA ABC License 00514909 (WALMART INC.)](../license/c8/license-abc-00514909-c80ec9d8.md) `license:abc-00514909`
+- [CA ABC License 00514919 (WALMART INC.)](../license/c1/license-abc-00514919-c1b7b431.md) `license:abc-00514919`
+- [CA ABC License 00516398 (WALMART INC.)](../license/91/license-abc-00516398-91e78c2c.md) `license:abc-00516398`
+- [CA ABC License 00516537 (WALMART INC.)](../license/fc/license-abc-00516537-fc6c97d6.md) `license:abc-00516537`
+- [CA ABC License 00516817 (WALMART INC.)](../license/9f/license-abc-00516817-9f3acf15.md) `license:abc-00516817`
+- [CA ABC License 00516952 (WALMART INC.)](../license/69/license-abc-00516952-6907b5b3.md) `license:abc-00516952`
+- [CA ABC License 00516972 (WALMART INC.)](../license/b7/license-abc-00516972-b7d08e98.md) `license:abc-00516972`
+- [CA ABC License 00518965 (WALMART INC.)](../license/a2/license-abc-00518965-a216d38f.md) `license:abc-00518965`
+- [CA ABC License 00520291 (WALMART INC.)](../license/2b/license-abc-00520291-2b53cdee.md) `license:abc-00520291`
+- [CA ABC License 00521588 (WALMART INC.)](../license/5a/license-abc-00521588-5a371593.md) `license:abc-00521588`
+- [CA ABC License 00521935 (WALMART INC.)](../license/fb/license-abc-00521935-fb456a38.md) `license:abc-00521935`
+- [CA ABC License 00522333 (WALMART INC.)](../license/94/license-abc-00522333-94c2bbba.md) `license:abc-00522333`
+- [CA ABC License 00522352 (WALMART INC.)](../license/85/license-abc-00522352-85900892.md) `license:abc-00522352`
+- [CA ABC License 00522356 (WALMART INC.)](../license/46/license-abc-00522356-4660fe56.md) `license:abc-00522356`
+- [CA ABC License 00522670 (WALMART INC.)](../license/45/license-abc-00522670-451ede7b.md) `license:abc-00522670`
+- [CA ABC License 00523873 (WALMART INC.)](../license/1c/license-abc-00523873-1c2d2ed8.md) `license:abc-00523873`
+- [CA ABC License 00524589 (WALMART INC.)](../license/f6/license-abc-00524589-f6106674.md) `license:abc-00524589`
+- [CA ABC License 00524604 (WALMART INC.)](../license/3a/license-abc-00524604-3a27e2b1.md) `license:abc-00524604`
+- [CA ABC License 00525537 (WALMART INC.)](../license/56/license-abc-00525537-56436dda.md) `license:abc-00525537`
+- [CA ABC License 00525547 (WALMART INC.)](../license/10/license-abc-00525547-1031f20f.md) `license:abc-00525547`
+- [CA ABC License 00525565 (WALMART INC.)](../license/a2/license-abc-00525565-a291dec5.md) `license:abc-00525565`
+- [CA ABC License 00525566 (WALMART INC.)](../license/f1/license-abc-00525566-f1ccc0bc.md) `license:abc-00525566`
+- [CA ABC License 00525577 (WALMART INC.)](../license/30/license-abc-00525577-307cfb37.md) `license:abc-00525577`
+- [CA ABC License 00525610 (WALMART INC.)](../license/31/license-abc-00525610-31fae00d.md) `license:abc-00525610`
+- [CA ABC License 00525613 (WALMART INC.)](../license/5b/license-abc-00525613-5b26daac.md) `license:abc-00525613`
+- [CA ABC License 00525623 (WALMART INC.)](../license/2d/license-abc-00525623-2dc33416.md) `license:abc-00525623`
+- [CA ABC License 00525624 (WALMART INC.)](../license/ff/license-abc-00525624-ff79b163.md) `license:abc-00525624`
+- [CA ABC License 00526503 (WALMART INC.)](../license/d9/license-abc-00526503-d97b5563.md) `license:abc-00526503`
+- [CA ABC License 00526549 (WALMART INC.)](../license/f0/license-abc-00526549-f0bb3112.md) `license:abc-00526549`
+- [CA ABC License 00526810 (WALMART INC.)](../license/e3/license-abc-00526810-e3430d72.md) `license:abc-00526810`
+- [CA ABC License 00526875 (WALMART INC.)](../license/3d/license-abc-00526875-3df28334.md) `license:abc-00526875`
+- [CA ABC License 00527185 (WALMART INC.)](../license/10/license-abc-00527185-107f0545.md) `license:abc-00527185`
+- [CA ABC License 00527239 (WALMART INC.)](../license/c6/license-abc-00527239-c6e57f89.md) `license:abc-00527239`
+- [CA ABC License 00527280 (WALMART INC.)](../license/b0/license-abc-00527280-b0ca4133.md) `license:abc-00527280`
+- [CA ABC License 00527359 (WALMART INC.)](../license/1a/license-abc-00527359-1afcdec0.md) `license:abc-00527359`
+- [CA ABC License 00527490 (WALMART INC.)](../license/dc/license-abc-00527490-dc5b0a53.md) `license:abc-00527490`
+- [CA ABC License 00527543 (WALMART INC.)](../license/8d/license-abc-00527543-8d8c09d1.md) `license:abc-00527543`
+- [CA ABC License 00527545 (WALMART INC.)](../license/e1/license-abc-00527545-e134905f.md) `license:abc-00527545`
+- [CA ABC License 00527605 (WALMART INC.)](../license/81/license-abc-00527605-819f9823.md) `license:abc-00527605`
+- [CA ABC License 00527633 (WALMART INC.)](../license/92/license-abc-00527633-9223d16e.md) `license:abc-00527633`
+- [CA ABC License 00527789 (WALMART INC.)](../license/1a/license-abc-00527789-1a51a181.md) `license:abc-00527789`
+- [CA ABC License 00528117 (WALMART INC.)](../license/6f/license-abc-00528117-6f96c5c9.md) `license:abc-00528117`
+- [CA ABC License 00528362 (WALMART INC.)](../license/1f/license-abc-00528362-1f9fd233.md) `license:abc-00528362`
+- [CA ABC License 00528537 (WALMART INC.)](../license/e1/license-abc-00528537-e12d385c.md) `license:abc-00528537`
+- [CA ABC License 00529026 (WALMART INC.)](../license/ad/license-abc-00529026-ad21d1f0.md) `license:abc-00529026`
+- [CA ABC License 00529585 (WALMART INC.)](../license/fd/license-abc-00529585-fd229583.md) `license:abc-00529585`
+- [CA ABC License 00529608 (WALMART INC.)](../license/c2/license-abc-00529608-c25dc0e7.md) `license:abc-00529608`
+- [CA ABC License 00529761 (WALMART INC.)](../license/f3/license-abc-00529761-f34ca326.md) `license:abc-00529761`
+- [CA ABC License 00529943 (WALMART INC.)](../license/7a/license-abc-00529943-7a84ce9d.md) `license:abc-00529943`
+- [CA ABC License 00530195 (WALMART INC.)](../license/a8/license-abc-00530195-a8c0309d.md) `license:abc-00530195`
+- [CA ABC License 00530343 (WALMART INC.)](../license/0a/license-abc-00530343-0a94e503.md) `license:abc-00530343`
+- [CA ABC License 00530466 (WALMART INC.)](../license/47/license-abc-00530466-47e6edb8.md) `license:abc-00530466`
+- [CA ABC License 00531177 (WALMART INC.)](../license/2e/license-abc-00531177-2e223816.md) `license:abc-00531177`
+- [CA ABC License 00532027 (WALMART INC.)](../license/98/license-abc-00532027-988dbe75.md) `license:abc-00532027`
+- [CA ABC License 00532181 (WALMART INC.)](../license/69/license-abc-00532181-692702a5.md) `license:abc-00532181`
+- [CA ABC License 00532662 (WALMART INC.)](../license/cf/license-abc-00532662-cf8eb9d5.md) `license:abc-00532662`
+- [CA ABC License 00532803 (WALMART INC.)](../license/1c/license-abc-00532803-1c9010b1.md) `license:abc-00532803`
+- [CA ABC License 00532824 (WALMART INC.)](../license/82/license-abc-00532824-82ddafea.md) `license:abc-00532824`
+- [CA ABC License 00532842 (WALMART INC.)](../license/dc/license-abc-00532842-dcc19ef8.md) `license:abc-00532842`
+- [CA ABC License 00532940 (WALMART INC.)](../license/0c/license-abc-00532940-0c445c61.md) `license:abc-00532940`
+- [CA ABC License 00532975 (WALMART INC.)](../license/ab/license-abc-00532975-abe3e430.md) `license:abc-00532975`
+- [CA ABC License 00533012 (WALMART INC.)](../license/aa/license-abc-00533012-aad0993e.md) `license:abc-00533012`
+
+
+## Links in (other → this)
+
+**about** (286, first 200 listed)
+
+- [holds_license](../fact/16/fact-vm16-lanea-00866-169c21b3.md) `fact:vm16-laneA-00866`
+- [holds_license](../fact/70/fact-vm16-lanea-00868-70d1eced.md) `fact:vm16-laneA-00868`
+- [holds_license](../fact/c5/fact-vm16-lanea-00874-c5f3adc6.md) `fact:vm16-laneA-00874`
+- [holds_license](../fact/fc/fact-vm16-lanea-00876-fc2ade8c.md) `fact:vm16-laneA-00876`
+- [holds_license](../fact/3d/fact-vm16-lanea-00878-3df71e8c.md) `fact:vm16-laneA-00878`
+- [holds_license](../fact/be/fact-vm16-lanea-00880-be6c9285.md) `fact:vm16-laneA-00880`
+- [holds_license](../fact/33/fact-vm16-lanea-00922-3331d0d0.md) `fact:vm16-laneA-00922`
+- [holds_license](../fact/24/fact-vm16-lanea-00928-24c4b412.md) `fact:vm16-laneA-00928`
+- [holds_license](../fact/8f/fact-vm16-lanea-00930-8faad827.md) `fact:vm16-laneA-00930`
+- [holds_license](../fact/34/fact-vm16-lanea-00938-3499f13f.md) `fact:vm16-laneA-00938`
+- [holds_license](../fact/a8/fact-vm16-lanea-00977-a8049c7e.md) `fact:vm16-laneA-00977`
+- [holds_license](../fact/1b/fact-vm16-lanea-00983-1b261fc0.md) `fact:vm16-laneA-00983`
+- [holds_license](../fact/49/fact-vm16-lanea-00987-4934c23e.md) `fact:vm16-laneA-00987`
+- [holds_license](../fact/a8/fact-vm16-lanea-01018-a8d0110b.md) `fact:vm16-laneA-01018`
+- [holds_license](../fact/2b/fact-vm16-lanea-01020-2b3fabbe.md) `fact:vm16-laneA-01020`
+- [holds_license](../fact/64/fact-vm16-lanea-01078-64355ee5.md) `fact:vm16-laneA-01078`
+- [holds_license](../fact/90/fact-vm16-lanea-01080-90e866ba.md) `fact:vm16-laneA-01080`
+- [holds_license](../fact/fd/fact-vm16-lanea-01088-fd772936.md) `fact:vm16-laneA-01088`
+- [holds_license](../fact/ca/fact-vm16-lanea-01094-caa017cf.md) `fact:vm16-laneA-01094`
+- [holds_license](../fact/2b/fact-vm16-lanea-01096-2bdd896c.md) `fact:vm16-laneA-01096`
+- [holds_license](../fact/2c/fact-vm16-lanea-01130-2cdfa684.md) `fact:vm16-laneA-01130`
+- [holds_license](../fact/10/fact-vm16-lanea-01132-105fa7a0.md) `fact:vm16-laneA-01132`
+- [holds_license](../fact/2a/fact-vm16-lanea-01134-2ad01300.md) `fact:vm16-laneA-01134`
+- [holds_license](../fact/24/fact-vm16-lanea-01136-24739c22.md) `fact:vm16-laneA-01136`
+- [holds_license](../fact/b9/fact-vm16-lanea-01138-b9368800.md) `fact:vm16-laneA-01138`
+- [holds_license](../fact/8b/fact-vm16-lanea-01144-8b5166f7.md) `fact:vm16-laneA-01144`
+- [holds_license](../fact/08/fact-vm16-lanea-01160-08849a49.md) `fact:vm16-laneA-01160`
+- [holds_license](../fact/fd/fact-vm16-lanea-01164-fdb736d1.md) `fact:vm16-laneA-01164`
+- [holds_license](../fact/64/fact-vm16-lanea-01174-648b5dde.md) `fact:vm16-laneA-01174`
+- [holds_license](../fact/59/fact-vm16-lanea-01176-5946d5f4.md) `fact:vm16-laneA-01176`
+- [holds_license](../fact/e8/fact-vm16-lanea-01188-e8e260b4.md) `fact:vm16-laneA-01188`
+- [holds_license](../fact/c3/fact-vm16-lanea-01190-c3fe2e13.md) `fact:vm16-laneA-01190`
+- [holds_license](../fact/3b/fact-vm16-lanea-01204-3bb89d35.md) `fact:vm16-laneA-01204`
+- [holds_license](../fact/d5/fact-vm16-lanea-01224-d570eecd.md) `fact:vm16-laneA-01224`
+- [holds_license](../fact/e1/fact-vm16-lanea-01230-e1078dde.md) `fact:vm16-laneA-01230`
+- [holds_license](../fact/24/fact-vm16-lanea-01232-245b5a94.md) `fact:vm16-laneA-01232`
+- [holds_license](../fact/6a/fact-vm16-lanea-01234-6aab85db.md) `fact:vm16-laneA-01234`
+- [holds_license](../fact/00/fact-vm16-lanea-01236-00486ae6.md) `fact:vm16-laneA-01236`
+- [holds_license](../fact/df/fact-vm16-lanea-01240-df6d639a.md) `fact:vm16-laneA-01240`
+- [holds_license](../fact/96/fact-vm16-lanea-01242-9638f4ce.md) `fact:vm16-laneA-01242`
+- [holds_license](../fact/fd/fact-vm16-lanea-01244-fdcd9c0c.md) `fact:vm16-laneA-01244`
+- [holds_license](../fact/fd/fact-vm16-lanea-01246-fd5fba81.md) `fact:vm16-laneA-01246`
+- [holds_license](../fact/46/fact-vm16-lanea-01252-4642667e.md) `fact:vm16-laneA-01252`
+- [holds_license](../fact/34/fact-vm16-lanea-01262-3448895c.md) `fact:vm16-laneA-01262`
+- [holds_license](../fact/0f/fact-vm16-lanea-01264-0f7c5f6a.md) `fact:vm16-laneA-01264`
+- [holds_license](../fact/3d/fact-vm16-lanea-01266-3d3028e7.md) `fact:vm16-laneA-01266`
+- [holds_license](../fact/0b/fact-vm16-lanea-01270-0bb66877.md) `fact:vm16-laneA-01270`
+- [holds_license](../fact/5e/fact-vm16-lanea-01272-5e50858e.md) `fact:vm16-laneA-01272`
+- [holds_license](../fact/c4/fact-vm16-lanea-01274-c4ddb23c.md) `fact:vm16-laneA-01274`
+- [holds_license](../fact/fb/fact-vm16-lanea-01304-fb921448.md) `fact:vm16-laneA-01304`
+- [holds_license](../fact/c8/fact-vm16-lanea-01308-c83b5f28.md) `fact:vm16-laneA-01308`
+- [holds_license](../fact/f1/fact-vm16-lanea-01326-f1a66053.md) `fact:vm16-laneA-01326`
+- [holds_license](../fact/d4/fact-vm16-lanea-01340-d458735b.md) `fact:vm16-laneA-01340`
+- [holds_license](../fact/95/fact-vm16-lanea-01403-95453ade.md) `fact:vm16-laneA-01403`
+- [holds_license](../fact/32/fact-vm16-lanea-01407-32cbf58b.md) `fact:vm16-laneA-01407`
+- [holds_license](../fact/35/fact-vm16-lanea-01409-35630a9e.md) `fact:vm16-laneA-01409`
+- [holds_license](../fact/de/fact-vm16-lanea-01411-de84b2d4.md) `fact:vm16-laneA-01411`
+- [holds_license](../fact/e5/fact-vm16-lanea-01413-e5c341df.md) `fact:vm16-laneA-01413`
+- [holds_license](../fact/ff/fact-vm16-lanea-01415-ff0bbc63.md) `fact:vm16-laneA-01415`
+- [holds_license](../fact/14/fact-vm16-lanea-01417-1440e187.md) `fact:vm16-laneA-01417`
+- [holds_license](../fact/7f/fact-vm16-lanea-01419-7fd4a285.md) `fact:vm16-laneA-01419`
+- [holds_license](../fact/70/fact-vm16-lanea-01421-70225165.md) `fact:vm16-laneA-01421`
+- [holds_license](../fact/19/fact-vm16-lanea-01423-1909b85c.md) `fact:vm16-laneA-01423`
+- [holds_license](../fact/fe/fact-vm16-lanea-01425-fead9057.md) `fact:vm16-laneA-01425`
+- [holds_license](../fact/1c/fact-vm16-lanea-01429-1c5e6b91.md) `fact:vm16-laneA-01429`
+- [holds_license](../fact/68/fact-vm16-lanea-01431-687cd0e2.md) `fact:vm16-laneA-01431`
+- [holds_license](../fact/84/fact-vm16-lanea-01433-8407aad9.md) `fact:vm16-laneA-01433`
+- [holds_license](../fact/c9/fact-vm16-lanea-01435-c99bdcf2.md) `fact:vm16-laneA-01435`
+- [holds_license](../fact/ce/fact-vm16-lanea-01447-ce96c194.md) `fact:vm16-laneA-01447`
+- [holds_license](../fact/dc/fact-vm16-lanea-01449-dc0d689a.md) `fact:vm16-laneA-01449`
+- [holds_license](../fact/4a/fact-vm16-lanea-01451-4a023352.md) `fact:vm16-laneA-01451`
+- [holds_license](../fact/2e/fact-vm16-lanea-01464-2eb903b6.md) `fact:vm16-laneA-01464`
+- [holds_license](../fact/02/fact-vm16-lanea-01486-021559b6.md) `fact:vm16-laneA-01486`
+- [holds_license](../fact/b8/fact-vm16-lanea-01505-b834766f.md) `fact:vm16-laneA-01505`
+- [holds_license](../fact/09/fact-vm16-lanea-02134-091fd8e8.md) `fact:vm16-laneA-02134`
+- [holds_license](../fact/b5/fact-vm16-lanea-02802-b52e740b.md) `fact:vm16-laneA-02802`
+- [holds_license](../fact/60/fact-vm16-lanea-02804-60a726e5.md) `fact:vm16-laneA-02804`
+- [holds_license](../fact/42/fact-vm16-lanea-02852-42ac0c1b.md) `fact:vm16-laneA-02852`
+- [holds_license](../fact/ea/fact-vm16-lanea-02858-ea1c6f46.md) `fact:vm16-laneA-02858`
+- [holds_license](../fact/78/fact-vm16-lanea-02895-7868db87.md) `fact:vm16-laneA-02895`
+- [holds_license](../fact/b1/fact-vm16-lanea-02899-b1505417.md) `fact:vm16-laneA-02899`
+- [holds_license](../fact/e4/fact-vm16-lanea-02901-e49ce747.md) `fact:vm16-laneA-02901`
+- [holds_license](../fact/66/fact-vm16-lanea-02923-66ae3e84.md) `fact:vm16-laneA-02923`
+- [holds_license](../fact/f5/fact-vm16-lanea-02943-f5a39d9c.md) `fact:vm16-laneA-02943`
+- [holds_license](../fact/98/fact-vm16-lanea-02947-989202e8.md) `fact:vm16-laneA-02947`
+- [holds_license](../fact/87/fact-vm16-lanea-02955-877e8d32.md) `fact:vm16-laneA-02955`
+- [holds_license](../fact/a5/fact-vm16-lanea-02961-a586f621.md) `fact:vm16-laneA-02961`
+- [holds_license](../fact/c2/fact-vm16-lanea-02963-c2d26d6b.md) `fact:vm16-laneA-02963`
+- [holds_license](../fact/3e/fact-vm16-lanea-02965-3e84b757.md) `fact:vm16-laneA-02965`
+- [holds_license](../fact/a0/fact-vm16-lanea-02967-a09c7f0a.md) `fact:vm16-laneA-02967`
+- [holds_license](../fact/6c/fact-vm16-lanea-02969-6c054864.md) `fact:vm16-laneA-02969`
+- [holds_license](../fact/4b/fact-vm16-lanea-02971-4b3c75d2.md) `fact:vm16-laneA-02971`
+- [holds_license](../fact/5f/fact-vm16-lanea-02973-5f9a28ad.md) `fact:vm16-laneA-02973`
+- [holds_license](../fact/24/fact-vm16-lanea-02975-2478bddb.md) `fact:vm16-laneA-02975`
+- [holds_license](../fact/7c/fact-vm16-lanea-02977-7caebc2b.md) `fact:vm16-laneA-02977`
+- [holds_license](../fact/f3/fact-vm16-lanea-03033-f3e1034c.md) `fact:vm16-laneA-03033`
+- [holds_license](../fact/eb/fact-vm16-lanea-03035-eb37ad3e.md) `fact:vm16-laneA-03035`
+- [holds_license](../fact/dd/fact-vm16-lanea-03042-ddf47c43.md) `fact:vm16-laneA-03042`
+- [holds_license](../fact/cf/fact-vm16-lanea-03050-cf84040c.md) `fact:vm16-laneA-03050`
+- [holds_license](../fact/71/fact-vm16-lanea-03052-7132fca0.md) `fact:vm16-laneA-03052`
+- [holds_license](../fact/4a/fact-vm16-lanea-03054-4ab4248d.md) `fact:vm16-laneA-03054`
+- [holds_license](../fact/85/fact-vm16-lanea-03056-859868fe.md) `fact:vm16-laneA-03056`
+- [holds_license](../fact/e2/fact-vm16-lanea-03064-e2e93d58.md) `fact:vm16-laneA-03064`
+- [holds_license](../fact/c2/fact-vm16-lanea-03066-c2f3a2dc.md) `fact:vm16-laneA-03066`
+- [holds_license](../fact/d8/fact-vm16-lanea-03078-d827d30c.md) `fact:vm16-laneA-03078`
+- [holds_license](../fact/d9/fact-vm16-lanea-03080-d9e2de9a.md) `fact:vm16-laneA-03080`
+- [holds_license](../fact/9e/fact-vm16-lanea-03082-9e253cb8.md) `fact:vm16-laneA-03082`
+- [holds_license](../fact/3a/fact-vm16-lanea-03084-3a4475b7.md) `fact:vm16-laneA-03084`
+- [holds_license](../fact/9e/fact-vm16-lanea-03088-9e51d84f.md) `fact:vm16-laneA-03088`
+- [holds_license](../fact/24/fact-vm16-lanea-03090-2484d750.md) `fact:vm16-laneA-03090`
+- [holds_license](../fact/82/fact-vm16-lanea-03094-82191301.md) `fact:vm16-laneA-03094`
+- [holds_license](../fact/07/fact-vm16-lanea-03098-074a0826.md) `fact:vm16-laneA-03098`
+- [holds_license](../fact/d7/fact-vm16-lanea-03102-d7e3b11e.md) `fact:vm16-laneA-03102`
+- [holds_license](../fact/03/fact-vm16-lanea-03104-0343c227.md) `fact:vm16-laneA-03104`
+- [holds_license](../fact/de/fact-vm16-lanea-03108-deb07ca9.md) `fact:vm16-laneA-03108`
+- [holds_license](../fact/7c/fact-vm16-lanea-03112-7c304050.md) `fact:vm16-laneA-03112`
+- [holds_license](../fact/92/fact-vm16-lanea-03116-92092a10.md) `fact:vm16-laneA-03116`
+- [holds_license](../fact/57/fact-vm16-lanea-03118-57a99d3e.md) `fact:vm16-laneA-03118`
+- [holds_license](../fact/6f/fact-vm16-lanea-03122-6f16f7d8.md) `fact:vm16-laneA-03122`
+- [holds_license](../fact/f4/fact-vm16-lanea-03132-f4932dd9.md) `fact:vm16-laneA-03132`
+- [holds_license](../fact/a7/fact-vm16-lanea-03144-a786e381.md) `fact:vm16-laneA-03144`
+- [holds_license](../fact/c4/fact-vm16-lanea-03146-c4be24ac.md) `fact:vm16-laneA-03146`
+- [holds_license](../fact/c1/fact-vm16-lanea-03158-c12decd2.md) `fact:vm16-laneA-03158`
+- [holds_license](../fact/9b/fact-vm16-lanea-03168-9b9eaa67.md) `fact:vm16-laneA-03168`
+- [holds_license](../fact/92/fact-vm16-lanea-03174-928ffdcb.md) `fact:vm16-laneA-03174`
+- [holds_license](../fact/c0/fact-vm16-lanea-03184-c022207a.md) `fact:vm16-laneA-03184`
+- [holds_license](../fact/34/fact-vm16-lanea-03192-341d4da3.md) `fact:vm16-laneA-03192`
+- [holds_license](../fact/f0/fact-vm16-lanea-03194-f0157859.md) `fact:vm16-laneA-03194`
+- [holds_license](../fact/30/fact-vm16-lanea-03198-3008b132.md) `fact:vm16-laneA-03198`
+- [holds_license](../fact/26/fact-vm16-lanea-03200-26936171.md) `fact:vm16-laneA-03200`
+- [holds_license](../fact/86/fact-vm16-lanea-03209-86880d25.md) `fact:vm16-laneA-03209`
+- [holds_license](../fact/59/fact-vm16-lanea-03229-596c34d8.md) `fact:vm16-laneA-03229`
+- [holds_license](../fact/1f/fact-vm16-lanea-03239-1f358eb0.md) `fact:vm16-laneA-03239`
+- [holds_license](../fact/f8/fact-vm16-lanea-03241-f8c989c2.md) `fact:vm16-laneA-03241`
+- [holds_license](../fact/01/fact-vm16-lanea-03247-01f24251.md) `fact:vm16-laneA-03247`
+- [holds_license](../fact/a9/fact-vm16-lanea-03249-a90b0144.md) `fact:vm16-laneA-03249`
+- [holds_license](../fact/f5/fact-vm16-lanea-03251-f5f0bcfc.md) `fact:vm16-laneA-03251`
+- [holds_license](../fact/a9/fact-vm16-lanea-03255-a9c8068d.md) `fact:vm16-laneA-03255`
+- [holds_license](../fact/d6/fact-vm16-lanea-03259-d63ff859.md) `fact:vm16-laneA-03259`
+- [holds_license](../fact/31/fact-vm16-lanea-03261-3160f73a.md) `fact:vm16-laneA-03261`
+- [holds_license](../fact/28/fact-vm16-lanea-03290-289fd2ef.md) `fact:vm16-laneA-03290`
+- [holds_license](../fact/a9/fact-vm16-lanea-03292-a91ae006.md) `fact:vm16-laneA-03292`
+- [holds_license](../fact/e1/fact-vm16-lanea-03296-e1f8dadb.md) `fact:vm16-laneA-03296`
+- [holds_license](../fact/4a/fact-vm16-lanea-03298-4a595496.md) `fact:vm16-laneA-03298`
+- [holds_license](../fact/6b/fact-vm16-lanea-03300-6bc728af.md) `fact:vm16-laneA-03300`
+- [holds_license](../fact/09/fact-vm16-lanea-03316-092f437f.md) `fact:vm16-laneA-03316`
+- [holds_license](../fact/ee/fact-vm16-lanea-03326-ee4fe654.md) `fact:vm16-laneA-03326`
+- [holds_license](../fact/95/fact-vm16-lanea-03332-95f4b56d.md) `fact:vm16-laneA-03332`
+- [holds_license](../fact/50/fact-vm16-lanea-03334-50644618.md) `fact:vm16-laneA-03334`
+- [holds_license](../fact/69/fact-vm16-lanea-03338-693a787a.md) `fact:vm16-laneA-03338`
+- [holds_license](../fact/bb/fact-vm16-lanea-03340-bb3420b3.md) `fact:vm16-laneA-03340`
+- [holds_license](../fact/e8/fact-vm16-lanea-03342-e81338ad.md) `fact:vm16-laneA-03342`
+- [holds_license](../fact/f3/fact-vm16-lanea-03348-f345ed26.md) `fact:vm16-laneA-03348`
+- [holds_license](../fact/af/fact-vm16-lanea-03356-af9d2d4c.md) `fact:vm16-laneA-03356`
+- [holds_license](../fact/e6/fact-vm16-lanea-03362-e63af173.md) `fact:vm16-laneA-03362`
+- [holds_license](../fact/2f/fact-vm16-lanea-03364-2f455c02.md) `fact:vm16-laneA-03364`
+- [holds_license](../fact/9e/fact-vm16-lanea-03375-9ec6731d.md) `fact:vm16-laneA-03375`
+- [holds_license](../fact/f2/fact-vm16-lanea-03379-f28c79ae.md) `fact:vm16-laneA-03379`
+- [holds_license](../fact/2b/fact-vm16-lanea-03383-2ba9c827.md) `fact:vm16-laneA-03383`
+- [holds_license](../fact/f5/fact-vm16-lanea-03385-f5cacf78.md) `fact:vm16-laneA-03385`
+- [holds_license](../fact/cd/fact-vm16-lanea-03389-cd268eed.md) `fact:vm16-laneA-03389`
+- [holds_license](../fact/20/fact-vm16-lanea-03393-20e0a619.md) `fact:vm16-laneA-03393`
+- [holds_license](../fact/e5/fact-vm16-lanea-03397-e529b923.md) `fact:vm16-laneA-03397`
+- [holds_license](../fact/6b/fact-vm16-lanea-03399-6b07ebdd.md) `fact:vm16-laneA-03399`
+- [holds_license](../fact/52/fact-vm16-lanea-03401-5202f978.md) `fact:vm16-laneA-03401`
+- [holds_license](../fact/02/fact-vm16-lanea-03423-02140e43.md) `fact:vm16-laneA-03423`
+- [holds_license](../fact/46/fact-vm16-lanea-03425-46452677.md) `fact:vm16-laneA-03425`
+- [holds_license](../fact/88/fact-vm16-lanea-03429-88cdf926.md) `fact:vm16-laneA-03429`
+- [holds_license](../fact/7f/fact-vm16-lanea-03431-7f52a43a.md) `fact:vm16-laneA-03431`
+- [holds_license](../fact/da/fact-vm16-lanea-03435-daf07812.md) `fact:vm16-laneA-03435`
+- [holds_license](../fact/43/fact-vm16-lanea-03437-437999f6.md) `fact:vm16-laneA-03437`
+- [holds_license](../fact/63/fact-vm16-lanea-03439-638d70ef.md) `fact:vm16-laneA-03439`
+- [holds_license](../fact/a9/fact-vm16-lanea-03441-a99c5bb3.md) `fact:vm16-laneA-03441`
+- [holds_license](../fact/5d/fact-vm16-lanea-03443-5de02bed.md) `fact:vm16-laneA-03443`
+- [holds_license](../fact/87/fact-vm16-lanea-03445-870708f6.md) `fact:vm16-laneA-03445`
+- [holds_license](../fact/69/fact-vm16-lanea-03447-697fd7b3.md) `fact:vm16-laneA-03447`
+- [holds_license](../fact/88/fact-vm16-lanea-03449-883ee70f.md) `fact:vm16-laneA-03449`
+- [holds_license](../fact/53/fact-vm16-lanea-03451-53f3cf9d.md) `fact:vm16-laneA-03451`
+- [holds_license](../fact/41/fact-vm16-lanea-03453-41db8c7d.md) `fact:vm16-laneA-03453`
+- [holds_license](../fact/5f/fact-vm16-lanea-03457-5f7ccfa6.md) `fact:vm16-laneA-03457`
+- [holds_license](../fact/d4/fact-vm16-lanea-03461-d41453e7.md) `fact:vm16-laneA-03461`
+- [holds_license](../fact/83/fact-vm16-lanea-03463-83bd8351.md) `fact:vm16-laneA-03463`
+- [holds_license](../fact/00/fact-vm16-lanea-03465-00290d32.md) `fact:vm16-laneA-03465`
+- [holds_license](../fact/0e/fact-vm16-lanea-03469-0ee78404.md) `fact:vm16-laneA-03469`
+- [holds_license](../fact/4c/fact-vm16-lanea-03471-4c11afa6.md) `fact:vm16-laneA-03471`
+- [holds_license](../fact/b4/fact-vm16-lanea-03473-b4c54217.md) `fact:vm16-laneA-03473`
+- [holds_license](../fact/1a/fact-vm16-lanea-03475-1af2f84f.md) `fact:vm16-laneA-03475`
+- [holds_license](../fact/c8/fact-vm16-lanea-03485-c8b45a79.md) `fact:vm16-laneA-03485`
+- [holds_license](../fact/c0/fact-vm16-lanea-03487-c04b3c40.md) `fact:vm16-laneA-03487`
+- [holds_license](../fact/9c/fact-vm16-lanea-03491-9c3a8171.md) `fact:vm16-laneA-03491`
+- [holds_license](../fact/4e/fact-vm16-lanea-03499-4e21a956.md) `fact:vm16-laneA-03499`
+- [holds_license](../fact/e3/fact-vm16-lanea-03501-e3a4e2c6.md) `fact:vm16-laneA-03501`
+- [holds_license](../fact/dc/fact-vm16-lanea-03505-dc9fcaf1.md) `fact:vm16-laneA-03505`
+- [holds_license](../fact/8b/fact-vm16-lanea-03509-8bed70db.md) `fact:vm16-laneA-03509`
+- [holds_license](../fact/43/fact-vm16-lanea-03515-435712d4.md) `fact:vm16-laneA-03515`
+- [holds_license](../fact/b2/fact-vm16-lanea-03519-b26057c1.md) `fact:vm16-laneA-03519`
+- [holds_license](../fact/c4/fact-vm16-lanea-03521-c44d6df7.md) `fact:vm16-laneA-03521`
+- [holds_license](../fact/35/fact-vm16-lanea-03523-35a0a54e.md) `fact:vm16-laneA-03523`
+- [holds_license](../fact/75/fact-vm16-lanea-03525-75e5b8ea.md) `fact:vm16-laneA-03525`
+- [holds_license](../fact/fb/fact-vm16-lanea-03527-fbcb94f3.md) `fact:vm16-laneA-03527`
+

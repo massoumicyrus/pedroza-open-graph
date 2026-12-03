@@ -1,0 +1,100 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:molly-gallaher-flater",
+ "type": "person",
+ "name": "Molly Gallaher Flater",
+ "md": "graph/person/15/person-molly-gallaher-flater-15ca4ec5.md",
+ "json": "graph/person/15/person-molly-gallaher-flater-15ca4ec5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/15/person-molly-gallaher-flater-15ca4ec5.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:molly-gallaher-flater",
+  "kind": "person",
+  "name": "Molly Gallaher Flater",
+  "props": {
+   "description": "Poppy Bank director; COO Gallaher Companies; daughter of William Gallaher"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:789",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company:poppy-bank",
+     "name": "Poppy Bank",
+     "path": "graph/company/company-poppy-bank-3ca43cd3.json",
+     "edge_id": "edge:b4800c7250ac2eb42fbc673899d0af81f0f4d87ada195323888f02e295fe4f06",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "org:big-poppy-holdings",
+     "name": "Big Poppy Holdings Inc",
+     "path": "graph/organization/49/org-big-poppy-holdings-49106e5e.json",
+     "edge_id": "edge:3820c1e1fb3612a6be2776d7446d4a0c4cc394fdd4260951f6df4b0f09e8c242",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 6,
+   "listed": 6,
+   "items": [
+    {
+     "id": "fact:EPPL-00173",
+     "name": "role_or_description",
+     "path": "graph/fact/88/fact-eppl-00173-8854f9f8.json",
+     "edge_id": "edge:93e10995b9903642ada086d06a1101a75f8f3c3a1135718fe2d3c29f2d20931f",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-00174",
+     "name": "officer_of",
+     "path": "graph/fact/2d/fact-eppl-00174-2d556143.json",
+     "edge_id": "edge:1e7226983ee04436bca7e65b0e43f0812984e8a5db92dc48657b002fe182df08",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00175",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/b2/fact-eppl-00175-b2480bbc.json",
+     "edge_id": "edge:06e60e53311f42817d4ffa8f9f26e00aaa82a34ef1cc7edfdd29a5ee178f0eda",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00176",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/2e/fact-eppl-00176-2eba6e12.json",
+     "edge_id": "edge:82485be62e6a71f7212549c82891233bf5fb53d048e2b58c8a07e6a32ee3c7ce",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0064",
+     "name": "officer_of",
+     "path": "graph/fact/1e/fact-f-s0064-1ed6c9d6.json",
+     "edge_id": "edge:aaedd378fa0cb6eeb168eb0415b91b08a287e72ab57c38e5634357757e6540e6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1181",
+     "name": "officer_of",
+     "path": "graph/fact/1c/fact-f-s1181-1cb90b58.json",
+     "edge_id": "edge:607f9ca8fc3879f387bb232b98461ba52d956fde2d8851affadc3e88a716e8b9",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:herrera-vineyard-leasing-co",
+ "type": "donor",
+ "name": "Herrera Vineyard Leasing Co (as printed)",
+ "md": "graph/donor/donor-herrera-vineyard-leasing-co-7d6cf768.md",
+ "json": "graph/donor/donor-herrera-vineyard-leasing-co-7d6cf768.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-herrera-vineyard-leasing-co-7d6cf768.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:herrera-vineyard-leasing-co",
+  "kind": "donor",
+  "name": "Herrera Vineyard Leasing Co (as printed)",
+  "props": {
+   "note": "Nonmonetary contributor form in the county record"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:926",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_nonmonetary_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:0bdcad67c03c4a7f091996f65ee12f3d4d38cdee9911e3eab0bc46ac8adbc3a1",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "article:all-in-the-pedroza-record",
+     "name": "All In: The Pedroza Record",
+     "path": "graph/article/article-all-in-the-pedroza-record-74ee4d32.json",
+     "edge_id": "edge:1378b2c54ba899d1d619fb42643aaeb12509233822b0d03352d0ac5ee4a77a94",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "fact:sha256:67148ce7b661e543c5813963956a10c9d5c20b3202a8906b3b695b7acba55304",
+     "name": "gave_nonmonetary_total",
+     "path": "graph/fact/d1/fact-sha256-67148ce7b661e543c5813963956a10c9d5c20b3202a8906b-d1c0ceac.json",
+     "edge_id": "edge:1689b9df5de912ad053f9fd282d81d341aa574f5a87906eb07c9d4b6d1f814bf",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EEDGE-00015",
+ "type": "fact",
+ "name": "treasurer_succession_contradiction",
+ "md": "graph/fact/48/fact-r2eedge-00015-48bd8328.md",
+ "json": "graph/fact/48/fact-r2eedge-00015-48bd8328.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/48/fact-r2eedge-00015-48bd8328.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "Two corpus records conflict on whether an Anthony Garcia preceded Murray as treasurer of FPPC 1374964",
+  "id": "fact:R2EEDGE-00015",
+  "name": "treasurer_succession_contradiction",
+  "observed_at": "2023-07-18",
+  "predicate": "treasurer_succession_contradiction",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10882",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Graph fact vm03b13-001 asserts a treasurer succession 'Anthony Garcia (2015-16) -> Michael Murray (2018 through termination, July 2023)' for FPPC 1374964, while the Murray complete record (§2, correction murray-n25 C-01) states no Garcia appears in any state-held Form 410 for the committee and Murray was treasurer from formation (2026-01-26 formation; termination 2023-06-30). Contradiction preserved; gap G-EDGE-008 stays open; no succession edge proposed",
+  "src": "graph/facts.jsonl; murray-sweep/MURRAY-COMPLETE-RECORD.md | vm03b13-001; vm03b12-001; Murray record §2 correction (murray-n25 C-01)",
+  "subject": "committee:1374964",
+  "text": "Graph fact vm03b13-001 asserts a treasurer succession 'Anthony Garcia (2015-16) -> Michael Murray (2018 through termination, July 2023)' for FPPC 1374964, while the Murray complete record (§2, correction murray-n25 C-01) states no Garcia appears in any state-held Form 410 for the committee and Murray was treasurer from formation (2026-01-26 formation; termination 2023-06-30). Contradiction preserved; gap G-EDGE-008 stays open; no succession edge proposed",
+  "type": "fact",
+  "value": {
+   "date": "2023-07-18",
+   "grade": "Two corpus records conflict on whether an Anthony Garcia preceded Murray as treasurer of FPPC 1374964",
+   "id": "R2EEDGE-00015",
+   "object": "Graph fact vm03b13-001 asserts a treasurer succession 'Anthony Garcia (2015-16) -> Michael Murray (2018 through termination, July 2023)' for FPPC 1374964, while the Murray complete record (§2, correction murray-n25 C-01) states no Garcia appears in any state-held Form 410 for the committee and Murray was treasurer from formation (2026-01-26 formation; termination 2023-06-30). Contradiction preserved; gap G-EDGE-008 stays open; no succession edge proposed",
+   "predicate": "treasurer_succession_contradiction",
+   "source": "graph/facts.jsonl; murray-sweep/MURRAY-COMPLETE-RECORD.md | vm03b13-001; vm03b12-001; Murray record §2 correction (murray-n25 C-01)",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:fdb99cf981ed12f1fa5ab151b7cefa2203a481e2f38fdb75a279cf3d985ac123",
+     "evidence_status": "Two corpus records conflict on whether an Anthony Garcia preceded Murray as treasurer of FPPC 1374964"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

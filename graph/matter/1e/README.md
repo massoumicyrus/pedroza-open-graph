@@ -1,0 +1,53 @@
+# matter, group 1e
+
+49 objects.
+
+- [Accept and file the Napa County Local Transportation Fund financial audit report for fiscal year ended June 30, 2023. (No Fiscal Impact, Mandatory)](matter-2024-01-23-24-64-889f85ff-1e212a6a.md) `matter:2024-01-23-24-64-889f85ff`
+- [Appointment of Austin L. Simpson to represent Alternate Napa County Volunteer Firefighter to the Napa County Fire Services Advisory Committee with term of offic](matter-2024-02-06-24-158-65eaf1ce-1e85e632.md) `matter:2024-02-06-24-158-65eaf1ce`
+- [Approval of minutes from the October 29, 2024 regular meeting. (No Fiscal Impact)](matter-2024-11-05-24-935-2dac7539-1e9bd246.md) `matter:2024-11-05-24-935-2dac7539`
+- [Approve Amendment No. 2 to C2012 115 Memorandum of Understanding between the City of Napa and the Management Unit of the Napa Police Department](matter-2013-07-23-hist-9206-a3f343fd-1e713d95.md) `matter:2013-07-23-hist-9206-a3f343fd`
+- [Approve Regular Meeting Minutes](matter-2013-08-06-hist-9295-0bef5488-1e47c9e0.md) `matter:2013-08-06-hist-9295-0bef5488`
+- [Auditor-Controller requests the Board accept and instruct the Clerk of the Board to file the quarterly report of gifts, bequests and donations received for the ](matter-2015-02-10-6q-7613f901-1e39f91f.md) `matter:2015-02-10-6q-7613f901`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2016-05-10-9a-c192aa20-1ec1c90e.md) `matter:2016-05-10-9a-c192aa20`
+- [Chief Information Officer and Director of Library Services and Community Outreach request the Board receive an update on the North Bay/North Coast Broadband Con](matter-2019-12-17-10b-a16e9f3f-1e1e51c7.md) `matter:2019-12-17-10b-a16e9f3f`
+- [City Charter Review Process](matter-2013-11-05-hist-9607-e83f0f39-1ea6f03a.md) `matter:2013-11-05-hist-9607-e83f0f39`
+- [CONFERENCE WITH LEGAL COUNSEL - POTENTIAL INITIATION OF LITIGATION Potential initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 matt](matter-2022-01-11-22-07-6059cb20-1e662d32.md) `matter:2022-01-11-22-07-6059cb20`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 3500 Airport Road, Napa, CA 94558 Agency Negotiator: Mark Witsoe, A.A.E., A](matter-2023-04-18-23-0681-20ae433c-1ecfc703.md) `matter:2023-04-18-23-0681-20ae433c`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-007 and 011-14](matter-2022-03-01-22-382-4a065c58-1e621a4d.md) `matter:2022-03-01-22-382-4a065c58`
+- [County Executive Officer and Chief Information Officer request the following: 1. Declare certain items of personal property as surplus and no longer required fo](matter-2022-05-03-22-374-0f719a42-1eea6bdc.md) `matter:2022-05-03-22-374-0f719a42`
+- [County Executive Officer and Emergency Services Manager request adoption of a resolution authorizing the Chair to sign post event agreements with various entiti](matter-2018-01-16-6a-3ada6260-1e12eb67.md) `matter:2018-01-16-6a-3ada6260`
+- [County Executive Officer and Emergency Services Officer request a presentation from Community Organizations Active in Disasters (COAD) regarding their activitie](matter-2021-06-08-21-345-b6851bbb-1e44cde9.md) `matter:2021-06-08-21-345-b6851bbb`
+- [Director of Library Services and Community Outreach requests approval of and authorization for the](matter-2016-02-02-6a-157ce064-1ea8f38f.md) `matter:2016-02-02-6a-157ce064`
+- [Director of Library Services and Community Outreach requests authorization to accept a grant in the amount of $2,500 from the Robert and Ellen Streich Family En](matter-2015-10-13-6c-7b52661e-1e8d62a7.md) `matter:2015-10-13-6c-7b52661e`
+- [Director of Library Services and Community Outreach requests the following: 1. Authorization to accept a donation in the amount of $55,000 from the Napa County ](matter-2023-04-18-23-0585-f1221e6e-1e3bec28.md) `matter:2023-04-18-23-0585-f1221e6e`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Agreement No. 230252B with Universal Protection Services, LP, dba Allied U](matter-2022-12-13-22-2040-c539e9af-1eb806aa.md) `matter:2022-12-13-22-2040-c539e9af`
+- [Director of Public Works requests the following actions concerning County Service Area No. 3: 1. Adoption of a resolution approving a service plan in accordance](matter-2015-05-19-6u-20dd72f0-1ea46ce2.md) `matter:2015-05-19-6u-20dd72f0`
+- [Director of Public Works requests the following actions relating to the South Campus Building 4 Improvements Feasibility Study: 1. Approval of and authorization](matter-2016-06-21-6ff-aa09532b-1ea1052b.md) `matter:2016-06-21-6ff-aa09532b`
+- [Director of Public Works requests the following: 1. Approval of plans and specifications for the "Greenwood Avenue Culvert Replacement Project," RDS 14-21, auth](matter-2015-03-10-6f-cd637f95-1e8d1ce8.md) `matter:2015-03-10-6f-cd637f95`
+- [Director of Public Works requests the following: Adoption of a resolution authorizing the Public Works Director or designee to sign California Department of Tra](matter-2016-09-13-6f-c8cbbe61-1e6623fe.md) `matter:2016-09-13-6f-c8cbbe61`
+- [Interim County Executive Officer requests the reappointment of Charles Burton on the Emergency Medical Care Committee (EMCC) with the terms of office to commenc](matter-2023-02-07-23-0001-c9b321c2-1ef4d36b.md) `matter:2023-02-07-23-0001-c9b321c2`
+- [matter:2015-07-21-9B](matter-2015-07-21-9b-1eaae71e.md) `matter:2015-07-21-9B`
+- [matter:2015-10-06-9E](matter-2015-10-06-9e-1e1e1ff7.md) `matter:2015-10-06-9E`
+- [matter:2016-03-22-6a-392ca23a](matter-2016-03-22-6a-392ca23a-1e9d5291.md) `matter:2016-03-22-6a-392ca23a`
+- [matter:2016-10-25-9A](matter-2016-10-25-9a-1eb036cd.md) `matter:2016-10-25-9A`
+- [matter:2017-04-18-6b-701c454d](matter-2017-04-18-6b-701c454d-1ec8c56a.md) `matter:2017-04-18-6b-701c454d`
+- [matter:2017-07-11-9C](matter-2017-07-11-9c-1e25acf1.md) `matter:2017-07-11-9C`
+- [matter:2019-04-23-6e-b95ef1b1](matter-2019-04-23-6e-b95ef1b1-1e49af68.md) `matter:2019-04-23-6e-b95ef1b1`
+- [matter:2019-07-23-6O](matter-2019-07-23-6o-1e085a8a.md) `matter:2019-07-23-6O`
+- [matter:2019-10-08-6B](matter-2019-10-08-6b-1e65f6f2.md) `matter:2019-10-08-6B`
+- [matter:2019-11-19-6M](matter-2019-11-19-6m-1e15ef79.md) `matter:2019-11-19-6M`
+- [matter:2020-03-10-6II](matter-2020-03-10-6ii-1e1fa90b.md) `matter:2020-03-10-6II`
+- [matter:2020-07-14-6E](matter-2020-07-14-6e-1ea3f280.md) `matter:2020-07-14-6E`
+- [matter:2020-07-21-11A](matter-2020-07-21-11a-1eb26d4b.md) `matter:2020-07-21-11A`
+- [matter:2020-10-06-6D](matter-2020-10-06-6d-1e792ad4.md) `matter:2020-10-06-6D`
+- [matter:2020-11-17-6Z](matter-2020-11-17-6z-1ec974cd.md) `matter:2020-11-17-6Z`
+- [matter:2021-05-18-21-202-67cfd1e8](matter-2021-05-18-21-202-67cfd1e8-1ed48a6d.md) `matter:2021-05-18-21-202-67cfd1e8`
+- [matter:2022-06-07-22-964-5fc0ac8c](matter-2022-06-07-22-964-5fc0ac8c-1e9b6ce1.md) `matter:2022-06-07-22-964-5fc0ac8c`
+- [matter:2022-07-26-22-1277-019a234c](matter-2022-07-26-22-1277-019a234c-1e61b096.md) `matter:2022-07-26-22-1277-019a234c`
+- [matter:2022-11-08-](matter-2022-11-08-1ec37b03.md) `matter:2022-11-08-`
+- [matter:2023-05-16-23-0608-00edd402](matter-2023-05-16-23-0608-00edd402-1eb25d89.md) `matter:2023-05-16-23-0608-00edd402`
+- [matter:2023-05-16-23-0772](matter-2023-05-16-23-0772-1e6ccfb5.md) `matter:2023-05-16-23-0772`
+- [matter:2024-01-23-24-99](matter-2024-01-23-24-99-1e827e1a.md) `matter:2024-01-23-24-99`
+- [matter:2024-07-23-24-569](matter-2024-07-23-24-569-1e341fdb.md) `matter:2024-07-23-24-569`
+- [Presentation of a Retirement Proclamation to Mary Butler, Chief Probation Officer, in recognition of 36 years of service to the people of Napa County.](matter-2020-01-28-4a-69098d26-1e6854dd.md) `matter:2020-01-28-4a-69098d26`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: County Counsel](matter-2022-12-05-22-2178-9a5d293c-1e959a37.md) `matter:2022-12-05-22-2178-9a5d293c`

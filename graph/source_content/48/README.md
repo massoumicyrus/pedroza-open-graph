@@ -1,0 +1,8 @@
+# source_content, group 48
+
+4 objects.
+
+- [Joseph Phelps Vineyards: producer profile (Decanter)](sha256-49bd52eea838630c48e04a99b79233aa2c3a231a77547fe75760e-48fac4ae.md) `sha256:49bd52eea838630c48e04a99b79233aa2c3a231a77547fe75760e7d2b6101be6`
+- [Source content 350d0f9f95bf](sha256-350d0f9f95bf05fa7b24e54c989d78ea3cda99efd6094506f5068-485c3e05.md) `sha256:350d0f9f95bf05fa7b24e54c989d78ea3cda99efd6094506f5068b2b78fb46a2`
+- [Source content 92650d60ba8d](sha256-92650d60ba8d53258dd8a695cf8c505af41914520084a6397450c-48558eb9.md) `sha256:92650d60ba8d53258dd8a695cf8c505af41914520084a6397450c8bee18706e4`
+- [Test whether a beneficiary's ultimate controller changed before a large grant or contract](sha256-4850b1c605f54c49ad29021005f833df927751b183bac46f74501-4816cc68.md) `sha256:4850b1c605f54c49ad29021005f833df927751b183bac46f74501c85cdf50a9d`

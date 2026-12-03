@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01276",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/1a/fact-eppl-01276-1a8fe3a7.md",
+ "json": "graph/fact/1a/fact-eppl-01276-1a8fe3a7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/1a/fact-eppl-01276-1a8fe3a7.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01276",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9637",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> KKR & Co.",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:amsonyn-penaloza-almanza rel=member_of dst=company-kkr",
+  "subject": "person:amsonyn-penaloza-almanza",
+  "text": "member_of -> KKR & Co.",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01276",
+   "object": "member_of -> KKR & Co.",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:amsonyn-penaloza-almanza rel=member_of dst=company-kkr",
+   "subject": "person:amsonyn-penaloza-almanza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:amsonyn-penaloza-almanza",
+     "name": "Amsonyn Penaloza Almanza",
+     "path": "graph/person/9c/person-amsonyn-penaloza-almanza-9c7ce99d.json",
+     "edge_id": "edge:dda23956763d7d177ed971b7ebd0f38966053ddb313bc432d1fe9cd126d17b0d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

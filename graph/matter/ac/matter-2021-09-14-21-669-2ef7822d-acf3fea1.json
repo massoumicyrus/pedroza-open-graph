@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2021-09-14-21-669-2ef7822d",
+ "type": "matter",
+ "name": "PUBLIC HEARING 2:00 PM - 5 minutes (Benjamin Ranch Winery) Consideration and possible action regarding an appeal filed by Michael Honig/Keep Rutherford Rural (A",
+ "md": "graph/matter/ac/matter-2021-09-14-21-669-2ef7822d-acf3fea1.md",
+ "json": "graph/matter/ac/matter-2021-09-14-21-669-2ef7822d-acf3fea1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/ac/matter-2021-09-14-21-669-2ef7822d-acf3fea1.json",
+ "aliases": [
+  "matter:2021-09-14-21-669"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2021-09-14-21-669-2ef7822d",
+  "kind": "matter",
+  "name": "PUBLIC HEARING 2:00 PM - 5 minutes (Benjamin Ranch Winery) Consideration and possible action regarding an appeal filed by Michael Honig/Keep Rutherford Rural (Appellant) to a decision by the Napa Coun",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2021-09-14",
+   "file": "21-669",
+   "merged_alias_ids": [
+    "matter:2021-09-14-21-669"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=2920&GUID=8815E1A7-C2A4-48BB-88C4-03C83EAE4BD5"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15706",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:ad6ea0fa31ecce87a8a729adb10a13f0d3c085765d74a621781946a15f0941d6",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06211",
+     "name": "board_action_recorded",
+     "path": "graph/fact/83/fact-r2evote-06211-83ea1af4.json",
+     "edge_id": "edge:fd1fcd78fce1537d0e6270dc8c1775c9edee26ebe6826dc4f17ec4b5c72a1e3c",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06212",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/93/fact-r2evote-06212-93aea4a7.json",
+     "edge_id": "edge:1b710ae09da2dbeeea7648c37489b36dd8b004a31f6c309bbe5c5e1b91cea576",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d0dc6d832b2905b3b3da72e55e9fda95c364e6982af40fe277bda8937a231be1",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:909ddfd22d3cf7d9a9a717953c5f81565ecd93c9297102d4ddc1f31204e6cd51",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:gregory-souder",
+ "type": "person",
+ "name": "Gregory Souder",
+ "md": "graph/person/ed/person-gregory-souder-ed5f811a.md",
+ "json": "graph/person/ed/person-gregory-souder-ed5f811a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/ed/person-gregory-souder-ed5f811a.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:gregory-souder",
+  "kind": "person",
+  "name": "Gregory Souder",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9978",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-oc-jones",
+     "name": "O.C. Jones & Sons, Inc.",
+     "path": "graph/organization/b9/org-oc-jones-b981b094.json",
+     "edge_id": "edge:dee8eb23ea730c31c75ac7e82b6db634b75e0259b6af0ccc7830384fd437a611",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01301",
+     "name": "officer_of",
+     "path": "graph/fact/25/fact-eppl-01301-25ed17a6.json",
+     "edge_id": "edge:c704cd3e3f7582722d4ba9f84ba3bc06ff1e1fc6bbf3e27a9c1d21918109aff5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01302",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/de/fact-eppl-01302-de196cc5.json",
+     "edge_id": "edge:a201a850dde5cd46bab0f8a16d31a9b67dae9eed588639c82d71970c8088cc66",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1867",
+     "name": "officer_of",
+     "path": "graph/fact/df/fact-f-s1867-df875369.json",
+     "edge_id": "edge:836525c100892dbe7e2f6fef744d69d09231034ff7870a8046874a55fa76ce8b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1868",
+     "name": "officer_of",
+     "path": "graph/fact/98/fact-f-s1868-98d99039.json",
+     "edge_id": "edge:082f3e38c973a69acbe33bf2649d8520078198bba756cbbcbbf163c49c6e44b0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agency:california-coastal-conservancy",
+ "type": "agency",
+ "name": "California Coastal Conservancy",
+ "md": "graph/agency/agency-california-coastal-conservancy-b28ef6c4.md",
+ "json": "graph/agency/agency-california-coastal-conservancy-b28ef6c4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency/agency-california-coastal-conservancy-b28ef6c4.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "agency:california-coastal-conservancy",
+  "kind": "agency",
+  "name": "California Coastal Conservancy",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B1-028"
+    ],
+    "degree_out": [
+     {
+      "name": "Land Trust of Napa County",
+      "rel": "grantee (Walt Ranch acquisition funding)",
+      "source_url": "https://napalandtrust.org/2023/06/01/walt-ranch-is-now-permanently-protected/"
+     }
+    ],
+    "interests": [
+     {
+      "description": "State agency grant-maker; provided $7 million toward the Land Trust of Napa County's 2023 purchase of Walt Ranch (with Wildlife Conservation Board $7M and Moore Foundation $4M grants, plus a $6M Hall donation)",
+      "source_url": "https://napalandtrust.org/2023/08/25/land-trust-secures-7m-grant-to-pay-off-walt-ranch-debt/"
+     }
+    ],
+    "links": [
+     {
+      "title": "State Coastal Conservancy — official press release (scc.ca.gov)",
+      "type": "official_site",
+      "url": "https://scc.ca.gov/2026/09/17/press-release-state-coastal-conservancy-awards-94-million-for-coastal-access-conservation-and-climate-resilience/"
+     },
+     {
+      "title": "Walt Ranch permanently protected — Land Trust of Napa County (Conservancy named among funders)",
+      "type": "news",
+      "url": "https://napalandtrust.org/2023/06/01/walt-ranch-is-now-permanently-protected/"
+     }
+    ],
+    "searches": [
+     "California Coastal Conservancy Walt Ranch grant Land Trust",
+     "State Coastal Conservancy scc.ca.gov grants"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:259",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agency",
+  "visibility": "public"
+ },
+ "out": {
+  "grantee (Walt Ranch acquisition funding)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:land-trust-of-napa-county",
+     "name": "Land Trust of Napa County",
+     "path": "graph/organization/5e/organization-land-trust-of-napa-county-5e19fea3.json",
+     "edge_id": "edge:e4b8aca124c9d542abee727e2adddc42af04b863924b7fcb256a1cdbae2de42a",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "funder (Walt Ranch)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:land-trust-of-napa-county",
+     "name": "Land Trust of Napa County",
+     "path": "graph/organization/5e/organization-land-trust-of-napa-county-5e19fea3.json",
+     "edge_id": "edge:4fbee881f8921507c8b2583feb7ae02b2fd9a9f49cf9b435d1d4523bdb093dc8",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ }
+}

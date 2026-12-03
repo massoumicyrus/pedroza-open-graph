@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01018",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/7a/fact-eppl-01018-7a8054b6.md",
+ "json": "graph/fact/7a/fact-eppl-01018-7a8054b6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7a/fact-eppl-01018-7a8054b6.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01018",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9379",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> McGrath Properties Inc.",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:terrence-m-mcgrath rel=officer_of dst=winery-subpoena:item-22",
+  "subject": "person:terrence-mcgrath",
+  "text": "officer_of -> McGrath Properties Inc.",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01018",
+   "object": "officer_of -> McGrath Properties Inc.",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:terrence-m-mcgrath rel=officer_of dst=winery-subpoena:item-22",
+   "subject": "person:terrence-m-mcgrath"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:terrence-mcgrath",
+     "name": "Terrence McGrath",
+     "path": "graph/person/4d/person-terrence-mcgrath-4dafe2ac.json",
+     "edge_id": "edge:0fd130ec4097af622395e5306ebe8c5feace688b7ecdb1b048c4acb2bf77facf",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

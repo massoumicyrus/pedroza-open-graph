@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:e97e3be4ded32a3e",
+ "type": "fact",
+ "name": "Napa County Elections reported that the District 4 recall effort failed after no petitions were submitted by the February 9, 2023 deadline. There was no recall ",
+ "md": "graph/fact/31/fact-e97e3be4ded32a3e-312116d9.md",
+ "json": "graph/fact/31/fact-e97e3be4ded32a3e-312116d9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/31/fact-e97e3be4ded32a3e-312116d9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "verified_primary_record",
+  "id": "fact:e97e3be4ded32a3e",
+  "locator": "Election Division release",
+  "name": "Napa County Elections reported that the District 4 recall effort failed after no petitions were submitted by the February 9, 2023 deadline. There was no recall ",
+  "observed_at": "2026-11-11T11:50:56.479Z",
+  "predicate": "participation",
+  "provenance": [
+   {
+    "locator": "records/fact:e97e3be4ded32a3e",
+    "source_id": "source:gmail:attachment:1a1ca729722a9946"
+   }
+  ],
+  "quote": "Recall Effort Fails",
+  "source_date": "2023-02-10",
+  "source_ids": [
+   "page:https://www.napacounty.gov/DocumentCenter/View/27966/News-Release---4th-District-Supervisor-Recall-Effort-Fails---February-10-2023"
+  ],
+  "source_versions": {
+   "person-export-2026-11-11.1": "sha256:cc19d540af096650a01d82f3355324daf8986de0349146ff3b0096706332a190"
+  },
+  "src": "https://www.napacounty.gov/DocumentCenter/View/27966/News-Release---4th-District-Supervisor-Recall-Effort-Fails---February-10-2023",
+  "subject": "ENT-PERSON-PEDROZA",
+  "text": "Napa County Elections reported that the District 4 recall effort failed after no petitions were submitted by the February 9, 2023 deadline. There was no recall ballot from that effort.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:39d36dc6b0121959e7b07b17679400eec1760ddab5d24340261d789883b0ad2d",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:4f9b08ec287a4ceec652d06d31f0dbc996615d1081817abd18569aba24381686",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:cc19d540af096650a01d82f3355324daf8986de0349146ff3b0096706332a190",
+     "name": "Source content cc19d540af09",
+     "path": "graph/source_content/a5/sha256-cc19d540af096650a01d82f3355324daf8986de0349146ff3b009-a575e2b6.json",
+     "edge_id": "edge:33b8ab434d5565d339d064981df89bd104a09c8cda3cde3541cbda59a9e00d7f",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "page:https://www.napacounty.gov/DocumentCenter/View/27966/News-Release---4th-District-Supervisor-Recall-Effort-Fails---February-10-2023",
+     "name": "4th District Supervisor Recall Effort Fails",
+     "path": "graph/web_page/page-https-www-napacounty-gov-documentcenter-view-27966-news-59e53758.json",
+     "edge_id": "edge:0265abcc33200d38e30bb1af468d2d10d8979e2693325461dc9e99d92648bb61",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:67e408d8f9692f94165f798c5950bf619d6d6519f44966d243fbc06d23a0f4be",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:pedroza-recall-petition-deadline",
+     "name": "The 2023 Pedroza recall effort ended without submitted petitions",
+     "path": "graph/article/article-pedroza-recall-petition-deadline-fc746fa3.json",
+     "edge_id": "edge:5196152ce2b7ddee1f663848ade1ae9822f81760cd3d689601a78648418a387f",
+     "evidence_status": "verified_primary_record"
+    }
+   ]
+  }
+ }
+}

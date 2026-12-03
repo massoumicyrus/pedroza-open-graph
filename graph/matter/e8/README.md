@@ -1,0 +1,55 @@
+# matter, group e8
+
+51 objects.
+
+- [9:15 AM Napa County Housing Authority (NCHA) special meeting (see NCHA Minutes).](matter-2018-09-25-9a-7cf0a945-e82b0a63.md) `matter:2018-09-25-9a-7cf0a945`
+- [Acting County Executive Officer and Clerk of the Board request review and acceptance of the 2023 Board of Supervisors meeting calendar.](matter-2022-10-18-22-1934-eab22276-e8590fb3.md) `matter:2022-10-18-22-1934-eab22276`
+- [Adopt a Resolution to amend the Departmental Allocation List for Information Technology Services, a Division of the County Executive Office, effective March 26,](matter-2024-03-26-24-452-9be8c895-e82d281d.md) `matter:2024-03-26-24-452-9be8c895`
+- [Appoint one City Council member to the Napa County Airport Industrial Area Subcommittee (AIASC)](matter-2013-07-23-hist-9204-a3b5b4ca-e8725d39.md) `matter:2013-07-23-hist-9204-a3b5b4ca`
+- [Approve and authorize Amendment No. 1 to Agreement No. 220018B Unity Courier Service (Unity) for additional courier services and fuel surcharge, and Memorandum ](matter-2024-07-09-24-866-5d8b5263-e861c74b.md) `matter:2024-07-09-24-866-5d8b5263`
+- [BOARD MEETING DATES - 2023 REQUESTED ACTION: Approval and Adoption by the Board of the proposed meeting schedule for calendar year 2023.](matter-2023-02-06-23-0165-20b23658-e81907bc.md) `matter:2023-02-06-23-0165-20b23658`
+- [Chief Probation Officer requests the following actions related to the purchase of a capital asset of a 32’ step van for the operation of a Mobile Probation Serv](matter-2023-07-25-23-1266-870bb4a3-e8a340fe.md) `matter:2023-07-25-23-1266-870bb4a3`
+- [Clerk of the Board requests approval of minutes from the following regular and special meetings: May 18, 2021, June 8, 2021, and March 8, 2022.](matter-2022-03-22-22-556-bcb39b13-e8efd73b.md) `matter:2022-03-22-22-556-bcb39b13`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2019-04-09-15a-7421b97b-e8e8a567.md) `matter:2019-04-09-15a-7421b97b`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 933 Water Street, Napa, California (APN 003-242-003-000) Agency Negotiator:](matter-2017-07-11-15c-50be56d5-e82ae450.md) `matter:2017-07-11-15c-50be56d5`
+- [County Executive Officer requests appointment of the following applicants to the Napa County Dangerous Animal Hearing Panel, two reappointments representing Reg](matter-2017-02-28-6z-145ce557-e86e1977.md) `matter:2017-02-28-6z-145ce557`
+- [Director of Child Support Services requests the Board’s retroactive approval of and authorization for the Chair to sign the following two Agreements with the Ca](matter-2021-12-07-21-1320-a398a931-e8022929.md) `matter:2021-12-07-21-1320-a398a931`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Agreement No. 230390B for a contract maximum of](matter-2023-07-18-23-0833-e47be066-e8629958.md) `matter:2023-07-18-23-0833-e47be066`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 1 to Revenue Agreement No. 210063](matter-2022-06-21-22-1218-db35b48f-e805e398.md) `matter:2022-06-21-22-1218-db35b48f`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 2 to Revenue Agreement No. 180182](matter-2023-02-07-23-0147-ce96ff26-e8187ee1.md) `matter:2023-02-07-23-0147-ce96ff26`
+- [Director of Human Resources and Director of Health & Human Services request adoption of a Resolution amending the Table and Index of Classes and the Departmenta](matter-2022-04-19-22-728-d19778b0-e8d19feb.md) `matter:2022-04-19-22-728-d19778b0`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution amending Resolution No 2018-164 to extend the deadline by 90 days fo](matter-2019-10-15-10c-6e9f6e94-e86c8e4e.md) `matter:2019-10-15-10c-6e9f6e94`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-04-05-6l-ba28a664-e8d59414.md) `matter:2016-04-05-6l-ba28a664`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 11 to Agreement No. 3061, Napa Valley Transportation Authori](matter-2018-08-28-6m-8000e9fe-e8ddb000.md) `matter:2018-08-28-6m-8000e9fe`
+- [Director of Public Works requests the following actions regarding the 2023 Berryessa Improvements Project, specifically for RDS 23-05 Spanish Flat Loop Road Res](matter-2023-06-06-23-0986-b93cacd1-e857b736.md) `matter:2023-06-06-23-0986-b93cacd1`
+- [District Engineer requests the approval of a Budget Transfer for the following (4/5 vote required): 1. Increase appropriations by $135,000 in the NBRID Fund 524](matter-2023-01-10-22-2265-8cbbe9ef-e86de80f.md) `matter:2023-01-10-22-2265-8cbbe9ef`
+- [FRANCHISES' STATUS DISCUSSION AND POSSIBLE ACTION: Manager and Company to provide an update concerning the implementation of franchises' activities.](matter-2023-02-06-23-0155-369cfe17-e8865531.md) `matter:2023-02-06-23-0155-369cfe17`
+- [matter:2015-02-10-9E](matter-2015-02-10-9e-e8d0fab8.md) `matter:2015-02-10-9E`
+- [matter:2016-06-07-6e-d12f286b](matter-2016-06-07-6e-d12f286b-e8ef569e.md) `matter:2016-06-07-6e-d12f286b`
+- [matter:2017-01-24-9A](matter-2017-01-24-9a-e822ffe2.md) `matter:2017-01-24-9A`
+- [matter:2017-02-28-6R](matter-2017-02-28-6r-e8e123b6.md) `matter:2017-02-28-6R`
+- [matter:2018-03-20-6H](matter-2018-03-20-6h-e801e60d.md) `matter:2018-03-20-6H`
+- [matter:2018-03-20-6U](matter-2018-03-20-6u-e8662167.md) `matter:2018-03-20-6U`
+- [matter:2018-04-24-6F](matter-2018-04-24-6f-e8bbb7f8.md) `matter:2018-04-24-6F`
+- [matter:2018-06-12-6H](matter-2018-06-12-6h-e804d332.md) `matter:2018-06-12-6H`
+- [matter:2018-08-28-6a-27a7d207](matter-2018-08-28-6a-27a7d207-e826ba4b.md) `matter:2018-08-28-6a-27a7d207`
+- [matter:2018-09-25-6D](matter-2018-09-25-6d-e8e4e89e.md) `matter:2018-09-25-6D`
+- [matter:2018-10-30-6G](matter-2018-10-30-6g-e8dfb844.md) `matter:2018-10-30-6G`
+- [matter:2019-01-08-6V](matter-2019-01-08-6v-e88244ed.md) `matter:2019-01-08-6V`
+- [matter:2019-07-09-6T](matter-2019-07-09-6t-e89ccc7d.md) `matter:2019-07-09-6T`
+- [matter:2019-08-20-6S](matter-2019-08-20-6s-e8c44172.md) `matter:2019-08-20-6S`
+- [matter:2020-03-10-6L](matter-2020-03-10-6l-e8107392.md) `matter:2020-03-10-6L`
+- [matter:2021-06-08-21-184-e56e3ad4](matter-2021-06-08-21-184-e56e3ad4-e82cab78.md) `matter:2021-06-08-21-184-e56e3ad4`
+- [matter:2022-06-21-22-1248-34f73e81](matter-2022-06-21-22-1248-34f73e81-e8193b4e.md) `matter:2022-06-21-22-1248-34f73e81`
+- [matter:2023-02-28-23-0287-8ab64873](matter-2023-02-28-23-0287-8ab64873-e829618a.md) `matter:2023-02-28-23-0287-8ab64873`
+- [matter:2023-06-13-23-0953-3f282d8b](matter-2023-06-13-23-0953-3f282d8b-e8bdcb7c.md) `matter:2023-06-13-23-0953-3f282d8b`
+- [matter:2023-12-05-23-1873](matter-2023-12-05-23-1873-e8417619.md) `matter:2023-12-05-23-1873`
+- [matter:2024-04-23-24-604-4e6d5f6c](matter-2024-04-23-24-604-4e6d5f6c-e83d0baa.md) `matter:2024-04-23-24-604-4e6d5f6c`
+- [matter:2024-07-23-24-1188-ac4e2bd6](matter-2024-07-23-24-1188-ac4e2bd6-e8c07bf0.md) `matter:2024-07-23-24-1188-ac4e2bd6`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Planning, Building and Environmental Services Closed session held. No ](matter-2017-06-20-15a-f8b20d7b-e8861757.md) `matter:2017-06-20-15a-f8b20d7b`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Interim County Executive Officer](matter-2023-05-16-23-0861-9356ec41-e86c6aa2.md) `matter:2023-05-16-23-0861-9356ec41`
+- [PUBLIC HEARING 9:00 AM Director of Public Works and Auditor-Controller request the following pertaining to the Fiscal Year 2022-23 County Service Area No. 3 (CS](matter-2022-06-14-22-1042-77c37ace-e8146980.md) `matter:2022-06-14-22-1042-77c37ace`
+- [Receive a presentation regarding Farmworker Housing Needs & Impacts Assessment. (No Fiscal Impact)](matter-2024-07-23-24-1198-9a2b55a7-e8a99c21.md) `matter:2024-07-23-24-1198-9a2b55a7`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2015-06-02-9c-0858c91e-e83355d8.md) `matter:2015-06-02-9c-0858c91e`
+- [SET MATTER 9:00 AM - 30 Minutes Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situat](matter-2021-06-15-21-558-2c6fc3ee-e867a762.md) `matter:2021-06-15-21-558-2c6fc3ee`
+- [SET MATTER 9:00 AM Director of Housing & Homeless Services requests the adoption of underwriting guidelines for the Napa County Affordable Accessory Dwelling Un](matter-2022-11-29-22-2020-3c028c49-e8966507.md) `matter:2022-11-29-22-2020-3c028c49`

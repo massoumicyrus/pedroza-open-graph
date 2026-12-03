@@ -1,0 +1,61 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-fontainebleau-development-llc",
+ "type": "company",
+ "name": "Fontainebleau Development LLC",
+ "md": "graph/company/company-fontainebleau-development-llc-ae5ad3e6.md",
+ "json": "graph/company/company-fontainebleau-development-llc-ae5ad3e6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-fontainebleau-development-llc-ae5ad3e6.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company-fontainebleau-development-llc",
+  "kind": "company",
+  "name": "Fontainebleau Development LLC",
+  "props": {
+   "note": "Florida LLC, Sunbiz Document# L18000260644, FEI 83-3330855; 2024 annual report: principal/mailing 19950 West Country Club Drive, 10th Floor, Aventura, FL 33180; RA CT Corporation System; Manager Jeffrey Soffer. Established Mar 2019 by Soffer's split from Turnberry Associates. Manager of FB FLL LLC (L23000178784) and JS Beach Road Investor LLC (L20000143776). Skyservice's Fontainebleau transaction was a purchase of interests / majority stake completed Dec 20, 2023 (party releases Oct 17 + Dec 20, 2023; AIN 'majority stake') — Lane A contradiction C4 RESOLVED: PitchBook's 'Acquired' is its own label; Fontainebleau Development retains an interest and the FLL FBO runs as a JV solely operated by Skyservice.",
+   "sources": [
+    "lanes/laneA-history-ownership.md facts 55-58"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1551",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "manager_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-fb-fll-llc",
+     "name": "FB FLL LLC",
+     "path": "graph/company/company-fb-fll-llc-369c0293.json",
+     "edge_id": "edge:196c2fead56b258da3cea3dd18b0a3201cef2f243c26e568694b68d1569a1a81",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00313",
+     "name": "abc_license_search",
+     "path": "graph/fact/e3/fact-vm16-lanea-00313-e31dcbfa.json",
+     "edge_id": "edge:ef6f4983ed5096c5f92ccf2313e99e443a42ad291c48cb23335a00f4ee84c8ac",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

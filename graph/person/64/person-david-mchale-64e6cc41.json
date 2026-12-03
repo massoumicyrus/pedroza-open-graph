@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:david-mchale",
+ "type": "person",
+ "name": "David Mchale",
+ "md": "graph/person/64/person-david-mchale-64e6cc41.md",
+ "json": "graph/person/64/person-david-mchale-64e6cc41.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/64/person-david-mchale-64e6cc41.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:david-mchale",
+  "kind": "person",
+  "name": "David Mchale",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10001",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:hotel-yountville-holdings-llc",
+     "name": "Hotel Yountville Holdings, LLC",
+     "path": "graph/organization/61/org-hotel-yountville-holdings-llc-619d52a3.json",
+     "edge_id": "edge:067d7d3c62a450f2b9bc73816c19e437a173288903343fbb03ce04dab5b39da3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:hotel-yountville-holdings-llc",
+     "name": "Hotel Yountville Holdings, LLC",
+     "path": "graph/organization/61/org-hotel-yountville-holdings-llc-619d52a3.json",
+     "edge_id": "edge:72be32a8be581d1c6e3f1f032b601d1c135fbbd9866840df521f33cc41944117",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01357",
+     "name": "registered_agent_of",
+     "path": "graph/fact/01/fact-eppl-01357-01cad4bc.json",
+     "edge_id": "edge:1a8fa0641ac4fff28ccf9230524ce78ab6350032ad7327d7a1372b5cacf919db",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01358",
+     "name": "member_of",
+     "path": "graph/fact/ab/fact-eppl-01358-abc3906c.json",
+     "edge_id": "edge:b1731c3a7ba23f16cf404360bf7ed08a7ca5b3e99d9f7fd99d786be3880a0d5a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01359",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/d2/fact-eppl-01359-d22293f5.json",
+     "edge_id": "edge:184abcf77ffce8e7314170173e0f3b02b449b6d4fce4fc01628bec62174c350f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1977",
+     "name": "registered_agent_of",
+     "path": "graph/fact/0f/fact-f-s1977-0fcee0df.json",
+     "edge_id": "edge:2754d5a3b138d2b442bded3f3451cd1e685f11802b733005cfbd6d4a78a7577c",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1978",
+     "name": "member_of",
+     "path": "graph/fact/6f/fact-f-s1978-6fa6166c.json",
+     "edge_id": "edge:cd794a0dee092bbffa566ae532411ec8812cca5b6da97c063f8f10b66bc809b6",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

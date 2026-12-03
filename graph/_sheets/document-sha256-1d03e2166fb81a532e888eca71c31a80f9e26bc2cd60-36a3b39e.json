@@ -1,0 +1,1439 @@
+{
+ "about_this_file": "Rows read from one spreadsheet tab. Each row is a source_observation (where it was read) joined to its source_value (the cell values). Row ids are the graph ids.",
+ "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+ "source": {
+  "id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+  "observed_at": "2026-11-16T10:46:43.255Z",
+  "original_bytes": 35271,
+  "original_sha256": "1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+  "provenance": [
+   {
+    "observed_at": "2026-11-16T10:46:43.255Z",
+    "sha256": "1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+    "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+   }
+  ],
+  "retrieval_state": "verified_original_bytes",
+  "source_system": "Legistar",
+  "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+  "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+  "title": "Official Legistar API response 1d03e2166fb8",
+  "type": "document",
+  "visibility": "public"
+ },
+ "rows": [
+  {
+   "row": null,
+   "id": "source_observation:legistar:capture:a68521d3209838a9a730f10a",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "event_id": 2306,
+    "fields": {
+     "client": "napa",
+     "count": 29,
+     "event_id": 2306,
+     "headers": {
+      "cache-control": "no-cache",
+      "content-length": "35271",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Mon, 16 Nov 2026 10:46:43 GMT",
+      "expires": "-1",
+      "granicusserver": "gasmp-legapi2",
+      "pragma": "no-cache",
+      "server": "Microsoft-IIS/10.0",
+      "x-aspnet-version": "4.0.30319",
+      "x-powered-by": "ASP.NET"
+     },
+     "observed_at": "2026-11-16T10:46:43.255Z",
+     "sha256": "1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+     "status": 200,
+     "url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+    },
+    "header_capture_status": "captured",
+    "interpretation": "One observed API retrieval and its retained response metadata. The body is the existing source document, not duplicated here. A capture is not a government decision or proof that a referenced record does not exist.",
+    "observed_at": "2026-11-16T10:46:43.255Z",
+    "original_bytes": 35271,
+    "original_sha256": "1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+    "provenance": [
+     {
+      "capture_file_sha256": "bcf16de3875f4187de7350330571787ab6c229bbde8ab6bde113fd172051b059",
+      "capture_locator": "line 829",
+      "capture_source_path": "/var/lib/misc-sheets/napa-decision-items-napa.jsonl",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "raw_document_ref": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+    "record_kind": "api_capture",
+    "retrieval_state": "original_body_hash_verified_and_linked",
+    "source_classification": {
+     "capture_source": "event_items_endpoint",
+     "endpoint_kind": "event_items",
+     "jurisdiction": "Napa County"
+    },
+    "source_kind": "event_items",
+    "source_record_id": "a68521d3209838a9a730f10a",
+    "source_system": "Legistar",
+    "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Legistar retrieval metadata: napa event_items 2026-11-16T10:46:43.255Z"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:607999",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaSequence": 1,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "55FA4D91-CB2D-4A0A-A7AC-12824F244386",
+     "EventItemId": 607999,
+     "EventItemLastModifiedUtc": "2026-09-22T14:19:35.36",
+     "EventItemMinutesSequence": 1,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFKEhI=",
+     "EventItemTitle": "GENERAL INFORMATION"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "GENERAL INFORMATION",
+    "provenance": [
+     {
+      "locator": "EventItemId=607999",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 607999,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "GENERAL INFORMATION"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608000",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaSequence": 2,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "D5E44FF1-2C60-4528-91E9-32DD98AD8713",
+     "EventItemId": 608000,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.39",
+     "EventItemMinutesSequence": 2,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIv+Y=",
+     "EventItemTitle": "All materials relating to an agenda item for an open session of a regular meeting of the Housing Commission which are provided to a majority or all of the members of the Commission by Commission members, staff or the public within 72 hours of but prior to the meeting will be available for public inspection, on and after at the time of such distribution, in the office of the Clerk of the Housing Commission, 1195 Third Street, Suite 305, Napa, California 94559, Monday through Friday, between the hours of 8:00 a.m. and 5:00 p.m., except for County holidays. Materials distributed to a majority or all of the members of the Commission at the meeting will be available for public inspection at the public meeting if prepared by the members of the Commission or\r\nCounty staff and after the public meeting if prepared by some other person. Availability of materials related to agenda items for public inspection does not include materials which are exempt from public disclosure under Government Code sections 6253.5, 6254, 6254.3, 6254.7, 6254.15, 6254.16, or 6254.22."
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "All materials relating to an agenda item for an open session of a regular meeting of the Housing Commission which are provided to a majority or all of the members of the Commission by Commission members, staff or the public within 72 hours of but prior to the meeting will be available for public inspection, on and after at the time of such distribution, in the office of the Clerk of the Housing Commission, 1195 Third Street, Suite 305, Napa, California 94559, Monday through Friday, between the hours of 8:00 a.m. and 5:00 p.m., except for County holidays. Materials distributed to a majority or all of the members of the Commission at the meeting will be available for public inspection at the public meeting if prepared by the members of the Commission or\r\nCounty staff and after the public meeting if prepared by some other person. Availability of materials related to agenda items for public inspection does not include materials which are exempt from public disclosure under Government Code sections 6253.5, 6254, 6254.3, 6254.7, 6254.15, 6254.16, or 6254.22.",
+    "provenance": [
+     {
+      "locator": "EventItemId=608000",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608000,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "All materials relating to an agenda item for an open session of a regular meeting of the Housing Commission which are provided to a majority or all of the members of the Commission by Commission members, staff or the public within 72 hours of but prior to the meeting will be available for public inspection, on and after at the time of such distribution, in the office of the Clerk of the Housing Commission, 1195 Third Street, Suite 305, Napa, California 94559, Monday through Friday, between the hours of 8:00 a.m. and 5:00 p.m., except for County holidays. Materials distributed to a majority or all of the members of the Commission at the meeting will be available for public inspection at the public meeting if prepared by the members of the Commission or\r\nCounty staff and after the public meeting if prepared by some other person. Availability of materials related to agenda items for public inspection does not include materials which are exempt from public disclosure under Government Code sections 6253.5, 6254, 6254.3, 6254.7, 6254.15, 6254.16, or 6254.22."
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608001",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaSequence": 3,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "FDD33FE1-080D-4957-A523-CF6DAF51F694",
+     "EventItemId": 608001,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.39",
+     "EventItemMinutesSequence": 3,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIv+g=",
+     "EventItemTitle": "How to Watch or Listen to the Napa County Housing Commission Meetings"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "How to Watch or Listen to the Napa County Housing Commission Meetings",
+    "provenance": [
+     {
+      "locator": "EventItemId=608001",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608001,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "How to Watch or Listen to the Napa County Housing Commission Meetings"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608002",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaSequence": 4,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "77153583-B58C-4508-950E-9EB660FFC346",
+     "EventItemId": 608002,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.39",
+     "EventItemMinutesSequence": 4,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIv+o=",
+     "EventItemTitle": "The Commission realizes that not all County residents have the same ways to stay engaged, so several alternatives are offered. Please watch or listen to the Housing Commission meeting in one of the following ways:"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "The Commission realizes that not all County residents have the same ways to stay engaged, so several alternatives are offered. Please watch or listen to the Housing Commission meeting in one of the following ways:",
+    "provenance": [
+     {
+      "locator": "EventItemId=608002",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608002,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "The Commission realizes that not all County residents have the same ways to stay engaged, so several alternatives are offered. Please watch or listen to the Housing Commission meeting in one of the following ways:"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608003",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "1.",
+     "EventItemAgendaSequence": 5,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "75C4DAB5-5538-4F80-B760-DFD5E89F2A79",
+     "EventItemId": 608003,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.39",
+     "EventItemMinutesSequence": 5,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIv+w=",
+     "EventItemTitle": "Attend in-person at the Board of Supervisors Chambers, 1195 Third Street, Napa, Suite 305; or"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "Attend in-person at the Board of Supervisors Chambers, 1195 Third Street, Napa, Suite 305; or",
+    "provenance": [
+     {
+      "locator": "EventItemId=608003",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608003,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Attend in-person at the Board of Supervisors Chambers, 1195 Third Street, Napa, Suite 305; or"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608004",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "2.",
+     "EventItemAgendaSequence": 6,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "A0DD6628-F417-4FF0-BA9A-22A514796152",
+     "EventItemId": 608004,
+     "EventItemLastModifiedUtc": "2026-09-10T22:31:53.807",
+     "EventItemMinutesSequence": 6,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFJMkk=",
+     "EventItemTitle": "Watch on Zoom via www.zoom.us/join (Meeting ID: 836 7194 5915 or listen on Zoom by calling 1-669-900-6833 (Meeting ID: 836 7194 5915)."
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "Watch on Zoom via www.zoom.us/join (Meeting ID: 836 7194 5915 or listen on Zoom by calling 1-669-900-6833 (Meeting ID: 836 7194 5915).",
+    "provenance": [
+     {
+      "locator": "EventItemId=608004",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608004,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Watch on Zoom via www.zoom.us/join (Meeting ID: 836 7194 5915 or listen on Zoom by calling 1-669-900-6833 (Meeting ID: 836 7194 5915)."
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608005",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaSequence": 7,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "9891F9B0-2D2C-4D95-8F6C-03C095582886",
+     "EventItemId": 608005,
+     "EventItemLastModifiedUtc": "2026-09-10T22:30:17.08",
+     "EventItemMinutesSequence": 7,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFJMf8=",
+     "EventItemTitle": "If you are unable to attend the meeting in person and wish to submit a comment, please do one of the following:"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "If you are unable to attend the meeting in person and wish to submit a comment, please do one of the following:",
+    "provenance": [
+     {
+      "locator": "EventItemId=608005",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608005,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "If you are unable to attend the meeting in person and wish to submit a comment, please do one of the following:"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608006",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "A.",
+     "EventItemAgendaSequence": 8,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "AFCC93BF-5AE6-4441-BED8-9E532F56232E",
+     "EventItemId": 608006,
+     "EventItemLastModifiedUtc": "2026-09-10T22:30:13.343",
+     "EventItemMinutesSequence": 8,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFJMfE=",
+     "EventItemTitle": "Join meeting via Zoom: www.zoom.us/join. Meeting ID 836 7194 5915, or listen on Zoom by calling 1-669-900-6833. Meeting ID 836 7194 5915. AND use the raise hand feature; or"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "Join meeting via Zoom: www.zoom.us/join. Meeting ID 836 7194 5915, or listen on Zoom by calling 1-669-900-6833. Meeting ID 836 7194 5915. AND use the raise hand feature; or",
+    "provenance": [
+     {
+      "locator": "EventItemId=608006",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608006,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Join meeting via Zoom: www.zoom.us/join. Meeting ID 836 7194 5915, or listen on Zoom by calling 1-669-900-6833. Meeting ID 836 7194 5915. AND use the raise hand feature; or"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608007",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "B.",
+     "EventItemAgendaSequence": 9,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "BE53127D-270E-408C-AA4A-0B7E5B3BC1AD",
+     "EventItemId": 608007,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.393",
+     "EventItemMinutesSequence": 9,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIv/Q=",
+     "EventItemTitle": "Email your comment to ncha@countyofnapa.org. Your comment will be shared with the members of the Housing Commission."
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "Email your comment to ncha@countyofnapa.org. Your comment will be shared with the members of the Housing Commission.",
+    "provenance": [
+     {
+      "locator": "EventItemId=608007",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608007,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Email your comment to ncha@countyofnapa.org. Your comment will be shared with the members of the Housing Commission."
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608008",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "1.",
+     "EventItemAgendaSequence": 10,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "C5C5F2AB-6465-4587-9D9D-311C6ECAC909",
+     "EventItemId": 608008,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.393",
+     "EventItemMinutesSequence": 10,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIv/Y=",
+     "EventItemTitle": "CALL TO ORDER; ROLL CALL"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "CALL TO ORDER; ROLL CALL",
+    "provenance": [
+     {
+      "locator": "EventItemId=608008",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608008,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "CALL TO ORDER; ROLL CALL"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608009",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "2.",
+     "EventItemAgendaSequence": 11,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "C28B1ADE-533B-4BFD-842B-74FD4330B368",
+     "EventItemId": 608009,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.397",
+     "EventItemMinutesSequence": 11,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIv/g=",
+     "EventItemTitle": "PUBLIC COMMENT"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "PUBLIC COMMENT",
+    "provenance": [
+     {
+      "locator": "EventItemId=608009",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608009,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "PUBLIC COMMENT"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608010",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "3.",
+     "EventItemAgendaSequence": 12,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "CC00BDCC-585A-4B49-BA4D-3EDF87E50DA0",
+     "EventItemId": 608010,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.397",
+     "EventItemMinutesSequence": 12,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIv/o=",
+     "EventItemTitle": "APPROVAL OF MINUTES"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "APPROVAL OF MINUTES",
+    "provenance": [
+     {
+      "locator": "EventItemId=608010",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608010,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "APPROVAL OF MINUTES"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608011",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "A.",
+     "EventItemAgendaSequence": 13,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "9BA7F993-5675-4FF5-82A5-DA5976210680",
+     "EventItemId": 608011,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.4",
+     "EventItemMatterAttachments": [
+      {
+       "MatterAttachmentAgiloftId": 0,
+       "MatterAttachmentFileName": "b80554c3-7b1d-4735-8535-2e1f0d4f98a4.pdf",
+       "MatterAttachmentGuid": "9FB2F636-BC91-46E6-A1F0-6FDE2CFC3CC4",
+       "MatterAttachmentHyperlink": "https://napa.legistar1.com/napa/attachments/b80554c3-7b1d-4735-8535-2e1f0d4f98a4.pdf",
+       "MatterAttachmentId": 27524,
+       "MatterAttachmentIsBoardLetter": false,
+       "MatterAttachmentIsHyperlink": false,
+       "MatterAttachmentIsMinuteOrder": false,
+       "MatterAttachmentIsSupportingDocument": false,
+       "MatterAttachmentLastModifiedUtc": "2026-09-04T21:25:06.383",
+       "MatterAttachmentMatterVersion": "0",
+       "MatterAttachmentName": "Minutes 08/2026",
+       "MatterAttachmentPrintWithReports": false,
+       "MatterAttachmentRowVersion": "AAAAAAFJOww=",
+       "MatterAttachmentShowOnInternetPage": true,
+       "MatterAttachmentSort": -2147483648
+      }
+     ],
+     "EventItemMatterFile": "26-1641",
+     "EventItemMatterGuid": "FE89E53D-F726-40EB-ABBA-DFDD29ADBA4E",
+     "EventItemMatterId": 15015,
+     "EventItemMatterStatus": "Agenda Ready",
+     "EventItemMatterType": "Minutes",
+     "EventItemMinutesSequence": 13,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIv/w=",
+     "EventItemTitle": "Approval of minutes for the meeting of August 26, 2026.",
+     "EventItemVersion": "1"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "matter_id": 15015,
+    "name": "Approval of minutes for the meeting of August 26, 2026.",
+    "provenance": [
+     {
+      "locator": "EventItemId=608011",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608011,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Approval of minutes for the meeting of August 26, 2026."
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608012",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "4.",
+     "EventItemAgendaSequence": 14,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "1423C8B8-2EC9-46C0-9DE6-55402527185A",
+     "EventItemId": 608012,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.4",
+     "EventItemMinutesSequence": 14,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIv/4=",
+     "EventItemTitle": "SET MATTERS OR PUBLIC HEARING ITEMS"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "SET MATTERS OR PUBLIC HEARING ITEMS",
+    "provenance": [
+     {
+      "locator": "EventItemId=608012",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608012,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "SET MATTERS OR PUBLIC HEARING ITEMS"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608013",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "5.",
+     "EventItemAgendaSequence": 15,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "CC53C5BF-BEA6-42B5-BA8F-D28F0ABFBA44",
+     "EventItemId": 608013,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.4",
+     "EventItemMinutesSequence": 15,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIwAE=",
+     "EventItemTitle": "CONSENT ITEMS"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "CONSENT ITEMS",
+    "provenance": [
+     {
+      "locator": "EventItemId=608013",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608013,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "CONSENT ITEMS"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608014",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "6.",
+     "EventItemAgendaSequence": 16,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "4883EBE9-2A0A-4486-BBC6-50F8A3C915F3",
+     "EventItemId": 608014,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.4",
+     "EventItemMinutesSequence": 16,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIwAM=",
+     "EventItemTitle": "MONTHLY REPORTS"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "MONTHLY REPORTS",
+    "provenance": [
+     {
+      "locator": "EventItemId=608014",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608014,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "MONTHLY REPORTS"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608015",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "A.",
+     "EventItemAgendaSequence": 17,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "4F7BCC67-00E8-4A0E-95FB-C4F409400022",
+     "EventItemId": 608015,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.4",
+     "EventItemMatterAttachments": [
+      {
+       "MatterAttachmentAgiloftId": 0,
+       "MatterAttachmentFileName": "d7440e7d-e414-44e6-b79e-ed0c2f9fcfd6.pdf",
+       "MatterAttachmentGuid": "889E08FB-6D17-4AE8-BB65-873DFEA0CA4B",
+       "MatterAttachmentHyperlink": "https://napa.legistar1.com/napa/attachments/d7440e7d-e414-44e6-b79e-ed0c2f9fcfd6.pdf",
+       "MatterAttachmentId": 27604,
+       "MatterAttachmentIsBoardLetter": false,
+       "MatterAttachmentIsHyperlink": false,
+       "MatterAttachmentIsMinuteOrder": false,
+       "MatterAttachmentIsSupportingDocument": false,
+       "MatterAttachmentLastModifiedUtc": "2026-09-10T15:42:06.007",
+       "MatterAttachmentMatterVersion": "0",
+       "MatterAttachmentName": "Occupancy Report 08/2026",
+       "MatterAttachmentPrintWithReports": false,
+       "MatterAttachmentRowVersion": "AAAAAAFJPCM=",
+       "MatterAttachmentShowOnInternetPage": true,
+       "MatterAttachmentSort": -2147483648
+      }
+     ],
+     "EventItemMatterFile": "26-1642",
+     "EventItemMatterGuid": "FD56B718-8426-4DBB-AB1F-90D930BCBEFE",
+     "EventItemMatterId": 15016,
+     "EventItemMatterStatus": "Agenda Ready",
+     "EventItemMatterType": "HC Monthly Reports",
+     "EventItemMinutesSequence": 17,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIwAU=",
+     "EventItemTitle": "Monthly Report from California Human Development Corporation (CHDC).",
+     "EventItemVersion": "1"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "matter_id": 15016,
+    "name": "Monthly Report from California Human Development Corporation (CHDC).",
+    "provenance": [
+     {
+      "locator": "EventItemId=608015",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608015,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Monthly Report from California Human Development Corporation (CHDC)."
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608016",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "B.",
+     "EventItemAgendaSequence": 18,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "AEA1A7AE-5AD1-454F-BBFA-4FF142BA08DC",
+     "EventItemId": 608016,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.403",
+     "EventItemMatterAttachments": [
+      {
+       "MatterAttachmentAgiloftId": 0,
+       "MatterAttachmentFileName": "32b118da-f7dd-4434-8105-6099d8ec3993.pdf",
+       "MatterAttachmentGuid": "2D9D7EE2-75B1-4FE1-AF75-8A1D3DE3A902",
+       "MatterAttachmentHyperlink": "https://napa.legistar1.com/napa/attachments/32b118da-f7dd-4434-8105-6099d8ec3993.pdf",
+       "MatterAttachmentId": 27478,
+       "MatterAttachmentIsBoardLetter": false,
+       "MatterAttachmentIsHyperlink": false,
+       "MatterAttachmentIsMinuteOrder": false,
+       "MatterAttachmentIsSupportingDocument": false,
+       "MatterAttachmentLastModifiedUtc": "2026-09-02T16:26:49.667",
+       "MatterAttachmentMatterVersion": "0",
+       "MatterAttachmentName": "AB 1890 Timeline",
+       "MatterAttachmentPrintWithReports": false,
+       "MatterAttachmentRowVersion": "AAAAAAFJO9U=",
+       "MatterAttachmentShowOnInternetPage": true,
+       "MatterAttachmentSort": -2147483648
+      }
+     ],
+     "EventItemMatterFile": "26-1643",
+     "EventItemMatterGuid": "9DAAC974-C990-4E8F-8E73-77FD0A9AE22A",
+     "EventItemMatterId": 15017,
+     "EventItemMatterStatus": "Agenda Ready",
+     "EventItemMatterType": "HC Monthly Reports",
+     "EventItemMinutesSequence": 18,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIwAc=",
+     "EventItemTitle": "Monthly report on the renewal process for the Joe Serna, Jr. Farmworker Housing Grant Program (Serna Grant). No action needed.",
+     "EventItemVersion": "1"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "matter_id": 15017,
+    "name": "Monthly report on the renewal process for the Joe Serna, Jr. Farmworker Housing Grant Program (Serna Grant). No action needed.",
+    "provenance": [
+     {
+      "locator": "EventItemId=608016",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608016,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Monthly report on the renewal process for the Joe Serna, Jr. Farmworker Housing Grant Program (Serna Grant). No action needed."
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608017",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "C.",
+     "EventItemAgendaSequence": 19,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "774C3DD3-8589-487B-A79D-6FE26BE12523",
+     "EventItemId": 608017,
+     "EventItemLastModifiedUtc": "2026-09-18T13:45:35.8",
+     "EventItemMatterAttachments": [
+      {
+       "MatterAttachmentAgiloftId": 0,
+       "MatterAttachmentFileName": "e6a8f972-0742-4302-9629-2d878cd2cc88.pdf",
+       "MatterAttachmentGuid": "780708B1-96EC-4684-B388-020D2FE65B62",
+       "MatterAttachmentHyperlink": "https://napa.legistar1.com/napa/attachments/e6a8f972-0742-4302-9629-2d878cd2cc88.pdf",
+       "MatterAttachmentId": 27610,
+       "MatterAttachmentIsBoardLetter": false,
+       "MatterAttachmentIsHyperlink": false,
+       "MatterAttachmentIsMinuteOrder": false,
+       "MatterAttachmentIsSupportingDocument": false,
+       "MatterAttachmentLastModifiedUtc": "2026-09-10T22:24:12.85",
+       "MatterAttachmentMatterVersion": "0",
+       "MatterAttachmentName": "CIP List",
+       "MatterAttachmentPrintWithReports": false,
+       "MatterAttachmentRowVersion": "AAAAAAFJ4js=",
+       "MatterAttachmentShowOnInternetPage": true,
+       "MatterAttachmentSort": -2147483648
+      }
+     ],
+     "EventItemMatterFile": "26-1644",
+     "EventItemMatterGuid": "E4D45A26-6461-4CF2-B609-910BD55C3040",
+     "EventItemMatterId": 15018,
+     "EventItemMatterStatus": "Agenda Ready",
+     "EventItemMatterType": "HC Monthly Reports",
+     "EventItemMinutesSequence": 19,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFJ4fw=",
+     "EventItemTitle": "Monthly report on capital improvement projects. For discussion only, no action needed.",
+     "EventItemVersion": "1"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "matter_id": 15018,
+    "name": "Monthly report on capital improvement projects. For discussion only, no action needed.",
+    "provenance": [
+     {
+      "locator": "EventItemId=608017",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608017,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Monthly report on capital improvement projects. For discussion only, no action needed."
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608018",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "D.",
+     "EventItemAgendaSequence": 20,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "7F61AB24-B7B7-4D37-94FB-CC1FDC9F8858",
+     "EventItemId": 608018,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.403",
+     "EventItemMatterFile": "26-1645",
+     "EventItemMatterGuid": "0D0C426F-4F05-46A6-A7FC-C14ECFE9F4E9",
+     "EventItemMatterId": 15019,
+     "EventItemMatterStatus": "Agenda Ready",
+     "EventItemMatterType": "HC Monthly Reports",
+     "EventItemMinutesSequence": 20,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIwAs=",
+     "EventItemTitle": "Receive an update from the Female Farmworker Housing Ad Hoc Subcommittee.",
+     "EventItemVersion": "1"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "matter_id": 15019,
+    "name": "Receive an update from the Female Farmworker Housing Ad Hoc Subcommittee.",
+    "provenance": [
+     {
+      "locator": "EventItemId=608018",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608018,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Receive an update from the Female Farmworker Housing Ad Hoc Subcommittee."
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608019",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "7.",
+     "EventItemAgendaSequence": 21,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "49EFB10D-FC54-4FD9-AA28-8462A65EF038",
+     "EventItemId": 608019,
+     "EventItemLastModifiedUtc": "2026-09-10T22:31:20.137",
+     "EventItemMinutesSequence": 21,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFJMjc=",
+     "EventItemTitle": "ADMINISTRATIVE ITEMS"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "ADMINISTRATIVE ITEMS",
+    "provenance": [
+     {
+      "locator": "EventItemId=608019",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608019,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "ADMINISTRATIVE ITEMS"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608020",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "8.",
+     "EventItemAgendaSequence": 22,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "57CC3988-F52B-44DA-80AA-911EA544ADB2",
+     "EventItemId": 608020,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.403",
+     "EventItemMinutesSequence": 22,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIwA8=",
+     "EventItemTitle": "EXECUTIVE DIRECTOR REPORT"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "EXECUTIVE DIRECTOR REPORT",
+    "provenance": [
+     {
+      "locator": "EventItemId=608020",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608020,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "EXECUTIVE DIRECTOR REPORT"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608021",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "9.",
+     "EventItemAgendaSequence": 23,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "05E01FB6-798E-433A-B19D-7B3A67CBF6EC",
+     "EventItemId": 608021,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.407",
+     "EventItemMinutesSequence": 23,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIwBE=",
+     "EventItemTitle": "COMMISSIONER COMMENTS AND DIRECTION TO STAFF"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "COMMISSIONER COMMENTS AND DIRECTION TO STAFF",
+    "provenance": [
+     {
+      "locator": "EventItemId=608021",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608021,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "COMMISSIONER COMMENTS AND DIRECTION TO STAFF"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608022",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaSequence": 24,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "45EF6C7E-03D0-4FF9-B92F-A2C2101851E3",
+     "EventItemId": 608022,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.407",
+     "EventItemMinutesSequence": 24,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIwBM=",
+     "EventItemTitle": "During this item, the Commission may, upon affirmative vote, direct Staff to investigate or research matters\r\nand report back on those matters deemed appropriate by the Commission."
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "During this item, the Commission may, upon affirmative vote, direct Staff to investigate or research matters\r\nand report back on those matters deemed appropriate by the Commission.",
+    "provenance": [
+     {
+      "locator": "EventItemId=608022",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608022,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "During this item, the Commission may, upon affirmative vote, direct Staff to investigate or research matters\r\nand report back on those matters deemed appropriate by the Commission."
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608023",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "10.",
+     "EventItemAgendaSequence": 25,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "46103893-9F21-4C13-A4FD-7590229C984A",
+     "EventItemId": 608023,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.407",
+     "EventItemMinutesSequence": 25,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIwBU=",
+     "EventItemTitle": "FUTURE AGENDA ITEMS"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "FUTURE AGENDA ITEMS",
+    "provenance": [
+     {
+      "locator": "EventItemId=608023",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608023,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "FUTURE AGENDA ITEMS"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608024",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaNumber": "11.",
+     "EventItemAgendaSequence": 26,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "524EB2B0-0F9D-41B0-A448-9CF1454EF7CC",
+     "EventItemId": 608024,
+     "EventItemLastModifiedUtc": "2026-09-04T22:30:11.41",
+     "EventItemMinutesSequence": 26,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFIwBc=",
+     "EventItemTitle": "ADJOURN"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "ADJOURN",
+    "provenance": [
+     {
+      "locator": "EventItemId=608024",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608024,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "ADJOURN"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608025",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaSequence": 27,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "45F26B79-3237-4BEE-A0CC-FC1821BE9F66",
+     "EventItemId": 608025,
+     "EventItemLastModifiedUtc": "2026-09-10T22:30:47.07",
+     "EventItemMinutesSequence": 27,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFJMg0=",
+     "EventItemTitle": "I HEREBY CERTIFY THAT THE AGENDA FOR THE ABOVE STATED MEETING WAS POSTED AT A LOCATION FREELY ACCESSIBLE TO MEMBERS OF THE PUBLIC AT THE NAPA COUNTY ADMINISTRATIVE BUILDING, 1195 THIRD STREET, NAPA, CALIFORNIA ON SEPTEMBER 18, 2026 BY 5:00 P.M. A HARDCOPY SIGNED VERSION OF THE CERTIFICATE IS ON FILE WITH THE CLERK OF THE COMMISSION AND AVAILABLE FOR PUBLIC INSPECTION."
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "I HEREBY CERTIFY THAT THE AGENDA FOR THE ABOVE STATED MEETING WAS POSTED AT A LOCATION FREELY ACCESSIBLE TO MEMBERS OF THE PUBLIC AT THE NAPA COUNTY ADMINISTRATIVE BUILDING, 1195 THIRD STREET, NAPA, CALIFORNIA ON SEPTEMBER 18, 2026 BY 5:00 P.M. A HARDCOPY SIGNED VERSION OF THE CERTIFICATE IS ON FILE WITH THE CLERK OF THE COMMISSION AND AVAILABLE FOR PUBLIC INSPECTION.",
+    "provenance": [
+     {
+      "locator": "EventItemId=608025",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608025,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "I HEREBY CERTIFY THAT THE AGENDA FOR THE ABOVE STATED MEETING WAS POSTED AT A LOCATION FREELY ACCESSIBLE TO MEMBERS OF THE PUBLIC AT THE NAPA COUNTY ADMINISTRATIVE BUILDING, 1195 THIRD STREET, NAPA, CALIFORNIA ON SEPTEMBER 18, 2026 BY 5:00 P.M. A HARDCOPY SIGNED VERSION OF THE CERTIFICATE IS ON FILE WITH THE CLERK OF THE COMMISSION AND AVAILABLE FOR PUBLIC INSPECTION."
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608026",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaSequence": 28,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "B086D3A0-7F8A-4EE7-868B-B6D8B67AAE5F",
+     "EventItemId": 608026,
+     "EventItemLastModifiedUtc": "2026-09-10T22:31:04.043",
+     "EventItemMinutesSequence": 28,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFJMhs=",
+     "EventItemTitle": "Scott Wagner (By e-signature)\r\n"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "Scott Wagner (By e-signature)\r\n",
+    "provenance": [
+     {
+      "locator": "EventItemId=608026",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608026,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Scott Wagner (By e-signature)\r\n"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:event_item:608027",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "date": "2026-09-23T00:00:00",
+    "event_id": 2306,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemAgendaSequence": 29,
+     "EventItemConsent": 0,
+     "EventItemEventId": 2306,
+     "EventItemFlagExtra": 0,
+     "EventItemGuid": "FEF9933B-B3B5-4DEC-B569-E375ACFDF6A6",
+     "EventItemId": 608027,
+     "EventItemLastModifiedUtc": "2026-09-10T22:31:17.183",
+     "EventItemMinutesSequence": 29,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAFJMik=",
+     "EventItemTitle": "SCOTT WAGNER, Secretary of the Commission"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "SCOTT WAGNER, Secretary of the Commission",
+    "provenance": [
+     {
+      "locator": "EventItemId=608027",
+      "observed_at": "2026-11-16T10:46:43.255Z",
+      "source_id": "document:sha256:1d03e2166fb81a532e888eca71c31a80f9e26bc2cd60fa2c7156b7dd3b0bde9c",
+      "source_url": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 608027,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Events/2306/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "SCOTT WAGNER, Secretary of the Commission"
+   }
+  }
+ ]
+}

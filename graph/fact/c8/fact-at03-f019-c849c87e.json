@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT03-F019",
+ "type": "fact",
+ "name": "ucc_financing_statement",
+ "md": "graph/fact/c8/fact-at03-f019-c849c87e.md",
+ "json": "graph/fact/c8/fact-at03-f019-c849c87e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c8/fact-at03-f019-c849c87e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:AT03-F019",
+  "name": "ucc_financing_statement",
+  "observed_at": "2012-01-09",
+  "predicate": "ucc_financing_statement",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29955",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "UCC filing 127296864499: secured party UMPQUA BANK (Roseburg, OR); status Lapsed; filed 2012-01-09; lapse 2022-01-09",
+  "src": "CA Secretary of State UCC portal debtor-name search, bizfileonline.sos.ca.gov/search/ucc, run 2026-11-10 (portal: documents processed through 2026-11-05; free, no login; portal states its data is not a complete or certified record)",
+  "subject": "org:read-real-estate-ii-llc",
+  "text": "UCC filing 127296864499: secured party UMPQUA BANK (Roseburg, OR); status Lapsed; filed 2012-01-09; lapse 2022-01-09",
+  "type": "fact",
+  "value": {
+   "date": "2012-01-09",
+   "grade": "PRIMARY",
+   "id": "AT03-F019",
+   "object": "UCC filing 127296864499: secured party UMPQUA BANK (Roseburg, OR); status Lapsed; filed 2012-01-09; lapse 2022-01-09",
+   "predicate": "ucc_financing_statement",
+   "source": "CA Secretary of State UCC portal debtor-name search, bizfileonline.sos.ca.gov/search/ucc, run 2026-11-10 (portal: documents processed through 2026-11-05; free, no login; portal states its data is not a complete or certified record)",
+   "subject": "org:read-real-estate-ii-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:read-real-estate-ii-llc",
+     "name": "Read Real Estate II LLC (Berkeley, CA)",
+     "path": "graph/company/org-read-real-estate-ii-llc-dd1cbff8.json",
+     "edge_id": "edge:78ccf621e213b888706082dce65368cc18c6c3ef0c25f83bc2101fb88b92296e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1197",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/c7/fact-eorg-1197-c71ebee5.md",
+ "json": "graph/fact/c7/fact-eorg-1197-c71ebee5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c7/fact-eorg-1197-c71ebee5.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1197",
+  "name": "entity_type",
+  "observed_at": "2018-04-16",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5807",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Corporation",
+  "src": "https://www.bizapedia.com/atlantic-aviation-fbo-inc.html | objects.jsonl id=company-atlantic-aviation-fbo-inc props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company-atlantic-aviation-fbo-inc",
+  "text": "Corporation",
+  "type": "fact",
+  "value": {
+   "date": "2018-04-16",
+   "grade": "LEAD",
+   "id": "EORG-1197",
+   "object": "Corporation",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/atlantic-aviation-fbo-inc.html | objects.jsonl id=company-atlantic-aviation-fbo-inc props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company-atlantic-aviation-fbo-inc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-atlantic-aviation-fbo-inc",
+     "name": "Atlantic Aviation FBO, Inc. (guarantor, Atlantic lease)",
+     "path": "graph/company/company-atlantic-aviation-fbo-inc-1d9fec99.json",
+     "edge_id": "edge:3658cf2cf1141aadb9aee2768fdb24f31ebbd059ebd9ceae1e96059baff832ef",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

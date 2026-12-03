@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:napa-county:Murray-CountyDecisionGaps",
+ "type": "public_records_request",
+ "name": "Public Records Act Request — County extension decision support and filed recusals [Murray-CountyDecisionGaps]",
+ "md": "graph/public_records_request/request-napa-county-murray-countydecisiongaps-3a1881ea.md",
+ "json": "graph/public_records_request/request-napa-county-murray-countydecisiongaps-3a1881ea.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-napa-county-murray-countydecisiongaps-3a1881ea.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "Napa County",
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-16T07:52:42.587Z",
+  "events": [
+   {
+    "at": "2026-11-14T00:09:27.000Z",
+    "correspondence_id": "correspondence:gmail:1a1d7633c26de80a",
+    "source_id": "gmail:secondary:1a1d7633c26de80a",
+    "type": "outbound_message"
+   }
+  ],
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:54:43.725Z",
+    "previous_hash": "63041e54166de19263f9adfc7202e85585b38d76b12767f60ff89f5494dbed79",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:05:56.810Z",
+    "previous_hash": "72275482352b2875e95338f63334e2ce1a7260f6980d2704bfd8da9ac42cb3c6",
+    "reason": "Complete the self-explaining owner request and agency request register."
+   }
+  ],
+  "id": "request:napa-county:Murray-CountyDecisionGaps",
+  "latest_observed_state": "Sent — provider message observed; agency case number not evidenced",
+  "latest_status_at": "2026-11-14T00:09:27.000Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a1d7633c26de80a",
+  "latest_status_evidence_ids": [],
+  "original_text": [
+   {
+    "correspondence_id": "correspondence:gmail:1a1d7633c26de80a",
+    "source_id": "correspondence:gmail:1a1d7633c26de80a",
+    "verification": "Sent or received CC provider message observed; public_text is a privacy-filtered transcription"
+   }
+  ],
+  "provenance": [
+   {
+    "locator": "Observed sent message or agency receipt; source correspondence linked separately",
+    "source_id": "correspondence:gmail:1a1d7633c26de80a"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1d7633c26de80a",
+    "evidence_status": "source_reported",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "released_document_ids": [],
+  "request_label_kind": "requester_reference_not_agency_number",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_status": "original_sent_text_available",
+  "status_reconciled_at": "2026-11-16T07:54:43.532Z",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1d7633c26de80a"
+  ],
+  "submission_state": "sent_message_verified",
+  "title": "Public Records Act Request — County extension decision support and filed recusals [Murray-CountyDecisionGaps]",
+  "tracking_id": "Murray-CountyDecisionGaps",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:a21ac0d0bbd2d4d9f6d6ef0c67cfcbdfbc21790c596d499cd497b175058561dd",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1d7633c26de80a",
+     "name": "Public Records Act Request — County extension decision support and filed recusals [Murray-CountyDecisionGaps]",
+     "path": "graph/outbound_message/correspondence-gmail-1a1d7633c26de80a-89734da1.json",
+     "edge_id": "edge:5e17794bdfe9490bff581e3b6e034b4e9c9eec56ae4acb4d13b232be83f21441",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:c94d145771662b44cb66e1b9ba28ac11fca63fbc7f82a75d0e13d7732806d062",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

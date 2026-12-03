@@ -1,0 +1,77 @@
+# matter, group 2b
+
+73 objects.
+
+- [8:00 AM](matter-2019-09-17-9a-21354bb6-2b73ca5c.md) `matter:2019-09-17-9a-21354bb6`
+- [9:00 AM](matter-2020-05-12-9b-052f2417-2bde50ec.md) `matter:2020-05-12-9b-052f2417`
+- [9:30 AM](matter-2019-05-21-9c-3c6bb6bb-2b0bd074.md) `matter:2019-05-21-9c-3c6bb6bb`
+- [Adopt a Resolution approving revisions to the Clerk of the Board and Public Works retention schedules in Section 40 of the County Policy Manual effective August](matter-2024-08-20-24-1352-a4683ea9-2bfca90f.md) `matter:2024-08-20-24-1352-a4683ea9`
+- [Adopt a Resolution to amend the Departmental Allocation List for the Planning, Building, and Environmental Services Department. (Fiscal Impact: $20,737 annual e](matter-2024-01-23-24-63-aecffd47-2b82834b.md) `matter:2024-01-23-24-63-aecffd47`
+- [Adopt a Resolution to authorize submission of a Program Supplement Agreement to Caltrans and related actions to secure and implement Federal Grant Funding; appr](matter-2024-09-10-24-1468-928caa8c-2b984ea7.md) `matter:2024-09-10-24-1468-928caa8c`
+- [Adopt a Resolution to rename the Mental Health Board to become the Behavioral Health Board (BHB), amend bylaws, and adjust membership to consolidate the Advisor](matter-2024-03-12-24-355-079805d6-2b52b85a.md) `matter:2024-03-12-24-355-079805d6`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests adoption of a resolution providing for the following: 1. Accept the Engineer’s Report for the ](matter-2021-05-04-21-114-a57a2b14-2babf285.md) `matter:2021-05-04-21-114-a57a2b14`
+- [Auditor-Controller requests the Board to accept and instruct the Clerk of the Board to file the quarterly report of donations received for the quarter ended Mar](matter-2023-05-16-23-0701-40dd149c-2b8c77fe.md) `matter:2023-05-16-23-0701-40dd149c`
+- [Auditor-Controller to provide a general overview of governmental fund accounting concepts, including cash flow management for capital projects and budgeting. Au](matter-2017-05-09-10c-c4f17eac-2b93d9b8.md) `matter:2017-05-09-10c-c4f17eac`
+- [CALIFORNIA INTEGRATED WASTE MANAGEMENT ACT DISCUSSION AND POSSIBLE ACTION: Staff to provide an update on the status of activities relevant to the Act.](matter-2024-12-16-24-2046-7918b708-2b07c902.md) `matter:2024-12-16-24-2046-7918b708`
+- [Chief Information Officer and Sheriff request approval of Budget Transfer No. ITS001 increasing appropriations in the Information Technology Services budget in ](matter-2016-01-05-6h-98a06a70-2b27a0c5.md) `matter:2016-01-05-6h-98a06a70`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Agreement No. 230032B with the County of Yuba at the rate of $4,500/month p](matter-2022-06-07-22-1169-52aa50b3-2b45aca0.md) `matter:2022-06-07-22-1169-52aa50b3`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION](matter-2020-10-06-15a-72b58250-2bcee97b.md) `matter:2020-10-06-15a-72b58250`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Potential initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (2 matters)](matter-2022-09-27-22-1806-fd6741ae-2bd25178.md) `matter:2022-09-27-22-1806-fd6741ae`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2019-12-10-15b-cfee499e-2bc18835.md) `matter:2019-12-10-15b-cfee499e`
+- [County Executive Officer requests adoption of a resolution approving the reissuance of loans to the Napa Berryessa Resort Improvement District (NBRID) from the ](matter-2016-06-21-6tt-da465739-2b526bc3.md) `matter:2016-06-21-6tt-da465739`
+- [County Executive Officer requests approval of the Fiscal Year 2022-23 Budget Policies and Budget Calendar.](matter-2022-01-11-21-1354-228b063a-2b2649d2.md) `matter:2022-01-11-21-1354-228b063a`
+- [County Executive Officer requests the appointment of Orion Taraban to represent Family Member of a Consumer to the Napa County Mental Health Board (MHB) with th](matter-2022-04-05-22-653-5888c0f6-2bb4c4d3.md) `matter:2022-04-05-22-653-5888c0f6`
+- [County Executive Officer requests the Board authorize (4/5 vote required): 1. A Budget Adjustment increasing the General Fund Transfer Out (1050000-56100) by $2](matter-2023-09-12-23-1526-1b4efb08-2b0151ca.md) `matter:2023-09-12-23-1526-1b4efb08`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 3 to Agreement No. 180001B with C](matter-2023-05-16-23-0605-f3799b56-2bc1d652.md) `matter:2023-05-16-23-0605-f3799b56`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-21-6j-564cc71e-2bd395a3.md) `matter:2016-06-21-6j-564cc71e`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-21-6p-9e60e5e7-2b449f62.md) `matter:2016-06-21-6p-9e60e5e7`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-09-6f-dbf29848-2b139f9a.md) `matter:2016-08-09-6f-dbf29848`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 6 to Agreement No.](matter-2015-08-25-6f-ca7087f8-2bb68e43.md) `matter:2015-08-25-6f-ca7087f8`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the](matter-2016-05-24-11b-59c87285-2b9b8726.md) `matter:2016-05-24-11b-59c87285`
+- [Director of Housing and Intergovernmental Affairs requests discussion and possible direction on the development of a permanent family farm worker facility as re](matter-2016-08-30-10b-861f0e5c-2b5e1a9c.md) `matter:2016-08-30-10b-861f0e5c`
+- [Director of Human Resources and Chief Information Officer request adoption of a resolution, as follows, effective December 4, 2018, with no increase to full-tim](matter-2018-12-04-6p-85bc6379-2b7421a7.md) `matter:2018-12-04-6p-85bc6379`
+- [Director of Human Resources, Director of Public Works, and Director of Corrections request adoption of a resolution amending the Departmental Allocation Lists f](matter-2015-03-17-6e-acc56a11-2b084484.md) `matter:2015-03-17-6e-acc56a11`
+- [Director of Planning, Building and Environmental Services requests acceptance of the annual report regarding the status of the Napa County General Plan and prog](matter-2022-03-22-22-473-7634aae5-2bc55db8.md) `matter:2022-03-22-22-473-7634aae5`
+- [Director of Public Works and County Executive Officer request that the Board review the status of the "Napa County HOJ Emergency Freight Elevator Repair, PW 16-](matter-2016-09-13-6e-16e597f8-2b718320.md) `matter:2016-09-13-6e-16e597f8`
+- [Director of Public Works requests acceptance of a donation of a sign in honor of the 50th anniversary of the Ag Preserve from the Jack L. Davies Napa Valley Agr](matter-2018-10-23-3a-1945a5c8-2b3b8be9.md) `matter:2018-10-23-3a-1945a5c8`
+- [Director of Public Works requests approval of and authorization for the Chair to sign a Correction Grant Deed to remedy an incorrect reference within a Grant De](matter-2021-09-28-21-866-6fc55475-2b661716.md) `matter:2021-09-28-21-866-6fc55475`
+- [Director of Public Works requests the following: Award of the contract for the "County Wide Road Striping Project Phase 2," RDS 21-03, to Central Striping Servi](matter-2020-09-15-6i-a069dde1-2b32a1e7.md) `matter:2020-09-15-6i-a069dde1`
+- [District Engineer requests the following actions regarding a loan renewal for $869,000 from Napa County: 1. Adoption of a resolution to validate the loan renewa](matter-2022-05-17-22-916-54c0014a-2bb6120c.md) `matter:2022-05-17-22-916-54c0014a`
+- [District Manager requests adoption of a resolution approving the filing of a grant application for the acquisition phase of the Napa River Estuary Enhancement a](matter-2022-12-06-22-2078-0f590fe1-2b8913f2.md) `matter:2022-12-06-22-2078-0f590fe1`
+- [FUTURE AGENDA ITEMS DISCUSSION ITEM: Discussion of any items Board members wish to have addressed at a future meeting date.](matter-2024-10-21-24-1765-6ecaccdb-2b4a53fa.md) `matter:2024-10-21-24-1765-6ecaccdb`
+- [Implementation of short term State Disability Insurance for AMP and Unrepresented Management Staff](matter-2013-12-03-hist-9910-bcac992b-2b5af7a6.md) `matter:2013-12-03-hist-9910-bcac992b`
+- [Interim County Executive Officer requests appointment of the Kevin Twohey to serve on the Emergency Medical Care Committee (EMCC) with the term of office to com](matter-2023-04-04-23-0536-490d3c40-2b3d2833.md) `matter:2023-04-04-23-0536-490d3c40`
+- [Interim County Executive Officer, acting as the Director of Emergency Services, requests adoption of a Resolution continuing the State of Local Emergency due to](matter-2023-04-04-23-0475-1db9d1c8-2be196da.md) `matter:2023-04-04-23-0475-1db9d1c8`
+- [Interim County Executive Officer, acting as the Director of Emergency Services, requests adoption of a Resolution continuing the State of Local Emergency due to](matter-2023-05-16-23-0717-ce69744f-2b8b08f2.md) `matter:2023-05-16-23-0717-ce69744f`
+- [matter:2012-12-18-hist-8208-a4376139](matter-2012-12-18-hist-8208-a4376139-2b1a136f.md) `matter:2012-12-18-hist-8208-a4376139`
+- [matter:2015-04-07-6l-7abbc6b8](matter-2015-04-07-6l-7abbc6b8-2b02b302.md) `matter:2015-04-07-6l-7abbc6b8`
+- [matter:2015-08-11-6p-6fb22a24](matter-2015-08-11-6p-6fb22a24-2b098527.md) `matter:2015-08-11-6p-6fb22a24`
+- [matter:2017-05-09-6T](matter-2017-05-09-6t-2b96223f.md) `matter:2017-05-09-6T`
+- [matter:2017-08-01-6O](matter-2017-08-01-6o-2b5e1d21.md) `matter:2017-08-01-6O`
+- [matter:2017-09-12-6R](matter-2017-09-12-6r-2bf0e0ce.md) `matter:2017-09-12-6R`
+- [matter:2018-01-09-6M](matter-2018-01-09-6m-2b821aaa.md) `matter:2018-01-09-6M`
+- [matter:2018-04-24-10B](matter-2018-04-24-10b-2b30495e.md) `matter:2018-04-24-10B`
+- [matter:2018-06-05-6E](matter-2018-06-05-6e-2b229020.md) `matter:2018-06-05-6E`
+- [matter:2018-11-13-6H](matter-2018-11-13-6h-2bcc7dc4.md) `matter:2018-11-13-6H`
+- [matter:2019-05-21-6X](matter-2019-05-21-6x-2b8fcaa7.md) `matter:2019-05-21-6X`
+- [matter:2019-06-04-6U](matter-2019-06-04-6u-2bb5fa06.md) `matter:2019-06-04-6U`
+- [matter:2019-11-12-6X](matter-2019-11-12-6x-2b79edd4.md) `matter:2019-11-12-6X`
+- [matter:2019-11-19-6O](matter-2019-11-19-6o-2be09f85.md) `matter:2019-11-19-6O`
+- [matter:2020-01-28-9B](matter-2020-01-28-9b-2b04b0e8.md) `matter:2020-01-28-9B`
+- [matter:2020-06-09-6J](matter-2020-06-09-6j-2b8299f8.md) `matter:2020-06-09-6J`
+- [matter:2020-08-18-6Q](matter-2020-08-18-6q-2b6d54e9.md) `matter:2020-08-18-6Q`
+- [matter:2020-09-01-6E](matter-2020-09-01-6e-2b8f4f20.md) `matter:2020-09-01-6E`
+- [matter:2020-10-20-6R](matter-2020-10-20-6r-2b1ddb3c.md) `matter:2020-10-20-6R`
+- [matter:2020-11-17-6M](matter-2020-11-17-6m-2b1e5d78.md) `matter:2020-11-17-6M`
+- [matter:2021-10-05-21-919-5a5e1944](matter-2021-10-05-21-919-5a5e1944-2bf34794.md) `matter:2021-10-05-21-919-5a5e1944`
+- [matter:2022-04-19-22-743-64e73490](matter-2022-04-19-22-743-64e73490-2b6a86af.md) `matter:2022-04-19-22-743-64e73490`
+- [matter:2023-02-28-23-0211-c2d350db](matter-2023-02-28-23-0211-c2d350db-2bf500e4.md) `matter:2023-02-28-23-0211-c2d350db`
+- [matter:2023-06-13-23-1010-163a3be9](matter-2023-06-13-23-1010-163a3be9-2b3132da.md) `matter:2023-06-13-23-1010-163a3be9`
+- [matter:2024-12-17-24-2092](matter-2024-12-17-24-2092-2b8484cc.md) `matter:2024-12-17-24-2092`
+- [Presentation by the Health and Human Services Agency Director, Howard Himes, and Health Officer, Dr. Karen Smith, on the status of the healthplan provided to Co](matter-2015-01-27-9c-fb4894f9-2bf0eb6a.md) `matter:2015-01-27-9c-fb4894f9`
+- [Presentation of a proclamation to Michele Grupe, Executive Director of Cope Family Center and Co-Chair of the Napa County Child Abuse Prevention Council (CAPC) ](matter-2018-03-20-4a-641ac3db-2bcd2a77.md) `matter:2018-03-20-4a-641ac3db`
+- [Presentation of a proclamation to Michele Grupe, Executive Director of Cope Family Center and Co-Chair of the Napa County Child Abuse Prevention Council (CAPC) ](matter-2019-04-09-4a-357117e2-2bf9af63.md) `matter:2019-04-09-4a-357117e2`
+- [Presentation of a proclamation to Napa County elementary school student Ryan Kyote. (Supervisor Ramos)](matter-2019-10-22-4a-f854bcac-2b43dc07.md) `matter:2019-10-22-4a-f854bcac`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title:](matter-2016-09-20-15a-6dd2ebba-2b428120.md) `matter:2016-09-20-15a-6dd2ebba`
+- [Second reading and adoption of an ordinance amending Chapter 2.80 to authorize the County Health Officer to declare public health emergencies.](matter-2016-09-20-6l-8f46fd76-2b265b71.md) `matter:2016-09-20-6l-8f46fd76`
+- [SUPPLEMENTAL ITEM Director of Housing and Homeless Services and County Executive Officer request discussion and direction regarding a proposal by Burbank Housin](matter-2021-10-19-21-1083-8928ec4c-2beda16c.md) `matter:2021-10-19-21-1083-8928ec4c`

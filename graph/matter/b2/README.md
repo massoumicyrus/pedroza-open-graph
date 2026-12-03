@@ -1,0 +1,57 @@
+# matter, group b2
+
+53 objects.
+
+- [Approve a Budget Amendment for the Planning, Building, and Environmental Services (PBES) Workstation Project (Fiscal Impact: $140,000 Expense; General Fund; Dis](matter-2024-06-25-24-979-615af945-b27fcaec.md) `matter:2024-06-25-24-979-615af945`
+- [Approve and authorize Amendment No. 5 to Revenue Agreement No. 170880B with the Town of Yountville for the term of July 1, 2024 to June 30, 2025, with an automa](matter-2024-06-04-24-819-134481f0-b2ee201d.md) `matter:2024-06-04-24-819-134481f0`
+- [Clerk of the Board requests approval of minutes from the following meetings: Special Meeting of Tuesday, March 2, 2021; Special Meeting of Thursday, March 4, 20](matter-2021-10-05-21-981-08d2c93a-b29fddde.md) `matter:2021-10-05-21-981-08d2c93a`
+- [Clerk of the Board requests approval of minutes from the following regular and special meetings: July 27, 2021, August 10, 2021, August 17, 2021, October 05, 20](matter-2022-03-01-22-356-a352a6f7-b273a111.md) `matter:2022-03-01-22-356-a352a6f7`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 case) Closed session held.](matter-2017-06-20-15c-592dda68-b25f7d5b.md) `matter:2017-06-20-15c-592dda68`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (One case) Closed ](matter-2016-04-05-15b-d71a4c1e-b27edd9f.md) `matter:2016-04-05-15b-d71a4c1e`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: Napa County v. PG&E Corporation et al., Napa County Superior](matter-2018-12-04-15c-d09b3983-b28ec2f5.md) `matter:2018-12-04-15c-d09b3983`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2022-01-11-x-6d082f11-b26afdde.md) `matter:2022-01-11-x-6d082f11`
+- [County Executive Officer requests the following: 1. Receive a presentation from Danielle Schmitz, Napa Valley Transportation Agency, on the State Route (SR) 37 ](matter-2016-12-20-9g-e09ca972-b2b6b175.md) `matter:2016-12-20-9g-e09ca972`
+- [Director of Health and Human Services Agency (HHSA) requests adoption of a Resolution amending the Napa County Bylaws Manual Part II, Section 8 Mental Health Bo](matter-2023-03-14-23-0310-933d872f-b2a54d92.md) `matter:2023-03-14-23-0310-933d872f`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-04-19-6j-356287cd-b2896409.md) `matter:2016-04-19-6j-356287cd`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-11-22-6e-9bb2e0b9-b203abf3.md) `matter:2016-11-22-6e-9bb2e0b9`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 8182 with the Am](matter-2015-03-24-6l-d682faae-b2e6e0d4.md) `matter:2015-03-24-6l-d682faae`
+- [Director of Human Resources and Director of Health and Human Services Agency (HHSA) request adoption of a Resolution amending the Departmental Allocation List f](matter-2023-03-14-23-0428-60ddc2a8-b2c21a12.md) `matter:2023-03-14-23-0428-60ddc2a8`
+- [Director of Human Resources request adoption of a Resolution amending the Table and Index of Classes and the Departmental Allocation List for the Local Area For](matter-2023-01-24-23-0107-0b4638ae-b2c521bf.md) `matter:2023-01-24-23-0107-0b4638ae`
+- [Director of Public Works requests adoption of a resolution certifying to the State Department of Transportation, the total mileage of Napa County maintained roa](matter-2015-11-03-6h-50554d76-b27b096d.md) `matter:2015-11-03-6h-50554d76`
+- [Director of Public Works requests approval of a Budget Transfer for the following (4/5 vote required): 1. Increase appropriation by $37,000 in the Accumulated C](matter-2023-01-24-23-0072-9c457abb-b207a19e.md) `matter:2023-01-24-23-0072-9c457abb`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-05-24-6t-570351a2-b27255a9.md) `matter:2016-05-24-6t-570351a2`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-06-21-6cc-1b5a18f2-b2f8960e.md) `matter:2016-06-21-6cc-1b5a18f2`
+- [Director of Public Works requests the following actions regarding the South Napa County Earthquake which may be ordered by the County Executive Officer or](matter-2015-01-27-10a-3e93971d-b2a1fc73.md) `matter:2015-01-27-10a-3e93971d`
+- [District Manager requests approval of and authorization for the Chair to sign Amendment No. 8 to Agreement No.170966B (FC) (formerly No. 456 (FC)) with O'Connel](matter-2023-06-13-23-0770-2847ddae-b2233f01.md) `matter:2023-06-13-23-0770-2847ddae`
+- [Interim Director of Planning, Building & Environmental Services requests approval of a Budget Adjustment increasing both revenue and appropriations by $157,000 ](matter-2023-02-28-23-0323-cb95ed7d-b2a9e4e6.md) `matter:2023-02-28-23-0323-cb95ed7d`
+- [Interim Director of Planning, Building and Environmental Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. ](matter-2023-06-27-23-1103-aa31f2ac-b2bf3e5c.md) `matter:2023-06-27-23-1103-aa31f2ac`
+- [matter:2015-05-05-6k-f04385d5](matter-2015-05-05-6k-f04385d5-b22c5b1b.md) `matter:2015-05-05-6k-f04385d5`
+- [matter:2016-01-26-6b-29b4804e](matter-2016-01-26-6b-29b4804e-b22c1bcb.md) `matter:2016-01-26-6b-29b4804e`
+- [matter:2016-05-10-3A](matter-2016-05-10-3a-b2b6edf6.md) `matter:2016-05-10-3A`
+- [matter:2016-09-13-3A](matter-2016-09-13-3a-b2a905fe.md) `matter:2016-09-13-3A`
+- [matter:2016-10-18-6i-3360d5d5](matter-2016-10-18-6i-3360d5d5-b2364aba.md) `matter:2016-10-18-6i-3360d5d5`
+- [matter:2017-04-04-6G](matter-2017-04-04-6g-b204cde5.md) `matter:2017-04-04-6G`
+- [matter:2017-09-26-6k-54e075d1](matter-2017-09-26-6k-54e075d1-b2a6cbb1.md) `matter:2017-09-26-6k-54e075d1`
+- [matter:2017-09-26-6O](matter-2017-09-26-6o-b217e1c2.md) `matter:2017-09-26-6O`
+- [matter:2018-11-13-6D](matter-2018-11-13-6d-b25d1118.md) `matter:2018-11-13-6D`
+- [matter:2019-06-04-6R](matter-2019-06-04-6r-b2add21d.md) `matter:2019-06-04-6R`
+- [matter:2019-07-23-6R](matter-2019-07-23-6r-b229f998.md) `matter:2019-07-23-6R`
+- [matter:2020-02-11-10C](matter-2020-02-11-10c-b2c8ec80.md) `matter:2020-02-11-10C`
+- [matter:2020-04-21-6o-38432894](matter-2020-04-21-6o-38432894-b2459d26.md) `matter:2020-04-21-6o-38432894`
+- [matter:2020-06-09-9C](matter-2020-06-09-9c-b25aca13.md) `matter:2020-06-09-9C`
+- [matter:2020-07-14-6N](matter-2020-07-14-6n-b2923c28.md) `matter:2020-07-14-6N`
+- [matter:2020-08-11-6G](matter-2020-08-11-6g-b29fb1bb.md) `matter:2020-08-11-6G`
+- [matter:2021-06-08-21-472-1afa5017](matter-2021-06-08-21-472-1afa5017-b247571e.md) `matter:2021-06-08-21-472-1afa5017`
+- [matter:2022-03-22-22-552-a353249e](matter-2022-03-22-22-552-a353249e-b2439058.md) `matter:2022-03-22-22-552-a353249e`
+- [matter:2023-01-24-23-0084](matter-2023-01-24-23-0084-b2bbd395.md) `matter:2023-01-24-23-0084`
+- [matter:2023-06-06-23-0932](matter-2023-06-06-23-0932-b2fb0b0e.md) `matter:2023-06-06-23-0932`
+- [matter:2023-06-27-23-1180](matter-2023-06-27-23-1180-b23e7f02.md) `matter:2023-06-27-23-1180`
+- [matter:2023-08-22-23-1443-93583fc8](matter-2023-08-22-23-1443-93583fc8-b259203f.md) `matter:2023-08-22-23-1443-93583fc8`
+- [matter:2023-09-12-23-1520](matter-2023-09-12-23-1520-b2c54a9c.md) `matter:2023-09-12-23-1520`
+- [matter:2024-02-27-24-164-6dda069b](matter-2024-02-27-24-164-6dda069b-b2c3e2a1.md) `matter:2024-02-27-24-164-6dda069b`
+- [matter:2024-06-18-24-963-faa6b228](matter-2024-06-18-24-963-faa6b228-b2a45b8f.md) `matter:2024-06-18-24-963-faa6b228`
+- [matter:2024-08-20-24-1362-494bd3e3](matter-2024-08-20-24-1362-494bd3e3-b2af6a23.md) `matter:2024-08-20-24-1362-494bd3e3`
+- [Presentation of a proclamation to Kris Brown, Deputy Director of Health and Human Services Agency (HHSA) Comprehensive Services for Older Adults (CSOA), declari](matter-2022-06-21-22-1177-1cac6595-b20475d9.md) `matter:2022-06-21-22-1177-1cac6595`
+- [Presentation of a Retirement Proclamation to Sindy Biederman, Probation Officer III, in recognition of 21 years of service. Presented proclamation.](matter-2015-05-12-4c-620252e9-b285896d.md) `matter:2015-05-12-4c-620252e9`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2016-06-21-15b-87166e76-b22ca376.md) `matter:2016-06-21-15b-87166e76`
+- [WASTE MANAGEMENT COMPANIES' ISSUES DISCUSSION ITEM: This is an opportunity for the franchisee(s) to discuss/raise any items of concern they may wish the UVA to ](matter-2023-04-17-23-0352-2f7b6a79-b2348fc9.md) `matter:2023-04-17-23-0352-2f7b6a79`

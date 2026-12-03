@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00633",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/57/fact-eppl-00633-57f09da9.md",
+ "json": "graph/fact/57/fact-eppl-00633-57f09da9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/57/fact-eppl-00633-57f09da9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00633",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8994",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Zillow",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:bradley-d-owens rel=officer_of dst=company:zillow",
+  "subject": "person:bradley-d-owens",
+  "text": "officer_of -> Zillow",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00633",
+   "object": "officer_of -> Zillow",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:bradley-d-owens rel=officer_of dst=company:zillow",
+   "subject": "person:bradley-d-owens"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bradley-d-owens",
+     "name": "Bradley D Owens",
+     "path": "graph/person/9b/person-bradley-d-owens-9b60f023.json",
+     "edge_id": "edge:353376784c9c624ec5b6910c5f39e280c2b0a4dfd7afaee5f2440d9ac34ba71e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

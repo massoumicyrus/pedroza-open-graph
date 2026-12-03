@@ -1,0 +1,59 @@
+# matter, group 1c
+
+55 objects.
+
+- [9:15 AM](matter-2020-04-14-9b-1a182756-1cd0d553.md) `matter:2020-04-14-9b-1a182756`
+- [9:15 AM Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Board direction](matter-2020-12-08-9b-271be0de-1cfe215a.md) `matter:2020-12-08-9b-271be0de`
+- [9:15 AM Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County meeting (see IHSS Agenda).](matter-2020-06-23-9i-5f78913b-1cd2af7c.md) `matter:2020-06-23-9i-5f78913b`
+- [Appeal of Cultural Heritage Commission and Planning Commission Approvals of a 55-Foot Tall Amateur Radio Antenna](matter-2014-12-16-hist-11495-f0a15fed-1c6f020f.md) `matter:2014-12-16-hist-11495-f0a15fed`
+- [Approve and authorize Agreement No. 240333B with Up Valley Family Centers of Napa County for an annual maximum amount of $136,500 for the term of April 23, 2024](matter-2024-04-23-24-422-2a567923-1c174db1.md) `matter:2024-04-23-24-422-2a567923`
+- [Approve and authorize an increase of the County's self-funded Dental Program rate to $130.00 per month for employees and retirees, effective January 1, 2025. (F](matter-2024-12-17-24-2054-3d4e1209-1cc54781.md) `matter:2024-12-17-24-2054-3d4e1209`
+- [Approve and authorize creation of Project 25008 for the “Redwood Road 2.3 Repair Wall” RDS 24-20, and appropriation for expenditures from the PG&E Settlement De](matter-2024-07-23-24-1216-66effe75-1c7f1790.md) `matter:2024-07-23-24-1216-66effe75`
+- [Approve establishment of a change fund account for the Airport in the amount of $100. (No Fiscal Impact; Discretionary)](matter-2024-10-15-24-1680-00649f47-1cac1902.md) `matter:2024-10-15-24-1680-00649f47`
+- [Auditor-Controller requests adoption of a Resolution establishing the Fiscal Year 2022-23 appropriation limit and revenues subject to the limit for the Lake Ber](matter-2022-09-27-22-1369-40476690-1cd990a8.md) `matter:2022-09-27-22-1369-40476690`
+- [Auditor-Controller requests authorization to process an Assessor Division reduction in assessed value in excess of the $10,000,000 limit set forth in Resolution](matter-2022-04-05-22-660-8ef544ea-1cb87092.md) `matter:2022-04-05-22-660-8ef544ea`
+- [Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2016-12-20-9a-4a493a2e-1cb2e6b7.md) `matter:2016-12-20-9a-4a493a2e`
+- [Board to receive a presentation, and possibly provide direction on, the disposition of a segment of Old Howell Mountain Road (OHMR) which was closed due to stor](matter-2023-07-18-23-1250-e9834c53-1c122fd5.md) `matter:2023-07-18-23-1250-e9834c53`
+- [County Counsel requests adoption of a resolution authorizing the Napa Valley Unified School District to proceed with the sale of its Election of 2016 General Ob](matter-2016-11-08-6t-71e0e765-1cba2225.md) `matter:2016-11-08-6t-71e0e765`
+- [County Executive Officer and Chief Information Officer request the following: 1. Declare certain items of personal property as surplus and no longer required fo](matter-2018-10-09-6k-67931db9-1cea5499.md) `matter:2018-10-09-6k-67931db9`
+- [County Executive Officer requests approval of and authorization for the](matter-2016-07-19-6k-f0caba53-1c78836d.md) `matter:2016-07-19-6k-f0caba53`
+- [Director of Human Resources and Auditor Controller request the adoption of a resolution amending the Departmental Allocation List for the Auditor Controller's O](matter-2016-05-24-6ff-7e0e7b95-1cd7cf12.md) `matter:2016-05-24-6ff-7e0e7b95`
+- [Director of Human Resources and Auditor-Controller request adoption of a Resolution amending the Departmental Allocation List for the Auditor-Controller’s Offic](matter-2023-10-10-23-1696-ea6afd84-1c15fed6.md) `matter:2023-10-10-23-1696-ea6afd84`
+- [Director of Public Works requests adoption of a Resolution approving the Fiscal Year 2023-2024 list of streets and roads projects and authorization to submit th](matter-2023-06-06-23-0786-670d32b2-1c298914.md) `matter:2023-06-06-23-0786-670d32b2`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-07-12-6v-3d4e8ee2-1c81fc9f.md) `matter:2016-07-12-6v-3d4e8ee2`
+- [Director of Public Works requests approval of and authorization for the Chair to sign the following: 1. Agreement No. 240147B between Napa County, GF Carneros I](matter-2023-09-12-23-1470-d5d09ea7-1cba9dd1.md) `matter:2023-09-12-23-1470-d5d09ea7`
+- [District Engineer requests the following regarding the “Water Treatment Plant Generator Project, 22-04”: 1. Approval of a Budget Transfer for the following (4/5](matter-2022-10-18-22-1689-f66fa19b-1c9cc84e.md) `matter:2022-10-18-22-1689-f66fa19b`
+- [District Manager requests approval of and authorization for the Chairperson to sign the First and Oxbow Easement Agreement No. 230439B with Foxbow Development, ](matter-2023-06-13-23-0314-e0adeaae-1c2586c7.md) `matter:2023-06-13-23-0314-e0adeaae`
+- [Interim County Executive Officer requests the Board approve a Budget Adjustment and Increases in Designations to recognize the General Fund’s additional beginni](matter-2022-12-13-22-2264-c5ba875e-1cd2725e.md) `matter:2022-12-13-22-2264-c5ba875e`
+- [MANAGER'S REPORT DISCUSSION AND POSSIBLE ACTION: Manager to provide an update on the status of current activities.](matter-2024-10-21-24-1763-41ca1b5c-1c9d75fc.md) `matter:2024-10-21-24-1763-41ca1b5c`
+- [matter:2015-05-19-6q-48bf4717](matter-2015-05-19-6q-48bf4717-1ce32cdf.md) `matter:2015-05-19-6q-48bf4717`
+- [matter:2016-03-08-10B](matter-2016-03-08-10b-1cb30235.md) `matter:2016-03-08-10B`
+- [matter:2016-06-07-6P](matter-2016-06-07-6p-1cd6ec0b.md) `matter:2016-06-07-6P`
+- [matter:2017-07-11-6V](matter-2017-07-11-6v-1ce61590.md) `matter:2017-07-11-6V`
+- [matter:2017-12-19-6c-4e557bd1](matter-2017-12-19-6c-4e557bd1-1c675db9.md) `matter:2017-12-19-6c-4e557bd1`
+- [matter:2017-12-19-9G](matter-2017-12-19-9g-1cb5ec44.md) `matter:2017-12-19-9G`
+- [matter:2018-01-09-10A](matter-2018-01-09-10a-1c677422.md) `matter:2018-01-09-10A`
+- [matter:2018-01-09-6N](matter-2018-01-09-6n-1cb12924.md) `matter:2018-01-09-6N`
+- [matter:2018-02-27-6J](matter-2018-02-27-6j-1cc0e5a0.md) `matter:2018-02-27-6J`
+- [matter:2018-06-19-6hh-cd53fb5f](matter-2018-06-19-6hh-cd53fb5f-1cd0563d.md) `matter:2018-06-19-6hh-cd53fb5f`
+- [matter:2018-07-31-6m-bd7dd4dc](matter-2018-07-31-6m-bd7dd4dc-1cb626f0.md) `matter:2018-07-31-6m-bd7dd4dc`
+- [matter:2018-08-14-6j-ae52edc4](matter-2018-08-14-6j-ae52edc4-1c80a16d.md) `matter:2018-08-14-6j-ae52edc4`
+- [matter:2018-08-14-6Q](matter-2018-08-14-6q-1c41224e.md) `matter:2018-08-14-6Q`
+- [matter:2019-05-07-6W](matter-2019-05-07-6w-1c0cb980.md) `matter:2019-05-07-6W`
+- [matter:2019-10-15-6I](matter-2019-10-15-6i-1caee7a9.md) `matter:2019-10-15-6I`
+- [matter:2019-11-19-6L](matter-2019-11-19-6l-1cc310bd.md) `matter:2019-11-19-6L`
+- [matter:2020-01-28-6C](matter-2020-01-28-6c-1c2d1145.md) `matter:2020-01-28-6C`
+- [matter:2020-07-14-9c-a677981a](matter-2020-07-14-9c-a677981a-1c4ed671.md) `matter:2020-07-14-9c-a677981a`
+- [matter:2021-11-02-21-1163-d30c459e](matter-2021-11-02-21-1163-d30c459e-1cef4967.md) `matter:2021-11-02-21-1163-d30c459e`
+- [matter:2022-11-08-22-2055-048afd19](matter-2022-11-08-22-2055-048afd19-1c1265fb.md) `matter:2022-11-08-22-2055-048afd19`
+- [matter:2023-07-18-23-0943-fd8bc51e](matter-2023-07-18-23-0943-fd8bc51e-1c607b66.md) `matter:2023-07-18-23-0943-fd8bc51e`
+- [matter:2024-05-21-24-716](matter-2024-05-21-24-716-1ca2e3d2.md) `matter:2024-05-21-24-716`
+- [matter:2024-05-21-24-856-3ca76da4](matter-2024-05-21-24-856-3ca76da4-1cd1df61.md) `matter:2024-05-21-24-856-3ca76da4`
+- [matter:2024-09-10-24-1476](matter-2024-09-10-24-1476-1c11ebb7.md) `matter:2024-09-10-24-1476`
+- [matter:2024-10-15-24-1766-ad6691b3](matter-2024-10-15-24-1766-ad6691b3-1cd0fee6.md) `matter:2024-10-15-24-1766-ad6691b3`
+- [Napa County Flood Control and Water Conservation District Board organization for 2024: Election of Officers (Chairperson and Vice-Chairperson).](matter-2024-01-16-23-2053-edb2b586-1c9a8279.md) `matter:2024-01-16-23-2053-edb2b586`
+- [Presentation of a Proclamation to be received by Anthony Halstead, Director of Library Services & Community Outreach, recognizing September 2022 as “Library Car](matter-2022-09-27-22-1798-dbd17196-1cfb0f34.md) `matter:2022-09-27-22-1798-dbd17196`
+- [Presentation of a Proclamation to the Napa County Chapter of the California Grand Jurors' Association declaring April 2019 as Grand Jury Awareness Month in Napa](matter-2019-04-23-4a-190fc004-1c2ec738.md) `matter:2019-04-23-4a-190fc004`
+- [Presentation of a Retirement Proclamation to Becky Perfetto, Staff Services Analyst II, in recognition of 15 years of service. Presented proclamation.](matter-2015-09-22-4a-b68ef170-1cfe71b5.md) `matter:2015-09-22-4a-b68ef170`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2016-12-13-15a-4d13d7d9-1c85ab57.md) `matter:2016-12-13-15a-4d13d7d9`
+- [SET MATTER 9:30 AM (PG&E) Pacific Gas & Electric representatives will provide an update regarding enhanced power safety settings that will be implemented throug](matter-2022-06-07-22-976-236fd548-1ceb3dd2.md) `matter:2022-06-07-22-976-236fd548`

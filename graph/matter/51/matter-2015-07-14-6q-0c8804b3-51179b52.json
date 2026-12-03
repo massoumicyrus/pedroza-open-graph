@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-6q-0c8804b3",
+ "type": "matter",
+ "name": "Acting Director of Human Resources requests adoption of a resolution revising Napa County Policy Manual, Part I, Section 37N, Leave Donation Policy, effective J",
+ "md": "graph/matter/51/matter-2015-07-14-6q-0c8804b3-51179b52.md",
+ "json": "graph/matter/51/matter-2015-07-14-6q-0c8804b3-51179b52.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/51/matter-2015-07-14-6q-0c8804b3-51179b52.json",
+ "aliases": [
+  "matter:2015-07-14-6Q"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-6q-0c8804b3",
+  "kind": "matter",
+  "name": "Acting Director of Human Resources requests adoption of a resolution revising Napa County Policy Manual, Part I, Section 37N, Leave Donation Policy, effective July 1, 2015. R-2015-93",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "6Q",
+   "merged_alias_ids": [
+    "matter:2015-07-14-6Q"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12999",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:af0e21a0510b22f66c865a671eb27faac5dd32b4f33b3c954a7d9250036a3ea6",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00247",
+     "name": "board_action_recorded",
+     "path": "graph/fact/49/fact-r2evote-00247-498447c9.json",
+     "edge_id": "edge:1fec361bf48863e80668f2f04fcdd6b7fc60ce329848c37b0f0645e68d051b88",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00248",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/12/fact-r2evote-00248-12aa426d.json",
+     "edge_id": "edge:58bd2c94ec04bf268a9b08a0b903b46b969f59611694341e88011e328231184c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:8223d2bc986d3156c8de2e14dcb6bcca7e4cd17c94351425c00e2bc2bb81547c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:619b74ab26186473f57572eeff49c8c73f5a2275a4e8f7a0007625ab2da7d8e8",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

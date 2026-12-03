@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:S03",
+ "type": "fact",
+ "name": "counsel_statements_count",
+ "md": "graph/fact/4f/fact-s03-4f326f90.md",
+ "json": "graph/fact/4f/fact-s03-4f326f90.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4f/fact-s03-4f326f90.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "REPORTING",
+  "id": "fact:S03",
+  "name": "counsel_statements_count",
+  "observed_at": "2024-04-06",
+  "predicate": "counsel_statements_count",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20911",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "0 counsel statements for any subpoena party were found in any source searched (Feb-Apr 2024 coverage across Chronicle, LA Times, PD, Register, Wine-Searcher, Bohemian, Daily Mail). The only attorney-adjacent speaker for a party is the Halls' director of public relations (not counsel).",
+  "src": "VM01 round2 recipient-side hunt; extraction canonical-facts full-text grep for attorney/counsel near subpoena parties",
+  "subject": "winery-subpoena",
+  "text": "0 counsel statements for any subpoena party were found in any source searched (Feb-Apr 2024 coverage across Chronicle, LA Times, PD, Register, Wine-Searcher, Bohemian, Daily Mail). The only attorney-adjacent speaker for a party is the Halls' director of public relations (not counsel).",
+  "type": "fact",
+  "value": {
+   "date": "2024-04-06",
+   "grade": "REPORTING",
+   "id": "S03",
+   "object": "0 counsel statements for any subpoena party were found in any source searched (Feb-Apr 2024 coverage across Chronicle, LA Times, PD, Register, Wine-Searcher, Bohemian, Daily Mail). The only attorney-adjacent speaker for a party is the Halls' director of public relations (not counsel).",
+   "predicate": "counsel_statements_count",
+   "source": "VM01 round2 recipient-side hunt; extraction canonical-facts full-text grep for attorney/counsel near subpoena parties",
+   "subject": "winery-subpoena"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "winery-subpoena",
+     "name": "winery-subpoena",
+     "path": "graph/entity/winery-subpoena-9ca01006.json",
+     "edge_id": "edge:7a7af70db68d23e310bc5ec41477438f3c4619890de10783ca171b54ffa9264c",
+     "evidence_status": "REPORTING"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

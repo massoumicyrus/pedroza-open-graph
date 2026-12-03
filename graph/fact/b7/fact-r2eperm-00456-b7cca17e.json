@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00456",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/b7/fact-r2eperm-00456-b7cca17e.md",
+ "json": "graph/fact/b7/fact-r2eperm-00456-b7cca17e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b7/fact-r2eperm-00456-b7cca17e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00456",
+  "name": "calag_site_latest_record",
+  "observed_at": "2023-02-09",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13104",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 5C-4 ST. ANDREW'S - LAWRENCE WINE ESTATES; permit 2800707; permittee JACK NEAL & SON; permit_yr 2023; status Revised; version 3; effective 2023-02-09; expiry 2023-12-31; reported size 18.5 ACRES; geometry calc_acres 18.30015309; crop GRAPE, WINE; location 2921 SILVERADO TRAIL; permit_num_site_id 28007075C-4; pk_permit 1164458; pk_site_id 12335503; version rows in service for this site: 1",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='5C-4' (latest of 1 version rows, live fetch 2026-11-16)",
+  "subject": "site:5C-4-ST-ANDREW-S-LAWRENCE-WINE-ESTATES",
+  "text": "site 5C-4 ST. ANDREW'S - LAWRENCE WINE ESTATES; permit 2800707; permittee JACK NEAL & SON; permit_yr 2023; status Revised; version 3; effective 2023-02-09; expiry 2023-12-31; reported size 18.5 ACRES; geometry calc_acres 18.30015309; crop GRAPE, WINE; location 2921 SILVERADO TRAIL; permit_num_site_id 28007075C-4; pk_permit 1164458; pk_site_id 12335503; version rows in service for this site: 1",
+  "type": "fact",
+  "value": {
+   "date": "2023-02-09",
+   "grade": "RECORD",
+   "id": "R2EPERM-00456",
+   "object": "site 5C-4 ST. ANDREW'S - LAWRENCE WINE ESTATES; permit 2800707; permittee JACK NEAL & SON; permit_yr 2023; status Revised; version 3; effective 2023-02-09; expiry 2023-12-31; reported size 18.5 ACRES; geometry calc_acres 18.30015309; crop GRAPE, WINE; location 2921 SILVERADO TRAIL; permit_num_site_id 28007075C-4; pk_permit 1164458; pk_site_id 12335503; version rows in service for this site: 1",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='5C-4' (latest of 1 version rows, live fetch 2026-11-16)",
+   "subject": "site:5C-4-ST-ANDREW-S-LAWRENCE-WINE-ESTATES"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:5C-4-ST-ANDREW-S-LAWRENCE-WINE-ESTATES",
+     "name": "site:5C-4-ST-ANDREW-S-LAWRENCE-WINE-ESTATES",
+     "path": "graph/site/site-5c-4-st-andrew-s-lawrence-wine-estates-91c2be5e.json",
+     "edge_id": "edge:0b060e1cfe3bc57eec7a16ccacd4b3e91714b2327e7a669c6c9772421ca2d286",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

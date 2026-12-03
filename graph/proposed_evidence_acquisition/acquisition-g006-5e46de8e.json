@@ -1,0 +1,107 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G006",
+ "type": "proposed_evidence_acquisition",
+ "name": "Appointments and delegations",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g006-5e46de8e.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g006-5e46de8e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g006-5e46de8e.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / BOS",
+  "domain": "Decision universe",
+  "id": "acquisition:G006",
+  "name": "Appointments and delegations",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:4d10e31f18ee3924262c9b96f90d4cb68bdab4b4cb89f2fa3ff75dde543c66a3",
+  "provenance": [
+   {
+    "locator": "acquisitions/G006",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Appointments and delegations",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G006"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1557",
+     "name": "Pedroza MTC appointments and County transit policy records",
+     "path": "graph/public_records_request/request-napa-county-26-1557-e75b3771.json",
+     "edge_id": "edge:718d2d85c4a726162481c304dfb65dc23719b15865ac359ce1d6fe90eddce826",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:4b9d392a2bbe059a1147f79afb84d4498bf6d18ee6037adb70c398665f2c27c1",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:4d10e31f18ee3924262c9b96f90d4cb68bdab4b4cb89f2fa3ff75dde543c66a3",
+     "name": "Source content 4d10e31f18ee",
+     "path": "graph/source_content/8b/sha256-4d10e31f18ee3924262c9b96f90d4cb68bdab4b4cb89f2fa3ff75-8b4fa0a5.json",
+     "edge_id": "edge:25774831f21cfceb87e0a468b5396c27ddc86c6eebb48674839db7f176316be2",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "request:california-state-archives:PX-17",
+     "name": "Pedroza County appointment instrument and transmittal",
+     "path": "graph/public_records_request/request-california-state-archives-px-17-42ccc35b.json",
+     "edge_id": "edge:a31d007d82436d58af1941429f212770c526ef41032f42503075cedc88143f6f",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:city-of-napa:PX-03",
+     "name": "City Council actions and appointments, 2012–January 2, 2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-03-4f3c062f.json",
+     "edge_id": "edge:2f154cdd88064590296f1655902ec59749999b4445f8ac5a6d81651d262b82dd",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1586",
+     "name": "Board action register and official assignments, 2015–January 2025",
+     "path": "graph/public_records_request/request-napa-county-26-1586-f71c7c9d.json",
+     "edge_id": "edge:5070aa5fd6650fef696641805166469a3d3dcb48a13f5e8b8814d04b2db750f7",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-lafco:PRR-2026-113",
+     "name": "Appointment and decision record for documented LAFCO participation",
+     "path": "graph/public_records_request/request-napa-lafco-prr-2026-113-e89ebab1.json",
+     "edge_id": "edge:f8ef88543a8ac97fef3ed2bf2a1ed3de425aa5d36d57dcb775b69db5b8dd48ee",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

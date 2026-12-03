@@ -1,0 +1,41 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:179eca3f614a0c8545f00a902751f9a3aec53619ddff7a703588954929d2083d",
+ "type": "fact",
+ "name": "money_flow",
+ "md": "graph/fact/90/fact-sha256-179eca3f614a0c8545f00a902751f9a3aec53619ddff7a70-9056f696.md",
+ "json": "graph/fact/90/fact-sha256-179eca3f614a0c8545f00a902751f9a3aec53619ddff7a70-9056f696.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/90/fact-sha256-179eca3f614a0c8545f00a902751f9a3aec53619ddff7a70-9056f696.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:sha256:179eca3f614a0c8545f00a902751f9a3aec53619ddff7a703588954929d2083d",
+  "name": "money_flow",
+  "observed_at": "FYE2024 (bridge)",
+  "predicate": "money_flow",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:32601",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "{\"date\": \"FYE2024 (bridge)\", \"payer\": \"CommuniCare Health Centers (merger contribution)\", \"payee\": \"OLE Health (other changes in net assets)\", \"amount\": \"46545929.00\", \"instrument_or_source\": \"Form 990 FYE2024: revenue 86629327 - expenses 91333346 = -4704019, yet net assets rose 52481593 -> 96215705 via this transfer\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Yes\", \"duplicate_or_overlap\": \"Non-cash merger transfer. Any 'deficit year' framing of FYE2024 that omits it is wrong. CommuniCare's own final stub return shows other changes in net assets of -43197643 (transfer out)\"}",
+  "src": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+  "subject": "CommuniCare Health Centers (merger contribution)",
+  "text": "{\"date\": \"FYE2024 (bridge)\", \"payer\": \"CommuniCare Health Centers (merger contribution)\", \"payee\": \"OLE Health (other changes in net assets)\", \"amount\": \"46545929.00\", \"instrument_or_source\": \"Form 990 FYE2024: revenue 86629327 - expenses 91333346 = -4704019, yet net assets rose 52481593 -> 96215705 via this transfer\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Yes\", \"duplicate_or_overlap\": \"Non-cash merger transfer. Any 'deficit year' framing of FYE2024 that omits it is wrong. CommuniCare's own final stub return shows other changes in net assets of -43197643 (transfer out)\"}",
+  "type": "fact",
+  "value": {
+   "date": "FYE2024 (bridge)",
+   "grade": "",
+   "id": "",
+   "object": "{\"date\": \"FYE2024 (bridge)\", \"payer\": \"CommuniCare Health Centers (merger contribution)\", \"payee\": \"OLE Health (other changes in net assets)\", \"amount\": \"46545929.00\", \"instrument_or_source\": \"Form 990 FYE2024: revenue 86629327 - expenses 91333346 = -4704019, yet net assets rose 52481593 -> 96215705 via this transfer\", \"ontology\": \"09 OLE Health\", \"evidence_grade\": \"PRIMARY (990 filings)\", \"independently_verified\": \"Yes\", \"duplicate_or_overlap\": \"Non-cash merger transfer. Any 'deficit year' framing of FYE2024 that omits it is wrong. CommuniCare's own final stub return shows other changes in net assets of -43197643 (transfer out)\"}",
+   "predicate": "money_flow",
+   "source": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+   "subject": "CommuniCare Health Centers (merger contribution)"
+  },
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {}
+}

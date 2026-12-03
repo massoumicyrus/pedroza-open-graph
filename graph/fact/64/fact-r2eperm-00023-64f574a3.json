@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00023",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/64/fact-r2eperm-00023-64f574a3.md",
+ "json": "graph/fact/64/fact-r2eperm-00023-64f574a3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/64/fact-r2eperm-00023-64f574a3.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00023",
+  "name": "calag_site_latest_record",
+  "observed_at": "2022-03-28",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12671",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 4D-5 COLEMAN; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2022; status Revised; version 5; effective 2022-03-28; expiry 2022-12-31; reported size 10.4 ACRES; geometry calc_acres 11.33315553; crop GRAPE, WINE; location 1191 GREEN VALLEY ROAD; permit_num_site_id 28000454D-5; pk_permit 1128862; pk_site_id 11709890; version rows in service for this site: 5",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='4D-5' (latest of 5 version rows, live fetch 2026-11-16)",
+  "subject": "site:4D-5-COLEMAN",
+  "text": "site 4D-5 COLEMAN; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2022; status Revised; version 5; effective 2022-03-28; expiry 2022-12-31; reported size 10.4 ACRES; geometry calc_acres 11.33315553; crop GRAPE, WINE; location 1191 GREEN VALLEY ROAD; permit_num_site_id 28000454D-5; pk_permit 1128862; pk_site_id 11709890; version rows in service for this site: 5",
+  "type": "fact",
+  "value": {
+   "date": "2022-03-28",
+   "grade": "RECORD",
+   "id": "R2EPERM-00023",
+   "object": "site 4D-5 COLEMAN; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2022; status Revised; version 5; effective 2022-03-28; expiry 2022-12-31; reported size 10.4 ACRES; geometry calc_acres 11.33315553; crop GRAPE, WINE; location 1191 GREEN VALLEY ROAD; permit_num_site_id 28000454D-5; pk_permit 1128862; pk_site_id 11709890; version rows in service for this site: 5",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='4D-5' (latest of 5 version rows, live fetch 2026-11-16)",
+   "subject": "site:4D-5-COLEMAN"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:4D-5-COLEMAN",
+     "name": "site:4D-5-COLEMAN",
+     "path": "graph/site/site-4d-5-coleman-a6b0fc8c.json",
+     "edge_id": "edge:c444c3f2ab7eae8c3f688756a82666fa5173f21d1c43339ccc99b9707a0ff013",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

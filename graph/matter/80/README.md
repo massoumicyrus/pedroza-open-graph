@@ -1,0 +1,46 @@
+# matter, group 80
+
+42 objects.
+
+- [9:30 AM PUBLIC HEARING Consideration and possible action regarding an appeal filed by Silverado B/C Condominiums to a July 20, 2016 decision by the Planning, Bu](matter-2017-04-04-9f-6dd34772-8016fb85.md) `matter:2017-04-04-9f-6dd34772`
+- [Authorize purchase of capital assets to replace two Dell servers; and approve related Budget Amendment due to the current servers being at end of their support.](matter-2024-09-10-24-1422-665fe73d-80311553.md) `matter:2024-09-10-24-1422-665fe73d`
+- [Chief Probation Officer requests adoption of a Resolution allowing the Probation Department access to Federal level summary criminal information for employment ](matter-2023-08-22-23-1422-7bc75756-8062f44e.md) `matter:2023-08-22-23-1422-7bc75756`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (One Case) Acting County Coun](matter-2018-05-18-15b-51b30af6-80827a33.md) `matter:2018-05-18-15b-51b30af6`
+- [County Executive Officer and Agricultural Commissioner/Sealer of Weights and Measures request the appointment of Victoria M. Bartelt to the Napa County Local Fo](matter-2016-10-18-6hh-33fd0520-80e43715.md) `matter:2016-10-18-6hh-33fd0520`
+- [County Executive Officer and Chief Information Officer request the following: 1. Declare certain items of personal property as surplus and no longer required fo](matter-2021-12-07-21-1309-d42156d8-80145d6a.md) `matter:2021-12-07-21-1309-d42156d8`
+- [County Executive Officer and Director of Human Resources request adoption of a resolution establishing a $1,000 Matching Employer Contribution for Management, C](matter-2018-12-04-6s-a628561f-80fd967c.md) `matter:2018-12-04-6s-a628561f`
+- [County Executive Officer and Emergency Services Manager request the following actions related to the Valley Fire: 1. Approve Budget Transfer CEO001 in the amoun](matter-2015-09-22-6o-e71ac53d-80f7b2e2.md) `matter:2015-09-22-6o-e71ac53d`
+- [County Executive Officer and Risk/Emergency Services Manager request approval of and authorization for the Chair to sign a Memorandum of Understanding with the ](matter-2015-03-17-6h-64697a49-802b673b.md) `matter:2015-03-17-6h-64697a49`
+- [County Executive Officer requests approval of and authorization for the Chair to sign Amendment No. 9 to Agreement No. 170374B with The Center for Common Concer](matter-2021-08-17-21-601-6d309c34-80ebe1d7.md) `matter:2021-08-17-21-601-6d309c34`
+- [County Executive Officer requests that the Board grant permission to](matter-2015-10-20-6w-ef42b0e9-8073d3ce.md) `matter:2015-10-20-6w-ef42b0e9`
+- [County Executive Officer requests the Board appoint Charles Morse as the voluntary, uncompensated Veterans Remains Officer with the term of office to commence i](matter-2016-04-19-6hh-5aabaced-80c760c4.md) `matter:2016-04-19-6hh-5aabaced`
+- [County Executive Officer/Director of Emergency Services and Chief Information Officer request the following actions regarding USAI 2014 grant funding: 1.](matter-2015-03-24-6p-550d8d3a-801cbb44.md) `matter:2015-03-24-6p-550d8d3a`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 220165B with S](matter-2023-05-16-23-0619-bc54cf92-80e0d814.md) `matter:2023-05-16-23-0619-bc54cf92`
+- [Director of Human Resources requests adoption of a resolution to implement salary adjustments for management positions in the County Counsel's Office and the Co](matter-2016-06-21-6nn-16e86a18-804d0a66.md) `matter:2016-06-21-6nn-16e86a18`
+- [Director of Human Resources requests direction and possible action regarding the recruitment process for the County Executive Officer.](matter-2022-08-09-22-1556-82e1a96b-80fa5993.md) `matter:2022-08-09-22-1556-82e1a96b`
+- [Director of Human Resources to introduce new County employees.](matter-2022-03-08-22-456-1e9ca27f-802dd1ab.md) `matter:2022-03-08-22-456-1e9ca27f`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution authorizing the following: Submittal of an application to the Depart](matter-2016-05-24-6s-72cbce50-80148d70.md) `matter:2016-05-24-6s-72cbce50`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 3 to Agreement No. 170684B with Humane Society of Napa Count](matter-2023-05-16-23-0705-44f1da73-80f43ae2.md) `matter:2023-05-16-23-0705-44f1da73`
+- [Director of Public Works requests approval of and authorization for the Chair to sign an agreement with the Napa County Resource Conservation District for a max](matter-2015-07-14-6j-b3240622-8049a09f.md) `matter:2015-07-14-6j-b3240622`
+- [Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign the following related to the County's Mental Health P](matter-2018-08-28-6d-0bcd0a67-80b9806a.md) `matter:2018-08-28-6d-0bcd0a67`
+- [matter:2013-06-04-hist-9096-e521b6d3](matter-2013-06-04-hist-9096-e521b6d3-80f20425.md) `matter:2013-06-04-hist-9096-e521b6d3`
+- [matter:2015-03-17-10A](matter-2015-03-17-10a-804b5518.md) `matter:2015-03-17-10A`
+- [matter:2016-01-05-9l-d24b92c4](matter-2016-01-05-9l-d24b92c4-80eada55.md) `matter:2016-01-05-9l-d24b92c4`
+- [matter:2016-12-20-9L](matter-2016-12-20-9l-80de99d6.md) `matter:2016-12-20-9L`
+- [matter:2017-05-16-6B](matter-2017-05-16-6b-8039b247.md) `matter:2017-05-16-6B`
+- [matter:2017-08-29-6D](matter-2017-08-29-6d-80f994b5.md) `matter:2017-08-29-6D`
+- [matter:2018-01-16-10B](matter-2018-01-16-10b-8056955b.md) `matter:2018-01-16-10B`
+- [matter:2018-05-08-9E](matter-2018-05-08-9e-80ad56ad.md) `matter:2018-05-08-9E`
+- [matter:2018-06-19-6d-969c54d5](matter-2018-06-19-6d-969c54d5-80d7a46a.md) `matter:2018-06-19-6d-969c54d5`
+- [matter:2019-01-29-6C](matter-2019-01-29-6c-80e3cfdc.md) `matter:2019-01-29-6C`
+- [matter:2019-06-18-6S](matter-2019-06-18-6s-80b60768.md) `matter:2019-06-18-6S`
+- [matter:2019-09-17-10A](matter-2019-09-17-10a-8040d431.md) `matter:2019-09-17-10A`
+- [matter:2019-12-17-3A](matter-2019-12-17-3a-805bed67.md) `matter:2019-12-17-3A`
+- [matter:2020-02-04-6E](matter-2020-02-04-6e-803dfb4f.md) `matter:2020-02-04-6E`
+- [matter:2020-08-11-6F](matter-2020-08-11-6f-80ac6baf.md) `matter:2020-08-11-6F`
+- [matter:2020-11-17-6Y](matter-2020-11-17-6y-804527d0.md) `matter:2020-11-17-6Y`
+- [matter:2023-06-06-23-0652-4f172a91](matter-2023-06-06-23-0652-4f172a91-800ebe66.md) `matter:2023-06-06-23-0652-4f172a91`
+- [matter:2024-06-25-24-951-f4efc3c4](matter-2024-06-25-24-951-f4efc3c4-802f12c2.md) `matter:2024-06-25-24-951-f4efc3c4`
+- [matter:2025-09-23-25-1419](matter-2025-09-23-25-1419-80496880.md) `matter:2025-09-23-25-1419`
+- [Proclamation "National Earned Income Tax Credit Day"](matter-2013-01-15-hist-8126-8907280c-80c3dffa.md) `matter:2013-01-15-hist-8126-8907280c`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2016-06-07-9e-830c3dae-80e3e7e0.md) `matter:2016-06-07-9e-830c3dae`

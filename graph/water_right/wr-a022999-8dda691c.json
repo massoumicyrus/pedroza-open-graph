@@ -1,0 +1,93 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "wr-a022999",
+ "type": "water_right",
+ "name": "Water Right A022999 / Permit 15692 / License 11041 (Circle R Ranch, LLC)",
+ "md": "graph/water_right/wr-a022999-8dda691c.md",
+ "json": "graph/water_right/wr-a022999-8dda691c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/water_right/wr-a022999-8dda691c.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "wr-a022999",
+  "kind": "water_right",
+  "name": "Water Right A022999 / Permit 15692 / License 11041 (Circle R Ranch, LLC)",
+  "props": {
+   "lanes": [
+    "a"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1918",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "water_right",
+  "visibility": "public"
+ },
+ "out": {
+  "located_on": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "circle-r-reservoir-site",
+     "name": "Circle R Ranch reservoir site (T7N R4W Sec 26, Soda Canyon headwaters)",
+     "path": "graph/property/circle-r-reservoir-site-c8418b0b.json",
+     "edge_id": "edge:6e9f43dc3c4a14bf167a354d9bed776958b9ed033d650825fb638b071cfc4dc7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:sha256:0d1740d165eed482661028185f959256ccd43d351aa50b948240031d04ad0096",
+     "name": "fact:sha256:0d1740d165eed482661028185f959256ccd43d351aa50b948240031d04ad0096",
+     "path": "graph/fact/0e/fact-sha256-0d1740d165eed482661028185f959256ccd43d351aa50b94-0e51ab89.json",
+     "edge_id": "edge:2905ce0d904daa1251d4328344efc43d5bdae711a5ea9993a081676e2962918b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:65524583ed968f588e4f0dd6db2b7a16e8dee2783f1d855882f89a62c847d5a6",
+     "name": "fact:sha256:65524583ed968f588e4f0dd6db2b7a16e8dee2783f1d855882f89a62c847d5a6",
+     "path": "graph/fact/2c/fact-sha256-65524583ed968f588e4f0dd6db2b7a16e8dee2783f1d8558-2ce31788.json",
+     "edge_id": "edge:9ad6d8014ad6a33e6ef0643d6e2e7f7a441e64184f1b1ae5efa595f0d9299b1d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "held": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:CIRCLE S RANCH LLC",
+     "name": "Circle S Ranch LLC",
+     "path": "graph/organization/70/organization-circle-s-ranch-llc-70e140b1.json",
+     "edge_id": "edge:73751672c9cf946ca5bd147170f04ecaf963daa4479d4950826561f9e39f4ea7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "holds": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:circle-r-ranch",
+     "name": "Circle R Ranch",
+     "path": "graph/company/company-circle-r-ranch-2706d89b.json",
+     "edge_id": "edge:8dcb379892157bbd350ffa1c9ba130a2aa91fef26a3f2a973f307d37759a0920",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

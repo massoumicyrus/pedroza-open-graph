@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0813",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/c0/fact-eorg-0813-c0fc3cab.md",
+ "json": "graph/fact/c0/fact-eorg-0813-c0fc3cab.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c0/fact-eorg-0813-c0fc3cab.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0813",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5423",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1207 COOMBS ST, NAPA, CA, 94559",
+  "src": "graph/objects.jsonl | objects.jsonl id=org:provecho-wine-company-llc props.sos_* (match=FOUND)",
+  "subject": "org:provecho-wine-company-llc",
+  "text": "1207 COOMBS ST, NAPA, CA, 94559",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0813",
+   "object": "1207 COOMBS ST, NAPA, CA, 94559",
+   "predicate": "principal_address",
+   "source": "graph/objects.jsonl | objects.jsonl id=org:provecho-wine-company-llc props.sos_* (match=FOUND)",
+   "subject": "org:provecho-wine-company-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:provecho-wine-company-llc",
+     "name": "Provecho Wine Company LLC",
+     "path": "graph/organization/74/org-provecho-wine-company-llc-74d5612a.json",
+     "edge_id": "edge:126fffcf59b2d0b5ef29852b427c4424db994ddff4c49924f75c9f33f6155b53",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

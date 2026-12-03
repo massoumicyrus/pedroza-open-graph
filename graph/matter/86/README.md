@@ -1,0 +1,45 @@
+# matter, group 86
+
+41 objects.
+
+- [8:00 AM CLOSED SESSION PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer](matter-2022-03-08-22-477-eb9b1702-86d98c69.md) `matter:2022-03-08-22-477-eb9b1702`
+- [9:00 AM](matter-2020-01-07-9b-bf169b1a-86be6f29.md) `matter:2020-01-07-9b-bf169b1a`
+- [9:30 AM County Executive Officer requests that the Board receive a report from: 1. County's State legislative advocate, Shaw/Yoder/Antwih, Inc., on the 2018 Sta](matter-2018-10-16-9b-8ce41f18-861ebe31.md) `matter:2018-10-16-9b-8ce41f18`
+- [Appropriate Additional Funds to the Saratoga Drive Extension Project](matter-2013-10-15-hist-9293-3a89daee-8680e0a1.md) `matter:2013-10-15-hist-9293-3a89daee`
+- [Approve and authorize out of state travel for Supervisor Belia Ramos and Supervisor Alfredo Pedroza to attend the 2024 Social Housing Field Study Trip in Vienna](matter-2024-06-25-24-1138-3a6c0b5e-862b7746.md) `matter:2024-06-25-24-1138-3a6c0b5e`
+- [Approve Purchase and Sale Agreement No. 250175B with Samer Daoud Ishaq and Sana Samer Ishaq, as Trustees of the SS Ishaq Trust dated June 8, 2006, and Suhail Is](matter-2024-09-10-24-646-71d9a3b7-86a14eee.md) `matter:2024-09-10-24-646-71d9a3b7`
+- [Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the Internal Audit Report for the Napa County Department of Correctio](matter-2015-01-27-6j-440cedfa-8679e339.md) `matter:2015-01-27-6j-440cedfa`
+- [Award Construction Contract to O.C. Jones & Sons, Inc. of Berkeley, California for the Taxiway K and Runway 19R Runup Apron Reconstruction Project, PW 24-04 for](matter-2024-04-23-24-644-a59bae9d-865545b8.md) `matter:2024-04-23-24-644-a59bae9d`
+- [Clerk of the Board requests the following actions to the Napa County Arts and Culture Advisory Committee: 1. Reappointment of Teressa Foss, representing County-](matter-2023-11-28-23-1854-394b84e3-86801001.md) `matter:2023-11-28-23-1854-394b84e3`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2016-11-22-15a-a599e83c-8690761e.md) `matter:2016-11-22-15a-a599e83c`
+- [County Counsel and County Executive Officer/Director of Emergency Services request the affirmation of Resolution No. 2015-36 extending the Proclamation of Local](matter-2016-04-05-6o-e2c7a718-8609bdb3.md) `matter:2016-04-05-6o-e2c7a718`
+- [County Counsel requests adoption of a resolution providing for the following concerning County Service Area No. 4:Acceptance of the Engineer's Report relating t](matter-2020-05-19-6w-1cf7923b-86ccc0c9.md) `matter:2020-05-19-6w-1cf7923b`
+- [County Executive Officer and Risk and Emergency Services Manager request approval of a Budget Transfer increasing appropriations in the Emergency Services Grant](matter-2021-12-07-21-1291-fa020728-86478307.md) `matter:2021-12-07-21-1291-fa020728`
+- [County Executive Officer requests reappointment of John Evans, representing Silverado Resort & Spa to serve on the Unincorporated Napa Valley Tourism Improvemen](matter-2021-06-22-21-580-ccc87ef0-86b17276.md) `matter:2021-06-22-21-580-ccc87ef0`
+- [County Executive Officer requests the following actions related to the construction of a new County Jail: 1. Receive and approve the attached Jail Financing Pla](matter-2018-05-18-9b-aef8f54c-869e77e5.md) `matter:2018-05-18-9b-aef8f54c`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the](matter-2016-01-05-6i-6b40dea3-86d20c86.md) `matter:2016-01-05-6i-6b40dea3`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the](matter-2016-10-04-6y-3eed3f2c-865bfe2a.md) `matter:2016-10-04-6y-3eed3f2c`
+- [Director of Public Works requests approval of a Budget Transfer for the following regarding the Soscol Ferry Road/Devlin Road Roundabout Project (4/5 vote requi](matter-2023-05-16-23-0367-31d5b13b-865fb232.md) `matter:2023-05-16-23-0367-31d5b13b`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 4 to Agreement No. 170216B with Johnson Controls Fire Protec](matter-2023-06-27-23-1013-da94ba0c-86661690.md) `matter:2023-06-27-23-1013-da94ba0c`
+- [Interim Director of Planning, Building and Environmental Services requests adoption of a Resolution authorizing the submission of an application to the Californ](matter-2023-01-10-22-2296-ffaaf3b2-86f627b4.md) `matter:2023-01-10-22-2296-ffaaf3b2`
+- [matter:2017-07-18-6D](matter-2017-07-18-6d-86ff3c71.md) `matter:2017-07-18-6D`
+- [matter:2017-08-15-6k-e39118bc](matter-2017-08-15-6k-e39118bc-86f02bc0.md) `matter:2017-08-15-6k-e39118bc`
+- [matter:2018-01-09-6Z](matter-2018-01-09-6z-861c3b1f.md) `matter:2018-01-09-6Z`
+- [matter:2018-04-10-6b-fd77294d](matter-2018-04-10-6b-fd77294d-86add98d.md) `matter:2018-04-10-6b-fd77294d`
+- [matter:2018-09-18-11A](matter-2018-09-18-11a-86e2a411.md) `matter:2018-09-18-11A`
+- [matter:2018-12-18-6v-a841a0fe](matter-2018-12-18-6v-a841a0fe-86fac94e.md) `matter:2018-12-18-6v-a841a0fe`
+- [matter:2019-01-15-6C](matter-2019-01-15-6c-86424238.md) `matter:2019-01-15-6C`
+- [matter:2019-04-16-11B](matter-2019-04-16-11b-86e84a9a.md) `matter:2019-04-16-11B`
+- [matter:2019-09-10-6J](matter-2019-09-10-6j-86dac4c4.md) `matter:2019-09-10-6J`
+- [matter:2019-12-17-6R](matter-2019-12-17-6r-86680089.md) `matter:2019-12-17-6R`
+- [matter:2021-11-01-21-048-0c0f67b7](matter-2021-11-01-21-048-0c0f67b7-86dd5ad0.md) `matter:2021-11-01-21-048-0c0f67b7`
+- [matter:2022-10-18-22-1866-0e07fc0d](matter-2022-10-18-22-1866-0e07fc0d-867dd413.md) `matter:2022-10-18-22-1866-0e07fc0d`
+- [matter:2023-03-14-23-0207-4c329ee5](matter-2023-03-14-23-0207-4c329ee5-862c4ded.md) `matter:2023-03-14-23-0207-4c329ee5`
+- [Napa County Transportation and Planning Agency's Active Transportation Advisory Committee Appointments](matter-2013-01-15-hist-8259-bf7149d2-8676241a.md) `matter:2013-01-15-hist-8259-bf7149d2`
+- [Presentation by Barbara Pahre, President of Golden Gate Bridge District](matter-2020-01-14-4a-60ecf20b-86b3e2ed.md) `matter:2020-01-14-4a-60ecf20b`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Agricultural Commissioner/Sealer of Weights & Measures Closed session held. No rep](matter-2016-12-06-15a-a19eeb46-86e92606.md) `matter:2016-12-06-15a-a19eeb46`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2017-05-09-15a-7642e170-86b7fe61.md) `matter:2017-05-09-15a-7642e170`
+- [Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County special meeting (See IHSS Minutes).](matter-2015-01-06-9f-63d78667-863b13d2.md) `matter:2015-01-06-9f-63d78667`
+- [SET MATTER 11:30 AM - CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Huma](matter-2022-05-03-22-936-27c47c24-86bc2493.md) `matter:2022-05-03-22-936-27c47c24`
+- [SET MATTER 9:00 AM - Annual Report Sheriff to present the Napa County Sheriff’s Office 2022 Annual Report.](matter-2023-05-02-23-0510-e7e12d30-8674fb23.md) `matter:2023-05-02-23-0510-e7e12d30`
+- [SET MATTER 9:30 AM - 20 Minutes Director of Planning, Building and Environmental Services and County Fire Chief request approval of and authorization for the Ch](matter-2021-06-08-21-419-c9f94fc2-8694c9d7.md) `matter:2021-06-08-21-419-c9f94fc2`

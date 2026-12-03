@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0968",
+ "type": "fact",
+ "name": "formation_date",
+ "md": "graph/fact/82/fact-eorg-0968-82b162ba.md",
+ "json": "graph/fact/82/fact-eorg-0968-82b162ba.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/82/fact-eorg-0968-82b162ba.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0968",
+  "name": "formation_date",
+  "observed_at": "2007-02-13",
+  "predicate": "formation_date",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5578",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "2007-02-13",
+  "src": "https://www.bizapedia.com/northern-recycling-operations-waste-services-llc.html | objects.jsonl id=company:nrows props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:nrows",
+  "text": "2007-02-13",
+  "type": "fact",
+  "value": {
+   "date": "2007-02-13",
+   "grade": "LEAD",
+   "id": "EORG-0968",
+   "object": "2007-02-13",
+   "predicate": "formation_date",
+   "source": "https://www.bizapedia.com/northern-recycling-operations-waste-services-llc.html | objects.jsonl id=company:nrows props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:nrows"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:nrows",
+     "name": "Northern Recycling Operations & Waste Services, LLC (NROWS)",
+     "path": "graph/company/company-nrows-b3f5180f.json",
+     "edge_id": "edge:8e2163feedf183dc826baad6634aa807ad5d6782825b98ea3b2176edfc452a32",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,116 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:f0cfefdaca1ea53c",
+ "type": "fact",
+ "name": "The FDIC institution record identifies active Poppy Bank as certificate 57903.",
+ "md": "graph/fact/72/fact-f0cfefdaca1ea53c-72e36f59.md",
+ "json": "graph/fact/72/fact-f0cfefdaca1ea53c-72e36f59.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/72/fact-f0cfefdaca1ea53c-72e36f59.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "verified_primary_record",
+  "id": "fact:f0cfefdaca1ea53c",
+  "locator": "FDIC CERT and ACTIVE fields",
+  "name": "The FDIC institution record identifies active Poppy Bank as certificate 57903.",
+  "observed_at": "2026-11-11T04:32:13.802Z",
+  "predicate": "fdic_certificate",
+  "provenance": [
+   {
+    "locator": "records/fact:f0cfefdaca1ea53c",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:f0cfefdaca1ea53c",
+    "source_id": "source:build:public:pedroza-protocol:v3"
+   },
+   {
+    "locator": "records/fact:f0cfefdaca1ea53c",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "quote": "57903",
+  "source_date": null,
+  "source_ids": [
+   "doc:eecee3658241c7010893b184fac5bf2d701fd1a277a06c4dd2ffca1c42df2b9f"
+  ],
+  "source_versions": {
+   "archive-v8": "sha256:e59d057041c953c79ed83871012ca979d834cce94b69999b5f96644af2d29e00",
+   "build-v9": "sha256:e59d057041c953c79ed83871012ca979d834cce94b69999b5f96644af2d29e00",
+   "public-v3": "sha256:e59d057041c953c79ed83871012ca979d834cce94b69999b5f96644af2d29e00"
+  },
+  "src": "https://banks.data.fdic.gov/api/institutions?filters=CERT%3A57903&fields=NAME%2CCERT%2CACTIVE%2CESTYMD&limit=1&format=json",
+  "subject": "business:poppy-bank",
+  "text": "The FDIC institution record identifies active Poppy Bank as certificate 57903.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "business:poppy-bank",
+     "name": "Poppy Bank",
+     "path": "graph/business/business-poppy-bank-b4319dc2.json",
+     "edge_id": "edge:9ee8910d42395a4e671ab2f7a7b73d4b7f0e5e22b1c0b6fab9570319d1a941b4",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:7626f2216aa4a1d0c69d2851c192bbfa3dd77f5ac3b13825e43945a5a8c72af5",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:e59d057041c953c79ed83871012ca979d834cce94b69999b5f96644af2d29e00",
+     "name": "Source content e59d057041c9",
+     "path": "graph/source_content/4e/sha256-e59d057041c953c79ed83871012ca979d834cce94b69999b5f966-4ecf9ced.json",
+     "edge_id": "edge:849dcbedd0bc6db60969e031cba5ba56391d67674405af24ea8e0c13b720cf04",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:eecee3658241c7010893b184fac5bf2d701fd1a277a06c4dd2ffca1c42df2b9f",
+     "name": "Poppy Bank identity record",
+     "path": "graph/document/08/doc-eecee3658241c7010893b184fac5bf2d701fd1a277a06c4dd2ffca1c-0890f2a1.json",
+     "edge_id": "edge:8d55b4c42d0ac748b553ec87078fb8d5eeb773be429f998777dff46526172a14",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:7d7015c6af0fc1f2cec397400016c2583690c0957ab5ff2f5c61ced5ec71b0f8",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

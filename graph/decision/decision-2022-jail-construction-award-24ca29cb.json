@@ -1,0 +1,90 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "decision-2022-jail-construction-award",
+ "type": "decision",
+ "name": "Replacement Detention Facility construction contract awarded to Broward Builders Inc. ($96.6M; $133M total project)",
+ "md": "graph/decision/decision-2022-jail-construction-award-24ca29cb.md",
+ "json": "graph/decision/decision-2022-jail-construction-award-24ca29cb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/decision/decision-2022-jail-construction-award-24ca29cb.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "decision-2022-jail-construction-award",
+  "kind": "decision",
+  "name": "Replacement Detention Facility construction contract awarded to Broward Builders Inc. ($96.6M; $133M total project)",
+  "props": {
+   "date": "2022-10",
+   "edges": [
+    {
+     "rel": "awarded_to",
+     "to": "company-broward-builders-inc"
+    },
+    {
+     "rel": "decided_by",
+     "to": "agency-napa-county-board-of-supervisors"
+    }
+   ],
+   "population_file": "population/06-airport-infrastructure.jsonl",
+   "priority_score": 44,
+   "process_basis": "Traditional design-bid-build per Justice Design News; the related early-site-work package drew 5 bids (below). Bidder count and spread for the main $96.6M package: UNVERIFIED in fetched sources. Largest single county construction award of the decade found in this pass; competitive form documented, so priority sits below the negotiated airport awards despite higher value",
+   "sources": [
+    "https://www.napacounty.gov/m/newsflash/Archive/Item/411?arcId=737",
+    "https://justicedesignnews.com/news/spacious-new-jail-opens-in-napa-county/"
+   ],
+   "value_basis": "County news release: 'In October of 2022, the county awarded a $96.6 million construction contract to Broward Builders Inc.' Total project $133M; 109,302 SF, 332 beds, 2210 Napa-Vallejo Hwy; architect Lionakis (design agreement awarded Aug 14, 2018); construction manager Vanir Construction Management, Inc.; partial state funding SB 863/SB 844",
+   "verification": "partially_verified"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1513",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "decision",
+  "visibility": "public"
+ },
+ "out": {
+  "awarded_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-broward-builders",
+     "name": "Broward Builders, Inc.",
+     "path": "graph/organization/b8/org-broward-builders-b8725b97.json",
+     "edge_id": "edge:83b86ba17762060c9d5fb9b1bad3775d0805a289d4425c051f054613c210ba46",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "decided_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-board-of-supervisors",
+     "name": "Napa County Board of Supervisors",
+     "path": "graph/organization/3f/agency-napa-county-board-of-supervisors-3f43a9b1.json",
+     "edge_id": "edge:241f6d454109b51e3992c0277dc525848ec5ab05e3246d9ef695f3a54e2e1462",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "awarded_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-broward-builders",
+     "name": "Broward Builders, Inc.",
+     "path": "graph/organization/b8/org-broward-builders-b8725b97.json",
+     "edge_id": "edge:c346f0c407d61bff60e59167737768c21ffbb982f9bdc216cecfdcdf0d1c0a17",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

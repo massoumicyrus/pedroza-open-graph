@@ -1,0 +1,126 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:murray:fppc-14-1317",
+ "type": "fact",
+ "name": "FPPC case 14/1317 concerned two past income disclosures",
+ "md": "graph/fact/21/fact-murray-fppc-14-1317-216bcd9c.md",
+ "json": "graph/fact/21/fact-murray-fppc-14-1317-216bcd9c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/21/fact-murray-fppc-14-1317-216bcd9c.json",
+ "aliases": [],
+ "record": {
+  "administrative_penalty_usd": 200,
+  "date_precision": "2016-11",
+  "disclosure_years": [
+   2011,
+   2014
+  ],
+  "findings": {
+   "no_evidence_of_intent_to_conceal": true,
+   "no_evidence_of_resulting_conflict": true,
+   "statements_amended": true
+  },
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:20:44.789Z",
+    "previous_hash": "03cf851878d6b1d6f9da36a0eb246a931658bacedaf0e33a9797578c15c09f6e",
+    "reason": "Include the order’s favorable findings with the penalty in the canonical fact, matching the existing article and original order."
+   }
+  ],
+  "id": "fact:murray:fppc-14-1317",
+  "name": "FPPC case 14/1317 concerned two past income disclosures",
+  "provenance": [
+   {
+    "locator": "case 14/1317",
+    "source_id": "source:murray:fppc2016"
+   }
+  ],
+  "reconciliation": {
+   "checked_at": "2026-11-16T06:20:44.680Z",
+   "locator": "page 3; checked boxes visually verified",
+   "scope": "Historical disclosure order; not a determination about later votes or campaigns.",
+   "source_url": "https://miscsubjects.com/library/media/a6bbec43-cec6-4fbc-9e28-01b8f36bf51c"
+  },
+  "status": "verified_historical_order",
+  "text": "The 2016 FPPC order in case 14/1317 imposed a $200 penalty on Michael Murray for two failures to timely disclose income sources on his 2011 and 2014 annual statements. The order records that he amended all statements, and that the investigation found no evidence of a resulting conflict of interest or intent to conceal.",
+  "title": "FPPC case 14/1317 concerned two past income disclosures",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-MICHAEL-ALAN-MURRAY",
+     "name": "Michael A. Murray",
+     "path": "graph/person/3a/ent-person-michael-alan-murray-3ad58db1.json",
+     "edge_id": "edge:4c7ae7f9e49ee2fb7905583982806dc174fa48e6e5d39a6a314d79d18e2ea85a",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:0c5f5f68bb11e7238f50d88361f70019828c072319039d22283aea8854ee3a69",
+     "evidence_status": null
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:43a33b780e01d477ba78440e94250096019ad00979813658d4c2dd08edf3d06f",
+     "name": "FPPC stipulation and order, In the Matter of Michael Murray",
+     "path": "graph/document/2e/doc-43a33b780e01d477ba78440e94250096019ad00979813658d4c2dd08-2e490e09.json",
+     "edge_id": "edge:11784d932c3e174c10e8768d94ce2b54b5bcf83635d52ac483752d29dfe7eac1",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:0cdcba5220f854c9525b169cd9c87512b1ca198275d7200fb3c50653bbf78f79",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "article:murray-fppc-2016-disclosures",
+     "name": "What Murray’s $200 FPPC disclosure case actually found",
+     "path": "graph/article/article-murray-fppc-2016-disclosures-ac05c11c.json",
+     "edge_id": "edge:82e70a1dda49233fecad47c830bad9da98afd181b2662a4aa2e5cf7ec69b7d82",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "article:murray-pedroza",
+     "name": "Pedroza’s campaign treasurer also presented Napa’s garbage rate increase",
+     "path": "graph/article/article-murray-pedroza-eb7d4e4c.json",
+     "edge_id": "edge:e2f7e0c52b104b2d22b988c6f355d73d87fadcce1cc96ee1e958b1c092ff0879",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

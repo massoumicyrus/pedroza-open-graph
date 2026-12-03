@@ -21,6 +21,18 @@ w('This repository is a complete, plain-text copy of the public part of the Pedr
   'Supervisors) and the people, companies, contributions, contracts, licenses, parcels, public-records '
   'requests and agency releases around them. Each record carries the source it came from.')
 w('')
+w('**Not technical? Read [GUIDE.md](GUIDE.md) first.** It explains in plain language what this is, what it can '
+  'find and how to use it.')
+w('')
+w('The same data comes in three forms. Use whichever suits you:')
+w('')
+w('1. **[graph/](graph/README.md)**: one Markdown page and one JSON file per object, linked to each other. Click '
+  'through it on GitHub like a wiki; programs fetch the same files as a read-only web API.')
+w('2. **One JSON file** with everything, which explains itself at the top: '
+  'https://github.com/%s/releases/latest/download/pedroza-graph.json.gz' % REPO)
+w('3. **[data/](data/)**: one line per record, one file per type, for search tools, spreadsheets and databases; plus '
+  'a SQLite database in the release.')
+w('')
 w('No account, key or password is needed to read or query anything here. Everything below works with the '
   'files in this repository alone. The website is not required.')
 w('')
@@ -80,7 +92,7 @@ w('sqlite3 pedroza.sqlite')
 w('-- tables: objects(id, type, name, json), edges(id, "from", relation, "to", json), aliases(alias_id, canonical_id)')
 w('select type, count(*) from objects group by type order by 2 desc;')
 w('select relation, "to" from edges where "from" = \'ENT-PERSON-PEDROZA\';')
-w('select json_extract(json, \'$.text\') from objects where type = \'hypothesis\';')
+w('select id, json_extract(json, \'$.props.statement\') from objects where type = \'hypothesis\';')
 w('```')
 w('')
 w('DuckDB, straight from GitHub with nothing downloaded first:')
@@ -112,6 +124,9 @@ w('| `data/index.tsv` | One line per object: id, type, name. |')
 w('| `data/contract.json` | Counts per type and relation, file list, and the graph\'s own coverage and verification statements. |')
 w('| `MANIFEST.sha256` | SHA-256 of every file under `data/`. Check with `shasum -a 256 -c MANIFEST.sha256`. |')
 w('| `tools/export.py` | The program that produced `data/` from the build\'s store. |')
+w('| `graph/` | The same objects as linked Markdown + JSON pages; see graph/README.md. |')
+w('| `GUIDE.md` | Plain-language guide. |')
+w('| `tools/tree.py`, `tools/blob.py` | Programs that write `graph/` and the single JSON file. |')
 w('| `tools/readme.py` | The program that wrote this README from `data/contract.json`. |')
 w('')
 w('## 6. Record shapes')
@@ -139,11 +154,16 @@ w('**`evidence_status`** says how strongly a record is supported. Common values:
 w('')
 w('## 7. What the graph claims and does not claim')
 w('')
-w('- `hypothesis` objects (%d) are open questions, not findings. Each investigative path has three mutually '
-  'exclusive readings (`conflict`, `disclosed-interest`, `ordinary-course`) and the graph does not say which is true.'
+w('- `hypothesis` objects (%d) are open questions, not findings. Each of three investigative paths has three '
+  'alternative readings (`conflict`, `disclosed-interest`, `ordinary-course`), stored in `props.statement`. They are '
+  'competing explanations, not exclusive ones: more than one can be partly true. The graph does not say which is true.'
   % c['types'].get('hypothesis', {}).get('count', 0))
 w('- `pattern` objects (%d) describe a measured arrangement in the records (for example contributions at exactly '
   'the county limit). They state their own explanation and limits.' % c['types'].get('pattern', {}).get('count', 0))
+w('- Most objects are evidence plumbing, not real-world things: `source_observation` (a row or record read from a '
+  'source), `source_value` (the cell values of a row) and `fact` (one sourced statement) are about 86%% of all objects.' % ())
+w('- Types are the labels the sources used and are not merged: `organization`, `org`, `company` and `business` overlap, '
+  'as do several place/project labels. Search across them.')
 w('- Historical source assertions are kept with their source; they are not re-verified by being here.')
 w('- Objects marked private by the maintainer, and deleted objects, are not in this copy. An edge appears only '
   'when both of its ends are public.')

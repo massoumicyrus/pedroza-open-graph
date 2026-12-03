@@ -1,0 +1,118 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:napa-valley-car-club-llc",
+ "type": "organization",
+ "name": "Napa Valley Car Club, LLC",
+ "md": "graph/organization/77/org-napa-valley-car-club-llc-7793b62c.md",
+ "json": "graph/organization/77/org-napa-valley-car-club-llc-7793b62c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/77/org-napa-valley-car-club-llc-7793b62c.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:napa-valley-car-club-llc",
+  "kind": "organization",
+  "name": "Napa Valley Car Club, LLC",
+  "props": {
+   "cluster": "coombs",
+   "role_in_network": "Car club seated at 1207 Coombs Street (per Silverado Investment Group LLC's SI, filed Mar 4, 2024, which names NVCC as its sole manager/member). Sole manager/member OF Silverado Investment Group. Partners include founder Andrew Mazotti and — per NVCC's own Sep 10, 2025 press release — Benjamin Martinez, 'contract entrepreneur' (Lane B identification graded probable; Lane C's document join makes the contractor the Coombs co-manager)."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1987",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "seated_at": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "property:1207-coombs-st",
+     "name": "1207 Coombs Street, Napa",
+     "path": "graph/property/property-1207-coombs-st-387d399b.json",
+     "edge_id": "edge:589240c41795910a3fcf4f725768a3b8da5003c3c863bce2f16c0ed0f52e4da2",
+     "evidence_status": "sourced — filed SI"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:sha256:60f0533888a0784280fdaf6f99f432ca54a7e360f239c18e845fcad3450b8d20",
+     "name": "address_history",
+     "path": "graph/fact/69/fact-sha256-60f0533888a0784280fdaf6f99f432ca54a7e360f239c18e-69be1cad.json",
+     "edge_id": "edge:c32e031c039759727217be90a0cd202e47e6ac777f17b0078626f3b81e8540ab",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:da026329c89cabacb42c5da2b9199b326833c2b2c3aa202739a02f7106ef25dc",
+     "name": "partner_roster_names_benjamin_martinez",
+     "path": "graph/fact/24/fact-sha256-da026329c89cabacb42c5da2b9199b326833c2b2c3aa2027-247bda10.json",
+     "edge_id": "edge:453a593bd5dcd491a8386f8bf311d637fe77da515df353b344b265a00141f78a",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "founder": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-andrew-mazotti",
+     "name": "Andrew Mazotti",
+     "path": "graph/person/13/person-andrew-mazotti-13f0ae11.json",
+     "edge_id": "edge:e9f902de1acdeb1ddbe292906e66b94aac491caf502578aa54477d6f391c1d6a",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "founder_and_agent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person-andrew-mazotti",
+     "name": "Andrew Mazotti",
+     "path": "graph/person/13/person-andrew-mazotti-13f0ae11.json",
+     "edge_id": "edge:e5bc0d7df34b8d20b08c929278573427916fdd587f6fbd772254e22a21ec4a48",
+     "evidence_status": "sourced"
+    }
+   ]
+  },
+  "partner_named_in_press_release": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:benjamin-martinez",
+     "name": "Benjamin Martinez",
+     "path": "graph/person/35/person-benjamin-martinez-35df96d2.json",
+     "edge_id": "edge:bc59b40f0c882f8206390e5e060c829e1d1bf2ce722e131d81b27682c65f4959",
+     "evidence_status": "probable identity (Lane B); the man is the established BME contractor per Lane C"
+    }
+   ]
+  },
+  "sole_manager_member_is": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:silverado-investment-group-llc",
+     "name": "Silverado Investment Group LLC",
+     "path": "graph/organization/63/org-silverado-investment-group-llc-63707461.json",
+     "edge_id": "edge:11b9211b65f3810cd0fe454aa6b57de385cf1ba344d7fb73ed3846e85cb2eff5",
+     "evidence_status": "sourced — filed SI"
+    }
+   ]
+  }
+ }
+}

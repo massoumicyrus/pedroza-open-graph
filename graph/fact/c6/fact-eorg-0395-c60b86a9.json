@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0395",
+ "type": "fact",
+ "name": "entity_number",
+ "md": "graph/fact/c6/fact-eorg-0395-c60b86a9.md",
+ "json": "graph/fact/c6/fact-eorg-0395-c60b86a9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c6/fact-eorg-0395-c60b86a9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0395",
+  "name": "entity_number",
+  "observed_at": "2014-08-22",
+  "predicate": "entity_number",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5005",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "201423810053",
+  "src": "https://www.bizapedia.com/heritage-eats-llc.html | objects.jsonl id=business:heritage-eats props.sos_* (match=FOUND-VARIANT)",
+  "subject": "business:heritage-eats",
+  "text": "201423810053",
+  "type": "fact",
+  "value": {
+   "date": "2014-08-22",
+   "grade": "LEAD",
+   "id": "EORG-0395",
+   "object": "201423810053",
+   "predicate": "entity_number",
+   "source": "https://www.bizapedia.com/heritage-eats-llc.html | objects.jsonl id=business:heritage-eats props.sos_* (match=FOUND-VARIANT)",
+   "subject": "business:heritage-eats"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "business:heritage-eats",
+     "name": "Heritage Eats",
+     "path": "graph/business/business-heritage-eats-2c1b0fb6.json",
+     "edge_id": "edge:e01bb9841204f4cce02ea3152d787b8cf7cd1fdda54a599cad9a2dca5519882b",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

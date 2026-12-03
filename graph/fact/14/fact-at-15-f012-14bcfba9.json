@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT-15-F012",
+ "type": "fact",
+ "name": "employer_name_as_filed",
+ "md": "graph/fact/14/fact-at-15-f012-14bcfba9.md",
+ "json": "graph/fact/14/fact-at-15-f012-14bcfba9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/14/fact-at-15-f012-14bcfba9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:AT-15-F012",
+  "name": "employer_name_as_filed",
+  "observed_at": "2016-12",
+  "predicate": "employer_name_as_filed",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:30261",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "The 2016 Form 700 names the spouse's new employer as 'OLE Health Foundation' (1195 Pear Tree Lane); from 2017 the forms print 'OLE Health' at the same address (1141 Pear Tree Lane in the 2023 form). The Foundation-vs-operator employer distinction is therefore blurred on the face of his own filings: the hiring entity as first filed is the Foundation",
+  "src": "round2/05-form700/lane-f4-filing-extraction.md (extraction of 11 filed Form 700s, PDFs in round2/05-form700/filings/) Schedule C entries 2016 vs 2017-2024",
+  "subject": "org:ole-health-foundation",
+  "text": "The 2016 Form 700 names the spouse's new employer as 'OLE Health Foundation' (1195 Pear Tree Lane); from 2017 the forms print 'OLE Health' at the same address (1141 Pear Tree Lane in the 2023 form). The Foundation-vs-operator employer distinction is therefore blurred on the face of his own filings: the hiring entity as first filed is the Foundation",
+  "type": "fact",
+  "value": {
+   "date": "2016-12",
+   "grade": "",
+   "id": "AT-15-F012",
+   "object": "The 2016 Form 700 names the spouse's new employer as 'OLE Health Foundation' (1195 Pear Tree Lane); from 2017 the forms print 'OLE Health' at the same address (1141 Pear Tree Lane in the 2023 form). The Foundation-vs-operator employer distinction is therefore blurred on the face of his own filings: the hiring entity as first filed is the Foundation",
+   "predicate": "employer_name_as_filed",
+   "source": "round2/05-form700/lane-f4-filing-extraction.md (extraction of 11 filed Form 700s, PDFs in round2/05-form700/filings/) Schedule C entries 2016 vs 2017-2024",
+   "subject": "org:ole-health-foundation"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:ole-health-foundation",
+     "name": "OLE Health Foundation",
+     "path": "graph/organization/1f/org-ole-health-foundation-1f9de96b.json",
+     "edge_id": "edge:7d92d6c202f6b27e438fede2ad1c001390859e199ad27cc07c28f3437bb8d14e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

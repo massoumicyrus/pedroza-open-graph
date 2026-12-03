@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EEDGES-00007",
+ "type": "fact",
+ "name": "cross_lane_recusal_event_join",
+ "md": "graph/fact/2f/fact-r2eedges-00007-2f329665.md",
+ "json": "graph/fact/2f/fact-r2eedges-00007-2f329665.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2f/fact-r2eedges-00007-2f329665.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:R2EEDGES-00007",
+  "name": "cross_lane_recusal_event_join",
+  "observed_at": "2022-02-08",
+  "predicate": "cross_lane_recusal_event_join",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10866",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "The people and press lanes record the same recusal events for Alfredo Pedroza: E-PPL records Pedroza's own statement on 2022-02-08, when recusing, that the lands in question were owned by his father-in-law (Esteban Llamas, manager of Vinedos AP LLC), carried in the UVWMA AgendaNet packet id=59095; E-PRESS records Wine Business (S046) reporting Pedroza left the dais on 2022-02-08 and recused again on 2022-03-01 on the Walt Ranch matter pending FPPC review. The shared event date 2022-02-08 and the Vinedos/Walt Ranch subject join the two lane records of the recusal.",
+  "src": "enrichment-2026-11-16-r2/E-PPL/facts.tsv R2EPPL-00002 + enrichment-2026-11-16-r2/E-PRESS/facts.tsv R2EPRESS-00010 | E-PPL: UVWMA packet id=59095, recusal statement of 2022-02-08; E-PRESS: Wine Business S046 lines on the 2022-02-08 and 2022-03-01 recusals",
+  "subject": "ENT-PERSON-PEDROZA",
+  "text": "The people and press lanes record the same recusal events for Alfredo Pedroza: E-PPL records Pedroza's own statement on 2022-02-08, when recusing, that the lands in question were owned by his father-in-law (Esteban Llamas, manager of Vinedos AP LLC), carried in the UVWMA AgendaNet packet id=59095; E-PRESS records Wine Business (S046) reporting Pedroza left the dais on 2022-02-08 and recused again on 2022-03-01 on the Walt Ranch matter pending FPPC review. The shared event date 2022-02-08 and the Vinedos/Walt Ranch subject join the two lane records of the recusal.",
+  "type": "fact",
+  "value": {
+   "date": "2022-02-08",
+   "grade": "SOURCED",
+   "id": "R2EEDGES-00007",
+   "object": "The people and press lanes record the same recusal events for Alfredo Pedroza: E-PPL records Pedroza's own statement on 2022-02-08, when recusing, that the lands in question were owned by his father-in-law (Esteban Llamas, manager of Vinedos AP LLC), carried in the UVWMA AgendaNet packet id=59095; E-PRESS records Wine Business (S046) reporting Pedroza left the dais on 2022-02-08 and recused again on 2022-03-01 on the Walt Ranch matter pending FPPC review. The shared event date 2022-02-08 and the Vinedos/Walt Ranch subject join the two lane records of the recusal.",
+   "predicate": "cross_lane_recusal_event_join",
+   "source": "enrichment-2026-11-16-r2/E-PPL/facts.tsv R2EPPL-00002 + enrichment-2026-11-16-r2/E-PRESS/facts.tsv R2EPRESS-00010 | E-PPL: UVWMA packet id=59095, recusal statement of 2022-02-08; E-PRESS: Wine Business S046 lines on the 2022-02-08 and 2022-03-01 recusals",
+   "subject": "person:alfredo-pedroza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:e9d2ba127a4145dfbea2ecab2666c20a36b935d29b1e656324272286398d75f5",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

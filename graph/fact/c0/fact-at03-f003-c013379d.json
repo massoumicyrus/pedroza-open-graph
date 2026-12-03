@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT03-F003",
+ "type": "fact",
+ "name": "grants_security_interest_to",
+ "md": "graph/fact/c0/fact-at03-f003-c013379d.md",
+ "json": "graph/fact/c0/fact-at03-f003-c013379d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c0/fact-at03-f003-c013379d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:AT03-F003",
+  "name": "grants_security_interest_to",
+  "observed_at": "2021-10-12",
+  "predicate": "grants_security_interest_to",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29939",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:poppy-bank",
+  "src": "graph/objects.jsonl instrument:poppy-note-2021; vm-round/vm02-vinedos-financing/returns.md §3D",
+  "subject": "company:vinedos-ap-llc",
+  "text": "company:poppy-bank",
+  "type": "fact",
+  "value": {
+   "date": "2021-10-12",
+   "grade": "PRIMARY",
+   "id": "AT03-F003",
+   "object": "company:poppy-bank",
+   "predicate": "grants_security_interest_to",
+   "source": "graph/objects.jsonl instrument:poppy-note-2021; vm-round/vm02-vinedos-financing/returns.md §3D",
+   "subject": "company:vinedos-ap-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:6fced417c6fa542ee83d4fb4679cd72613c5f3c7a91319d4e7c7a9fb5375ed46",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

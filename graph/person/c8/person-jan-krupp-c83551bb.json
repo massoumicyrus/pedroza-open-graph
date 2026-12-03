@@ -1,0 +1,185 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:jan-krupp",
+ "type": "person",
+ "name": "Jan Krupp",
+ "md": "graph/person/c8/person-jan-krupp-c83551bb.md",
+ "json": "graph/person/c8/person-jan-krupp-c83551bb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/c8/person-jan-krupp-c83551bb.json",
+ "aliases": [
+  "jan-krupp",
+  "person:jan-r-krupp"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:jan-krupp",
+  "kind": "person",
+  "name": "Jan Krupp",
+  "props": {
+   "lanes": [
+    "e"
+   ],
+   "merged_alias_ids": [
+    "jan-krupp",
+    "person:jan-r-krupp"
+   ],
+   "note": "Physician; co-founder of Krupp Brothers and Stagecoach Vineyard with brother Bart Krupp",
+   "props": {
+    "lanes": [
+     "e"
+    ],
+    "merged_alias_ids": [
+     "jan-krupp"
+    ],
+    "note": "Physician; co-founder of Krupp Brothers and Stagecoach Vineyard with brother Bart Krupp"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:902",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "co-founder": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company:stagecoach-vineyard",
+     "name": "Stagecoach Vineyard",
+     "path": "graph/company/company-stagecoach-vineyard-fdfdc717.json",
+     "edge_id": "edge:4831e421c5a61b7e880c647e40397a1afe12dd148b63fe5514aed1fafc0716a6",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "org:krupp-brothers-llc",
+     "name": "Krupp Brothers LLC",
+     "path": "graph/organization/2b/org-krupp-brothers-llc-2b68e556.json",
+     "edge_id": "edge:aede72cfcb88bd6532e28932af6c0a4646f6ddcca0e7fc10a669ce2ed62e5704",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "member_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:krupp-brothers-llc",
+     "name": "Krupp Brothers LLC",
+     "path": "graph/organization/2b/org-krupp-brothers-llc-2b68e556.json",
+     "edge_id": "edge:995490de95acf7e6cd4f00b947c8da798f220eac97043b63eb1ce41d9efd2076",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "org:krupp-brothers-vineyards-llc",
+     "name": "Krupp Brothers Vineyards LLC",
+     "path": "graph/organization/ca/org-krupp-brothers-vineyards-llc-ca981f92.json",
+     "edge_id": "edge:5692cdb4658e43b7726198ba0ffb32fec348fa0071e3cd0d8f4fda933f94add1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "prior_owner_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "mountain-peak-property",
+     "name": "Mountain Peak winery property, 3265 Soda Canyon Road, Napa (APN 032-500-033)",
+     "path": "graph/property/mountain-peak-property-1caad9a3.json",
+     "edge_id": "edge:61f316881fdb45ba877c268eabf1a9c4d180fdccac323106821966786cd603f6",
+     "evidence_status": "SINGLE-SOURCE"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 7,
+   "listed": 7,
+   "items": [
+    {
+     "id": "fact:AT01-F089",
+     "name": "alias_of",
+     "path": "graph/fact/c7/fact-at01-f089-c7b41943.json",
+     "edge_id": "edge:f64042d2846678266ce5928c18e010b8fca0a604cf33d716340234e179b675e8",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EPPL-00204",
+     "name": "role_or_description",
+     "path": "graph/fact/c8/fact-eppl-00204-c84517ed.json",
+     "edge_id": "edge:eb7a846816db215ab023a33f8198a95373ce134440516b2a745b355931cdff4b",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-01091",
+     "name": "member_of",
+     "path": "graph/fact/33/fact-eppl-01091-33c64b9a.json",
+     "edge_id": "edge:b04331fed826d80dca5f16df90a8d878e15ea054d7159ac79b6ee021ab8aedad",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01092",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/2b/fact-eppl-01092-2b5d902e.json",
+     "edge_id": "edge:2128ad7f35845926987d2c6ca8105dda6ffcdd2ae20f01bef11437ccf2fcddea",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01093",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/78/fact-eppl-01093-78a63a06.json",
+     "edge_id": "edge:f5c37395e95ba356195c335081a4fae527766665230932f91e5fac077fb5af88",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1364",
+     "name": "member_of",
+     "path": "graph/fact/d6/fact-f-s1364-d6802a36.json",
+     "edge_id": "edge:06d1203c19542434bf624f312454d5a029388b8c48c94b528d5dad008724b845",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1370",
+     "name": "member_of",
+     "path": "graph/fact/bf/fact-f-s1370-bf5ef091.json",
+     "edge_id": "edge:1d08f45955cd99d2dfbff108fb1a2ddc77379e13e2f8d92c6e71f531b2d0b81a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "founder_and_seller": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:stagecoach-vineyard",
+     "name": "Stagecoach Vineyard",
+     "path": "graph/company/company-stagecoach-vineyard-fdfdc717.json",
+     "edge_id": "edge:71d574a0fe9891f1a5b7b74855d977cbeea4aed859b1dd8997a5ad7aa57a8e86",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "vineyard_manager_under": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:esteban-llamas",
+     "name": "Esteban Llamas",
+     "path": "graph/person/8a/person-esteban-llamas-8a1b2705.json",
+     "edge_id": "edge:8005d2e0fd56f44a2399697b84a0d3bd33c92f99190758176902832967d12e1c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

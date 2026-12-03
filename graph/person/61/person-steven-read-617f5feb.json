@@ -1,0 +1,85 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:steven-read",
+ "type": "person",
+ "name": "Steven Read",
+ "md": "graph/person/61/person-steven-read-617f5feb.md",
+ "json": "graph/person/61/person-steven-read-617f5feb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/61/person-steven-read-617f5feb.json",
+ "aliases": [
+  "Steven Read"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:steven-read",
+  "kind": "person",
+  "name": "Steven Read",
+  "props": {
+   "description": "Peter's brother; Read Investments co-founding partner; no source ties him to the ranch purchase itself",
+   "merged_alias_ids": [
+    "Steven Read"
+   ],
+   "note": "Brother of Peter Read; Founding Partner of Read Investments; a separate, more prolific donor — do not conflate",
+   "props": {
+    "description": "Peter's brother; Read Investments co-founding partner; no source ties him to the ranch purchase itself",
+    "merged_alias_ids": [
+     "Steven Read"
+    ],
+    "note": "Brother of Peter Read; Founding Partner of Read Investments; a separate, more prolific donor — do not conflate"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:776",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "founding partner of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:read-investments",
+     "name": "Read Investments",
+     "path": "graph/organization/3e/org-read-investments-3ee1043b.json",
+     "edge_id": "edge:7d045f633f8f8adc0a0e455acb9ffa31fbf21634ca10310f3cf02d52d5aa4e20",
+     "evidence_status": "INDEPENDENT-SECONDARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "article:all-in-the-pedroza-record",
+     "name": "All In: The Pedroza Record",
+     "path": "graph/article/article-all-in-the-pedroza-record-74ee4d32.json",
+     "edge_id": "edge:b1f8a4227fd0933465250f027857df0e3ef4d86b2baf673e15bea471792a4b55",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "fact:AT01-F247",
+     "name": "alias_of",
+     "path": "graph/fact/85/fact-at01-f247-85851eb6.json",
+     "edge_id": "edge:c5dfaf17886b06e44fcb871d963b020e8d3bc5df2e2b50cea998f376d6b4da03",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EPPL-00160",
+     "name": "role_or_description",
+     "path": "graph/fact/20/fact-eppl-00160-20c4455b.json",
+     "edge_id": "edge:755dee23c4d636d9c5b76582e71b80b5c5ed231399dfef66caf6e3dcfc8c87c1",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ }
+}

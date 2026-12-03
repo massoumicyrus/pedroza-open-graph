@@ -1,0 +1,66 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:aeddba234da3791c9d0dba676773998c04caa595ac3763bb3a5dbad58d843e07",
+ "type": "source_content",
+ "name": "ProPublica Nonprofit Explorer",
+ "md": "graph/source_content/1d/sha256-aeddba234da3791c9d0dba676773998c04caa595ac3763bb3a5db-1d91b90c.md",
+ "json": "graph/source_content/1d/sha256-aeddba234da3791c9d0dba676773998c04caa595ac3763bb3a5db-1d91b90c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/1d/sha256-aeddba234da3791c9d0dba676773998c04caa595ac3763bb3a5db-1d91b90c.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:aeddba234da3791c9d0dba676773998c04caa595ac3763bb3a5dbad58d843e07",
+  "name": "ProPublica Nonprofit Explorer",
+  "provenance": [
+   {
+    "locator": "content/sha256:aeddba234da3791c9d0dba676773998c04caa595ac3763bb3a5dbad58d843e07",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "listed_public_source",
+   "id": "page:https://projects.propublica.org/nonprofits/",
+   "title": "ProPublica Nonprofit Explorer",
+   "type": "web_page",
+   "url": "https://projects.propublica.org/nonprofits/"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:2771acc43659f7d1a3c25238a0f7e278343afe7c5a072e2a0595e5d33965190a",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "page:https://projects.propublica.org/nonprofits/",
+     "name": "ProPublica Nonprofit Explorer",
+     "path": "graph/web_page/page-https-projects-propublica-org-nonprofits-9d4ead78.json",
+     "edge_id": "edge:8c19c10a4fcb997cdc3dd6af829c1f70f5c7be9cbab4a4be9424078a9c647240",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:2f705cd504bfedd983f98fa239985c7bd6b150dfb3dfba2bfd2ec2fb7994ce8a",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

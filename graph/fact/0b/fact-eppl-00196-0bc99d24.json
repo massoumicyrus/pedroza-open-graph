@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00196",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/0b/fact-eppl-00196-0bc99d24.md",
+ "json": "graph/fact/0b/fact-eppl-00196-0bc99d24.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/0b/fact-eppl-00196-0bc99d24.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00196",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8557",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> Emmolo River Ranch LLC",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:charles-j-wagner rel=member_of dst=company:emmolo-river-ranch-llc",
+  "subject": "person:charles-j-wagner",
+  "text": "member_of -> Emmolo River Ranch LLC",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00196",
+   "object": "member_of -> Emmolo River Ranch LLC",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:charles-j-wagner rel=member_of dst=company:emmolo-river-ranch-llc",
+   "subject": "person:charles-j-wagner"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:charles-j-wagner",
+     "name": "Charles J. \"Chuck\" Wagner",
+     "path": "graph/person/1e/person-charles-j-wagner-1ece97a2.json",
+     "edge_id": "edge:6ba50d5d6674600cbe0336a346303714058c5cd941d89ced5a3ed8c43dc8dd01",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

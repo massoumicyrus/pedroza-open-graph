@@ -1,0 +1,123 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-09-12-6M",
+ "type": "matter",
+ "name": "matter:2017-09-12-6M",
+ "md": "graph/matter/fb/matter-2017-09-12-6m-fb1aa2c6.md",
+ "json": "graph/matter/fb/matter-2017-09-12-6m-fb1aa2c6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/fb/matter-2017-09-12-6m-fb1aa2c6.json",
+ "aliases": [
+  "dec-2017-09-12-napa-6m",
+  "matter:2017-09-12-6m-4ea0d053"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-09-12-6M",
+  "kind": "matter",
+  "name": "matter:2017-09-12-6M",
+  "props": {
+   "action": "consent calendar, passed as block, no individual vote recorded",
+   "amounts_in_title": [
+    11178
+   ],
+   "beneficiary_candidates": [],
+   "body": "Napa County Board of Supervisors",
+   "competition": "not_stated_in_record",
+   "date": "2017-09-12",
+   "disposition_basis": "no individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6M",
+   "flags": [],
+   "linked_entities": [
+    "Vine Trail"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2017-09-12-napa-6m",
+    "matter:2017-09-12-6m-4ea0d053"
+   ],
+   "mover": "",
+   "notes": "document no(s): R-2017- | block motion: moved by Alfredo Pedroza, seconded by Ryan Gregory, to approve consent items as amended — passed 5-0",
+   "pedroza_disposition": "not_recorded",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=43830",
+   "vote_tally": "5-0",
+   "why_included": [
+    "linked_entity:Vine Trail"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:4440",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:aa416003ca6607f78c7fd0a9119094154daa7740c71067d4f910c01d125079b8",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-01894",
+     "name": "board_action_recorded",
+     "path": "graph/fact/20/fact-r2evote-01894-2009887c.json",
+     "edge_id": "edge:547175f756f2c8e404e55e6e48365b2204d5a00f83d8c92daf7b5177901cafd4",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-01895",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/39/fact-r2evote-01895-39d712cc.json",
+     "edge_id": "edge:291186bc9fcb6ee5f0bef57d0a091c6f3ff94ccb6135ddf2afb242c184622e89",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:085ba7ad0875a40b782f8fef11124050bdca1962d20938adbc3ea40dedccaee7",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:3952ed88124b30168c0d1dfb477a159d4efd7a1c185947e7d70497505088288b",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

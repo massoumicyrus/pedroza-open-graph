@@ -1,0 +1,49 @@
+# matter, group 41
+
+45 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2017-12-05-9a-33399015-41ed54e3.md) `matter:2017-12-05-9a-33399015`
+- [8:00 AM CLOSED SESSION PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: Director of Planning, Building and Environmental Services](matter-2022-02-08-22-08-894de378-419628e8.md) `matter:2022-02-08-22-08-894de378`
+- [9:00 AM Recess to the Silverado Community Services District (SCSD) meeting (see SCSD Minutes).](matter-2018-06-12-9f-fcd0186a-41b0d066.md) `matter:2018-06-12-9f-fcd0186a`
+- [Agricultural Commissioner/Sealer of Weights and Measures to give an update on the European Grapevine Moth (EGVM) program. Agricultural Commissioner-Sealer of We](matter-2015-08-25-10a-7323d361-41e42d36.md) `matter:2015-08-25-10a-7323d361`
+- [Amend the Classification Specification and Title for Water Conservation Specialist and Amend the Citywide Staffing Plan](matter-2014-11-18-hist-11473-1e4b0f14-4159fb90.md) `matter:2014-11-18-hist-11473-1e4b0f14`
+- [Approve and authorize Amendment No. 3 to Agreement No. F-103 (FC) with Somach, Simmons & Dunn for Fiscal Years 23/24 and 24/25, at an annual maximum cost of $60](matter-2024-02-20-24-18-2889f6a3-41c041e8.md) `matter:2024-02-20-24-18-2889f6a3`
+- [Approve the Boating Safety Miscellaneous Equipment Grant for Fiscal Year 2024-25, associated Budget Amendment, and authorize the Sheriff to approve all grant re](matter-2024-11-05-24-1794-0ef28b3c-412ac65c.md) `matter:2024-11-05-24-1794-0ef28b3c`
+- [Auditor-Controller requests approval of a budget transfer increasing the appropriations for Fiscal Year 2021-22 by $93,639 for carryover projects from Fiscal Ye](matter-2021-08-17-21-744-a579a803-41e8f033.md) `matter:2021-08-17-21-744-a579a803`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign Amendment No. 1 to revenue Agreement No. 180023B with the Napa County Offic](matter-2018-06-19-6e-2ce2487d-41301254.md) `matter:2018-06-19-6e-2ce2487d`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representative: Heather Ruiz, Director of Human Resources Employee Organiza](matter-2017-11-14-15b-31bbdf20-414245bd.md) `matter:2017-11-14-15b-31bbdf20`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION(Government Code Section 54956.9) Name of case: John and Judy Ahmann, as individuals and Trustees of the Ahma](matter-2018-05-22-15b-0f0c241b-418a2d4d.md) `matter:2018-05-22-15b-0f0c241b`
+- [CONSENT ITEMS](matter-2022-05-03-x-4a679cc9-41b5756a.md) `matter:2022-05-03-x-4a679cc9`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2021-10-19-x-19e621e5-415b2ad9.md) `matter:2021-10-19-x-19e621e5`
+- [County Executive Officer and Aging and Disability Program Manager request the reappointment of the following applicants to the Napa County In-Home Supportive Se](matter-2021-11-02-21-1089-48a6c543-41aa69d8.md) `matter:2021-11-02-21-1089-48a6c543`
+- [County Executive Officer requests: 1. Review and acceptance of the Fiscal Year 2015-16 Third Quarter Fiscal Review; and 2. Approval of Budget Transfer No. CEO 0](matter-2016-06-07-6cc-fd93bac4-41f817f5.md) `matter:2016-06-07-6cc-fd93bac4`
+- [Deputy County Fire Chief requests the following actions regarding purchasing a camper shell for utility pickup in the fire prevention fleet (4/5 vote required):](matter-2023-08-22-23-1448-d952136b-418cbd9e.md) `matter:2023-08-22-23-1448-d952136b`
+- [Director of Corrections requests approval of and authorization for the Chair to sign Addendum No. 1 to Agreement No. 200333B with Lexipol, LLC for a contract ma](matter-2022-01-11-21-1428-fe6d03fb-41ad610e.md) `matter:2022-01-11-21-1428-fe6d03fb`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to: 1. Terminate current Agreement No. 170922B with Rex Adamson as of](matter-2021-09-14-21-726-5bb0c41e-41c0f8e4.md) `matter:2021-09-14-21-726-5bb0c41e`
+- [Director of Human Resources and Director of Corrections request adoption of a resolution amending the Departmental Allocation List for the Corrections Departmen](matter-2016-04-05-6r-598452c9-414039b7.md) `matter:2016-04-05-6r-598452c9`
+- [Director of Human Resources, on behalf of the Napa County Employee Relations Panel, requests the Board of Supervisors adopt the Employee Relations Panel recomme](matter-2022-05-17-22-993-1499a1ac-41a7ad72.md) `matter:2022-05-17-22-993-1499a1ac`
+- [Director of Library Services and Community Outreach requests designation of all County of Napa Library locations as smoke-free campuses.](matter-2016-07-12-6p-375dd5f0-4153d87c.md) `matter:2016-07-12-6p-375dd5f0`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the](matter-2016-09-13-6b-738d380f-4114e021.md) `matter:2016-09-13-6b-738d380f`
+- [Director of Public Works requests adoption of a Resolution transferring $566,830 from the Accumulated Capital Outlay Division of the Capital Projects Fund to th](matter-2023-06-27-23-0704-e3e18aaa-41425a67.md) `matter:2023-06-27-23-0704-e3e18aaa`
+- [Director of Public Works requests approval of Budget Transfer No. DPW059 for the following for the project closure of 2017 Storm Silverado Trail MPM 18.04 Proje](matter-2021-06-08-21-288-68aeecac-41eb31b0.md) `matter:2021-06-08-21-288-68aeecac`
+- [matter:2015-05-12-6e-fa3b7ebc](matter-2015-05-12-6e-fa3b7ebc-41a1530b.md) `matter:2015-05-12-6e-fa3b7ebc`
+- [matter:2017-02-28-6E](matter-2017-02-28-6e-412f63e5.md) `matter:2017-02-28-6E`
+- [matter:2017-09-12-6y-797fad14](matter-2017-09-12-6y-797fad14-41422187.md) `matter:2017-09-12-6y-797fad14`
+- [matter:2018-01-09-6T](matter-2018-01-09-6t-417421e7.md) `matter:2018-01-09-6T`
+- [matter:2018-02-27-6G](matter-2018-02-27-6g-41e212c5.md) `matter:2018-02-27-6G`
+- [matter:2018-02-27-6Q](matter-2018-02-27-6q-41e21616.md) `matter:2018-02-27-6Q`
+- [matter:2018-03-20-6GG](matter-2018-03-20-6gg-4184a591.md) `matter:2018-03-20-6GG`
+- [matter:2019-02-26-6K](matter-2019-02-26-6k-41bb5be9.md) `matter:2019-02-26-6K`
+- [matter:2019-12-10-6B](matter-2019-12-10-6b-41cf466e.md) `matter:2019-12-10-6B`
+- [matter:2020-03-24-6R](matter-2020-03-24-6r-41695f85.md) `matter:2020-03-24-6R`
+- [matter:2020-05-05-6cc-092aacc2](matter-2020-05-05-6cc-092aacc2-41822d0b.md) `matter:2020-05-05-6cc-092aacc2`
+- [matter:2020-05-14-9A](matter-2020-05-14-9a-41bceb9a.md) `matter:2020-05-14-9A`
+- [matter:2020-06-23-6V](matter-2020-06-23-6v-41a384e9.md) `matter:2020-06-23-6V`
+- [matter:2020-07-21-6C](matter-2020-07-21-6c-4152337a.md) `matter:2020-07-21-6C`
+- [matter:2020-08-18-6F](matter-2020-08-18-6f-41d77ee7.md) `matter:2020-08-18-6F`
+- [matter:2023-09-26-23-1538](matter-2023-09-26-23-1538-41affc01.md) `matter:2023-09-26-23-1538`
+- [matter:2024-06-25-24-1076-fa8d1b83](matter-2024-06-25-24-1076-fa8d1b83-41065cc9.md) `matter:2024-06-25-24-1076-fa8d1b83`
+- [matter:2024-11-12-24-1819](matter-2024-11-12-24-1819-41cc0c53.md) `matter:2024-11-12-24-1819`
+- [Presentation of a proclamation to Jacqueline Connors, Deputy Director, Administrator of Alcohol and Drug Programs and Debbie Peecook, Chair of Napa County Alcoh](matter-2015-08-25-4a-58f2257c-4115268f.md) `matter:2015-08-25-4a-58f2257c`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes County Executive Officer and Auditor-Controller request the following relating to County Service Area No. 4 (CSA No. 4) - Far](matter-2021-06-15-21-552-6c9674a7-418e9dab.md) `matter:2021-06-15-21-552-6c9674a7`
+- [Sheriff to present the Napa County Sheriff’s Office 2023 Annual Report and information regarding emergency preparedness, response, and disaster recovery. (No Fi](matter-2024-05-07-24-432-a2d6baa9-4157bde3.md) `matter:2024-05-07-24-432-a2d6baa9`

@@ -1,0 +1,235 @@
+# Sheet1
+
+`source:sheet:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930` · type `sheet_tab` · [JSON](source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.json)
+
+## Record
+
+- **id**: source:sheet:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930
+- **type**: sheet_tab
+- **name**: Sheet1
+- **title**: Sheet1
+- **complete_values**: `true`
+- **gid**: `1613771930`
+- **grid_columns**: `11`
+- **grid_rows**: `19413`
+- **observed_at**: 2026-11-13T18:45:56.782Z
+- **parent_source**: source:workbook:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg
+- **provider_value_render**: UNFORMATTED_VALUE
+- **row_bound**: `19413`
+- **source_values_fingerprint**: d7c669934605b2fbdf383d055255103b5ee0c2277f70e6cd3ac4f1265187d959
+- **url**: https://docs.google.com/spreadsheets/d/1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg/edit#gid=1613771930
+- **visibility**: public
+- **workbook_id**: 1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg
+
+## Links out (this → other)
+
+**in_case** (1)
+
+- [Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph](../graph/pedroza-graph-4dca0885.md) `pedroza-graph`
+
+
+## Links in (other → this)
+
+**sourced_from** (19399, first 200 listed)
+
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10000) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10000`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10001) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10001`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10002) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10002`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10003) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10003`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10004) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10004`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10005) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10005`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10006) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10006`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10007) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10007`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10008) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10008`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10009) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10009`
+- [Le Colline: a 20.6-acre vineyard proposed on an 88.3-acre property south of Angwin (about 28 acres of grading), in the Conn Creek headwaters above Lake Hennesse](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1000) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1000`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10010) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10010`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10011) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10011`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10012) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10012`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10013) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10013`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10014) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10014`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10015) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10015`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10016) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10016`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10017) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10017`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10018) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10018`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10019) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10019`
+- [Jun 6, 2023 — the Board approved the Le Colline appeal-hearing stipulations as amended, 5–0, Pedroza voting aye (File 23-0788), ahead of the August appeal heari](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1001) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1001`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10020) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10020`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10021) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10021`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10022) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10022`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10023) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10023`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10024) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10024`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10025) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10025`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10026) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10026`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10027) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10027`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10028) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10028`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10029) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10029`
+- [Pedroza on the final Le Colline decision (Nov 7, 2023): he said he disagreed with the board majority's decision but respected it.](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1002) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1002`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10030) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10030`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10031) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10031`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10032) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10032`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10033) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10033`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10034) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10034`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10035) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10035`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10036) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10036`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10037) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10037`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10038) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10038`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10039) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10039`
+- [Both Le Colline dissenters, Pedroza and Gregory, were Farm Bureau-endorsed supervisors.](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1003) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1003`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10040) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10040`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10041) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10041`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10042) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10042`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10043) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10043`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10044) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10044`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10045) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10045`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10046) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10046`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10047) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10047`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10048) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10048`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10049) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10049`
+- [— Mountain Peak Winery](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1004) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1004`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10050) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10050`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10051) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10051`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10052) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10052`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10053) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10053`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10054) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10054`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10055) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10055`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10056) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10056`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10057) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10057`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10058) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10058`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10059) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10059`
+- [Mountain Peak Winery: Use Permit P13-00320-UP, (street address omitted) — a 100,000-gallon/yr winery (33,424-sf cave, 8,046-sf tasting/office building) on a 41.](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1005) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1005`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10060) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10060`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10061) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10061`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10062) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10062`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10063) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10063`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10064) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10064`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10065) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10065`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10066) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10066`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10067) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10067`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10068) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10068`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10069) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10069`
+- [Apr 18, 2017 — the Board's Mountain Peak appeal hearing was continued to May 23, 2017; on May 23 the Board adopted motions of intent to deny all four appeals (A](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1006) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1006`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10070) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10070`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10071) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10071`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10072) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10072`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10073) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10073`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10074) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10074`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10075) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10075`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10076) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10076`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10077) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10077`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10078) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10078`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10079) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10079`
+- [Aug 22, 2017 — Pedroza voted YES on each of the four resolutions denying the Mountain Peak appeals and upholding the approval (Resolutions 2017-130 through 2017](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1007) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1007`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10080) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10080`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10081) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10081`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10082) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10082`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10083) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10083`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10084) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10084`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10085) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10085`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10086) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10086`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10087) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10087`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10088) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10088`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10089) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10089`
+- [After the Oct 2017 Atlas Fire, the opponents' Superior Court suit (Soda Canyon Group petition, filed Sep 20, 2017) forced the county to reconsider the Mountain ](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1008) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1008`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10090) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10090`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10091) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10091`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10092) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10092`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10093) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10093`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10094) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10094`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10095) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10095`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10096) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10096`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10097) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10097`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10098) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10098`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10099) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10099`
+- [May 18, 2021 — on remand, the Board voted 3–2 to uphold the Mountain Peak permit: Pedroza (chair), Gregory and Wagenknecht in the majority; Dillon and Ramos aga](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1009) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1009`
+- [Edge type](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-100) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:100`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10100) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10100`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10101) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10101`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10102) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10102`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10103) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10103`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10104) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10104`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10105) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10105`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10106) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10106`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10107) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10107`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10108) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10108`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10109) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10109`
+- [Jul 13, 2021 — the remand Findings of Fact on Mountain Peak were adopted 3–1, Pedroza voting yes with Gregory and Wagenknecht; Dillon no (File 21-576).](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1010) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1010`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10110) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10110`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10111) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10111`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10112) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10112`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10113) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10113`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10114) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10114`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10115) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10115`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10116) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10116`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10117) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10117`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10118) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10118`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10119) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10119`
+- [Nov 8, 2022 — the Board voted 5–0 (Pedroza aye) to set aside the Mountain Peak approval and rescind its Negative Declaration, in compliance with the Superior Co](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1011) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1011`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10120) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10120`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10121) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10121`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10122) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10122`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10123) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10123`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10124) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10124`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10125) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10125`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10126) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10126`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10127) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10127`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10128) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10128`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10129) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10129`
+- [Donor adjacency, as reported: of $477,025 donated to the Pedroza, Ramos and Gregory campaigns in 2015–16, 87% came from wineries and business interests, and win](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1012) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1012`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10130) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10130`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10131) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10131`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10132) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10132`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10133) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10133`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10134) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10134`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10135) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10135`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10136) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10136`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10137) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10137`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10138) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10138`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10139) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10139`
+- [CLAIM (Lisa Seran, letter to the editor, Napa Valley Register, Feb 15, 2022): Pedroza's vote in favor of Mountain Peak Winery "increased the value of the six pa](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1013) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1013`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10140) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10140`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10141) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10141`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10142) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10142`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10143) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10143`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10144) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10144`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10145) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10145`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10146) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10146`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10147) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10147`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10148) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10148`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10149) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10149`
+- [— The monopole ad hoc (Illumination Technologies)](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1014) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1014`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10150) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10150`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10151) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10151`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10152) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10152`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10153) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10153`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10154) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10154`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10155) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10155`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10156) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10156`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10157) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10157`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10158) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10158`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10159) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10159`
+- [Jul 21, 2020 — on a motion by Wagenknecht seconded by Pedroza, the Board voted 5–0 to move forward with contract negotiations on Illumination Technologies' mono](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1015) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1015`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10160) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10160`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10161) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10161`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10162) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10162`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10163) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10163`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10164) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10164`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10165) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10165`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10166) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10166`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10167) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10167`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10168) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10168`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10169) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10169`
+- [CLAIM (Amy Martenson, Patch Neighbor News, May 2, 2021, reporting her inquiries to Lederer and a series of public-records requests): the ad hoc committee's two ](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1016) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1016`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10170) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10170`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10171) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10171`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10172) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10172`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10173) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10173`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10174) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10174`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10175) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10175`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10176) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10176`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10177) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10177`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10178) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10178`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10179) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10179`
+- [The monopole was installed at the corner of Soda Canyon Road and Silverado Trail, across from Soda Canyon Store, after residents within 1,000 feet of the origin](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-1017) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:1017`
+- [VOTES — lane5-bos-2023-2024.jsonl](../_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7.md#row-10180) `sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:10180`
+

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1445",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/0a/fact-eorg-1445-0a7b65bc.md",
+ "json": "graph/fact/0a/fact-eorg-1445-0a7b65bc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/0a/fact-eorg-1445-0a7b65bc.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1445",
+  "name": "entity_type",
+  "observed_at": "2019-09-23",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6055",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Limited Liability Company",
+  "src": "https://www.bizapedia.com/playbook-strategies-group-llc.html | objects.jsonl id=org:playbook-strategies-group props.sos_* (match=FOUND-VARIANT)",
+  "subject": "org:playbook-strategies-group",
+  "text": "Limited Liability Company",
+  "type": "fact",
+  "value": {
+   "date": "2019-09-23",
+   "grade": "LEAD",
+   "id": "EORG-1445",
+   "object": "Limited Liability Company",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/playbook-strategies-group-llc.html | objects.jsonl id=org:playbook-strategies-group props.sos_* (match=FOUND-VARIANT)",
+   "subject": "org:playbook-strategies-group"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:playbook-strategies-group",
+     "name": "Playbook Strategies Group",
+     "path": "graph/organization/06/org-playbook-strategies-group-067fca02.json",
+     "edge_id": "edge:15e382b3018e0aa43f9e0d1b523fd9b746c74328607885bd0047f2311c47ae67",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

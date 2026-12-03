@@ -1,0 +1,60 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "address:520-westgate-dr-napa",
+ "type": "address-cluster",
+ "name": "520 Westgate Drive, Napa, CA",
+ "md": "graph/address_cluster/address-520-westgate-dr-napa-c7f6b159.md",
+ "json": "graph/address_cluster/address-520-westgate-dr-napa-c7f6b159.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/address_cluster/address-520-westgate-dr-napa-c7f6b159.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "address:520-westgate-dr-napa",
+  "kind": "address-cluster",
+  "name": "520 Westgate Drive, Napa, CA",
+  "props": {
+   "props": {
+    "note": "Registered-agent address of Benjamin Martinez as agent for 1207 Coombs St LLC (SOS).",
+    "task": "AT-02"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12482",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "address-cluster",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:AT02-F007",
+     "name": "cluster_note",
+     "path": "graph/fact/4a/fact-at02-f007-4ada7632.json",
+     "edge_id": "edge:1aba88ff2e4bde8c329d24dc20eb8e1919fd4da2744787eb3c030e62ed79fe90",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "agent_address_at": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:1207-coombs-st-llc",
+     "name": "1207 Coombs St LLC",
+     "path": "graph/organization/b5/org-1207-coombs-st-llc-b57b830b.json",
+     "edge_id": "edge:7df1398ef213e3c621d02584eba5c7f036aab238070e4c7d34ce21eeae12b868",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

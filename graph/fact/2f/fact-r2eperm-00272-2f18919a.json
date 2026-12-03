@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00272",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/2f/fact-r2eperm-00272-2f18919a.md",
+ "json": "graph/fact/2f/fact-r2eperm-00272-2f18919a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2f/fact-r2eperm-00272-2f18919a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00272",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-08-13",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12920",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 5D-3 BENCH; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Revised; version 6; effective 2026-08-13; expiry 2026-12-31; reported size 4.9 ACRES; geometry calc_acres 4.92267019; crop GRAPE, WINE; location 3276 VICHY AVE NAPA; permit_num_site_id 28004755D-3; pk_permit 1301326; pk_site_id 14752559; version rows in service for this site: 9",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800475' AND site_id='5D-3' (latest of 9 version rows, live fetch 2026-11-16)",
+  "subject": "site:5D-3-BENCH",
+  "text": "site 5D-3 BENCH; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Revised; version 6; effective 2026-08-13; expiry 2026-12-31; reported size 4.9 ACRES; geometry calc_acres 4.92267019; crop GRAPE, WINE; location 3276 VICHY AVE NAPA; permit_num_site_id 28004755D-3; pk_permit 1301326; pk_site_id 14752559; version rows in service for this site: 9",
+  "type": "fact",
+  "value": {
+   "date": "2026-08-13",
+   "grade": "RECORD",
+   "id": "R2EPERM-00272",
+   "object": "site 5D-3 BENCH; permit 2800475; permittee BIANCO WINEGROWING; permit_yr 2026; status Revised; version 6; effective 2026-08-13; expiry 2026-12-31; reported size 4.9 ACRES; geometry calc_acres 4.92267019; crop GRAPE, WINE; location 3276 VICHY AVE NAPA; permit_num_site_id 28004755D-3; pk_permit 1301326; pk_site_id 14752559; version rows in service for this site: 9",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800475' AND site_id='5D-3' (latest of 9 version rows, live fetch 2026-11-16)",
+   "subject": "site:5D-3-BENCH"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:5D-3-BENCH",
+     "name": "site:5D-3-BENCH",
+     "path": "graph/site/site-5d-3-bench-f92fea57.json",
+     "edge_id": "edge:2d9394e355a3994e106ebb4e72307d9186aa386ea7b29307d3054f7074da7a62",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

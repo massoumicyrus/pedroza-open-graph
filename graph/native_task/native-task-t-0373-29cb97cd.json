@@ -1,0 +1,115 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "native-task:T-0373",
+ "type": "native_task",
+ "name": "Pedroza AT-06 | Timeline Alignment Engine",
+ "md": "graph/native_task/native-task-t-0373-29cb97cd.md",
+ "json": "graph/native_task/native-task-t-0373-29cb97cd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/native_task/native-task-t-0373-29cb97cd.json",
+ "aliases": [],
+ "record": {
+  "case_snapshot_ref": "sha256:5e58b98d4788c36a4c95407a5d369cc54df23ea4a8d7a93cb6d70a5c1a2b45bd",
+  "current_state": "taken",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:25:49.135Z",
+    "previous_hash": "d46110eaa373542834203729cd7a6a9f5ffbc5097278bd94adfa64f736d454df",
+    "reason": "Reconcile current request and task evidence without changing underlying agency or native task states."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:27:37.593Z",
+    "previous_hash": "2a1cf49b48dcf008a343ae903ba2debcd25c641cec1118c97f921cbd6662fe57",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "native-task:T-0373",
+  "name": "Pedroza AT-06 | Timeline Alignment Engine",
+  "native_id": "T-0373",
+  "owning_api": "/api/tasks/T-0373",
+  "owning_api_hash": "sha256:773e97b85fd75c621ea7dcc8251524f9fdfeeba018fdc5a008b4fa78b30531dd",
+  "owning_api_verified_at": "2026-11-21T02:22:20Z",
+  "provenance": [
+   {
+    "locator": "T-0373",
+    "source_id": "source:build:native-tasks"
+   }
+  ],
+  "source": "build native task API",
+  "source_state_note": "Current state and November 20 evidence verified through the owning task API.",
+  "title": "Pedroza AT-06 | Timeline Alignment Engine",
+  "type": "native_task",
+  "updated": "2026-11-21T02:22:16.303Z",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:4ec483d048c4e8eb518b933c8a7ba98dee2af3ce2eb442ad34e00d80b4a73d8a",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:5e58b98d4788c36a4c95407a5d369cc54df23ea4a8d7a93cb6d70a5c1a2b45bd",
+     "name": "Pedroza AT-06 | Timeline Alignment Engine",
+     "path": "graph/source_content/f9/sha256-5e58b98d4788c36a4c95407a5d369cc54df23ea4a8d7a93cb6d70-f95e020c.json",
+     "edge_id": "edge:c625502a0edc721129757ac0e07c61b08da81d114bb63c93df7cf8f314458b35",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "has_case_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:f1d3eea20dcbeee8e0c7b2d867090912ecfcf5776f9b43ab29bc8f40ebd99468",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "linked_to_native_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:AT-06",
+     "name": "Timeline Alignment Engine",
+     "path": "graph/protocol_task/protocol-task-task-at-06-710028f2.json",
+     "edge_id": "edge:2451c792fd981389a9156ca0fd20af64b04face35ed3872a4225bfca655007ad",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "receipt_for_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "receipt:build:pedroza-at-06-t-0373",
+     "name": "Verification receipt — Pedroza AT-06 (T-0373), worker pedroza-tasks-05",
+     "path": "graph/task_receipt/receipt-build-pedroza-at-06-t-0373-c0ec0d4f.json",
+     "edge_id": "edge:927194df7f8f23aecbc2e56332c6e55cf6fa8be968f515509428b707f83f27d5",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

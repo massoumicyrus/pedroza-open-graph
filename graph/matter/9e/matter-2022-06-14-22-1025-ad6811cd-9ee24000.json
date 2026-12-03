@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-06-14-22-1025-ad6811cd",
+ "type": "matter",
+ "name": "PUBLIC HEARING 1:45 PM Director of Planning, Building and Environmental Services and Auditor-Controller request the following pertaining to the Fiscal Year 2022",
+ "md": "graph/matter/9e/matter-2022-06-14-22-1025-ad6811cd-9ee24000.md",
+ "json": "graph/matter/9e/matter-2022-06-14-22-1025-ad6811cd-9ee24000.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/9e/matter-2022-06-14-22-1025-ad6811cd-9ee24000.json",
+ "aliases": [
+  "matter:2022-06-14-22-1025"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-06-14-22-1025-ad6811cd",
+  "kind": "matter",
+  "name": "PUBLIC HEARING 1:45 PM Director of Planning, Building and Environmental Services and Auditor-Controller request the following pertaining to the Fiscal Year 2022-23 Groundwater Sustainability Agency bu",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-06-14",
+   "file": "22-1025",
+   "merged_alias_ids": [
+    "matter:2022-06-14-22-1025"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=4799&GUID=E058B300-8A17-4B09-99AE-AF54AE961A1F"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16307",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:b96c0af6543808f793513482cb0e977d75a2659cee3c9b32074339c30e11c878",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06409",
+     "name": "board_action_recorded",
+     "path": "graph/fact/8c/fact-r2evote-06409-8c42ad1e.json",
+     "edge_id": "edge:bd35f381abf1681375acfbe80c1825cddd716c2f9c60d9c6743a5ea83553a37c",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06410",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/8f/fact-r2evote-06410-8f7cc64b.json",
+     "edge_id": "edge:ec2b690febb5bc583e7477ed657735022892c9c2a00a7d36af35bc337d6822c1",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:0e1853cd40e0d6858fa2c5a8086ff52148459e765757f5c16c5bc2917408b5df",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:48ee0438cb423a588725ef897c18982270bb7ec90370529d11bd7411bd43ff9a",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

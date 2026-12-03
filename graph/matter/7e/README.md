@@ -1,0 +1,54 @@
+# matter, group 7e
+
+50 objects.
+
+- [9:00 AM Recess to the Monticello Public Cemetery District (MPCD) special meeting (see MPCD Meeting Minutes).](matter-2019-02-26-9c-bee9b38c-7e89b8c1.md) `matter:2019-02-26-9c-bee9b38c`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of Budget Transfer No. AGC003increasing appropriations in the Agricultural Commission](matter-2016-12-06-6d-ccb1f322-7efb6c46.md) `matter:2016-12-06-6d-ccb1f322`
+- [ANNUAL FINANCIAL AUDIT REQUESTED ACTION: Approval and Acceptance of the Authority’s annual June 30, 2024 financial audit.](matter-2024-12-16-24-2113-d3c6dddf-7e80d9a6.md) `matter:2024-12-16-24-2113-d3c6dddf`
+- [Approve and authorize Agreement No. 240402B with Soluna Outreach Solutions, LLC for a maximum of $6,000 for the term April 1, 2024 through June 30, 2024 to tran](matter-2024-06-25-24-1054-f4a1f344-7e7f80d9.md) `matter:2024-06-25-24-1054-f4a1f344`
+- [Approve and authorize the disposal of one surplus piece of equipment by way of trade-in. (Fiscal Impact: $28,000 Revenue; Fleet; Not Budgeted; Discretionary)](matter-2024-08-20-24-1192-950e18df-7e8261a8.md) `matter:2024-08-20-24-1192-950e18df`
+- [Approve and instruct the Clerk of the Board to file the Internal Audit Plan for Fiscal Year 2024-25 and accept the results of Fiscal Year 2023-24 Audit Plan. (N](matter-2024-07-23-24-1187-66b9f714-7e2c0c89.md) `matter:2024-07-23-24-1187-66b9f714`
+- [Approve the Regular Meeting Minutes of the Housing Authority.](matter-2013-02-05-hist-8232-cf1e9857-7ed27615.md) `matter:2013-02-05-hist-8232-cf1e9857`
+- [Auditor-Controller requests the Board of Supervisors to accept the internal audit quarterly monitoring report to the Napa County Housing Authority for the quart](matter-2023-11-07-23-1786-db966349-7ee051d3.md) `matter:2023-11-07-23-1786-db966349`
+- [Auditor-Controller requests the Board to accept and instruct the Clerk of the Board to file the quarterly report of donations received for the quarter ended Mar](matter-2022-05-03-22-883-97687cef-7edb3188.md) `matter:2022-05-03-22-883-97687cef`
+- [County Counsel requests adoption of a resolution adopting the Conflict of Interest Code for the Napa-Lake Workforce Investment Board. R-2015-35](matter-2015-03-24-6j-aa0472b1-7eaf6a03.md) `matter:2015-03-24-6j-aa0472b1`
+- [Director of Child Support Services requests approval of and authorization for the Chair to sign a Plan of Cooperation with the Superior Court of California, Cou](matter-2015-06-23-6c-b1c1e2a2-7e90f451.md) `matter:2015-06-23-6c-b1c1e2a2`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No.](matter-2015-05-05-6u-37e3548b-7eed8383.md) `matter:2015-05-05-6u-37e3548b`
+- [Director of Human Resources and Assessor-Recorder-County Clerk request adoption of a Resolution amending the Departmental Allocation List for the Assessor, Reco](matter-2022-09-13-22-1696-74933554-7eefbcfe.md) `matter:2022-09-13-22-1696-74933554`
+- [Director of Public Works and County Executive Officer request the following regarding the "Napa County HOJ Emergency Freight Elevator Repair, PW 16-11A": 1.](matter-2016-08-02-6j-d8283aaf-7ed4d931.md) `matter:2016-08-02-6j-d8283aaf`
+- [Director of Public Works requests adoption of a resolution establishing a No Parking/No Standing zone on Old Soda Springs Road, beginning one-quarter mile from ](matter-2016-06-14-6o-2461f7fd-7e117c82.md) `matter:2016-06-14-6o-2461f7fd`
+- [Director of Public Works requests award of the contract for the Silverado Trail Overlay, Phase G, City of Calistoga (MP 25.97) to Larkmead Lane (MP 22.71) Proje](matter-2016-06-14-6j-8bb292ab-7ee86656.md) `matter:2016-06-14-6j-8bb292ab`
+- [Director of Public Works requests the following actions for the “Monticello Area Paving Project,” RDS 23-15: 1. Award of the construction contract for the “Mont](matter-2023-08-08-23-1374-cd188b0d-7e539a7b.md) `matter:2023-08-08-23-1374-cd188b0d`
+- [Interim County Executive Officer, acting as the Director of Emergency Services, requests adoption of a Resolution continuing the State of Local Emergency due to](matter-2022-11-08-22-1999-2170ff68-7e3dceae.md) `matter:2022-11-08-22-1999-2170ff68`
+- [Interview and Appointment to the Napa Public Access Cable TV Board](matter-2013-04-16-hist-8605-8f4a55c3-7e20fef6.md) `matter:2013-04-16-hist-8605-8f4a55c3`
+- [matter:2016-04-19-3A](matter-2016-04-19-3a-7e107713.md) `matter:2016-04-19-3A`
+- [matter:2016-12-20-11B](matter-2016-12-20-11b-7eb872a7.md) `matter:2016-12-20-11B`
+- [matter:2017-02-07-9C](matter-2017-02-07-9c-7e33819a.md) `matter:2017-02-07-9C`
+- [matter:2017-06-06-6J](matter-2017-06-06-6j-7e40aa57.md) `matter:2017-06-06-6J`
+- [matter:2017-06-20-9F](matter-2017-06-20-9f-7ef32982.md) `matter:2017-06-20-9F`
+- [matter:2017-08-29-6M](matter-2017-08-29-6m-7e0a6098.md) `matter:2017-08-29-6M`
+- [matter:2017-09-19-6D](matter-2017-09-19-6d-7ebe6766.md) `matter:2017-09-19-6D`
+- [matter:2017-11-21-6C](matter-2017-11-21-6c-7e5c89b9.md) `matter:2017-11-21-6C`
+- [matter:2018-09-11-6h-eb98a64c](matter-2018-09-11-6h-eb98a64c-7ef98e38.md) `matter:2018-09-11-6h-eb98a64c`
+- [matter:2019-01-29-6J](matter-2019-01-29-6j-7e94d2f3.md) `matter:2019-01-29-6J`
+- [matter:2019-05-21-6O](matter-2019-05-21-6o-7e313fd4.md) `matter:2019-05-21-6O`
+- [matter:2019-06-18-6PP](matter-2019-06-18-6pp-7e60839f.md) `matter:2019-06-18-6PP`
+- [matter:2020-03-10-6C](matter-2020-03-10-6c-7e029b04.md) `matter:2020-03-10-6C`
+- [matter:2020-10-20-6P](matter-2020-10-20-6p-7efe1e4e.md) `matter:2020-10-20-6P`
+- [matter:2020-12-08-6O](matter-2020-12-08-6o-7ee33657.md) `matter:2020-12-08-6O`
+- [matter:2020-12-15-6X](matter-2020-12-15-6x-7e6ba3ae.md) `matter:2020-12-15-6X`
+- [matter:2021-06-15-21-488-bee8f7a9](matter-2021-06-15-21-488-bee8f7a9-7ee2e7ca.md) `matter:2021-06-15-21-488-bee8f7a9`
+- [matter:2023-03-28-23-0458](matter-2023-03-28-23-0458-7ee99219.md) `matter:2023-03-28-23-0458`
+- [matter:2023-04-04-23-0313-f3a1dbca](matter-2023-04-04-23-0313-f3a1dbca-7eb72814.md) `matter:2023-04-04-23-0313-f3a1dbca`
+- [matter:2023-06-27-23-0467-97448c5c](matter-2023-06-27-23-0467-97448c5c-7e00a4cd.md) `matter:2023-06-27-23-0467-97448c5c`
+- [matter:2023-07-18-23-1287](matter-2023-07-18-23-1287-7e28e0d4.md) `matter:2023-07-18-23-1287`
+- [matter:2024-06-25-24-942-affd0c65](matter-2024-06-25-24-942-affd0c65-7e5a3f84.md) `matter:2024-06-25-24-942-affd0c65`
+- [matter:2024-12-03-24-1984-362620e6](matter-2024-12-03-24-1984-362620e6-7e69dcc8.md) `matter:2024-12-03-24-1984-362620e6`
+- [Presentation of a Proclamation recognizing November 2024 as “National Adoption Awareness Month” in Napa County. (No Fiscal Impact)](matter-2024-11-05-24-1745-519190da-7e035448.md) `matter:2024-11-05-24-1745-519190da`
+- [Presentation of a Proclamation recognizing September 2024 as “Suicide Prevention Awareness Month” in Napa County. (No Fiscal Impact)](matter-2024-09-10-24-1371-16d78d2f-7eab78cb.md) `matter:2024-09-10-24-1371-16d78d2f`
+- [Receive a presentation from the San Francisco Bay Conservation and Development Commission (BCDC) by Dana Brechwald, Assistant Planning Director for Climate Adap](matter-2024-06-25-24-1069-be39c898-7e2bc3f9.md) `matter:2024-06-25-24-1069-be39c898`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) regular meeting (See NCFCWCD Minutes).](matter-2015-01-06-9k-ed912399-7e6d2e7e.md) `matter:2015-01-06-9k-ed912399`
+- [Requesting approval of Budget Amendments for Information Technology Services in multiple subdivisions, totaling $455,000 for services, supplies, utilities, and ](matter-2024-06-25-24-1067-08c85477-7ebad51a.md) `matter:2024-06-25-24-1067-08c85477`
+- [Second reading and adoption of an ordinance amending various sections of Title 15, Buildings and Construction, of the Napa County Code to provide additional pro](matter-2021-05-18-21-063-fd2aa116-7edf3bda.md) `matter:2021-05-18-21-063-fd2aa116`
+- [SET MATTER 10:30 AM - Affordable Housing Director of Housing & Homeless Services requests the Board of Supervisors receive a comprehensive review of Affordable ](matter-2023-07-25-23-1212-4482f4da-7e4efff3.md) `matter:2023-07-25-23-1212-4482f4da`
+- [SET MATTER 1:45 PM - 5 Minutes Auditor-Controller requests adoption of a resolution adopting the recommended budget for the Groundwater Sustainability Agency fo](matter-2021-07-20-21-620-9146894b-7ebf89a6.md) `matter:2021-07-20-21-620-9146894b`

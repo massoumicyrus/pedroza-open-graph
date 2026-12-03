@@ -1,0 +1,71 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:national-union-of-healthcare-workers-candidate-committee",
+ "type": "donor",
+ "name": "National Union of Healthcare Workers Candidate Committee",
+ "md": "graph/donor/donor-national-union-of-healthcare-workers-candidate-committ-b7a4d505.md",
+ "json": "graph/donor/donor-national-union-of-healthcare-workers-candidate-committ-b7a4d505.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-national-union-of-healthcare-workers-candidate-committ-b7a4d505.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:national-union-of-healthcare-workers-candidate-committee",
+  "kind": "donor",
+  "name": "National Union of Healthcare Workers Candidate Committee",
+  "props": {
+   "note": "County committee donor; printed forms: National Union of Healthcare Workers Candidate Committee"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:860",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:8494ccbaba2085aa13bb5f3d2f6282b7e0d7734a3a5c646e971d0e8e49c4666b",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:5b0ff9e686a31bd65a77c2338b25a3fd0ff429091879943bf65bd3df483c293d",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:27dcbcc8e43f080fbb9b12dd6a11c4da2db0b55bdda1e8cf9779a13bd912df48",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/47/fact-sha256-27dcbcc8e43f080fbb9b12dd6a11c4da2db0b55bdda1e8cf-471be60f.json",
+     "edge_id": "edge:d4deae0562b5309b145a84218897e027fbb06ef07d9872a63c94c74df3b1e319",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

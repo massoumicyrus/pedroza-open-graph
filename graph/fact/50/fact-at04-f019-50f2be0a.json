@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT04-F019",
+ "type": "fact",
+ "name": "part_vii_director_expansion_join",
+ "md": "graph/fact/50/fact-at04-f019-50f2be0a.md",
+ "json": "graph/fact/50/fact-at04-f019-50f2be0a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/50/fact-at04-f019-50f2be0a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:AT04-F019",
+  "name": "part_vii_director_expansion_join",
+  "observed_at": "",
+  "predicate": "part_vii_director_expansion_join",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29987",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "graph:donor-and-contractor-sets",
+  "src": "Expansion completed: 63 PersonNm surface entries extracted from the 8 OLE Health IRS e-file XML returns in ole-health/xml/ (all EIN 23-7221695). Name-variant normalization (an AT-01 pass inside this task): Andrew P Torge=Andrew Torge; Patricia/Patti/Patricia Patti McFarland; Beatrice/Betty Labastida; Madeline/Mady Hernandez; Jennifer/Jennifer Ann Wilson; Deborah/Deb Goodin; Allison Crisp with/without DO MPH; Teresa Shinder with/without DO FAAP. Exact-name joins against the graph's person/donor set produced 5 hits: Alicia Hardy (CEO), Sonia Tolbert (Chief Development Officer — the office Brenda Pedroza's philanthropy role sits under; Pedroza podcast Ep. 36 guest, 2025), Pete Richmond (Vice Chair, OLE Operating Board; Secretary, OLE Foundation Board), Ridge Tolbert (patient board member via the CommuniCare side of the 2023 merger; surname match with Sonia resolved toward coincidence in the corpus, relationship UNSOURCED), Melissa Marshall (CommuniCare CEO pre-merger, FYE2023 comp $341,657; OLE Chief Strategy Officer at merger; departed Mar 2024 with $219,531 severance — the only severance in any OLE year read). The remaining Part VII names have NO exact match in the graph's donor or contractor sets; one surname-only overlap (Richard Jones vs donor James Jones) is not a match and was not merged. | ole-health/xml/*.xml (8 IRS e-file returns, EIN 237221695); graph/objects.jsonl and graph/edges.jsonl join run 2026-11-10; vm-round/vm07-intermediaries/edges.tsv (Richmond, Tolbert edges)",
+  "subject": "organization:ole-health",
+  "text": "graph:donor-and-contractor-sets",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "PRIMARY",
+   "id": "AT04-F019",
+   "object": "graph:donor-and-contractor-sets",
+   "predicate": "part_vii_director_expansion_join",
+   "source": "Expansion completed: 63 PersonNm surface entries extracted from the 8 OLE Health IRS e-file XML returns in ole-health/xml/ (all EIN 23-7221695). Name-variant normalization (an AT-01 pass inside this task): Andrew P Torge=Andrew Torge; Patricia/Patti/Patricia Patti McFarland; Beatrice/Betty Labastida; Madeline/Mady Hernandez; Jennifer/Jennifer Ann Wilson; Deborah/Deb Goodin; Allison Crisp with/without DO MPH; Teresa Shinder with/without DO FAAP. Exact-name joins against the graph's person/donor set produced 5 hits: Alicia Hardy (CEO), Sonia Tolbert (Chief Development Officer — the office Brenda Pedroza's philanthropy role sits under; Pedroza podcast Ep. 36 guest, 2025), Pete Richmond (Vice Chair, OLE Operating Board; Secretary, OLE Foundation Board), Ridge Tolbert (patient board member via the CommuniCare side of the 2023 merger; surname match with Sonia resolved toward coincidence in the corpus, relationship UNSOURCED), Melissa Marshall (CommuniCare CEO pre-merger, FYE2023 comp $341,657; OLE Chief Strategy Officer at merger; departed Mar 2024 with $219,531 severance — the only severance in any OLE year read). The remaining Part VII names have NO exact match in the graph's donor or contractor sets; one surname-only overlap (Richard Jones vs donor James Jones) is not a match and was not merged. | ole-health/xml/*.xml (8 IRS e-file returns, EIN 237221695); graph/objects.jsonl and graph/edges.jsonl join run 2026-11-10; vm-round/vm07-intermediaries/edges.tsv (Richmond, Tolbert edges)",
+   "subject": "organization:ole-health"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:72e66e27fa6de6128567a17af825e86815fc62705e6fb16ec6307e2014803163",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00307",
+ "type": "fact",
+ "name": "calag_operator_history_summary",
+ "md": "graph/fact/26/fact-r2eperm-00307-26dfe93b.md",
+ "json": "graph/fact/26/fact-r2eperm-00307-26dfe93b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/26/fact-r2eperm-00307-26dfe93b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00307",
+  "name": "calag_operator_history_summary",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_operator_history_summary",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12955",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "permit 2800487; permittee: CORTINA VINEYARD MANAGEMENT; CalAg records 512; distinct sites 44; permit years 2022-2026; latest record: site 4A-1 HENRY VINEYARD, status Issued, effective 2026-12-30, expiry 2026-12-31",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800487'&returnGeometry=false (live fetch 2026-11-16, 512 records)",
+  "subject": "operator:2800487",
+  "text": "permit 2800487; permittee: CORTINA VINEYARD MANAGEMENT; CalAg records 512; distinct sites 44; permit years 2022-2026; latest record: site 4A-1 HENRY VINEYARD, status Issued, effective 2026-12-30, expiry 2026-12-31",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00307",
+   "object": "permit 2800487; permittee: CORTINA VINEYARD MANAGEMENT; CalAg records 512; distinct sites 44; permit years 2022-2026; latest record: site 4A-1 HENRY VINEYARD, status Issued, effective 2026-12-30, expiry 2026-12-31",
+   "predicate": "calag_operator_history_summary",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800487'&returnGeometry=false (live fetch 2026-11-16, 512 records)",
+   "subject": "operator:2800487"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "operator:2800487",
+     "name": "operator:2800487",
+     "path": "graph/operator/operator-2800487-7a077f8b.json",
+     "edge_id": "edge:68eeae019ac9c970c164af1ca3047268d732083a453ac927cf1664278545bc2b",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

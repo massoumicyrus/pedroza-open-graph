@@ -1,0 +1,50 @@
+# matter, group 28
+
+46 objects.
+
+- [9:00 AM Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (see NCFPWIA Minutes).](matter-2017-01-10-9e-027ed0f8-284923ab.md) `matter:2017-01-10-9e-027ed0f8`
+- [9:25 AM County Executive Officer requests the Board receive a presentation on the Affordable Housing Fund and affordable housing activities including farmworker](matter-2017-03-07-9d-fa805411-28122c0f.md) `matter:2017-03-07-9d-fa805411`
+- [Adopt a Resolution to amend the Table and Index of Classification and the Departmental Allocation List for the Auditor Controller’s Office effective November 9,](matter-2024-10-29-24-1780-7c0cbd56-280f5fb9.md) `matter:2024-10-29-24-1780-7c0cbd56`
+- [Approval of plans and specifications for the “North County Crossroads Paving project”, RDS 24-08, and authorization to advertise for sealed bids and opening of ](matter-2024-04-09-24-577-e9623746-287ad89e.md) `matter:2024-04-09-24-577-e9623746`
+- [Approve and authorize Agreement No. 250180B with Napa Communities Firewise Foundation through June 30, 2025 with two additional one-year term extensions to prov](matter-2024-09-10-24-1586-158f7332-28f1e79b.md) `matter:2024-09-10-24-1586-158f7332`
+- [Approve and authorize revenue Agreement No. 170821B with Napa County Office of Education to provide a School Resource Officer at Juvenile Court and Camille Cree](matter-2024-08-20-24-1305-99d19976-28e488e7.md) `matter:2024-08-20-24-1305-99d19976`
+- [Auditor-Controller requests adoption of a resolution adding Part I: Section 6C of the Napa County Policy Manual - Internal Control Policy.](matter-2016-10-18-6aa-48dec1e9-28632deb.md) `matter:2016-10-18-6aa-48dec1e9`
+- [Auditor-Controller requests adoption of a resolution establishing the Fiscal Year 2021-2022 appropriation limit and estimated revenue subject to the limit for t](matter-2021-09-28-21-826-060a95d5-28c43893.md) `matter:2021-09-28-21-826-060a95d5`
+- [Auditor-Controller requests the Board accept and instruct the Clerk of the Board to file the quarterly report of gifts, bequests and donations received for the ](matter-2016-08-30-6y-e706b454-28c6ce44.md) `matter:2016-08-30-6y-e706b454`
+- [Conduct a public meeting to allow public testimony on the renewal of the Napa Valley Tourism Improvement District (NVTID) and the levy of assessments on lodging](matter-2024-12-03-24-1964-bdf547e4-285b7123.md) `matter:2024-12-03-24-1964-bdf547e4`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4: (One case) Closed session held](matter-2015-10-20-15b-4d22d47f-2861de5f.md) `matter:2015-10-20-15b-4d22d47f`
+- [County Executive Officer requests two appointments to the Mental Health Board, one appointment to represent the category of Consumer and one to represent the ca](matter-2016-10-04-6ee-1aee2e1e-28405a36.md) `matter:2016-10-04-6ee-1aee2e1e`
+- [County Executive Officer requests: 1. Review and acceptance of the Fiscal Year 2014-15 Third Quarter Fiscal Review; and 2. Approval of Budget Transfer No.](matter-2015-06-09-10e-45be57c0-2813c15c.md) `matter:2015-06-09-10e-45be57c0`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 7 to Agreement No.](matter-2015-06-23-6h-fca3eda0-287d1498.md) `matter:2015-06-23-6h-fca3eda0`
+- [Director of Housing and Homeless Services requests adoption of a Resolution regarding the assessments for County Service Area No. 4 (CSA No.4): 1. Acceptance of](matter-2022-05-03-22-462-bd4c515e-28c2de19.md) `matter:2022-05-03-22-462-bd4c515e`
+- [Director of Human Resources requests adoption of a Resolution rescinding and replacing Resolution No. 2022-126, adopted September 13, 2022, to make a technical ](matter-2022-09-27-22-1776-5da9a89e-28c3347f.md) `matter:2022-09-27-22-1776-5da9a89e`
+- [Director of Human Resources requests approval of and authorization for the Chair to sign Agreement No. 230412B with Self-Insured Services Company d.b.a. Benefit](matter-2023-05-16-23-0846-7484252b-28eecd52.md) `matter:2023-05-16-23-0846-7484252b`
+- [Director of Planning, Building and Environmental Services requests the following actions regarding the Watershed Information and Conservation Council (WICC) of ](matter-2020-09-15-10c-3c590e28-288d94a2.md) `matter:2020-09-15-10c-3c590e28`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Lease Agreement No. 170685B with the Senate Rules Commi](matter-2023-10-17-23-1662-649c8865-286d0254.md) `matter:2023-10-17-23-1662-649c8865`
+- [Interim Director of Planning, Building and Environmental Services (PBES) requests adoption of a Resolution authorizing Napa County to affirm this Human Right to](matter-2022-12-06-22-2202-ee90592e-28f15c49.md) `matter:2022-12-06-22-2202-ee90592e`
+- [matter:2017-02-28-6G](matter-2017-02-28-6g-2856e5e9.md) `matter:2017-02-28-6G`
+- [matter:2017-07-18-11B](matter-2017-07-18-11b-28076a9f.md) `matter:2017-07-18-11B`
+- [matter:2017-12-05-9B](matter-2017-12-05-9b-289a22e7.md) `matter:2017-12-05-9B`
+- [matter:2018-02-06-6D](matter-2018-02-06-6d-2894f086.md) `matter:2018-02-06-6D`
+- [matter:2019-01-08-6D](matter-2019-01-08-6d-285aa442.md) `matter:2019-01-08-6D`
+- [matter:2019-10-15-6A](matter-2019-10-15-6a-284e3cd2.md) `matter:2019-10-15-6A`
+- [matter:2020-01-14-6Q](matter-2020-01-14-6q-28c3f016.md) `matter:2020-01-14-6Q`
+- [matter:2020-02-04-6C](matter-2020-02-04-6c-28acaf74.md) `matter:2020-02-04-6C`
+- [matter:2020-03-24-6D](matter-2020-03-24-6d-289cb580.md) `matter:2020-03-24-6D`
+- [matter:2022-04-19-22-404-03ea47d4](matter-2022-04-19-22-404-03ea47d4-2838e537.md) `matter:2022-04-19-22-404-03ea47d4`
+- [matter:2022-05-03-22-845-acb1b78e](matter-2022-05-03-22-845-acb1b78e-28212dde.md) `matter:2022-05-03-22-845-acb1b78e`
+- [matter:2022-05-17-22-876-205b1dcc](matter-2022-05-17-22-876-205b1dcc-282bbccb.md) `matter:2022-05-17-22-876-205b1dcc`
+- [matter:2023-06-06-23-0702](matter-2023-06-06-23-0702-282c80d1.md) `matter:2023-06-06-23-0702`
+- [matter:2023-06-27-23-1069](matter-2023-06-27-23-1069-280ed4f8.md) `matter:2023-06-27-23-1069`
+- [matter:2024-07-09-24-1133-aade535c](matter-2024-07-09-24-1133-aade535c-28cb05c5.md) `matter:2024-07-09-24-1133-aade535c`
+- [matter:2024-12-17-24-2067](matter-2024-12-17-24-2067-28690cfd.md) `matter:2024-12-17-24-2067`
+- [matter:2026-03-10-26-316](matter-2026-03-10-26-316-28ec23db.md) `matter:2026-03-10-26-316`
+- [matter:2026-03-10-26-90](matter-2026-03-10-26-90-2827a291.md) `matter:2026-03-10-26-90`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Child Support Services](matter-2024-12-02-24-1948-ab189555-28b0462e.md) `matter:2024-12-02-24-1948-ab189555`
+- [Receive and accept a presentation of the annual report regarding the status of the Napa County General Plan and progress in its implementation as required by Go](matter-2024-03-26-24-322-6c3e063e-2881e7d3.md) `matter:2024-03-26-24-322-6c3e063e`
+- [Revise funding from Park Development to General Fund for the Kennedy Park and Senior Center Master Plans and authorizing an appropriation adjustment.](matter-2014-06-17-hist-10987-327d0196-287b184e.md) `matter:2014-06-17-hist-10987-327d0196`
+- [Second reading and adoption of an ordinance amending Napa County Code section 2.04.011 to extend the sunset provision for the Board of Supervisor's regular meet](matter-2015-02-03-6j-a8ba72e8-28f89c52.md) `matter:2015-02-03-6j-a8ba72e8`
+- [SET MATTER 9:05 A.M. Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Bo](matter-2022-02-08-22-281-f95ca62b-284f2c7b.md) `matter:2022-02-08-22-281-f95ca62b`
+- [SET MATTER 9:30 AM - 10 Minutes Agricultural Commissioner/Sealer of Weights and Measures requests the following actions related to Weights & Measures fees: 1. H](matter-2021-07-20-21-644-07be821c-2829b8a3.md) `matter:2021-07-20-21-644-07be821c`
+- [Sheriff requests approval of and authorization for the](matter-2016-06-21-6c-4750f048-2810f84e.md) `matter:2016-06-21-6c-4750f048`
+- [SUPPLEMENTAL ITEM PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957) Title: County Counsel](matter-2021-12-13-21-1375-01ef6d0c-284b1703.md) `matter:2021-12-13-21-1375-01ef6d0c`

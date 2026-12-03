@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:0b08ef24932cc5b7e10b1197727b51cf658c39ff9ecfb07feeaea89a1538d2e4",
+ "type": "source_content",
+ "name": "Query lender -> secured property -> entity -> official approval",
+ "md": "graph/source_content/8e/sha256-0b08ef24932cc5b7e10b1197727b51cf658c39ff9ecfb07feeaea-8e85bb88.md",
+ "json": "graph/source_content/8e/sha256-0b08ef24932cc5b7e10b1197727b51cf658c39ff9ecfb07feeaea-8e85bb88.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/8e/sha256-0b08ef24932cc5b7e10b1197727b51cf658c39ff9ecfb07feeaea-8e85bb88.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:0b08ef24932cc5b7e10b1197727b51cf658c39ff9ecfb07feeaea89a1538d2e4",
+  "name": "Query lender -> secured property -> entity -> official approval",
+  "provenance": [
+   {
+    "locator": "content/sha256:0b08ef24932cc5b7e10b1197727b51cf658c39ff9ecfb07feeaea89a1538d2e4",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T20:10:00-08:00",
+   "completion_criteria": "Financial instrument and approval path",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T20:10:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T251",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 11",
+   "source_row": 252,
+   "source_state": "COMPLETED",
+   "source_where": "Recorded commercial instruments, decisions",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Query lender -> secured property -> entity -> official approval",
+   "type": "task",
+   "work_id": "T251"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:1a50d196a54f4b2bf67f085b1920e0f7c3dbc062f8dab3d5be97142c0789ac5c",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T251",
+     "name": "Query lender -> secured property -> entity -> official approval",
+     "path": "graph/protocol_task/protocol-task-task-t251-73427af4.json",
+     "edge_id": "edge:9a38a14065c7dd9147e75b322ad2f6d07c17ab6ba24aa8d544001a8b6a998111",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

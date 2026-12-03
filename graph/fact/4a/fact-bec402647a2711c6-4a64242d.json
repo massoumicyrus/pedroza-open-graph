@@ -1,0 +1,95 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:bec402647a2711c6",
+ "type": "fact",
+ "name": "fact:bec402647a2711c6",
+ "md": "graph/fact/4a/fact-bec402647a2711c6-4a64242d.md",
+ "json": "graph/fact/4a/fact-bec402647a2711c6-4a64242d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4a/fact-bec402647a2711c6-4a64242d.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-16T11:01:25.060Z",
+  "created_at": "2026-11-16T11:01:25.463Z",
+  "evidence_status": "Primary record; statement attributed to its author",
+  "id": "fact:bec402647a2711c6",
+  "observed_at": "2026-11-16T11:01:25.060Z",
+  "provenance": [
+   {
+    "source_id": "document:sha256:57d550eaf6279126fcada64b735bcf6abbb314f4b5dc1ac9bc6f09b9e1eb3eb9"
+   }
+  ],
+  "quote": "On behalf of my client we hereby withdraw the referenced application.",
+  "relations": [
+   {
+    "evidence": "document:sha256:57d550eaf6279126fcada64b735bcf6abbb314f4b5dc1ac9bc6f09b9e1eb3eb9",
+    "relation": "about",
+    "to": "source_observation:napa-pbes:planning:P21-00286"
+   },
+   {
+    "evidence": "https://services.napacounty.gov/OBPBESPAV/api/Document/AW1IbpmYh27N1htz5WyuOyf4oar%C3%81CVdc8IKvZ6DJUps38riDoAGw1XRNJlaKIrlDrWPYtybfjUhq0XFVICyPz94%3D/",
+    "relation": "sourced_from",
+    "to": "document:sha256:57d550eaf6279126fcada64b735bcf6abbb314f4b5dc1ac9bc6f09b9e1eb3eb9"
+   }
+  ],
+  "src": "https://services.napacounty.gov/OBPBESPAV/api/Document/AW1IbpmYh27N1htz5WyuOyf4oar%C3%81CVdc8IKvZ6DJUps38riDoAGw1XRNJlaKIrlDrWPYtybfjUhq0XFVICyPz94%3D/",
+  "text": "On December 2, 2021, Jim Bushey requested withdrawal of P21-00286 on behalf of his client and said charges and security would remain associated with P06-01508-ECPA.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "source_observation:napa-pbes:planning:P21-00286",
+     "name": "Vinedos AP LLC — P21-00286 erosion-control split application",
+     "path": "graph/_sheets/document-sha256-2e00bc2fe82691b8132a87a9d14e826e9c3a77ea64fa-f495d5d8#row-source_observation:napa-pbes:planning:P21-00286",
+     "edge_id": "edge:a7e0611b6b3204eeaf4df174e03c61fe0308cd078d80c62019b272b0433fdb92",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:sha256:57d550eaf6279126fcada64b735bcf6abbb314f4b5dc1ac9bc6f09b9e1eb3eb9",
+     "name": "Vinedos p21 00286 cor 20220422",
+     "path": "graph/document/89/document-sha256-57d550eaf6279126fcada64b735bcf6abbb314f4b5dc-895c4081.json",
+     "edge_id": "edge:525738a8f8efa00b93321d8d95b8886958ecbe626033a7517ac340213311fc07",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:6ed430a4dc350fcadb2edf9a336e9d52b8f116b670c4292a4e12c515a65a95c2",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:vinedos-ap-erosion-control-withdrawal",
+     "name": "Vinedos AP’s 2021 application was withdrawn; the vineyard approval was older",
+     "path": "graph/article/article-vinedos-ap-erosion-control-withdrawal-dcf832f7.json",
+     "edge_id": "edge:bf58c382aa7eff7bf8a5d0a190c72131d8950af6c5eaecaa9b3cc8e9f28caa9c",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

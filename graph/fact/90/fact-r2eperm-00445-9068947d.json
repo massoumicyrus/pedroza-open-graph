@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00445",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/90/fact-r2eperm-00445-9068947d.md",
+ "json": "graph/fact/90/fact-r2eperm-00445-9068947d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/90/fact-r2eperm-00445-9068947d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00445",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13093",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 10D-4 PRIM-DIOGENES RIDGE; permit 2800707; permittee JACK NEAL & SON; permit_yr 2026; status In Progress; version 4; effective 2026-12-30; expiry 2026-12-31; reported size 8 ACRES; geometry calc_acres 7.30525315; crop OLIVE, GRAPE, WINE; location 325 DIOGENES DRIVE; permit_num_site_id 280070710D-4; pk_permit 1304035; pk_site_id 14848716; version rows in service for this site: 22",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='10D-4' (latest of 22 version rows, live fetch 2026-11-16)",
+  "subject": "site:10D-4-PRIM-DIOGENES-RIDGE",
+  "text": "site 10D-4 PRIM-DIOGENES RIDGE; permit 2800707; permittee JACK NEAL & SON; permit_yr 2026; status In Progress; version 4; effective 2026-12-30; expiry 2026-12-31; reported size 8 ACRES; geometry calc_acres 7.30525315; crop OLIVE, GRAPE, WINE; location 325 DIOGENES DRIVE; permit_num_site_id 280070710D-4; pk_permit 1304035; pk_site_id 14848716; version rows in service for this site: 22",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00445",
+   "object": "site 10D-4 PRIM-DIOGENES RIDGE; permit 2800707; permittee JACK NEAL & SON; permit_yr 2026; status In Progress; version 4; effective 2026-12-30; expiry 2026-12-31; reported size 8 ACRES; geometry calc_acres 7.30525315; crop OLIVE, GRAPE, WINE; location 325 DIOGENES DRIVE; permit_num_site_id 280070710D-4; pk_permit 1304035; pk_site_id 14848716; version rows in service for this site: 22",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='10D-4' (latest of 22 version rows, live fetch 2026-11-16)",
+   "subject": "site:10D-4-PRIM-DIOGENES-RIDGE"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:10D-4-PRIM-DIOGENES-RIDGE",
+     "name": "site:10D-4-PRIM-DIOGENES-RIDGE",
+     "path": "graph/site/site-10d-4-prim-diogenes-ridge-f4c284d4.json",
+     "edge_id": "edge:4cef0fc291b801a888b0302a317ceb68e395451457c07fa130562066b918b536",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

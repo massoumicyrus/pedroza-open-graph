@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00929",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/50/fact-eppl-00929-50e54a1c.md",
+ "json": "graph/fact/50/fact-eppl-00929-50e54a1c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/50/fact-eppl-00929-50e54a1c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00929",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9290",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Napa Valley CanDo",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:stuart-brockman rel=officer_of dst=organization:napa-valley-cando",
+  "subject": "person:stuart-brockman",
+  "text": "officer_of -> Napa Valley CanDo",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00929",
+   "object": "officer_of -> Napa Valley CanDo",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:stuart-brockman rel=officer_of dst=organization:napa-valley-cando",
+   "subject": "person:stuart-brockman"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:stuart-brockman",
+     "name": "Stuart Brockman",
+     "path": "graph/person/8e/person-stuart-brockman-8e395515.json",
+     "edge_id": "edge:cb70f95536f82cc6ab41099eaf9a17cf190eececf630c18ca39bc9b3f4fe7ca3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

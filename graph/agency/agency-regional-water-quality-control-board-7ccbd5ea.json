@@ -1,0 +1,90 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agency:regional-water-quality-control-board",
+ "type": "agency",
+ "name": "Regional Water Quality Control Board",
+ "md": "graph/agency/agency-regional-water-quality-control-board-7ccbd5ea.md",
+ "json": "graph/agency/agency-regional-water-quality-control-board-7ccbd5ea.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency/agency-regional-water-quality-control-board-7ccbd5ea.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "agency:regional-water-quality-control-board",
+  "kind": "agency",
+  "name": "Regional Water Quality Control Board",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [
+     "San Francisco Bay Regional Water Quality Control Board",
+     "RWQCB Region 2"
+    ],
+    "branch_ids": [
+     "B5-098"
+    ],
+    "degree_out": [
+     {
+      "name": "Vista Corporation",
+      "rel": "respondent in Order R2-2022-1018",
+      "source_url": "https://www.waterboards.ca.gov/sanfranciscobay/board_info/agendas/2022/December/clover/Order_R2-2022-1018.pdf"
+     },
+     {
+      "name": "Clover Flat Land Fill Inc.",
+      "rel": "respondent in Order R2-2022-1018",
+      "source_url": "https://www.waterboards.ca.gov/sanfranciscobay/board_info/agendas/2022/December/clover/Order_R2-2022-1018.pdf"
+     }
+    ],
+    "interests": [],
+    "links": [
+     {
+      "title": "Order No. R2-2022-1018 — Vista Corporation and Clover Flat Land Fill Inc., stipulated administrative civil liability order",
+      "type": "filing",
+      "url": "https://www.waterboards.ca.gov/sanfranciscobay/board_info/agendas/2022/December/clover/Order_R2-2022-1018.pdf"
+     },
+     {
+      "title": "SF Bay Regional Water Board — enforcement actions summary FY2022/23 (Vista/Clover Flat, $619,400)",
+      "type": "filing",
+      "url": "https://www.waterboards.ca.gov/rwqcb2/board_info/agendas/2023/September/5_ssr.pdf"
+     }
+    ],
+    "searches": [
+     "San Francisco Bay Regional Water Quality Control Board Clover Flat Landfill stipulated order Vista Corporation 619,400"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:616",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agency",
+  "visibility": "public"
+ },
+ "out": {
+  "respondent in Order R2-2022-1018": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company:clover-flat-land-fill-inc",
+     "name": "Clover Flat Land Fill Inc.",
+     "path": "graph/company/company-clover-flat-land-fill-inc-b7b1f740.json",
+     "edge_id": "edge:80721879ab7529e30d9328ede460a24e8b386ad0249ea3d81d963fe351a653a2",
+     "evidence_status": "official-record"
+    },
+    {
+     "id": "company:vista-corporation",
+     "name": "Vista Corporation",
+     "path": "graph/company/company-vista-corporation-ae50a7ca.json",
+     "edge_id": "edge:9fe0cbeab5b18a4e613095f275fbea3f26c04391ff13fb2319a3843ccd2160b2",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

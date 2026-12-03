@@ -1,0 +1,41 @@
+# matter, group 1b
+
+37 objects.
+
+- [11:00 AM County Executive Officer requests the Board receive a presentation and project update regarding the Jail replacement facility. County Executive Office ](matter-2018-12-04-9e-9009ab86-1befbd79.md) `matter:2018-12-04-9e-9009ab86`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Agenda).](matter-2018-09-11-9a-5a5e27c6-1bec224a.md) `matter:2018-09-11-9a-5a5e27c6`
+- [Approve and authorize Agreement No. 250238B with Providence Queen of the Valley Medical Center Case Management, Advocacy, Resource and Referral, Education Netwo](matter-2024-12-17-24-2145-1d07a2e8-1b39691f.md) `matter:2024-12-17-24-2145-1d07a2e8`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-02-09-6a-7fe1c858-1bf264df.md) `matter:2016-02-09-6a-7fe1c858`
+- [Chief Probation Officer requests approval of the following: 1. Establish a fixed asset for the purchase of a key management and control system for the Juvenile ](matter-2021-05-04-21-106-baa4ed34-1b916fe6.md) `matter:2021-05-04-21-106-baa4ed34`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Napa County vs. Caymus Vineyards, et al. Napa County S](matter-2016-01-26-15a-de2b68b7-1be5716b.md) `matter:2016-01-26-15a-de2b68b7`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011- 140-](matter-2018-10-23-15a-96759bd5-1bc333bb.md) `matter:2018-10-23-15a-96759bd5`
+- [County Counsel requests adoption of an Ordinance amending the Napa County Code as follows: 1. Repeal Section 5.36.090 (Appeal Procedure for a License Issued or ](matter-2023-06-06-23-0938-2abe35ea-1b6269ae.md) `matter:2023-06-06-23-0938-2abe35ea`
+- [County Executive Officer requests approval of a Budget Transfer increasing appropriations in the Special Projects subdivision (Org 1054000) by $24,500 from its ](matter-2021-11-02-21-1190-febc85fe-1bba674d.md) `matter:2021-11-02-21-1190-febc85fe`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Revenue Agreement No. 240177B with Department o](matter-2023-12-05-23-1601-4fb26cde-1bb09683.md) `matter:2023-12-05-23-1601-4fb26cde`
+- [Director of Human Resources requests adoption of a Resolution amending Napa County Policy Manual Part I: Section 37BB, Hiring and Promotional Incentive Pilot Pr](matter-2021-09-28-21-890-8c2e36b6-1b6499d4.md) `matter:2021-09-28-21-890-8c2e36b6`
+- [Director of Human Resources to introduce new County employees.](matter-2021-09-28-21-901-db1d1c4c-1b0705c7.md) `matter:2021-09-28-21-901-db1d1c4c`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2016-05-10-4d-7f47e9af-1baa8737.md) `matter:2016-05-10-4d-7f47e9af`
+- [Director of Public Works requests approval of plans and specifications for the County Wide Striping Project, RDS 20-29 and authorization to advertise for sealed](matter-2020-04-14-6n-917b7639-1b6926fb.md) `matter:2020-04-14-6n-917b7639`
+- [matter:2013-10-01-hist-9483-c8f723cf](matter-2013-10-01-hist-9483-c8f723cf-1b347451.md) `matter:2013-10-01-hist-9483-c8f723cf`
+- [matter:2015-05-19-6r-05ba3b27](matter-2015-05-19-6r-05ba3b27-1b48fd24.md) `matter:2015-05-19-6r-05ba3b27`
+- [matter:2016-05-10-9D](matter-2016-05-10-9d-1ba03554.md) `matter:2016-05-10-9D`
+- [matter:2017-04-04-6m-20b574e5](matter-2017-04-04-6m-20b574e5-1bffc1de.md) `matter:2017-04-04-6m-20b574e5`
+- [matter:2017-11-07-6D](matter-2017-11-07-6d-1b72c08c.md) `matter:2017-11-07-6D`
+- [matter:2018-08-28-6f-2dcf0140](matter-2018-08-28-6f-2dcf0140-1bd3116c.md) `matter:2018-08-28-6f-2dcf0140`
+- [matter:2019-03-19-6H](matter-2019-03-19-6h-1bbcf200.md) `matter:2019-03-19-6H`
+- [matter:2019-06-04-6J](matter-2019-06-04-6j-1b7d7655.md) `matter:2019-06-04-6J`
+- [matter:2019-08-20-6E](matter-2019-08-20-6e-1b1e7db8.md) `matter:2019-08-20-6E`
+- [matter:2020-03-17-6B](matter-2020-03-17-6b-1bd57682.md) `matter:2020-03-17-6B`
+- [matter:2020-05-19-6y-159a324d](matter-2020-05-19-6y-159a324d-1bb369c0.md) `matter:2020-05-19-6y-159a324d`
+- [matter:2020-11-10-10D](matter-2020-11-10-10d-1bab5546.md) `matter:2020-11-10-10D`
+- [matter:2022-05-03-22-846-150c5853](matter-2022-05-03-22-846-150c5853-1b43e866.md) `matter:2022-05-03-22-846-150c5853`
+- [matter:2022-06-21-22-1205-00c45a0e](matter-2022-06-21-22-1205-00c45a0e-1be277c0.md) `matter:2022-06-21-22-1205-00c45a0e`
+- [matter:2022-08-23-22-1603-0ee10089](matter-2022-08-23-22-1603-0ee10089-1bb026dc.md) `matter:2022-08-23-22-1603-0ee10089`
+- [matter:2022-10-27-](matter-2022-10-27-1baf8d11.md) `matter:2022-10-27-`
+- [matter:2024-09-10-24-1389-4315b764](matter-2024-09-10-24-1389-4315b764-1b1741c6.md) `matter:2024-09-10-24-1389-4315b764`
+- [Proclamation "Teen Dating Violence Prevention & Awareness Month"](matter-2014-02-18-hist-10034-4f726f64-1b448062.md) `matter:2014-02-18-hist-10034-4f726f64`
+- [Receive a presentation from the Napa County Behavioral Health Board for their annual report covering Fiscal Year July 1, 2023 through June 30, 2024. (No Fiscal ](matter-2024-09-24-24-1609-90bf9d59-1be25186.md) `matter:2024-09-24-24-1609-90bf9d59`
+- [SET MATTER 10:00 AM - 15 Minutes Director of Public Works requests the following actions regarding Senate Bill 1383 that requires reducing greenhouse gas genera](matter-2021-12-07-21-1271-5fe7aa95-1b60eca7.md) `matter:2021-12-07-21-1271-5fe7aa95`
+- [SET MATTER 10:30 AM - American Rescue Plan (ARPA) Acting County Executive Officer requests the Board of Supervisors receive American Rescue Plan Act (ARPA) fund](matter-2022-08-23-22-1613-1de819e8-1bb0c5af.md) `matter:2022-08-23-22-1613-1de819e8`
+- [SET MATTER 11:30 AM - CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Huma](matter-2022-06-21-22-1272-9538e5e0-1b89c8c9.md) `matter:2022-06-21-22-1272-9538e5e0`
+- [Visitor Accommodations Zoning Amendment](matter-2013-03-05-hist-8234-c07687e6-1b589668.md) `matter:2013-03-05-hist-8234-c07687e6`

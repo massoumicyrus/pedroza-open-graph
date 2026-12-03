@@ -1,0 +1,93 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G073",
+ "type": "proposed_evidence_acquisition",
+ "name": "Franchise revenue versus ratepayer collections",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g073-0fcbd9ab.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g073-0fcbd9ab.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g073-0fcbd9ab.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County finance / Napa waste agency",
+  "domain": "High-value tracks",
+  "id": "acquisition:G073",
+  "name": "Franchise revenue versus ratepayer collections",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:5eb4579ccfc6480bcb72305675148e4b328328749e9a7b18f65da7d8ff2147a1",
+  "provenance": [
+   {
+    "locator": "acquisitions/G073",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Sent by email — agency IDs pending | 26-1560/1568 cover named rates; reconcile releases",
+  "success_not_inferred": true,
+  "title": "Franchise revenue versus ratepayer collections",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G073"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:napa-county:26-1560",
+     "name": "Zone One rates, franchise payments, audits and cross-agency allocation",
+     "path": "graph/public_records_request/request-napa-county-26-1560-a6eeec75.json",
+     "edge_id": "edge:7cc247605f98fa6fe33df529c325d99639f4977a6777acca01200e4f9a9c3056",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1568",
+     "name": "Garbage Zone One 2025 projected overcollection and carryforward",
+     "path": "graph/public_records_request/request-napa-county-26-1568-c8e54561.json",
+     "edge_id": "edge:a610cd624ecb0330d266f797228b3d081cee52b07a6d5ad4b93f0e28c3f417b8",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:9908ad3a2104c4ef42e95e9bf23e60416e3000ef3f473ee1cc99e50e7ba2d8de",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:5eb4579ccfc6480bcb72305675148e4b328328749e9a7b18f65da7d8ff2147a1",
+     "name": "Source content 5eb4579ccfc6",
+     "path": "graph/source_content/23/sha256-5eb4579ccfc6480bcb72305675148e4b328328749e9a7b18f65da-232de4fb.json",
+     "edge_id": "edge:946f92764a214af9487d87dee9a4c383082910e8db5b4d51c3d4aab88e0b6287",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:upper-valley-waste-management-agency:PX-01",
+     "name": "Clover Flat and Upper Valley Disposal executed assignments and closing records",
+     "path": "graph/public_records_request/request-upper-valley-waste-management-agency-px-01-320c01fc.json",
+     "edge_id": "edge:60898dc21de024596e95c22325079474af192b2d379c04632d6f7aecbe79013a",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

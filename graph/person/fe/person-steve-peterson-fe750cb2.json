@@ -1,0 +1,113 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:steve-peterson",
+ "type": "person",
+ "name": "Steve Peterson",
+ "md": "graph/person/fe/person-steve-peterson-fe750cb2.md",
+ "json": "graph/person/fe/person-steve-peterson-fe750cb2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/fe/person-steve-peterson-fe750cb2.json",
+ "aliases": [
+  "person:steven-l-peterson"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:steve-peterson",
+  "kind": "person",
+  "name": "Steve Peterson",
+  "props": {
+   "_sources": [
+    "laneD"
+   ],
+   "merged_alias_ids": [
+    "person:steven-l-peterson"
+   ],
+   "note": "President and CEO who executed the ACL Order R2-2022-1018 stipulation on 2022-11-23 on behalf of Vista Corporation and Clover Flat Land Fill Inc."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1480",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "chief_executive_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clover-flat-landfill-inc",
+     "name": "Clover Flat Landfill, Inc. (incl. Clover Flat Resource Recovery Park)",
+     "path": "graph/company/company-clover-flat-landfill-inc-361636b6.json",
+     "edge_id": "edge:687876be41bea31fef57da1a5690339ea406d021dbd5868ba3fdf40566483d20",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vista-corporation",
+     "name": "Vista Corporation",
+     "path": "graph/company/company-vista-corporation-ae50a7ca.json",
+     "edge_id": "edge:a5f622b6f5a5fd074f8583c598fead2c84bc6ce2431523a97ee74a0bd1b72a77",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "president_ceo": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vista-corporation",
+     "name": "Vista Corporation",
+     "path": "graph/company/company-vista-corporation-ae50a7ca.json",
+     "edge_id": "edge:11bc5aaf1e53a218719a5684d4b2a7cadfaa861ce7812124d18c286667f59382",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-00234",
+     "name": "role_or_description",
+     "path": "graph/fact/49/fact-eppl-00234-4932bd6c.json",
+     "edge_id": "edge:723e06b6c2b1aadd7dc666c51db24ed313af2ed9954221c91cbe0d2b90bd3c7b",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-00244",
+     "name": "role_or_description",
+     "path": "graph/fact/93/fact-eppl-00244-9336bc9f.json",
+     "edge_id": "edge:ea2972d22fb1ea2f822534f1dffaaaec49e76fcbf77c555445fdb99f5e13a852",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-00245",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/25/fact-eppl-00245-25632830.json",
+     "edge_id": "edge:cceedfe1a9a70de4d233a040502777ab20987487b05bd585ea7b420b9c880822",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:R2EWASTE-00022",
+     "name": "officer_vista_clover_flat",
+     "path": "graph/fact/e8/fact-r2ewaste-00022-e8afb239.json",
+     "edge_id": "edge:b3860a019ebd679c3f45f5d445ffedbb5711605fcf58221f06447b8a5a31fa01",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ }
+}

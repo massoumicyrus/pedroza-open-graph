@@ -1,0 +1,49 @@
+# matter, group da
+
+45 objects.
+
+- [1:30 PM](matter-2019-06-04-9d-986296c0-da17d1f7.md) `matter:2019-06-04-9d-986296c0`
+- [1:30 PM](matter-2020-04-07-9e-8d3b73ff-da413f8d.md) `matter:2020-04-07-9e-8d3b73ff`
+- [8:00 AM Special Meeting - Closed Session PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Chief Probation Officer](matter-2021-08-24-21-705-01177b9f-da914109.md) `matter:2021-08-24-21-705-01177b9f`
+- [Adoption of an ordinance amending Title 2 (Administration and Personnel), Chapter 2.100 (Personnel), Article III (Terms of Employment) by adding new language to](matter-2023-02-28-23-0258-6d1e917f-dafbbcde.md) `matter:2023-02-28-23-0258-6d1e917f`
+- [Appointment: Parks and Recreation Advisory Commission (High School Student Representative member)](matter-2013-12-03-hist-9676-4aded3ce-dafd5c12.md) `matter:2013-12-03-hist-9676-4aded3ce`
+- [Approve and authorize a certification statement (Agreement No. 8683) with the Department of Health Care Services Program for Children in Foster Care confirming ](matter-2024-11-05-24-1737-ff12815e-daff60d6.md) `matter:2024-11-05-24-1737-ff12815e`
+- [Approve and authorize Amendment No. 1 to Agreement No. 210378B (FC) with Pacific Tree Care a Division of the J. Allan Schneider Corp. (Pacific Tree Care), incre](matter-2024-11-26-24-1822-fcc7206a-da441df9.md) `matter:2024-11-26-24-1822-fcc7206a`
+- [Approve minutes from the July 16, 2024 meeting.](matter-2024-08-13-24-1358-688808db-dad6eaba.md) `matter:2024-08-13-24-1358-688808db`
+- [Approve plans and specifications for the “Taxiway K and Runway 19R Run-up Apron Reconstruction Project,” PW 24-04, and authorize staff to advertise sealed bids ](matter-2024-02-27-24-286-c688af83-da920eff.md) `matter:2024-02-27-24-286-c688af83`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-05-16-15d-f19e7f3f-daae7183.md) `matter:2017-05-16-15d-f19e7f3f`
+- [County Counsel requests approval of and authorization for the Chair to sign Agreement No. 240102B with the State of California Office of Administrative Hearings](matter-2023-08-22-23-1413-38e98e12-da3a7038.md) `matter:2023-08-22-23-1413-38e98e12`
+- [County Counsel will provide a report on options to protect tenants from evictions during the COVID-19 crisis, for Board direction and possible action.](matter-2020-03-26-10c-e380a80d-daac5f5d.md) `matter:2020-03-26-10c-e380a80d`
+- [County Executive Officer requests adoption of a resolution providing for the following concerning County Service Area No. 4 (Farmworker Housing): 1. Acceptance ](matter-2021-05-18-21-329-a5990421-da8704e0.md) `matter:2021-05-18-21-329-a5990421`
+- [County Executive Officer requests approval of the following Arts and Culture Advisory Committee grant award recommendations and authorization for the Chair to s](matter-2022-07-12-22-1207-7d053134-da25ada8.md) `matter:2022-07-12-22-1207-7d053134`
+- [County Executive Officer will provide a report on a pending future agenda item related to membership in AARP’s (formerly known as American Association of Retire](matter-2022-05-17-22-1047-2cc999a6-dab9d505.md) `matter:2022-05-17-22-1047-2cc999a6`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 4 to Agreement No. 160075B with N](matter-2023-03-14-23-0227-366b574b-dad0c266.md) `matter:2023-03-14-23-0227-366b574b`
+- [Director of Health and Human Services Agency (HHSA) requests the following with respect to grant allocations for Fiscal Year 2022-2023from the California Depart](matter-2022-12-06-22-2154-e47bcd49-da418fdd.md) `matter:2022-12-06-22-2154-e47bcd49`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 5 to Agreement No.](matter-2015-07-14-6c-04af02ab-dac45d00.md) `matter:2015-07-14-6c-04af02ab`
+- [Director of Human Resources and Director of Planning, Building and Environmental Services request adoption of a Resolution amending the Departmental Allocation ](matter-2021-09-28-21-924-9ac2c6dd-da72bd12.md) `matter:2021-09-28-21-924-9ac2c6dd`
+- [Director of Library Services and Community Outreach requests the following actions: 1. Accept and instruct the Clerk of the Board to file the quarterly report o](matter-2015-08-25-6n-a9f07535-dafd14a0.md) `matter:2015-08-25-6n-a9f07535`
+- [Director of Public Works requests adoption of two resolutions authorizing the Public Works Director or designee to sign the following California Department of T](matter-2018-12-04-6k-5a6a1363-dac0570d.md) `matter:2018-12-04-6k-5a6a1363`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-12-20-6w-32105bcb-da837d7f.md) `matter:2016-12-20-6w-32105bcb`
+- [Director of Public Works requests approval of Budget Transfer No. DPW072 increasing the intrafund transfer out account in the HHSA Campus Redevelopment Project ](matter-2018-06-19-6ee-bf6f593a-da88a74f.md) `matter:2018-06-19-6ee-bf6f593a`
+- [Director of Public Works requests the following actions regarding a parcel of land: 1. Acceptance of a donation of a 0.27 acre parcel (APN 025-365-001) valued a](matter-2022-05-17-22-793-8517802e-daa60fa3.md) `matter:2022-05-17-22-793-8517802e`
+- [Golden Gate Village Townhomes “ Request to amend a previously approved Design Review Permit and Variances](matter-2014-07-22-hist-11015-7a6d65e1-da7b7570.md) `matter:2014-07-22-hist-11015-7a6d65e1`
+- [matter:2015-05-12-10B](matter-2015-05-12-10b-dad58656.md) `matter:2015-05-12-10B`
+- [matter:2016-01-12-11A](matter-2016-01-12-11a-da760f38.md) `matter:2016-01-12-11A`
+- [matter:2016-07-12-10D](matter-2016-07-12-10d-da559a6b.md) `matter:2016-07-12-10D`
+- [matter:2017-01-24-6V](matter-2017-01-24-6v-da9989d5.md) `matter:2017-01-24-6V`
+- [matter:2017-06-20-6VV](matter-2017-06-20-6vv-dae42154.md) `matter:2017-06-20-6VV`
+- [matter:2017-09-12-6B](matter-2017-09-12-6b-dabd4961.md) `matter:2017-09-12-6B`
+- [matter:2019-02-12-4a-a87f0ef3](matter-2019-02-12-4a-a87f0ef3-dadef452.md) `matter:2019-02-12-4a-a87f0ef3`
+- [matter:2020-07-21-6E](matter-2020-07-21-6e-da9df41d.md) `matter:2020-07-21-6E`
+- [matter:2020-12-15-6G](matter-2020-12-15-6g-dab22f8a.md) `matter:2020-12-15-6G`
+- [matter:2021-05-18-21-255-458db056](matter-2021-05-18-21-255-458db056-da34fd80.md) `matter:2021-05-18-21-255-458db056`
+- [matter:2021-10-05-21-896-9c4e45c1](matter-2021-10-05-21-896-9c4e45c1-da2a9c57.md) `matter:2021-10-05-21-896-9c4e45c1`
+- [matter:2022-02-01-22-242-d94684c0](matter-2022-02-01-22-242-d94684c0-dace9708.md) `matter:2022-02-01-22-242-d94684c0`
+- [matter:2022-11-08-22-1943-fd9e3a0b](matter-2022-11-08-22-1943-fd9e3a0b-da17671d.md) `matter:2022-11-08-22-1943-fd9e3a0b`
+- [matter:2023-06-06-23-0730-f8b64a64](matter-2023-06-06-23-0730-f8b64a64-daa785a5.md) `matter:2023-06-06-23-0730-f8b64a64`
+- [matter:2023-08-08-23-1370](matter-2023-08-08-23-1370-dac29eee.md) `matter:2023-08-08-23-1370`
+- [matter:2024-04-23-24-417-40ff53b5](matter-2024-04-23-24-417-40ff53b5-daf11b45.md) `matter:2024-04-23-24-417-40ff53b5`
+- [matter:2024-04-23-24-431-ccd09b19](matter-2024-04-23-24-431-ccd09b19-da6efafa.md) `matter:2024-04-23-24-431-ccd09b19`
+- [matter:2024-08-20-24-1292](matter-2024-08-20-24-1292-dabebd45.md) `matter:2024-08-20-24-1292`
+- [Presentation of a proclamation to Mike Mueller, President of the Sonoma County Chapter of the California Land Surveyors Association (which includes Napa County)](matter-2017-03-21-4b-58e32411-da6f9880.md) `matter:2017-03-21-4b-58e32411`
+- [Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (See NCFPWIA Minutes).](matter-2015-12-08-9c-164b73f9-dae5d384.md) `matter:2015-12-08-9c-164b73f9`

@@ -1,0 +1,45 @@
+# matter, group b8
+
+41 objects.
+
+- [9:20 AM](matter-2020-06-16-9h-f4b0efa5-b8e20e59.md) `matter:2020-06-16-9h-f4b0efa5`
+- [9:30 AM](matter-2020-01-07-9h-bcad6cb8-b8310f00.md) `matter:2020-01-07-9h-bcad6cb8`
+- [Acting Director of Human Resources requests adoption of a resolution approving the Memoranda of Understanding between the County of Napa and the Public Services](matter-2015-05-05-6s-5c2ad48c-b80490b7.md) `matter:2015-05-05-6s-5c2ad48c`
+- [Appointment of Princess Okieme to the Napa County Child Care and Development Planning Council as the Community Representative with term of office to commence im](matter-2024-07-09-24-972-157e8df6-b84a8a2f.md) `matter:2024-07-09-24-972-157e8df6`
+- [Appropriation of Transportation Fund for Clean Air (TFCA) Funds to the California Boulevard Widening Project](matter-2012-12-04-hist-7975-c3081fda-b862ca8d.md) `matter:2012-12-04-hist-7975-c3081fda`
+- [APPROVAL OF AMENDMENT 6 TO AGREEMENT WITH NAPA COUNTY DISCUSSION AND REQUESTED ACTION: Agency Manager requests authorization to make any non-substantive changes](matter-2022-06-27-22-1309-e0e7db56-b83ad64a.md) `matter:2022-06-27-22-1309-e0e7db56`
+- [Approval of minutes from the May 7, 2024 regular meeting. (No Fiscal Impact)](matter-2024-05-21-24-873-14fc6c61-b86f50ed.md) `matter:2024-05-21-24-873-14fc6c61`
+- [APPROVAL OF MINUTES REQUESTED ACTION: Approval of the February 14, 2022 regular meeting minutes.](matter-2022-04-18-22-789-7431c832-b8b86ae1.md) `matter:2022-04-18-22-789-7431c832`
+- [Approve a Budget Amendment and the purchase of two capital assets for replacement of radiant heat system boilers for $55,410. (Fiscal Impact $55,410 Expense and](matter-2024-03-26-24-429-ff55edbc-b8ac01a0.md) `matter:2024-03-26-24-429-ff55edbc`
+- [Approve and authorize Amendment No. 1 to Agreement No. 170142B with Department of Health Care Services (DHCS) regarding performance conditions and requirements,](matter-2024-05-07-24-692-2967fc15-b8d0ced8.md) `matter:2024-05-07-24-692-2967fc15`
+- [Approve and authorize Amendment No. 1 to Agreement No. 240266B with Dynamic Planning, LLC for Napa County’s hazard mitigation plan update. (Fiscal Impact: $225,](matter-2024-11-05-24-1859-777e27b1-b8b4f3d5.md) `matter:2024-11-05-24-1859-777e27b1`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: APN Nos. 043-103-007-000, 043-103-020-000, 043-103-021-000, 043-103-007-022](matter-2014-09-16-hist-11344-00399151-b81c8c53.md) `matter:2014-09-16-hist-11344-00399151`
+- [County Executive Officer and Risk and Emergency Services Manager requests approval of and authorization for the](matter-2016-10-04-6bb-2dba0b17-b8e74a52.md) `matter:2016-10-04-6bb-2dba0b17`
+- [Declare certain items of personal property as surplus and no longer required for public use; and approve and authorize the Purchasing Agent to dispose of these ](matter-2024-06-25-24-1074-a4df4e14-b8024a57.md) `matter:2024-06-25-24-1074-a4df4e14`
+- [Director of Library Services and Community Outreach requests approval and adoption of the Library's 2017 Holiday Open/Closed Schedule.](matter-2016-11-22-6h-c55302eb-b8f8e297.md) `matter:2016-11-22-6h-c55302eb`
+- [Director of Library Services and Community Outreach requests the following: 1. Acceptance of a $70,000 donation from Friends of the Napa Library to support gues](matter-2022-08-23-22-1572-3283da59-b8abe343.md) `matter:2022-08-23-22-1572-3283da59`
+- [Director of Public Works requests adoption of a resolution approving a grant agreement with the State Water Resources Control Board and authorizing the Director](matter-2018-10-23-6g-705a7280-b804221c.md) `matter:2018-10-23-6g-705a7280`
+- [Director of Public Works requests adoption of a resolution authorizing the Director to execute all documents necessary for acceptance and management of funds fr](matter-2015-07-14-6k-3ef12d50-b81c098b.md) `matter:2015-07-14-6k-3ef12d50`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-10-04-6n-63ceacf3-b8686cb2.md) `matter:2016-10-04-6n-63ceacf3`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 3 to Lease Agreement No. 170068B with MKD Soscol Partner, LP](matter-2022-06-14-22-1073-c5d99c60-b8c19e4e.md) `matter:2022-06-14-22-1073-c5d99c60`
+- [Director of Public Works requests approval of the following actions regarding the American Canyon Road Pavement Repair and Resurfacing Project, RDS 22-04: 1. Ap](matter-2022-04-19-22-719-5c76f011-b8c3ebef.md) `matter:2022-04-19-22-719-5c76f011`
+- [District Manager requests discussion and Board direction to pursue the alternative trail alignment as requested by Friends of the Napa River (FONR) and City of ](matter-2023-09-12-23-1565-a316ff73-b89fbbc1.md) `matter:2023-09-12-23-1565-a316ff73`
+- [Interim Director of Health and Human Services requests the Board receive a report on the progress and findings of the Emergency Food System Study. HHSA Project ](matter-2018-07-10-10b-3dac5e04-b8a2be0b.md) `matter:2018-07-10-10b-3dac5e04`
+- [matter:2016-05-10-10A](matter-2016-05-10-10a-b8b446ec.md) `matter:2016-05-10-10A`
+- [matter:2016-09-20-10D](matter-2016-09-20-10d-b844bfc6.md) `matter:2016-09-20-10D`
+- [matter:2017-02-28-6I](matter-2017-02-28-6i-b86f2d13.md) `matter:2017-02-28-6I`
+- [matter:2017-07-11-6X](matter-2017-07-11-6x-b815b211.md) `matter:2017-07-11-6X`
+- [matter:2017-07-18-6F](matter-2017-07-18-6f-b8dbc1fc.md) `matter:2017-07-18-6F`
+- [matter:2019-03-12-6J](matter-2019-03-12-6j-b8a155d0.md) `matter:2019-03-12-6J`
+- [matter:2019-07-30-10A](matter-2019-07-30-10a-b81f07c0.md) `matter:2019-07-30-10A`
+- [matter:2019-09-24-6I](matter-2019-09-24-6i-b840ec9c.md) `matter:2019-09-24-6I`
+- [matter:2019-10-22-6T](matter-2019-10-22-6t-b80a31c3.md) `matter:2019-10-22-6T`
+- [matter:2020-02-11-6D](matter-2020-02-11-6d-b8887321.md) `matter:2020-02-11-6D`
+- [matter:2020-06-09-6HH](matter-2020-06-09-6hh-b8da2aa8.md) `matter:2020-06-09-6HH`
+- [matter:2020-09-15-6o-4443a0ff](matter-2020-09-15-6o-4443a0ff-b8ff6536.md) `matter:2020-09-15-6o-4443a0ff`
+- [matter:2023-08-22-23-1424-061c3e7d](matter-2023-08-22-23-1424-061c3e7d-b888b980.md) `matter:2023-08-22-23-1424-061c3e7d`
+- [Napa County Mental Health Board to present its annual report covering July 1, 2013 through June 30, 2014. Chair of the Mental Health Board Dr. Robin Timm presen](matter-2015-01-13-9b-c9166dc2-b816dee1.md) `matter:2015-01-13-9b-c9166dc2`
+- [Present a proclamation recognizing Supervisor Belia Ramos for her service and accomplishments as Board Chair in 2023.](matter-2024-01-09-24-45-3ea39a4f-b8443b37.md) `matter:2024-01-09-24-45-3ea39a4f`
+- [SET MATTER 10:30 AM - Emergency Medical Services (EMS) Annual Presentations Director of Health and Human Services requests the Board receive the following prese](matter-2022-05-17-22-466-7f4e7c54-b8304f29.md) `matter:2022-05-17-22-466-7f4e7c54`
+- [SET MATTER 11:00 AM - CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Huma](matter-2022-04-19-22-784-7cced062-b866fd6f.md) `matter:2022-04-19-22-784-7cced062`
+- [WASTE MANAGEMENT COMPANIES' ISSUES DISCUSSION ITEM: This is an opportunity for the franchisee(s) to discuss/raise any items of concern they may wish the UVA to ](matter-2022-06-27-22-1307-c26c98ee-b855c723.md) `matter:2022-06-27-22-1307-c26c98ee`

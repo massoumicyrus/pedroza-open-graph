@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00630",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/19/fact-r2eperm-00630-19255f9c.md",
+ "json": "graph/fact/19/fact-r2eperm-00630-19255f9c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/19/fact-r2eperm-00630-19255f9c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00630",
+  "name": "calag_site_latest_record",
+  "observed_at": "2023-03-06",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13278",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 6E-1 WALT; permit 2801073; permittee RIOS FARMING COMPANY; permit_yr 2023; status Revised; version 3; effective 2023-03-06; expiry 2023-12-31; reported size 6 ACRES; geometry calc_acres 7.35825291; crop GRAPE, WINE; location TOP OF CIRCLE OAKS; permit_num_site_id 28010736E-1; pk_permit 1165728; pk_site_id 12354636; version rows in service for this site: 6",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801073' AND site_id='6E-1' (latest of 6 version rows, live fetch 2026-11-16)",
+  "subject": "site:6E-1-WALT",
+  "text": "site 6E-1 WALT; permit 2801073; permittee RIOS FARMING COMPANY; permit_yr 2023; status Revised; version 3; effective 2023-03-06; expiry 2023-12-31; reported size 6 ACRES; geometry calc_acres 7.35825291; crop GRAPE, WINE; location TOP OF CIRCLE OAKS; permit_num_site_id 28010736E-1; pk_permit 1165728; pk_site_id 12354636; version rows in service for this site: 6",
+  "type": "fact",
+  "value": {
+   "date": "2023-03-06",
+   "grade": "RECORD",
+   "id": "R2EPERM-00630",
+   "object": "site 6E-1 WALT; permit 2801073; permittee RIOS FARMING COMPANY; permit_yr 2023; status Revised; version 3; effective 2023-03-06; expiry 2023-12-31; reported size 6 ACRES; geometry calc_acres 7.35825291; crop GRAPE, WINE; location TOP OF CIRCLE OAKS; permit_num_site_id 28010736E-1; pk_permit 1165728; pk_site_id 12354636; version rows in service for this site: 6",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801073' AND site_id='6E-1' (latest of 6 version rows, live fetch 2026-11-16)",
+   "subject": "site:6E-1-WALT"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:6E-1-WALT",
+     "name": "site:6E-1-WALT",
+     "path": "graph/site/site-6e-1-walt-bd8b1a38.json",
+     "edge_id": "edge:910ad09eb324f23fa353524f0d853e84b0eaf92953006c521a9683accf2b5ba1",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

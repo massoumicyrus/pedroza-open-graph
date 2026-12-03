@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00184",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/a4/fact-r2evote-00184-a469404d.md",
+ "json": "graph/fact/a4/fact-r2evote-00184-a469404d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a4/fact-r2evote-00184-a469404d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00184",
+  "name": "board_action_recorded",
+  "observed_at": "2015-06-16",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13759",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to tentatively approve the recommended total appropriations for Fiscal Year 2015-2016 and continue the public hearing to June 23, 2015.; motion passed",
+  "src": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35863 | lane1-bos-2015-2016.jsonl date=2015-06-16 file=9B",
+  "subject": "matter:2015-06-16-9B",
+  "text": "to tentatively approve the recommended total appropriations for Fiscal Year 2015-2016 and continue the public hearing to June 23, 2015.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2015-06-16",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00184",
+   "object": "to tentatively approve the recommended total appropriations for Fiscal Year 2015-2016 and continue the public hearing to June 23, 2015.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35863 | lane1-bos-2015-2016.jsonl date=2015-06-16 file=9B",
+   "subject": "matter:2015-06-16-9B"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2015-06-16-9B",
+     "name": "matter:2015-06-16-9B",
+     "path": "graph/matter/05/matter-2015-06-16-9b-05ac7db1.json",
+     "edge_id": "edge:d29f3c93cf67a2643c73fb5919ede5f80a8df52397d8fbff22d7fc385bbbab95",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

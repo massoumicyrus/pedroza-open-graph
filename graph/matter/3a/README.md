@@ -1,0 +1,51 @@
+# matter, group 3a
+
+47 objects.
+
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2018-09-18-9e-e5054753-3af070fe.md) `matter:2018-09-18-9e-e5054753`
+- [9:40 AM PUBLIC HEARING](matter-2019-01-29-9e-332055f1-3ae08406.md) `matter:2019-01-29-9e-332055f1`
+- [Acting County Executive Officer requests the following reappointments on the Napa County Airport Advisory Commission with the terms of office to commence immedi](matter-2022-09-27-22-1553-b5fbc91d-3a3d877e.md) `matter:2022-09-27-22-1553-b5fbc91d`
+- [Adopt a Resolution to amend the Table and Index of Classes and Departmental Allocation List for the Sheriff’s Office. (Fiscal Impact: $2,416 in FY2024 and $5,43](matter-2024-01-09-24-17-499fd69e-3a82ffe5.md) `matter:2024-01-09-24-17-499fd69e`
+- [Andersen Annexation (Project # 14-0071), a request to annex the two properties (totaling 15.15 acres) at 1060 and 1066 Wyatt Avenue.](matter-2014-08-19-hist-11272-ea3f1889-3a2ea7f6.md) `matter:2014-08-19-hist-11272-ea3f1889`
+- [Auditor-Controller requests acceptance of various donations by individuals or organizations given to Napa County for the response to the 2019 Coronavirus, 2020 ](matter-2020-11-10-6m-13fc6dbc-3aacfe2f.md) `matter:2020-11-10-6m-13fc6dbc`
+- [Citywide Landscape Maintenance Assessment District, FY 2014-2015](matter-2014-04-15-hist-10313-d23410c6-3ab0908b.md) `matter:2014-04-15-hist-10313-d23410c6`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 case) On August 1, 2017, t](matter-2017-08-01-15c-c57ccd0f-3aab5c5a.md) `matter:2017-08-01-15c-c57ccd0f`
+- [County Counsel requests adoption of a resolution increasing the level of compensation for the Napa County Executive Officer and amending the Table and Index eff](matter-2015-06-23-6dd-e533fa09-3a75225c.md) `matter:2015-06-23-6dd-e533fa09`
+- [County Counsel requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 220264B with the law firm Aleshire & Wynder, LLP to](matter-2023-02-28-23-0338-01b74942-3a4d20d6.md) `matter:2023-02-28-23-0338-01b74942`
+- [County Executive Officer requests adoption of a Resolution continuing the State of Local Emergency due to pervasive tree mortality in Napa County.](matter-2023-12-19-23-1771-50c3e25d-3a8784fe.md) `matter:2023-12-19-23-1771-50c3e25d`
+- [County Executive Officer will provide an update on the potential impacts on County revenue due to the COVID-19 crisis and request direction from the Board.](matter-2020-05-05-10c-410fd949-3a26b080.md) `matter:2020-05-05-10c-410fd949`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-08-02-6d-0257aebd-3aedec0a.md) `matter:2016-08-02-6d-0257aebd`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign an agreement with St. Joseph Health Northern California, LLC ](matter-2018-06-19-6w-03619f20-3a850dd3.md) `matter:2018-06-19-6w-03619f20`
+- [Director of Health and Human Services requests approval of the following actions relating to the award of Tobacco Master Settlement Agreement (MSA) grants: 1. A](matter-2016-06-21-6t-942dfec5-3a4cd0e9.md) `matter:2016-06-21-6t-942dfec5`
+- [Director of Housing and Intergovernmental Affairs and](matter-2015-02-10-6s-e0908fac-3a4c6a04.md) `matter:2015-02-10-6s-e0908fac`
+- [Director of Human Resources to introduce new County employees.](matter-2019-06-04-4b-f0ced9a7-3a7a1d7d.md) `matter:2019-06-04-4b-f0ced9a7`
+- [Director of Public Works requests the following: 1. Award of the contract for the South Napa Shelter Tenant Improvement Project, PW 20-16 to Art’s Construction ](matter-2021-07-13-21-401-be0720d5-3ad1896e.md) `matter:2021-07-13-21-401-be0720d5`
+- [matter:2015-05-19-6k-9df0a9ea](matter-2015-05-19-6k-9df0a9ea-3a681966.md) `matter:2015-05-19-6k-9df0a9ea`
+- [matter:2015-09-15-6n-72c2f54b](matter-2015-09-15-6n-72c2f54b-3afa6ce7.md) `matter:2015-09-15-6n-72c2f54b`
+- [matter:2015-11-24-3A](matter-2015-11-24-3a-3a0924f4.md) `matter:2015-11-24-3A`
+- [matter:2015-12-08-6a-a24da0e6](matter-2015-12-08-6a-a24da0e6-3a3cd071.md) `matter:2015-12-08-6a-a24da0e6`
+- [matter:2016-04-19-10B](matter-2016-04-19-10b-3afc0c5e.md) `matter:2016-04-19-10B`
+- [matter:2017-04-04-10E](matter-2017-04-04-10e-3aebb6ae.md) `matter:2017-04-04-10E`
+- [matter:2017-05-09-6M](matter-2017-05-09-6m-3af452a4.md) `matter:2017-05-09-6M`
+- [matter:2017-05-09-6Y](matter-2017-05-09-6y-3a174837.md) `matter:2017-05-09-6Y`
+- [matter:2017-11-07-10A](matter-2017-11-07-10a-3ab3301c.md) `matter:2017-11-07-10A`
+- [matter:2018-02-06-10C](matter-2018-02-06-10c-3aa00878.md) `matter:2018-02-06-10C`
+- [matter:2018-06-12-6K](matter-2018-06-12-6k-3acd4eeb.md) `matter:2018-06-12-6K`
+- [matter:2019-05-14-6M](matter-2019-05-14-6m-3af10b67.md) `matter:2019-05-14-6M`
+- [matter:2020-01-14-6F](matter-2020-01-14-6f-3a749491.md) `matter:2020-01-14-6F`
+- [matter:2020-06-23-6PP](matter-2020-06-23-6pp-3a2ffa8f.md) `matter:2020-06-23-6PP`
+- [matter:2020-10-06-6G](matter-2020-10-06-6g-3a308127.md) `matter:2020-10-06-6G`
+- [matter:2022-05-03-22-877-c5c18b08](matter-2022-05-03-22-877-c5c18b08-3ae16865.md) `matter:2022-05-03-22-877-c5c18b08`
+- [matter:2022-07-12-22-1362-2af62a8b](matter-2022-07-12-22-1362-2af62a8b-3a3856e1.md) `matter:2022-07-12-22-1362-2af62a8b`
+- [matter:2023-02-07-23-0019](matter-2023-02-07-23-0019-3ad1531a.md) `matter:2023-02-07-23-0019`
+- [matter:2023-02-07-23-0225](matter-2023-02-07-23-0225-3aebd187.md) `matter:2023-02-07-23-0225`
+- [matter:2023-06-13-23-1029-969df689](matter-2023-06-13-23-1029-969df689-3a4c474d.md) `matter:2023-06-13-23-1029-969df689`
+- [matter:2026-03-10-26-274](matter-2026-03-10-26-274-3a9070db.md) `matter:2026-03-10-26-274`
+- [Presentation of a proclamation regarding immigration to Melissa Patrino, Executive Director of Puertas Abiertas. Presented proclamation.](matter-2017-03-21-4a-c270b401-3a415fca.md) `matter:2017-03-21-4a-c270b401`
+- [PUBLIC HEARING 2:00 PM -Fiscal Year 2024-25 County Service Area No. 3 (CSA No. 3) Assessment and Budget Conduct a public hearing to consider testimony on the Fi](matter-2024-06-11-24-635-5bde4019-3a957249.md) `matter:2024-06-11-24-635-5bde4019`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2016-10-18-9b-5ef9ea36-3af4a7dc.md) `matter:2016-10-18-9b-5ef9ea36`
+- [Registrar of Voters requests discussion and possible direction on implementation of all vote by mail and conditional voter registration under Senate Bill 450 fo](matter-2017-03-21-10a-ce8fe496-3a973d2e.md) `matter:2017-03-21-10a-ce8fe496`
+- [Response to Grand Jury Report - Forming Partners with the Community through Youth Sports, Putting Kids First](matter-2014-06-17-hist-10970-c3a8c110-3ae28f1f.md) `matter:2014-06-17-hist-10970-c3a8c110`
+- [Second reading and adoption of an ordinance amending various sections of Chapter 17.46 (Lot Line Adjustments), Section 17.51.020 (Voluntary Mergers - Applicatio](matter-2015-05-12-6k-0deca408-3ac10e20.md) `matter:2015-05-12-6k-0deca408`
+- [SET MATTER 9:30 AM - Williams Report Napa County Office of Education will present the results of the Williams Monitoring visits in Napa County Schools.](matter-2022-11-29-22-1890-77537a7d-3a87d44b.md) `matter:2022-11-29-22-1890-77537a7d`
+- [Sidewalk Improvement Program - Acknowledge Performance of the Concrete and Tree Crews](matter-2013-08-20-hist-9311-7b6a8366-3a5024ae.md) `matter:2013-08-20-hist-9311-7b6a8366`

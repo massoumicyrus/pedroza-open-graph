@@ -1,0 +1,51 @@
+# matter, group 42
+
+47 objects.
+
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2017-06-13-9l-0ad082b9-4227db04.md) `matter:2017-06-13-9l-0ad082b9`
+- [Approval of minutes from the June 10, 2024, and June 11, 2024 regular meetings. (No Fiscal Impact)](matter-2024-06-25-24-926-f3cb7254-42dde5e3.md) `matter:2024-06-25-24-926-f3cb7254`
+- [Assessor-Recorder-County Clerk requests approval of and authorization for the Chair to sign Addendum No. 17 to Agreement No. 170547B with the California Departm](matter-2022-09-27-22-1678-a5147e89-42d0f2b2.md) `matter:2022-09-27-22-1678-a5147e89`
+- [CLOSED SESSION CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Airport, Napa, California (APN 057-050-009) Agen](matter-2021-06-15-21-562-cd6732e8-420f84f6.md) `matter:2021-06-15-21-562-cd6732e8`
+- [CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Human Resources Employee O](matter-2023-11-07-23-1795-5311a7a2-42826b04.md) `matter:2023-11-07-23-1795-5311a7a2`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 case) Closed session held.](matter-2017-03-07-15a-cc43f11d-427e91e5.md) `matter:2017-03-07-15a-cc43f11d`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Potential initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 matter)](matter-2022-11-29-22-2164-ebefd7f1-42d71da4.md) `matter:2022-11-29-22-2164-ebefd7f1`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2022-09-27-x-e5600efc-42dc02f1.md) `matter:2022-09-27-x-e5600efc`
+- [County Executive Officer requests: 1. Approval of submittal of the draft joint application of Napa and Solano counties to the California Department of Aging to ](matter-2018-08-14-10d-4134d6ac-427fdbf8.md) `matter:2018-08-14-10d-4134d6ac`
+- [Director of Health and Human Services and County Counsel request approval of Version 12 of the General Terms and Conditions, the County's general contractual te](matter-2016-08-30-6h-08bbc8de-423e4195.md) `matter:2016-08-30-6h-08bbc8de`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 5 to Revenue Agreement No. 170707B with the Cal](matter-2018-02-27-6e-e171a4e2-42260de4.md) `matter:2018-02-27-6e-e171a4e2`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the Acceptance of an Additional Food, Shelter, Incentives and](matter-2022-04-05-22-615-e7c78185-427dd275.md) `matter:2022-04-05-22-615-e7c78185`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-02-09-6i-ea1f181f-42ce536f.md) `matter:2016-02-09-6i-ea1f181f`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-04-19-6t-69ba8766-42b7707b.md) `matter:2016-04-19-6t-69ba8766`
+- [Director of Public Works requests the following: 1. Approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 230255B with Cal Engine](matter-2023-09-12-23-1492-87abca7f-4202228c.md) `matter:2023-09-12-23-1492-87abca7f`
+- [District Manager requests approval of a Budget Transfer increasing appropriation by $50,000 in Landscaping Services with the use of its available fund balance f](matter-2021-10-05-21-879-e13d0953-42a2ced3.md) `matter:2021-10-05-21-879-e13d0953`
+- [Executive Director of Housing Authority requests approval of the following actions (4/5 vote required): 1. Approval of a Budget Amendment to: a. Increase Transf](matter-2023-12-19-23-1976-b7316037-42a9094e.md) `matter:2023-12-19-23-1976-b7316037`
+- [matter:2015-01-13-3A](matter-2015-01-13-3a-423a2f29.md) `matter:2015-01-13-3A`
+- [matter:2015-09-15-6a-71b537e3](matter-2015-09-15-6a-71b537e3-42c4a546.md) `matter:2015-09-15-6a-71b537e3`
+- [matter:2016-06-07-10B](matter-2016-06-07-10b-42b837c9.md) `matter:2016-06-07-10B`
+- [matter:2017-01-10-6FF](matter-2017-01-10-6ff-42d172cd.md) `matter:2017-01-10-6FF`
+- [matter:2017-02-28-6W](matter-2017-02-28-6w-42220493.md) `matter:2017-02-28-6W`
+- [matter:2017-04-04-6C](matter-2017-04-04-6c-429289d3.md) `matter:2017-04-04-6C`
+- [matter:2017-09-26-6CC](matter-2017-09-26-6cc-42e4f62c.md) `matter:2017-09-26-6CC`
+- [matter:2017-10-12-6S](matter-2017-10-12-6s-425c8956.md) `matter:2017-10-12-6S`
+- [matter:2017-10-24-6r-458a76da](matter-2017-10-24-6r-458a76da-4249fe1b.md) `matter:2017-10-24-6r-458a76da`
+- [matter:2017-11-21-6G](matter-2017-11-21-6g-422d7cce.md) `matter:2017-11-21-6G`
+- [matter:2018-01-23-6H](matter-2018-01-23-6h-428a23b0.md) `matter:2018-01-23-6H`
+- [matter:2018-03-20-6G](matter-2018-03-20-6g-4231a43f.md) `matter:2018-03-20-6G`
+- [matter:2019-02-12-6M](matter-2019-02-12-6m-4247078c.md) `matter:2019-02-12-6M`
+- [matter:2019-02-12-9B](matter-2019-02-12-9b-42d58258.md) `matter:2019-02-12-9B`
+- [matter:2019-08-20-6P](matter-2019-08-20-6p-429db70c.md) `matter:2019-08-20-6P`
+- [matter:2019-08-27-6Q](matter-2019-08-27-6q-4254fe74.md) `matter:2019-08-27-6Q`
+- [matter:2019-11-19-6N](matter-2019-11-19-6n-422eb925.md) `matter:2019-11-19-6N`
+- [matter:2020-06-16-9D](matter-2020-06-16-9d-429b5ac3.md) `matter:2020-06-16-9D`
+- [matter:2020-10-20-10B](matter-2020-10-20-10b-42d98fe5.md) `matter:2020-10-20-10B`
+- [matter:2021-08-17-21-203-e5dfe9dd](matter-2021-08-17-21-203-e5dfe9dd-42c466ca.md) `matter:2021-08-17-21-203-e5dfe9dd`
+- [matter:2022-06-07-22-1198-2f080bc5](matter-2022-06-07-22-1198-2f080bc5-42dcd913.md) `matter:2022-06-07-22-1198-2f080bc5`
+- [matter:2022-09-13-22-1633-a488036c](matter-2022-09-13-22-1633-a488036c-42018bb4.md) `matter:2022-09-13-22-1633-a488036c`
+- [matter:2023-09-12-23-1535-f967c3ad](matter-2023-09-12-23-1535-f967c3ad-42ec3106.md) `matter:2023-09-12-23-1535-f967c3ad`
+- [matter:2023-09-26-23-1572](matter-2023-09-26-23-1572-427e07de.md) `matter:2023-09-26-23-1572`
+- [PUBLIC HEARING - Napa County Flood Control and Water Conservation District Budgets Adopt a Resolution with respect to the proposed Napa County Flood Control and](matter-2024-06-18-24-641-44b3bf68-42e9d9a2.md) `matter:2024-06-18-24-641-44b3bf68`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Auditor-Controller requests adoption of a resolution adopting the recommended budget for Monticello Public Cemetery District ](matter-2021-06-22-21-540-ffb08926-42c2ebbb.md) `matter:2021-06-22-21-540-ffb08926`
+- [Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County meeting (See IHSS Minutes).](matter-2015-06-16-9i-c5b91e51-42b81a1a.md) `matter:2015-06-16-9i-c5b91e51`
+- [Report on Downtown Street Paving Plan](matter-2014-08-05-hist-11310-e6c4c3f4-42b3b647.md) `matter:2014-08-05-hist-11310-e6c4c3f4`
+- [SET MATTER 9:05 A.M. Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Bo](matter-2022-01-11-21-1454-fac55641-4255b4e0.md) `matter:2022-01-11-21-1454-fac55641`
+- [Treasurer-Tax Collector requests adoption of a Resolution authorizing the use and promotion of EasySmartPay to provide an additional method for Napa County prop](matter-2023-03-28-23-0271-408d8414-4211d6f5.md) `matter:2023-03-28-23-0271-408d8414`

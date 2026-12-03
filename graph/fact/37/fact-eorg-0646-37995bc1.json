@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0646",
+ "type": "fact",
+ "name": "mailing_address",
+ "md": "graph/fact/37/fact-eorg-0646-37995bc1.md",
+ "json": "graph/fact/37/fact-eorg-0646-37995bc1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/37/fact-eorg-0646-37995bc1.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0646",
+  "name": "mailing_address",
+  "observed_at": "",
+  "predicate": "mailing_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5256",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "2904 AVENIDA VALERA, CARLSBAD, CA, 92009, United States",
+  "src": "https://www.bizapedia.com/redfin-llc.html | objects.jsonl id=company:redfin props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:redfin",
+  "text": "2904 AVENIDA VALERA, CARLSBAD, CA, 92009, United States",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0646",
+   "object": "2904 AVENIDA VALERA, CARLSBAD, CA, 92009, United States",
+   "predicate": "mailing_address",
+   "source": "https://www.bizapedia.com/redfin-llc.html | objects.jsonl id=company:redfin props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:redfin"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:redfin",
+     "name": "Redfin",
+     "path": "graph/company/company-redfin-615994c1.json",
+     "edge_id": "edge:e41a1e2f7e6c0f30152543138260ef39b326c1379a9ca0d7805ba432aec0130a",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

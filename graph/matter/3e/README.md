@@ -1,0 +1,49 @@
+# matter, group 3e
+
+45 objects.
+
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the](matter-2016-10-04-6j-a670bf0c-3e8285fe.md) `matter:2016-10-04-6j-a670bf0c`
+- [Approve and authorize creation of Project 25007 for the “HSIP Cycle 12 Guardrail Project” RDS 25-03 and approve a Budget Amendment to increase appropriations fr](matter-2024-07-23-24-1219-b68e112a-3e9192a6.md) `matter:2024-07-23-24-1219-b68e112a`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (1 case) Closed se](matter-2017-04-24-15b-70e8be1f-3e3407d4.md) `matter:2017-04-24-15b-70e8be1f`
+- [Contracts for On-Call Geotechnical Services](matter-2014-12-16-hist-11493-4cb5d3e0-3ed1e284.md) `matter:2014-12-16-hist-11493-4cb5d3e0`
+- [County Counsel and County Executive Officer/Director of Emergency Services request the affirmation of Resolution No. 2015-36 extending the Proclamation of Local](matter-2016-03-08-6u-caa8031d-3e525cb9.md) `matter:2016-03-08-6u-caa8031d`
+- [County Executive Officer and Chief Information Officer request the following: 1. Declare certain items of personal property as surplus and no longer required fo](matter-2021-07-20-21-607-72bcfe72-3ef6d6d5.md) `matter:2021-07-20-21-607-72bcfe72`
+- [County Executive Officer requests the following actions regarding the Watershed Information and Conservation Council of Napa County (WICC): 1. Reappoint Bill Pr](matter-2018-08-14-10h-e72821c3-3ea3e46f.md) `matter:2018-08-14-10h-e72821c3`
+- [County Fire Chief requests approval of and authorization for the](matter-2016-04-19-6c-45340555-3e5fb283.md) `matter:2016-04-19-6c-45340555`
+- [County Fire Chief requests approval of Budget Transfer No. FPD001 increasing appropriations in the Fire Protection - Operations Division (21000) budget by $31,0](matter-2015-10-20-6a-62090193-3e522aa9.md) `matter:2015-10-20-6a-62090193`
+- [Director of Health and Human Services requests approval to accept an anonymous donation of $5,000 to be used for the benefit of the Children’s Trust Fund. Commu](matter-2016-12-20-6k-29bbc838-3e984275.md) `matter:2016-12-20-6k-29bbc838`
+- [Director of Human Resources and District Attorney request adoption of a resolution amending County Policy Manual, Part I: Sections 37- C1 and 37-C3, to designat](matter-2018-12-18-6t-764e9301-3ed40114.md) `matter:2018-12-18-6t-764e9301`
+- [Director of Human Resources requests approval of and authorization for the Chair to sign Agreement No. 220061B with Cooperative Personnel Services, doing busine](matter-2021-08-24-21-608-8a3d8b1e-3e64987f.md) `matter:2021-08-24-21-608-8a3d8b1e`
+- [Director of Planning Building and Environmental Services seeks direction from the Board of Supervisors on commercial cannabis. Director of Planning, Building an](matter-2018-08-28-10a-45480587-3e49be78.md) `matter:2018-08-28-10a-45480587`
+- [Director of Public Works requests adoption of a resolution amending the County of Napa Policy Manual Part III, Fees, Part 30 Airport, effective August 1, 2018 i](matter-2018-07-10-6k-c33ab693-3efad4a1.md) `matter:2018-07-10-6k-c33ab693`
+- [Director of Public Works requests the approval of a Budget Transfer for the following regarding scour repairs at the Silverado Trail Bridge over Bell Canyon Cre](matter-2022-10-18-22-1879-858cd823-3e1764df.md) `matter:2022-10-18-22-1879-858cd823`
+- [matter:2014-08-19-hist-10993-79c8cb51](matter-2014-08-19-hist-10993-79c8cb51-3e4aada9.md) `matter:2014-08-19-hist-10993-79c8cb51`
+- [matter:2015-05-19-9C](matter-2015-05-19-9c-3eccee48.md) `matter:2015-05-19-9C`
+- [matter:2015-06-23-9F](matter-2015-06-23-9f-3ebdcef3.md) `matter:2015-06-23-9F`
+- [matter:2015-10-20-6j-21fe8ffd](matter-2015-10-20-6j-21fe8ffd-3e8cdf37.md) `matter:2015-10-20-6j-21fe8ffd`
+- [matter:2017-01-31-6B](matter-2017-01-31-6b-3e1896fb.md) `matter:2017-01-31-6B`
+- [matter:2017-06-13-9D](matter-2017-06-13-9d-3e557902.md) `matter:2017-06-13-9D`
+- [matter:2017-08-29-6I](matter-2017-08-29-6i-3e8048b2.md) `matter:2017-08-29-6I`
+- [matter:2017-12-19-6L](matter-2017-12-19-6l-3ee5548f.md) `matter:2017-12-19-6L`
+- [matter:2018-01-23-6A](matter-2018-01-23-6a-3e883ab2.md) `matter:2018-01-23-6A`
+- [matter:2018-01-23-9C](matter-2018-01-23-9c-3edb96a0.md) `matter:2018-01-23-9C`
+- [matter:2018-02-27-6Z](matter-2018-02-27-6z-3e11fa78.md) `matter:2018-02-27-6Z`
+- [matter:2018-08-14-10B](matter-2018-08-14-10b-3e56ebe4.md) `matter:2018-08-14-10B`
+- [matter:2018-08-14-6I](matter-2018-08-14-6i-3e197238.md) `matter:2018-08-14-6I`
+- [matter:2019-03-12-9B](matter-2019-03-12-9b-3eda1a72.md) `matter:2019-03-12-9B`
+- [matter:2020-01-14-6J](matter-2020-01-14-6j-3e82fa2e.md) `matter:2020-01-14-6J`
+- [matter:2020-03-10-6P](matter-2020-03-10-6p-3e83fd79.md) `matter:2020-03-10-6P`
+- [matter:2020-07-28-6K](matter-2020-07-28-6k-3eb94b95.md) `matter:2020-07-28-6K`
+- [matter:2020-11-17-6I](matter-2020-11-17-6i-3e7744d6.md) `matter:2020-11-17-6I`
+- [matter:2022-04-05-22-586-895faa8c](matter-2022-04-05-22-586-895faa8c-3e24b5b1.md) `matter:2022-04-05-22-586-895faa8c`
+- [matter:2022-11-29-22-2150-cd47dd07](matter-2022-11-29-22-2150-cd47dd07-3ec3d608.md) `matter:2022-11-29-22-2150-cd47dd07`
+- [matter:2023-01-10-23-0013](matter-2023-01-10-23-0013-3e7ff585.md) `matter:2023-01-10-23-0013`
+- [matter:2023-12-19-23-1868-b77ca69f](matter-2023-12-19-23-1868-b77ca69f-3e9cdebf.md) `matter:2023-12-19-23-1868-b77ca69f`
+- [matter:2024-08-20-24-1386-77e96932](matter-2024-08-20-24-1386-77e96932-3e921d1b.md) `matter:2024-08-20-24-1386-77e96932`
+- [Presentation of a proclamation to Kris Brown, Deputy Director-Comprehensive Services for Older Adults, declaring June as "World Elder and Vulnerable Adult Aware](matter-2016-06-07-4a-16aa6c5c-3ecdb0c0.md) `matter:2016-06-07-4a-16aa6c5c`
+- [Presentation of a Retirement Proclamation to Barry Biermann, County Fire Chief, in recognition of more than 33 years of service to the people of Napa County.](matter-2019-03-19-4a-525dcbed-3e1fac7e.md) `matter:2019-03-19-4a-525dcbed`
+- [Presentation of colors by Napa County Sheriff Honor Guard.](matter-2023-05-16-23-0881-84c2c726-3ebd483b.md) `matter:2023-05-16-23-0881-84c2c726`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2019-12-10-15a-c0ef9e88-3e263605.md) `matter:2019-12-10-15a-c0ef9e88`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Titles: 1.](matter-2016-04-05-15a-84374278-3e9c4602.md) `matter:2016-04-05-15a-84374278`
+- [Scheduled Replacements for Street Sweeper and Aerial Bucket Truck,](matter-2014-11-18-hist-11509-e8f07803-3e16daff.md) `matter:2014-11-18-hist-11509-e8f07803`
+- [SET MATTER 9:45 AM - 20 Minutes Agricultural Commissioner/Sealer of Weights & Measures to present the annual Crop Report for 2020.](matter-2021-05-18-21-134-9d951dc1-3e1a635b.md) `matter:2021-05-18-21-134-9d951dc1`

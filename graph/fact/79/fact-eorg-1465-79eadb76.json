@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1465",
+ "type": "fact",
+ "name": "agent_address",
+ "md": "graph/fact/79/fact-eorg-1465-79eadb76.md",
+ "json": "graph/fact/79/fact-eorg-1465-79eadb76.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/79/fact-eorg-1465-79eadb76.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1465",
+  "name": "agent_address",
+  "observed_at": "",
+  "predicate": "agent_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6075",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "954 VILLA STREET, MOUNTAIN VIEW, CA, 94041",
+  "src": "https://www.bizapedia.com/united-states-corporation-agents-inc.html | objects.jsonl id=org:legalzoom-uscai props.sos_* (match=FOUND-VARIANT)",
+  "subject": "org:legalzoom-uscai",
+  "text": "954 VILLA STREET, MOUNTAIN VIEW, CA, 94041",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1465",
+   "object": "954 VILLA STREET, MOUNTAIN VIEW, CA, 94041",
+   "predicate": "agent_address",
+   "source": "https://www.bizapedia.com/united-states-corporation-agents-inc.html | objects.jsonl id=org:legalzoom-uscai props.sos_* (match=FOUND-VARIANT)",
+   "subject": "org:legalzoom-uscai"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:legalzoom-uscai",
+     "name": "LegalZoom / United States Corporation Agents, Inc.",
+     "path": "graph/organization/21/org-legalzoom-uscai-210aac41.json",
+     "edge_id": "edge:8129f914603a684f3242fd3ae9f996ebb1f7c6b164dbb583e63839c19c262923",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,95 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:5cfd63dd7334aaae",
+ "type": "fact",
+ "name": "fact:5cfd63dd7334aaae",
+ "md": "graph/fact/09/fact-5cfd63dd7334aaae-095efccb.md",
+ "json": "graph/fact/09/fact-5cfd63dd7334aaae-095efccb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/09/fact-5cfd63dd7334aaae-095efccb.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-16T11:38:55.940Z",
+  "created_at": "2026-11-16T11:38:55.940Z",
+  "evidence_status": "documented_official_minutes",
+  "id": "fact:5cfd63dd7334aaae",
+  "provenance": [
+   {
+    "locator": "page 6; discussion of Item 6G",
+    "source_id": "document:sha256:5434e620b44addb626ff76a307a54d44504c5d628b3c62b7ccb6b60bbf766447"
+   }
+  ],
+  "quote": "Motion by Alfredo Pedroza, Second by Brad Wagenknecht, to approve Item 6G.\nMotion passed 4 – 0 with Chair Diane Dillon, Vice Chair Alfredo Pedroza, and\nSupervisors Belia Ramos, and Brad Wagenknecht voting yes via roll call vote.\nSupervisor Gregory was recused.",
+  "relations": [
+   {
+    "evidence": "https://napa.granicus.com/MinutesViewer.php?clip_id=4544&doc_id=33ccd35e-1ed8-11eb-a4b6-0050569183fa&view_id=2",
+    "relation": "sourced_from",
+    "to": "document:sha256:5434e620b44addb626ff76a307a54d44504c5d628b3c62b7ccb6b60bbf766447"
+   },
+   {
+    "evidence": "https://napa.granicus.com/MinutesViewer.php?clip_id=4544&doc_id=33ccd35e-1ed8-11eb-a4b6-0050569183fa&view_id=2",
+    "relation": "about",
+    "to": "source_observation:napa-bos:2020-03-24:6G"
+   }
+  ],
+  "src": "https://napa.granicus.com/MinutesViewer.php?clip_id=4544&doc_id=33ccd35e-1ed8-11eb-a4b6-0050569183fa&view_id=2",
+  "text": "Motion by Alfredo Pedroza, Second by Brad Wagenknecht, to approve Item 6G. Motion passed 4 – 0 with Chair Diane Dillon, Vice Chair Alfredo Pedroza, and Supervisors Belia Ramos, and Brad Wagenknecht voting yes via roll call vote. Supervisor Gregory was recused.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "source_observation:napa-bos:2020-03-24:6G",
+     "name": "Agreement 180153B, Amendment 2 — Napa Valley Petroleum",
+     "path": "graph/_sheets/document-sha256-5434e620b44addb626ff76a307a54d44504c5d628b3c-b0b1d310#row-source_observation:napa-bos:2020-03-24:6G",
+     "edge_id": "edge:7a59f2ba29e83ed2d7dccb54cc08cf2c0837826e22623a6197b20ec375eb892b",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:sha256:5434e620b44addb626ff76a307a54d44504c5d628b3c62b7ccb6b60bbf766447",
+     "name": "Napa County Board minutes, March 24, 2020",
+     "path": "graph/document/b0/document-sha256-5434e620b44addb626ff76a307a54d44504c5d628b3c-b0b1d310.json",
+     "edge_id": "edge:ad4159b128969f0a793b7fc812b90bff72f136f990b28cf1e48d354e859b04c7",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:cf67155bb480508c0d296464a410bde94ea67e744f8fb345dd97767bf92f8eb7",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:gregory-napa-valley-petroleum-recusal",
+     "name": "Gregory recused from Napa Valley Petroleum’s 2020 contract amendment",
+     "path": "graph/article/article-gregory-napa-valley-petroleum-recusal-b584f278.json",
+     "edge_id": "edge:da4358732c9794958ad4a644d4a5a4b756ec8e9e48f0ea2cad4db8f198d99541",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

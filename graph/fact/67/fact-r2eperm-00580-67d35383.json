@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00580",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/67/fact-r2eperm-00580-67d35383.md",
+ "json": "graph/fact/67/fact-r2eperm-00580-67d35383.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/67/fact-r2eperm-00580-67d35383.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00580",
+  "name": "calag_site_latest_record",
+  "observed_at": "2024-11-26",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13228",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 7B-7 BRUNO; permit 2800981; permittee MICHAEL WOLF VINEYARD SERVICES DBA BIANC; permit_yr 2024; status Revised; version 9; effective 2024-11-26; expiry 2025-12-31; reported size 3.5 ACRES; geometry calc_acres 3.99008642; crop GRAPE, WINE; location 7727 MONEY ROAD; permit_num_site_id 28009817B-7; pk_permit 1223705; pk_site_id 13495243; version rows in service for this site: 14",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800981' AND site_id='7B-7' (latest of 14 version rows, live fetch 2026-11-16)",
+  "subject": "site:7B-7-BRUNO",
+  "text": "site 7B-7 BRUNO; permit 2800981; permittee MICHAEL WOLF VINEYARD SERVICES DBA BIANC; permit_yr 2024; status Revised; version 9; effective 2024-11-26; expiry 2025-12-31; reported size 3.5 ACRES; geometry calc_acres 3.99008642; crop GRAPE, WINE; location 7727 MONEY ROAD; permit_num_site_id 28009817B-7; pk_permit 1223705; pk_site_id 13495243; version rows in service for this site: 14",
+  "type": "fact",
+  "value": {
+   "date": "2024-11-26",
+   "grade": "RECORD",
+   "id": "R2EPERM-00580",
+   "object": "site 7B-7 BRUNO; permit 2800981; permittee MICHAEL WOLF VINEYARD SERVICES DBA BIANC; permit_yr 2024; status Revised; version 9; effective 2024-11-26; expiry 2025-12-31; reported size 3.5 ACRES; geometry calc_acres 3.99008642; crop GRAPE, WINE; location 7727 MONEY ROAD; permit_num_site_id 28009817B-7; pk_permit 1223705; pk_site_id 13495243; version rows in service for this site: 14",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800981' AND site_id='7B-7' (latest of 14 version rows, live fetch 2026-11-16)",
+   "subject": "site:7B-7-BRUNO"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:7B-7-BRUNO",
+     "name": "site:7B-7-BRUNO",
+     "path": "graph/site/site-7b-7-bruno-7c7280b9.json",
+     "edge_id": "edge:d0eeaf157b9cc551b794f8771f2c43d1740e516e3bfb0ecca61ce8a9032b68dd",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

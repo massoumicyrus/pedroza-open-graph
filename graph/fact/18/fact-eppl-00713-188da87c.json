@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00713",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/18/fact-eppl-00713-188da87c.md",
+ "json": "graph/fact/18/fact-eppl-00713-188da87c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/18/fact-eppl-00713-188da87c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00713",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9074",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> C&S Waste Solutions",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:david-carroll rel=officer_of dst=company:c-s-waste-solutions",
+  "subject": "person:david-carroll",
+  "text": "officer_of -> C&S Waste Solutions",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00713",
+   "object": "officer_of -> C&S Waste Solutions",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:david-carroll rel=officer_of dst=company:c-s-waste-solutions",
+   "subject": "person:david-carroll"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:david-carroll",
+     "name": "David Carroll",
+     "path": "graph/person/a1/person-david-carroll-a1a0354f.json",
+     "edge_id": "edge:26d506d8b2c6171de54420cb35057b52a13cead15fd1cc160702d07ba64d8c18",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

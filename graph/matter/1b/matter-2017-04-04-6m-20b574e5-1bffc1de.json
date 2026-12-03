@@ -1,0 +1,146 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-04-04-6m-20b574e5",
+ "type": "matter",
+ "name": "matter:2017-04-04-6m-20b574e5",
+ "md": "graph/matter/1b/matter-2017-04-04-6m-20b574e5-1bffc1de.md",
+ "json": "graph/matter/1b/matter-2017-04-04-6m-20b574e5-1bffc1de.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/1b/matter-2017-04-04-6m-20b574e5-1bffc1de.json",
+ "aliases": [
+  "dec-2017-04-04-napa-6m",
+  "matter:2017-04-04-6M"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-04-04-6m-20b574e5",
+  "kind": "matter",
+  "name": "matter:2017-04-04-6m-20b574e5",
+  "props": {
+   "action": "consent calendar, passed as block, no individual vote recorded",
+   "amounts_in_title": [
+    19200,
+    38400
+   ],
+   "beneficiary_candidates": [
+    "Coast Landscape Management, Inc"
+   ],
+   "body": "lane2-bos-2017-2018.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2017-04-04",
+   "disposition_basis": "no individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6M",
+   "flags": [],
+   "linked_entities": [
+    "Vine Trail"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2017-04-04-napa-6m",
+    "matter:2017-04-04-6M"
+   ],
+   "mover": "",
+   "notes": "document no(s): A-170824B-17, A-170825B-17 | block motion: moved by Diane Dillon, seconded by Alfredo Pedroza, to approve consent items as amended — passed 5-0",
+   "pedroza_disposition": "not_recorded",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=42149",
+   "vote_tally": "5-0",
+   "why_included": [
+    "linked_entity:Vine Trail"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8176",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:napa-valley-vine-trail-coalition",
+     "name": "Napa Valley Vine Trail Coalition",
+     "path": "graph/organization/37/org-napa-valley-vine-trail-coalition-3733b494.json",
+     "edge_id": "edge:bb227b51607d6673b1c1c422721ac576c88753a0b7287ceeb5ba48ad2a2ba820",
+     "evidence_status": "title-hit"
+    },
+    {
+     "id": "person:vine-trail",
+     "name": "Vine Trail",
+     "path": "graph/person/13/person-vine-trail-136d3047.json",
+     "edge_id": "edge:6996a57d6af385c8a56ea3ce0c331884d9272cb8d72f4eeede5e9e82d55d5ebb",
+     "evidence_status": "title-verified"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:7694df3a0615c98b4ea1bef158b57cc4c9ea7d2f24bcda4d6492ca59d26f11cb",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-01100",
+     "name": "board_action_recorded",
+     "path": "graph/fact/b7/fact-r2evote-01100-b7520460.json",
+     "edge_id": "edge:fe54163c829c6971f18a58c5f587fb62d572f345c3f8dea130d519d87d967d76",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-01101",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/d8/fact-r2evote-01101-d83dbf5b.json",
+     "edge_id": "edge:59b36006d5a1d37b197ca9648f46070659842e3619096b95bde695688bd3d543",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:6bb9e89e5736b54745ab9c85d4c9839ee1778f6cfa77ae967684a97a2b639269",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:264ba3a14924e7b34351a17741a4c8e8b0cde42d71c119722a6eb94cd81dff2e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

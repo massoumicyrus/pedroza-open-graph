@@ -1,0 +1,63 @@
+# matter, group 9a
+
+59 objects.
+
+- [10:00 AM Presentation by Visit Napa Valley on the Fiscal Year 2015-2016 marketing results and overview of Fiscal Year 2016-2017 activities.](matter-2017-03-07-9f-dbabead3-9ae38c44.md) `matter:2017-03-07-9f-dbabead3`
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Minutes).](matter-2018-11-13-9f-c0224372-9a40f0cd.md) `matter:2018-11-13-9f-c0224372`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-06-07-6b-a7eddd35-9a207357.md) `matter:2016-06-07-6b-a7eddd35`
+- [Clerk of the Board requests approval of minutes from the following regular and special meetings: September 23, 2021 and January 25, 2022.](matter-2022-02-01-22-263-3fe3caea-9a512556.md) `matter:2022-02-01-22-263-3fe3caea`
+- [Commissioner Appreciation for John Wiggin](matter-2014-10-21-hist-11418-87213f6f-9abda14d.md) `matter:2014-10-21-hist-11418-87213f6f`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code section 54956.9(d)(1)) Name of case: Napa County, et al. v. Lindsay Blair Hoopes, et al. Ca](matter-2023-11-07-23-1757-1b3d66f0-9ac85567.md) `matter:2023-11-07-23-1757-1b3d66f0`
+- [County Executive Officer requests adoption of a resolution, pursuant to Section 9314 of the Public Resources Code, appointing Brent Randol to the Napa County Re](matter-2021-07-13-21-615-fb247e5d-9ab5e210.md) `matter:2021-07-13-21-615-fb247e5d`
+- [County Executive Officer requests approval of the following actions regarding the 2021-2022 Grand Jury Final Reports: 1. Accept and file the 2021-2022 Grand Jur](matter-2022-06-14-22-1208-a3e26934-9ad4d111.md) `matter:2022-06-14-22-1208-a3e26934`
+- [County Executive Officer requests reappointment of Barbara Pahre to serve as the Board of Supervisors representative on the Golden Gate Bridge, Highway and Tran](matter-2015-01-06-6o-d8a3ab52-9a59afb2.md) `matter:2015-01-06-6o-d8a3ab52`
+- [County Executive Officer, Chief Information Officer and Director of Library Services and Community Outreach request the following actions related to the impleme](matter-2023-09-12-23-1545-a0c37104-9a957b81.md) `matter:2023-09-12-23-1545-a0c37104`
+- [County Executive Officer/Director of Emergency Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 190219B wi](matter-2020-04-21-6m-97b8960f-9ad928b0.md) `matter:2020-04-21-6m-97b8960f`
+- [County Executive Officer/Risk & Emergency Services Manager requests the following actions regarding Homeland Security 2018 grant funding: 1. Adoption of a resol](matter-2018-12-18-6x-e6f5e0f6-9a1b5874.md) `matter:2018-12-18-6x-e6f5e0f6`
+- [Direction of First and Second Streets Between Jefferson Street and California Boulevard](matter-2013-09-03-hist-9303-153339a4-9a83b9b1.md) `matter:2013-09-03-hist-9303-153339a4`
+- [Director of Health and Human Services Agency (HHSA) requests adoption of a Resolution authorizing the Director of HHSA to execute the formal application and pro](matter-2023-07-25-23-1301-e32481b8-9a2ef5a2.md) `matter:2023-07-25-23-1301-e32481b8`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-04-19-6f-dc7faf35-9aaa64b7.md) `matter:2016-04-19-6f-dc7faf35`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No.](matter-2015-09-15-6g-010d5372-9a75e6c3.md) `matter:2015-09-15-6g-010d5372`
+- [Director of Human Resources requests adoption of a resolution regarding an application for industrial disability retirement, determining that an employee who wa](matter-2016-04-05-6p-20265bdc-9a855051.md) `matter:2016-04-05-6p-20265bdc`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2017-07-11-4b-f62e098c-9abb7343.md) `matter:2017-07-11-4b-f62e098c`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the Chair to sign the following grant agreements for the te](matter-2021-10-19-21-909-1e98d52f-9ac5e6bc.md) `matter:2021-10-19-21-909-1e98d52f`
+- [Director of Public Works requests adoption of a resolution temporarily closing a portion of Henry Road between the entrance to Artesa Winery at Mile Post Marker](matter-2018-07-10-6n-86a775de-9a200a8f.md) `matter:2018-07-10-6n-86a775de`
+- [Director of Public Works requests approval of the annual report on the Traffic Mitigation Fee program for Fiscal Year 2021-22.](matter-2022-12-06-22-2146-1dff9476-9a32d03e.md) `matter:2022-12-06-22-2146-1dff9476`
+- [Infrastructure Funding Options: Street Degradation Fee, Sidewalk In-Lieu Fee](matter-2014-07-22-hist-9950-c8191936-9ad03b8c.md) `matter:2014-07-22-hist-9950-c8191936`
+- [MANAGER'S REPORT DISCUSSION AND POSSIBLE ACTION: Manager to provide an update on the status of current activities.](matter-2024-06-24-24-994-9c119d46-9a3582c6.md) `matter:2024-06-24-24-994-9c119d46`
+- [matter:2015-08-25-6U](matter-2015-08-25-6u-9a0f69f2.md) `matter:2015-08-25-6U`
+- [matter:2015-09-15-6k-6e036866](matter-2015-09-15-6k-6e036866-9a0b066e.md) `matter:2015-09-15-6k-6e036866`
+- [matter:2016-07-12-10C](matter-2016-07-12-10c-9a9f8862.md) `matter:2016-07-12-10C`
+- [matter:2017-01-24-6T](matter-2017-01-24-6t-9a961fea.md) `matter:2017-01-24-6T`
+- [matter:2017-08-15-6A](matter-2017-08-15-6a-9a081cba.md) `matter:2017-08-15-6A`
+- [matter:2017-11-07-6A](matter-2017-11-07-6a-9a9efd44.md) `matter:2017-11-07-6A`
+- [matter:2018-03-20-6CC](matter-2018-03-20-6cc-9a6d7e89.md) `matter:2018-03-20-6CC`
+- [matter:2018-05-18-6L](matter-2018-05-18-6l-9a05c71c.md) `matter:2018-05-18-6L`
+- [matter:2018-06-12-6J](matter-2018-06-12-6j-9adbce0f.md) `matter:2018-06-12-6J`
+- [matter:2018-06-19-6a-2cf81b23](matter-2018-06-19-6a-2cf81b23-9a393fe5.md) `matter:2018-06-19-6a-2cf81b23`
+- [matter:2018-11-13-6A](matter-2018-11-13-6a-9a08e253.md) `matter:2018-11-13-6A`
+- [matter:2020-01-14-6E](matter-2020-01-14-6e-9ab05905.md) `matter:2020-01-14-6E`
+- [matter:2020-03-10-6J](matter-2020-03-10-6j-9ad8fc99.md) `matter:2020-03-10-6J`
+- [matter:2020-03-10-6R](matter-2020-03-10-6r-9a7d2246.md) `matter:2020-03-10-6R`
+- [matter:2020-07-14-6O](matter-2020-07-14-6o-9ac86e53.md) `matter:2020-07-14-6O`
+- [matter:2020-07-28-6E](matter-2020-07-28-6e-9a4356d0.md) `matter:2020-07-28-6E`
+- [matter:2020-11-10-6e-db121e04](matter-2020-11-10-6e-db121e04-9a0981cd.md) `matter:2020-11-10-6e-db121e04`
+- [matter:2020-11-17-6V](matter-2020-11-17-6v-9afeb8e1.md) `matter:2020-11-17-6V`
+- [matter:2020-12-08-6E](matter-2020-12-08-6e-9a588c9a.md) `matter:2020-12-08-6E`
+- [matter:2021-06-08-21-465-0c2408be](matter-2021-06-08-21-465-0c2408be-9a9de594.md) `matter:2021-06-08-21-465-0c2408be`
+- [matter:2021-06-22-21-378-a8b8fdda](matter-2021-06-22-21-378-a8b8fdda-9a414c80.md) `matter:2021-06-22-21-378-a8b8fdda`
+- [matter:2022-03-01-22-436-113edafe](matter-2022-03-01-22-436-113edafe-9ae4e823.md) `matter:2022-03-01-22-436-113edafe`
+- [matter:2022-06-14-22-1229-61edcaff](matter-2022-06-14-22-1229-61edcaff-9a8c2e99.md) `matter:2022-06-14-22-1229-61edcaff`
+- [matter:2023-05-16-23-0613](matter-2023-05-16-23-0613-9a069e48.md) `matter:2023-05-16-23-0613`
+- [matter:2023-11-28-23-1794-197d89e0](matter-2023-11-28-23-1794-197d89e0-9a330738.md) `matter:2023-11-28-23-1794-197d89e0`
+- [matter:2023-11-28-23-1936-bb3dc040](matter-2023-11-28-23-1936-bb3dc040-9a224df9.md) `matter:2023-11-28-23-1936-bb3dc040`
+- [matter:2024-01-09-24-61-02679b0b](matter-2024-01-09-24-61-02679b0b-9a6a6325.md) `matter:2024-01-09-24-61-02679b0b`
+- [matter:2024-05-07-24-769](matter-2024-05-07-24-769-9a43e72b.md) `matter:2024-05-07-24-769`
+- [matter:2026-03-24-26-417](matter-2026-03-24-26-417-9a32c60d.md) `matter:2026-03-24-26-417`
+- [Present a certificate of Board Commendation to Catalina Chavez recognizing her dedicated service to Napa County as a long-standing member of the Advisory Board ](matter-2024-01-23-24-114-b5d56b2a-9a186121.md) `matter:2024-01-23-24-114-b5d56b2a`
+- [Presentation of a Proclamation recognizing May 2024 as “Older Americans Month” in Napa County.](matter-2024-04-23-24-504-36053373-9a31d02f.md) `matter:2024-04-23-24-504-36053373`
+- [Proclamation "Bike to Work Day" and "National Bike Month"](matter-2013-05-07-hist-8781-810ae6f2-9ae46276.md) `matter:2013-05-07-hist-8781-810ae6f2`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Library Services and Community Outreach Closed session held. No report](matter-2018-01-30-15a-55d726f7-9ab9b5fb.md) `matter:2018-01-30-15a-55d726f7`
+- [PUBLIC HEARING 9:00 AM - Rutherford Ranch Appeal Consideration and possible direction regarding an appeal filed by Water Audit California (Appellant) concerning](matter-2023-11-07-23-1749-b2b847fe-9a474fbb.md) `matter:2023-11-07-23-1749-b2b847fe`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Auditor-Controller requests adoption of a resolution adopting the recommended budget for the County Service Area No. 3 (CSA N](matter-2021-06-22-21-528-cd45da3d-9ac34ba0.md) `matter:2021-06-22-21-528-cd45da3d`
+- [Summary Abandonment and Quit Claim of excess public right-of-way located at the Southwest Corner of Solano Avenue and West Pueblo Avenue](matter-2014-10-07-hist-11402-b7d5bb7b-9a2d08f8.md) `matter:2014-10-07-hist-11402-b7d5bb7b`

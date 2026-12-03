@@ -1,0 +1,46 @@
+# matter, group dd
+
+42 objects.
+
+- [10:45 AM County Executive Officer and Director of Planning Building and Environmental Services to report on the following and request direction: 1. Results of t](matter-2018-08-28-9e-4fb93eea-ddd929b1.md) `matter:2018-08-28-9e-4fb93eea`
+- [2013-2014 Housing Choice Voucher Annual Plan](matter-2013-04-02-hist-8405-f35c07aa-dd07a394.md) `matter:2013-04-02-hist-8405-f35c07aa`
+- [9:50 AM County Executive Officer requests discussion and possible direction on interests and priorities for housing in Napa County and the Affordable Housing Fu](matter-2017-09-12-9e-1d2327d0-ddcd58c7.md) `matter:2017-09-12-9e-1d2327d0`
+- [Accept and instruct the Clerk of the Board to file the audit of the Procurement Card Program for the period of January 1, 2024 - June 30, 2024. (No Fiscal impac](matter-2024-09-24-24-1543-9d13cd7e-dd65026e.md) `matter:2024-09-24-24-1543-9d13cd7e`
+- [Acting Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2015-12-15-4a-951c7f9d-dd8e74e5.md) `matter:2015-12-15-4a-951c7f9d`
+- [Adopt a Resolution approving the Memoranda of Understanding (MOU) for the Napa County Professional Probation Association (NCPPA) Non-Supervisory Probation Unit ](matter-2024-04-09-24-559-6960dfc3-dd2ca0a5.md) `matter:2024-04-09-24-559-6960dfc3`
+- [Approve and authorize Amendment No. 1 to Agreement No. 250069B (FC) with Lydia P Damian and John Damian, Wife and Husband, as Community Property, increasing the](matter-2024-11-26-24-1940-bd3c89d1-dd95c7f9.md) `matter:2024-11-26-24-1940-bd3c89d1`
+- [Approve and authorize an Easement Deed in favor of Napa Sanitation District (NapaSan) for an area of approximately 19,446 square feet to allow for the maintenan](matter-2024-06-04-24-606-53b3ac29-dd59b8d5.md) `matter:2024-06-04-24-606-53b3ac29`
+- [Approve and authorize two Certificates of Acceptance for additional right-of-way for Silverado Trail to accommodate a recently constructed left turn lane for th](matter-2024-10-15-24-1627-8890ea17-dd6f7502.md) `matter:2024-10-15-24-1627-8890ea17`
+- [Approve Regular Meeting Minutes](matter-2013-09-03-hist-9394-88b68558-ddff27b1.md) `matter:2013-09-03-hist-9394-88b68558`
+- [Approve the Comprehensive Memorandum of Understanding between the City of Napa and the Napa City Employees™ Association](matter-2014-06-17-hist-10417-a2c76877-ddd64f35.md) `matter:2014-06-17-hist-10417-a2c76877`
+- [Approve the Regular Meeting Minutes of the Housing Authority](matter-2013-06-04-hist-9103-db771aa7-ddcf1ad4.md) `matter:2013-06-04-hist-9103-db771aa7`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6)](matter-2019-07-30-15a-19326acd-dd07dc28.md) `matter:2019-07-30-15a-19326acd`
+- [CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Human Resources Employee O](matter-2022-04-05-22-722-7e422cef-dd5dcce3.md) `matter:2022-04-05-22-722-7e422cef`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: 2344 Old Sonoma Road, Napa, California Agency Negotiator: Steve Lederer, Di](matter-2021-10-19-21-1077-31f3a332-dd2e479d.md) `matter:2021-10-19-21-1077-31f3a332`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2021-12-14-x-b3c91ff5-ddee8cbe.md) `matter:2021-12-14-x-b3c91ff5`
+- [Director of Human Resources and Director of Public Works request adoption of a Resolution amending the Table and Index of Classes and the Departmental Allocatio](matter-2021-08-10-21-748-3386b991-dd2d021f.md) `matter:2021-08-10-21-748-3386b991`
+- [Director of Human Resources requests approval of and authorization for the](matter-2016-08-30-6dd-f0087b7c-dd6a5e37.md) `matter:2016-08-30-6dd-f0087b7c`
+- [Director of Planning Building and Environmental Services will provide information and seek Board direction on code enforcement activities related to the COVID-1](matter-2020-07-02-10a-f3c93adf-ddc6bb32.md) `matter:2020-07-02-10a-f3c93adf`
+- [Director of Public Works requests acceptance of a donation in the amount of $1 ,000 from Mr. Ronald Vane to the Napa County Animal Shelter and approval for the ](matter-2017-11-14-6f-91c03ad5-dd01283e.md) `matter:2017-11-14-6f-91c03ad5`
+- [Director of Public Works requests the following actions for the “HSIP Cycle 10 Guardrail Project”, RDS 21-31 State Project HSIPSL 5921 (085): 1. Award of the co](matter-2022-08-23-22-1604-1cf9da85-dd23a836.md) `matter:2022-08-23-22-1604-1cf9da85`
+- [District Engineer requests approval of a Budget Transfer for the following (4/5 vote required): 1. Increase intrafund transfers-out appropriations by $60,000 in](matter-2021-08-24-21-780-e97a5f89-dd9a00bb.md) `matter:2021-08-24-21-780-e97a5f89`
+- [District Manager requests approval of Budget Transfer No. DPW 060, increasing appropriation by $10,000 in Burial Services, offset by an equal increase in revenu](matter-2021-05-18-21-322-704cb1cb-dda9509e.md) `matter:2021-05-18-21-322-704cb1cb`
+- [Implementation of Statewide Water Conservation Efforts](matter-2014-08-19-hist-11355-675a332e-dde85777.md) `matter:2014-08-19-hist-11355-675a332e`
+- [matter:2015-08-11-10B](matter-2015-08-11-10b-dd1e1597.md) `matter:2015-08-11-10B`
+- [matter:2017-05-09-6K](matter-2017-05-09-6k-dd9dd92f.md) `matter:2017-05-09-6K`
+- [matter:2017-06-20-6KK](matter-2017-06-20-6kk-dda69f0a.md) `matter:2017-06-20-6KK`
+- [matter:2017-12-05-6I](matter-2017-12-05-6i-ddfd48d6.md) `matter:2017-12-05-6I`
+- [matter:2017-12-19-6S](matter-2017-12-19-6s-dd25969d.md) `matter:2017-12-19-6S`
+- [matter:2018-10-30-6M](matter-2018-10-30-6m-dd0275dc.md) `matter:2018-10-30-6M`
+- [matter:2019-02-26-6P](matter-2019-02-26-6p-ddb2b17b.md) `matter:2019-02-26-6P`
+- [matter:2019-05-07-6J](matter-2019-05-07-6j-ddae74d8.md) `matter:2019-05-07-6J`
+- [matter:2019-07-09-6K](matter-2019-07-09-6k-dddbce77.md) `matter:2019-07-09-6K`
+- [matter:2020-01-28-6J](matter-2020-01-28-6j-dda8ee1a.md) `matter:2020-01-28-6J`
+- [matter:2020-06-09-9D](matter-2020-06-09-9d-dd283cb2.md) `matter:2020-06-09-9D`
+- [matter:2020-06-23-6AA](matter-2020-06-23-6aa-dde8d7ea.md) `matter:2020-06-23-6AA`
+- [matter:2023-10-10-23-1706-44784270](matter-2023-10-10-23-1706-44784270-dde7c3a4.md) `matter:2023-10-10-23-1706-44784270`
+- [matter:2024-11-12-24-1836-b25e6ac3](matter-2024-11-12-24-1836-b25e6ac3-ddb62ba2.md) `matter:2024-11-12-24-1836-b25e6ac3`
+- [PUBLIC HEARING 1:30 PM 1. Open Fiscal Year 2022-2023 Budget Hearings. 2. Receive staff’s presentation and accept public testimony on the following budgets, incl](matter-2022-06-14-22-1031-4c39f77c-dd4dc2c6.md) `matter:2022-06-14-22-1031-4c39f77c`
+- [Recess to the Silverado Community Services District (SCSD) meeting (See SCSD Minutes).](matter-2016-06-21-9i-67c06cd8-dd5dfda6.md) `matter:2016-06-21-9i-67c06cd8`
+- [Risk and Emergency Services Manager requests approval of a Budget Adjustment to increase appropriations in the amount of $551,382 increasing appropriations in t](matter-2022-12-06-22-2193-58cccf49-dd2ccf3d.md) `matter:2022-12-06-22-2193-58cccf49`
+- [WASTE MANAGEMENT COMPANIES' ISSUES DISCUSSION ITEM: This is an opportunity for the franchisee(s) to discuss/raise any items of concern they may wish the UVA to ](matter-2024-10-21-24-1762-e942f11c-dd3c14fe.md) `matter:2024-10-21-24-1762-e942f11c`

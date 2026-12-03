@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:daniel-wolkensdorfer",
+ "type": "person",
+ "name": "Daniel Wolkensdorfer",
+ "md": "graph/person/4b/person-daniel-wolkensdorfer-4b7139cb.md",
+ "json": "graph/person/4b/person-daniel-wolkensdorfer-4b7139cb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/4b/person-daniel-wolkensdorfer-4b7139cb.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:daniel-wolkensdorfer",
+  "kind": "person",
+  "name": "Daniel Wolkensdorfer",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10010",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:ap-advisors-inc-1998",
+     "name": "AP Advisors, Inc. (CA SOS 20115168, San Diego, 1998)",
+     "path": "graph/organization/87/org-ap-advisors-inc-1998-8771089a.json",
+     "edge_id": "edge:1b0717582d3462ceef007d59c2628a31a653db756c2e42c7e02555c7c9890b82",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01386",
+     "name": "officer_of",
+     "path": "graph/fact/f9/fact-eppl-01386-f94e1447.json",
+     "edge_id": "edge:aee99563677084def260d00826b623fa3150d62a72dc67cfc00ba19359fd82a7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01387",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/96/fact-eppl-01387-96f09bc3.json",
+     "edge_id": "edge:0bdf42ae583f86826bea2b4839ba64bd78a2f59ded3ec9e844e606acb91559d9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2061",
+     "name": "officer_of",
+     "path": "graph/fact/39/fact-f-s2061-3930e58a.json",
+     "edge_id": "edge:51dd28670452bb2b7207ecfb7a57ae2cce6ad471df021ebe2da39fdfe4e01fa8",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,51 @@
+# matter, group a7
+
+47 objects.
+
+- [Adopt a Resolution to amend the Departmental Allocation List for the Public Defender’s Office effective October 26, 2024, with no increase to full-time equivale](matter-2024-10-15-24-1667-4257872d-a72f9575.md) `matter:2024-10-15-24-1667-4257872d`
+- [Amend the Classification Specifications for the classifications of Firefighter and Firefighter/Paramedic.](matter-2013-09-17-hist-9425-99401083-a76fd5e0.md) `matter:2013-09-17-hist-9425-99401083`
+- [Chief Information Officer and Auditor-Controller request approval of and authorization for the](matter-2016-08-30-6z-70542167-a7729251.md) `matter:2016-08-30-6z-70542167`
+- [Chief Information Officer requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 210093B with Granicus, LLC. increasing t](matter-2023-09-12-23-0807-a243ac74-a7c927e4.md) `matter:2023-09-12-23-0807-a243ac74`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (Two cases) Closed](matter-2016-08-09-15c-26a2d0ad-a727f2d1.md) `matter:2016-08-09-15c-26a2d0ad`
+- [County Executive Officer requests adoption of a Resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, for Boar](matter-2022-05-17-22-512-87799f93-a7deb54d.md) `matter:2022-05-17-22-512-87799f93`
+- [County Executive Officer requests reappointment of David Graves to serve as the Public Member representing Napa County on the Napa Sanitation District Board of ](matter-2022-01-25-21-1455-579c3ce2-a7d9b33f.md) `matter:2022-01-25-21-1455-579c3ce2`
+- [County Executive Officer requests that the Board: 1. Review and accept the Fiscal Year 2021-22 Mid-Year Fiscal Review; and 2. Approve budget adjustments outline](matter-2022-03-22-22-454-ebc9b93a-a7d5a836.md) `matter:2022-03-22-22-454-ebc9b93a`
+- [Deputy County Fire Chief requests the following actions (4/5 vote required): Donation from Angwin Volunteer Fire Department (non-profit) 1. Acceptance of a dona](matter-2023-05-02-23-0712-8e72e8d5-a7cf20fb.md) `matter:2023-05-02-23-0712-8e72e8d5`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to an agreement (formerly No.](matter-2015-04-21-6f-6687a1a8-a7ae4e7c.md) `matter:2015-04-21-6f-6687a1a8`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Revenue Agreement No. 220116B with Adventist Health, St. Hele](matter-2021-09-14-21-764-8306711b-a7e1ab2a.md) `matter:2021-09-14-21-764-8306711b`
+- [Director of Human Resources and Chief Probation Officer request adoption of a Resolution amending the Table and Index of Classes, Appropriate Personnel Policies](matter-2023-12-05-23-1947-0caaefaf-a7dcda9d.md) `matter:2023-12-05-23-1947-0caaefaf`
+- [Director of Planning, Building and Environmental Services and County Counsel request that the Board take public comment and provide direction to staff on the pr](matter-2016-02-09-9d-e95187f3-a77c55bb.md) `matter:2016-02-09-9d-e95187f3`
+- [Director of Public Works requests the following (4/5 vote required): 1. Declare certain capital asset vehicles as surplus and no longer required for public use;](matter-2023-02-28-23-0298-4b2b442b-a778c451.md) `matter:2023-02-28-23-0298-4b2b442b`
+- [Director of Public Works requests the following actions regarding the 2022 Annual Guardrail Repair, RDS 22-06: 1. Award of the construction contract for the “20](matter-2022-09-13-22-1616-adf0188c-a779610d.md) `matter:2022-09-13-22-1616-adf0188c`
+- [Director of Public Works requests the following: Award the 2014 Napa Earthquake Silverado Trail Barrier Repair Projects RDS 18-25 and 18-26 to Ashron Constructi](matter-2020-09-15-6h-368f9d72-a7f6a6eb.md) `matter:2020-09-15-6h-368f9d72`
+- [Family Self-Sufficiency Program Funding Application](matter-2014-05-06-hist-10560-cdd2ec54-a78ec54a.md) `matter:2014-05-06-hist-10560-cdd2ec54`
+- [Interview and Appointment to the Disability Access Board of Appeals](matter-2013-04-16-hist-8603-6d51f23c-a704eebf.md) `matter:2013-04-16-hist-8603-6d51f23c`
+- [matter:2017-03-21-6O](matter-2017-03-21-6o-a727c594.md) `matter:2017-03-21-6O`
+- [matter:2017-07-11-6K](matter-2017-07-11-6k-a75d2b8f.md) `matter:2017-07-11-6K`
+- [matter:2017-09-26-6P](matter-2017-09-26-6p-a7c0b439.md) `matter:2017-09-26-6P`
+- [matter:2018-04-24-6Q](matter-2018-04-24-6q-a7129689.md) `matter:2018-04-24-6Q`
+- [matter:2018-05-18-6I](matter-2018-05-18-6i-a74c009b.md) `matter:2018-05-18-6I`
+- [matter:2018-06-19-6n-68fd3d19](matter-2018-06-19-6n-68fd3d19-a7ba6fda.md) `matter:2018-06-19-6n-68fd3d19`
+- [matter:2018-09-25-6K](matter-2018-09-25-6k-a7d899fd.md) `matter:2018-09-25-6K`
+- [matter:2018-11-13-6B](matter-2018-11-13-6b-a79ad5d0.md) `matter:2018-11-13-6B`
+- [matter:2019-03-12-10C](matter-2019-03-12-10c-a75f3475.md) `matter:2019-03-12-10C`
+- [matter:2019-03-19-6F](matter-2019-03-19-6f-a7ff1e2a.md) `matter:2019-03-19-6F`
+- [matter:2019-06-18-6F](matter-2019-06-18-6f-a7fb378b.md) `matter:2019-06-18-6F`
+- [matter:2019-08-20-6DD](matter-2019-08-20-6dd-a76915a5.md) `matter:2019-08-20-6DD`
+- [matter:2019-09-24-6BB](matter-2019-09-24-6bb-a75bbef9.md) `matter:2019-09-24-6BB`
+- [matter:2020-02-04-9E](matter-2020-02-04-9e-a7e941c9.md) `matter:2020-02-04-9E`
+- [matter:2020-05-19-9F](matter-2020-05-19-9f-a7337b7c.md) `matter:2020-05-19-9F`
+- [matter:2020-06-09-6S](matter-2020-06-09-6s-a7277155.md) `matter:2020-06-09-6S`
+- [matter:2020-11-10-6c-88581924](matter-2020-11-10-6c-88581924-a7c1c71a.md) `matter:2020-11-10-6c-88581924`
+- [matter:2021-10-19-21-892-3f72552e](matter-2021-10-19-21-892-3f72552e-a79cad5a.md) `matter:2021-10-19-21-892-3f72552e`
+- [matter:2023-06-06-23-0898-e517f1d1](matter-2023-06-06-23-0898-e517f1d1-a7490c3e.md) `matter:2023-06-06-23-0898-e517f1d1`
+- [matter:2024-05-21-24-589-3bde88dc](matter-2024-05-21-24-589-3bde88dc-a7ebf58c.md) `matter:2024-05-21-24-589-3bde88dc`
+- [matter:2024-11-12-24-1846-50ec13bc](matter-2024-11-12-24-1846-50ec13bc-a71dfc1d.md) `matter:2024-11-12-24-1846-50ec13bc`
+- [Monthly update on the progress of the Napa River/Napa Creek Flood Protection Project. This month’s update will include a presentation on the 65% design submitta](matter-2024-03-19-24-411-652fdc5b-a71eec25.md) `matter:2024-03-19-24-411-652fdc5b`
+- [Napa Art Walk Update](matter-2012-12-04-hist-8124-11fb8da1-a77e50fe.md) `matter:2012-12-04-hist-8124-11fb8da1`
+- [Presentation of a proclamation to Lindsay Stark, Deputy Director, Administrator of Alcohol and Drug Services and Catalina Chavez-Tapia, Chair of Napa County Alc](matter-2020-09-15-4a-1314ba25-a721dffb.md) `matter:2020-09-15-4a-1314ba25`
+- [PUBLIC EMPLOYEE DISCIPLINE/DISMISSAL/RELEASE (Government Code Section 54957(b)(1)) Closed session held. No reportable action.](matter-2016-09-20-15c-1b98ee52-a78c5229.md) `matter:2016-09-20-15c-1b98ee52`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Agricultural Commissioner/Sealer of Weights & Measures Closed session held. No rep](matter-2017-12-05-15a-a480d4c2-a702e9e8.md) `matter:2017-12-05-15a-a480d4c2`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Child Support Services](matter-2020-08-11-15a-7b002856-a78a0053.md) `matter:2020-08-11-15a-7b002856`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Titles: 1.](matter-2015-09-22-15b-8b874661-a7d443a6.md) `matter:2015-09-22-15b-8b874661`
+- [Sheriff requests the following actions: 1. Declare certain items of capital asset property as surplus and no longer required for public use; 2. Authorize remova](matter-2021-09-14-21-857-43857ae2-a743f510.md) `matter:2021-09-14-21-857-43857ae2`

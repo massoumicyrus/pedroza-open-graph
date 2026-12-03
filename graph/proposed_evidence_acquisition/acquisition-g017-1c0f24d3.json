@@ -1,0 +1,87 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G017",
+ "type": "proposed_evidence_acquisition",
+ "name": "Payment exceptions, retainage and credits",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g017-1c0f24d3.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g017-1c0f24d3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g017-1c0f24d3.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County finance",
+  "domain": "Benefit allocation",
+  "id": "acquisition:G017",
+  "name": "Payment exceptions, retainage and credits",
+  "priority_as_reported": "P2",
+  "proposal_ref": "sha256:b1f39feefd9d310b9edb9a8ee44cbab1f41306873307cc50bcda633f92e2b739",
+  "provenance": [
+   {
+    "locator": "acquisitions/G017",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Payment exceptions, retainage and credits",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G017"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:b5152a0b5ee6caeb61412b2bdd012196e051e5de151c317a826180940003c416",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:b1f39feefd9d310b9edb9a8ee44cbab1f41306873307cc50bcda633f92e2b739",
+     "name": "Source content b1f39feefd9d",
+     "path": "graph/source_content/25/sha256-b1f39feefd9d310b9edb9a8ee44cbab1f41306873307cc50bcda6-25e4f62e.json",
+     "edge_id": "edge:1fe41bd0107ccee74e2637410f0d2966e0fafd50216938d46668ca8610fe23af",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-05",
+     "name": "City discretionary benefits, recipient and payment indexes, 2012–2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-05-8e6eddeb.json",
+     "edge_id": "edge:de0151ab066daea9548a92fcce53371b02b8f47d2acc04597e1891c952bb40c8",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1587",
+     "name": "County award, payment, entitlement and fee registers, 2015–2024",
+     "path": "graph/public_records_request/request-napa-county-26-1587-21c04083.json",
+     "edge_id": "edge:3a6e1b2363f9ecf1b9bcaaef0a70b5312c67d8925131bbbe74d7f9a8149dc49d",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-vallejo-waste-management-authority:PX-02",
+     "name": "Devlin Road project 17810 procurement, financing, and change orders",
+     "path": "graph/public_records_request/request-napa-vallejo-waste-management-authority-px-02-fd83b276.json",
+     "edge_id": "edge:8fef70b573152548dfa77493093a0f6957aa38fb1a102a3c355c8e0fd5e56af0",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:8a63bc03bdb842ac",
+ "type": "fact",
+ "name": "fact:8a63bc03bdb842ac",
+ "md": "graph/fact/c7/fact-8a63bc03bdb842ac-c7b236f8.md",
+ "json": "graph/fact/c7/fact-8a63bc03bdb842ac-c7b236f8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c7/fact-8a63bc03bdb842ac-c7b236f8.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-16T11:01:23.340Z",
+  "created_at": "2026-11-16T11:01:23.920Z",
+  "evidence_status": "Primary record; statement attributed to its author",
+  "id": "fact:8a63bc03bdb842ac",
+  "observed_at": "2026-11-16T11:01:23.340Z",
+  "provenance": [
+   {
+    "source_id": "document:sha256:753a2f3e31e8f989d7198195fea078f5711465501a817bd7f30ffe8c5affc527"
+   }
+  ],
+  "quote": "containing 18.1 acres of approved vineyard",
+  "relations": [
+   {
+    "evidence": "document:sha256:753a2f3e31e8f989d7198195fea078f5711465501a817bd7f30ffe8c5affc527",
+    "relation": "about",
+    "to": "source_observation:napa-pbes:planning:P21-00286"
+   },
+   {
+    "evidence": "https://services.napacounty.gov/OBPBESPAV/api/Document/AQXa0lJEmAEawFQXGUrjMKEfKB8zuwXgPSTdnSKttcnGGA5TQT6vP185%C3%81PTZrUq2Tnm0SIRBE2aYXtgZyXdcxrw%3D/",
+    "relation": "sourced_from",
+    "to": "document:sha256:753a2f3e31e8f989d7198195fea078f5711465501a817bd7f30ffe8c5affc527"
+   }
+  ],
+  "src": "https://services.napacounty.gov/OBPBESPAV/api/Document/AQXa0lJEmAEawFQXGUrjMKEfKB8zuwXgPSTdnSKttcnGGA5TQT6vP185%C3%81PTZrUq2Tnm0SIRBE2aYXtgZyXdcxrw%3D/",
+  "text": "In its November 18, 2021 letter, Napa County described 18.1 acres of already approved vineyard on the Vinedos parcel under the original Circle S Ranch ECPA. The original approval must still be reviewed.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "source_observation:napa-pbes:planning:P21-00286",
+     "name": "Vinedos AP LLC — P21-00286 erosion-control split application",
+     "path": "graph/_sheets/document-sha256-2e00bc2fe82691b8132a87a9d14e826e9c3a77ea64fa-f495d5d8#row-source_observation:napa-pbes:planning:P21-00286",
+     "edge_id": "edge:38e0447befe48d5e539511c886c7953a5d85fb8b8434baa4746b1ab70dd382e5",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:sha256:753a2f3e31e8f989d7198195fea078f5711465501a817bd7f30ffe8c5affc527",
+     "name": "Vinedos p21 00286 cor 20211215 0",
+     "path": "graph/document/89/document-sha256-753a2f3e31e8f989d7198195fea078f5711465501a81-89806286.json",
+     "edge_id": "edge:f9fab3c958d48255d5d2f95069005fea467ba124044c20f79180fee78a112ee6",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:81e097b8250becabb3530e936fcb84bfae67c8df734fe2a8e7d06a74b6eafd74",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:vinedos-ap-erosion-control-withdrawal",
+     "name": "Vinedos AP’s 2021 application was withdrawn; the vineyard approval was older",
+     "path": "graph/article/article-vinedos-ap-erosion-control-withdrawal-dcf832f7.json",
+     "edge_id": "edge:338f1e3f5e15279c9c972db2b7d1a27132a1b19bb92cae885ac08d3a648c1a1a",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

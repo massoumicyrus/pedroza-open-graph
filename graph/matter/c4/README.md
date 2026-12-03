@@ -1,0 +1,54 @@
+# matter, group c4
+
+50 objects.
+
+- [9:00 AM Recess to the Napa County Public Improvement Corporation (NCPIC) special meeting (see NCPIC Minutes).](matter-2017-01-10-9b-95bf0836-c4085d99.md) `matter:2017-01-10-9b-95bf0836`
+- [9:15AM Recess to the Lake Be;rryessa Resort l,mprovement District (LBRID) meeting (see LBRID Minutes).](matter-2017-11-14-9b-2b19a1bf-c4dbcd0f.md) `matter:2017-11-14-9b-2b19a1bf`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2017-06-20-9n-052761eb-c415311d.md) `matter:2017-06-20-9n-052761eb`
+- [Acceptance of donation report for quarter ending March 31, 2024 (Fiscal Impact $20,925 Revenue; Housing Authority Fund; Budgeted; Discretionary)](matter-2024-05-21-24-744-d7f0ed98-c42d5d22.md) `matter:2024-05-21-24-744-d7f0ed98`
+- [Adopt a Resolution to amend the Departmental Allocation List for Housing & Homeless Services effective January 23, 2024, with a net increase of 1.0 full-time eq](matter-2024-01-23-24-138-ccf7b4ef-c4c15702.md) `matter:2024-01-23-24-138-ccf7b4ef`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests adoption of a Resolution reauthorizing the existence of the Napa County Winegrape Pest and Dis](matter-2022-01-04-21-1351-cd68405f-c4a0e1f4.md) `matter:2022-01-04-21-1351-cd68405f`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign renewals for the following Agreements: 1. ](matter-2022-09-13-22-1681-629e0d22-c44f2af3.md) `matter:2022-09-13-22-1681-629e0d22`
+- [Amendment to Remove the Shared Parking Requirement from the Agreement for the Sciambra Mixed-Use Project](matter-2014-03-18-hist-10290-5187712b-c47070f9.md) `matter:2014-03-18-hist-10290-5187712b`
+- [Approval of City Council Meeting Minutes](matter-2014-04-01-hist-10370-7232a502-c40682f9.md) `matter:2014-04-01-hist-10370-7232a502`
+- [Auditor-Controller requests adoption of a resolution establishing the Fiscal Year 2018-2019 appropriation limit and estimated revenue subject to the limit for t](matter-2018-10-09-6j-cb0a15f9-c4323c5a.md) `matter:2018-10-09-6j-cb0a15f9`
+- [CALIFORNIA INTEGRATED WASTE MANAGEMENT ACT DISCUSSION AND POSSIBLE ACTION: Staff to provide an update on the status of activities relevant to the Act.](matter-2022-06-27-22-1300-984f42b8-c424d663.md) `matter:2022-06-27-22-1300-984f42b8`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d) (1))](matter-2020-09-15-15a-2f2b4cb4-c40f65bb.md) `matter:2020-09-15-15a-2f2b4cb4`
+- [Cottage Food Operations Zoning Amendment](matter-2013-05-07-hist-8470-78b7f978-c4911f77.md) `matter:2013-05-07-hist-8470-78b7f978`
+- [County Counsel requests ratification of the appointment of the County Executive Officer effective August 27, 2016 and approving the employment agreement for thi](matter-2016-06-21-6jj-56dfd11c-c40876e3.md) `matter:2016-06-21-6jj-56dfd11c`
+- [Deputy Fire Chief requests approval of the following actions regarding enhancing the vegetation management and fuel reduction program: 1. Approval of a Budget T](matter-2022-11-08-22-1996-69c23ad7-c4239117.md) `matter:2022-11-08-22-1996-69c23ad7`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 1 to Memorandum (MOU) No. 8604 wi](matter-2023-04-04-23-0449-c34852f5-c4211015.md) `matter:2023-04-04-23-0449-c34852f5`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign an agreement with the California Department of Public Health ](matter-2015-01-06-6e-f96bb63e-c4b449f2.md) `matter:2015-01-06-6e-f96bb63e`
+- [Director of Human Resources requests adoption of a Resolution approving an adjustment for a certain management classification, effective December 24, 2022.](matter-2023-01-24-23-0111-71dcdb65-c41987d1.md) `matter:2023-01-24-23-0111-71dcdb65`
+- [Director of Library Services and Community Outreach and](matter-2015-04-21-6h-3b29c2c7-c4ffdecb.md) `matter:2015-04-21-6h-3b29c2c7`
+- [Director of Public Works requests adoption of Resolutions authorizing the Director of Public Works or designee to sign California Department of Transportation (](matter-2022-04-05-22-564-a0746964-c42ea43a.md) `matter:2022-04-05-22-564-a0746964`
+- [Interim County Executive Officer requests adoption of a Resolution for the following actions: 1. Amend the County’s Grants Policy; and 2. Rename the policy here](matter-2023-07-25-23-1177-8962d0b8-c41b8ead.md) `matter:2023-07-25-23-1177-8962d0b8`
+- [Interim County Executive Officer will provide a presentation on the regional greenhouse gas (GHG) inventory, and will request discussion and direction regarding](matter-2023-02-07-23-0205-fbc0b2e8-c4722327.md) `matter:2023-02-07-23-0205-fbc0b2e8`
+- [matter:2015-03-24-6c-c022b06c](matter-2015-03-24-6c-c022b06c-c47515eb.md) `matter:2015-03-24-6c-c022b06c`
+- [matter:2015-05-19-3A](matter-2015-05-19-3a-c43c67a7.md) `matter:2015-05-19-3A`
+- [matter:2015-10-06-6h-04130b81](matter-2015-10-06-6h-04130b81-c4a8354c.md) `matter:2015-10-06-6h-04130b81`
+- [matter:2015-12-15-9J](matter-2015-12-15-9j-c4bdc810.md) `matter:2015-12-15-9J`
+- [matter:2016-01-05-6g-4c08aad8](matter-2016-01-05-6g-4c08aad8-c414ae4f.md) `matter:2016-01-05-6g-4c08aad8`
+- [matter:2017-08-15-6N](matter-2017-08-15-6n-c423315d.md) `matter:2017-08-15-6N`
+- [matter:2017-10-12-6c-609e7237](matter-2017-10-12-6c-609e7237-c4753135.md) `matter:2017-10-12-6c-609e7237`
+- [matter:2017-12-05-6G](matter-2017-12-05-6g-c46f3318.md) `matter:2017-12-05-6G`
+- [matter:2017-12-05-6O](matter-2017-12-05-6o-c4d288d1.md) `matter:2017-12-05-6O`
+- [matter:2018-06-19-6gg-660262bd](matter-2018-06-19-6gg-660262bd-c42995f5.md) `matter:2018-06-19-6gg-660262bd`
+- [matter:2019-06-18-6RR](matter-2019-06-18-6rr-c44d62ee.md) `matter:2019-06-18-6RR`
+- [matter:2019-09-24-6Z](matter-2019-09-24-6z-c4f40dea.md) `matter:2019-09-24-6Z`
+- [matter:2019-11-12-6I](matter-2019-11-12-6i-c4043ad7.md) `matter:2019-11-12-6I`
+- [matter:2019-11-19-9C](matter-2019-11-19-9c-c49973ca.md) `matter:2019-11-19-9C`
+- [matter:2020-03-17-10B](matter-2020-03-17-10b-c4f0fe04.md) `matter:2020-03-17-10B`
+- [matter:2020-07-14-6D](matter-2020-07-14-6d-c48bfcda.md) `matter:2020-07-14-6D`
+- [matter:2020-08-18-6A](matter-2020-08-18-6a-c43d6158.md) `matter:2020-08-18-6A`
+- [matter:2020-09-22-6L](matter-2020-09-22-6l-c4dacbc9.md) `matter:2020-09-22-6L`
+- [matter:2022-06-07-22-1138-f76fe1a9](matter-2022-06-07-22-1138-f76fe1a9-c4deb1e5.md) `matter:2022-06-07-22-1138-f76fe1a9`
+- [matter:2023-03-28-23-0474-814436f4](matter-2023-03-28-23-0474-814436f4-c4582e09.md) `matter:2023-03-28-23-0474-814436f4`
+- [matter:2023-09-26-23-1618-97cfd47c](matter-2023-09-26-23-1618-97cfd47c-c42ee6fe.md) `matter:2023-09-26-23-1618-97cfd47c`
+- [matter:2023-11-07-23-1849-e6013c80](matter-2023-11-07-23-1849-e6013c80-c4efd7cd.md) `matter:2023-11-07-23-1849-e6013c80`
+- [matter:2024-07-23-24-1079](matter-2024-07-23-24-1079-c4a2ffab.md) `matter:2024-07-23-24-1079`
+- [Neighborhood Based Policing Update](matter-2013-12-17-hist-9685-2d9d27fd-c45bada0.md) `matter:2013-12-17-hist-9685-2d9d27fd`
+- [PROCLAMATION REQUESTED ACTION: Approval of a proclamation recognizing the lifelong contributions to the Napa Valley, the Waste Management Industry, and the Uppe](matter-2022-04-07-22-759-fa91f191-c40e3d6e.md) `matter:2022-04-07-22-759-fa91f191`
+- [Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (See NBRID Minutes).](matter-2015-07-14-9b-04371e47-c4f8da64.md) `matter:2015-07-14-9b-04371e47`
+- [Recognize the City of Napa's recreational facilities along the Napa River as part of the Napa River to San Francisco Bay Area Water Trail.](matter-2014-05-06-hist-10379-27e2295b-c432e9dc.md) `matter:2014-05-06-hist-10379-27e2295b`
+- [State Local Housing Trust Fund Grant Application and Matching Funds](matter-2014-04-15-hist-10427-7ebf5038-c4dbdda6.md) `matter:2014-04-15-hist-10427-7ebf5038`

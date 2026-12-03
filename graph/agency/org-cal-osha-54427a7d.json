@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:cal-osha",
+ "type": "agency",
+ "name": "Cal/OSHA (DOSH) / U.S. DOL OSHA IMIS",
+ "md": "graph/agency/org-cal-osha-54427a7d.md",
+ "json": "graph/agency/org-cal-osha-54427a7d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency/org-cal-osha-54427a7d.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:cal-osha",
+  "kind": "agency",
+  "name": "Cal/OSHA (DOSH) / U.S. DOL OSHA IMIS",
+  "props": {
+   "_sources": [
+    "laneD"
+   ],
+   "note": "Fatality inspection 315830034 (2013); complaint inspections Dec 8, 2023 (T5) and Feb 1, 2023 (1647856.015) at Clover Flat."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1484",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agency",
+  "visibility": "public"
+ },
+ "out": {
+  "cited": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:uvds",
+     "name": "Upper Valley Disposal Service (UVDS) / Upper Valley Disposal & Recycling",
+     "path": "graph/company/company-uvds-ee6856d7.json",
+     "edge_id": "edge:17b549dd94f5b1a231bb5c1644198d94fe28fc4ba81d43edbcf38697c70b42b2",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "inspected": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "facility:clover-flat-landfill",
+     "name": "Clover Flat Landfill",
+     "path": "graph/facility/facility-clover-flat-landfill-9291ec23.json",
+     "edge_id": "edge:1f2f9089f36eb44f976a0ee4a74309e9a418db55ce5d0baccbf61c30edd941ed",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "complainant_in": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:jose-garibay-jr",
+     "name": "Jose Garibay Jr.",
+     "path": "graph/person/68/person-jose-garibay-jr-68754b69.json",
+     "edge_id": "edge:44dd30f26a1a39a65835ce87e22b2dac275c537d3b8251ba9261a27fa57fd59d",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

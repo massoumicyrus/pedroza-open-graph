@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:laura-archuleta",
+ "type": "person",
+ "name": "Laura Archuleta",
+ "md": "graph/person/b0/person-laura-archuleta-b08d91d5.md",
+ "json": "graph/person/b0/person-laura-archuleta-b08d91d5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/b0/person-laura-archuleta-b08d91d5.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:laura-archuleta",
+  "kind": "person",
+  "name": "Laura Archuleta",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10103",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:jamboree-housing-corporation",
+     "name": "Jamboree Housing Corporation",
+     "path": "graph/organization/50/org-jamboree-housing-corporation-50b4ccef.json",
+     "edge_id": "edge:2fecada4e416a9cde49ab0c649618bf4fa4464b3761c7aad47a823602072725a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01599",
+     "name": "officer_of",
+     "path": "graph/fact/28/fact-eppl-01599-28ed5e07.json",
+     "edge_id": "edge:138a6053e15d5290f99e81f5bdd21d8ab3d8131b4248719a76201ddc86c1bf21",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01600",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/0f/fact-eppl-01600-0f4acb8e.json",
+     "edge_id": "edge:5ca2a7653a2018f4b0af4a267b46531dd8ca556ca128594cf7716b7eb1dad1df",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2463",
+     "name": "officer_of",
+     "path": "graph/fact/76/fact-f-s2463-762a847b.json",
+     "edge_id": "edge:0fbc5678faf2b658616f87b004f6c9104700066f45a53b33a32b027fa0d3eb1b",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

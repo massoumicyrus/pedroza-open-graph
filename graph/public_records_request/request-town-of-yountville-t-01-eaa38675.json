@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:town-of-yountville:T-01",
+ "type": "public_records_request",
+ "name": "CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · Town of Yountville, Town Clerk",
+ "md": "graph/public_records_request/request-town-of-yountville-t-01-eaa38675.md",
+ "json": "graph/public_records_request/request-town-of-yountville-t-01-eaa38675.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-town-of-yountville-t-01-eaa38675.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "Town of Yountville",
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-16T07:52:35.774Z",
+  "events": [
+   {
+    "at": "2026-11-14T23:33:19.000Z",
+    "correspondence_id": "correspondence:gmail:1a1dc6883811a91a",
+    "source_id": "gmail:primary:1a1dc6883811a91a",
+    "type": "outbound_message"
+   }
+  ],
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:55:04.808Z",
+    "previous_hash": "76cdbdbd49db04fcf114276a58f62bad9ea30bfc46d729e04f1d8e7677e72144",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:06:05.620Z",
+    "previous_hash": "1c3c79b789ba3b5759b2b7a7000614784c0510aa6f4397f46924f145c8cd90e9",
+    "reason": "Complete the self-explaining owner request and agency request register."
+   }
+  ],
+  "id": "request:town-of-yountville:T-01",
+  "latest_observed_state": "Sent — provider message observed; agency case number not evidenced",
+  "latest_status_at": "2026-11-14T23:33:19.000Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a1dc6883811a91a",
+  "latest_status_evidence_ids": [],
+  "original_text": [
+   {
+    "correspondence_id": "correspondence:gmail:1a1dc6883811a91a",
+    "source_id": "correspondence:gmail:1a1dc6883811a91a",
+    "verification": "Sent or received CC provider message observed; public_text is a privacy-filtered transcription"
+   }
+  ],
+  "provenance": [
+   {
+    "locator": "Observed sent message or agency receipt; source correspondence linked separately",
+    "source_id": "correspondence:gmail:1a1dc6883811a91a"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1dc6883811a91a",
+    "evidence_status": "source_reported",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "released_document_ids": [],
+  "request_label_kind": "requester_reference_not_agency_number",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_status": "original_sent_text_available",
+  "status_reconciled_at": "2026-11-16T07:55:03.154Z",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1dc6883811a91a"
+  ],
+  "submission_state": "sent_message_verified",
+  "title": "CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · Town of Yountville, Town Clerk",
+  "tracking_id": "T-01",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:ff66e3fad42893bbf34d25702e5a52ae7fe685a982c41c5b7c3f71da6c09c264",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1dc6883811a91a",
+     "name": "CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · Town of Yountville, Town Clerk",
+     "path": "graph/outbound_message/correspondence-gmail-1a1dc6883811a91a-efbb7d4e.json",
+     "edge_id": "edge:b81bcc8df0ef653fea019e745bfca2ffa6181852729266acd4765423e99fbcd9",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:5d5e7ae027f816ded40ea8ccf957ab6f7fbbcfd56efe1a4d326a09152f1896c2",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

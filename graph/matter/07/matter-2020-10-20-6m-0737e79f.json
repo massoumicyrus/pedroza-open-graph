@@ -1,0 +1,200 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-10-20-6M",
+ "type": "matter",
+ "name": "matter:2020-10-20-6M",
+ "md": "graph/matter/07/matter-2020-10-20-6m-0737e79f.md",
+ "json": "graph/matter/07/matter-2020-10-20-6m-0737e79f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/07/matter-2020-10-20-6m-0737e79f.json",
+ "aliases": [
+  "dec-2020-10-20-napa-6m",
+  "matter:2020-10-20-6m-96319210"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-10-20-6M",
+  "kind": "matter",
+  "name": "matter:2020-10-20-6M",
+  "props": {
+   "action": "Consent calendar approved as a block. Motion by Ryan Gregory, second by Brad Wagenknecht, to approve consent calendar as amended. Motion passed 5-0 with Diane Dillon, Ryan Gregory, Alfredo Pedroza, Belia Ramos, and Brad Wagenknecht voting yes.",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [
+    "Napa Jet Center"
+   ],
+   "body": "Napa County Board of Supervisors",
+   "competition": "amendment_or_extension_of_prior_award",
+   "date": "2020-10-20",
+   "disposition_basis": "consent block — passed as block, no individual vote recorded",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6M",
+   "flags": [
+    "amendment_or_extension"
+   ],
+   "linked_entities": [
+    "Lynx FBO / Napa Jet Center / Atlantic Aviation",
+    "Airport (Napa County Airport / FBO process)"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2020-10-20-napa-6m",
+    "matter:2020-10-20-6m-96319210"
+   ],
+   "mover": "",
+   "notes": "Consent calendar item approved in block motion for the meeting. References in minutes text: A-200376B, A-200377B",
+   "pedroza_disposition": "consent_block",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4735",
+   "vote_tally": "passed 5-0",
+   "why_included": [
+    "linked_entity:Lynx FBO / Napa Jet Center / Atlantic Aviation;Airport (Napa County Airport / FBO process)"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6280",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "company:lynx-fbo-network",
+     "name": "Lynx FBO Network",
+     "path": "graph/company/company-lynx-fbo-network-2d540c00.json",
+     "edge_id": "edge:33f784a2de47dcbe0bab7f4a67de74eb76a34a59eb5467def0c10f0e24dc2847",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "org:airport-napa-county-airport-fbo-process",
+     "name": "Airport (Napa County Airport / FBO process)",
+     "path": "graph/organization/28/org-airport-napa-county-airport-fbo-process-28f6c8a9.json",
+     "edge_id": "edge:32dcee59839df45fe4f6633d9ab5d431acf9a598be57f17ab768e8790eb71027",
+     "evidence_status": "title-verified"
+    },
+    {
+     "id": "org:lynx-fbo-napa-jet-center-atlantic-aviation",
+     "name": "Lynx FBO / Napa Jet Center / Atlantic Aviation",
+     "path": "graph/organization/96/org-lynx-fbo-napa-jet-center-atlantic-aviation-96a4c20f.json",
+     "edge_id": "edge:c2e2f5bfd2b25f5b60964da631f1267fd416173397e91f3d15e52f99d1101904",
+     "evidence_status": "title-verified"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:596d4e814c7daf6905973a65240fa1367878fae7028ba832349c00c210f8f917",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05829",
+     "name": "board_action_recorded",
+     "path": "graph/fact/c3/fact-r2evote-05829-c3ed3a3a.json",
+     "edge_id": "edge:dc6a2cc3ce12b66a1883d9f56d11826d318ff4a5667a940e0d16c42f5dcc823f",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05830",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/71/fact-r2evote-05830-714f9e6e.json",
+     "edge_id": "edge:09df67c9750552e62a30cee96a71616d89503d75a99963c9ef7c0500c1019b86",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:3dc12feb7ab3829d3a94ea05345ba48aa1f3871e48f4143f8008114bd0dabf72",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:2beee89847479b48079d708eaa8120b5a780277518a333931690c325f94ba509",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:3f774b76ed9300bc5273eab456c5990f0fd64343a22ff3ad3ec6eddf750d28ef",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:f423b934f3d5c80ae17542f70a8b49a4187c8a2dfe12564336bdb4703a61ad69",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:ramos",
+     "name": "person:ramos",
+     "path": "graph/person/cb/person-ramos-cb63936e.json",
+     "edge_id": "edge:1954d3ffdfe53d7ac15149b94381b76152f101da372722018c5cb340dfa56655",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:2e6c2902b7611c077acdd8a586cf2d49823882e40f2ac14b057f8916b0bc7900",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:e6ed697c31fddd48bf58062a42ccf658cac395e07c8252e5455d89d432a688ea",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

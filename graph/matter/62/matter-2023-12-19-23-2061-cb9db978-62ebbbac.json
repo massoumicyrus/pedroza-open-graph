@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2023-12-19-23-2061-cb9db978",
+ "type": "matter",
+ "name": "County Executive Officer requests the Board present a Retirement Proclamation to Janet Nottley, Director of Napa County Child Support Services, in recognition o",
+ "md": "graph/matter/62/matter-2023-12-19-23-2061-cb9db978-62ebbbac.md",
+ "json": "graph/matter/62/matter-2023-12-19-23-2061-cb9db978-62ebbbac.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/62/matter-2023-12-19-23-2061-cb9db978-62ebbbac.json",
+ "aliases": [
+  "matter:2023-12-19-23-2061"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2023-12-19-23-2061-cb9db978",
+  "kind": "matter",
+  "name": "County Executive Officer requests the Board present a Retirement Proclamation to Janet Nottley, Director of Napa County Child Support Services, in recognition of 27 years of public service, the last 1",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2023-12-19",
+   "file": "23-2061",
+   "merged_alias_ids": [
+    "matter:2023-12-19-23-2061"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=8159&GUID=186573E4-A878-48F1-A41F-523431EBE914"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:17426",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:ac12a141da2b8b9c95eb4b4f79b6ff4e5ca47117b9fe6f0cf4abafdd824a45d8",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06883",
+     "name": "board_action_recorded",
+     "path": "graph/fact/f5/fact-r2evote-06883-f5e79ac4.json",
+     "edge_id": "edge:5ba7562899bd0b9d3ce31086006562655d661635f076ec5b462bcf109f6c7134",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06884",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/50/fact-r2evote-06884-5027e8dc.json",
+     "edge_id": "edge:44d8c3099102a2ba431bcf9681af0f7fbf1ce11926fb5dcab99ff58cc3fea55a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:87ca0ae212c4a3cdce7c702f97b2346a1fde64f3a86839ac553677178d8684b9",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:6111a320a8175394c9b5783fc330e1c81e6abe9c25bae8148506e299fad22d62",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

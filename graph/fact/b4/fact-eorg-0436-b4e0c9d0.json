@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0436",
+ "type": "fact",
+ "name": "sos_status",
+ "md": "graph/fact/b4/fact-eorg-0436-b4e0c9d0.md",
+ "json": "graph/fact/b4/fact-eorg-0436-b4e0c9d0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b4/fact-eorg-0436-b4e0c9d0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0436",
+  "name": "sos_status",
+  "observed_at": "",
+  "predicate": "sos_status",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5046",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Active",
+  "src": "https://www.bizapedia.com/catholic-charities-of-the-diocese-of-stockton.html | objects.jsonl id=organization:catholic-charities props.sos_* (match=AMBIGUOUS)",
+  "subject": "organization:catholic-charities",
+  "text": "Active",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0436",
+   "object": "Active",
+   "predicate": "sos_status",
+   "source": "https://www.bizapedia.com/catholic-charities-of-the-diocese-of-stockton.html | objects.jsonl id=organization:catholic-charities props.sos_* (match=AMBIGUOUS)",
+   "subject": "organization:catholic-charities"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:catholic-charities",
+     "name": "Catholic Charities",
+     "path": "graph/organization/8d/organization-catholic-charities-8d3a14e6.json",
+     "edge_id": "edge:e79ba9f5f07bce72c0287a752a99b293a3b6fcde4d11fb7d34b0ddf9593eb718",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

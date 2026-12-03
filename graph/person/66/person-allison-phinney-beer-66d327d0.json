@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:allison-phinney-beer",
+ "type": "person",
+ "name": "Allison Phinney Beer",
+ "md": "graph/person/66/person-allison-phinney-beer-66d327d0.md",
+ "json": "graph/person/66/person-allison-phinney-beer-66d327d0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/66/person-allison-phinney-beer-66d327d0.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:allison-phinney-beer",
+  "kind": "person",
+  "name": "Allison Phinney Beer",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9856",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:the-infatuation",
+     "name": "The Infatuation",
+     "path": "graph/organization/73/organization-the-infatuation-733fd151.json",
+     "edge_id": "edge:e1c8fe73d574fe5aac727b94834254c85c79a38d74968d87ef51fae86bd36deb",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00999",
+     "name": "officer_of",
+     "path": "graph/fact/97/fact-eppl-00999-9705bb98.json",
+     "edge_id": "edge:1a76969205e9c9848f587add576655c9f275cbefd9af6fb6fb6e95b382c076d8",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01000",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/9e/fact-eppl-01000-9e864e1c.json",
+     "edge_id": "edge:51958e1929232fd09f32f013e6a9ccf462edbdf00877fe7c2b3732bb067145dc",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1011",
+     "name": "officer_of",
+     "path": "graph/fact/d7/fact-f-s1011-d7232162.json",
+     "edge_id": "edge:943e07a609499aa7c609c352c4d431796c81a3ad1d19712208085b6f0df098e4",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

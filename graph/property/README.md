@@ -1,0 +1,49 @@
+# Type: property
+
+45 objects.
+
+- [100 Hartle Court, Napa (South Napa Homeless Shelter)](property-100-hartle-court-ebcb61df.md) `property:100-hartle-court`
+- [1141 Pear Tree Lane, Napa (North Napa Campus / HQ)](property-1141-pear-tree-lane-a813da1b.md) `property:1141-pear-tree-lane`
+- [1200 Jefferson Street, Napa](property-1200-jefferson-st-8601f399.md) `property:1200-jefferson-st`
+- [1207 Coombs Street, Napa](property-1207-coombs-st-387d399b.md) `property:1207-coombs-st`
+- [1207 Coombs Street, Napa (APN 003-133-009-000)](property-1207-coombs-street-1b838734.md) `property:1207-coombs-street`
+- [1222 Pine St, St. Helena](property-1222-pine-st-st-helena-295ff4d2.md) `property:1222-pine-st-st-helena`
+- [1827 Clay Street, Napa](property-1827-clay-street-8921e02a.md) `property:1827-clay-street`
+- [1861 Lincoln Ave, Calistoga (Rick Jones Up Valley Campus)](property-1861-lincoln-ave-calistoga-7a6c122a.md) `property:1861-lincoln-ave-calistoga`
+- [2119 Monticello Road, Napa](property-2119-monticello-road-bf037f57.md) `property:2119-monticello-road`
+- [2344 Old Sonoma Road, Napa (APN 004-291-015-000)](property-2344-old-sonoma-road-7202fe38.md) `property:2344-old-sonoma-road`
+- [2751 Napa Valley Corporate Drive, Napa (County of Napa South Campus Facility)](property-2751-napa-valley-corporate-dr-021aafcd.md) `property:2751-napa-valley-corporate-dr`
+- [300 Hartle Court, Napa (South Napa Campus)](property-300-hartle-court-8646225a.md) `property:300-hartle-court`
+- [3265 Soda Canyon Road, Napa — APN 032-500-033](prop-soda-canyon-3265-a6c38ad0.md) `prop-soda-canyon-3265`
+- [332 Troon Drive, Napa](property-332-troon-dr-6623cf42.md) `property:332-troon-dr`
+- [470 Chadbourne Rd, Fairfield](property-470-chadbourne-rd-91336028.md) `property:470-chadbourne-rd`
+- [933 Water Street, Napa (APN 003-242-003-000)](property-933-water-street-ccaeb5f4.md) `property:933-water-street`
+- [APN 035-470-046 (3454 Redwood Rd) + APN 035-460-038](property-apn-035-470-046-a5dd2ad0.md) `property:apn-035-470-046`
+- [APN 049-242-001-000 (3162 Vichy Ave)](property-apn-049-242-001-000-5c068b82.md) `property:apn-049-242-001-000`
+- [Capell Creek](capell-creek-a0ce8b92.md) `capell-creek`
+- [Caymus Vineyards, 8700 Conn Creek Road, Rutherford (APN 030-200-066)](property-caymus-8700-conn-creek-road-3cf50cb3.md) `property:caymus-8700-conn-creek-road`
+- [Celebration Vineyard (Coombsville)](property-celebration-vineyard-1220805a.md) `property:celebration-vineyard`
+- [Circle R Ranch reservoir site (T7N R4W Sec 26, Soda Canyon headwaters)](circle-r-reservoir-site-c8418b0b.md) `circle-r-reservoir-site`
+- [Conn Creek](conn-creek-82d361c4.md) `conn-creek`
+- [Inn at the Abbey site, Lodi Lane / St. Helena Highway (Freemark Abbey)](property-inn-at-the-abbey-lodi-lane-bc8c2778.md) `property:inn-at-the-abbey-lodi-lane`
+- [KJS & Sorrento property, 3380/3370 Sage Canyon Road (APNs 025-270-022, 025-270-025)](property-kjs-sorrento-sage-canyon-e43cb6d2.md) `property:kjs-sorrento-sage-canyon`
+- [La Amistad vineyard (Coombsville)](property-la-amistad-vineyard-403b6d7f.md) `property:la-amistad-vineyard`
+- [Lake Hennessey (City of Napa reservoir)](lake-hennessey-357e542f.md) `lake-hennessey`
+- [Le Colline property, 300 Cold Springs Road, Angwin](property-le-colline-300-cold-springs-road-b7036582.md) `property:le-colline-300-cold-springs-road`
+- [Le Colline property, 300 Cold Springs Road, Angwin (APNs 024-300-070, 024-300-071, 024-300-072, 024-340-001)](le-colline-property-e3d4db6d.md) `le-colline-property`
+- [Massoumi Vineyard (Coombsville)](property-masssoumi-vineyard-4484c6e9.md) `property:masssoumi-vineyard`
+- [Meadowood Napa Valley, 900 Meadowood Lane (APNs 025-080-032 to -036)](property-meadowood-900-meadowood-lane-39d9757c.md) `property:meadowood-900-meadowood-lane`
+- [Milliken Creek](milliken-creek-b58ed2fc.md) `milliken-creek`
+- [Milliken Reservoir (City of Napa)](milliken-reservoir-fb514899.md) `milliken-reservoir`
+- [Mountain Peak winery property, 3265 Soda Canyon Road, Napa (APN 032-500-033)](mountain-peak-property-1caad9a3.md) `mountain-peak-property`
+- [property:1313-main-street](property-1313-main-street-9e6e2c9a.md) `property:1313-main-street`
+- [property:470-chadbourne-rd -> org:ole-health](property-470-chadbourne-rd-org-ole-health-9f0d950f.md) `property:470-chadbourne-rd -> org:ole-health`
+- [property:apn-049-242-001-000 (3162 Vichy Ave)](property-apn-049-242-001-000-3162-vichy-ave-51163522.md) `property:apn-049-242-001-000 (3162 Vichy Ave)`
+- [property:atlas-reserve (see org:atlas-reserve-white-rabbit)](property-atlas-reserve-see-org-atlas-reserve-white-rabbit-a8f4260d.md) `property:atlas-reserve (see org:atlas-reserve-white-rabbit)`
+- [property:circle-s-ranch](property-circle-s-ranch-1cae3289.md) `property:circle-s-ranch`
+- [property:stagecoach-vineyard](property-stagecoach-vineyard-c27a7a8b.md) `property:stagecoach-vineyard`
+- [property:vinedos-six-parcels](property-vinedos-six-parcels-10deeea3.md) `property:vinedos-six-parcels`
+- [property:white-rabbit-vineyard (see org:atlas-reserve-white-rabbit)](property-white-rabbit-vineyard-see-org-atlas-reserve-white-r-66e4fb96.md) `property:white-rabbit-vineyard (see org:atlas-reserve-white-rabbit)`
+- [Rector Reservoir (City of Yountville / State Veterans Home water supply)](rector-reservoir-4c0f45a8.md) `rector-reservoir`
+- [Strack Vineyard](property-strack-vineyard-ca0f35eb.md) `property:strack-vineyard`
+- [Walt Ranch / Osos Ridge Preserve](property-walt-ranch-cdc21da0.md) `property:walt-ranch`

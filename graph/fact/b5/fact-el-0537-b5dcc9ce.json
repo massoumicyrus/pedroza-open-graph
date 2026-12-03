@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EL-0537",
+ "type": "fact",
+ "name": "county_ag_layer_classification",
+ "md": "graph/fact/b5/fact-el-0537-b5dcc9ce.md",
+ "json": "graph/fact/b5/fact-el-0537-b5dcc9ce.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b5/fact-el-0537-b5dcc9ce.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:EL-0537",
+  "name": "county_ag_layer_classification",
+  "observed_at": "2024",
+  "predicate": "county_ag_layer_classification",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2778",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "County Agriculture layer polygon OID 75962 (16.614 ac): 'No Data' 1993-2021 → 'Under Development' 2022 → 'Vineyard' 2024; computed intersection 16.413 ac on -084 (fringes -085 0.031, -086 0.080, -087 0.089)",
+  "src": "Napa County Agriculture_Public layer (updated 2025-04-24 from countywide 2024 aerials) | codex-verify/cv-aglayer/verdicts.md §1; raw/analysis_output.txt",
+  "subject": "parcel:032-160-084",
+  "text": "County Agriculture layer polygon OID 75962 (16.614 ac): 'No Data' 1993-2021 → 'Under Development' 2022 → 'Vineyard' 2024; computed intersection 16.413 ac on -084 (fringes -085 0.031, -086 0.080, -087 0.089)",
+  "type": "fact",
+  "value": {
+   "date": "2024",
+   "grade": "RECORD",
+   "id": "EL-0537",
+   "object": "County Agriculture layer polygon OID 75962 (16.614 ac): 'No Data' 1993-2021 → 'Under Development' 2022 → 'Vineyard' 2024; computed intersection 16.413 ac on -084 (fringes -085 0.031, -086 0.080, -087 0.089)",
+   "predicate": "county_ag_layer_classification",
+   "source": "Napa County Agriculture_Public layer (updated 2025-04-24 from countywide 2024 aerials) | codex-verify/cv-aglayer/verdicts.md §1; raw/analysis_output.txt",
+   "subject": "parcel:032-160-084"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-160-084",
+     "name": "APN 032-160-084",
+     "path": "graph/parcel/parcel-032-160-084-8e2a88d3.json",
+     "edge_id": "edge:e85e0cb21017cf2590f620a499be6621699d90cbe9a7be90f8239a3c63e84746",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

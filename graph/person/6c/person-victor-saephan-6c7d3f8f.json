@@ -1,0 +1,67 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:victor-saephan",
+ "type": "person",
+ "name": "Victor Saephan",
+ "md": "graph/person/6c/person-victor-saephan-6c7d3f8f.md",
+ "json": "graph/person/6c/person-victor-saephan-6c7d3f8f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/6c/person-victor-saephan-6c7d3f8f.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:victor-saephan",
+  "kind": "person",
+  "name": "Victor Saephan",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9732",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:rocca-family-vineyards-inc",
+     "name": "Rocca Family Vineyards Inc.",
+     "path": "graph/company/company-rocca-family-vineyards-inc-abe35b18.json",
+     "edge_id": "edge:8c5c7dabc00e5c3ca1ac7ffb4897e929e1ffb2881f1c7008a328b47b8be2ab13",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:EPPL-00741",
+     "name": "registered_agent_of",
+     "path": "graph/fact/33/fact-eppl-00741-33bf409f.json",
+     "edge_id": "edge:97dd474ebe863cf207a6fdd7cc803900632458bd6854144b283f61d1ee49b281",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0634",
+     "name": "registered_agent_of",
+     "path": "graph/fact/80/fact-f-s0634-80f8f226.json",
+     "edge_id": "edge:1ccb1e15d5c0eb4ff7df43e10775624e4df022e4dfe5d43869c770ba9926db09",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+# source_content, group c6
+
+7 objects.
+
+- [Investigate Measure C complaint and public FPPC outcome](sha256-35ef2eeb5795f186e3102365b7d5b390a4fa72157e1b68a0d8917-c64a94f6.md) `sha256:35ef2eeb5795f186e3102365b7d5b390a4fa72157e1b68a0d89176e6dcba2ad4`
+- [Napa County Supervisor Alfredo Pedroza Elected MTC Chair](sha256-b65fec8b45349adc8cb02039a8791f26d68ec625bffc07f080932-c66d5b66.md) `sha256:b65fec8b45349adc8cb02039a8791f26d68ec625bffc07f0809322167eef0bed`
+- [Separate Waste Connections acquisition date from JPA consent and operational handover dates](sha256-024362f7a2680bd17313cc809e492992ef6e2ca0d2fceaca06175-c6f06abd.md) `sha256:024362f7a2680bd17313cc809e492992ef6e2ca0d2fceaca0617539916bab423`
+- [Source content 3f4909b98a04](sha256-3f4909b98a0432d419954dbb7346fce06fc9715d6733a08c6b94f-c6bc35b1.md) `sha256:3f4909b98a0432d419954dbb7346fce06fc9715d6733a08c6b94f320b8a189cf`
+- [Source content 580edd35d172](sha256-580edd35d172c8ed8b8e58b606189fb7fa4a27be9677aca60418f-c6a5f468.md) `sha256:580edd35d172c8ed8b8e58b606189fb7fa4a27be9677aca60418ff30e944b8d8`
+- [Source content c821964ef168](sha256-c821964ef168e40b68b71337c1ec155394935046dfc324fe4f011-c642d194.md) `sha256:c821964ef168e40b68b71337c1ec155394935046dfc324fe4f0110d80a86a56c`
+- [Source content cdb631e9070f](sha256-cdb631e9070fb02c19987fe981ff45f1284bfd2cb2e03ab116dc3-c67bde46.md) `sha256:cdb631e9070fb02c19987fe981ff45f1284bfd2cb2e03ab116dc37edc65676ed`

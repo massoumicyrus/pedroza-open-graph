@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01227",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/82/fact-eppl-01227-82c98d80.md",
+ "json": "graph/fact/82/fact-eppl-01227-82c98d80.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/82/fact-eppl-01227-82c98d80.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01227",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9588",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Edgar & Associates",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:neil-r-edgar rel=officer_of dst=company:edgar-and-associates",
+  "subject": "person:neil-s-r-edgar",
+  "text": "officer_of -> Edgar & Associates",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01227",
+   "object": "officer_of -> Edgar & Associates",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:neil-r-edgar rel=officer_of dst=company:edgar-and-associates",
+   "subject": "person:neil-r-edgar"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:neil-s-r-edgar",
+     "name": "Neil S R Edgar",
+     "path": "graph/person/81/person-neil-s-r-edgar-8194bfa1.json",
+     "edge_id": "edge:a8ef05dc5c7f1276d649db537708beea91a43ecae095967874655aa59f98953a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

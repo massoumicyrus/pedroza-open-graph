@@ -1,0 +1,36 @@
+# Sheet rows: Official Legistar API response 3cfd2509930d
+
+`document:sha256:3cfd2509930d012b8393ad8d887d0a20db5fceb5b68b148c5496307753992f51` · 10 rows · [JSON](document-sha256-3cfd2509930d012b8393ad8d887d0a20db5fceb5b68b-faeed763.json)
+
+Source object: [Official Legistar API response 3cfd2509930d](../document/fa/document-sha256-3cfd2509930d012b8393ad8d887d0a20db5fceb5b68b-faeed763.md)
+
+<a id="row-source_observation:legistar:capture:16ae987f6bb5f13519c5df1b"></a>**row ** `source_observation:legistar:capture:16ae987f6bb5f13519c5df1b`  
+Legistar retrieval metadata: napacity event_items 2026-11-16T10:46:47.863Z | client: napacity | count: 9 | event_id: 1516 | headers: {'cache-control': 'no-cache', 'content-length': '9582', 'content-type': 'application/json; charset=utf-8', 'date': 'Mon, 16 Nov 2026 10:46:47 GMT', 'expires': '-1', 'granicusserver': 'gasmp-legapi2', 'pragma': 'no-cache', 'server': 'Microsoft-IIS/10.0', 'x-aspnet-version': '4.0.30319', 'x-powered-by': 'ASP.NET'} | observed_at: 2026-11-16T10:46:47.863Z | sha256: 3cfd2509930d012b8393ad8d887d0a20db5fceb5b68b148c5496307753992f51 | status: 200 | url: https://webapi.legistar.com/v1/napacity/Events/1516/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1
+
+<a id="row-source_observation:legistar:napacity:event_item:24141"></a>**row ** `source_observation:legistar:napacity:event_item:24141`  
+CALL TO ORDER: | EventItemAgendaNumber: 1. | EventItemAgendaSequence: 2 | EventItemConsent: 0 | EventItemEventId: 1516 | EventItemFlagExtra: 0 | EventItemGuid: D41D7C98-0700-4185-8681-4BE68B15F242 | EventItemId: 24141 | EventItemLastModifiedUtc: 2018-03-06T20:58:30.607 | EventItemMinutesSequence: 2 | EventItemRollCallFlag: 0 | EventItemRowVersion: AAAAAAAirwE= | EventItemTitle: CALL TO ORDER:
+
+<a id="row-source_observation:legistar:napacity:event_item:24142"></a>**row ** `source_observation:legistar:napacity:event_item:24142`  
+Roll Call: | EventItemAgendaNumber: 1.A. | EventItemAgendaSequence: 3 | EventItemConsent: 0 | EventItemEventId: 1516 | EventItemFlagExtra: 0 | EventItemGuid: 00DFACC4-106B-47BB-B694-07254E44F6AA | EventItemId: 24142 | EventItemLastModifiedUtc: 2018-03-06T20:58:30.607 | EventItemMinutesSequence: 3 | EventItemRollCallFlag: 0 | EventItemRowVersion: AAAAAAAirwM= | EventItemTitle: Roll Call:
+
+<a id="row-source_observation:legistar:napacity:event_item:24143"></a>**row ** `source_observation:legistar:napacity:event_item:24143`  
+AGENDA REVIEW AND SUPPLEMENTAL REPORTS: | EventItemAgendaNumber: 2. | EventItemAgendaSequence: 4 | EventItemConsent: 0 | EventItemEventId: 1516 | EventItemFlagExtra: 0 | EventItemGuid: 155E6743-E747-4EFE-B4F7-732822AA5D46 | EventItemId: 24143 | EventItemLastModifiedUtc: 2018-03-06T20:58:30.607 | EventItemMinutesSequence: 4 | EventItemRollCallFlag: 0 | EventItemRowVersion: AAAAAAAirwU= | EventItemTitle: AGENDA REVIEW AND SUPPLEMENTAL REPORTS:
+
+<a id="row-source_observation:legistar:napacity:event_item:24145"></a>**row ** `source_observation:legistar:napacity:event_item:24145`  
+PUBLIC COMMENT: | EventItemAgendaNumber: 3. | EventItemAgendaSequence: 5 | EventItemConsent: 0 | EventItemEventId: 1516 | EventItemFlagExtra: 0 | EventItemGuid: 5DEB7784-5D75-420A-8001-52C4D0E8BF7C | EventItemId: 24145 | EventItemLastModifiedUtc: 2018-03-06T20:58:30.607 | EventItemMinutesSequence: 5 | EventItemRollCallFlag: 0 | EventItemRowVersion: AAAAAAAirwc= | EventItemTitle: PUBLIC COMMENT:
+
+<a id="row-source_observation:legistar:napacity:event_item:24146"></a>**row ** `source_observation:legistar:napacity:event_item:24146`  
+SPECIAL SESSION: | EventItemAgendaNumber: 4. | EventItemAgendaSequence: 6 | EventItemConsent: 0 | EventItemEventId: 1516 | EventItemFlagExtra: 0 | EventItemGuid: ABEF5649-A74A-4B52-9AC8-3522F32F6C96 | EventItemId: 24146 | EventItemLastModifiedUtc: 2018-03-06T20:58:30.607 | EventItemMinutesSequence: 6 | EventItemRollCallFlag: 0 | EventItemRowVersion: AAAAAAAirwk= | EventItemTitle: SPECIAL SESSION:
+
+<a id="row-source_observation:legistar:napacity:event_item:24151"></a>**row ** `source_observation:legistar:napacity:event_item:24151`  
+COMMENTS BY COUNCIL OR CITY MANAGER: | EventItemAgendaNumber: 5. | EventItemAgendaSequence: 8 | EventItemConsent: 0 | EventItemEventId: 1516 | EventItemFlagExtra: 0 | EventItemGuid: 79BFB3F5-744C-442A-8A09-1018857DA48E | EventItemId: 24151 | EventItemLastModifiedUtc: 2018-03-06T20:58:30.607 | EventItemMinutesSequence: 8 | EventItemRollCallFlag: 0 | EventItemRowVersion: AAAAAAAirw0= | EventItemTitle: COMMENTS BY COUNCIL OR CITY MANAGER:
+
+<a id="row-source_observation:legistar:napacity:event_item:24167"></a>**row ** `source_observation:legistar:napacity:event_item:24167`  
+ADJOURNMENT: | EventItemAgendaNumber: 6. | EventItemAgendaSequence: 9 | EventItemConsent: 0 | EventItemEventId: 1516 | EventItemFlagExtra: 0 | EventItemGuid: 269D3DA2-D6E8-452A-8337-82A03B86F53C | EventItemId: 24167 | EventItemLastModifiedUtc: 2018-03-06T20:58:30.62 | EventItemMinutesSequence: 9 | EventItemRollCallFlag: 0 | EventItemRowVersion: AAAAAAAirw8= | EventItemTitle: ADJOURNMENT:
+
+<a id="row-source_observation:legistar:napacity:event_item:24169"></a>**row ** `source_observation:legistar:napacity:event_item:24169`  
+I hereby certify that the agenda for the above stated meeting was posted at a location freely accessible to members of the public at City Hall, 955 School Street, on Thursday March 8, 2018 at 8:30 am   _______________________________ Dorothy Roberts, City Clerk   | EventItemAgendaSequence: 10 | EventItemConsent: 0 | EventItemEventId: 1516 | EventItemFlagExtra: 0 | EventItemGuid: CB72F911-6B48-4C32-9103-4487B9B4C7B2 | EventItemId: 24169 | EventItemLastModifiedUtc: 2018-03-08T17:06:33.033 | EventItemMinutesSequence: 10 | EventItemRollCallFlag: 0 | EventItemRowVersion: AAAAAAAixtA= | EventItemTitle: I hereby certify that the agenda for the above stated meeting was posted at a location freely accessible to members of the public at City Hall, 955 School Street, on Thursday March 8, 2018 at 8:30 am   _______________________________ Dorothy Roberts, City Clerk  
+
+<a id="row-source_observation:legistar:napacity:event_item:24170"></a>**row ** `source_observation:legistar:napacity:event_item:24170`  
+Mayor Jill Techel has called a Special Meeting for the City Council of the City of Napa to be held on Friday, March 9, 2018 at 8:30 a.m. at Napa Valley College Library - Community Room, 2277 Napa Vallejo Hwy, Napa, California, for the purpose identified on this Agenda.  This Special Meeting is called in accordance with California Government Code Section 54956. | EventItemAgendaSequence: 1 | EventItemConsent: 0 | EventItemEventId: 1516 | EventItemGuid: 91661362-D05B-4A2F-85E6-48D5EC264AA5 | EventItemId: 24170 | EventItemLastModifiedUtc: 2018-03-06T20:58:30.607 | EventItemMinutesSequence: 1 | EventItemRollCallFlag: 0 | EventItemRowVersion: AAAAAAAirv4= | EventItemTitle: Mayor Jill Techel has called a Special Meeting for the City Council of the City of Napa to be held on Friday, March 9, 2018 at 8:30 a.m. at Napa Valley College Library - Community Room, 2277 Napa Vallejo Hwy, Napa, California, for the purpose identified on this Agenda.  This Special Meeting is called in accordance with California Government Code Section 54956.
+

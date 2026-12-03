@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1342",
+ "type": "fact",
+ "name": "sos_status",
+ "md": "graph/fact/de/fact-eorg-1342-decde78f.md",
+ "json": "graph/fact/de/fact-eorg-1342-decde78f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/de/fact-eorg-1342-decde78f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1342",
+  "name": "sos_status",
+  "observed_at": "",
+  "predicate": "sos_status",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5952",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Terminated",
+  "src": "https://www.bizapedia.com/empire-aviation-usa-inc.html | objects.jsonl id=company-empire-aviation-usa props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company-empire-aviation-usa",
+  "text": "Terminated",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1342",
+   "object": "Terminated",
+   "predicate": "sos_status",
+   "source": "https://www.bizapedia.com/empire-aviation-usa-inc.html | objects.jsonl id=company-empire-aviation-usa props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company-empire-aviation-usa"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-empire-aviation-usa",
+     "name": "Empire Aviation USA",
+     "path": "graph/company/company-empire-aviation-usa-83ee42ab.json",
+     "edge_id": "edge:ff32868f628d2cc3aaa17a4cb34da6470b198948ce296245ef796937db503c53",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

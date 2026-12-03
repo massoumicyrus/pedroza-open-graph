@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00702",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/90/fact-eppl-00702-90e459eb.md",
+ "json": "graph/fact/90/fact-eppl-00702-90e459eb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/90/fact-eppl-00702-90e459eb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00702",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9063",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> American Cancer Society",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:terri-kathleen-mcclements rel=officer_of dst=company:american-cancer-society",
+  "subject": "person:terri-kathleen-mcclements",
+  "text": "officer_of -> American Cancer Society",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00702",
+   "object": "officer_of -> American Cancer Society",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:terri-kathleen-mcclements rel=officer_of dst=company:american-cancer-society",
+   "subject": "person:terri-kathleen-mcclements"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:terri-kathleen-mcclements",
+     "name": "Terri Kathleen Mcclements",
+     "path": "graph/person/30/person-terri-kathleen-mcclements-30bebf04.json",
+     "edge_id": "edge:18aad6a08327289ffde44cd3f6e3dfad974bf4d6539a4db62b7ef1d365f77bd2",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

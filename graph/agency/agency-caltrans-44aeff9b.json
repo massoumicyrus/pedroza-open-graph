@@ -1,0 +1,194 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agency:caltrans",
+ "type": "agency",
+ "name": "Caltrans",
+ "md": "graph/agency/agency-caltrans-44aeff9b.md",
+ "json": "graph/agency/agency-caltrans-44aeff9b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agency/agency-caltrans-44aeff9b.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "agency:caltrans",
+  "kind": "agency",
+  "name": "Caltrans",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B5-043"
+    ],
+    "degree_out": [
+     {
+      "name": "California State Transportation Agency (CalSTA)",
+      "rel": "parent agency",
+      "source_url": "https://dot.ca.gov/about-caltrans/executive-biographies"
+     },
+     {
+      "name": "Dina El-Tawansy",
+      "rel": "director",
+      "source_url": "http://dot.ca.gov/about-caltrans/executive-biographies/director"
+     }
+    ],
+    "interests": [
+     {
+      "description": "California Department of Transportation; HQ 1120 N Street, Sacramento; 35th Director Dina El-Tawansy sworn in July 1, 2025",
+      "source_url": "http://dot.ca.gov/about-caltrans/executive-biographies/director"
+     }
+    ],
+    "links": [
+     {
+      "title": "Caltrans Director biography — Dina El-Tawansy",
+      "type": "official_site",
+      "url": "http://dot.ca.gov/about-caltrans/executive-biographies/director"
+     },
+     {
+      "title": "Caltrans executive biographies",
+      "type": "other",
+      "url": "https://dot.ca.gov/about-caltrans/executive-biographies"
+     }
+    ],
+    "searches": [
+     "Caltrans director biography El-Tawansy 2025",
+     "Caltrans executive staff CalSTA parent agency"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:563",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agency",
+  "visibility": "public"
+ },
+ "out": {
+  "director": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:dina-el-tawansy",
+     "name": "Dina El-Tawansy",
+     "path": "graph/person/4e/person-dina-el-tawansy-4ed3d7e0.json",
+     "edge_id": "edge:3fffd4a96f9f8e8bf3618b530e11d2e131d51dcdf1f8513dac852661e07fd9e1",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "parent agency": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "California State Transportation Agency (CalSTA)",
+     "name": "California State Transportation Agency (CalSTA)",
+     "path": "graph/entity/california-state-transportation-agency-calsta-b1e6d1d6.json",
+     "edge_id": "edge:ed156906c362ca9ed668e4fcf9e5f32c7e3e3e916b7bb00a4cd999df81ca2ffa",
+     "evidence_status": "official-record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "benefited_from": {
+   "count": 7,
+   "listed": 7,
+   "items": [
+    {
+     "id": "matter:2012-12-18-hist-8208-a4376139",
+     "name": "matter:2012-12-18-hist-8208-a4376139",
+     "path": "graph/matter/2b/matter-2012-12-18-hist-8208-a4376139-2b1a136f.json",
+     "edge_id": "edge:8a195166054291a7a9368ef473e5ceabacf39f01df8acfce63d6a48aebbde61c",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2019-07-30-6f-569659e0",
+     "name": "matter:2019-07-30-6f-569659e0",
+     "path": "graph/matter/82/matter-2019-07-30-6f-569659e0-82886d5b.json",
+     "edge_id": "edge:0f7f1108a8a17ac9c696f1c217b6466fb4d9a0fd380f01772fad14c5076847af",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2022-12-13-22-2212-ef689833",
+     "name": "matter:2022-12-13-22-2212-ef689833",
+     "path": "graph/matter/6b/matter-2022-12-13-22-2212-ef689833-6bc3e2bc.json",
+     "edge_id": "edge:e3a660d94a8bd4bf142c9ddd3a570e69047bcc829dfbb8195c5521b614c320c8",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2023-11-28-23-1930-2665dd06",
+     "name": "matter:2023-11-28-23-1930-2665dd06",
+     "path": "graph/matter/8f/matter-2023-11-28-23-1930-2665dd06-8f7c31c9.json",
+     "edge_id": "edge:4ae224b064333d4758a0f435bd1111f5e3a360fb9559f93ffb4ba31b3cf3dd69",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2024-04-23-24-645-fbfbce6d",
+     "name": "matter:2024-04-23-24-645-fbfbce6d",
+     "path": "graph/matter/6e/matter-2024-04-23-24-645-fbfbce6d-6e800553.json",
+     "edge_id": "edge:912ae5d644a644bfaf86b6c528cd0f84976d2873e10b5f20d431b88e6009d78b",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2024-04-23-24-656-be806bd4",
+     "name": "matter:2024-04-23-24-656-be806bd4",
+     "path": "graph/matter/e5/matter-2024-04-23-24-656-be806bd4-e521d250.json",
+     "edge_id": "edge:0759a58cbb0c4a8c80197e43a2ec5a4bd1f4785dc66c4837279a7a8124ec5981",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2024-06-04-24-953-1fe41cba",
+     "name": "matter:2024-06-04-24-953-1fe41cba",
+     "path": "graph/matter/6e/matter-2024-06-04-24-953-1fe41cba-6e83ab6c.json",
+     "edge_id": "edge:10f8d76bec9eed40ca72be7650e41d2d93d02f7937a15e18d2869e0b4fed415e",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "director / employer": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:dina-el-tawansy",
+     "name": "Dina El-Tawansy",
+     "path": "graph/person/4e/person-dina-el-tawansy-4ed3d7e0.json",
+     "edge_id": "edge:dd6e937a0008a6a92246c3eb6c1ed1c70046f7cde39c70b9c3a41fad29a332a3",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "former_director (34th Director)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:tony-tavares",
+     "name": "Tony Tavares",
+     "path": "graph/person/e8/person-tony-tavares-e88a3ff6.json",
+     "edge_id": "edge:6e3d8c93bb81c27177a4645ca2444ad37964b706f297208e05c55bc9f203de77",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "maintaining_agency": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "place:highway-29",
+     "name": "Highway 29",
+     "path": "graph/place/place-highway-29-c5db548a.json",
+     "edge_id": "edge:0d5f6316cf4fd701a5454a1098891dddd18d9e33884debdbf3f340c868f7fee3",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ }
+}

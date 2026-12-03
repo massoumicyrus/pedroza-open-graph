@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:kent-ruppert",
+ "type": "person",
+ "name": "Kent Ruppert",
+ "md": "graph/person/f8/person-kent-ruppert-f884db8c.md",
+ "json": "graph/person/f8/person-kent-ruppert-f884db8c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/f8/person-kent-ruppert-f884db8c.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:kent-ruppert",
+  "kind": "person",
+  "name": "Kent Ruppert",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9630",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:institute-for-conservation-advocacy-research-and-education",
+     "name": "Institute for Conservation Advocacy, Research and Education",
+     "path": "graph/organization/6c/organization-institute-for-conservation-advocacy-research-an-6cd348cc.json",
+     "edge_id": "edge:e7510597bde991c230d5e73e80d2859f4dc5bb8c62fd3aee299d79a26ecf5d6c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00523",
+     "name": "officer_of",
+     "path": "graph/fact/4a/fact-eppl-00523-4a9f0194.json",
+     "edge_id": "edge:1cf0663b2c570a8b45da67fd5bd61e07d1550321fcdb967870e83880c3583042",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00524",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/be/fact-eppl-00524-beb60c8f.json",
+     "edge_id": "edge:8fe02e7b12a9ea03b8b49a19846973ee7a702f7f9e3c82f08854ec27727f890f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0246",
+     "name": "officer_of",
+     "path": "graph/fact/52/fact-f-s0246-52adbede.json",
+     "edge_id": "edge:e3680c68694987e6a115ebc2e35e7b86a5d0241ee4a5043512dcd0d3d70034ce",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

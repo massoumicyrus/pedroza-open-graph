@@ -1,0 +1,139 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2018-02-27-6J",
+ "type": "matter",
+ "name": "matter:2018-02-27-6J",
+ "md": "graph/matter/1c/matter-2018-02-27-6j-1cc0e5a0.md",
+ "json": "graph/matter/1c/matter-2018-02-27-6j-1cc0e5a0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/1c/matter-2018-02-27-6j-1cc0e5a0.json",
+ "aliases": [
+  "dec-2018-02-27-napa-6j",
+  "matter:2018-02-27-6j-80a87a53"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2018-02-27-6J",
+  "kind": "matter",
+  "name": "matter:2018-02-27-6J",
+  "props": {
+   "action": "consent calendar, passed as block, no individual vote recorded",
+   "amounts_in_title": [
+    6016135,
+    45310635,
+    1768820,
+    2100000,
+    150000,
+    1936891,
+    60424,
+    6016135,
+    1768820,
+    2100000,
+    150000,
+    1936891,
+    60424
+   ],
+   "beneficiary_candidates": [
+    "Watershed Improvement Authority"
+   ],
+   "body": "Napa County Board of Supervisors",
+   "competition": "amendment_or_extension_of_prior_award",
+   "date": "2018-02-27",
+   "disposition_basis": "no individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6J",
+   "flags": [
+    "amendment_or_extension"
+   ],
+   "linked_entities": [
+    "Airport (Napa County Airport / FBO process)"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2018-02-27-napa-6j",
+    "matter:2018-02-27-6j-80a87a53"
+   ],
+   "mover": "",
+   "notes": "document no(s): A-4202 (Amend. 27 | block motion: moved by Belia Ramos, seconded by Diane Dillon, to approve consent items as amended by roll call vote — passed 5-0",
+   "pedroza_disposition": "not_recorded",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=45267",
+   "vote_tally": "5-0",
+   "why_included": [
+    "linked_entity:Airport (Napa County Airport / FBO process)"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:4734",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:dffdd6db456efe698ec4366ccba6d098ad7c540c67d51454c724df5ba4513141",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-02512",
+     "name": "board_action_recorded",
+     "path": "graph/fact/fa/fact-r2evote-02512-fadcd25f.json",
+     "edge_id": "edge:9addbf7cca13975729c7b39219199811f0aa8e44708418f6abbac95f431377ca",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-02513",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/ac/fact-r2evote-02513-ac01c99c.json",
+     "edge_id": "edge:8a256d73e082c54072cc2cf64d273a4be7d62836fb4e42aad2c05fe861a61228",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:ramos",
+     "name": "person:ramos",
+     "path": "graph/person/cb/person-ramos-cb63936e.json",
+     "edge_id": "edge:446183a2be0ece6e76b6419f76ffe62eaff0d8bf6bd015d314bb166d2fa4dc6c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:3730a5345af7fde8a69740dc18b40f8aa63708e4b6e160162c7d4e4360d80b54",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

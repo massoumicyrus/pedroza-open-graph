@@ -1,0 +1,110 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:costco",
+ "type": "company",
+ "name": "Costco",
+ "md": "graph/company/company-costco-d0138e23.md",
+ "json": "graph/company/company-costco-d0138e23.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-costco-d0138e23.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:costco",
+  "kind": "company",
+  "name": "Costco",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [
+     "Costco Wholesale"
+    ],
+    "branch_ids": [
+     "B3-088"
+    ],
+    "degree_out": [
+     {
+      "name": "Napa Redevelopment Partners, LLC",
+      "rel": "Napa Pipe developer / landowner",
+      "source_url": "https://www.napa.lafco.ca.gov/files/63fadc204/8-3-15_5b_Proposals.pdf"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Anchor retail tenant of the approved Napa Pipe project: 154,000 sq ft membership warehouse store with gas station on ~17.5 acres at 1025 Kaiser Road, Napa (APNs 046-412-005, 046-400-030)",
+      "source_url": "https://www.napa.lafco.ca.gov/files/63fadc204/8-3-15_5b_Proposals.pdf"
+     }
+    ],
+    "links": [
+     {
+      "title": "Napa LAFCO staff report, Aug 3, 2015 — Napa Pipe sphere/annexation proposal (Costco highlighted)",
+      "type": "filing",
+      "url": "https://www.napa.lafco.ca.gov/files/63fadc204/8-3-15_5b_Proposals.pdf"
+     },
+     {
+      "title": "City of Napa Legistar File 1300-2018 — Napa Pipe Project Update",
+      "type": "filing",
+      "url": "https://napacity.legistar.com/LegislationDetail.aspx?ID=3529740&GUID=34B732C8-61B0-4103-A257-4FC3E6698645&Options=&Search=&FullText=1"
+     }
+    ],
+    "searches": [
+     "Costco Napa Pipe Kaiser Road Napa Redevelopment Partners approval",
+     "Costco Napa Pipe project 1025 Kaiser Road Napa Redevelopment Partners county approval"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:425",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "Napa Pipe developer / landowner": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Napa Redevelopment Partners, LLC",
+     "name": "Napa Redevelopment Partners, LLC",
+     "path": "graph/entity/napa-redevelopment-partners-llc-24bb9008.json",
+     "edge_id": "edge:197bc10f25c9756c13a034cd212c1ed6a1e49808245a1c995e0a82c92b14639b",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00653320",
+     "name": "CA ABC License 00653320 (COSTCO WHOLESALE CORPORATION)",
+     "path": "graph/license/fd/license-abc-00653320-fdece73d.json",
+     "edge_id": "edge:60af6c1f4f835aec047c381e4d75dd85e666494e9fb340426a934789c3136325",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-04868",
+     "name": "holds_license",
+     "path": "graph/fact/89/fact-vm16-lanea-04868-8924864f.json",
+     "edge_id": "edge:57e377be0b6b841614edd9488d085efe6734df78b5c1c5635b87cdd1c1f9a656",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00041",
+ "type": "fact",
+ "name": "schedule_A_contribution_received",
+ "md": "graph/fact/7c/fact-emny-00041-7c1a6b80.md",
+ "json": "graph/fact/7c/fact-emny-00041-7c1a6b80.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7c/fact-emny-00041-7c1a6b80.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00041",
+  "name": "schedule_A_contribution_received",
+  "observed_at": "",
+  "predicate": "schedule_A_contribution_received",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2843",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Robert Doyle | $500.00 | Tran_ID none printed | occ Manager / emp East Bay Regional Park Dist",
+  "src": "/home/hatch/workspace/napa-graph/round2/04-money/county-schedule-a-lines.tsv | filing A12 period A Sch A Tran_ID",
+  "subject": "committee:1374964",
+  "text": "Robert Doyle | $500.00 | Tran_ID none printed | occ Manager / emp East Bay Regional Park Dist",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "PRIMARY",
+   "id": "EMNY-00041",
+   "object": "Robert Doyle | $500.00 | Tran_ID none printed | occ Manager / emp East Bay Regional Park Dist",
+   "predicate": "schedule_A_contribution_received",
+   "source": "/home/hatch/workspace/napa-graph/round2/04-money/county-schedule-a-lines.tsv | filing A12 period A Sch A Tran_ID",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:84ca54402b7931574acb7d79e5643fce14a87df0653d984020794b5589fa7110",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

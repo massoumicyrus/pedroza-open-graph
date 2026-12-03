@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00716",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/93/fact-eppl-00716-93c52fc1.md",
+ "json": "graph/fact/93/fact-eppl-00716-93c52fc1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/93/fact-eppl-00716-93c52fc1.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00716",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9077",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> Garden City Sanitation",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:david-cohen rel=member_of dst=company:garden-city-sanitation",
+  "subject": "person:david-cohen",
+  "text": "member_of -> Garden City Sanitation",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00716",
+   "object": "member_of -> Garden City Sanitation",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:david-cohen rel=member_of dst=company:garden-city-sanitation",
+   "subject": "person:david-cohen"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:david-cohen",
+     "name": "David Cohen",
+     "path": "graph/person/fc/person-david-cohen-fc426c2f.json",
+     "edge_id": "edge:35a6e2ea6993f2d945f35c957e586832a96f5c1d28ef901a1467c88007303bd7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

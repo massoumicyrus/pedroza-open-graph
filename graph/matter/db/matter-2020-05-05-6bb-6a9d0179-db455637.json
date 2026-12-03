@@ -1,0 +1,112 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-05-05-6bb-6a9d0179",
+ "type": "matter",
+ "name": "County Executive Officer requests reappointment of Katey Taylor to the Napa County Winegrape Pest and Disease Control District Board of Directors, representing ",
+ "md": "graph/matter/db/matter-2020-05-05-6bb-6a9d0179-db455637.md",
+ "json": "graph/matter/db/matter-2020-05-05-6bb-6a9d0179-db455637.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/db/matter-2020-05-05-6bb-6a9d0179-db455637.json",
+ "aliases": [
+  "matter:2020-05-05-6BB"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-05-05-6bb-6a9d0179",
+  "kind": "matter",
+  "name": "County Executive Officer requests reappointment of Katey Taylor to the Napa County Winegrape Pest and Disease Control District Board of Directors, representing Napa County Vineyards, with the term of ",
+  "props": {
+   "body": "lane3-bos-2019-2020.jsonl",
+   "date": "2020-05-05",
+   "file": "6BB",
+   "merged_alias_ids": [
+    "matter:2020-05-05-6BB"
+   ],
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4563"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15170",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:b8f0b4ca3fbaa933539a6d7c5636955837e0e1dc66741419d844814fcbc6720f",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05124",
+     "name": "board_action_recorded",
+     "path": "graph/fact/35/fact-r2evote-05124-35709a3b.json",
+     "edge_id": "edge:3cf93f078f43bcf2861016c7102d07f195887395927e9362722999de0c1495f0",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05125",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/12/fact-r2evote-05125-1234ebf2.json",
+     "edge_id": "edge:037dd68b72cd4b91cd184fbb35b4f6ebe90f4c2acf708c380d344a4d8c014f1c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d2ba8e34a5d2733a66545697ddf9575aab04613982cb685b654fdcedf578e634",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:31357e04f778e0f2c3f6c9855930f2676f6147533263c0b5b56c1327935ace91",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:c1c96d346820af0ff209dea9d23a83a17e010eea5a32445ad8b4505754b3858e",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

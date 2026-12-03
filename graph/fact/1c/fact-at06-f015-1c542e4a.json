@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT06-F015",
+ "type": "fact",
+ "name": "flagged_cluster",
+ "md": "graph/fact/1c/fact-at06-f015-1c542e4a.md",
+ "json": "graph/fact/1c/fact-at06-f015-1c542e4a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/1c/fact-at06-f015-1c542e4a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:AT06-F015",
+  "name": "flagged_cluster",
+  "observed_at": "2021-09-14",
+  "predicate": "flagged_cluster",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:30031",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Poppy refinance (both DOTs recorded 2021-10-12) -> tax checks 2021-12-10 -> Walt Ranch appeal vote 2021-12-14: 91-day span, reverse-path review required",
+  "src": "graph/facts.jsonl + graph/edges.jsonl (contributed_to, voted) + round2/01-vinedos/deeds-read.md + vm-round/vm01/05/06 returns",
+  "subject": "cluster:poppy-refi-walt-vote-2021",
+  "text": "Poppy refinance (both DOTs recorded 2021-10-12) -> tax checks 2021-12-10 -> Walt Ranch appeal vote 2021-12-14: 91-day span, reverse-path review required",
+  "type": "fact",
+  "value": {
+   "date": "2021-09-14",
+   "grade": "",
+   "id": "AT06-F015",
+   "object": "Poppy refinance (both DOTs recorded 2021-10-12) -> tax checks 2021-12-10 -> Walt Ranch appeal vote 2021-12-14: 91-day span, reverse-path review required",
+   "predicate": "flagged_cluster",
+   "source": "graph/facts.jsonl + graph/edges.jsonl (contributed_to, voted) + round2/01-vinedos/deeds-read.md + vm-round/vm01/05/06 returns",
+   "subject": "cluster:poppy-refi-walt-vote-2021"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "cluster:poppy-refi-walt-vote-2021",
+     "name": "Poppy refinance (both DOTs recorded 2021-10-12) -> tax checks 2021-12-10 -> Walt Ranch appeal vote 2021-12-14: 91-day span, reverse-path review required",
+     "path": "graph/temporal_cluster/cluster-poppy-refi-walt-vote-2021-9a6c3529.json",
+     "edge_id": "edge:464962952a44a0d22dbc7f144da24a2650248c458bb9abb2716f9da7aaa3fd81",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

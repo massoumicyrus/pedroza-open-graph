@@ -1,0 +1,80 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G053",
+ "type": "proposed_evidence_acquisition",
+ "name": "Official registered lobbying disclosures",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g053-302f9b0a.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g053-302f9b0a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g053-302f9b0a.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / lobbying registry if maintained",
+  "domain": "Declared incentives",
+  "id": "acquisition:G053",
+  "name": "Official registered lobbying disclosures",
+  "priority_as_reported": "P2",
+  "proposal_ref": "sha256:c4ecd8be5c8f1d6505bc37a4c188873e8e954d19603292174aa18f9dce16a129",
+  "provenance": [
+   {
+    "locator": "acquisitions/G053",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Sent by email — agency IDs pending",
+  "success_not_inferred": true,
+  "title": "Official registered lobbying disclosures",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G053"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:2366c4fd54f85c5104cf325c6c1cde2554d1729c8eda49c3b2c2e0a032a81421",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:c4ecd8be5c8f1d6505bc37a4c188873e8e954d19603292174aa18f9dce16a129",
+     "name": "Source content c4ecd8be5c8f",
+     "path": "graph/source_content/7b/sha256-c4ecd8be5c8f1d6505bc37a4c188873e8e954d19603292174aa18-7b19436c.json",
+     "edge_id": "edge:b1279737d86f69ecc80c2ad6eadcfae0940dd16ad2562f17ab620543938d9e32",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:california-secretary-of-state-political-reform-division:PX-16",
+     "name": "State-held campaign filings and independent expenditure indexes",
+     "path": "graph/public_records_request/request-california-secretary-of-state-political-reform-divis-77b0b6aa.json",
+     "edge_id": "edge:8c43f9060eae84f66c178e780f7d0487f4d66dcb1fc816361a67de0211abe0be",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1595",
+     "name": "Project authorizations and official contact records outside prior requests",
+     "path": "graph/public_records_request/request-napa-county-26-1595-cc383326.json",
+     "edge_id": "edge:b25892369ee79c7290b36d8701cb9e6867bf1ca570af0b3a9bac06d43ad4ec68",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

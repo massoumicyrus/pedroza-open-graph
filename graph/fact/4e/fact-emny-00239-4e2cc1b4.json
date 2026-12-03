@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00239",
+ "type": "fact",
+ "name": "schedule_C_nonmonetary_received",
+ "md": "graph/fact/4e/fact-emny-00239-4e2cc1b4.md",
+ "json": "graph/fact/4e/fact-emny-00239-4e2cc1b4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4e/fact-emny-00239-4e2cc1b4.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00239",
+  "name": "schedule_C_nonmonetary_received",
+  "observed_at": "2019-11-15",
+  "predicate": "schedule_C_nonmonetary_received",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3041",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Luna Vineyards | $1000.0 | Tran_ID RC1131 | code  | Cases of wine",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2019-H2.xlsx period Luna Vineyards Sch C Tran_ID RC1131",
+  "subject": "committee:1374964",
+  "text": "Luna Vineyards | $1000.0 | Tran_ID RC1131 | code  | Cases of wine",
+  "type": "fact",
+  "value": {
+   "date": "2019-11-15",
+   "grade": "PRIMARY",
+   "id": "EMNY-00239",
+   "object": "Luna Vineyards | $1000.0 | Tran_ID RC1131 | code  | Cases of wine",
+   "predicate": "schedule_C_nonmonetary_received",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2019-H2.xlsx period Luna Vineyards Sch C Tran_ID RC1131",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:a5336a85a9741eaf02af97f6edce25a8465ef9fef429f8d659557f4dc4b0c911",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

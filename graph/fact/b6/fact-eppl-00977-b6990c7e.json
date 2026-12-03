@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00977",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/b6/fact-eppl-00977-b6990c7e.md",
+ "json": "graph/fact/b6/fact-eppl-00977-b6990c7e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b6/fact-eppl-00977-b6990c7e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00977",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9338",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Macy's",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:toni-douaihy rel=officer_of dst=company:macy-s",
+  "subject": "person:toni-douaihy",
+  "text": "officer_of -> Macy's",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00977",
+   "object": "officer_of -> Macy's",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:toni-douaihy rel=officer_of dst=company:macy-s",
+   "subject": "person:toni-douaihy"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:toni-douaihy",
+     "name": "Toni Douaihy",
+     "path": "graph/person/87/person-toni-douaihy-87873543.json",
+     "edge_id": "edge:4cb9d236b761a665d9c1da4f43582ae58bdcd0ac2729e43b3072ce51dc4496a0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

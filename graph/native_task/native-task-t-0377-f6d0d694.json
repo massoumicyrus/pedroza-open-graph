@@ -1,0 +1,122 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "native-task:T-0377",
+ "type": "native_task",
+ "name": "Pedroza AT-10 | Parcel and Title Chain Completion",
+ "md": "graph/native_task/native-task-t-0377-f6d0d694.md",
+ "json": "graph/native_task/native-task-t-0377-f6d0d694.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/native_task/native-task-t-0377-f6d0d694.json",
+ "aliases": [],
+ "record": {
+  "case_snapshot_ref": "sha256:657ec9c198695571c62915e7b27cc8b372ccd42bce34b4f371c8f910e5d1abd2",
+  "current_state": "open",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:26:10.393Z",
+    "previous_hash": "0ad23e65417ff04046a6e01e23cf84ada971819568e5d1add037c05ed4c1ffa5",
+    "reason": "Reconcile current request and task evidence without changing underlying agency or native task states."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:30:30.594Z",
+    "previous_hash": "089a596b5ec6f33edb300416844a0d38a53dc87db8401d59c8409872abd437bb",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "native-task:T-0377",
+  "name": "Pedroza AT-10 | Parcel and Title Chain Completion",
+  "native_id": "T-0377",
+  "owning_api": "/api/tasks/T-0377",
+  "owning_api_hash": "sha256:5a839cbe5bff96422f6389791bff932e5b1db6153b1ddb316dc4b74e86a2fab6",
+  "owning_api_verified_at": "2026-11-21T02:22:27Z",
+  "provenance": [
+   {
+    "locator": "T-0377",
+    "source_id": "source:build:native-tasks"
+   }
+  ],
+  "source": "build native task API",
+  "source_state_note": "Current state and November 20 evidence verified through the owning task API.",
+  "title": "Pedroza AT-10 | Parcel and Title Chain Completion",
+  "type": "native_task",
+  "updated": "2026-11-21T02:22:25.477Z",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:c191a25e151afe1f665ab2be02b765951342a2361afa9a9b2cac16d0937bcb75",
+     "evidence_status": null
+    }
+   ]
+  },
+  "related_to": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:napa-county:26-1536",
+     "name": "Original scope unavailable",
+     "path": "graph/public_records_request/request-napa-county-26-1536-94f486f1.json",
+     "edge_id": "edge:28ab12f37ebab4ac527819c2336893c72cface34c9c7b5820f2d6e286128f04e",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "request:napa-recorder:napa-rec-20261116",
+     "name": "Vinedos recorded instruments — NAPA-REC-20261116",
+     "path": "graph/public_records_request/request-napa-recorder-napa-rec-20261116-084aa7d2.json",
+     "edge_id": "edge:109686e9232b2b7502a732d78a16aebfdd5019ab82e199eb73562474c286af42",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:657ec9c198695571c62915e7b27cc8b372ccd42bce34b4f371c8f910e5d1abd2",
+     "name": "Pedroza AT-10 | Parcel and Title Chain Completion",
+     "path": "graph/source_content/81/sha256-657ec9c198695571c62915e7b27cc8b372ccd42bce34b4f371c8f-814723ba.json",
+     "edge_id": "edge:18a15466ba3f98e248294d3c2a20e19d6e49afb32f63a75bf36ccc5bdac80a39",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "has_case_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:831d6833607a589f771c5a24ae00ff536acae745812b8129618f8a772b237de3",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "linked_to_native_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:AT-10",
+     "name": "Parcel and Title Chain Completion",
+     "path": "graph/protocol_task/protocol-task-task-at-10-b6e062c0.json",
+     "edge_id": "edge:a5a974822d7560cdc316842b50b324c46cd2aa681a5df8480fd24354ebafb064",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

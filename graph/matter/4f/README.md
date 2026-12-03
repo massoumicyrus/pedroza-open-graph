@@ -1,0 +1,43 @@
+# matter, group 4f
+
+39 objects.
+
+- [9:15 AM](matter-2019-08-27-9c-5d10fa1c-4f6a10fd.md) `matter:2019-08-27-9c-5d10fa1c`
+- [9:15 AM](matter-2020-06-16-9g-e5a1c70b-4f9a3e31.md) `matter:2020-06-16-9g-e5a1c70b`
+- [9:30 AM Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (see NCFPWIA Minutes).](matter-2017-06-20-9p-db212bdb-4f268e80.md) `matter:2017-06-20-9p-db212bdb`
+- [Adopt a Resolution to amend the Departmental Allocation List for the Department of Housing & Homeless Services effective March 2, 2024, with no increase to full](matter-2024-02-27-24-287-186d6e7d-4facc3a2.md) `matter:2024-02-27-24-287-186d6e7d`
+- [Approve and authorize Amendment No. 1 to Agreement No. 240184B with Infoverity, U.S. Inc., to repurpose unused project travel budget of $55,000 for extended pos](matter-2024-05-07-24-757-ec0ab73f-4f80336a.md) `matter:2024-05-07-24-757-ec0ab73f`
+- [Auditor-Controller requests the Board to accept the Audit Report for the Napa County Local Transportation Fund for Fiscal Year 2014-15 issued by Gallina, LLP.](matter-2016-02-02-6e-a10f69f5-4f2dde0a.md) `matter:2016-02-02-6e-a10f69f5`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (Two cases) Closed session he](matter-2016-08-30-15b-a929b641-4f0d8808.md) `matter:2016-08-30-15b-a929b641`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: Napa County v. John Alex Bremer and Laura Joyce Bremer, Trus](matter-2018-11-13-15d-19484007-4fcc4436.md) `matter:2018-11-13-15d-19484007`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Vineland Vista Mobile Home Park, 341 Saint Helena Highway South, Saint Hele](matter-2018-04-10-15a-a36a99e5-4fa1520a.md) `matter:2018-04-10-15a-a36a99e5`
+- [County Executive Officer requests the Board receive further American Rescue Plan Act (“ARPA”) program information, receive and consider use requests from the pu](matter-2021-07-20-21-641-122191d6-4fa45270.md) `matter:2021-07-20-21-641-122191d6`
+- [Director of Corrections requests the Board accept and instruct the Clerk of the Board to file the letter of expenditures of the Inmate Welfare Fund for Fiscal Y](matter-2021-09-28-21-687-adeac64f-4f26aa71.md) `matter:2021-09-28-21-687-adeac64f`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-05-24-6j-fa5ba15e-4f74f7d3.md) `matter:2016-05-24-6j-fa5ba15e`
+- [Director of Human Resources and Sheriff request adoption of a Resolution amending the Table and Index of Classes, the Departmental Allocation List for the Sheri](matter-2021-05-18-21-374-31612fe6-4f2b0347.md) `matter:2021-05-18-21-374-31612fe6`
+- [Director of Human Resources to introduce new County employees.](matter-2023-04-04-23-0584-3483cbed-4f23239a.md) `matter:2023-04-04-23-0584-3483cbed`
+- [Director of Library Services and Community Outreach requests the following actions regarding Fiscal Year 2022 California Library Literacy Services (CLLS) Englis](matter-2022-04-05-22-353-b4897563-4fbb22e0.md) `matter:2022-04-05-22-353-b4897563`
+- [Director of Library Services and Community Outreach requests the following regarding Fiscal Year 2020-2021 California Library Literacy Services (CLLS) allocatio](matter-2021-06-15-21-481-4cf2af42-4f43e147.md) `matter:2021-06-15-21-481-4cf2af42`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution authorizing the submission of an application to the California Depar](matter-2021-05-04-21-230-b66110ce-4f202712.md) `matter:2021-05-04-21-230-b66110ce`
+- [Director of Public Works requests adoption of a Resolution summarily vacating an easement for slope maintenance and construction purposes lying southerly of the](matter-2022-04-05-22-364-c1df4fbc-4f204708.md) `matter:2022-04-05-22-364-c1df4fbc`
+- [Director of Public Works requests award of the contract for the " Mt. Veeder Road MPM 3.75 Project”, RDS 23-22 to E.E. Gilbert Construction, Inc. of Martinez, C](matter-2023-05-16-23-0801-e0196cf3-4f846bc9.md) `matter:2023-05-16-23-0801-e0196cf3`
+- [Interim County Executive Officer requests authorization for Chair to sign Agreement No. 240065B with Platinum Advisors, LLC for one year commencing July 1, 2023](matter-2023-06-27-23-1203-99d8d4c8-4f4d288b.md) `matter:2023-06-27-23-1203-99d8d4c8`
+- [Interim Director of Planning, Building & Environmental Services requests approval of a Budget Adjustment increasing both revenue and appropriations by $300,000 ](matter-2023-06-13-23-1043-ea8f0eb0-4fff2577.md) `matter:2023-06-13-23-1043-ea8f0eb0`
+- [Interim Director of Planning, Building and Environmental Services (PBES) requests adoption and approval for a temporary office closure Thursday, June 8, 2023, f](matter-2023-06-06-23-0937-85a345b9-4f2e4408.md) `matter:2023-06-06-23-0937-85a345b9`
+- [matter:2015-08-11-6cc-ea802de1](matter-2015-08-11-6cc-ea802de1-4f9f6e06.md) `matter:2015-08-11-6cc-ea802de1`
+- [matter:2015-09-15-9B](matter-2015-09-15-9b-4fd94ccf.md) `matter:2015-09-15-9B`
+- [matter:2017-06-20-6Z](matter-2017-06-20-6z-4f28b7b5.md) `matter:2017-06-20-6Z`
+- [matter:2018-02-27-10B](matter-2018-02-27-10b-4f7c16c8.md) `matter:2018-02-27-10B`
+- [matter:2018-04-10-6e-2e0c5443](matter-2018-04-10-6e-2e0c5443-4f5c96f3.md) `matter:2018-04-10-6e-2e0c5443`
+- [matter:2018-06-05-6U](matter-2018-06-05-6u-4fe9844d.md) `matter:2018-06-05-6U`
+- [matter:2019-04-23-9B](matter-2019-04-23-9b-4f7ceb99.md) `matter:2019-04-23-9B`
+- [matter:2019-06-18-6O](matter-2019-06-18-6o-4f36c78a.md) `matter:2019-06-18-6O`
+- [matter:2020-03-10-6N](matter-2020-03-10-6n-4ff70d88.md) `matter:2020-03-10-6N`
+- [matter:2020-03-17-6E](matter-2020-03-17-6e-4f358bee.md) `matter:2020-03-17-6E`
+- [matter:2020-05-12-6b-730602ab](matter-2020-05-12-6b-730602ab-4ff8f4fd.md) `matter:2020-05-12-6b-730602ab`
+- [matter:2022-09-27-22-1293-16ff5e1f](matter-2022-09-27-22-1293-16ff5e1f-4f52c7e4.md) `matter:2022-09-27-22-1293-16ff5e1f`
+- [Presentation of a proclamation to Kathleen Thomas, President of Napa Valley Writers, declaring October 16 - 22, 2016, and every third week of October thereafter](matter-2016-10-04-4a-f63a3d55-4f8e7646.md) `matter:2016-10-04-4a-f63a3d55`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Planning, Building and Environmental Services Closed session held. No ](matter-2017-04-24-15a-5f21b031-4f207602.md) `matter:2017-04-24-15a-5f21b031`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Titles: Director of Public Works Closed session held. No reportable action.](matter-2018-03-20-15a-dbe3c60b-4f0ffdb7.md) `matter:2018-03-20-15a-dbe3c60b`
+- [Recess to the Monticello Public Cemetery District (MPCD) meeting (See MPCD Minutes).](matter-2016-06-14-9i-06bd38e7-4f3dc9c1.md) `matter:2016-06-14-9i-06bd38e7`
+- [Sheriff requests the following actions regarding the State of California Department of Parks and Recreation, Off-Highway Motor Vehicle Recreation Division Grant](matter-2022-05-17-22-593-32452580-4f69334f.md) `matter:2022-05-17-22-593-32452580`

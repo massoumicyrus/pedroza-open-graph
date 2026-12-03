@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EEDGE-F036",
+ "type": "fact",
+ "name": "paid_treasurer_firm",
+ "md": "graph/fact/f9/fact-eedge-f036-f9e945fd.md",
+ "json": "graph/fact/f9/fact-eedge-f036-f9e945fd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f9/fact-eedge-f036-f9e945fd.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY (filed Schedule E census)",
+  "id": "fact:EEDGE-F036",
+  "name": "paid_treasurer_firm",
+  "observed_at": "2022",
+  "predicate": "paid_treasurer_firm",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2160",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "org:river-city-business-services",
+  "src": "graph/inbox/murray-06/network.tsv | murray-06 network.tsv (Schedule E census §9.2)",
+  "subject": "committee:1454118",
+  "text": "org:river-city-business-services",
+  "type": "fact",
+  "value": {
+   "date": "2022",
+   "grade": "PRIMARY (filed Schedule E census)",
+   "id": "EEDGE-F036",
+   "object": "org:river-city-business-services",
+   "predicate": "paid_treasurer_firm",
+   "source": "graph/inbox/murray-06/network.tsv | murray-06 network.tsv (Schedule E census §9.2)",
+   "subject": "committee:napa-residents-against-recalling-pedroza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:ff5611aaab3998b84667c3c8e005438ab2be947be97348138ccb7072e220eeaa",
+     "evidence_status": "PRIMARY (filed Schedule E census)"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

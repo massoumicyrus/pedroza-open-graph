@@ -1,0 +1,100 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G078",
+ "type": "proposed_evidence_acquisition",
+ "name": "Settlements and consequential disposition",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g078-7beb9b26.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g078-7beb9b26.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g078-7beb9b26.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Counsel / Clerk",
+  "domain": "High-value tracks",
+  "id": "acquisition:G078",
+  "name": "Settlements and consequential disposition",
+  "priority_as_reported": "P2",
+  "proposal_ref": "sha256:2973875ce6c9910a5969493fa7735b5f4fdd4766c343ab8679d10ffef62c2cf7",
+  "provenance": [
+   {
+    "locator": "acquisitions/G078",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends | Existing settlement instrument excluded from payment request",
+  "success_not_inferred": true,
+  "title": "Settlements and consequential disposition",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G078"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1543",
+     "name": "Crawford settlement instrument",
+     "path": "graph/public_records_request/request-napa-county-26-1543-1691f466.json",
+     "edge_id": "edge:8f18b6b2ea31e5e38ddac5f11c1c5cf83693b2589217a10ba3246e9e2d82181d",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:6b28f09edc545dc641c56f8df84b57dbbcd872a1c1e643cf729606235286eed9",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:2973875ce6c9910a5969493fa7735b5f4fdd4766c343ab8679d10ffef62c2cf7",
+     "name": "Source content 2973875ce6c9",
+     "path": "graph/source_content/c9/sha256-2973875ce6c9910a5969493fa7735b5f4fdd4766c343ab8679d10-c96b9885.json",
+     "edge_id": "edge:6591f8b4cf1617fd8589afbdd1613aa7a3a5e098273466dfffb2abfdd25501b9",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:napa-county:26-1589",
+     "name": "Prior request scope and release-index reconciliation",
+     "path": "graph/public_records_request/request-napa-county-26-1589-3f88ae1b.json",
+     "edge_id": "edge:4a3e539669fb67598f990b1ecfe941d175071af563377175fd5ef3c2200b4164",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1593",
+     "name": "Crawford settlement public approval and actual payment",
+     "path": "graph/public_records_request/request-napa-county-26-1593-f48159fd.json",
+     "edge_id": "edge:b873758df680ca912c123381ca7be5f6b7a2fce6953dcc337d1c4d5d828c01d8",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:san-francisco-bay-regional-water-quality-control-board:PX-19",
+     "name": "Clover Flat state permit, inspections and final compliance",
+     "path": "graph/public_records_request/request-san-francisco-bay-regional-water-quality-control-boa-ec70947c.json",
+     "edge_id": "edge:6a1cf6d60c2c92bc7cff72ba90d114a1558e3599c9fbd0b6f215eb897633df72",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

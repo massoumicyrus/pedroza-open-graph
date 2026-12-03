@@ -1,0 +1,115 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:napa-county-regional-park-district",
+ "type": "organization",
+ "name": "Napa County Regional Park and Open Space District",
+ "md": "graph/organization/de/org-napa-county-regional-park-district-defabd4c.md",
+ "json": "graph/organization/de/org-napa-county-regional-park-district-defabd4c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/de/org-napa-county-regional-park-district-defabd4c.json",
+ "aliases": [
+  "napa-county-regional-park-and-open-space-district"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "org:napa-county-regional-park-district",
+  "kind": "organization",
+  "name": "Napa County Regional Park and Open Space District",
+  "props": {
+   "description": "Land Trust's management partner for Osos Ridge Preserve",
+   "lanes": [
+    "e"
+   ],
+   "merged_alias_ids": [
+    "napa-county-regional-park-and-open-space-district"
+   ],
+   "props": {
+    "description": "Land Trust's management partner for Osos Ridge Preserve",
+    "lanes": [
+     "e"
+    ],
+    "merged_alias_ids": [
+     "napa-county-regional-park-and-open-space-district"
+    ]
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:811",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "co-manages": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "property:walt-ranch",
+     "name": "Walt Ranch / Osos Ridge Preserve",
+     "path": "graph/property/property-walt-ranch-cdc21da0.json",
+     "edge_id": "edge:559304fd42bf2f39ecb1e1551695d5967ef698d2bf00c0b94f9afbf239af4956",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "Board of Directors, Ward Two": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:460b66533b666bcdc360f523d6cabe0c0f79efef29070890a90783de553c0279",
+     "evidence_status": "official-record"
+    }
+   ]
+  },
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "article:all-in-the-pedroza-record",
+     "name": "All In: The Pedroza Record",
+     "path": "graph/article/article-all-in-the-pedroza-record-74ee4d32.json",
+     "edge_id": "edge:7afd36abd769777ecddf39b74f7da03fccd1c1d089919588283635e2c387ed50",
+     "evidence_status": "source_reported"
+    },
+    {
+     "id": "fact:AT01-F104",
+     "name": "alias_of",
+     "path": "graph/fact/b4/fact-at01-f104-b4bb182b.json",
+     "edge_id": "edge:a308ac8383dff806f48748665f9dbf0ead0f5bfe950b257e38833e3b67ce242a",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:vm16-laneA-00221",
+     "name": "abc_license_search",
+     "path": "graph/fact/82/fact-vm16-lanea-00221-82620620.json",
+     "edge_id": "edge:a27ae172cf8a97d3486765c5da6f45141091c77f4535d4a7ed5f2b7257e0aafb",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "vice president": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:7a5dd52d9df8912226f2b4ad9087a70b20f898fa9f0b53e376314f25cde136de",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00458",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/1c/fact-eppl-00458-1cdfb48c.md",
+ "json": "graph/fact/1c/fact-eppl-00458-1cdfb48c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/1c/fact-eppl-00458-1cdfb48c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00458",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8819",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Visit Napa Valley",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:teresa-coleman rel=officer_of dst=organization:visit-napa-valley",
+  "subject": "person:teresa-coleman",
+  "text": "officer_of -> Visit Napa Valley",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00458",
+   "object": "officer_of -> Visit Napa Valley",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:teresa-coleman rel=officer_of dst=organization:visit-napa-valley",
+   "subject": "person:teresa-coleman"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:teresa-coleman",
+     "name": "Teresa Coleman",
+     "path": "graph/person/48/person-teresa-coleman-481db0a0.json",
+     "edge_id": "edge:3222fe0608d92d6034d91868be1012dba28828f9d6dc8a6c51b3b7ca64b071c6",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

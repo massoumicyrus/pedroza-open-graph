@@ -1,0 +1,180 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:alicia-hardy",
+ "type": "person",
+ "name": "Alicia Hardy",
+ "md": "graph/person/1b/person-alicia-hardy-1be9607b.md",
+ "json": "graph/person/1b/person-alicia-hardy-1be9607b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/1b/person-alicia-hardy-1be9607b.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:alicia-hardy",
+  "kind": "person",
+  "name": "Alicia Hardy",
+  "props": {
+   "notes": "Deputy CEO under Ami (CY2015 $104,587; CY2016 $182,298); CEO from Jan 2018. Total comp FYE2020 $324,630 -> FYE2025 $484,654 (990 basis). CONFLICT OPEN: Yale SOM bio (updated ~late Oct 2026) styles her CEO of Health Plan of San Mateo and former OLE CEO; OLE's own site still names her CEO on Nov 10, 2026 and she is the named CEO signatory on the Aug 25, 2026 Yolo amendment. No departure date in any document opened. Settling records: SMHC minutes Sep 9 / Nov 18, 2026; OLE FYE2026 990.",
+   "props": {
+    "role": "CEO, OLE Health and OLE Health Foundation",
+    "task": "AT-04"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1681",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "ceo": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:ole-health-foundation",
+     "name": "OLE Health Foundation",
+     "path": "graph/organization/1f/org-ole-health-foundation-1f9de96b.json",
+     "edge_id": "edge:c16b4a7bb4e247a3f9fa28a5f58cedf4c5a7ebdd6fa70147d376312a4aa817f3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:26484617f38d03b8ec54f119cd88efe78f50e876b487199b0662b79141a637eb",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:ole-health-nmtc",
+     "name": "OLE Health NMTC",
+     "path": "graph/organization/2d/org-ole-health-nmtc-2d34d86a.json",
+     "edge_id": "edge:edd6383537ff0cc5f14339e0ecf6ca6dc45d78254fd69035fecde7ef193dcb57",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:db3ded196e7236a2fca215b16797081593b8e8f29e344545670164707403b3f4",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 14,
+   "listed": 14,
+   "items": [
+    {
+     "id": "fact:AT-15-F020",
+     "name": "compensation_fye2024",
+     "path": "graph/fact/45/fact-at-15-f020-4514e80c.json",
+     "edge_id": "edge:4ea759737bd8cc86f5bbf9177a52769f7b42859fb527eb7ee55263e74ef78337",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:AT04-F010",
+     "name": "ceo",
+     "path": "graph/fact/d3/fact-at04-f010-d323badc.json",
+     "edge_id": "edge:06f3e178caae38886f8f23c173b1991bf04033d5d9951c4b8a22a73705384785",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:AT04-F011",
+     "name": "ceo",
+     "path": "graph/fact/46/fact-at04-f011-46597fcc.json",
+     "edge_id": "edge:5144500442cf604c2e5a88e6381ee90eaf745b20b6f328b0b899fd2f74148880",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:AT04-F020",
+     "name": "ceo_comp_fye2025",
+     "path": "graph/fact/34/fact-at04-f020-3496d669.json",
+     "edge_id": "edge:94fd5ea686f389401c3b9731cc9187bd3b451f41a2b6afd9d14ea4ecce1cda29",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:EPPL-00322",
+     "name": "officer_of",
+     "path": "graph/fact/97/fact-eppl-00322-97de4648.json",
+     "edge_id": "edge:4f24a903b7fc5246643670f85f572f9cf8656f34374717fa3ff3c3eea5e3528d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00323",
+     "name": "ceo",
+     "path": "graph/fact/fe/fact-eppl-00323-fed78f87.json",
+     "edge_id": "edge:c6ccf2ee9114aca44bdcf31203b44fcb30a3d9fbd36ab14875be9b70628da02b",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:EPPL-00324",
+     "name": "ceo_comp_fye2025",
+     "path": "graph/fact/0f/fact-eppl-00324-0f3aa866.json",
+     "edge_id": "edge:2392c7e64aede05fc002d6928dd33c774996779edd2e54903852e3ca3482fa4e",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:EPPL-00325",
+     "name": "compensation_fye2024",
+     "path": "graph/fact/7d/fact-eppl-00325-7d7c950a.json",
+     "edge_id": "edge:441c5b754d8774c4a39fc98516be2fc9cf96ae3633f48335d36555fb2847e121",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-00326",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/94/fact-eppl-00326-9423af32.json",
+     "edge_id": "edge:9a710456d97719c066fd09f1ed396e5b317b630dbe76adeaa382f648edd22aab",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00327",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/87/fact-eppl-00327-8794fa0a.json",
+     "edge_id": "edge:b19832317449b965642eea66a22a8dd49d63551a9e7734cde0a896e128084bc5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0519",
+     "name": "officer_of",
+     "path": "graph/fact/34/fact-f-s0519-348c5233.json",
+     "edge_id": "edge:2ff719d60f06c4f7184b15a103510d6bae04b7db4760cadc540d7a9de2c34657",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2094",
+     "name": "officer_of",
+     "path": "graph/fact/b9/fact-f-s2094-b918dc98.json",
+     "edge_id": "edge:7f7e710273176b95c571e22dab58fc86759da8a561f7df431cfc84c12e21d97a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:8734a5a6c05567135ca09213fdc5369767acb51173ec10cba8f2caf79112a668",
+     "name": "fact:sha256:8734a5a6c05567135ca09213fdc5369767acb51173ec10cba8f2caf79112a668",
+     "path": "graph/fact/dd/fact-sha256-8734a5a6c05567135ca09213fdc5369767acb51173ec10cb-dd1cda1c.json",
+     "edge_id": "edge:03fdf749ae9382b765f7f1e55bf6cc35bb49d6291cca1d526e85fd8164d23fd9",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:c623b6e181ff11375abaf872eee56a6caf110908e26c27b1369c2933a1cf1d56",
+     "name": "fact:sha256:c623b6e181ff11375abaf872eee56a6caf110908e26c27b1369c2933a1cf1d56",
+     "path": "graph/fact/ba/fact-sha256-c623b6e181ff11375abaf872eee56a6caf110908e26c27b1-bae623c1.json",
+     "edge_id": "edge:d48b02a3e531dc31a0079b5f0a6f4a92d455862e73c14dcf0b40ad217715f408",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

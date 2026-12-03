@@ -1,0 +1,70 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "P06-01508",
+ "type": "entity",
+ "name": "P06-01508",
+ "md": "graph/entity/p06-01508-5ba28053.md",
+ "json": "graph/entity/p06-01508-5ba28053.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/entity/p06-01508-5ba28053.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "P06-01508",
+  "kind": "entity",
+  "name": "P06-01508",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:2465",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "entity",
+  "visibility": "public"
+ },
+ "out": {
+  "SETTLES": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "CTR-01 planting authority",
+     "name": "CTR-01 planting authority",
+     "path": "graph/entity/ctr-01-planting-authority-4146fd76.json",
+     "edge_id": "edge:ad7db4f530112ee160ab09616ce9f4dbcc01df94e12f556ded4e935b3d33db2a",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "CTR-04 entitled acreage",
+     "name": "CTR-04 entitled acreage",
+     "path": "graph/entity/ctr-04-entitled-acreage-68dd7b50.json",
+     "edge_id": "edge:2a452e5372e56a67b54f858692297e97351be28df469a4f0e67a646fbe64f156",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:F-001",
+     "name": "county_layer_project_acres",
+     "path": "graph/fact/1a/fact-f-001-1a1f7391.json",
+     "edge_id": "edge:cac023f59363681f576b62b0829cf3942ebdf07c134b064332f95bc0eedad5b0",
+     "evidence_status": "VERIFIED"
+    },
+    {
+     "id": "fact:F-002",
+     "name": "draft_eir_net_acres",
+     "path": "graph/fact/c0/fact-f-002-c072fdba.json",
+     "edge_id": "edge:9c083c729100c317158b9db4bef5e3c423170d18b73f8497694ecf900313bd82",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ }
+}

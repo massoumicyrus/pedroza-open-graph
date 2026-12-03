@@ -1,0 +1,125 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2023-03-14-23-0419-861f23b6",
+ "type": "matter",
+ "name": "Director of Public Works requests approval of a Budget Adjustment increasing appropriations in the Airport Operations Capital Asset account (Fund 5010, Org 5010",
+ "md": "graph/matter/20/matter-2023-03-14-23-0419-861f23b6-2052920f.md",
+ "json": "graph/matter/20/matter-2023-03-14-23-0419-861f23b6-2052920f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/20/matter-2023-03-14-23-0419-861f23b6-2052920f.json",
+ "aliases": [
+  "dec-2023-03-14-napa-23-0419",
+  "matter:2023-03-14-23-0419"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2023-03-14-23-0419-861f23b6",
+  "kind": "matter",
+  "name": "Director of Public Works requests approval of a Budget Adjustment increasing appropriations in the Airport Operations Capital Asset account (Fund 5010, Org 5010000, Object 55400) by $9,299 with an off",
+  "props": {
+   "action": "Approve the requested actions. — Result: Passed",
+   "amounts_in_title": [
+    9299,
+    9299
+   ],
+   "beneficiary_candidates": [],
+   "body": "lane5-bos-2023-2024.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2023-03-14",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "23-0419",
+   "flags": [],
+   "linked_entities": [
+    "Airport (Napa County Airport / FBO process)"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2023-03-14-napa-23-0419",
+    "matter:2023-03-14-23-0419"
+   ],
+   "mover": "",
+   "notes": "Pedroza vote from official minutes: https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=5320",
+   "pedroza_disposition": "aye",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=6521&GUID=C082E717-493D-4900-866E-C9D7963CD87A",
+   "vote_tally": "5-0",
+   "why_included": [
+    "aye+decision+counterparty/amount/link",
+    "linked_entity:Airport (Napa County Airport / FBO process)"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16893",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:bf2f8d608ba7d09f91ba68dc043a9bfe9648f5f70e485254e2b41df8922bffd0",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06627",
+     "name": "board_action_recorded",
+     "path": "graph/fact/bf/fact-r2evote-06627-bfe0140e.json",
+     "edge_id": "edge:671bf5b19bce356fb5bae9af55b99c96a4bdb01a5fe595069a44ab2021bf8fb8",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06628",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/c9/fact-r2evote-06628-c9e74f2d.json",
+     "edge_id": "edge:f1a3dcf2926df97ae1dda4781a2f5cb33700eb814b4ad0bb9cec4d93de97f8a5",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:0eb8d68e116d03dd7ee09ea7e50816da5660ed57d5397d730c69e359cdb9edb5",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a2399737bb87d5b6b4599d05f7d23bff4142dae47b199d2a26995bd31dab2720",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

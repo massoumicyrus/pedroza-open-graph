@@ -1,0 +1,235 @@
+# Sheet1
+
+`source:sheet:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0` · type `sheet_tab` · [JSON](source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.json)
+
+## Record
+
+- **id**: source:sheet:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0
+- **type**: sheet_tab
+- **name**: Sheet1
+- **title**: Sheet1
+- **complete_values**: `true`
+- **gid**: `0`
+- **grid_columns**: `26`
+- **grid_rows**: `1000`
+- **observed_at**: 2026-11-13T18:45:45.042Z
+- **parent_source**: source:workbook:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY
+- **provider_value_render**: UNFORMATTED_VALUE
+- **row_bound**: `239`
+- **source_values_fingerprint**: 36388ff2a678e97270707c82f4d9fb2050dcefe6e9e1924ac482bfbd71ca61dc
+- **url**: https://docs.google.com/spreadsheets/d/19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY/edit#gid=0
+- **visibility**: public
+- **workbook_id**: 19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY
+
+## Links out (this → other)
+
+**in_case** (1)
+
+- [Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph](../graph/pedroza-graph-4dca0885.md) `pedroza-graph`
+
+
+## Links in (other → this)
+
+**sourced_from** (239, first 200 listed)
+
+- [Extraction](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-100) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:100`
+- [Extraction](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-101) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:101`
+- [Extraction](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-102) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:102`
+- [Extraction](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-103) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:103`
+- [Link sweep](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-104) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:104`
+- [Link sweep](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-105) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:105`
+- [Link sweep](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-106) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:106`
+- [Link sweep](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-107) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:107`
+- [Link sweep](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-108) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:108`
+- [Link sweep](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-109) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:109`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-10) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:10`
+- [Round 2 documents](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-110) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:110`
+- [Round 2 documents](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-111) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:111`
+- [Round 2 documents](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-112) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:112`
+- [Ontology round](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-113) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:113`
+- [Ontology round](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-114) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:114`
+- [Ontology round](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-115) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:115`
+- [Ontology round](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-116) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:116`
+- [War room](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-117) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:117`
+- [War room](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-118) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:118`
+- [War room](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-119) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:119`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-11) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:11`
+- [War room](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-120) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:120`
+- [War room](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-121) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:121`
+- [War room](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-122) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:122`
+- [War room](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-123) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:123`
+- [War room](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-124) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:124`
+- [SECTION 04 — MONEY & FILINGS](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-125) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:125`
+- [Donor record](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-126) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:126`
+- [Donor record](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-127) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:127`
+- [Donor record](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-128) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:128`
+- [Donor record](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-129) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:129`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-12) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:12`
+- [County committee](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-130) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:130`
+- [County committee](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-131) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:131`
+- [Senate committee](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-132) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:132`
+- [Senate committee](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-133) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:133`
+- [2016 paper cycle](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-134) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:134`
+- [Form 460](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-135) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:135`
+- [Form 460](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-136) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:136`
+- [Form 460](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-137) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:137`
+- [Form 460](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-138) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:138`
+- [Form 461](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-139) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:139`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-13) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:13`
+- [Form 461](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-140) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:140`
+- [Form 461](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-141) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:141`
+- [Filed gaps](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-142) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:142`
+- [Filed gaps](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-143) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:143`
+- [Filed gaps](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-144) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:144`
+- [Filed gaps](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-145) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:145`
+- [Form 700](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-146) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:146`
+- [Form 700](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-147) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:147`
+- [Form 700](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-148) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:148`
+- [Form 700](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-149) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:149`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-14) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:14`
+- [Form 803](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-150) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:150`
+- [FPPC case](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-151) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:151`
+- [Payments / ceilings](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-152) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:152`
+- [Payments / ceilings](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-153) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:153`
+- [Payments / ceilings](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-154) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:154`
+- [Gregory household](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-155) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:155`
+- [Gregory household](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-156) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:156`
+- [Gregory household](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-157) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:157`
+- [SECTION 05 — DECISIONS & VOTES](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-158) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:158`
+- [Votes corpus](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-159) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:159`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-15) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:15`
+- [Votes corpus](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-160) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:160`
+- [Votes corpus](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-161) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:161`
+- [Votes corpus](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-162) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:162`
+- [Votes corpus](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-163) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:163`
+- [Votes corpus](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-164) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:164`
+- [Votes corpus](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-165) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:165`
+- [Votes corpus](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-166) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:166`
+- [Votes corpus](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-167) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:167`
+- [Recusals](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-168) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:168`
+- [Recusals](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-169) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:169`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-16) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:16`
+- [Recusals](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-170) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:170`
+- [Recusals](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-171) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:171`
+- [Recusals](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-172) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:172`
+- [Anchor decisions](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-173) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:173`
+- [Anchor decisions](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-174) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:174`
+- [Anchor decisions](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-175) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:175`
+- [Anchor decisions](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-176) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:176`
+- [Anchor decisions](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-177) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:177`
+- [Bodies and roles](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-178) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:178`
+- [Bodies and roles](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-179) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:179`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-17) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:17`
+- [Bodies and roles](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-180) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:180`
+- [Bodies and roles](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-181) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:181`
+- [Bodies and roles](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-182) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:182`
+- [Bodies and roles](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-183) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:183`
+- [Bodies and roles](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-184) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:184`
+- [Bodies and roles](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-185) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:185`
+- [Bodies and roles](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-186) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:186`
+- [Bodies and roles](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-187) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:187`
+- [Bodies and roles](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-188) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:188`
+- [Bodies and roles](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-189) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:189`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-18) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:18`
+- [Signed agreements](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-190) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:190`
+- [Signed agreements](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-191) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:191`
+- [Signed agreements](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-192) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:192`
+- [Signed agreements](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-193) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:193`
+- [Beneficiary edges](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-194) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:194`
+- [Beneficiary edges](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-195) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:195`
+- [Beneficiary edges](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-196) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:196`
+- [Beneficiary edges](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-197) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:197`
+- [Beneficiary edges](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-198) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:198`
+- [Beneficiary edges](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-199) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:199`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-19) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:19`
+- [Section](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-1) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:1`
+- [SECTION 06 — AIRPORT](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-200) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:200`
+- [AIRPA001 chain](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-201) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:201`
+- [AIRPA001 chain](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-202) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:202`
+- [AIRPA001 chain](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-203) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:203`
+- [AIRPA001 chain](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-204) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:204`
+- [AIRPA001 chain](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-205) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:205`
+- [AIRPA001 chain](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-206) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:206`
+- [AIRPA001 chain](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-207) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:207`
+- [AIRPA001 chain](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-208) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:208`
+- [AIRPA001 chain](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-209) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:209`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-20) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:20`
+- [AIRPA001 chain](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-210) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:210`
+- [Lease metrics](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-211) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:211`
+- [Lease metrics](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-212) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:212`
+- [Lease metrics](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-213) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:213`
+- [Lease metrics](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-214) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:214`
+- [Lease metrics](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-215) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:215`
+- [Lease metrics](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-216) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:216`
+- [Lease metrics](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-217) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:217`
+- [Lease metrics](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-218) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:218`
+- [Pedroza role](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-219) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:219`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-21) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:21`
+- [Pedroza role](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-220) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:220`
+- [Pedroza role](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-221) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:221`
+- [Pedroza role](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-222) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:222`
+- [Pedroza role](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-223) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:223`
+- [Recusals](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-224) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:224`
+- [Recusals](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-225) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:225`
+- [Airport-sector money](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-226) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:226`
+- [Airport-sector money](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-227) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:227`
+- [Airport-sector money](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-228) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:228`
+- [Airport-sector money](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-229) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:229`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-22) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:22`
+- [FAA awards](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-230) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:230`
+- [FAA awards](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-231) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:231`
+- [FAA awards](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-232) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:232`
+- [FAA awards](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-233) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:233`
+- [Batch day 2026-11-11](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-234) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:234`
+- [Batch day 2026-11-11](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-235) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:235`
+- [Batch day 2026-11-11](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-236) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:236`
+- [Batch day 2026-11-11](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-237) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:237`
+- [Batch day 2026-11-11](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-238) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:238`
+- [Batch day 2026-11-11](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-239) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:239`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-23) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:23`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-24) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:24`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-25) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:25`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-26) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:26`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-27) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:27`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-28) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:28`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-29) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:29`
+- [SECTION 01 — REQUESTS](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-2) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:2`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-30) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:30`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-31) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:31`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-32) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:32`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-33) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:33`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-34) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:34`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-35) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:35`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-36) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:36`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-37) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:37`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-38) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:38`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-39) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:39`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-3) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:3`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-40) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:40`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-41) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:41`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-42) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:42`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-43) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:43`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-44) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:44`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-45) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:45`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-46) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:46`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-47) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:47`
+- [City of Napa CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-48) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:48`
+- [City of Napa CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-49) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:49`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-4) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:4`
+- [City of Napa CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-50) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:50`
+- [City of Napa CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-51) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:51`
+- [City of Napa CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-52) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:52`
+- [City of Napa CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-53) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:53`
+- [City of Napa CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-54) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:54`
+- [City of Napa CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-55) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:55`
+- [Federal FOIA](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-56) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:56`
+- [Federal FOIA](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-57) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:57`
+- [Federal FOIA](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-58) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:58`
+- [Agency contact](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-59) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:59`
+- [Napa County CPRA (NextRequest)](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-5) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:5`
+- [SECTION 02 — SITE & GRAPH](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-60) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:60`
+- [Site](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-61) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:61`
+- [Site](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-62) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:62`
+- [Site](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-63) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:63`
+- [Public snapshot](../_sheets/source-sheet-19qvpidzpqq7llmh2yubulhruevlhztjfdqcugxp9ply-0-1e34852e.md#row-64) `sheetrow:19qvPIDzPqq7lLMH2yuBuLHrUeVLhztJfDqcUgxP9PlY:0:64`
+

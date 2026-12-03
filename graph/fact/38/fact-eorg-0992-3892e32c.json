@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0992",
+ "type": "fact",
+ "name": "mailing_address",
+ "md": "graph/fact/38/fact-eorg-0992-3892e32c.md",
+ "json": "graph/fact/38/fact-eorg-0992-3892e32c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/38/fact-eorg-0992-3892e32c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0992",
+  "name": "mailing_address",
+  "observed_at": "",
+  "predicate": "mailing_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5602",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "3 WATERWAY SQUARE PLACE, SUITE 110, THE WOODLANDS, TX, 77380, United States",
+  "src": "https://www.bizapedia.com/waste-connections-of-california-inc.html | objects.jsonl id=company:waste-connections-of-california-inc props.sos_* (match=FOUND)",
+  "subject": "company:waste-connections-of-california-inc",
+  "text": "3 WATERWAY SQUARE PLACE, SUITE 110, THE WOODLANDS, TX, 77380, United States",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0992",
+   "object": "3 WATERWAY SQUARE PLACE, SUITE 110, THE WOODLANDS, TX, 77380, United States",
+   "predicate": "mailing_address",
+   "source": "https://www.bizapedia.com/waste-connections-of-california-inc.html | objects.jsonl id=company:waste-connections-of-california-inc props.sos_* (match=FOUND)",
+   "subject": "company:waste-connections-of-california-inc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:waste-connections-of-california-inc",
+     "name": "Waste Connections of California, Inc.",
+     "path": "graph/company/company-waste-connections-of-california-inc-74c950a6.json",
+     "edge_id": "edge:046ace69f987467887c214ad7536f6c6ecd754752ca41aeb0238b5f1ca63cf0e",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

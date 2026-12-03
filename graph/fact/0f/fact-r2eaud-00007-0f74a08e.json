@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EAUD-00007",
+ "type": "fact",
+ "name": "frals_counterparty_agreement",
+ "md": "graph/fact/0f/fact-r2eaud-00007-0f74a08e.md",
+ "json": "graph/fact/0f/fact-r2eaud-00007-0f74a08e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/0f/fact-r2eaud-00007-0f74a08e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY-AGENCY-AGREEMENT",
+  "id": "fact:R2EAUD-00007",
+  "name": "frals_counterparty_agreement",
+  "observed_at": "2026-10-01",
+  "predicate": "frals_counterparty_agreement",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10843",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "American Canyon Fire Protection District FRALS services agreement with AMR recites County Agreement 220120B (2021-09-14) and its amendment authorizing a second 5-year term 2027-01-01 to 2031-12-31, and implements Section V / 3.1.A.2.a first-response ALS arrangements",
+  "src": "https://americancanyon.granicus.com/services/legistar/download/pdf/4453360/2027_AMR_FRALS_Agreement_10.1.26.pdf | Recitals A-D and Section 1",
+  "subject": "org:amr",
+  "text": "American Canyon Fire Protection District FRALS services agreement with AMR recites County Agreement 220120B (2021-09-14) and its amendment authorizing a second 5-year term 2027-01-01 to 2031-12-31, and implements Section V / 3.1.A.2.a first-response ALS arrangements",
+  "type": "fact",
+  "value": {
+   "date": "2026-10-01",
+   "grade": "PRIMARY-AGENCY-AGREEMENT",
+   "id": "R2EAUD-00007",
+   "object": "American Canyon Fire Protection District FRALS services agreement with AMR recites County Agreement 220120B (2021-09-14) and its amendment authorizing a second 5-year term 2027-01-01 to 2031-12-31, and implements Section V / 3.1.A.2.a first-response ALS arrangements",
+   "predicate": "frals_counterparty_agreement",
+   "source": "https://americancanyon.granicus.com/services/legistar/download/pdf/4453360/2027_AMR_FRALS_Agreement_10.1.26.pdf | Recitals A-D and Section 1",
+   "subject": "org:amr"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:amr",
+     "name": "AMR Holdings, Inc. / American Medical Response West",
+     "path": "graph/organization/e1/org-amr-e1e961e4.json",
+     "edge_id": "edge:fb75c9b38ea92477c15b8798f3021887d3ddc0ea645e8bc6715af5a3acf365cf",
+     "evidence_status": "PRIMARY-AGENCY-AGREEMENT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

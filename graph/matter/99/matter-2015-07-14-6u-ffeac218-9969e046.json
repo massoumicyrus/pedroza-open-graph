@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-6u-ffeac218",
+ "type": "matter",
+ "name": "County Executive Officer recommends adoption of a resolution appointing the Assistant County Executive Officer, Leanne Link, as County Alternate Representative ",
+ "md": "graph/matter/99/matter-2015-07-14-6u-ffeac218-9969e046.md",
+ "json": "graph/matter/99/matter-2015-07-14-6u-ffeac218-9969e046.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/99/matter-2015-07-14-6u-ffeac218-9969e046.json",
+ "aliases": [
+  "matter:2015-07-14-6U"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-6u-ffeac218",
+  "kind": "matter",
+  "name": "County Executive Officer recommends adoption of a resolution appointing the Assistant County Executive Officer, Leanne Link, as County Alternate Representative to the Board of Directors of the Califor",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "6U",
+   "merged_alias_ids": [
+    "matter:2015-07-14-6U"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:13002",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:1f704ce4463827f10f1d3b2319b305358c6c6b4955af8200ed0cc513365b1a60",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00255",
+     "name": "board_action_recorded",
+     "path": "graph/fact/a7/fact-r2evote-00255-a7b15279.json",
+     "edge_id": "edge:d39f736ab2e6dcd0da707b37ab8c13ebc694e4d96cce85114b44309d6deb1df6",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00256",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/5e/fact-r2evote-00256-5e835a6f.json",
+     "edge_id": "edge:fd53c2f5171b153c8ab58cb9fecd2030cd0731c792301e29dccea17bc10e045a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9bc11c919fa9c913197049c726b474965bed45720a674175d1e52f3ff750f8a7",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:f4af871e9e067dc04a8427605dfa31c86b3d4ee08759beea9da2bf13aee6b64b",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

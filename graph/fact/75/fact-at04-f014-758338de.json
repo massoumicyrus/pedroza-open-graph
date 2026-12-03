@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT04-F014",
+ "type": "fact",
+ "name": "expansion_lead",
+ "md": "graph/fact/75/fact-at04-f014-758338de.md",
+ "json": "graph/fact/75/fact-at04-f014-758338de.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/75/fact-at04-f014-758338de.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:AT04-F014",
+  "name": "expansion_lead",
+  "observed_at": "",
+  "predicate": "expansion_lead",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29982",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Expansion rule — every board member expands: OLE's full 990 board/officer lists by year are in the retrieved IRS XML (ole-health/xml/) and VM09's objects; each non-Pedroza director is a degree-1 root whose other affiliations are NOT yet mapped. Resolving work: extract Part VII names per year and join against the graph's donor and contractor sets (computable from files in hand).",
+  "src": "ole-health/xml/; vm-round/vm09-ole/objects.jsonl",
+  "subject": "organization:ole-health",
+  "text": "Expansion rule — every board member expands: OLE's full 990 board/officer lists by year are in the retrieved IRS XML (ole-health/xml/) and VM09's objects; each non-Pedroza director is a degree-1 root whose other affiliations are NOT yet mapped. Resolving work: extract Part VII names per year and join against the graph's donor and contractor sets (computable from files in hand).",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "AT04-F014",
+   "object": "Expansion rule — every board member expands: OLE's full 990 board/officer lists by year are in the retrieved IRS XML (ole-health/xml/) and VM09's objects; each non-Pedroza director is a degree-1 root whose other affiliations are NOT yet mapped. Resolving work: extract Part VII names per year and join against the graph's donor and contractor sets (computable from files in hand).",
+   "predicate": "expansion_lead",
+   "source": "ole-health/xml/; vm-round/vm09-ole/objects.jsonl",
+   "subject": "organization:ole-health"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:71441868e3c33aaa98bb5ef42f9993a09e08e3b3586ff33a0c59251ac1a70801",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

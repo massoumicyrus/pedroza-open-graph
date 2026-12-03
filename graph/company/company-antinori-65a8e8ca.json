@@ -1,0 +1,125 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:antinori",
+ "type": "company",
+ "name": "Antinori",
+ "md": "graph/company/company-antinori-65a8e8ca.md",
+ "json": "graph/company/company-antinori-65a8e8ca.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-antinori-65a8e8ca.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:antinori",
+  "kind": "company",
+  "name": "Antinori",
+  "props": {
+   "appearances_stories": "1",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B3-060"
+    ],
+    "degree_out": [
+     {
+      "name": "Marchesi Antinori",
+      "rel": "parent company",
+      "source_url": "https://www.antinori.it/en/tenuta/estates-world/antinori-napa-valley-estate/"
+     },
+     {
+      "name": "Piero Antinori",
+      "rel": "proprietor (Marchese)",
+      "source_url": "https://www.antinori.it/en/tenuta/estates-world/antinori-napa-valley-estate/"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Atlas Peak estate of about 549 acres at 3700 Soda Canyon Rd, Napa; acquired with partners 1985, full ownership 1993",
+      "source_url": "https://www.antinori.it/en/tenuta/estates-world/antinori-napa-valley-estate/"
+     }
+    ],
+    "links": [
+     {
+      "title": "Antinori Napa Valley - official site",
+      "type": "official_site",
+      "url": "https://antinorinapavalley.com/"
+     },
+     {
+      "title": "Marchesi Antinori - Antinori Napa Valley estate page",
+      "type": "other",
+      "url": "https://www.antinori.it/en/tenuta/estates-world/antinori-napa-valley-estate/"
+     }
+    ],
+    "searches": [
+     "Antinori Napa Valley Antica Soda Canyon Road estate"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:234",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00472870",
+     "name": "CA ABC License 00472870 (ANTINORI CALIFORNIA)",
+     "path": "graph/license/56/license-abc-00472870-566eca52.json",
+     "edge_id": "edge:5a7ef44081c6622fbe57f4a031103f12212e50ff380fb9ae4aabb8a59f663678",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "parent company": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:marchesi-antinori",
+     "name": "Marchesi Antinori",
+     "path": "graph/company/company-marchesi-antinori-407afa39.json",
+     "edge_id": "edge:2fa0b59b10db497ffa61af9dfe3b2255c65902493d4706acf9a88fd45074a17a",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "proprietor (Marchese)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Piero Antinori",
+     "name": "Piero Antinori",
+     "path": "graph/entity/piero-antinori-ff5ae41b.json",
+     "edge_id": "edge:3893d39f3c36b9cf0727d70ac2891797d0ab537c7c9ef877d62cdd7b82d464d5",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-01494",
+     "name": "holds_license",
+     "path": "graph/fact/24/fact-vm16-lanea-01494-24e09517.json",
+     "edge_id": "edge:a4800ac91c29243ae0f6674829fb981ac105792b993c99d57eb34fdc32929a82",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

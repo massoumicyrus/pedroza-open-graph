@@ -1,0 +1,107 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:gordon-huether-partners-inc",
+ "type": "company",
+ "name": "company:gordon-huether-partners-inc",
+ "md": "graph/company/company-gordon-huether-partners-inc-13959906.md",
+ "json": "graph/company/company-gordon-huether-partners-inc-13959906.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-gordon-huether-partners-inc-13959906.json",
+ "aliases": [
+  "donor:gordon-huether-partners-inc"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:gordon-huether-partners-inc",
+  "kind": "company",
+  "name": "company:gordon-huether-partners-inc",
+  "props": {
+   "city": "Napa",
+   "employer": "",
+   "merged_alias_ids": [
+    "donor:gordon-huether-partners-inc"
+   ],
+   "note": "County committee donor; printed forms: Gordon Huether + Partners Inc; Gordon Huether + Partners, Inc.",
+   "occupation": "",
+   "zip": "94558"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12536",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:bf6c4d78d516366dba93335be0da1aecd7358162ce8c90d88d021be231d48b63",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:e57db8ac7f9c60b171bf5b1d1a3c1459e9ff4707c725bd9a712c473fac753a7e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "temporal_proximity_90d": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "dec-2021-12-14-napa-21-1269",
+     "name": "PUBLIC HEARING 2:00 P.M. - 2 Hours (Walt Ranch Appeal) Consideration and possible action regarding an appeal filed by Center for Biological Diversity (Appellant",
+     "path": "graph/decision/dec-2021-12-14-napa-21-1269-20117cc5.json",
+     "edge_id": "edge:5be68e55d54ee594dbc9f2864e5faea809d33d4595f602b24fd8bc15b6879029",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision:poppy-refi-2021-10-12",
+     "name": "Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 (332 Troon)",
+     "path": "graph/decision/decision-poppy-refi-2021-10-12-76e190f1.json",
+     "edge_id": "edge:b3eccdd738bc60140715cd69026cd8eb3c6fc7bbc74c51f9d4bf057b21400b72",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:AT01-F271",
+     "name": "alias_of",
+     "path": "graph/fact/3c/fact-at01-f271-3c65846b.json",
+     "edge_id": "edge:ec6f561027e4dc52b0e656a94a2fdf6c26dac928930f7785a965e22da2aa1e86",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:sha256:c90448dfc6ced38c752f17d4f4656637559ef988cb046bb2b6789f478f1a4351",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/1f/fact-sha256-c90448dfc6ced38c752f17d4f4656637559ef988cb046bb2-1f35788f.json",
+     "edge_id": "edge:3c35bf0cbf63bae77ecdfb8b7400d15e3ee69d235c0587247185e5f51c361ba7",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

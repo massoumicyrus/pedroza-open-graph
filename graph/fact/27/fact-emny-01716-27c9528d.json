@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01716",
+ "type": "fact",
+ "name": "schedule_G_line",
+ "md": "graph/fact/27/fact-emny-01716-27c9528d.md",
+ "json": "graph/fact/27/fact-emny-01716-27c9528d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/27/fact-emny-01716-27c9528d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01716",
+  "name": "schedule_G_line",
+  "observed_at": "2022-12-27",
+  "predicate": "schedule_G_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4518",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Political Data Inc. | $483.6 | Tran_ID EDT4 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | napa-residents_460_2022.xlsx period Political Data Inc. Sch G Tran_ID EDT4",
+  "subject": "committee:1454118",
+  "text": "Political Data Inc. | $483.6 | Tran_ID EDT4 |",
+  "type": "fact",
+  "value": {
+   "date": "2022-12-27",
+   "grade": "PRIMARY",
+   "id": "EMNY-01716",
+   "object": "Political Data Inc. | $483.6 | Tran_ID EDT4 |",
+   "predicate": "schedule_G_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | napa-residents_460_2022.xlsx period Political Data Inc. Sch G Tran_ID EDT4",
+   "subject": "committee:1454118"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:0f0eed76e1702bc6f463726445ecd94bf6ec67dadbc00a992867c345fa640f9f",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

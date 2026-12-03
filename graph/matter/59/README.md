@@ -1,0 +1,46 @@
+# matter, group 59
+
+42 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2018-04-24-9a-2ec6bb34-595e463e.md) `matter:2018-04-24-9a-2ec6bb34`
+- [Acting Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2015-09-15-4c-625aba3e-59faf61c.md) `matter:2015-09-15-4c-625aba3e`
+- [Adopt a Resolution of the fiscal year 2024-25 recommended budget for Monticello Public Cemetery District (MPCD). (Fiscal Impact: Revenues of $58,677, Expenditur](matter-2024-06-25-24-1102-0c4574e9-594e0b48.md) `matter:2024-06-25-24-1102-0c4574e9`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests authorization for out of country travel for Chair Dillon,](matter-2015-11-03-6c-3ed61523-5974b159.md) `matter:2015-11-03-6c-3ed61523`
+- [Approve and authorize Purchase and Sale Agreement No. 250167B (FC) for the acquisition of one Flood Protection Levee Easement, one Slope Easement, one Temporary](matter-2024-09-17-24-1585-0853838f-59c01923.md) `matter:2024-09-17-24-1585-0853838f`
+- [Approve the Regular Meeting Minutes of the Housing Authority](matter-2013-04-02-hist-8576-da129fa7-599a8187.md) `matter:2013-04-02-hist-8576-da129fa7`
+- [Approve, Adopt, and Accept the Tentative Agreement between the City of Napa and the Management Unit of the Napa Police Department](matter-2014-04-01-hist-10377-4466ed97-59da80ec.md) `matter:2014-04-01-hist-10377-4466ed97`
+- [Cancellation of City Council Meeting January 7, 2014 and Establish Modified Dates to City Council Summer Recess](matter-2013-12-03-hist-9680-9a1166f8-59f8d844.md) `matter:2013-12-03-hist-9680-9a1166f8`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 case) Closed session held.](matter-2016-01-12-15a-2acc6c0c-59234958.md) `matter:2016-01-12-15a-2acc6c0c`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to subdivision (b) of Government Code Section 54956.9: (One c](matter-2018-10-30-15c-22247dce-59a64153.md) `matter:2018-10-30-15c-22247dce`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Napa County v. Marilyn Hendrickson, Napa County Superi](matter-2016-12-20-15b-6d0b6bc8-59ef4d7e.md) `matter:2016-12-20-15b-6d0b6bc8`
+- [County Executive Officer and Chief Information Officer request the following: 1. Declare certain items of personal property as surplus and no longer required fo](matter-2021-05-18-21-206-bae7cd78-592d14da.md) `matter:2021-05-18-21-206-bae7cd78`
+- [County Executive Officer and Director of Housing and Intergovernmental Affairs request the Board appoint Laura Rafaty to the Napa County Arts and Culture Adviso](matter-2015-04-07-6s-97c2e67f-596a9ffe.md) `matter:2015-04-07-6s-97c2e67f`
+- [Director of Human Resources requests adoption of a Resolution approving equity adjustments for certain classifications in the SEIU Napa Association of Public Em](matter-2022-01-25-22-241-9a6daf9f-591c2695.md) `matter:2022-01-25-22-241-9a6daf9f`
+- [Director of Public Works requests adoption of a resolution approving the Fiscal Year 2022-2023 list of streets and roads projects and authorization to submit th](matter-2022-06-07-22-1087-2d2f28dc-5935c676.md) `matter:2022-06-07-22-1087-2d2f28dc`
+- [Director of Public Works Requests the following actions regarding Project 23006 which includes the Chiles Pope Valley Rd MPM 3.63 Guardrail Project, the Silvera](matter-2023-11-07-23-1775-f07fb12b-59422f54.md) `matter:2023-11-07-23-1775-f07fb12b`
+- [District Attorney and Auditor-Controller request the Board accept and instruct the Clerk of the Board to file the Audit Reports for the Napa County District Att](matter-2021-10-19-21-973-ad4bbef6-59315fb0.md) `matter:2021-10-19-21-973-ad4bbef6`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance document that authorizes the District ](matter-2023-04-18-23-0542-13e807d7-5968a079.md) `matter:2023-04-18-23-0542-13e807d7`
+- [Escheatment of Unclaimed Funds](matter-2012-12-18-hist-7978-d6226180-59da747f.md) `matter:2012-12-18-hist-7978-d6226180`
+- [matter:2015-04-21-4a-e20edb64](matter-2015-04-21-4a-e20edb64-59ac2fcf.md) `matter:2015-04-21-4a-e20edb64`
+- [matter:2015-06-09-6h-0f4c3663](matter-2015-06-09-6h-0f4c3663-590a4844.md) `matter:2015-06-09-6h-0f4c3663`
+- [matter:2015-08-11-6O](matter-2015-08-11-6o-596223fa.md) `matter:2015-08-11-6O`
+- [matter:2017-03-21-6K](matter-2017-03-21-6k-594fc9b4.md) `matter:2017-03-21-6K`
+- [matter:2017-05-09-6X](matter-2017-05-09-6x-59f4f730.md) `matter:2017-05-09-6X`
+- [matter:2017-08-29-6e-8b16d86a](matter-2017-08-29-6e-8b16d86a-59cf087e.md) `matter:2017-08-29-6e-8b16d86a`
+- [matter:2017-10-12-6P](matter-2017-10-12-6p-590758f5.md) `matter:2017-10-12-6P`
+- [matter:2018-02-27-6C](matter-2018-02-27-6c-5952ac91.md) `matter:2018-02-27-6C`
+- [matter:2018-04-10-6a-dbaf1f9a](matter-2018-04-10-6a-dbaf1f9a-59364041.md) `matter:2018-04-10-6a-dbaf1f9a`
+- [matter:2018-05-18-6F](matter-2018-05-18-6f-596b88ba.md) `matter:2018-05-18-6F`
+- [matter:2019-03-12-6H](matter-2019-03-12-6h-5909e1b2.md) `matter:2019-03-12-6H`
+- [matter:2019-06-18-6DD](matter-2019-06-18-6dd-5959ea6a.md) `matter:2019-06-18-6DD`
+- [matter:2020-02-11-6Q](matter-2020-02-11-6q-59df2a12.md) `matter:2020-02-11-6Q`
+- [matter:2020-03-24-10E](matter-2020-03-24-10e-59e66d80.md) `matter:2020-03-24-10E`
+- [matter:2021-09-28-](matter-2021-09-28-59a6432b.md) `matter:2021-09-28-`
+- [matter:2022-10-18-22-1846-f3e3a291](matter-2022-10-18-22-1846-f3e3a291-597a07b2.md) `matter:2022-10-18-22-1846-f3e3a291`
+- [matter:2023-06-13-23-0900-3e01f656](matter-2023-06-13-23-0900-3e01f656-5937b2f8.md) `matter:2023-06-13-23-0900-3e01f656`
+- [matter:2024-12-17-24-2026-10210258](matter-2024-12-17-24-2026-10210258-59266a95.md) `matter:2024-12-17-24-2026-10210258`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Public Defender](matter-2022-10-04-22-1837-833b9994-59f654c1.md) `matter:2022-10-04-22-1837-833b9994`
+- [Reappoint Marc C. Frankenstein, for a third term, Heather M. Luna, Barbara J. Wiggins, and Tessa Lorraine, all three for a second term, to the Napa County Commi](matter-2024-10-29-24-1833-55d90175-5958157b.md) `matter:2024-10-29-24-1833-55d90175`
+- [Sheriff requests approval of and authorization for the](matter-2016-04-19-6d-b0033047-591197c0.md) `matter:2016-04-19-6d-b0033047`
+- [Substantial Amendment to Annual Plan to Reprogram CDBG Funds to Housing Rehabilitation Loan Program.](matter-2013-02-19-hist-8423-2cfd068a-597ad94b.md) `matter:2013-02-19-hist-8423-2cfd068a`
+- [UC Cooperative Extension Napa requests the approval and authorization for the Chair to sign Agreement No. 230181B between the County of Napa and The Regents of ](matter-2022-09-27-22-1727-08a11e04-5946178f.md) `matter:2022-09-27-22-1727-08a11e04`

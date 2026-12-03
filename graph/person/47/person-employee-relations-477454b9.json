@@ -1,0 +1,54 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:employee-relations",
+ "type": "person",
+ "name": "Employee Relations",
+ "md": "graph/person/47/person-employee-relations-477454b9.md",
+ "json": "graph/person/47/person-employee-relations-477454b9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/47/person-employee-relations-477454b9.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:employee-relations",
+  "kind": "person",
+  "name": "Employee Relations",
+  "props": {
+   "props": {
+    "identified_via": "title-extraction",
+    "source": "vm04-beneficiaries"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:7009",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "matter:2015-06-23-6gg-4c23e6f8",
+     "name": "matter:2015-06-23-6gg-4c23e6f8",
+     "path": "graph/matter/ff/matter-2015-06-23-6gg-4c23e6f8-ff21a656.json",
+     "edge_id": "edge:2c3b43d1a91ee984eebffbc39ffe0642aa9aa39c8758b2b71288adadf6870b6e",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2018-04-10-6y-2695d42f",
+     "name": "matter:2018-04-10-6y-2695d42f",
+     "path": "graph/matter/97/matter-2018-04-10-6y-2695d42f-97dbb9be.json",
+     "edge_id": "edge:684b9a4babbc773f2c2ca306b83942ee2426425e70cf08d58a0177937aa758a4",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  }
+ }
+}

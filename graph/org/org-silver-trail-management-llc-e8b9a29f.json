@@ -1,0 +1,96 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:silver-trail-management-llc",
+ "type": "org",
+ "name": "org:silver-trail-management-llc",
+ "md": "graph/org/org-silver-trail-management-llc-e8b9a29f.md",
+ "json": "graph/org/org-silver-trail-management-llc-e8b9a29f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/org/org-silver-trail-management-llc-e8b9a29f.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:silver-trail-management-llc",
+  "kind": "org",
+  "name": "org:silver-trail-management-llc",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:2453",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "org",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_at_address": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "address:1207-coombs-st-napa",
+     "name": "address:1207-coombs-st-napa",
+     "path": "graph/address/address-1207-coombs-st-napa-b0165b26.json",
+     "edge_id": "edge:d837dd0cc23f9a285d99c509380dee3ab20dd11d408e2ed65843dc4d25101456",
+     "evidence_status": "SOURCED (SOS census)"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:EEDGE-F053",
+     "name": "registered_at_address",
+     "path": "graph/fact/2a/fact-eedge-f053-2a523e7f.json",
+     "edge_id": "edge:e568c76094b3cac9cc1cb011aa3911ccf8eb3c9f05ef301e2af6b1b8d3909d03",
+     "evidence_status": "SOURCED (SOS census)"
+    },
+    {
+     "id": "fact:sha256:75168a63ee56eae0de5936966ca89ee77b41cdbd21fb1ccfa942ff824c77f3c1",
+     "name": "entity_record_at_address",
+     "path": "graph/fact/2c/fact-sha256-75168a63ee56eae0de5936966ca89ee77b41cdbd21fb1ccf-2cc501b3.json",
+     "edge_id": "edge:fa92865b3c43b7e902e84f81370fff17637eef6b5db231c8d858a8bc98bd5802",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "agent_for": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agent:brandt-mori",
+     "name": "Brandt Mori (VGC LLP, 952 School St #101, Napa)",
+     "path": "graph/registered_agent/agent-brandt-mori-500f3e3b.json",
+     "edge_id": "edge:fca6bbb2772987103177aae188dff86d30ff41cedf03dafa079521452fdf0361",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "shares_registered_agent_brandt_mori_with": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:c0116baaf3430ed7dc9bf143df17cff6f2aa65b135ac61867cee740d6f908108",
+     "evidence_status": "PRIMARY (SOS records)"
+    },
+    {
+     "id": "org:taplin-road-associates-llc",
+     "name": "org:taplin-road-associates-llc",
+     "path": "graph/org/org-taplin-road-associates-llc-bce273c3.json",
+     "edge_id": "edge:01f150b2e8a5ca96ec9b6c7ab752a7b39122975f68f2491aad22b1ec8feba8a0",
+     "evidence_status": "PRIMARY (SOS records)"
+    }
+   ]
+  }
+ }
+}

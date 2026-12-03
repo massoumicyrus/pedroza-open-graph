@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EEDGE-F054",
+ "type": "fact",
+ "name": "shares_principal_address_with",
+ "md": "graph/fact/ea/fact-eedge-f054-ea690b3b.md",
+ "json": "graph/fact/ea/fact-eedge-f054-ea690b3b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ea/fact-eedge-f054-ea690b3b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED (Form 990s)",
+  "id": "fact:EEDGE-F054",
+  "name": "shares_principal_address_with",
+  "observed_at": "",
+  "predicate": "shares_principal_address_with",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2178",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "entity-ole-health-nmtc-ein-81-5395044",
+  "src": "graph/facts.jsonl AT02-F002 | AT02-F002",
+  "subject": "organization:ole-health",
+  "text": "entity-ole-health-nmtc-ein-81-5395044",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED (Form 990s)",
+   "id": "EEDGE-F054",
+   "object": "entity-ole-health-nmtc-ein-81-5395044",
+   "predicate": "shares_principal_address_with",
+   "source": "graph/facts.jsonl AT02-F002 | AT02-F002",
+   "subject": "organization:ole-health"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:94529d8da8f63d7d3e5e685c1170c318a3306e1df61b7dbec643dbb8007acd55",
+     "evidence_status": "SOURCED (Form 990s)"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

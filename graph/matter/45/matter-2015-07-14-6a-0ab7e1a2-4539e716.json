@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-6a-0ab7e1a2",
+ "type": "matter",
+ "name": "County Fire Chief requests approval of and authorization to sign an Assistance by Hire Agreement with the California Department of Forestry and Fire Protection ",
+ "md": "graph/matter/45/matter-2015-07-14-6a-0ab7e1a2-4539e716.md",
+ "json": "graph/matter/45/matter-2015-07-14-6a-0ab7e1a2-4539e716.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/45/matter-2015-07-14-6a-0ab7e1a2-4539e716.json",
+ "aliases": [
+  "matter:2015-07-14-6A"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-6a-0ab7e1a2",
+  "kind": "matter",
+  "name": "County Fire Chief requests approval of and authorization to sign an Assistance by Hire Agreement with the California Department of Forestry and Fire Protection (CAL FIRE) for the term January 1, 2015 ",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "6A",
+   "merged_alias_ids": [
+    "matter:2015-07-14-6A"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12987",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:057a638780de608bdffaec039ec7980e4a79805af8fb7b03d589fdd29d45afa8",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00215",
+     "name": "board_action_recorded",
+     "path": "graph/fact/93/fact-r2evote-00215-93102c24.json",
+     "edge_id": "edge:e36a6be247e7d34a60d0e49136fd150114b44f929a5cb24690e5ce4331dfed40",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00216",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/fe/fact-r2evote-00216-fe51f5e0.json",
+     "edge_id": "edge:25ae3e9d511a5c5a6d7382bbf1614e65dabdc7acab518159ae1d7ee655fedff4",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:220bf3771eb6025991eabf55817370222d23553c2cf0a5fb117db4a0b4b3e67e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:5c815067e155864c3b1fcdc507c2329a4971a8cfc36736c8b605ca3e4503406d",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

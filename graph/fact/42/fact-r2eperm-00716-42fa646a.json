@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00716",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/42/fact-r2eperm-00716-42fa646a.md",
+ "json": "graph/fact/42/fact-r2eperm-00716-42fa646a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/42/fact-r2eperm-00716-42fa646a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00716",
+  "name": "calag_site_latest_record",
+  "observed_at": "2022-02-09",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13364",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 6D-1 RANCH 19; permit 2801423; permittee NAPA SELECT VINEYARD SERVICES INC.; permit_yr 2022; status Revised; version 2; effective 2022-02-09; expiry 2022-12-31; reported size 9 ACRES; geometry calc_acres 8.86805364; crop GRAPE, WINE; location 4223 SILVERADO TRAIL; permit_num_site_id 28014236D-1; pk_permit 1124858; pk_site_id 11648842; version rows in service for this site: 2",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801423' AND site_id='6D-1' (latest of 2 version rows, live fetch 2026-11-16)",
+  "subject": "site:6D-1-RANCH-19",
+  "text": "site 6D-1 RANCH 19; permit 2801423; permittee NAPA SELECT VINEYARD SERVICES INC.; permit_yr 2022; status Revised; version 2; effective 2022-02-09; expiry 2022-12-31; reported size 9 ACRES; geometry calc_acres 8.86805364; crop GRAPE, WINE; location 4223 SILVERADO TRAIL; permit_num_site_id 28014236D-1; pk_permit 1124858; pk_site_id 11648842; version rows in service for this site: 2",
+  "type": "fact",
+  "value": {
+   "date": "2022-02-09",
+   "grade": "RECORD",
+   "id": "R2EPERM-00716",
+   "object": "site 6D-1 RANCH 19; permit 2801423; permittee NAPA SELECT VINEYARD SERVICES INC.; permit_yr 2022; status Revised; version 2; effective 2022-02-09; expiry 2022-12-31; reported size 9 ACRES; geometry calc_acres 8.86805364; crop GRAPE, WINE; location 4223 SILVERADO TRAIL; permit_num_site_id 28014236D-1; pk_permit 1124858; pk_site_id 11648842; version rows in service for this site: 2",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2801423' AND site_id='6D-1' (latest of 2 version rows, live fetch 2026-11-16)",
+   "subject": "site:6D-1-RANCH-19"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:6D-1-RANCH-19",
+     "name": "site:6D-1-RANCH-19",
+     "path": "graph/site/site-6d-1-ranch-19-097c34af.json",
+     "edge_id": "edge:cb8a4a732e304c377ab8f7f3e1a4de3b8891ce2abf2b3579f9a7781aa6d860f2",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

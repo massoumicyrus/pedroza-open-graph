@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06210",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/5e/fact-r2evote-06210-5efa938f.md",
+ "json": "graph/fact/5e/fact-r2evote-06210-5efa938f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5e/fact-r2evote-06210-5efa938f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06210",
+  "name": "vote_tally_recorded",
+  "observed_at": "2021-09-14",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:19785",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "5 Yes (Alfredo Pedroza, Belia Ramos, Diane Dillon, Ryan Gregory, Brad Wagenknecht)",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=2891&GUID=787FAF11-55EA-464A-99F0-B8E047A1E043 | lane4-bos-2021-2022.jsonl date=2021-09-14 file=21-640",
+  "subject": "matter:2021-09-14-21-640-6b3c365a",
+  "text": "5 Yes (Alfredo Pedroza, Belia Ramos, Diane Dillon, Ryan Gregory, Brad Wagenknecht)",
+  "type": "fact",
+  "value": {
+   "date": "2021-09-14",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06210",
+   "object": "5 Yes (Alfredo Pedroza, Belia Ramos, Diane Dillon, Ryan Gregory, Brad Wagenknecht)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=2891&GUID=787FAF11-55EA-464A-99F0-B8E047A1E043 | lane4-bos-2021-2022.jsonl date=2021-09-14 file=21-640",
+   "subject": "matter:2021-09-14-21-640"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2021-09-14-21-640-6b3c365a",
+     "name": "matter:2021-09-14-21-640-6b3c365a",
+     "path": "graph/matter/ba/matter-2021-09-14-21-640-6b3c365a-bad3e7e3.json",
+     "edge_id": "edge:ade6e83d89d61469cf147bc962366d91d0b6379b0472badf3ab5e5dd70fbbf3e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

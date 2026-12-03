@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00572",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/89/fact-eppl-00572-89a4b2ea.md",
+ "json": "graph/fact/89/fact-eppl-00572-89a4b2ea.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/89/fact-eppl-00572-89a4b2ea.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00572",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8933",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> Frank Family Vineyards",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:treasury-wine-estates-americas-company rel=member_of dst=company:frank-family-vineyards",
+  "subject": "person:treasury-wine-estates-americas-company",
+  "text": "member_of -> Frank Family Vineyards",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00572",
+   "object": "member_of -> Frank Family Vineyards",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:treasury-wine-estates-americas-company rel=member_of dst=company:frank-family-vineyards",
+   "subject": "person:treasury-wine-estates-americas-company"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:treasury-wine-estates-americas-company",
+     "name": "Treasury Wine Estates Americas Company",
+     "path": "graph/person/f9/person-treasury-wine-estates-americas-company-f9d8fde5.json",
+     "edge_id": "edge:c583464525043bfad3d472765b84497a655ca0d18d884282910ca4e8c7e5d658",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

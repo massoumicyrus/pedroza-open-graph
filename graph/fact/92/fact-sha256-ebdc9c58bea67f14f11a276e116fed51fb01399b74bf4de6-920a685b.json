@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:ebdc9c58bea67f14f11a276e116fed51fb01399b74bf4de66a86ea01d25c138b",
+ "type": "fact",
+ "name": "paid_meritage",
+ "md": "graph/fact/92/fact-sha256-ebdc9c58bea67f14f11a276e116fed51fb01399b74bf4de6-920a685b.md",
+ "json": "graph/fact/92/fact-sha256-ebdc9c58bea67f14f11a276e116fed51fb01399b74bf4de6-920a685b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/92/fact-sha256-ebdc9c58bea67f14f11a276e116fed51fb01399b74bf4de6-920a685b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SINGLE-SOURCE",
+  "id": "fact:sha256:ebdc9c58bea67f14f11a276e116fed51fb01399b74bf4de66a86ea01d25c138b",
+  "name": "paid_meritage",
+  "observed_at": "2020-12-31",
+  "predicate": "paid_meritage",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20941",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Campaign spent $55,000+ on Meritage Resort fundraisers 2018-2020 (Press Democrat 2024-03-03, reported from his Form 460s; not re-verified at line level; 2018 portion predates portal coverage). Direction: committee -> venue, as customer.",
+  "src": "vm-round/vm03-donor-network/lanes/l9-money-out.md",
+  "subject": "committee:1374964",
+  "text": "Campaign spent $55,000+ on Meritage Resort fundraisers 2018-2020 (Press Democrat 2024-03-03, reported from his Form 460s; not re-verified at line level; 2018 portion predates portal coverage). Direction: committee -> venue, as customer.",
+  "type": "fact",
+  "value": {
+   "date": "2020-12-31",
+   "grade": "SINGLE-SOURCE",
+   "id": "F18",
+   "object": "Campaign spent $55,000+ on Meritage Resort fundraisers 2018-2020 (Press Democrat 2024-03-03, reported from his Form 460s; not re-verified at line level; 2018 portion predates portal coverage). Direction: committee -> venue, as customer.",
+   "predicate": "paid_meritage",
+   "source": "vm-round/vm03-donor-network/lanes/l9-money-out.md",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:00f7d669932f0fc012332bed7522226fff2b2776d708e1633bdd864e78060774",
+     "evidence_status": "SINGLE-SOURCE"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

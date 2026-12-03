@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1786",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/84/fact-eorg-1786-84ed13a7.md",
+ "json": "graph/fact/84/fact-eorg-1786-84ed13a7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/84/fact-eorg-1786-84ed13a7.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1786",
+  "name": "entity_type",
+  "observed_at": "2006-02-15",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6396",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Nonprofit Corporation - Public Benefit",
+  "src": "https://www.bizapedia.com/clif-family-foundation.html | objects.jsonl id=org:clif-family-foundation props.sos_* (match=FOUND)",
+  "subject": "org:clif-family-foundation",
+  "text": "Nonprofit Corporation - Public Benefit",
+  "type": "fact",
+  "value": {
+   "date": "2006-02-15",
+   "grade": "LEAD",
+   "id": "EORG-1786",
+   "object": "Nonprofit Corporation - Public Benefit",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/clif-family-foundation.html | objects.jsonl id=org:clif-family-foundation props.sos_* (match=FOUND)",
+   "subject": "org:clif-family-foundation"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:clif-family-foundation",
+     "name": "Clif Family Foundation",
+     "path": "graph/organization/fa/org-clif-family-foundation-faa71efb.json",
+     "edge_id": "edge:b6d05a3b954658d52d2937eb6488553b3f54dfaefef067a5dbf09076fbb96965",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

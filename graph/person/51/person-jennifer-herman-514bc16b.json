@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:jennifer-herman",
+ "type": "person",
+ "name": "Jennifer Herman",
+ "md": "graph/person/51/person-jennifer-herman-514bc16b.md",
+ "json": "graph/person/51/person-jennifer-herman-514bc16b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/51/person-jennifer-herman-514bc16b.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:jennifer-herman",
+  "kind": "person",
+  "name": "Jennifer Herman",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10097",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:clif-family-foundation",
+     "name": "Clif Family Foundation",
+     "path": "graph/organization/fa/org-clif-family-foundation-faa71efb.json",
+     "edge_id": "edge:1eebbefe22d3a811923492d69f1a803916d84130604a4d6ecaea73575c409905",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01587",
+     "name": "officer_of",
+     "path": "graph/fact/74/fact-eppl-01587-749fa54c.json",
+     "edge_id": "edge:8bdc74e43695ad20294e3a15068c1f9696704a559e135ecf444b8eea05073409",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01588",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/ca/fact-eppl-01588-ca2c45c1.json",
+     "edge_id": "edge:0c6d77326a5edd8da4cc5c73a570d709ec8137da046a73a07f9f8bdc683a9593",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2448",
+     "name": "officer_of",
+     "path": "graph/fact/7a/fact-f-s2448-7a6e6972.json",
+     "edge_id": "edge:61c95f83b45b563e295c8383d69bf2c3e188dfc8af1b930b4c898625887dc996",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

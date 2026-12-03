@@ -1,0 +1,11 @@
+# source_content, group c7
+
+7 objects.
+
+- [CalRecycle](sha256-73eeeb09e8dfdacc33e7c8f3fdc2513902f5f1cdfcca29c3a0ff9-c79283e8.md) `sha256:73eeeb09e8dfdacc33e7c8f3fdc2513902f5f1cdfcca29c3a0ff9e4aad9dfc81`
+- [Reconcile 2021 parcel assessed values with transaction price without equating assessment to market value](sha256-1323e21242eacebf5be3688e1e4ee6c87ebdd24f774407125286f-c7d59c1e.md) `sha256:1323e21242eacebf5be3688e1e4ee6c87ebdd24f774407125286fa3b5c177e0b`
+- [Source content 305a0b6f1e37](sha256-305a0b6f1e37034ffffc3fa3432b34e77d926631d837af712e273-c7b711e8.md) `sha256:305a0b6f1e37034ffffc3fa3432b34e77d926631d837af712e2737cc1c478cc6`
+- [Source content 7eaa39533e77](sha256-7eaa39533e7763d80a9bbc9a798a78d79efc7b6f4e77570a8717e-c7067f9f.md) `sha256:7eaa39533e7763d80a9bbc9a798a78d79efc7b6f4e77570a8717e1943e4d94b6`
+- [Source content 8525cfd46f70](sha256-8525cfd46f70181b6259901c232886e07af368fd5eee0278b4cf0-c706e808.md) `sha256:8525cfd46f70181b6259901c232886e07af368fd5eee0278b4cf08a7671ca9ce`
+- [Source content c9af117afde4](sha256-c9af117afde419c9c8ee74b5fc9249165e490e1cb3c72df8c5833-c7557881.md) `sha256:c9af117afde419c9c8ee74b5fc9249165e490e1cb3c72df8c58335719dc3d045`
+- [Test Vista/Clover Flat regulatory chronology against original orders](sha256-7427b298842f4c6ed6519247ad443c5c35526c6767e2c6edb04ae-c7d3a646.md) `sha256:7427b298842f4c6ed6519247ad443c5c35526c6767e2c6edb04ae7dab173daf1`

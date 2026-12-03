@@ -1,0 +1,91 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:comcast-financial-agency-corporation",
+ "type": "donor",
+ "name": "Comcast Financial Agency Corporation",
+ "md": "graph/donor/donor-comcast-financial-agency-corporation-320825eb.md",
+ "json": "graph/donor/donor-comcast-financial-agency-corporation-320825eb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-comcast-financial-agency-corporation-320825eb.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:comcast-financial-agency-corporation",
+  "kind": "donor",
+  "name": "Comcast Financial Agency Corporation",
+  "props": {
+   "note": "County committee donor; printed forms: Comcast Financial Agency Corporation"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:851",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:deef080eb651abc0c111eb0853e92bd73c1b5f00a36330bdf3c3e544c09cd8b5",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:724e34f72532a21459ca23f891c3ee9e61dcc14138abbcc59237cf9405694c88",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "temporal_proximity_90d": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "decision:airport-leases-2022-12-06",
+     "name": "Board awards Atlantic + Skyservice FBO leases (Pedroza absent)",
+     "path": "graph/decision/decision-airport-leases-2022-12-06-527be82a.json",
+     "edge_id": "edge:17d463deba8d58caf73df06bab2b7a8e8d7c7bbfcae359c9d02569eecd8fce7c",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision:uvwma-2022-10-17",
+     "name": "UVWMA Res. 22-06/22-07 franchise stock-sale consent, Pedroza presiding, AYE",
+     "path": "graph/decision/decision-uvwma-2022-10-17-4536b84a.json",
+     "edge_id": "edge:1b8c936501be1e3d15302a0af7da35edee0a3cfe8babab66306f0d3eddee2634",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:f6888e19a7bb9fa505f593daba94ce91825b79e89aa11375b18472f8fcd2f70c",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/8f/fact-sha256-f6888e19a7bb9fa505f593daba94ce91825b79e89aa11375-8f94b07b.json",
+     "edge_id": "edge:0c3d4f4672f2a9c3e7e65eda143bb25037278e9c5ef556e03cab453a98678643",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

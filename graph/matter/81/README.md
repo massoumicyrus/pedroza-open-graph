@@ -1,0 +1,46 @@
+# matter, group 81
+
+42 objects.
+
+- [Annual appointment/reappointment of members of the Board of Supervisors to various committees, commissions, and advisory boards.](matter-2024-01-08-24-04-1c7a4acb-81ab0cf7.md) `matter:2024-01-08-24-04-1c7a4acb`
+- [Appropriation of Transportation Fund for Clean Air (TFCA) Funds for Electric Vehicle Charging Stations](matter-2014-05-20-hist-10607-033f2fac-810c2b97.md) `matter:2014-05-20-hist-10607-033f2fac`
+- [Auditor-Controller requests authorization to prepare the necessary accounting entries to close the financial books for the fiscal year ended June 30, 2022. (4/5](matter-2022-08-23-22-1594-2a65dd78-81786b21.md) `matter:2022-08-23-22-1594-2a65dd78`
+- [Auditor-Controller requests the Board to accept and instruct the Clerk of the Board to file the quarterly report of donations received for the quarter ended Sep](matter-2021-11-16-21-1168-1a9c3ceb-81183c4a.md) `matter:2021-11-16-21-1168-1a9c3ceb`
+- [City of Napa FY 2013-14 and 2014-15 Budget Adoption](matter-2013-06-18-hist-9170-ba41793a-81fdb132.md) `matter:2013-06-18-hist-9170-ba41793a`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6)](matter-2019-09-24-15a-25547111-81d7d4ea.md) `matter:2019-09-24-15a-25547111`
+- [Council Direction Regarding Disposition of Borreo Property](matter-2013-06-18-hist-9166-5ad3cef7-81776d5e.md) `matter:2013-06-18-hist-9166-5ad3cef7`
+- [County Executive Officer requests discussion and further direction to staff regarding water conservation and drought reduction measures proposed by Chair Diane ](matter-2015-06-09-10d-ab18884c-810df331.md) `matter:2015-06-09-10d-ab18884c`
+- [County Executive Officer requests the appointment of Fran Rosenberg to the Napa/Solano Area Agency on Aging Advisory Council representing Alternate 1, with the ](matter-2022-03-22-22-526-9edc40ae-810b31fc.md) `matter:2022-03-22-22-526-9edc40ae`
+- [County Executive Officer/Officer of Emergency Services requests the following actions regarding Urban Area Security Initiative (UASI 2018) grant funding: 1. App](matter-2019-04-23-6r-a8f8c208-815ac2e8.md) `matter:2019-04-23-6r-a8f8c208`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-12-06-6c-5a33b350-816b8bd9.md) `matter:2016-12-06-6c-5a33b350`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Agreement No. 220169B with Social Change Partners, LLC for a ](matter-2021-11-16-21-992-eda78785-815cd7c2.md) `matter:2021-11-16-21-992-eda78785`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 220199B (formerly Agreement ](matter-2021-11-16-21-1067-fe7855a1-81cf14c2.md) `matter:2021-11-16-21-1067-fe7855a1`
+- [Director of Human Resources and Director of Health & Human Services Agency (HHSA) request adoption of a Resolution amending the Table and Index and Appropriate ](matter-2022-08-09-22-1507-6e699d23-81f6f151.md) `matter:2022-08-09-22-1507-6e699d23`
+- [Director of Human Resources requests adoption of a resolution regarding an application for industrial disability retirement determining that an employee who was](matter-2016-02-02-6g-d4908119-817d1a14.md) `matter:2016-02-02-6g-d4908119`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2016-12-06-4b-e9e63105-81a45337.md) `matter:2016-12-06-4b-e9e63105`
+- [Director of Public Works requests approval of a Budget Transfer for the following regarding the “Hall of Justice Improvements for Long Term Court Holding”, PW 2](matter-2022-11-08-22-1445-1be7f57f-81108ee4.md) `matter:2022-11-08-22-1445-1be7f57f`
+- [Director of Public Works requests authorization for the](matter-2016-08-30-6o-84527f59-81d17601.md) `matter:2016-08-30-6o-84527f59`
+- [Director of Public Works requests the following (4/5 vote required): 1. Approval of the Plans and Specifications for the “2023 Berryessa Improvements Project” (](matter-2023-03-14-23-0364-797da5dd-8116c57a.md) `matter:2023-03-14-23-0364-797da5dd`
+- [Increase Appropriations to the Fire Station No. 1 Seismic Retrofit & Roof Replacement Project](matter-2013-10-15-hist-9608-ca5e482e-81fb9213.md) `matter:2013-10-15-hist-9608-ca5e482e`
+- [matter:2017-01-10-6L](matter-2017-01-10-6l-81c517cb.md) `matter:2017-01-10-6L`
+- [matter:2017-05-09-3A](matter-2017-05-09-3a-81ab39e0.md) `matter:2017-05-09-3A`
+- [matter:2018-04-24-6M](matter-2018-04-24-6m-81994635.md) `matter:2018-04-24-6M`
+- [matter:2018-05-18-9A](matter-2018-05-18-9a-81818461.md) `matter:2018-05-18-9A`
+- [matter:2018-06-19-6k-bf23b5e8](matter-2018-06-19-6k-bf23b5e8-81056452.md) `matter:2018-06-19-6k-bf23b5e8`
+- [matter:2019-05-07-6E](matter-2019-05-07-6e-81d5e9d6.md) `matter:2019-05-07-6E`
+- [matter:2019-07-09-6A](matter-2019-07-09-6a-819f2018.md) `matter:2019-07-09-6A`
+- [matter:2019-07-09-6HH](matter-2019-07-09-6hh-8151c1b5.md) `matter:2019-07-09-6HH`
+- [matter:2019-08-20-6W](matter-2019-08-20-6w-811328c4.md) `matter:2019-08-20-6W`
+- [matter:2019-09-10-10E](matter-2019-09-10-10e-81ec6d75.md) `matter:2019-09-10-10E`
+- [matter:2020-03-10-6M](matter-2020-03-10-6m-81dc13e5.md) `matter:2020-03-10-6M`
+- [matter:2022-12-13-22-2205-44743f77](matter-2022-12-13-22-2205-44743f77-816365e4.md) `matter:2022-12-13-22-2205-44743f77`
+- [matter:2023-06-27-23-0726-bb806c27](matter-2023-06-27-23-0726-bb806c27-8195b538.md) `matter:2023-06-27-23-0726-bb806c27`
+- [matter:2023-06-27-23-1157-7aa5167d](matter-2023-06-27-23-1157-7aa5167d-81ec9a8b.md) `matter:2023-06-27-23-1157-7aa5167d`
+- [matter:2024-07-09-24-1092-b014b6a4](matter-2024-07-09-24-1092-b014b6a4-81d93660.md) `matter:2024-07-09-24-1092-b014b6a4`
+- [matter:2024-09-10-24-1391-63c71129](matter-2024-09-10-24-1391-63c71129-810646ae.md) `matter:2024-09-10-24-1391-63c71129`
+- [matter:2024-11-12-24-1855-d13b9be1](matter-2024-11-12-24-1855-d13b9be1-81a3bbc0.md) `matter:2024-11-12-24-1855-d13b9be1`
+- [Receive a presentation on recent actions of the State Insurance Commissioner to improve conditions in California’s property insurance market and potential next ](matter-2024-10-29-24-1773-11d6a346-8183c0d4.md) `matter:2024-10-29-24-1773-11d6a346`
+- [Resolution Continuing the Proclamation of Local Emergency](matter-2014-11-18-hist-11510-c22e72ab-81f7b1bb.md) `matter:2014-11-18-hist-11510-c22e72ab`
+- [SET MATTER - 1:30 PM Director of Planning, Building and Environmental Services requests adoption of a Resolution approving the Napa Valley Subbasin Groundwater ](matter-2012-12-18-hist-8187-d8acfa07-81b73e15.md) `matter:2012-12-18-hist-8187-d8acfa07`
+- [SET MATTER 11:30 AM - CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Huma](matter-2022-09-13-22-1546-1ac2316a-8120efc9.md) `matter:2022-09-13-22-1546-1ac2316a`
+- [WASTE MANAGEMENT COMPANIES' ISSUES DISCUSSION ITEM: This is an opportunity for the franchisee(s) to discuss/raise any items of concern they may wish the UVA to ](matter-2023-10-16-23-1744-19f9d825-818867c5.md) `matter:2023-10-16-23-1744-19f9d825`

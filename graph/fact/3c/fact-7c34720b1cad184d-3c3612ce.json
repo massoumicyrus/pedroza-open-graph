@@ -1,0 +1,111 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:7c34720b1cad184d",
+ "type": "fact",
+ "name": "Pedroza's own Form 700 Schedule C entries (all marked spouse's income) document Brenda Pedroza's OLE employment: hired December 2016 as the OLE Health Foundatio",
+ "md": "graph/fact/3c/fact-7c34720b1cad184d-3c3612ce.md",
+ "json": "graph/fact/3c/fact-7c34720b1cad184d-3c3612ce.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/3c/fact-7c34720b1cad184d-3c3612ce.json",
+ "aliases": [],
+ "record": {
+  "about": "organization:olehealth.org",
+  "evidence_status": "verified_primary_record",
+  "id": "fact:7c34720b1cad184d",
+  "locator": "round2/05-form700 lane F4 extraction of 19 filing PDFs, 2016-2024",
+  "name": "Pedroza's own Form 700 Schedule C entries (all marked spouse's income) document Brenda Pedroza's OLE employment: hired December 2016 as the OLE Health Foundatio",
+  "observed_at": "2026-11-11T07:35:00.000Z",
+  "predicate": "brenda_pedroza_employment",
+  "provenance": [
+   {
+    "locator": "records/fact:7c34720b1cad184d",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:7c34720b1cad184d",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "source_date": "2016-12-01",
+  "source_ids": [
+   "page:https://form700search.fppc.ca.gov/"
+  ],
+  "source_versions": {
+   "archive-v8": "sha256:7eaa39533e7763d80a9bbc9a798a78d79efc7b6f4e77570a8717e1943e4d94b6",
+   "build-v9": "sha256:7eaa39533e7763d80a9bbc9a798a78d79efc7b6f4e77570a8717e1943e4d94b6"
+  },
+  "src": "page:https://form700search.fppc.ca.gov/",
+  "subject": "organization:olehealth.org",
+  "text": "Pedroza's own Form 700 Schedule C entries (all marked spouse's income) document Brenda Pedroza's OLE employment: hired December 2016 as the OLE Health Foundation's Giving Manager ($10,001-$100,000 band); OLE Health Giving Manager 2017; Major Gifts Officer 2018; OVER $100,000 from the 2019 Annual onward; Director of Philanthropy, OVER $100,000, in the 2020-2024 statements. Exact salary is not public; bands and the start date are documented. The board seat was Pedroza's own: Clinic Ole/OLE Director through September 27, 2016, $0 compensation every year.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:olehealth.org",
+     "name": "OLE Health",
+     "path": "graph/organization/da/organization-olehealth-org-da4f382b.json",
+     "edge_id": "edge:fec0932f24a855dcaec8f3615ec1e0f9a6b1ab0026db5fb974d73b35b2e46209",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:0e741ae072d1ef081ab5a7fc332c5b4203aa2fddf6d61642b50b9a8170846c0a",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:7eaa39533e7763d80a9bbc9a798a78d79efc7b6f4e77570a8717e1943e4d94b6",
+     "name": "Source content 7eaa39533e77",
+     "path": "graph/source_content/c7/sha256-7eaa39533e7763d80a9bbc9a798a78d79efc7b6f4e77570a8717e-c7067f9f.json",
+     "edge_id": "edge:aeaeb520bfeb064b5dd333f6cf2ee259e8058009d3fa00e59641d41d48d949b7",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "page:https://form700search.fppc.ca.gov/",
+     "name": "Politics",
+     "path": "graph/web_page/page-https-form700search-fppc-ca-gov-27cb1248.json",
+     "edge_id": "edge:843f60e9c8f2fd0426dc08b16ab76db944a1728d4b0ccef6ee5a909b650c6b52",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:fd6cf708d5c0acbe63f1f96629a10594efd0ed0568bd65701ee3150525847bcb",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

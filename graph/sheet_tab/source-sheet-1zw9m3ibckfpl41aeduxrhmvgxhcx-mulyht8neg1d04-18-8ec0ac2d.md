@@ -1,0 +1,235 @@
+# Pedroza dossier
+
+`source:sheet:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446` · type `sheet_tab` · [JSON](source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.json)
+
+## Record
+
+- **id**: source:sheet:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446
+- **type**: sheet_tab
+- **name**: Pedroza dossier
+- **title**: Pedroza dossier
+- **complete_values**: `true`
+- **gid**: `184955446`
+- **grid_columns**: `26`
+- **grid_rows**: `1000`
+- **observed_at**: 2026-11-13T18:45:55.080Z
+- **parent_source**: source:workbook:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04
+- **provider_value_render**: UNFORMATTED_VALUE
+- **row_bound**: `265`
+- **source_values_fingerprint**: 4be1ffe0dc1de836df280d2a338ef205d6e4a2b1b6286694367c31c6e4649ab1
+- **url**: https://docs.google.com/spreadsheets/d/1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04/edit#gid=184955446
+- **visibility**: public
+- **workbook_id**: 1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04
+
+## Links out (this → other)
+
+**in_case** (1)
+
+- [Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph](../graph/pedroza-graph-4dca0885.md) `pedroza-graph`
+
+
+## Links in (other → this)
+
+**sourced_from** (265, first 200 listed)
+
+- [Vinedos & Walt Ranch](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-100) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:100`
+- [Vinedos & Walt Ranch](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-101) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:101`
+- [Waste — UVWMA / UVDS](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-102) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:102`
+- [Waste — UVWMA / UVDS](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-103) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:103`
+- [Waste — UVWMA / UVDS](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-104) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:104`
+- [Waste — UVWMA / UVDS](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-105) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:105`
+- [Waste — UVWMA / UVDS](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-106) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:106`
+- [Waste — UVWMA / UVDS](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-107) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:107`
+- [Waste — UVWMA / UVDS](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-108) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:108`
+- [Waste — UVWMA / UVDS](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-109) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:109`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-10) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:10`
+- [Waste — UVWMA / UVDS](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-110) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:110`
+- [Waste — UVWMA / UVDS](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-111) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:111`
+- [Waste — UVWMA / UVDS](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-112) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:112`
+- [Airport](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-113) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:113`
+- [Airport](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-114) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:114`
+- [Airport](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-115) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:115`
+- [Airport](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-116) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:116`
+- [Airport](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-117) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:117`
+- [Airport](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-118) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:118`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-119) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:119`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-11) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:11`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-120) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:120`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-121) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:121`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-122) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:122`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-123) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:123`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-124) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:124`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-125) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:125`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-126) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:126`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-127) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:127`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-128) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:128`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-129) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:129`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-12) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:12`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-130) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:130`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-131) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:131`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-132) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:132`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-133) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:133`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-134) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:134`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-135) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:135`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-136) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:136`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-137) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:137`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-138) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:138`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-139) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:139`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-13) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:13`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-140) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:140`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-141) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:141`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-142) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:142`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-143) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:143`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-144) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:144`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-145) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:145`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-146) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:146`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-147) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:147`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-148) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:148`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-149) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:149`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-14) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:14`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-150) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:150`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-151) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:151`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-152) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:152`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-153) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:153`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-154) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:154`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-155) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:155`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-156) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:156`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-157) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:157`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-158) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:158`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-159) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:159`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-15) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:15`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-160) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:160`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-161) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:161`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-162) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:162`
+- [Money — donations & finance](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-163) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:163`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-164) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:164`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-165) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:165`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-166) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:166`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-167) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:167`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-168) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:168`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-169) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:169`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-16) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:16`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-170) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:170`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-171) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:171`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-172) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:172`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-173) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:173`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-174) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:174`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-175) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:175`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-176) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:176`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-177) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:177`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-178) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:178`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-179) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:179`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-17) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:17`
+- [Cases — FPPC & federal](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-180) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:180`
+- [Senate race & recall](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-181) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:181`
+- [Senate race & recall](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-182) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:182`
+- [Senate race & recall](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-183) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:183`
+- [Senate race & recall](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-184) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:184`
+- [Senate race & recall](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-185) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:185`
+- [Senate race & recall](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-186) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:186`
+- [Senate race & recall](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-187) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:187`
+- [Senate race & recall](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-188) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:188`
+- [Post-office 2025–26](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-189) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:189`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-18) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:18`
+- [Post-office 2025–26](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-190) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:190`
+- [Post-office 2025–26](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-191) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:191`
+- [Post-office 2025–26](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-192) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:192`
+- [Post-office 2025–26](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-193) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:193`
+- [Post-office 2025–26](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-194) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:194`
+- [Cyrus account](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-195) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:195`
+- [Cyrus account](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-196) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:196`
+- [Cyrus account](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-197) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:197`
+- [Cyrus account](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-198) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:198`
+- [Cyrus account](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-199) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:199`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-19) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:19`
+- [Section](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-1) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:1`
+- [Cyrus account](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-200) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:200`
+- [Cyrus account](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-201) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:201`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-202) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:202`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-203) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:203`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-204) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:204`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-205) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:205`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-206) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:206`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-207) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:207`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-208) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:208`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-209) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:209`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-20) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:20`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-210) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:210`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-211) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:211`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-212) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:212`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-213) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:213`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-214) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:214`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-215) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:215`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-216) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:216`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-217) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:217`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-218) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:218`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-219) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:219`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-21) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:21`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-220) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:220`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-221) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:221`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-222) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:222`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-223) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:223`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-224) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:224`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-225) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:225`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-226) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:226`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-227) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:227`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-228) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:228`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-229) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:229`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-22) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:22`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-230) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:230`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-231) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:231`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-232) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:232`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-233) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:233`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-234) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:234`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-235) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:235`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-236) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:236`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-237) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:237`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-238) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:238`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-239) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:239`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-23) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:23`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-240) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:240`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-241) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:241`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-242) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:242`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-243) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:243`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-244) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:244`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-245) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:245`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-246) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:246`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-247) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:247`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-248) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:248`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-249) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:249`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-24) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:24`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-250) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:250`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-251) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:251`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-252) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:252`
+- [Gaps — not found](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-253) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:253`
+- [Water rights / reported conversation](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-254) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:254`
+- [Water rights / law](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-255) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:255`
+- [Water rights / law](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-256) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:256`
+- [Water rights / law](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-257) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:257`
+- [Water rights / law](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-258) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:258`
+- [Water rights / law](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-259) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:259`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-25) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:25`
+- [Water rights / public records](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-260) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:260`
+- [Water rights / public records](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-261) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:261`
+- [Water rights / public records](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-262) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:262`
+- [Water rights / public records](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-263) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:263`
+- [Water rights / public records](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-264) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:264`
+- [Water rights / public records](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-265) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:265`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-26) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:26`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-27) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:27`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-28) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:28`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-29) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:29`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-2) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:2`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-30) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:30`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-31) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:31`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-32) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:32`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-33) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:33`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-34) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:34`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-35) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:35`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-36) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:36`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-37) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:37`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-38) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:38`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-39) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:39`
+- [Biography & family](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-3) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:3`
+- [Offices & roles](../_sheets/source-sheet-1zw9m3ibckfpl41aeduxrhmvgxhcx-mulyht8neg1d04-18-8ec0ac2d.md#row-40) `sheetrow:1zw9M3IbckFPL41aeDUxrHmvGXHCX_muLyht8NEG1d04:184955446:40`
+

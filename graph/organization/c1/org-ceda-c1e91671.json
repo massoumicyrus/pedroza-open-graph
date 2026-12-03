@@ -1,0 +1,52 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:ceda",
+ "type": "organization",
+ "name": "California Enterprise Development Authority (CEDA)",
+ "md": "graph/organization/c1/org-ceda-c1e91671.md",
+ "json": "graph/organization/c1/org-ceda-c1e91671.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/c1/org-ceda-c1e91671.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:ceda",
+  "kind": "organization",
+  "name": "California Enterprise Development Authority (CEDA)",
+  "props": {
+   "ein": "35-2273601",
+   "notes": "ROLE ESTABLISHED (VM09 Lane A): conduit issuer of CommuniCare's $6,215,000 tax-exempt bond, issued Mar 24, 2020 (CommuniCare Schedule K FYE2021-FYE2023; CEDA's own Approved Transactions list). OLE Health assumed the same bond at the merger (OLE Schedule K FYE2024-FYE2025). CUSIP recorded 'NONEAVAIL' (private placement pattern); trustee NOT FOUND."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1676",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:sha256:cae59b78f1ae4d2a683b627b852564b799c9c95b70721c1f1953f7b3d5a231c9",
+     "name": "fact:sha256:cae59b78f1ae4d2a683b627b852564b799c9c95b70721c1f1953f7b3d5a231c9",
+     "path": "graph/fact/1a/fact-sha256-cae59b78f1ae4d2a683b627b852564b799c9c95b70721c1f-1a11e64f.json",
+     "edge_id": "edge:fc3967463dca2166f969b15ffd0cd1535f3ea9c54d13cd7a85ebaca694a21b79",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:vm16-laneA-00366",
+     "name": "abc_license_search",
+     "path": "graph/fact/45/fact-vm16-lanea-00366-45460c8b.json",
+     "edge_id": "edge:bec3a4baee807489d16517e168c5b22285217c0cfe995503a87719f134509cac",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

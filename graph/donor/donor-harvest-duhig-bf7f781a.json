@@ -1,0 +1,72 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:harvest-duhig",
+ "type": "donor",
+ "name": "Harvest Duhig",
+ "md": "graph/donor/donor-harvest-duhig-bf7f781a.md",
+ "json": "graph/donor/donor-harvest-duhig-bf7f781a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-harvest-duhig-bf7f781a.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:harvest-duhig",
+  "kind": "donor",
+  "name": "Harvest Duhig",
+  "props": {
+   "note": "Senate committee donor (may duplicate a county donor object if name slug differs — reconciled in lanes pass)",
+   "occupation_employer": "FARMER/WINEMAKER / HARVEST DUHIG"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:880",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:6b22fa89d807efe98b160ecdd3a314dcc67c1a00033902dee43e7a8f8911098d",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:c9fb6e1fa099b38244d9bd65fc7db3f5182ab41fc6f78aed680f94ecd44b16f5",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:F188",
+     "name": "gave_to_senate_committee_total",
+     "path": "graph/fact/b8/fact-f188-b8c0b59c.json",
+     "edge_id": "edge:16483ce223511ccb38a0516da9c0243c4ddb0290e0e82712229cf86d5860435d",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

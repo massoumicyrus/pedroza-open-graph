@@ -1,0 +1,75 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:deerpond-inc",
+ "type": "company",
+ "name": "Deerpond, Inc.",
+ "md": "graph/company/company-deerpond-inc-e5e2b6b3.md",
+ "json": "graph/company/company-deerpond-inc-e5e2b6b3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-deerpond-inc-e5e2b6b3.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:deerpond-inc",
+  "kind": "company",
+  "name": "Deerpond, Inc.",
+  "props": {
+   "_sources": [
+    "laneA",
+    "laneD"
+   ],
+   "note": "NEW. Pleaded Whitehall common-ownership affiliate (complaint para 46). Nothing else found in public sources this pass — a name with no footprint beyond the pleading"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1451",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "capital_advances_with": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:clover-flat-landfill-inc",
+     "name": "Clover Flat Landfill, Inc. (incl. Clover Flat Resource Recovery Park)",
+     "path": "graph/company/company-clover-flat-landfill-inc-361636b6.json",
+     "edge_id": "edge:b267fece0222a2949124330dd83c99611304fde650f7e7faff3be57002af5e7f",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00257",
+     "name": "abc_license_search",
+     "path": "graph/fact/40/fact-vm16-lanea-00257-40b0f2e2.json",
+     "edge_id": "edge:1eb57e139e06b163e540ce50b78431d10f966696f8fa978fcdb9ad1f0b6641c6",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "common_ownership_affiliate": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:whitehall-corporation",
+     "name": "Whitehall Corporation",
+     "path": "graph/company/company-whitehall-corporation-93523f01.json",
+     "edge_id": "edge:11def882b5fb1548a29da36f244385df6128ad88b2d2ab13cb435f56055b6b2b",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

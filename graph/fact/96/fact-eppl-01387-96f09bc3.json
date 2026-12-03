@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01387",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/96/fact-eppl-01387-96f09bc3.md",
+ "json": "graph/fact/96/fact-eppl-01387-96f09bc3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/96/fact-eppl-01387-96f09bc3.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01387",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9748",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> AP Advisors, Inc. (CA SOS 20115168, San Diego, 1998)",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:daniel-wolkensdorfer rel=officer_of dst=org:ap-advisors-inc-1998",
+  "subject": "person:daniel-wolkensdorfer",
+  "text": "officer_of -> AP Advisors, Inc. (CA SOS 20115168, San Diego, 1998)",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01387",
+   "object": "officer_of -> AP Advisors, Inc. (CA SOS 20115168, San Diego, 1998)",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:daniel-wolkensdorfer rel=officer_of dst=org:ap-advisors-inc-1998",
+   "subject": "person:daniel-wolkensdorfer"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:daniel-wolkensdorfer",
+     "name": "Daniel Wolkensdorfer",
+     "path": "graph/person/4b/person-daniel-wolkensdorfer-4b7139cb.json",
+     "edge_id": "edge:0bdf42ae583f86826bea2b4839ba64bd78a2f59ded3ec9e844e606acb91559d9",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

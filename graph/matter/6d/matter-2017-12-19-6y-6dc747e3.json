@@ -1,0 +1,125 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-12-19-6Y",
+ "type": "matter",
+ "name": "matter:2017-12-19-6Y",
+ "md": "graph/matter/6d/matter-2017-12-19-6y-6dc747e3.md",
+ "json": "graph/matter/6d/matter-2017-12-19-6y-6dc747e3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/6d/matter-2017-12-19-6y-6dc747e3.json",
+ "aliases": [
+  "matter:2017-12-19-6y-3349d708"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-12-19-6Y",
+  "kind": "matter",
+  "name": "matter:2017-12-19-6Y",
+  "props": {
+   "body": "lane2-bos-2017-2018.jsonl",
+   "date": "2017-12-19",
+   "file": "6Y",
+   "merged_alias_ids": [
+    "matter:2017-12-19-6y-3349d708"
+   ],
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=44883"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:4622",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:269a74e6768ccdeb782242e9ed5b7776b0fbe88ce63a7bdfa67c33e1d78dc634",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-02284",
+     "name": "board_action_recorded",
+     "path": "graph/fact/6e/fact-r2evote-02284-6e7d3f3d.json",
+     "edge_id": "edge:4ca02d4eb80594e978b8b2c2d7fc1b8ac6f2ac82cf0695e8a854f4196f5893c1",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-02285",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/81/fact-r2evote-02285-81948e7e.json",
+     "edge_id": "edge:f71af223c8e1acf4ff84f5c687017042cab15e968de49682844a63aa2414e5eb",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:5ffd3de23a102c2538b840ae773ea47f11b0e9ff328bd05ea724f3f153d6d2a9",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:c3259dbf9c95a6b4052f5639ac1124230ce05d5a8fadd8d4bd3ece2c6c967af1",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:36bacc702c6d820f97b932f2e1851892f73871a58f5b2ab0a2447dd918e09101",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:01a7fc3dd4ee60e02787ad0ede462374b8e3c15a8510f3a1c89dbc0a3d85d8ec",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

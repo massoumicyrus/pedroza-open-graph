@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01658",
+ "type": "fact",
+ "name": "schedule_A_line",
+ "md": "graph/fact/bc/fact-emny-01658-bc993815.md",
+ "json": "graph/fact/bc/fact-emny-01658-bc993815.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/bc/fact-emny-01658-bc993815.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01658",
+  "name": "schedule_A_line",
+  "observed_at": "2022-09-14",
+  "predicate": "schedule_A_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4460",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Young Building LLC(Jim Keller) | $5000.0 | Tran_ID INC17 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | napa-residents_460_2022.xlsx period Young Building LLC(Jim Keller) Sch A Tran_ID INC17",
+  "subject": "committee:1454118",
+  "text": "Young Building LLC(Jim Keller) | $5000.0 | Tran_ID INC17 |",
+  "type": "fact",
+  "value": {
+   "date": "2022-09-14",
+   "grade": "PRIMARY",
+   "id": "EMNY-01658",
+   "object": "Young Building LLC(Jim Keller) | $5000.0 | Tran_ID INC17 |",
+   "predicate": "schedule_A_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | napa-residents_460_2022.xlsx period Young Building LLC(Jim Keller) Sch A Tran_ID INC17",
+   "subject": "committee:1454118"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1454118",
+     "name": "committee:1454118",
+     "path": "graph/committee/committee-1454118-ff3103fa.json",
+     "edge_id": "edge:fc69689132f3198cf464698630bb8c2f31820b19cb8e69b217e5553be66161d5",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

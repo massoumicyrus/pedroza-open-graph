@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0021",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/43/fact-ep-f0021-43b6aa8c.md",
+ "json": "graph/fact/43/fact-ep-f0021-43b6aa8c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/43/fact-ep-f0021-43b6aa8c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0021",
+  "name": "press_story_published",
+  "observed_at": "2018-12-04",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10191",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "County of Napa (news release) published 'Pedroza elected President, Latino Caucus of California Counties' (2018-12-04)",
+  "src": "https://www.countyofnapa.org/CivicAlerts.asp?AID=57&ARC=91 | MASTER-stories.tsv S011; Topic: Professional role (non-probe)",
+  "subject": "ENT-PERSON-PEDROZA",
+  "text": "County of Napa (news release) published 'Pedroza elected President, Latino Caucus of California Counties' (2018-12-04)",
+  "type": "fact",
+  "value": {
+   "date": "2018-12-04",
+   "grade": "SOURCED",
+   "id": "EP-F0021",
+   "object": "County of Napa (news release) published 'Pedroza elected President, Latino Caucus of California Counties' (2018-12-04)",
+   "predicate": "press_story_published",
+   "source": "https://www.countyofnapa.org/CivicAlerts.asp?AID=57&ARC=91 | MASTER-stories.tsv S011; Topic: Professional role (non-probe)",
+   "subject": "person:alfredo-pedroza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:041b33b377d8f805ae2a2101d6b636305f05c3b4ce58ec0e7deb5a72b134f31e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

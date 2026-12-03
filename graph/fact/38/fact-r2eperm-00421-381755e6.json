@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00421",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/38/fact-r2eperm-00421-381755e6.md",
+ "json": "graph/fact/38/fact-r2eperm-00421-381755e6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/38/fact-r2eperm-00421-381755e6.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00421",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13069",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 9C-4 DOWDELL LANE; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 22 ACRES; geometry calc_acres 20.80442105; crop GRAPE, WINE; location 729 DOWDELL LANE; permit_num_site_id 28005019C-4; pk_permit 1303504; pk_site_id 14829234; version rows in service for this site: 20",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='9C-4' (latest of 20 version rows, live fetch 2026-11-16)",
+  "subject": "site:9C-4-DOWDELL-LANE",
+  "text": "site 9C-4 DOWDELL LANE; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 22 ACRES; geometry calc_acres 20.80442105; crop GRAPE, WINE; location 729 DOWDELL LANE; permit_num_site_id 28005019C-4; pk_permit 1303504; pk_site_id 14829234; version rows in service for this site: 20",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00421",
+   "object": "site 9C-4 DOWDELL LANE; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2026; status Issued; version 9; effective 2026-12-30; expiry 2026-12-31; reported size 22 ACRES; geometry calc_acres 20.80442105; crop GRAPE, WINE; location 729 DOWDELL LANE; permit_num_site_id 28005019C-4; pk_permit 1303504; pk_site_id 14829234; version rows in service for this site: 20",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='9C-4' (latest of 20 version rows, live fetch 2026-11-16)",
+   "subject": "site:9C-4-DOWDELL-LANE"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:9C-4-DOWDELL-LANE",
+     "name": "site:9C-4-DOWDELL-LANE",
+     "path": "graph/site/site-9c-4-dowdell-lane-45be8f64.json",
+     "edge_id": "edge:2b384c444e7b1827adcc1d35ff918ea80a4c0e8d954bb7574fd7b72adb0531f1",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

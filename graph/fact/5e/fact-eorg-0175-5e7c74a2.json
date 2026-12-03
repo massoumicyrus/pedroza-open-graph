@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0175",
+ "type": "fact",
+ "name": "entity_number",
+ "md": "graph/fact/5e/fact-eorg-0175-5e7c74a2.md",
+ "json": "graph/fact/5e/fact-eorg-0175-5e7c74a2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5e/fact-eorg-0175-5e7c74a2.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0175",
+  "name": "entity_number",
+  "observed_at": "1999-01-01",
+  "predicate": "entity_number",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4785",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "199900110126",
+  "src": "https://www.bizapedia.com/mer-et-soleil-llc.html | objects.jsonl id=company:mer-et-soleil props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:mer-et-soleil",
+  "text": "199900110126",
+  "type": "fact",
+  "value": {
+   "date": "1999-01-01",
+   "grade": "LEAD",
+   "id": "EORG-0175",
+   "object": "199900110126",
+   "predicate": "entity_number",
+   "source": "https://www.bizapedia.com/mer-et-soleil-llc.html | objects.jsonl id=company:mer-et-soleil props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:mer-et-soleil"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:mer-et-soleil",
+     "name": "Mer et Soleil",
+     "path": "graph/company/company-mer-et-soleil-eb277102.json",
+     "edge_id": "edge:2dd0cf97340a40d50fd8fa466b4c49b0e6a7fffe0369ec82a0edb36cf57f3d2b",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

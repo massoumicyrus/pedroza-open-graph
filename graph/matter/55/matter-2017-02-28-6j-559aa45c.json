@@ -1,0 +1,125 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-02-28-6J",
+ "type": "matter",
+ "name": "matter:2017-02-28-6J",
+ "md": "graph/matter/55/matter-2017-02-28-6j-559aa45c.md",
+ "json": "graph/matter/55/matter-2017-02-28-6j-559aa45c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/55/matter-2017-02-28-6j-559aa45c.json",
+ "aliases": [
+  "dec-2017-02-28-napa-6j",
+  "matter:2017-02-28-6j-e1bf2f7a"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-02-28-6J",
+  "kind": "matter",
+  "name": "matter:2017-02-28-6J",
+  "props": {
+   "action": "consent calendar, passed as block, no individual vote recorded",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [
+    "Human Services",
+    "OLE Health",
+    "Federally Qualified Health"
+   ],
+   "body": "Napa County Board of Supervisors",
+   "competition": "not_stated_in_record",
+   "date": "2017-02-28",
+   "disposition_basis": "no individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "6J",
+   "flags": [],
+   "linked_entities": [
+    "OLE Health"
+   ],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2017-02-28-napa-6j",
+    "matter:2017-02-28-6j-e1bf2f7a"
+   ],
+   "mover": "",
+   "notes": "block motion: moved by Brad Wagenknecht, seconded by Belia Ramos, to approve consent items as amended — passed 4-0",
+   "pedroza_disposition": "not_recorded",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=41656",
+   "vote_tally": "4-0",
+   "why_included": [
+    "linked_entity:OLE Health"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:3991",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:645eed8a449b9ceee12aca1802d632dce9c8d42793840ce986a00cfa29e19616",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00962",
+     "name": "board_action_recorded",
+     "path": "graph/fact/27/fact-r2evote-00962-274875c1.json",
+     "edge_id": "edge:94648467ff65654783d4000cda7791b2ddb88eddf3e5653b3630abd740613312",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00963",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/d8/fact-r2evote-00963-d884db80.json",
+     "edge_id": "edge:0456e6339710d7bb99b93f97b31d23c65fb3e79534118bb6dfd2d957baefe36e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:dddf536af92c0f12f0e33068096d6683039629da6e4c4ebe5f6a19b8b38e76f8",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:ramos",
+     "name": "person:ramos",
+     "path": "graph/person/cb/person-ramos-cb63936e.json",
+     "edge_id": "edge:fd040da3cfacece3c7887a52b8de389a2d36ab9e05fd78abdb582b6cc89455df",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

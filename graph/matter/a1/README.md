@@ -1,0 +1,57 @@
+# matter, group a1
+
+53 objects.
+
+- [1:30 PM](matter-2020-03-10-9g-4e50fd44-a15a1e5b.md) `matter:2020-03-10-9g-4e50fd44`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2017-08-01-9a-f18358ff-a18282ee.md) `matter:2017-08-01-9a-f18358ff`
+- [Approval of the City Council Meeting Minutes](matter-2014-10-21-hist-11453-cf5d7173-a1562b55.md) `matter:2014-10-21-hist-11453-cf5d7173`
+- [Approve a Budget Amendment to complete the buildout of two replacement mechanic service trucks; waive competitive bidding requirements for specialized equipment](matter-2024-05-21-24-881-a7b368fd-a1516753.md) `matter:2024-05-21-24-881-a7b368fd`
+- [Auditor-Controller requests the Board to accept, and instruct the Clerk of the Board to file, the internal audit report for the internal control review over Nap](matter-2021-12-14-21-1259-68d1ad38-a158b991.md) `matter:2021-12-14-21-1259-68d1ad38`
+- [Authorization to close the Animal Shelter on Thursday, December 19, 2024, from 3:30 p.m. to 5:00 p.m. to hold an all-hands meeting and recognition of staff, vol](matter-2024-12-03-24-2008-d2389c9c-a1fab7e3.md) `matter:2024-12-03-24-2008-d2389c9c`
+- [BottleRock Festival Update](matter-2013-05-21-hist-8808-36072d6e-a1e85c4d.md) `matter:2013-05-21-hist-8808-36072d6e`
+- [Chief Information Officer requests approval of and authorization for the](matter-2016-06-07-6q-0a73f2fa-a13803c8.md) `matter:2016-06-07-6q-0a73f2fa`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (One case) Closed ](matter-2017-08-22-15c-4b751d70-a1d60400.md) `matter:2017-08-22-15c-4b751d70`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Napa County vs. Caymus Vineyards, et al. Napa County S](matter-2015-03-03-15a-3ca8fcb7-a1ea417a.md) `matter:2015-03-03-15a-3ca8fcb7`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2020-04-14-15a-15df5e86-a13e6567.md) `matter:2020-04-14-15a-15df5e86`
+- [County Executive Officer requests the Board accept the Annual Report of fees waived by various County departments during FY 2022-2023.](matter-2023-09-26-23-1489-0912a63b-a11bd0ad.md) `matter:2023-09-26-23-1489-0912a63b`
+- [County Executive Officer requests three (3) appointments to serve on the Mental Health Board with the terms of office to commence immediately.Name (Residing Dis](matter-2015-11-03-6q-13c9e57f-a178e2a5.md) `matter:2015-11-03-6q-13c9e57f`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to terminate Agreement No. 210017B and Agreement No. 21](matter-2023-08-08-23-0882-d31c09e6-a10d63b1.md) `matter:2023-08-08-23-0882-d31c09e6`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No.](matter-2015-04-07-6d-ade11dec-a17d734d.md) `matter:2015-04-07-6d-ade11dec`
+- [Director of Human Resources requests approval of and authorization for the Chair to sign Agreement No. 230175B with Ralph Andersen & Associates with a maximum a](matter-2023-12-19-23-2014-8733e276-a1da8795.md) `matter:2023-12-19-23-2014-8733e276`
+- [Director of Public works request the following actions for the “South Napa Shelter Wattstopper Lighting Controls Replacement Project”, PW 22-32: 1. Creation of ](matter-2022-08-23-22-1602-8cef43c6-a15d735b.md) `matter:2022-08-23-22-1602-8cef43c6`
+- [Director of Public Works requests acceptance of a donation in the amount of $1,023.43 from Pet Food Express and approval for the Chair to sign a letter of appre](matter-2018-08-28-6q-a5b8d242-a199ffbe.md) `matter:2018-08-28-6q-a5b8d242`
+- [Director of Public Works requests adoption of a resolution authorizing the following related to the County owned property located at 1407/1435 N. Oak St. in Cal](matter-2019-01-29-10b-d7276dd6-a119a15b.md) `matter:2019-01-29-10b-d7276dd6`
+- [Director of Public Works requests adoption of a resolution certifying to the State Department of Transportation, the total mileage of Napa County maintained roa](matter-2020-05-19-6s-49a1f58a-a17c6f10.md) `matter:2020-05-19-6s-49a1f58a`
+- [Director of Public Works requests adoption of and authorization for the Chair to sign a resolution establishing no parking restrictions as follows: 1. No Parkin](matter-2021-08-10-21-686-188a8a04-a1a9052d.md) `matter:2021-08-10-21-686-188a8a04`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-11-22-6l-1aff29eb-a1454e3f.md) `matter:2016-11-22-6l-1aff29eb`
+- [Director of Public Works requests approval of and authorization for the Chair to sign the following Agreements for the term November 1, 2023 though October 31, ](matter-2023-10-17-23-1721-168c7bbe-a1a7a383.md) `matter:2023-10-17-23-1721-168c7bbe`
+- [Director of Public Works requests award of the contract for the “Steele Canyon 6.4 Slide Repair Project”, RDS 23-27 to Rehak General Engineering, Inc. of Auberr](matter-2023-06-27-23-1028-d755c062-a1e85204.md) `matter:2023-06-27-23-1028-d755c062`
+- [District Attorney requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 200141B with Romeo C. Blanquera, CPA, INC. to in](matter-2022-09-13-22-1658-5c3dcfc3-a137b99b.md) `matter:2022-09-13-22-1658-5c3dcfc3`
+- [Interim County Executive Officer requests the reappointment of Patrick Nayrolles to serve on the Unincorporated Napa Valley Tourism Improvement District (NVTID)](matter-2023-07-18-23-1214-07830293-a13052bb.md) `matter:2023-07-18-23-1214-07830293`
+- [matter:2015-01-06-6a-0ccc3661](matter-2015-01-06-6a-0ccc3661-a16b4fd6.md) `matter:2015-01-06-6a-0ccc3661`
+- [matter:2015-05-05-11D](matter-2015-05-05-11d-a1c48b49.md) `matter:2015-05-05-11D`
+- [matter:2016-10-04-9F](matter-2016-10-04-9f-a12cd1e1.md) `matter:2016-10-04-9F`
+- [matter:2017-02-28-6S](matter-2017-02-28-6s-a1f5a764.md) `matter:2017-02-28-6S`
+- [matter:2017-03-07-9G](matter-2017-03-07-9g-a1ce07cd.md) `matter:2017-03-07-9G`
+- [matter:2017-06-06-6V](matter-2017-06-06-6v-a1e028ce.md) `matter:2017-06-06-6V`
+- [matter:2017-06-20-6L](matter-2017-06-20-6l-a192faeb.md) `matter:2017-06-20-6L`
+- [matter:2017-12-05-9D](matter-2017-12-05-9d-a1ec6466.md) `matter:2017-12-05-9D`
+- [matter:2018-04-24-6R](matter-2018-04-24-6r-a195b831.md) `matter:2018-04-24-6R`
+- [matter:2018-09-18-6B](matter-2018-09-18-6b-a1ffc954.md) `matter:2018-09-18-6B`
+- [matter:2018-10-23-6f-b97c429c](matter-2018-10-23-6f-b97c429c-a12daa06.md) `matter:2018-10-23-6f-b97c429c`
+- [matter:2018-10-30-6L](matter-2018-10-30-6l-a1178668.md) `matter:2018-10-30-6L`
+- [matter:2019-05-21-6Z](matter-2019-05-21-6z-a1a5df20.md) `matter:2019-05-21-6Z`
+- [matter:2019-08-27-6I](matter-2019-08-27-6i-a147b5e9.md) `matter:2019-08-27-6I`
+- [matter:2019-09-24-6D](matter-2019-09-24-6d-a16c858d.md) `matter:2019-09-24-6D`
+- [matter:2019-10-08-6I](matter-2019-10-08-6i-a1943cb9.md) `matter:2019-10-08-6I`
+- [matter:2020-08-18-6H](matter-2020-08-18-6h-a1c0b44b.md) `matter:2020-08-18-6H`
+- [matter:2020-11-17-6H](matter-2020-11-17-6h-a16b3dd1.md) `matter:2020-11-17-6H`
+- [matter:2021-12-07-](matter-2021-12-07-a117f431.md) `matter:2021-12-07-`
+- [matter:2023-08-08-23-1346](matter-2023-08-08-23-1346-a165fbe8.md) `matter:2023-08-08-23-1346`
+- [matter:2024-05-21-24-666-16d05360](matter-2024-05-21-24-666-16d05360-a1176c1e.md) `matter:2024-05-21-24-666-16d05360`
+- [November 19, December 3, and December 17, 2013 City Council Meeting Minutes](matter-2014-01-21-hist-9937-cfc01e17-a1d44f55.md) `matter:2014-01-21-hist-9937-cfc01e17`
+- [Presentation of a Proclamation recognizing March 2024 as “Red Cross Month” in Napa County. (No Fiscal Impact)](matter-2024-03-26-24-413-af17f026-a13c420d.md) `matter:2024-03-26-24-413-af17f026`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957) Title: County Executive Officer The Board having met and deliberated on the matter in closed session](matter-2017-10-24-15f-55b11a04-a11b73b7.md) `matter:2017-10-24-15f-55b11a04`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Meeting Minutes).](matter-2019-01-15-9b-9c8df733-a1771972.md) `matter:2019-01-15-9b-9c8df733`
+- [Report on Water Quality Relative to Public Health Goals](matter-2013-07-23-hist-8841-85eb49c0-a19e4d04.md) `matter:2013-07-23-hist-8841-85eb49c0`
+- [SET MATTER 9:30 AM - 5 Minutes Auditor-Controller requests authorization to carry forward estimated Fiscal Year 2020-21 remaining budget and related contract en](matter-2021-06-22-21-565-79b824f7-a124556b.md) `matter:2021-06-22-21-565-79b824f7`

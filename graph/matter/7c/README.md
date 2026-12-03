@@ -1,0 +1,50 @@
+# matter, group 7c
+
+46 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (please see Special 8:00 AM BOS Meeting Minutes).](matter-2019-03-26-9a-9fe4e218-7c67e817.md) `matter:2019-03-26-9a-9fe4e218`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2017-03-07-9c-07596e4b-7c104cd6.md) `matter:2017-03-07-9c-07596e4b`
+- [Acting Director of Human Resources to introduce new County employees. Interim County Human Resources Director Karen Taylor introduced newly hired employees.](matter-2018-09-11-4c-9893cf06-7cf6167c.md) `matter:2018-09-11-4c-9893cf06`
+- [Adopt a Resolution establishing the Fiscal Year 2024-25 appropriation limit and revenues subject to the limit for the Napa Berryessa Resort Improvement District](matter-2024-09-24-24-1474-8b4a7f14-7ca51e7e.md) `matter:2024-09-24-24-1474-8b4a7f14`
+- [Approve a Budget Amendment to increase Silverado Community Services District (SCSD) appropriations for sidewalk repair and landscaping. (Fiscal Impact: $40,000,](matter-2024-03-12-24-380-b776e1ec-7cbe9a39.md) `matter:2024-03-12-24-380-b776e1ec`
+- [Clerk of the Board requests approval of minutes from the July 12, 2022 and July 15, 2022 regular and special meetings.](matter-2022-07-26-22-1443-d43e476e-7c491394.md) `matter:2022-07-26-22-1443-d43e476e`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2): Claims of Minh C. T](matter-2023-03-30-23-0567-08b0b683-7cd9af1c.md) `matter:2023-03-30-23-0567-08b0b683`
+- [County Counsel requests adoption of a resolution amending provisions of the Napa County Policy Manual, in Part 1, Sections 8 and 8B, effective as of November 3,](matter-2015-11-03-6i-e56db5e4-7cec0293.md) `matter:2015-11-03-6i-e56db5e4`
+- [County Counsel requests approval of and authorization for the](matter-2016-12-06-6j-db52ece8-7caab32a.md) `matter:2016-12-06-6j-db52ece8`
+- [County Executive Officer and Auditor-Controller request the following: 1. Establish a Special Revenue Fund for the Deferred Compensation Board of Control; and 2](matter-2018-06-19-6ii-2d38ab23-7cb969b6.md) `matter:2018-06-19-6ii-2d38ab23`
+- [County Executive Officer requests discussion and possible action regarding the appointment of members of the Board of Supervisors to various committees, commiss](matter-2020-01-07-10d-29382a24-7cd7390c.md) `matter:2020-01-07-10d-29382a24`
+- [County Executive Officer requests the following actions regarding the Napa County Commission on Aging: 1 . Appointment of the following applicant with the term ](matter-2017-11-14-6n-a1138f17-7c463ea2.md) `matter:2017-11-14-6n-a1138f17`
+- [County Executive Officer will provide an update on the impacts on County revenue due to the COVID-19 pandemic, the Hennessey Fire, and the Glass Fire, and reque](matter-2020-10-20-10c-ff27f174-7c50b2bd.md) `matter:2020-10-20-10c-ff27f174`
+- [County Executive Officer/Director of Emergency Services requests the establishment of capital assets in the amount of $328,379 for the purchase of four (4) Mobi](matter-2021-08-10-21-752-b76febe8-7c6f1baa.md) `matter:2021-08-10-21-752-b76febe8`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 180221B with J](matter-2023-06-06-23-0606-d964f362-7c0d3e3e.md) `matter:2023-06-06-23-0606-d964f362`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No.](matter-2015-05-19-6h-f3d38755-7ca5368a.md) `matter:2015-05-19-6h-f3d38755`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 7 to Agreement No.](matter-2015-05-12-6a-ce6f557c-7c0d2cc5.md) `matter:2015-05-12-6a-ce6f557c`
+- [Director of Human Resources requests adoption of a Resolution amending the Table and Index of Classes to reflect a salary increase for members of the Board of S](matter-2021-09-14-21-845-b03806aa-7cc7c77f.md) `matter:2021-09-14-21-845-b03806aa`
+- [Director of Human Resources requests adoption of a Resolution approving equity adjustments for certain classifications in the SEIU Napa Association of Public Em](matter-2022-07-12-22-1347-1439e971-7c66850e.md) `matter:2022-07-12-22-1347-1439e971`
+- [Director of Human Resources requests adoption of a Resolution approving the Memoranda of Understanding (MOU) for the Deputy Sheriff’s Association Law Enforcemen](matter-2023-12-19-23-2023-caf88252-7c310425.md) `matter:2023-12-19-23-2023-caf88252`
+- [Director of Planning, Building and Environmental Services and County Fire Chief request adoption of a resolution approving the Napa County Road and Street Stand](matter-2016-11-22-6i-0a55b975-7cf82fb5.md) `matter:2016-11-22-6i-0a55b975`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the](matter-2016-01-12-6e-94899ab2-7c54bde1.md) `matter:2016-01-12-6e-94899ab2`
+- [Director of Public Works requests award of the contract for the "Napa County Department of Corrections Supply and Exhaust Vent Replacement Project", PW 13- 12, ](matter-2015-04-14-6c-09998d7c-7c3ca590.md) `matter:2015-04-14-6c-09998d7c`
+- [Director of Public Works requests the Board accept a report on Space License Agreements and Lease Agreements executed by the County Executive Officer during the](matter-2023-07-18-23-1202-15630d3c-7c492f99.md) `matter:2023-07-18-23-1202-15630d3c`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance document with the California Office of](matter-2021-12-14-21-1262-32d6a5e7-7cf74a18.md) `matter:2021-12-14-21-1262-32d6a5e7`
+- [District Engineer requests the approval of Plans and Specifications for the Lift Station A - Sewer Collection Tank Replacement Project, LB 22-03 and authorizati](matter-2023-05-16-23-0493-68afa9ea-7c23cd8e.md) `matter:2023-05-16-23-0493-68afa9ea`
+- [District Manager requests a presentation regarding the recently completed Napa Valley Drought Contingency Plan.](matter-2023-01-10-22-2326-9322548b-7cc02670.md) `matter:2023-01-10-22-2326-9322548b`
+- [Gann Appropriation Limits for Fiscal Year 2014-15](matter-2014-08-05-hist-11288-9f84b449-7cb6b6f2.md) `matter:2014-08-05-hist-11288-9f84b449`
+- [Interim County Executive Officer requests the appointment of Judith Myers to fill a vacancy on the Napa County Housing Commission representing Affordable Housin](matter-2023-01-10-22-2314-2dc62a3b-7c4d4288.md) `matter:2023-01-10-22-2314-2dc62a3b`
+- [matter:2015-01-06-10B](matter-2015-01-06-10b-7c5eddbc.md) `matter:2015-01-06-10B`
+- [matter:2015-02-10-9C](matter-2015-02-10-9c-7c97ea0c.md) `matter:2015-02-10-9C`
+- [matter:2017-06-06-10B](matter-2017-06-06-10b-7ce9384b.md) `matter:2017-06-06-10B`
+- [matter:2017-08-15-9F](matter-2017-08-15-9f-7ced110a.md) `matter:2017-08-15-9F`
+- [matter:2017-10-24-6O](matter-2017-10-24-6o-7cdf2d4a.md) `matter:2017-10-24-6O`
+- [matter:2018-06-19-6p-7b5ba68d](matter-2018-06-19-6p-7b5ba68d-7c06e82b.md) `matter:2018-06-19-6p-7b5ba68d`
+- [matter:2019-04-09-6G](matter-2019-04-09-6g-7c4eb178.md) `matter:2019-04-09-6G`
+- [matter:2019-08-20-6HH](matter-2019-08-20-6hh-7cb6c8c3.md) `matter:2019-08-20-6HH`
+- [matter:2019-09-10-6B](matter-2019-09-10-6b-7c11e1e7.md) `matter:2019-09-10-6B`
+- [matter:2019-11-12-9B](matter-2019-11-12-9b-7c334497.md) `matter:2019-11-12-9B`
+- [matter:2020-03-17-6M](matter-2020-03-17-6m-7c54bb31.md) `matter:2020-03-17-6M`
+- [matter:2020-08-18-6S](matter-2020-08-18-6s-7c76ad6c.md) `matter:2020-08-18-6S`
+- [matter:2021-06-22-21-524-89793b1e](matter-2021-06-22-21-524-89793b1e-7ca5351c.md) `matter:2021-06-22-21-524-89793b1e`
+- [matter:2021-07-13-21-588-ed957934](matter-2021-07-13-21-588-ed957934-7c693477.md) `matter:2021-07-13-21-588-ed957934`
+- [matter:2023-06-27-23-1141-5c4ff659](matter-2023-06-27-23-1141-5c4ff659-7c6ca11e.md) `matter:2023-06-27-23-1141-5c4ff659`
+- [Presentation of a proclamation to Kris Brown, Deputy Director of Health and Human Services Comprehensive Services for Older Adults, declaring June 2019 as Elder](matter-2019-06-18-4a-401fe7de-7c36210e.md) `matter:2019-06-18-4a-401fe7de`
+- [Release $2.95 Million Redevelopment Claw-Back Reserve Funds and Transfer to the Capital Improvement Program General Fund Reserve](matter-2014-05-06-hist-10552-754e3742-7c60503c.md) `matter:2014-05-06-hist-10552-754e3742`

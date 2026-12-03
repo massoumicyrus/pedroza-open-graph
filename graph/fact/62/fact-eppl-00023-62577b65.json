@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00023",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/62/fact-eppl-00023-62577b65.md",
+ "json": "graph/fact/62/fact-eppl-00023-62577b65.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/62/fact-eppl-00023-62577b65.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00023",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8384",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "employed_by -> org:robert-keenan-winery / atlas-peak-vineyard",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:esteban-llamas rel=employed_by dst=org:robert-keenan-winery / atlas-peak-vineyard",
+  "subject": "person:esteban-llamas",
+  "text": "employed_by -> org:robert-keenan-winery / atlas-peak-vineyard",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00023",
+   "object": "employed_by -> org:robert-keenan-winery / atlas-peak-vineyard",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:esteban-llamas rel=employed_by dst=org:robert-keenan-winery / atlas-peak-vineyard",
+   "subject": "person:esteban-llamas"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:esteban-llamas",
+     "name": "Esteban Llamas",
+     "path": "graph/person/8a/person-esteban-llamas-8a1b2705.json",
+     "edge_id": "edge:88b03e9b6e4dad87e30b99453d052056307d9ed34e28d37ef81b85582845dea4",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

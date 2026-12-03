@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2ELAND-00182",
+ "type": "fact",
+ "name": "assessor_acres_live_r2",
+ "md": "graph/fact/db/fact-r2eland-00182-dbf10323.md",
+ "json": "graph/fact/db/fact-r2eland-00182-dbf10323.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/db/fact-r2eland-00182-dbf10323.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2ELAND-00182",
+  "name": "assessor_acres_live_r2",
+  "observed_at": "",
+  "predicate": "assessor_acres_live_r2",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:11126",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "67.62",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Parcels_Public/FeatureServer/0 | live query 2026-11-16, asmtwithdash=032-160-087-000, attribute acres",
+  "subject": "parcel:032-160-087",
+  "text": "67.62",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "R2ELAND-00182",
+   "object": "67.62",
+   "predicate": "assessor_acres_live_r2",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Parcels_Public/FeatureServer/0 | live query 2026-11-16, asmtwithdash=032-160-087-000, attribute acres",
+   "subject": "parcel:032-160-087"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-160-087",
+     "name": "APN 032-160-087",
+     "path": "graph/parcel/parcel-032-160-087-966e423b.json",
+     "edge_id": "edge:f60fb0faa26c05b01cd9f4c0139403d97b0e321e3a0e0d7f2519f23a39cb2294",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

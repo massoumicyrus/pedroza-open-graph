@@ -1,0 +1,48 @@
+# matter, group 1f
+
+44 objects.
+
+- [3:00 PM](matter-2020-06-16-9p-80a607df-1f0e4a3f.md) `matter:2020-06-16-9p-80a607df`
+- [Acting Director of Human Resources requests adoption of a resolution regarding an application for industrial disability retirement determining that an employee ](matter-2015-10-20-6s-02922b58-1fd563a0.md) `matter:2015-10-20-6s-02922b58`
+- [Adopt an Ordinance amending portions of Chapter 2.70.010 of the Napa County Code in order to ensure consistency among all participants of the Commission on Medi](matter-2024-01-09-24-82-b0457df0-1f8de7f5.md) `matter:2024-01-09-24-82-b0457df0`
+- [Agricultural Commissioner/Sealer of Weights & Measures requests approval of and authorization for the Chair to sign Memorandum of Understanding No. 240225B with](matter-2023-11-28-23-1857-a07b07da-1f5ead99.md) `matter:2023-11-28-23-1857-a07b07da`
+- [Approve and authorize Amendment No. 1 of Agreement No. 220022B with CJ’s Police K-9’s for canine (K-9) and K-9 handler related services. (Fiscal Impact: $75,000](matter-2024-06-25-24-727-06eaee85-1f6201e5.md) `matter:2024-06-25-24-727-06eaee85`
+- [Approve and authorize removing depreciated, obsolete, and unusable capital assets from the Sheriff’s Office inventory. (No Fiscal Impact, Discretionary)](matter-2024-10-29-24-1687-1920de32-1f9344c4.md) `matter:2024-10-29-24-1687-1920de32`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d)(2): (1 case)](matter-2019-04-23-15a-c39fd6c8-1fbb6714.md) `matter:2019-04-23-15a-c39fd6c8`
+- [County Executive Officer requests appointment of the following applicants to serve on the Napa County Commission on Aging, with the terms of office to commence ](matter-2018-07-31-6o-e7c6b3be-1f79956b.md) `matter:2018-07-31-6o-e7c6b3be`
+- [Director of Housing and Intergovernmental Affairs requests authorization of an additional $500,000 from the Affordable Housing Fund for the Workforce Proximity ](matter-2016-06-07-6u-f392f029-1fb68c62.md) `matter:2016-06-07-6u-f392f029`
+- [Director of Planning, Building and Environmental Services requests the following actions regarding the Napa County Drought and Water Shortage Task Force (DWSTF)](matter-2022-04-05-22-698-d0c6ac6a-1f042e96.md) `matter:2022-04-05-22-698-d0c6ac6a`
+- [Director of Public Works Requests approval of a Budget Adjustment for the following (4/5 vote required): 1. Creation of new Roads Capital Improvement Projects f](matter-2023-09-26-23-1579-28461464-1f63da3a.md) `matter:2023-09-26-23-1579-28461464`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-06-21-6dd-16fd5ccd-1f105341.md) `matter:2016-06-21-6dd-16fd5ccd`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-11-08-6o-ad26e17b-1fe07856.md) `matter:2016-11-08-6o-ad26e17b`
+- [Director of Public Works requests the following actions regarding the purchase of five Capital Assets (4/5 vote required): 1. Approval to establish three Capita](matter-2023-11-28-23-1919-a0ebed32-1f31b99b.md) `matter:2023-11-28-23-1919-a0ebed32`
+- [District Manager requests approval of and authorization for the Chairperson to sign the Operating Agreement for the maintenance and operation of the railroad br](matter-2021-10-05-21-887-b027abec-1f3bfe9c.md) `matter:2021-10-05-21-887-b027abec`
+- [Interim County Executive Officer requests the Board receive a report on campaign contribution limits in contests for elective county offices, discuss, and provi](matter-2023-06-27-23-0895-73aeab6d-1f4e4348.md) `matter:2023-06-27-23-0895-73aeab6d`
+- [Interim County Executive Officer, acting as Director of Emergency Services, requests the following actions regarding the Late Winter 2023 Storm Event: 1. Adopti](matter-2023-04-04-23-0586-d762e153-1fd3b833.md) `matter:2023-04-04-23-0586-d762e153`
+- [matter:2015-01-27-6H](matter-2015-01-27-6h-1f3658e9.md) `matter:2015-01-27-6H`
+- [matter:2017-02-28-6V](matter-2017-02-28-6v-1f16857d.md) `matter:2017-02-28-6V`
+- [matter:2017-05-16-6J](matter-2017-05-16-6j-1f929fac.md) `matter:2017-05-16-6J`
+- [matter:2017-08-01-6G](matter-2017-08-01-6g-1f76a403.md) `matter:2017-08-01-6G`
+- [matter:2018-03-20-11A](matter-2018-03-20-11a-1f8c849f.md) `matter:2018-03-20-11A`
+- [matter:2018-07-10-6h-9c69cc04](matter-2018-07-10-6h-9c69cc04-1fe14c4b.md) `matter:2018-07-10-6h-9c69cc04`
+- [matter:2018-08-14-6M](matter-2018-08-14-6m-1f02fbd1.md) `matter:2018-08-14-6M`
+- [matter:2019-05-07-6F](matter-2019-05-07-6f-1fb02b2f.md) `matter:2019-05-07-6F`
+- [matter:2019-10-15-6E](matter-2019-10-15-6e-1f4eabba.md) `matter:2019-10-15-6E`
+- [matter:2020-03-10-6AA](matter-2020-03-10-6aa-1fd1a132.md) `matter:2020-03-10-6AA`
+- [matter:2020-06-09-6Z](matter-2020-06-09-6z-1f4c9454.md) `matter:2020-06-09-6Z`
+- [matter:2020-06-23-6L](matter-2020-06-23-6l-1f5d168a.md) `matter:2020-06-23-6L`
+- [matter:2020-11-17-6J](matter-2020-11-17-6j-1f5ee15d.md) `matter:2020-11-17-6J`
+- [matter:2022-03-01-22-328-6e6f18f2](matter-2022-03-01-22-328-6e6f18f2-1fbf74b5.md) `matter:2022-03-01-22-328-6e6f18f2`
+- [matter:2022-04-05-22-646-8784be5e](matter-2022-04-05-22-646-8784be5e-1f019406.md) `matter:2022-04-05-22-646-8784be5e`
+- [matter:2023-07-18-23-1229-584aa98e](matter-2023-07-18-23-1229-584aa98e-1f700ad3.md) `matter:2023-07-18-23-1229-584aa98e`
+- [matter:2023-07-18-23-1255-d09dfede](matter-2023-07-18-23-1255-d09dfede-1f24c5d5.md) `matter:2023-07-18-23-1255-d09dfede`
+- [matter:2023-07-25-23-1307-36b2a9e1](matter-2023-07-25-23-1307-36b2a9e1-1f688e7c.md) `matter:2023-07-25-23-1307-36b2a9e1`
+- [matter:2023-12-19-23-1595-d8f20c80](matter-2023-12-19-23-1595-d8f20c80-1fb76fd8.md) `matter:2023-12-19-23-1595-d8f20c80`
+- [matter:2024-02-06-24-107](matter-2024-02-06-24-107-1f165bac.md) `matter:2024-02-06-24-107`
+- [Presentation of a proclamation to Kris Brown, Deputy Director-Comprehensive Services for Older Adults, for World Elder Abuse Awareness Month. Presented proclama](matter-2015-06-09-4c-df528744-1fda0104.md) `matter:2015-06-09-4c-df528744`
+- [Presentation of a proclamation to Steve Moulds, named the 2018 Grower of the Year by the Napa Valley Grapegrowers. Presented proclamation.](matter-2018-05-18-4a-cf9f5a1c-1f35332d.md) `matter:2018-05-18-4a-cf9f5a1c`
+- [Presentation of a proclamation to the Latino Heritage Month Committee declaring September 15 - October 15, 2015 as the 5th Annual Latino Heritage Month in Napa ](matter-2016-09-13-4a-09d92b99-1ff8e746.md) `matter:2016-09-13-4a-09d92b99`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Health & Human Services Closed session held. No reportable action.](matter-2017-12-19-15a-fdf89541-1f3632eb.md) `matter:2017-12-19-15a-fdf89541`
+- [PUBLIC HEARING 9:40 AM - 5 Minutes District Engineer requests the following for the Fiscal Year 2021-2022 Availability Charge: 1. Open Public Hearing to conside](matter-2021-06-08-21-309-7a05bc5c-1f9964d3.md) `matter:2021-06-08-21-309-7a05bc5c`
+- [Receive a presentation on the Emergency Medical Care Committee/Emergency Medical Services Agency. (No Fiscal Impact)](matter-2024-07-23-24-863-3979207e-1fa803a3.md) `matter:2024-07-23-24-863-3979207e`
+- [Sheriff requests approval of a Budget Transfer in Sheriff’s Coroner budget (1000-1361000) increasing appropriations by $50,000 in Salaries and Wages (51100) off](matter-2023-06-13-23-1034-d2866e45-1f8e2358.md) `matter:2023-06-13-23-1034-d2866e45`

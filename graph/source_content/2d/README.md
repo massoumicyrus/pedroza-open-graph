@@ -1,0 +1,11 @@
+# source_content, group 2d
+
+7 objects.
+
+- [Determine each identified lender's documented relationship with other Napa public projects](sha256-957458a66c31f13abf56bda1ee45c0e04f2128cc17ffe4f12d066-2da2a98d.md) `sha256:957458a66c31f13abf56bda1ee45c0e04f2128cc17ffe4f12d066336ced2d0b9`
+- [Investigate historical business identity of all sellers in the 2021 Vinedos purchase](sha256-8eb0f7094be114bfadc1a591749c6345ceaade7a3148e0445765c-2dfffb6b.md) `sha256:8eb0f7094be114bfadc1a591749c6345ceaade7a3148e0445765c7c454fb0593`
+- [Source content 2226e404743c](sha256-2226e404743ce7e0e7f7c927bbb2a1391a5fc8f0b77f81f9c1db3-2dc220b3.md) `sha256:2226e404743ce7e0e7f7c927bbb2a1391a5fc8f0b77f81f9c1db3ddb829d6f7b`
+- [Source content b92f7409e1fc](sha256-b92f7409e1fcc2dedc118bef1a0c018691fa4f6132a5b3d00dca5-2d9c1fe4.md) `sha256:b92f7409e1fcc2dedc118bef1a0c018691fa4f6132a5b3d00dca536cf5a75b6f`
+- [Source content d496db9cc774](sha256-d496db9cc7746130f1a7a50988c2e0666ce9490e329d47bbe9a26-2d717b78.md) `sha256:d496db9cc7746130f1a7a50988c2e0666ce9490e329d47bbe9a260b0c7bd293c`
+- [Source content da2133482c7a](sha256-da2133482c7ac40eaf0070bbf15fb1a1151475f305800c1c5278c-2d410ce1.md) `sha256:da2133482c7ac40eaf0070bbf15fb1a1151475f305800c1c5278c12e361de694`
+- [Source content fd3c547a5e43](sha256-fd3c547a5e43dd1b0f29aa48b8190b6223f3a7c1a7c4f6c659ebd-2da4ed4c.md) `sha256:fd3c547a5e43dd1b0f29aa48b8190b6223f3a7c1a7c4f6c659ebd53c26ef5638`

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01180",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/f0/fact-eppl-01180-f0c7019c.md",
+ "json": "graph/fact/f0/fact-eppl-01180-f0c7019c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f0/fact-eppl-01180-f0c7019c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01180",
+  "name": "officer_of",
+  "observed_at": "1961-12-22",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9541",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:marin-sanitary-service",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S1636 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/marin-sanitary-service.h",
+  "subject": "person:roger-l-williams",
+  "text": "company:marin-sanitary-service",
+  "type": "fact",
+  "value": {
+   "date": "1961-12-22",
+   "grade": "SOURCED",
+   "id": "EPPL-01180",
+   "object": "company:marin-sanitary-service",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S1636 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/marin-sanitary-service.h",
+   "subject": "person:roger-l-williams"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:roger-l-williams",
+     "name": "Roger L Williams",
+     "path": "graph/person/18/person-roger-l-williams-18e46ef8.json",
+     "edge_id": "edge:da290142eeb8611bad3a9f31925a28beab9e0756ac49fb5f368688825c2d0d17",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

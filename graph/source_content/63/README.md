@@ -1,0 +1,11 @@
+# source_content, group 63
+
+7 objects.
+
+- [Build complete donation-to-meeting-to-decision intervals using public official calendars when available](sha256-cd9449833d7c8226e132b24d9dec8572fc32bbb60aad2c581f43c-6360d4fd.md) `sha256:cd9449833d7c8226e132b24d9dec8572fc32bbb60aad2c581f43c62fd88c8228`
+- [Source content 0d2730dfcff5](sha256-0d2730dfcff5eaeb82360feac7dcc6a74fe395b6c74a079c18f88-63cc9b4c.md) `sha256:0d2730dfcff5eaeb82360feac7dcc6a74fe395b6c74a079c18f88189f06317d5`
+- [Source content 28521320f0e4](sha256-28521320f0e407b1f689c87c95078fd040eab494182e9c429a613-63136ce4.md) `sha256:28521320f0e407b1f689c87c95078fd040eab494182e9c429a613b9e20c5c7a9`
+- [Source content 3553cb6272ee](sha256-3553cb6272eeffdd41df0912b0adb7fb6892670ae9adb062d4152-63eb95de.md) `sha256:3553cb6272eeffdd41df0912b0adb7fb6892670ae9adb062d415235dfea2637e`
+- [Source content 625044e18dcb](sha256-625044e18dcbc8f6d8ba8493dd3164b1f63c508dac7123c7a7a9c-6367a0eb.md) `sha256:625044e18dcbc8f6d8ba8493dd3164b1f63c508dac7123c7a7a9cac998aa1a7f`
+- [Source content 7fcf13d7d1a4](sha256-7fcf13d7d1a4d04a3fd4f554c8df216bf17cecf3a4e8226b3be8d-634c67a8.md) `sha256:7fcf13d7d1a4d04a3fd4f554c8df216bf17cecf3a4e8226b3be8d63982e5b8fe`
+- [Source content e5f0f90ebc99](sha256-e5f0f90ebc99095fa3d10da73b341c0495f30dc98b5c325c32fb6-6342fdda.md) `sha256:e5f0f90ebc99095fa3d10da73b341c0495f30dc98b5c325c32fb67bb2f386227`

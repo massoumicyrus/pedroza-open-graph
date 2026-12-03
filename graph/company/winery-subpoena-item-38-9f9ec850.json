@@ -1,0 +1,85 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "winery-subpoena:item-38",
+ "type": "company",
+ "name": "Antinori California, Inc.",
+ "md": "graph/company/winery-subpoena-item-38-9f9ec850.md",
+ "json": "graph/company/winery-subpoena-item-38-9f9ec850.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/winery-subpoena-item-38-9f9ec850.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "winery-subpoena:item-38",
+  "kind": "company",
+  "name": "Antinori California, Inc.",
+  "props": {
+   "cluster": "phinney-antinori",
+   "confidence": "high",
+   "county_nexus": "County records sought; specific county matter (permit/vote/contract) not stated in instrument — must be established per item from county records, not inferred from naming alone",
+   "date": "2023-12-14",
+   "donor_or_financial_note": "No Schedule A line found",
+   "evidentiary_status": "primary-instrument",
+   "role_in_network": "Named in Dec 14 2023 winery subpoena to Napa County Counsel — county ordered to produce any and all documents relating to this item, Jan 1 2016–Dec 14 2023",
+   "source": "DOJ_Napa_Subponea.pdf (AO 110, USAO No. 2021R00859-160, Wed GJ 22-1), Dec 14 2023, transcription round2/02-federal/pdfs/DOJ_Napa_Subponea-transcription.txt; SHA-256 e6b941d8484c65edaa3fd580faed3fd3bf62f3ccfd1a8203365b684dac8c8297 | Napa County Form 460 Schedule A, committee 1374964, line-level pull round2/04-money/county-schedule-a-lines.tsv"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:754",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00472870",
+     "name": "CA ABC License 00472870 (ANTINORI CALIFORNIA)",
+     "path": "graph/license/56/license-abc-00472870-566eca52.json",
+     "edge_id": "edge:68459b37bc5576158acd88db2f5b097bd525dee0b77c139a0f87e242d35b7644",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-01496",
+     "name": "holds_license",
+     "path": "graph/fact/7c/fact-vm16-lanea-01496-7cfae704.json",
+     "edge_id": "edge:ff211b8604a6f45c5b584c576143372355170b3f761866dbd35ad12fbf395da4",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "names_item": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "instrument:winery-subpoena-2023-12-14",
+     "name": "instrument:winery-subpoena-2023-12-14",
+     "path": "graph/instrument/instrument-winery-subpoena-2023-12-14-f8cf4952.json",
+     "edge_id": "edge:58792a52133b6cc8d3b9aefcef642a955f7bbe3dad84c5ba6b93c4835afb81e0",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "winery-subpoena",
+     "name": "winery-subpoena",
+     "path": "graph/entity/winery-subpoena-9ca01006.json",
+     "edge_id": "edge:8480dc1f6b1af64449685ad8eaef623d85af4d6df3c41d115943222aea0776d2",
+     "evidence_status": "primary-instrument"
+    }
+   ]
+  }
+ }
+}

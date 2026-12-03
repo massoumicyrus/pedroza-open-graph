@@ -1,0 +1,97 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "mail:0:1a1d58cf8f6db623",
+ "type": "outbound_message",
+ "name": "mail:0:1a1d58cf8f6db623",
+ "md": "graph/outbound_message/mail-0-1a1d58cf8f6db623-83c24c85.md",
+ "json": "graph/outbound_message/mail-0-1a1d58cf8f6db623-83c24c85.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/outbound_message/mail-0-1a1d58cf8f6db623-83c24c85.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-13T15:35:48.000Z",
+  "attachment_metadata": [],
+  "body_ref": "sha256:49e4a14c662616a7469170a9c056e260ad091ed33a30003289d9ed14dfafcaf7",
+  "cc": "",
+  "date_note": "Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:20.874Z",
+    "previous_hash": "bdc165c54165801ab0a4048c2cd4abe8ce43b55fd934d91b8992a2c02366528f",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:50:00.920Z",
+    "previous_hash": "14550a639b053cf73b08d1c07846dbb42bed087a14046d95a132c46937720809",
+    "reason": "Reconcile current evidence dates and missing request-return edges."
+   }
+  ],
+  "id": "mail:0:1a1d58cf8f6db623",
+  "labels": [
+   "SENT"
+  ],
+  "name": "mail:0:1a1d58cf8f6db623",
+  "observed_at": null,
+  "observed_request_state": "Sent — provider message observed",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "source_id": "source:mail:0:1a1d58cf8f6db623"
+   }
+  ],
+  "provider_message_id": "1a1d58cf8f6db623",
+  "public_text": "To the City of Napa — City Clerk, Finance and Community Development records custodian:\n\nFor Napa Pipe project PL13-0091 and City Agreement C2015-220 and its amendments, please provide City-held executed developer assignment/assumption or transfer approvals, phase approvals and dates, recorded instrument references, and existing actual City fee credits, infrastructure reimbursements, and tax or revenue sharing reconciliation or payments from June 2015 through November 11, 2026. Please exclude the City–County committee, exhibit and decision memoranda series in 26-619 and identical posted agreements; identify County-only materials by reference.\n\nPlease acknowledge receipt and provide a tracking number. Please provide existing, reasonably segregable, nonexempt electronic records in the native or routinely exported format where available. Exact links to complete records are welcome. Please identify any withheld categories and the basis for withholding, and refer me to the correct custodian for records you do not hold. No fees are authorized. If a fee might apply, please give an estimate and a free electronic or inspection alternative before incurring any charge. Please omit nonpublic personal information and produce readily available records in batches where practical. This request does not seek a new report or custom programming.\n\nThank you,\nCyrus Massoumi\n[email omitted]",
+  "recipient": "clerk@cityofnapa.org",
+  "representation": "text/plain",
+  "request_id": "request:city-of-napa:PX-26",
+  "sender": "Cyrus Massoumi <[requester email]>",
+  "source_id": "source:mail:0:1a1d58cf8f6db623",
+  "subject": "California Public Records Act request PX-26 — Napa Pipe City-side assignments, phase approvals and payments",
+  "type": "outbound_message",
+  "verified_at": "2026-11-16T08:49:59.426Z",
+  "visibility": "public"
+ },
+ "out": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-26",
+     "name": "Napa Pipe City-side assignments, phase approvals and payments",
+     "path": "graph/public_records_request/request-city-of-napa-px-26-1c3397c4.json",
+     "edge_id": "edge:cbdc77516ad0e8ea65ea546b0bfcc022d2956b9917568e12b50c46041ea1b25f",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:0e863f775c4d0b05a592ea11afb3f6f819ca7b4d20dfc33793244ac3564f40e0",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:49e4a14c662616a7469170a9c056e260ad091ed33a30003289d9ed14dfafcaf7",
+     "name": "Source content 49e4a14c6626",
+     "path": "graph/source_content/95/sha256-49e4a14c662616a7469170a9c056e260ad091ed33a30003289d9e-9553e605.json",
+     "edge_id": "edge:87d5a279ed3d70e927d2f427d07f4cba20f8b0b129258a126794acaee621cca1",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

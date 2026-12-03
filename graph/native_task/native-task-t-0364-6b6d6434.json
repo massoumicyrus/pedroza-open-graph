@@ -1,0 +1,102 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "native-task:T-0364",
+ "type": "native_task",
+ "name": "Pedroza T031 | Trace waste franchise actual revenues and public payments",
+ "md": "graph/native_task/native-task-t-0364-6b6d6434.md",
+ "json": "graph/native_task/native-task-t-0364-6b6d6434.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/native_task/native-task-t-0364-6b6d6434.json",
+ "aliases": [],
+ "record": {
+  "case_snapshot_ref": "sha256:8d6647ce395cf5511ef63243384cdb712dabf3cc38c1f25644f3eaf5d91ccbe5",
+  "current_state": "open",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:25:01.877Z",
+    "previous_hash": "8400501913f2e1269a49c2f001077850f2faa1be0d78bf4fd49bf3282932a106",
+    "reason": "Reconcile current request and task evidence without changing underlying agency or native task states."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:25:44.476Z",
+    "previous_hash": "12b8bdbc4beffc49ec7ec03579cc7665b56ce76fa02b94a7b8ec1364fa139e1c",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "native-task:T-0364",
+  "name": "Pedroza T031 | Trace waste franchise actual revenues and public payments",
+  "native_id": "T-0364",
+  "owning_api": "/api/tasks/T-0364",
+  "owning_api_hash": "sha256:099a25e220258dde41db5f92cddb2b783e1bfdfad348b1381fc69b5d9dfd275d",
+  "owning_api_verified_at": "2026-11-21T02:22:12Z",
+  "provenance": [
+   {
+    "locator": "T-0364",
+    "source_id": "source:build:native-tasks"
+   }
+  ],
+  "source": "build native task API",
+  "source_state_note": "Current state and November 20 evidence verified through the owning task API.",
+  "title": "Pedroza T031 | Trace waste franchise actual revenues and public payments",
+  "type": "native_task",
+  "updated": "2026-11-21T02:22:10.765Z",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:f2771003062dc08c962c662e3098f8d48141d912c62c4da5b0710111b57a2c35",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:8d6647ce395cf5511ef63243384cdb712dabf3cc38c1f25644f3eaf5d91ccbe5",
+     "name": "Pedroza T031 | Trace waste franchise actual revenues and public payments",
+     "path": "graph/source_content/52/sha256-8d6647ce395cf5511ef63243384cdb712dabf3cc38c1f25644f3e-52dc24ff.json",
+     "edge_id": "edge:27301bc8a4e9ac0a507b8ac1c0153e5dd747a947b90fde9cd334f96b90a21166",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "has_case_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a05f8ed50aa284a55e92dca5c3ed04f736299dd929eae7eb0161616a6d2ce154",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "linked_to_native_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T031",
+     "name": "Trace waste franchise actual revenues and public payments",
+     "path": "graph/protocol_task/protocol-task-task-t031-561d97bd.json",
+     "edge_id": "edge:b67f1f07173e8ed61c761da538dc3c6f05dda6e9e9e8bedb30b4fa08498a6537",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

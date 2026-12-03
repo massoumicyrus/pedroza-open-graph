@@ -1,0 +1,87 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G021",
+ "type": "proposed_evidence_acquisition",
+ "name": "Debt forgiveness and enforcement settlements",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g021-4d926be0.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g021-4d926be0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g021-4d926be0.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County collections / Treasurer",
+  "domain": "Benefit allocation",
+  "id": "acquisition:G021",
+  "name": "Debt forgiveness and enforcement settlements",
+  "priority_as_reported": "P2",
+  "proposal_ref": "sha256:23fe2ccd3c88733e9e61990e1850dfb856ad7153af3a0e96fdb314f4993dd36e",
+  "provenance": [
+   {
+    "locator": "acquisitions/G021",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Debt forgiveness and enforcement settlements",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G021"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:51cabf70b0972ebc6849d91e0e1b56c7c3645dba14d08d252500bcbc8027a62c",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:23fe2ccd3c88733e9e61990e1850dfb856ad7153af3a0e96fdb314f4993dd36e",
+     "name": "Source content 23fe2ccd3c88",
+     "path": "graph/source_content/f9/sha256-23fe2ccd3c88733e9e61990e1850dfb856ad7153af3a0e96fdb31-f925ace9.json",
+     "edge_id": "edge:badbc309af434450b55679ef1f7e39ca13e4763410870d247e4c19728d3ef4b9",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-05",
+     "name": "City discretionary benefits, recipient and payment indexes, 2012–2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-05-8e6eddeb.json",
+     "edge_id": "edge:ac375539c5a9d29dabca7d107bbf37b75b321df56e3096463aa46e129bcb886b",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1587",
+     "name": "County award, payment, entitlement and fee registers, 2015–2024",
+     "path": "graph/public_records_request/request-napa-county-26-1587-21c04083.json",
+     "edge_id": "edge:7b9aba4974ccbacc74ff91c41d5e5b7dfd29c1cb8ff8916fd389035e6e43e553",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1593",
+     "name": "Crawford settlement public approval and actual payment",
+     "path": "graph/public_records_request/request-napa-county-26-1593-f48159fd.json",
+     "edge_id": "edge:c644a57fb92afd5a999d1324c114d528aed6e4b873e2ab4ae1f7397398879ff7",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

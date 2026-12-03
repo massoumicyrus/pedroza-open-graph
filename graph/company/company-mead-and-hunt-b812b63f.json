@@ -1,0 +1,310 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-mead-and-hunt",
+ "type": "company",
+ "name": "Mead & Hunt, Inc.",
+ "md": "graph/company/company-mead-and-hunt-b812b63f.md",
+ "json": "graph/company/company-mead-and-hunt-b812b63f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-mead-and-hunt-b812b63f.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company-mead-and-hunt",
+  "kind": "company",
+  "name": "Mead & Hunt, Inc.",
+  "props": {
+   "note": "Airport engineering/planning firm; SOLE respondent to the County's May 13, 2015 airport-engineering RFQ; design/CM roles on every county airport project 2014-2026 in the record (2014 environmental study $63,000; 2016 runway design $770,000 max, Agmt 170402B; 2018 runway CM $1,214,365; 2019 Taxiway H design $268,807 max; 2024 Taxiway K CM $427,670; 2025 Runway 6-24 design $80,700 max; 2026 North GA Ramp CM $602,292, Agmt 260352B); co-developed the conceptual Terminal Area Plan and assisted on the draft second-FBO RFP with BA Group.",
+   "props": {
+    "agent_address": "330 N BRAND BLVD STE # 700, GLENDALE, CA, 91203",
+    "agent_name": "C T CORPORATION SYSTEM",
+    "formation_date": "1994-01-31",
+    "mailing_address": "2440 DEMING WAY, MIDDLETON, WI, 53562, United States",
+    "managers_members_officers": "AMY R. SQUITIERI; J BERRY STILL; LAURIE L. WHITNEY",
+    "principal_address": "2440 DEMING WAY, MIDDLETON, WI, 53562",
+    "sos_entity_number": "C1880814",
+    "sos_entity_type": "Stock Corporation - Out of State - Stock",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND",
+    "sos_source_url": "https://www.bizapedia.com/mead-and-hunt-inc.html",
+    "sos_status": "Active"
+   },
+   "sources": [
+    "lanes/laneE-economics.md §4.1, fact 13",
+    "lanes/laneB-procurement.md §6"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1561",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "airport_engineer_sole_rfq_respondent_2015": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-airport",
+     "name": "Napa County Airport (KAPC) - Public Works division",
+     "path": "graph/agency/agency-napa-county-airport-8886836d.json",
+     "edge_id": "edge:ebfa6d04ffeec75dd6cce44279ed9ad1ea5b4a200d3cc37c5b829c8e0b9a1499",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "assisted_draft_rfp_and_terminal_area_plan_with": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-business-aviation-group",
+     "name": "Business Aviation Group, Inc. (BA Group)",
+     "path": "graph/company/company-business-aviation-group-a10f1f5c.json",
+     "edge_id": "edge:19cf8b3adc012ecfbc18b68f02130c2d10a2ab5c3f62e1db34561440fd5f32ce",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 13,
+   "listed": 13,
+   "items": [
+    {
+     "id": "fact:EORG-1311",
+     "name": "entity_number",
+     "path": "graph/fact/b9/fact-eorg-1311-b98b528e.json",
+     "edge_id": "edge:78976c609f0626e00f4f24c3b852269f913d9608f8bfe32905332adcd68603d9",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1312",
+     "name": "sos_status",
+     "path": "graph/fact/be/fact-eorg-1312-be371d80.json",
+     "edge_id": "edge:a3dc71ea1eb0c408fa45e82e5ba32a584e636a7bad63ad411a3fcd323a7d09b2",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1313",
+     "name": "entity_type",
+     "path": "graph/fact/77/fact-eorg-1313-77d07e54.json",
+     "edge_id": "edge:b843ecd3ae0a68f1502348274551637883f0e2b3f60285b46f1142ace2a07e5c",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1314",
+     "name": "formation_date",
+     "path": "graph/fact/82/fact-eorg-1314-8216ba3d.json",
+     "edge_id": "edge:fc94c1da4bb6ebd51460d0accf5927572d44a97f9e60fa6827e2152dbdef9336",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1315",
+     "name": "principal_address",
+     "path": "graph/fact/df/fact-eorg-1315-dff42b30.json",
+     "edge_id": "edge:6bd0c7f3c051275ef0472f21a0dee2ce72bc106bcb1f361db6903436049c6704",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1316",
+     "name": "mailing_address",
+     "path": "graph/fact/e7/fact-eorg-1316-e7abfc4f.json",
+     "edge_id": "edge:901b08c55500f14ea613fde56bcdb1e1f6202bff38822c49f71daf9c87b3e5ab",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1317",
+     "name": "agent_for_service",
+     "path": "graph/fact/32/fact-eorg-1317-326b0e33.json",
+     "edge_id": "edge:046488653b1472597aececb10be2d73b32f76ab7c0844211434c54a8ef594a06",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1318",
+     "name": "agent_address",
+     "path": "graph/fact/1d/fact-eorg-1318-1d79eefd.json",
+     "edge_id": "edge:220cc76b63a8bff9930fc40a01edf653e59f0e80c5270909a880a7450d3b67d6",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1875",
+     "name": "sos_entity_number",
+     "path": "graph/fact/9b/fact-f-s1875-9b4bd30a.json",
+     "edge_id": "edge:8867110477b3268e737c3aa25bd632948ffc0ad91a2de4a8c429c38160c45544",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1876",
+     "name": "sos_status",
+     "path": "graph/fact/41/fact-f-s1876-415b0505.json",
+     "edge_id": "edge:c02f889d065ce0ded4b1aa5bf1d2e7c76570519ab861e97d8dead3f2607f5fcf",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1877",
+     "name": "formation_date",
+     "path": "graph/fact/cf/fact-f-s1877-cf209c90.json",
+     "edge_id": "edge:f41eca7f65f27a69907c229da0dbbff24d6509a37737100b25c96838db12b58b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1878",
+     "name": "principal_address",
+     "path": "graph/fact/8d/fact-f-s1878-8d65691a.json",
+     "edge_id": "edge:47b208b0415c016e6cc82e4b213ee3278013ae59ce9fba18fa93c1dc3fcfd367",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00324",
+     "name": "abc_license_search",
+     "path": "graph/fact/88/fact-vm16-lanea-00324-885c74c6.json",
+     "edge_id": "edge:c7f64187115f2ea4e4c7db127078b3dc0e31abd0865b636452a3c56a588e104a",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "benefited_from": {
+   "count": 13,
+   "listed": 13,
+   "items": [
+    {
+     "id": "matter:2015-01-27-6g-893a2620",
+     "name": "matter:2015-01-27-6g-893a2620",
+     "path": "graph/matter/0b/matter-2015-01-27-6g-893a2620-0bb0c8dd.json",
+     "edge_id": "edge:029429477f9ae8b0716951e7fd64c38b9f566e0728954d6f682d30659da4951b",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2015-06-23-6x-3d6646fa",
+     "name": "matter:2015-06-23-6x-3d6646fa",
+     "path": "graph/matter/ba/matter-2015-06-23-6x-3d6646fa-ba22f681.json",
+     "edge_id": "edge:e0862cdc7b21bb7e7eb3ed1cf44c0b4652fc2085a073a27f2010bcd4feaeea98",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2017-03-07-6b-8f9c5ef4",
+     "name": "matter:2017-03-07-6b-8f9c5ef4",
+     "path": "graph/matter/b1/matter-2017-03-07-6b-8f9c5ef4-b104fd13.json",
+     "edge_id": "edge:1a427c145a5a71e9ee17bc51323e73c5ce382602eb59a2535c86845aa88f6c35",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2017-10-24-6K",
+     "name": "matter:2017-10-24-6K",
+     "path": "graph/matter/01/matter-2017-10-24-6k-0129ebce.json",
+     "edge_id": "edge:4d2049dfb25feed822e64a8c56b3463474bec5e9fde895916d163d2e52d8e08f",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2019-10-08-6I",
+     "name": "matter:2019-10-08-6I",
+     "path": "graph/matter/a1/matter-2019-10-08-6i-a1943cb9.json",
+     "edge_id": "edge:66e6a7ac76e3147971266f9f130b3f1553fb14d68f5af3ff643852b715d19381",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2021-09-28-21-888-95adfc2d",
+     "name": "matter:2021-09-28-21-888-95adfc2d",
+     "path": "graph/matter/d1/matter-2021-09-28-21-888-95adfc2d-d1851f1b.json",
+     "edge_id": "edge:6459d5e09d1a512e0df87700dccfd8dae39677f15d7d85f8813d7b0de2ed800c",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2022-05-17-22-986-34083f2a",
+     "name": "matter:2022-05-17-22-986-34083f2a",
+     "path": "graph/matter/f7/matter-2022-05-17-22-986-34083f2a-f70e3cb8.json",
+     "edge_id": "edge:27735515136049f2570778539380f86736703738140a86360d87adf88e567887",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2022-07-12-22-1341-21d01835",
+     "name": "matter:2022-07-12-22-1341-21d01835",
+     "path": "graph/matter/01/matter-2022-07-12-22-1341-21d01835-016361a9.json",
+     "edge_id": "edge:a2fe4e85540ba271e26ce96b1f61a5bb2a5be25757c79b077553cdd9ee799670",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2022-12-13-22-2141-051699b5",
+     "name": "matter:2022-12-13-22-2141-051699b5",
+     "path": "graph/matter/fd/matter-2022-12-13-22-2141-051699b5-fddefed8.json",
+     "edge_id": "edge:fbb43b2e4f6ea7e7d074aa5319e396daff26d4e5dc69d41101e22990220c9731",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2022-12-13-22-2219-6300d0dc",
+     "name": "matter:2022-12-13-22-2219-6300d0dc",
+     "path": "graph/matter/49/matter-2022-12-13-22-2219-6300d0dc-49aa0e4d.json",
+     "edge_id": "edge:9b4fa624d07b9272371979a78d993a89a1120e5888f2567780ace5131c5352a2",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2024-01-23-24-100-967d0442",
+     "name": "matter:2024-01-23-24-100-967d0442",
+     "path": "graph/matter/6d/matter-2024-01-23-24-100-967d0442-6d6490e3.json",
+     "edge_id": "edge:5e1ce345a9aa51af51b941d6e67f841e156b399c41f21ed3ec0a222948d56192",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2024-09-10-24-1399-99be2ab0",
+     "name": "matter:2024-09-10-24-1399-99be2ab0",
+     "path": "graph/matter/fd/matter-2024-09-10-24-1399-99be2ab0-fd3ebcc2.json",
+     "edge_id": "edge:6fec6b3ddffec78c71099b15203efbabb5c77086eaf1721b5babb39ebc55277d",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2024-12-03-24-1995-772664ee",
+     "name": "matter:2024-12-03-24-1995-772664ee",
+     "path": "graph/matter/3f/matter-2024-12-03-24-1995-772664ee-3fb83548.json",
+     "edge_id": "edge:eb5ee97ab67b1a10437a7469d71ea6528eeedc73fd623a65fc7b6a8b01d8ba10",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "person:amy-r-squitieri",
+     "name": "Amy R. Squitieri",
+     "path": "graph/person/02/person-amy-r-squitieri-027eea65.json",
+     "edge_id": "edge:dac83ee7c0f33736d83ccc9377953486b0de2cf748031324eead3de434ed7639",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:j-berry-still",
+     "name": "J Berry Still",
+     "path": "graph/person/33/person-j-berry-still-3389c56d.json",
+     "edge_id": "edge:c1efd3f0f81d94cd98ca8e56c1e787654669ff798c7f2ad7d816f6ecce92f4e0",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:laurie-l-whitney",
+     "name": "Laurie L. Whitney",
+     "path": "graph/person/5b/person-laurie-l-whitney-5bda0f06.json",
+     "edge_id": "edge:7f25d3d2187d9094a5b9620b11b87a5cf0ed73d5fbf909cc2df00a93dcdbf7da",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:c-t-corporation-system",
+     "name": "C T Corporation System",
+     "path": "graph/company/company-c-t-corporation-system-47a339b4.json",
+     "edge_id": "edge:7da1f07e73af3c67a04116e06f23df2883928d639fd2318a3d9a19550d52858d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

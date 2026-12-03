@@ -1,0 +1,106 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:alex-handlers",
+ "type": "person",
+ "name": "Alex Handlers",
+ "md": "graph/person/59/person-alex-handlers-59de4a02.md",
+ "json": "graph/person/59/person-alex-handlers-59de4a02.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/59/person-alex-handlers-59de4a02.json",
+ "aliases": [
+  "person:alex-t-handlers"
+ ],
+ "record": {
+  "degree": 2,
+  "id": "person:alex-handlers",
+  "kind": "person",
+  "name": "Alex Handlers",
+  "props": {
+   "merged_alias_ids": [
+    "person:alex-t-handlers"
+   ],
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9932",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:bartle-wells-associates",
+     "name": "Bartle Wells Associates",
+     "path": "graph/company/company-bartle-wells-associates-b90e701e.json",
+     "edge_id": "edge:a3e3748d5b9a2f1a743439c3dddb17642cc5902d0b1b0eea49c5a3ea3210a13a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:bartle-wells-associates",
+     "name": "Bartle Wells Associates",
+     "path": "graph/company/company-bartle-wells-associates-b90e701e.json",
+     "edge_id": "edge:60cca1c7a603a187987d1b7d2b74c993f1ac36444ce60b34c420588c7243f950",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01202",
+     "name": "registered_agent_of",
+     "path": "graph/fact/dd/fact-eppl-01202-ddb2566f.json",
+     "edge_id": "edge:d5825ecf7e732d26a70b7da41460c52ae7b83619ff064f98bbd7a44ce2c64618",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01203",
+     "name": "officer_of",
+     "path": "graph/fact/6e/fact-eppl-01203-6e8d34f0.json",
+     "edge_id": "edge:fdf1d18b3e0b0f02d1769c663470d33c5e81a88ab1e6b47f2e1868419c2b7df9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01204",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/6a/fact-eppl-01204-6ad3fb4e.json",
+     "edge_id": "edge:9f2c3389087ef417ae4dc880f8f52d2e498f7341d3ef6f2225380d6cc4e69675",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1665",
+     "name": "registered_agent_of",
+     "path": "graph/fact/3d/fact-f-s1665-3db5bb76.json",
+     "edge_id": "edge:0f3b648cf1db18e331c1efa563cecc5c49d02929e794f82df775895d9c33df1a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1666",
+     "name": "officer_of",
+     "path": "graph/fact/ae/fact-f-s1666-ae17d2bd.json",
+     "edge_id": "edge:1aba76b9834f54a29cfb0f4f304c620c0aa2ca19a3306b3cb760100375ab5adf",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

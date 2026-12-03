@@ -1,0 +1,168 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:1298089a72434da8",
+ "type": "fact",
+ "name": "Friends of Alfredo Pedroza reported $53,962.63 paid to Louis M Martini Winery: $25,000 in 2022 H1 and $28,962.63 in 2022 H2. The amended 2021 H2 Sched",
+ "md": "graph/fact/cc/fact-1298089a72434da8-ccd05d5b.md",
+ "json": "graph/fact/cc/fact-1298089a72434da8-ccd05d5b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/cc/fact-1298089a72434da8-ccd05d5b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "verified_primary_record",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:16:30.389Z",
+    "previous_hash": "247513dd630ee74c1d062e7a5307b137d9ec4623384c0ab113b26eb3b4df945b",
+    "reason": "Reconcile all three original Schedule F pages and distinguish payments from repeated accrual reporting."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:19:48.131Z",
+    "previous_hash": "cf1dc3108de4a9368a2908026442c971ddf81ec31d762de6c3f8c2c144d5e25d",
+    "reason": "Keep the displayed canonical name consistent with its corrected statement."
+   }
+  ],
+  "id": "fact:1298089a72434da8",
+  "locator": "Filed Form 460 PDFs, Friends of Alfredo Pedroza / Napa Residents Against Recalling Alfredo Pedroza, read 2026-11-10",
+  "name": "Friends of Alfredo Pedroza reported $53,962.63 paid to Louis M Martini Winery: $25,000 in 2022 H1 and $28,962.63 in 2022 H2. The amended 2021 H2 Sched",
+  "observed_at": "2026-11-11T07:20:00.000Z",
+  "predicate": "accrual_chain",
+  "provenance": [
+   {
+    "locator": "records/fact:1298089a72434da8",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:1298089a72434da8",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "reconciliation": {
+   "checked_at": "2026-11-16T06:16:30.287Z",
+   "method": "Visual inspection of original filed Schedule F pages",
+   "note": "Winery creditor and fundraising expense, not a winery donation. Invoice and explanation of balance transitions are not included.",
+   "sources": [
+    {
+     "id": "martini2021",
+     "locator": "Schedule F, page 21",
+     "publisher": "Napa County Elections",
+     "source_type": "government",
+     "title": "Amended July–December 2021 Form 460",
+     "url": "https://miscsubjects.com/library/media/0805a98a-9e33-4995-b64a-db62781d2e9b"
+    },
+    {
+     "id": "martini2022first",
+     "locator": "Schedule F, page 12",
+     "publisher": "Napa County Elections",
+     "source_type": "government",
+     "title": "January–June 2022 Form 460",
+     "url": "https://miscsubjects.com/library/media/ad4eb6aa-c7f7-4f49-a3c0-e730f8800d84"
+    },
+    {
+     "id": "martini2022second",
+     "locator": "Schedule F, page 9",
+     "publisher": "Napa County Elections",
+     "source_type": "government",
+     "title": "July–December 2022 Form 460",
+     "url": "https://miscsubjects.com/library/media/890a2422-a54a-45c4-a4a8-e0291d21c9a4"
+    }
+   ]
+  },
+  "source_date": "2022-12-31",
+  "source_ids": [
+   "page:https://www.southtechhosting.com/NapaCounty/CampaignDocsWebRetrieval/"
+  ],
+  "source_versions": {
+   "archive-v8": "sha256:fb7382326eaec4d2611c2feab60e784d3c4eeddabfa3f8b1d77801b846eddcd1",
+   "build-v9": "sha256:fb7382326eaec4d2611c2feab60e784d3c4eeddabfa3f8b1d77801b846eddcd1"
+  },
+  "src": "https://www.southtechhosting.com/NapaCounty/CampaignDocsWebRetrieval/",
+  "subject": "BUSINESS-LOUIS-M-MARTINI-WINERY",
+  "text": "Friends of Alfredo Pedroza reported $53,962.63 paid to Louis M Martini Winery: $25,000 in 2022 H1 and $28,962.63 in 2022 H2. The amended 2021 H2 Schedule F closes with $53,962.63 unpaid. The 2022 H1 Schedule F opens at $25,000, adds $28,962.63 described as Underestimate, pays $25,000, and closes at $28,962.63. The 2022 H2 Schedule F opens at zero, reports $28,962.63 incurred and paid, and closes at zero. Both opening-balance transitions differ from the preceding reported closes. Accrued, outstanding and paid amounts must not be added as separate payments.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:bf97b0f809f04880de6796d8807996c8e90ad03bb33ac6d57a6a0c7e07c4f5f3",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:fce7ee9f56a9235a486e2c2db7c409dabcb5c749de99c816f83397df59f00483",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:fb7382326eaec4d2611c2feab60e784d3c4eeddabfa3f8b1d77801b846eddcd1",
+     "name": "Source content fb7382326eae",
+     "path": "graph/source_content/47/sha256-fb7382326eaec4d2611c2feab60e784d3c4eeddabfa3f8b1d7780-478bf9b9.json",
+     "edge_id": "edge:61423b139d83a4406711fe20139183f8b96e51c43bc69ad0933448382f53dcf4",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "page:https://www.southtechhosting.com/NapaCounty/CampaignDocsWebRetrieval/",
+     "name": "CampaignDocs Napa",
+     "path": "graph/web_page/page-https-www-southtechhosting-com-napacounty-campaigndocsw-cfe75ede.json",
+     "edge_id": "edge:620effdae687b3167f716bc8066271bba1162a5be14c60891d3cd3fe148afda8",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:d8fb4a51b01733f9d3441e1c7fa516f77a10ab545e1b238b574a71fcde4441a9",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:pedroza-martini-winery-expense",
+     "name": "Pedroza’s campaign reported $53,962.63 paid to Louis M Martini Winery",
+     "path": "graph/article/article-pedroza-martini-winery-expense-8bb0ea4e.json",
+     "edge_id": "edge:0031bc1dc97116aa287fc0d18aba813e8ec95c650d39f2854366ec474b05d960",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

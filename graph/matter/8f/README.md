@@ -1,0 +1,46 @@
+# matter, group 8f
+
+42 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Meeting Minutes).](matter-2018-10-09-9a-bcb8e4f8-8f91e1e3.md) `matter:2018-10-09-9a-bcb8e4f8`
+- [9:00 AM Auditor-Controller requests authorization to carry forward estimated Fiscal Year 2017-18 remaining budget and related contract encumbrances for Capital ](matter-2018-06-19-9b-cc49ae8e-8fbf40d4.md) `matter:2018-06-19-9b-cc49ae8e`
+- [9:00 AM Recess to the Board of Equalization meeting (see BOE Minutes).](matter-2017-06-20-9b-e5584548-8fe7f7a1.md) `matter:2017-06-20-9b-e5584548`
+- [9:20 AM](matter-2019-08-20-9b-026032f9-8f17e7eb.md) `matter:2019-08-20-9b-026032f9`
+- [Accept a grant from the Napa Valley Community Foundation (NVCF) David and Jane Gotelli Family Fund in the amount of $60,000 for the grant period of April 2024 t](matter-2024-04-09-24-585-463ad526-8f24a1a1.md) `matter:2024-04-09-24-585-463ad526`
+- [Assessor-Recorder-County Clerk requests approval of and authorization for the Chair to sign Addendum No. 10 to Memorandum of Understanding Agreement No.](matter-2015-10-20-6o-ce4cd430-8f9e617e.md) `matter:2015-10-20-6o-ce4cd430`
+- [Chief Information Officer requests the following: 1. Declare certain items of personal property as surplus and no longer required for public use; and 2. Authori](matter-2023-01-24-23-0059-6730ad24-8f354953.md) `matter:2023-01-24-23-0059-6730ad24`
+- [CONFERENCE WITH LEGAL COUNSEL-EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: City of Long Beach et al. v. Monsanto Company et al. US ](matter-2022-07-22-22-1478-41a9bcfe-8f77f5dd.md) `matter:2022-07-22-22-1478-41a9bcfe`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2020-04-21-15b-920da3cf-8f330d52.md) `matter:2020-04-21-15b-920da3cf`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2020-08-18-15a-a5d1b4f0-8f7121e7.md) `matter:2020-08-18-15a-a5d1b4f0`
+- [County Counsel requests approval of and authorization for the Chair to sign an agreement (formerly No. AUD-6988) with Sacks, Ricketts & Case, LLP, for a maximum](matter-2015-06-09-6j-08d207b3-8f5825d0.md) `matter:2015-06-09-6j-08d207b3`
+- [County Executive Officer, on behalf of the Legislative Subcommittee, requests discussion and direction on a State legislative budget issue related to Excess Edu](matter-2022-05-17-22-1017-1e4ae106-8fc3995c.md) `matter:2022-05-17-22-1017-1e4ae106`
+- [County Executive Officer/Purchasing Agent and Assessor-Recorder-County Clerk request the following: 1. That four (4) official records file/storage racks be decl](matter-2015-04-21-6s-dff46e76-8fcb057e.md) `matter:2015-04-21-6s-dff46e76`
+- [Director of Child Support Services requests approval of and authorization for the](matter-2016-01-05-6a-200d5eac-8f9aed0a.md) `matter:2016-01-05-6a-200d5eac`
+- [Director of Health and Human Services request approval of and authorization for the](matter-2016-06-21-6m-6cca959a-8fcc7e53.md) `matter:2016-06-21-6m-6cca959a`
+- [Director of Public Works requests approval of and authorization for the Chair to sign the following agreements for the term of October 9, 2018 through June 30, ](matter-2018-10-09-6h-6752d5af-8fdf1e4f.md) `matter:2018-10-09-6h-6752d5af`
+- [Director of Public Works requests: 1. Creation of a new Capital Improvement Project (CIP) within the Public Works Capital Improvement Program budget (Fund 2040,](matter-2021-05-04-21-118-2ac73e6f-8ffeb274.md) `matter:2021-05-04-21-118-2ac73e6f`
+- [Future Disposal of the Parks and Recreation Building](matter-2014-03-04-hist-10263-0b61d68d-8f1a9d4e.md) `matter:2014-03-04-hist-10263-0b61d68d`
+- [Guideline Changes to the First Time Homebuyer Down Payment Assistance Program](matter-2014-05-20-hist-10612-11dd3469-8f3c3cf1.md) `matter:2014-05-20-hist-10612-11dd3469`
+- [Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of the following Certifications to enable](matter-2018-07-10-6a-ba09316f-8f8cd9f4.md) `matter:2018-07-10-6a-ba09316f`
+- [matter:2017-01-31-6H](matter-2017-01-31-6h-8f3ab79e.md) `matter:2017-01-31-6H`
+- [matter:2017-05-16-6E](matter-2017-05-16-6e-8f5302b7.md) `matter:2017-05-16-6E`
+- [matter:2017-06-13-6T](matter-2017-06-13-6t-8fa49b4a.md) `matter:2017-06-13-6T`
+- [matter:2017-08-29-6N](matter-2017-08-29-6n-8feca28d.md) `matter:2017-08-29-6N`
+- [matter:2017-11-21-6J](matter-2017-11-21-6j-8fe95ce6.md) `matter:2017-11-21-6J`
+- [matter:2018-01-09-6D](matter-2018-01-09-6d-8f307ca4.md) `matter:2018-01-09-6D`
+- [matter:2018-07-10-9E](matter-2018-07-10-9e-8f1d4786.md) `matter:2018-07-10-9E`
+- [matter:2019-01-29-10A](matter-2019-01-29-10a-8fdcb621.md) `matter:2019-01-29-10A`
+- [matter:2019-07-09-6V](matter-2019-07-09-6v-8fa9e78d.md) `matter:2019-07-09-6V`
+- [matter:2020-01-14-9C](matter-2020-01-14-9c-8f396ddf.md) `matter:2020-01-14-9C`
+- [matter:2020-04-14-6k-99293a87](matter-2020-04-14-6k-99293a87-8fb86660.md) `matter:2020-04-14-6k-99293a87`
+- [matter:2020-09-01-6G](matter-2020-09-01-6g-8f92c0e8.md) `matter:2020-09-01-6G`
+- [matter:2021-12-14-21-1363-1b295912](matter-2021-12-14-21-1363-1b295912-8f1f8fe1.md) `matter:2021-12-14-21-1363-1b295912`
+- [matter:2023-02-07-23-0230-c335e8d0](matter-2023-02-07-23-0230-c335e8d0-8f75441a.md) `matter:2023-02-07-23-0230-c335e8d0`
+- [matter:2023-07-25-23-1286-1ba8567f](matter-2023-07-25-23-1286-1ba8567f-8f6366d4.md) `matter:2023-07-25-23-1286-1ba8567f`
+- [matter:2023-11-28-23-1930-2665dd06](matter-2023-11-28-23-1930-2665dd06-8f7c31c9.md) `matter:2023-11-28-23-1930-2665dd06`
+- [matter:2024-06-25-24-766-f9ddeca2](matter-2024-06-25-24-766-f9ddeca2-8f84ae0f.md) `matter:2024-06-25-24-766-f9ddeca2`
+- [Proclamation "Vintage Softball Players Sac Joaquin Division 1 Champions"](matter-2013-06-04-hist-9104-92b0386f-8f46748c.md) `matter:2013-06-04-hist-9104-92b0386f`
+- [PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the Napa Valley Tourism Improvement District for](matter-2022-06-21-22-1167-eb47f808-8f1f7386.md) `matter:2022-06-21-22-1167-eb47f808`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) special meeting (See NCFCWCD Minutes).](matter-2016-06-21-9s-8872ad64-8f9dab60.md) `matter:2016-06-21-9s-8872ad64`
+- [Recess to the Napa County Housing Authority (NCHA) meeting (See NCHA Minutes).](matter-2016-06-21-9n-c53a75ac-8f0d39ae.md) `matter:2016-06-21-9n-c53a75ac`
+- [SET MATTER - 1:30 PM Director of Planning, Building and Environmental Services requests the following actions regarding Micro-Winery Use Permits: 1. Introductio](matter-2022-03-22-22-537-66392c82-8f6dd840.md) `matter:2022-03-22-22-537-66392c82`

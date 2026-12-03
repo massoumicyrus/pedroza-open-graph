@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:f67807e084e69578d7ed3290ae228bbdf44cb4358faf1e7018339eb1597d0d08",
+ "type": "source_content",
+ "name": "Query official absence/recusal -> other official approval -> recipient entity",
+ "md": "graph/source_content/f0/sha256-f67807e084e69578d7ed3290ae228bbdf44cb4358faf1e7018339-f08ad01f.md",
+ "json": "graph/source_content/f0/sha256-f67807e084e69578d7ed3290ae228bbdf44cb4358faf1e7018339-f08ad01f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/f0/sha256-f67807e084e69578d7ed3290ae228bbdf44cb4358faf1e7018339-f08ad01f.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:f67807e084e69578d7ed3290ae228bbdf44cb4358faf1e7018339eb1597d0d08",
+  "name": "Query official absence/recusal -> other official approval -> recipient entity",
+  "provenance": [
+   {
+    "locator": "content/sha256:f67807e084e69578d7ed3290ae228bbdf44cb4358faf1e7018339eb1597d0d08",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T20:10:00-08:00",
+   "completion_criteria": "Correct actual participating actors",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T20:10:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T252",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 11",
+   "source_row": 253,
+   "source_state": "COMPLETED",
+   "source_where": "Minutes and signatories",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Query official absence/recusal -> other official approval -> recipient entity",
+   "type": "task",
+   "work_id": "T252"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:07d2877ca8d9fa5542f7c9b48856291bf3391cd6f6f0df2057dc2cc802be73d0",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T252",
+     "name": "Query official absence/recusal -> other official approval -> recipient entity",
+     "path": "graph/protocol_task/protocol-task-task-t252-251e809a.json",
+     "edge_id": "edge:b2db6ad0db3a8f751f53041ab45dae700ba253cb37115206e9abb0cd0b07f5e0",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

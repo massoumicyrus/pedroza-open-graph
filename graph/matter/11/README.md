@@ -1,0 +1,53 @@
+# matter, group 11
+
+49 objects.
+
+- [9:15 AM Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Board direction](matter-2020-10-20-9b-9c0755e1-11a2595d.md) `matter:2020-10-20-9b-9c0755e1`
+- [Approval of minutes from the September 10, 2024 regular meeting. (No Fiscal Impact)](matter-2024-09-24-24-932-65fc74d3-1154040c.md) `matter:2024-09-24-24-932-65fc74d3`
+- [Approve a Budget Amendment to increase appropriations for Project 20031 FEMA House Elevation Grant to partially fund the elevation of private homes that have ge](matter-2024-04-09-24-514-23c51828-11246b2f.md) `matter:2024-04-09-24-514-23c51828`
+- [Approve and authorize Amendment No. 3 to Agreement No. 180221B with Jump Technology Services, LLC, to increase the Fiscal Year 2024-2025 contract maximum by $3,](matter-2024-06-04-24-661-e929f09d-11f1c34f.md) `matter:2024-06-04-24-661-e929f09d`
+- [Approve and authorize Amendment No. 3 to Agreement No. 230373B with MGT of America Consulting, LLC., to amend the scope of work for preparation of a fee study a](matter-2024-12-17-24-2120-684729a9-11b74df2.md) `matter:2024-12-17-24-2120-684729a9`
+- [Assessor-Recorder-County Clerk ex officio Registrar of Voters requests adoption of a resolution: 1. Consolidating of the Pope Valley Union School District bond ](matter-2016-03-22-6l-2cbbcb4a-11164d75.md) `matter:2016-03-22-6l-2cbbcb4a`
+- [BottleRock After Action Report to City Council](matter-2013-07-23-hist-9213-64238c1c-11c5eecd.md) `matter:2013-07-23-hist-9213-64238c1c`
+- [Chief Probation Officer requests acceptance of a donation in the amount of $1,500 from the Kiwanis Club for the Chamberlain High School Special Revenue Fund tha](matter-2016-06-07-6c-be45cadd-11bf5b20.md) `matter:2016-06-07-6c-be45cadd`
+- [Chief Probation Officer requests approval of and authorization for the Chair to sign a revenue agreement with the Napa County Office of Education for a maximum ](matter-2015-09-22-6a-82aaf4e8-11c86889.md) `matter:2015-09-22-6a-82aaf4e8`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6)](matter-2019-02-26-15a-2469a68f-116a6163.md) `matter:2019-02-26-15a-2469a68f`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representative: Heather Ruiz, Director of Human Resources Employee Organiza](matter-2017-11-07-15a-69c8aae4-114a608d.md) `matter:2017-11-07-15a-69c8aae4`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: John and Judy Ahmann, as individuals and Trustees of the Ahm](matter-2017-08-22-15a-25838c9f-11f7ad77.md) `matter:2017-08-22-15a-25838c9f`
+- [CONSENT ITEMS](matter-2022-03-08-x-9b972c6b-1156e1ff.md) `matter:2022-03-08-x-9b972c6b`
+- [County Executive Officer requests Board discussion, direction, and possible action regarding two initiatives requested to be placed on the ballot:"Napa County C](matter-2020-03-26-10d-a4963f5e-11075261.md) `matter:2020-03-26-10d-a4963f5e`
+- [Director of Director of Library Services and Community Outreach requests the following actions related to a donation from the estate of Davina Rubin: 1. Accepta](matter-2022-06-21-22-1036-e7d7abb2-11cdfada.md) `matter:2022-06-21-22-1036-e7d7abb2`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-10-18-6g-47657c7c-11d87797.md) `matter:2016-10-18-6g-47657c7c`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 5 to Agreement No.](matter-2015-09-15-6f-f72469d2-11a2f81b.md) `matter:2015-09-15-6f-f72469d2`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Renewal Agreement No. 180221B (formerly No. 180221C) with Jum](matter-2020-05-19-6e-3cabd405-11e39a71.md) `matter:2020-05-19-6e-3cabd405`
+- [Director of Human Resources and County Executive Officer request adoption of a resolution rescinding and replacing Resolution No. 2020-25 adopted March 10, 2020](matter-2020-05-05-6v-b02ec7d4-112ee4a5.md) `matter:2020-05-05-6v-b02ec7d4`
+- [Director of Public Works requests acceptance of a donation in the amount of $2,180 from Pet Food Express to the Napa County Animal Shelter and approval for the](matter-2016-08-30-6t-ca440f08-113a6866.md) `matter:2016-08-30-6t-ca440f08`
+- [Director of Public Works requests authorization for the Airport Manager to submit an application and execute a Federal Aviation Administration (FAA) American Re](matter-2021-08-17-21-666-4501d0d4-119f6257.md) `matter:2021-08-17-21-666-4501d0d4`
+- [Interim County Counsel will provide a brief training for the Board of Supervisors regarding closed session and confidentiality.](matter-2023-01-10-22-2190-35b4cfa5-1184d4d0.md) `matter:2023-01-10-22-2190-35b4cfa5`
+- [matter:2015-06-23-6ee-4e4a25bc](matter-2015-06-23-6ee-4e4a25bc-11c7669c.md) `matter:2015-06-23-6ee-4e4a25bc`
+- [matter:2015-08-25-6y-267f4788](matter-2015-08-25-6y-267f4788-111c90d7.md) `matter:2015-08-25-6y-267f4788`
+- [matter:2016-12-20-9J](matter-2016-12-20-9j-11b414d3.md) `matter:2016-12-20-9J`
+- [matter:2017-01-10-10B](matter-2017-01-10-10b-11c945bc.md) `matter:2017-01-10-10B`
+- [matter:2017-09-26-6HH](matter-2017-09-26-6hh-113af8b2.md) `matter:2017-09-26-6HH`
+- [matter:2018-05-18-6C](matter-2018-05-18-6c-115f2829.md) `matter:2018-05-18-6C`
+- [matter:2018-06-12-9D](matter-2018-06-12-9d-1161fba7.md) `matter:2018-06-12-9D`
+- [matter:2019-10-22-6N](matter-2019-10-22-6n-11f1a69d.md) `matter:2019-10-22-6N`
+- [matter:2020-06-09-6R](matter-2020-06-09-6r-11ec09e3.md) `matter:2020-06-09-6R`
+- [matter:2020-12-08-6B](matter-2020-12-08-6b-11bf29c4.md) `matter:2020-12-08-6B`
+- [matter:2022-04-19-22-717-669384d1](matter-2022-04-19-22-717-669384d1-113bd795.md) `matter:2022-04-19-22-717-669384d1`
+- [matter:2022-05-03-22-852-f5469527](matter-2022-05-03-22-852-f5469527-112ed864.md) `matter:2022-05-03-22-852-f5469527`
+- [matter:2022-05-17-22-962-1794bff3](matter-2022-05-17-22-962-1794bff3-114fb74f.md) `matter:2022-05-17-22-962-1794bff3`
+- [matter:2022-11-08-22-1533-00387c55](matter-2022-11-08-22-1533-00387c55-118545f3.md) `matter:2022-11-08-22-1533-00387c55`
+- [matter:2023-02-28-23-0222](matter-2023-02-28-23-0222-11e2ab2b.md) `matter:2023-02-28-23-0222`
+- [matter:2024-04-09-24-549-5e8e18f1](matter-2024-04-09-24-549-5e8e18f1-1121c3ab.md) `matter:2024-04-09-24-549-5e8e18f1`
+- [matter:2024-09-10-24-1357](matter-2024-09-10-24-1357-1150f56a.md) `matter:2024-09-10-24-1357`
+- [matter:2024-09-10-24-1441-3f7366d8](matter-2024-09-10-24-1441-3f7366d8-11ddab33.md) `matter:2024-09-10-24-1441-3f7366d8`
+- [matter:2026-03-10-26-325](matter-2026-03-10-26-325-119ffe65.md) `matter:2026-03-10-26-325`
+- [Napa Special Investigations Bureau Memorandum of Understanding,](matter-2014-03-18-hist-10293-5d1f0f6e-11e0900d.md) `matter:2014-03-18-hist-10293-5d1f0f6e`
+- [Presentation of a proclamation to the Napa County Chapter of the California Grand Jurors’ Association declaring March 2016 as Napa County Grand Jury Awareness M](matter-2016-03-08-4a-dbecb96f-11ab81ea.md) `matter:2016-03-08-4a-dbecb96f`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title:](matter-2015-10-06-15a-28ef7a3a-11876ac5.md) `matter:2015-10-06-15a-28ef7a3a`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Health and Human Services](matter-2024-12-02-24-1951-8307e0b2-11593f03.md) `matter:2024-12-02-24-1951-8307e0b2`
+- [Receive a presentation from Dr. Robert Eyler, economist at Sonoma State University who will provide the Board with an update on the economic outlook for Napa Co](matter-2024-01-23-23-1847-861857dd-11ae5602.md) `matter:2024-01-23-23-1847-861857dd`
+- [Second reading and adoption of an ordinance adding a new Chapter 8.10 entitled "Medical Marijuana Cultivation" to Title 8 of the Napa County Code.](matter-2016-02-02-6j-1e7d5aad-11ed64e5.md) `matter:2016-02-02-6j-1e7d5aad`
+- [Second Reading and Final Adoption Adding a New Chapter 5.65 "Single-Use Bag Reduction Ordinance" to Title 5 of the Napa Municipal Code](matter-2014-08-05-hist-11275-ebf7b3c5-115775a2.md) `matter:2014-08-05-hist-11275-ebf7b3c5`
+- [WASTE MANAGEMENT COMPANIES' ISSUES DISCUSSION ITEM: This is an opportunity for the franchisee(s) to discuss/raise any items of concern they may wish the UVA to ](matter-2022-04-18-22-839-11c40918-112ecd65.md) `matter:2022-04-18-22-839-11c40918`

@@ -1,0 +1,43 @@
+# matter, group 7d
+
+39 objects.
+
+- [2014/15 Annual Report & Budget for Napa Parking & Business Improvement Area 1, Benefit Zone 1 (2005)](matter-2014-06-03-hist-10664-c3854351-7d1b40a0.md) `matter:2014-06-03-hist-10664-c3854351`
+- [2:30 PM](matter-2020-02-11-9e-8278c17c-7d93da15.md) `matter:2020-02-11-9e-8278c17c`
+- [Accept and instruct the Clerk of the Board to file the interim Compliance Review of the Proximity Workforce Housing Assistance Program for the period of January](matter-2024-07-23-24-1263-33dd56c4-7d5c45d0.md) `matter:2024-07-23-24-1263-33dd56c4`
+- [Adopt class specs and salary ranges for Control System Supervisor and Control System Specialist and amend the IT and Water Division Staffing Plans](matter-2014-10-07-hist-11398-29381295-7d03d626.md) `matter:2014-10-07-hist-11398-29381295`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 17014](matter-2021-09-28-21-848-21e87854-7d26f96b.md) `matter:2021-09-28-21-848-21e87854`
+- [Amend the budget and staffing plan to reallocate positions relating to two existing code enforcement officers](matter-2014-01-21-hist-9953-1244eca5-7dc09cfb.md) `matter:2014-01-21-hist-9953-1244eca5`
+- [Amend the Classification Specification for the Class of Police Officer Trainee](matter-2014-09-16-hist-11341-4ca2e0c1-7d58a9cc.md) `matter:2014-09-16-hist-11341-4ca2e0c1`
+- [Approve and authorize Agreement No. 250219B with Winston’s Community Unity Project for a contract maximum of $75,000 per fiscal year upon approval through June ](matter-2024-11-05-24-1791-9b29f7cd-7d8cd858.md) `matter:2024-11-05-24-1791-9b29f7cd`
+- [Auditor-Controller requests acceptance of the internal audit quarterly monitoring report to the Napa County Housing Authority for the quarter ending September 3](matter-2023-02-07-23-0060-c1d7c134-7d1e6f66.md) `matter:2023-02-07-23-0060-c1d7c134`
+- [County Executive Officer requests that the Board: 1. Approve an increase of $1,791,957 to the Designation for Fiscal Uncertainties in the General Fund; 2. Appro](matter-2015-12-15-6w-92004db6-7d135702.md) `matter:2015-12-15-6w-92004db6`
+- [Director of Corrections requests approval of and authorization for the](matter-2016-12-20-6a-cc3c11d4-7db048c6.md) `matter:2016-12-20-6a-cc3c11d4`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-21-6d-14c05940-7d01e562.md) `matter:2016-06-21-6d-14c05940`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a revenue agreement with the U.S. Department of Housing and U](matter-2020-05-19-6x-1136a3ef-7dbd6333.md) `matter:2020-05-19-6x-1136a3ef`
+- [Director of Housing and Homeless Services requests discussion and possible direction on rental and tenant protections during COVID-19.](matter-2020-04-21-11a-b0856a86-7d0a8501.md) `matter:2020-04-21-11a-b0856a86`
+- [Director of Human Resources and District Attorney request adoption of a Resolution amending the Departmental Allocation List for the District Attorney’s Office ](matter-2023-11-07-23-1811-21f92157-7d4c0440.md) `matter:2023-11-07-23-1811-21f92157`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the Chair to sign the following grant agreements for the te](matter-2022-09-13-22-1622-03ac9c00-7d8b7fbd.md) `matter:2022-09-13-22-1622-03ac9c00`
+- [Director of Public Works requests the following (4/5 vote required): 1. Approval of a Budget Adjustment as follows: a. Increase appropriations in Upper Valley D](matter-2023-01-10-22-2221-f74b92f2-7dbba548.md) `matter:2023-01-10-22-2221-f74b92f2`
+- [Director of Public Works requests the following actions with respect to the Napa Valley Business Park Area Traffic Mitigation Fee program: 1. Receive and instru](matter-2018-12-04-6l-d7c00d00-7d0aa055.md) `matter:2018-12-04-6l-d7c00d00`
+- [Director of Public Works requests the following: 1. Adoption of a resolution approving the Mitigated Negative Declaration and Mitigation Monitoring and Reportin](matter-2021-08-17-21-723-f8449fdd-7d397699.md) `matter:2021-08-17-21-723-f8449fdd`
+- [Interim County Executive Officer requests approval of the Napa County Arts & Culture Advisory Committee (ACAC) amended grant guidelines for the FY 2023-24 grant](matter-2022-12-06-22-2112-4f179849-7dbe34b2.md) `matter:2022-12-06-22-2112-4f179849`
+- [Interim County Executive Officer requests the adoption of a Resolution, pursuant to Section 9314 of the Public Resources Code, to appoint Karen Turjanis to the ](matter-2023-02-28-23-0303-37ded4aa-7d087441.md) `matter:2023-02-28-23-0303-37ded4aa`
+- [matter:2017-01-10-6Q](matter-2017-01-10-6q-7d17e257.md) `matter:2017-01-10-6Q`
+- [matter:2017-01-10-6X](matter-2017-01-10-6x-7dc99586.md) `matter:2017-01-10-6X`
+- [matter:2017-05-16-6D](matter-2017-05-16-6d-7de9bfad.md) `matter:2017-05-16-6D`
+- [matter:2017-06-06-6O](matter-2017-06-06-6o-7db53a99.md) `matter:2017-06-06-6O`
+- [matter:2017-08-01-6Q](matter-2017-08-01-6q-7dfc1a22.md) `matter:2017-08-01-6Q`
+- [matter:2017-08-29-3A](matter-2017-08-29-3a-7d798969.md) `matter:2017-08-29-3A`
+- [matter:2017-12-19-6Q](matter-2017-12-19-6q-7d9a5eea.md) `matter:2017-12-19-6Q`
+- [matter:2018-02-27-11A](matter-2018-02-27-11a-7d0e972f.md) `matter:2018-02-27-11A`
+- [matter:2018-09-18-10C](matter-2018-09-18-10c-7d342f6e.md) `matter:2018-09-18-10C`
+- [matter:2019-05-07-6R](matter-2019-05-07-6r-7d190d6d.md) `matter:2019-05-07-6R`
+- [matter:2019-10-15-6H](matter-2019-10-15-6h-7d1615fc.md) `matter:2019-10-15-6H`
+- [matter:2022-02-01-](matter-2022-02-01-7d0d7174.md) `matter:2022-02-01-`
+- [PUBLIC HEARING 2:00 PM - Duckhorn Vineyards Winery Appeal (Use Permit Major Modification No. P19-00097-MOD) Conduct a public hearing to consider the appeals fil](matter-2024-08-20-24-642-56e215c0-7d587da4.md) `matter:2024-08-20-24-642-56e215c0`
+- [PUBLIC HEARING 2:00 PM - Fiscal Year 2024-25 In-Home Supportive Services Conduct a Public Hearing to consider testimony on the Fiscal Year 2024-25 recommended b](matter-2024-06-11-24-627-b4842d46-7d2ce4a5.md) `matter:2024-06-11-24-627-b4842d46`
+- [PUBLIC HEARING 9:45 AM - 5 Minutes County Executive Officer and Auditor-Controller request the following relating to the Groundwater Sustainability Agency: 1. O](matter-2021-07-13-21-618-fc0c863b-7d5fb18b.md) `matter:2021-07-13-21-618-fc0c863b`
+- [Rubenstein Subdivision “ Application to subdivide a 1.42 acre property at 47 Garfield Lane into eight single-family lots.](matter-2014-04-15-hist-9956-29bd7afd-7d685aa3.md) `matter:2014-04-15-hist-9956-29bd7afd`
+- [SET MATTER 10:00 AM - Commission on Aging Annual Report Napa County Commission on Aging (Commission) to present its report and Commission Action Plan for 2023-2](matter-2023-06-27-23-0964-78ee844f-7d86df38.md) `matter:2023-06-27-23-0964-78ee844f`
+- [SET MATTER 1:30 PM - Workforce Alliance Presentation Interim County Executive Officer requests a presentation from the Executive Director of the Workforce Allia](matter-2023-07-25-23-0741-fb2881ee-7d30dd72.md) `matter:2023-07-25-23-0741-fb2881ee`

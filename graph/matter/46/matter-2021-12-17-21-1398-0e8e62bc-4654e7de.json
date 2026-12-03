@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2021-12-17-21-1398-0e8e62bc",
+ "type": "matter",
+ "name": "County Executive Officer requests adoption of a resolution amending Policy Manual Section 8B effective December 17, 2021, to clarify that the Board has discreti",
+ "md": "graph/matter/46/matter-2021-12-17-21-1398-0e8e62bc-4654e7de.md",
+ "json": "graph/matter/46/matter-2021-12-17-21-1398-0e8e62bc-4654e7de.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/46/matter-2021-12-17-21-1398-0e8e62bc-4654e7de.json",
+ "aliases": [
+  "matter:2021-12-17-21-1398"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2021-12-17-21-1398-0e8e62bc",
+  "kind": "matter",
+  "name": "County Executive Officer requests adoption of a resolution amending Policy Manual Section 8B effective December 17, 2021, to clarify that the Board has discretion to elect any supervisors to serve as ",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2021-12-17",
+   "file": "21-1398",
+   "merged_alias_ids": [
+    "matter:2021-12-17-21-1398"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=3649&GUID=AB888E0A-D408-4128-9A3E-D40E4F71616E"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15911",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:291b1bd66fd8fcaa0b87a1f795e94d92f3b87ec62e6b44164a779b55fd6bcee2",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06265",
+     "name": "board_action_recorded",
+     "path": "graph/fact/6f/fact-r2evote-06265-6fd7bfe9.json",
+     "edge_id": "edge:de555eff03c24b1edef3f5a92f3ebc831e14ddf044d059e563b550238e82eb47",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06266",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/88/fact-r2evote-06266-8801f794.json",
+     "edge_id": "edge:fdbb3e8f0b5989ebb27caea1c7218036193b4d9a3792a31df49ef9fbc4a139ab",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:5f4ae016a4c0833e3c5c09181a18bcf25ea7aed0d12aff10b977844a938b0509",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:f294f7285deb14b29f12947df7f4a046b2e95ea9502384d3d8421a7d56faf966",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

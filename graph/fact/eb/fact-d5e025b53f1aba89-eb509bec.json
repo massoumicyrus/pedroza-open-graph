@@ -1,0 +1,129 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:d5e025b53f1aba89",
+ "type": "fact",
+ "name": "The published 250090B agreement packet sets a $452,738 ceiling for the Dental Access Program.",
+ "md": "graph/fact/eb/fact-d5e025b53f1aba89-eb509bec.md",
+ "json": "graph/fact/eb/fact-d5e025b53f1aba89-eb509bec.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/eb/fact-d5e025b53f1aba89-eb509bec.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "verified_primary_record",
+  "id": "fact:d5e025b53f1aba89",
+  "locator": "Published agreement packet, page 14",
+  "name": "The published 250090B agreement packet sets a $452,738 ceiling for the Dental Access Program.",
+  "observed_at": "2026-11-11T04:32:13.802Z",
+  "predicate": "agreement_ceiling_usd",
+  "provenance": [
+   {
+    "locator": "records/fact:d5e025b53f1aba89",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:d5e025b53f1aba89",
+    "source_id": "source:build:public:pedroza-protocol:v3"
+   },
+   {
+    "locator": "records/fact:d5e025b53f1aba89",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "quote": "$452,738",
+  "source_date": "2024-08-20",
+  "source_ids": [
+   "doc:b378ad3343f69342d4ff7cbae2c5c7adbd75255c88c75f7d16cd4204f886639d"
+  ],
+  "source_versions": {
+   "archive-v8": "sha256:9e27c8f95805fb80ef79fd377f5b6e063ce888a536bd3a1aa714df8bff9274a3",
+   "build-v9": "sha256:9e27c8f95805fb80ef79fd377f5b6e063ce888a536bd3a1aa714df8bff9274a3",
+   "public-v3": "sha256:9e27c8f95805fb80ef79fd377f5b6e063ce888a536bd3a1aa714df8bff9274a3"
+  },
+  "src": "https://webapi.legistar.com/v1/napa/matters/9552/attachments/14769/File",
+  "subject": "organization:olehealth.org",
+  "text": "The published 250090B agreement packet sets a $452,738 ceiling for the Dental Access Program.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:olehealth.org",
+     "name": "OLE Health",
+     "path": "graph/organization/da/organization-olehealth-org-da4f382b.json",
+     "edge_id": "edge:751bb7c5a6d9a736af5691e11022c047c7c7cd209ed571b61974af555c59353f",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:d0caaa47385522fe58e2b1f885cb6b513ce76e079c6df25c09229319deb749b0",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:9e27c8f95805fb80ef79fd377f5b6e063ce888a536bd3a1aa714df8bff9274a3",
+     "name": "Source content 9e27c8f95805",
+     "path": "graph/source_content/4e/sha256-9e27c8f95805fb80ef79fd377f5b6e063ce888a536bd3a1aa714d-4ed0790f.json",
+     "edge_id": "edge:e6e543a925823d09f20a25431b536aa4604193f0ba32ed6834ca7dba4149e764",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:b378ad3343f69342d4ff7cbae2c5c7adbd75255c88c75f7d16cd4204f886639d",
+     "name": "Dental Access Agreement 250090B public packet",
+     "path": "graph/document/61/doc-b378ad3343f69342d4ff7cbae2c5c7adbd75255c88c75f7d16cd4204-61a55f62.json",
+     "edge_id": "edge:7f6f37da3560eb3f5631753b431deacacc912e4a048c1d6b1d4c065cff9498f1",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:03ee76b728e44df6f3bca100310730206774a7fda691a24adb5fe0e9bec82875",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:pedroza-ole-dental-agreement",
+     "name": "The OLE dental agreement passed after Pedroza and Gregory recused",
+     "path": "graph/article/article-pedroza-ole-dental-agreement-eacca504.json",
+     "edge_id": "edge:6216d97481612f4674b5ab7b65150d9d97af18ba3478ef8a435b278b2c189377",
+     "evidence_status": "verified_primary_record"
+    }
+   ]
+  }
+ }
+}

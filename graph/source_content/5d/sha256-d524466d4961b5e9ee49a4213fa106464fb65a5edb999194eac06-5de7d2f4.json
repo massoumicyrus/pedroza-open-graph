@@ -1,0 +1,65 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:d524466d4961b5e9ee49a4213fa106464fb65a5edb999194eac06ed2d01c110a",
+ "type": "source_content",
+ "name": "Pedroza T212 | Reconcile Form 460 receipts with Form 461 major-donor outgoing reports across years",
+ "md": "graph/source_content/5d/sha256-d524466d4961b5e9ee49a4213fa106464fb65a5edb999194eac06-5de7d2f4.md",
+ "json": "graph/source_content/5d/sha256-d524466d4961b5e9ee49a4213fa106464fb65a5edb999194eac06-5de7d2f4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/5d/sha256-d524466d4961b5e9ee49a4213fa106464fb65a5edb999194eac06-5de7d2f4.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:d524466d4961b5e9ee49a4213fa106464fb65a5edb999194eac06ed2d01c110a",
+  "name": "Pedroza T212 | Reconcile Form 460 receipts with Form 461 major-donor outgoing reports across years",
+  "provenance": [
+   {
+    "locator": "content/sha256:d524466d4961b5e9ee49a4213fa106464fb65a5edb999194eac06ed2d01c110a",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "created": "2026-11-11T03:43:56.540Z",
+   "created_by": "Pedroza Protocol",
+   "evidence": "",
+   "hash": "sha256:83c051602c5c3b867bd676a1c5c51c65d7898f1872ac24687839db139e022268",
+   "history": "[{\"at\":\"2026-11-11T03:43:56.540Z\",\"by\":\"Pedroza Protocol\",\"did\":\"created\"}]",
+   "id": "T-0363",
+   "spec": "WHAT: Reconcile reported Form 460 receipts with Form 461 outgoing contributions for committee IDs 1374964 and 1459667 across relevant reporting years. Identify amendments and row-level matches using actual filings.\nWHERE: Workbook source row https://docs.google.com/spreadsheets/d/1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0/edit#gid=880214&range=A213. Source key pedroza/1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0/880214/T212. Napa County Elections Campaign Statements at https://www.napacounty.gov/405/Campaign-Statements for local recipient filings. California Secretary of State CAL-ACCESS at https://cal-access.sos.ca.gov/ and its official filing guidance at https://www.sos.ca.gov/campaign-lobbying/contact/frequently-asked-questions for originals and amendments.\nCURRENT STATE: Dossier row 1068 distinguishes the $15,000 verified floor, the $30,000 contributor aggregate, and the unsupported $42,300 figure. The relationship among those totals remains unresolved. Preserve the three distinct evidentiary statuses.\nREQUIRED RESULT: A reconciliation by reporting period and filed version, with date, amount, exact recipient committee ID, public transaction attribution, form, schedule, filing locator and counterpart. Keep unmatched receipts or outgoing rows, differences, and unsourced aggregate figures unresolved.\nCONSTRAINTS: Use only published material about public roles and transactions. Exclude residential or private data, water and hydrology research, paid collection, outreach, and submissions. Record unavailable originals and unresolved matches explicitly.\nDONE WHEN: The in-scope original and amended Forms 460 and 461 and their reporting periods are accounted for. Matched rows have evidence on both sides and unmatched rows stay unresolved. Reconstruct the source-supported totals without merging the three existing figures.\nVERIFY: Read original and amended Forms 460 and 461 and match the exact dated transactions, amounts and committee IDs 1374964 and 1459667. Audit amendment supersession, duplicates and reversals before totaling.",
+   "state": "open",
+   "taken_by": "",
+   "title": "Pedroza T212 | Reconcile Form 460 receipts with Form 461 major-donor outgoing reports across years",
+   "updated": "2026-11-11T03:43:56.540Z"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:6ae8e0a154f31781b9a1c2e6b9a0af2d2da8f1f3db3c17604c8d52b31f18b8e0",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "native-task:T-0363",
+     "name": "Pedroza T212 | Reconcile Form 460 receipts with Form 461 major-donor outgoing reports across years",
+     "path": "graph/native_task/native-task-t-0363-c97eb914.json",
+     "edge_id": "edge:fbfafc5b59a460e574dd343bc18d6f706271edd4d7a3d51a2a80581ced103d68",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

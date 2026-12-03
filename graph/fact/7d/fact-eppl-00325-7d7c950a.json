@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00325",
+ "type": "fact",
+ "name": "compensation_fye2024",
+ "md": "graph/fact/7d/fact-eppl-00325-7d7c950a.md",
+ "json": "graph/fact/7d/fact-eppl-00325-7d7c950a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7d/fact-eppl-00325-7d7c950a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EPPL-00325",
+  "name": "compensation_fye2024",
+  "observed_at": "2024-06-30",
+  "predicate": "compensation_fye2024",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8686",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Alicia Hardy, CEO: total compensation $424,240 (reportable $402,455 + other $21,785) on the FYE2024 Form 990; 13 persons over $100,000, reportable comp summing to $3,543,693, matching the filing's own total",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=AT-15-F020 source=Form 990, OLE Health EIN 23-7221695, tax period 2023-07-01 to 2024-06-30 (filed 2025-05-15), Part VII — via ProPublica N",
+  "subject": "person:alicia-hardy",
+  "text": "Alicia Hardy, CEO: total compensation $424,240 (reportable $402,455 + other $21,785) on the FYE2024 Form 990; 13 persons over $100,000, reportable comp summing to $3,543,693, matching the filing's own total",
+  "type": "fact",
+  "value": {
+   "date": "2024-06-30",
+   "grade": "LEAD",
+   "id": "EPPL-00325",
+   "object": "Alicia Hardy, CEO: total compensation $424,240 (reportable $402,455 + other $21,785) on the FYE2024 Form 990; 13 persons over $100,000, reportable comp summing to $3,543,693, matching the filing's own total",
+   "predicate": "compensation_fye2024",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=AT-15-F020 source=Form 990, OLE Health EIN 23-7221695, tax period 2023-07-01 to 2024-06-30 (filed 2025-05-15), Part VII — via ProPublica N",
+   "subject": "person:alicia-hardy"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:alicia-hardy",
+     "name": "Alicia Hardy",
+     "path": "graph/person/1b/person-alicia-hardy-1be9607b.json",
+     "edge_id": "edge:441c5b754d8774c4a39fc98516be2fc9cf96ae3633f48335d36555fb2847e121",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

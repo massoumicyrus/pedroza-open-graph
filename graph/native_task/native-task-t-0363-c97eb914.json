@@ -1,0 +1,115 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "native-task:T-0363",
+ "type": "native_task",
+ "name": "Pedroza T212 | Reconcile Form 460 receipts with Form 461 major-donor outgoing reports across years",
+ "md": "graph/native_task/native-task-t-0363-c97eb914.md",
+ "json": "graph/native_task/native-task-t-0363-c97eb914.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/native_task/native-task-t-0363-c97eb914.json",
+ "aliases": [],
+ "record": {
+  "case_snapshot_ref": "sha256:d524466d4961b5e9ee49a4213fa106464fb65a5edb999194eac06ed2d01c110a",
+  "current_state": "open",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:24:56.631Z",
+    "previous_hash": "0eab1a2e223f91974a151c4414bd034cab8ed3358c99f15963b1b018116d3113",
+    "reason": "Reconcile current request and task evidence without changing underlying agency or native task states."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:25:20.153Z",
+    "previous_hash": "f1dd4914ee7c1b93f1da9d71c4b1e2efc6d3ca70ea6c5c0360f45af1c04adfd0",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "native-task:T-0363",
+  "name": "Pedroza T212 | Reconcile Form 460 receipts with Form 461 major-donor outgoing reports across years",
+  "native_id": "T-0363",
+  "owning_api": "/api/tasks/T-0363",
+  "owning_api_hash": "sha256:b16a2ff50ce08b8febf259a83211a87b20be83f31f67d6887bac24dae9b4519a",
+  "owning_api_verified_at": "2026-11-21T02:22:11Z",
+  "provenance": [
+   {
+    "locator": "T-0363",
+    "source_id": "source:build:native-tasks"
+   }
+  ],
+  "source": "build native task API",
+  "source_state_note": "Current state and November 20 evidence verified through the owning task API.",
+  "title": "Pedroza T212 | Reconcile Form 460 receipts with Form 461 major-donor outgoing reports across years",
+  "type": "native_task",
+  "updated": "2026-11-21T02:22:10.786Z",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:14e3e1806c6db0f27ded3a26afaba5c8c18dbff344425d416e482dd53ff8c082",
+     "evidence_status": null
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:california-secretary-of-state-political-reform-division:PX-16",
+     "name": "State-held campaign filings and independent expenditure indexes",
+     "path": "graph/public_records_request/request-california-secretary-of-state-political-reform-divis-77b0b6aa.json",
+     "edge_id": "edge:4368250002e9543131d3d25418aee46d6678f6a766032828452b74197a04e265",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:d524466d4961b5e9ee49a4213fa106464fb65a5edb999194eac06ed2d01c110a",
+     "name": "Pedroza T212 | Reconcile Form 460 receipts with Form 461 major-donor outgoing reports across years",
+     "path": "graph/source_content/5d/sha256-d524466d4961b5e9ee49a4213fa106464fb65a5edb999194eac06-5de7d2f4.json",
+     "edge_id": "edge:fbfafc5b59a460e574dd343bc18d6f706271edd4d7a3d51a2a80581ced103d68",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "has_case_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:ee19a5e33c22149dba302df185f49ef96a41417060ab8db88c780ccef2159115",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "linked_to_native_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T212",
+     "name": "Reconcile Form 460 receipts with Form 461 major-donor outgoing reports across years",
+     "path": "graph/protocol_task/protocol-task-task-t212-8ec78d25.json",
+     "edge_id": "edge:8e566c8ce93b41b3fbccbb65a45a4b9549fb46a72c2b5bc82405e2fd1c90a94c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

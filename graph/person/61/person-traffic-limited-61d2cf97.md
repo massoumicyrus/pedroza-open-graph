@@ -1,0 +1,42 @@
+# Traffic Limited
+
+`person:traffic-limited` · type `person` · [JSON](person-traffic-limited-61d2cf97.json)
+
+## Record
+
+- **id**: person:traffic-limited
+- **type**: person
+- **name**: Traffic Limited
+- **degree**: `2`
+- **kind**: person
+- **props**: 
+
+```json
+{
+ "props": {
+  "identified_via": "title-extraction",
+  "source": "vm04-beneficiaries"
+ }
+}
+```
+
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "objects.jsonl:7901",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+ }
+]
+```
+
+- **visibility**: public
+
+## Links in (other → this)
+
+**benefited_from** (1)
+
+- [matter:2024-09-10-24-1421-2034081c](../../matter/0a/matter-2024-09-10-24-1421-2034081c-0a2a9779.md) `matter:2024-09-10-24-1421-2034081c`
+

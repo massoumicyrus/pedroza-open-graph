@@ -1,0 +1,309 @@
+# Type: protocol_task
+
+305 objects.
+
+- [Analyze donation concentration relative to all donors across multiple supervisors and election cycles](protocol-task-task-t214-bf01c6d4.md) `protocol-task:task:T214`
+- [Analyze OLE procurement transparency where public grants fund contracted services](protocol-task-task-t233-2dc1d4d1.md) `protocol-task:task:T233`
+- [Ask journalists about original publicly releasable sources behind disputed figures](protocol-task-task-t076-b0345673.md) `protocol-task:task:T076`
+- [Ask original reporters for publicly shareable document IDs underlying disputed seller/lender facts](protocol-task-task-t140-1c102d99.md) `protocol-task:task:T140`
+- [Assess whether there was a market-structure explanation for noncompetitive waste franchises](protocol-task-task-t181-11536b92.md) `protocol-task:task:T181`
+- [Assign adversarial model to challenge each proposed beneficial ownership link](protocol-task-task-t265-4b03fd22.md) `protocol-task:task:T265`
+- [Assign auditor model to detect repeated accounting transactions across recipient entities](protocol-task-task-t266-a26297ed.md) `protocol-task:task:T266`
+- [Assign chronology model to find impossible relationships based on formation dates and roles](protocol-task-task-t268-28612c35.md) `protocol-task:task:T268`
+- [Assign coordinator to split each material new object into bounded fact-finding and cross-examined subtask](protocol-task-task-t273-6593fbf1.md) `protocol-task:task:T273`
+- [Assign independent verification model to recompute every major financial total](protocol-task-task-t264-3818137b.md) `protocol-task:task:T264`
+- [Assign legal-elements review model to distinguish conflict rules, bribery and procurement irregularities](protocol-task-task-t267-2f505d5f.md) `protocol-task:task:T267`
+- [Assign model to compare official explanations with contemporaneous public documentary evidence](protocol-task-task-t270-525690c1.md) `protocol-task:task:T270`
+- [Assign model to review sampling bias in donor/recipient correlations](protocol-task-task-t272-d83f0189.md) `protocol-task:task:T272`
+- [Assign model to test whether apparently unexplained decisions were mandatory rather than discretionary](protocol-task-task-t271-4df6b322.md) `protocol-task:task:T271`
+- [Assign source-genealogy model to collapse copied media reporting into one source family](protocol-task-task-t269-39520c76.md) `protocol-task:task:T269`
+- [Audit all outstanding tasks for already-completed underlying evidence to prevent duplicate sessions](protocol-task-task-t274-d4f0df3e.md) `protocol-task:task:T274`
+- [Audit campaign Meritage payments by vendor, date and amount](protocol-task-task-t051-d4bffb4a.md) `protocol-task:task:T051`
+- [Audit evidence classification of active investigative records versus resolved proceedings](protocol-task-task-t282-3473ecb6.md) `protocol-task:task:T282`
+- [Audit gaps in public record requests for precise document types and dates, not broad fishing](protocol-task-task-t283-49c9e8c7.md) `protocol-task:task:T283`
+- [Audit graph for social media handles attributed solely through matching names](protocol-task-task-t281-633eb8a6.md) `protocol-task:task:T281`
+- [Audit influence hypotheses against policy consistency and administrative precedent](protocol-task-task-t222-1b80c292.md) `protocol-task:task:T222`
+- [Audit no-water exclusion across proposed VM task outputs and task generator rules](protocol-task-task-t284-b5af189e.md) `protocol-task:task:T284`
+- [Audit node-to-node relationships for temporal impossibilities and name collisions](protocol-task-task-t115-081c1261.md) `protocol-task:task:T115`
+- [Audit previously verified allegations for known retractions, corrections or official exonerating documents](protocol-task-task-t280-d3be0dcc.md) `protocol-task:task:T280`
+- [Audit source retrievability: links, archived mirrors, document hashes and API identifiers](protocol-task-task-t275-b284a0fa.md) `protocol-task:task:T275`
+- [Audit task coverage against all 141 media items and their material entities](protocol-task-task-t276-dcbda75b.md) `protocol-task:task:T276`
+- [Audit task coverage against all original subpoena named companies and persons](protocol-task-task-t277-1f6f643b.md) `protocol-task:task:T277`
+- [Audit task coverage against all relevant public-official positions and decision bodies](protocol-task-task-t279-e85bf0e5.md) `protocol-task:task:T279`
+- [Audit task coverage against all significant public contract beneficiaries](protocol-task-task-t278-8a5ede17.md) `protocol-task:task:T278`
+- [Build a graph query to identify paths composed only of primary-source-confirmed edges](protocol-task-task-t259-cb00826c.md) `protocol-task:task:T259`
+- [Build a graph query to show counterevidence on the same entity path](protocol-task-task-t260-3fa3e272.md) `protocol-task:task:T260`
+- [Build a recipient-side public contract benefit index for every material donor-controlled entity](protocol-task-task-t220-a184a4f4.md) `protocol-task:task:T220`
+- [Build an explicit beneficiary-of-vote ontology, distinguishing applicants from ultimate payees](protocol-task-task-t104-8727c564.md) `protocol-task:task:T104`
+- [Build chronological graph snapshots to prevent future ownership from being projected backward](protocol-task-task-t262-d4901bcf.md) `protocol-task:task:T262`
+- [Build complete donation-to-meeting-to-decision intervals using public official calendars when available](protocol-task-task-t209-cff28910.md) `protocol-task:task:T209`
+- [Build distinct lists of all Napa county agreements with monetary ceiling and actual appropriation](protocol-task-task-t142-e71fb77a.md) `protocol-task:task:T142`
+- [Build independent comparison of similar denied applications with differing political connections](protocol-task-task-t164-1e856ad7.md) `protocol-task:task:T164`
+- [Build publicly filed political-spending timeline for every material donor in subpoena named set](protocol-task-task-t206-c44bd35e.md) `protocol-task:task:T206`
+- [Campaign Expenditure Side](protocol-task-task-at-11-f10d1860.md) `protocol-task:task:AT-11`
+- [Check campaign committee termination and residual transfers using original final forms](protocol-task-task-t216-a4b286b7.md) `protocol-task:task:T216`
+- [Check for publicly registered lobbying after leaving office and distinguish entity namesakes](protocol-task-task-t243-728b79dc.md) `protocol-task:task:T243`
+- [Close a task only with citations, contradictory evidence, graph updates and downstream tasks](protocol-task-task-t091-a42c140c.md) `protocol-task:task:T091`
+- [Compare 2015 original Read-assemblage instruments with 2021 six-parcel transfer boundaries](protocol-task-task-t126-b9c4a62e.md) `protocol-task:task:T126`
+- [Compare donor and non-donor outcomes using complete application populations](protocol-task-task-t068-2e2980fc.md) `protocol-task:task:T068`
+- [Compare final payments to engineering estimates for material public works contracts](protocol-task-task-t154-26c54ca9.md) `protocol-task:task:T154`
+- [Compare known Vinedos collateral releases with debt payoff or refinancing records](protocol-task-task-t120-0667cb83.md) `protocol-task:task:T120`
+- [Compare OLE public-finance anomalies to similarly situated health centers](protocol-task-task-t238-78c1db32.md) `protocol-task:task:T238`
+- [Compare original airport redevelopment promises against subsequent outcomes](protocol-task-task-t196-23ad78e9.md) `protocol-task:task:T196`
+- [Compare permitted landfill uses and actual findings in agency inspection history](protocol-task-task-t176-33e8ffef.md) `protocol-task:task:T176`
+- [Compare sole-source winners against open-bid winners in similar service categories](protocol-task-task-t147-5123d391.md) `protocol-task:task:T147`
+- [Competing Explanations Log](protocol-task-task-at-07-1cd30e04.md) `protocol-task:task:AT-07`
+- [Connect post-2025 professional counterparties to prior official decisions and benefits](protocol-task-task-t095-8127b615.md) `protocol-task:task:T095`
+- [Create a ledger of retention, performance bonds, milestone payments and final acceptance where public](protocol-task-task-t152-02d17fa1.md) `protocol-task:task:T152`
+- [Cross-check public Pedroza-related commercial real-estate entity interests against Form 700 disclosure dates](protocol-task-task-t123-8ec21d1b.md) `protocol-task:task:T123`
+- [Cross-check waste-related donated wine, in-kind contributions and monetary donations for duplicate reporting](protocol-task-task-t184-607bba44.md) `protocol-task:task:T184`
+- [Cross-examine airport grand jury's 16 findings against county responses](protocol-task-task-t039-d1ed5853.md) `protocol-task:task:T039`
+- [Cross-examine every claimed recusal and associated related decisions](protocol-task-task-t024-530d2af6.md) `protocol-task:task:T024`
+- [Cross-examine OLE recusals against related historical actions](protocol-task-task-t056-2dc18452.md) `protocol-task:task:T056`
+- [Cross-examine when officials received ownership-related information versus dates of each decision](protocol-task-task-t131-1af73298.md) `protocol-task:task:T131`
+- [Cross-index recurring lawyers, brokers and consultants across cases](protocol-task-task-t073-93253a6c.md) `protocol-task:task:T073`
+- [Cross-validate FBO market-competition analysis against comparable California county airports](protocol-task-task-t201-a13acc15.md) `protocol-task:task:T201`
+- [Deduplicate 136 proposed records requests against existing public releases](protocol-task-task-t077-c2b8dbc1.md) `protocol-task:task:T077`
+- [Define deduplication of repeated articles and replicated filings to prevent fake evidence multiplication](protocol-task-task-t114-a9f50f35.md) `protocol-task:task:T114`
+- [Define two-degree traversal on canonical meaningful edges rather than source mention counts](protocol-task-task-t258-a6c0aaf4.md) `protocol-task:task:T258`
+- [Determine actual scope/dates of reported Poppy Bank consultancy](protocol-task-task-t017-2607925f.md) `protocol-task:task:T017`
+- [Determine each identified lender's documented relationship with other Napa public projects](protocol-task-task-t135-7c513f5a.md) `protocol-task:task:T135`
+- [Determine every financial condition or guarantee attached to the waste franchise transfer](protocol-task-task-t170-27b02fdf.md) `protocol-task:task:T170`
+- [Determine publicly named counterparties to OLE NMTC debt and any subsequent restructuring](protocol-task-task-t229-1cda118e.md) `protocol-task:task:T229`
+- [Determine published professional counterparties of Public Comment podcast and relevant sponsorships](protocol-task-task-t244-d4efae9a.md) `protocol-task:task:T244`
+- [Determine whether FBO selection criteria or evaluation weights changed during the process](protocol-task-task-t189-60baa1b2.md) `protocol-task:task:T189`
+- [Determine whether Vinedos LLC manager/member changes were recorded after 2021](protocol-task-task-t119-0f424f15.md) `protocol-task:task:T119`
+- [Determine which identifiable entities received public funds through OLE Health programs](protocol-task-task-t097-e6dcb4af.md) `protocol-task:task:T097`
+- [Discover actual waste competing bidders and comparators](protocol-task-task-t030-653856e6.md) `protocol-task:task:T030`
+- [Draft targeted airport bidding/evaluation record request](protocol-task-task-t078-30cff8e2.md) `protocol-task:task:T078`
+- [Draft targeted contractor accounts-payable records request](protocol-task-task-t080-c9e5f7bf.md) `protocol-task:task:T080`
+- [Draft targeted waste franchise procurement/payment record request](protocol-task-task-t079-a51ade3c.md) `protocol-task:task:T079`
+- [Enrich Read seller LLCs and recorded related transactions](protocol-task-task-t018-bedabb7d.md) `protocol-task:task:T018`
+- [Enrich relevant Pestoni-affiliated companies separately](protocol-task-task-t032-434f962f.md) `protocol-task:task:T032`
+- [Enumerate every grounded two-degree path between Pedroza and a public-decision beneficiary](protocol-task-task-t092-616f2c11.md) `protocol-task:task:T092`
+- [Examine BA Group consulting contracts and actual payments](protocol-task-task-t038-1641caaf.md) `protocol-task:task:T038`
+- [Examine regional contracting authorities where Pedroza had delegated voting or chair authority](protocol-task-task-t157-02ef9c12.md) `protocol-task:task:T157`
+- [Find actual consulting company legal entity and related public contracts](protocol-task-task-t050-03fcb021.md) `protocol-task:task:T050`
+- [Find airport FBO lease guarantors, assignees and relevant parent companies](protocol-task-task-t187-72c2a92a.md) `protocol-task:task:T187`
+- [Find county airport grant awards related to redevelopment decisions](protocol-task-task-t203-43d390e6.md) `protocol-task:task:T203`
+- [Find county-published professional communications about relevant Vinedos financing/decision disclosures](protocol-task-task-t139-f6faab21.md) `protocol-task:task:T139`
+- [Find cross-cluster owner, officer and consultant overlap among Vinedos, waste and airport](protocol-task-task-t096-bd9392c6.md) `protocol-task:task:T096`
+- [Find downstream waste subcontractors, processors and successor operators](protocol-task-task-t035-b7f0520a.md) `protocol-task:task:T035`
+- [Find every county contract that changed recipient after original authorization](protocol-task-task-t145-ea913029.md) `protocol-task:task:T145`
+- [Find every vote that increased an existing contract's authorized ceiling](protocol-task-task-t144-b6301752.md) `protocol-task:task:T144`
+- [Find firms repeatedly retained through amendments rather than new competitive awards](protocol-task-task-t148-7277ac91.md) `protocol-task:task:T148`
+- [Find full Napa airport FBO legal lease terms and amendments by operating zone](protocol-task-task-t186-18c59fc4.md) `protocol-task:task:T186`
+- [Find independent expenditures that supported or opposed officials in related decisions](protocol-task-task-t215-ac503498.md) `protocol-task:task:T215`
+- [Find material entities in 141 articles with no independent investigation](protocol-task-task-t074-86cfaaab.md) `protocol-task:task:T074`
+- [Find original franchise agreements for UVDS and Clover Flat across all effective predecessor agencies](protocol-task-task-t166-d5c9f8a9.md) `protocol-task:task:T166`
+- [Find payments made by campaign to professional consultants who also worked for governmental beneficiaries](protocol-task-task-t210-a646198b.md) `protocol-task:task:T210`
+- [Find recorded project-specific professional consultants and who retained them](protocol-task-task-t129-5a46c8dc.md) `protocol-task:task:T129`
+- [Find repeat public-contract beneficiaries and rejected bidders](protocol-task-task-t069-d1f3dbd8.md) `protocol-task:task:T069`
+- [Find shared registered addresses and agents as discovery candidates, then independently verify control](protocol-task-task-t103-6e3565d3.md) `protocol-task:task:T103`
+- [Generate parcel-to-owner-to-lender-to-decision path queries with property-level provenance](protocol-task-task-t141-f50e65d0.md) `protocol-task:task:T141`
+- [Generate per-donor machine-readable full citation packet and all graph neighbors](protocol-task-task-t224-a9fa2c4a.md) `protocol-task:task:T224`
+- [Generate query: company owner -> multiple firms -> distinct county benefits](protocol-task-task-t109-8dbe6a88.md) `protocol-task:task:T109`
+- [Generate query: donor -> controls company -> sought award -> decision -> funds disbursed](protocol-task-task-t105-fec31290.md) `protocol-task:task:T105`
+- [Generate query: former official -> current counterpart -> historical award beneficiary](protocol-task-task-t106-e93b338a.md) `protocol-task:task:T106`
+- [Generate query: recusal -> conflict entity -> related earlier/later decisions](protocol-task-task-t108-5af5b163.md) `protocol-task:task:T108`
+- [Generate query: subpoena item -> affiliate -> agency contract -> decision-maker](protocol-task-task-t107-095e954e.md) `protocol-task:task:T107`
+- [Graph Query Coverage Audit](protocol-task-task-at-14-02190714.md) `protocol-task:task:AT-14`
+- [Identify airport bidder donors to other officials in the decision panel](protocol-task-task-t199-19b27622.md) `protocol-task:task:T199`
+- [Identify all county-paid consultants who designed or evaluated airport FBO bids](protocol-task-task-t190-9ba25b53.md) `protocol-task:task:T190`
+- [Identify all emergency or sole-source procurement approvals over Pedroza tenure](protocol-task-task-t146-427b37c7.md) `protocol-task:task:T146`
+- [Identify any publicly recorded commissioner recusal or disclosure relating to airport bidders](protocol-task-task-t192-a9f29eb7.md) `protocol-task:task:T192`
+- [Identify board/staff recommendations leading to the waste transfer approval](protocol-task-task-t169-24ecd6ee.md) `protocol-task:task:T169`
+- [Identify cases where donor-linked companies lost bids or received unfavorable votes](protocol-task-task-t221-97827f55.md) `protocol-task:task:T221`
+- [Identify competitors named in antitrust subpoenas and their public operating footprints](protocol-task-task-t180-e8daecac.md) `protocol-task:task:T180`
+- [Identify contributions by corporate principals using verified identities rather than surname matches](protocol-task-task-t207-b82e2eb1.md) `protocol-task:task:T207`
+- [Identify exact legal persons signing Vinedos deeds, mortgages and assignments in representative capacity](protocol-task-task-t118-38eb24ec.md) `protocol-task:task:T118`
+- [Identify firms with shared officers among the top public procurement recipients](protocol-task-task-t161-4bd990d5.md) `protocol-task:task:T161`
+- [Identify geographic business clusters of donors using entity locations without private residential profiling](protocol-task-task-t218-39602494.md) `protocol-task:task:T218`
+- [Identify nonprofit professional board intersections with material public contractors](protocol-task-task-t235-9b47ad10.md) `protocol-task:task:T235`
+- [Identify procurement evaluators and their disclosed public professional relationships](protocol-task-task-t150-893b9de5.md) `protocol-task:task:T150`
+- [Identify projects receiving multiple county/regional funding streams through connected entities](protocol-task-task-t159-63ebaae0.md) `protocol-task:task:T159`
+- [Identify projects repeatedly delayed and who received extension compensation](protocol-task-task-t155-4f7d0129.md) `protocol-task:task:T155`
+- [Identify publicly documented post-office organizations and business roles](protocol-task-task-t061-d948a195.md) `protocol-task:task:T061`
+- [Identify publicly filed nonprofit related-party transactions and whether ordinary disclosure covers them](protocol-task-task-t236-6ff21c27.md) `protocol-task:task:T236`
+- [Identify relevant public professional profiles and official social posts by principals and entities](protocol-task-task-t100-0c6618cb.md) `protocol-task:task:T100`
+- [Identify unusually amended awards and actual economic changes](protocol-task-task-t070-f23e8b72.md) `protocol-task:task:T070`
+- [Identify which public agencies paid each waste operator and under what agreement](protocol-task-task-t172-fed485c1.md) `protocol-task:task:T172`
+- [Identity Resolution Layer](protocol-task-task-at-01-3ca6a31a.md) `protocol-task:task:AT-01`
+- [Index 170 disclosed subpoena records and settle records-versus-pages dispute](protocol-task-task-t011-3d16e0ef.md) `protocol-task:task:T011`
+- [Inspect airport enterprise fund, vendor contracts and economic alternatives](protocol-task-task-t041-dabc14d5.md) `protocol-task:task:T041`
+- [Inspect business-aviation supplier/contractor relationships evidenced in published procurement](protocol-task-task-t204-0360f85d.md) `protocol-task:task:T204`
+- [Inspect contractor change orders for scope inflation relative to the original bid](protocol-task-task-t153-2d4d9064.md) `protocol-task:task:T153`
+- [Inspect public lobbying registration and appearance logs for significant award recipients](protocol-task-task-t162-ad3f9bc6.md) `protocol-task:task:T162`
+- [Investigate (address omitted) LLC through its current and prior public commercial transactions](protocol-task-task-t124-06b5dda3.md) `protocol-task:task:T124`
+- [Investigate all named individuals' relevant documented business and public roles](protocol-task-task-t004-8556ac24.md) `protocol-task:task:T004`
+- [Investigate commercial relationships of the entities that sold Walt Ranch to the Land Trust](protocol-task-task-t134-163a1db4.md) `protocol-task:task:T134`
+- [Investigate Crawford settlement through public litigation files](protocol-task-task-t064-4bbaf6a5.md) `protocol-task:task:T064`
+- [Investigate documented county consulting clients in independent public nonprofit and corporation records](protocol-task-task-t241-0b0ea07e.md) `protocol-task:task:T241`
+- [Investigate each named subpoena company's history, management and relevant contracting](protocol-task-task-t003-c4f99daf.md) `protocol-task:task:T003`
+- [Investigate historical business identity of all sellers in the 2021 Vinedos purchase](protocol-task-task-t138-350bd91f.md) `protocol-task:task:T138`
+- [Investigate Le Colline applicant, LLCs, counsel and consultants](protocol-task-task-t042-4e8cd7b3.md) `protocol-task:task:T042`
+- [Investigate Measure C complaint and public FPPC outcome](protocol-task-task-t045-d363d5e9.md) `protocol-task:task:T045`
+- [Investigate Mountain Peak applicant, owners and legal intermediaries](protocol-task-task-t043-e1624130.md) `protocol-task:task:T043`
+- [Investigate new (address omitted) LLC and reported managers](protocol-task-task-t025-1b6251c1.md) `protocol-task:task:T025`
+- [Investigate OLE property project lenders and contractors](protocol-task-task-t057-77675667.md) `protocol-task:task:T057`
+- [Investigate political consultants and publicly recorded campaign payees](protocol-task-task-t059-74e64785.md) `protocol-task:task:T059`
+- [Investigate publicly documented compensation/contract services to nonprofit insiders only where filed](protocol-task-task-t237-f2a8f1a1.md) `protocol-task:task:T237`
+- [Investigate publicly documented consulting roles with Pacaso, Farm Bureau and Poppy](protocol-task-task-t049-cbff86ac.md) `protocol-task:task:T049`
+- [Investigate relevant Waste Connections public campaign expenditures and lobbying on state/local waste legislation](protocol-task-task-t178-8a540d08.md) `protocol-task:task:T178`
+- [Investigate significant campaign vendor entities and publicly documented other clients](protocol-task-task-t217-5cb3243f.md) `protocol-task:task:T217`
+- [Investigate Skyservice as distinct entity and any public Napa airport agreements](protocol-task-task-t197-b9936f4d.md) `protocol-task:task:T197`
+- [Investigate the corporate histories of each Poppy Bank transaction counterparty](protocol-task-task-t121-a941e72a.md) `protocol-task:task:T121`
+- [Investigate top 30 donors' relevant companies, contracts and applicants](protocol-task-task-t023-65438b22.md) `protocol-task:task:T023`
+- [Investigate waste-worker claims via docket judgments, not allegations alone](protocol-task-task-t034-0c321320.md) `protocol-task:task:T034`
+- [Investigate whether current commercial entities received county contracts before 2025](protocol-task-task-t247-554e91a0.md) `protocol-task:task:T247`
+- [Investigate whether recorded loan/ownership events preceded, followed or were unrelated to official decisions](protocol-task-task-t132-94c02945.md) `protocol-task:task:T132`
+- [Join new canonical entities across all VM findings](protocol-task-task-t087-6776172e.md) `protocol-task:task:T087`
+- [Locate documented paid current roles from publicly filed statements without assuming hidden income](protocol-task-task-t245-58092009.md) `protocol-task:task:T245`
+- [Locate published recusals or conflict declarations by other officials in same matter](protocol-task-task-t163-fcbf8aa2.md) `protocol-task:task:T163`
+- [Map airport property-lease subsidiaries and controlling corporate group structures](protocol-task-task-t202-1fe8e1d4.md) `protocol-task:task:T202`
+- [Map all project approvals affecting Walt Ranch and adjoining Vinedos business interests](protocol-task-task-t130-74ef9767.md) `protocol-task:task:T130`
+- [Map all subpoena entities to directly affiliated companies and those companies' county awards](protocol-task-task-t098-57a13ae4.md) `protocol-task:task:T098`
+- [Map county employee and agency roles responsible for contract performance oversight](protocol-task-task-t182-85f63c79.md) `protocol-task:task:T182`
+- [Map county-wide Farm Bureau endorsements against voting and grant outcomes without causal leaps](protocol-task-task-t240-0d838ec5.md) `protocol-task:task:T240`
+- [Map Farm Bureau/PAC directors, funding and public policy activity](protocol-task-task-t058-a9fd77ed.md) `protocol-task:task:T058`
+- [Map public procurement complaints or bid protests to resulting decisions](protocol-task-task-t156-5ccb52f8.md) `protocol-task:task:T156`
+- [Map publicly documented recycling or hauling subcontracts with municipal money](protocol-task-task-t173-f711cdb6.md) `protocol-task:task:T173`
+- [Map second-degree relevant affiliates of subpoena-listed entities](protocol-task-task-t099-5e894056.md) `protocol-task:task:T099`
+- [Match all major donor companies to material county decisions](protocol-task-task-t065-8d9dd22d.md) `protocol-task:task:T065`
+- [Match all major donors to publicly documented land-use applicants and company officers](protocol-task-task-t208-a3c9d1be.md) `protocol-task:task:T208`
+- [Match concession/franchise assignment legal entities against SOS registered names](protocol-task-task-t167-79505e8a.md) `protocol-task:task:T167`
+- [Media and Public Statement Archive](protocol-task-task-at-13-8142077b.md) `protocol-task:task:AT-13`
+- [Nonprofit and Grant Crosswalk](protocol-task-task-at-04-2caf9bc6.md) `protocol-task:task:AT-04`
+- [Normalize all major donor aliases and entity IDs](protocol-task-task-t022-217f2416.md) `protocol-task:task:T022`
+- [Obtain airport subpoena and related production index](protocol-task-task-t009-8745f508.md) `protocol-task:task:T009`
+- [Obtain Dec 7 Public Works antitrust subpoena; resolve conflicting return dates](protocol-task-task-t007-93578727.md) `protocol-task:task:T007`
+- [Obtain Jan 18 UVWMA antitrust subpoena](protocol-task-task-t008-38aa5371.md) `protocol-task:task:T008`
+- [OLE Health Entity Disaggregation](protocol-task-task-at-15-7f4a6c90.md) `protocol-task:task:AT-15`
+- [Parcel and Title Chain Completion](protocol-task-task-at-10-b6e062c0.md) `protocol-task:task:AT-10`
+- [Produce prioritized next 25 tasks strictly from highest-yield unresolved new graph nodes](protocol-task-task-t288-016d460d.md) `protocol-task:task:T288`
+- [Protocol review](protocol-task-task-t-0366-7e6df7e9.md) `protocol-task:task:T-0366`
+- [Protocol review](protocol-task-task-t-0367-a7a3b2bf.md) `protocol-task:task:T-0367`
+- [Publish machine-readable path query examples and regression tests against the enriched graph](protocol-task-task-t116-2369310f.md) `protocol-task:task:T116`
+- [Quantify airport lease rent, concession revenue, and publicly reported tenant obligations](protocol-task-task-t194-3e54e58b.md) `protocol-task:task:T194`
+- [Quantify legal effect of term reset and extension in October 2022 Waste Connections deal](protocol-task-task-t168-48d08c3a.md) `protocol-task:task:T168`
+- [Query beneficiary -> owner -> another beneficiary across two distinct official bodies](protocol-task-task-t249-2e8c1910.md) `protocol-task:task:T249`
+- [Query campaign vendor -> other campaign clients -> public award counterparties](protocol-task-task-t254-9a26c39f.md) `protocol-task:task:T254`
+- [Query corporate restructuring -> contract assignment -> public payment](protocol-task-task-t253-b732f864.md) `protocol-task:task:T253`
+- [Query grant recipient -> vendor -> public official affiliation](protocol-task-task-t255-9fe41050.md) `protocol-task:task:T255`
+- [Query intermediary -> participated in procurement -> donor/recipient with date constraints](protocol-task-task-t250-f23b2a59.md) `protocol-task:task:T250`
+- [Query lender -> secured property -> entity -> official approval](protocol-task-task-t251-73427af4.md) `protocol-task:task:T251`
+- [Query official absence/recusal -> other official approval -> recipient entity](protocol-task-task-t252-251e809a.md) `protocol-task:task:T252`
+- [Query previously unconnected business entity -> relevant public contract -> donor-controlled parent](protocol-task-task-t257-32860016.md) `protocol-task:task:T257`
+- [Query professional adviser -> many decision beneficiaries -> awarded amounts](protocol-task-task-t256-252ce612.md) `protocol-task:task:T256`
+- [Rank new branches by public-money amount, decision discretion, missing ownership and expected information gain](protocol-task-task-t112-4ceffb5b.md) `protocol-task:task:T112`
+- [Re-check litigation and administrative claims for later disposition](protocol-task-task-t086-69da6b62.md) `protocol-task:task:T086`
+- [Re-examine donation correlations with non-donor controls](protocol-task-task-t083-99b1faeb.md) `protocol-task:task:T083`
+- [Re-examine every recusal conclusion after full related-vote histories](protocol-task-task-t084-d37144ee.md) `protocol-task:task:T084`
+- [Re-examine subpoena findings after primary document recovery](protocol-task-task-t081-42ac7294.md) `protocol-task:task:T081`
+- [Re-examine Vinedos price/financing with alternative innocent explanations](protocol-task-task-t082-d30252d0.md) `protocol-task:task:T082`
+- [Re-run previously negative searches using newly discovered IDs](protocol-task-task-t089-ef7d2e1f.md) `protocol-task:task:T089`
+- [Re-run top donor entity resolution independently with separate model before accepting links](protocol-task-task-t223-c847808d.md) `protocol-task:task:T223`
+- [Re-test firm ownership and agency claims for mistaken identities](protocol-task-task-t085-17d159fe.md) `protocol-task:task:T085`
+- [Reassess every current-versus-historical connection against alternative ordinary professional explanations](protocol-task-task-t248-fce69018.md) `protocol-task:task:T248`
+- [Rebuild UVDS, Clover Flat, Whitehall and Vista ownership histories](protocol-task-task-t026-053492c1.md) `protocol-task:task:T026`
+- [Recalculate 26-of-40 donor overlap from original filing rows](protocol-task-task-t006-cda03766.md) `protocol-task:task:T006`
+- [Reconcile 10,847 canonical votes with 10,823 imported rows](protocol-task-task-t066-955a3bed.md) `protocol-task:task:T066`
+- [Reconcile 2021 parcel assessed values with transaction price without equating assessment to market value](protocol-task-task-t127-418bdbd7.md) `protocol-task:task:T127`
+- [Reconcile (address omitted) title and related special-purpose legal entity over time](protocol-task-task-t231-af1a6982.md) `protocol-task:task:T231`
+- [Reconcile anomalous public flows against ordinary accounting treatments](protocol-task-task-t088-b4f62c15.md) `protocol-task:task:T088`
+- [Reconcile awarded vendors against accounts-payable naming and tax-ID variants if public](protocol-task-task-t151-46cf2ead.md) `protocol-task:task:T151`
+- [Reconcile employer entries for donors to actual legal entity names at contribution date](protocol-task-task-t219-7294baab.md) `protocol-task:task:T219`
+- [Reconcile FBO-linked donations and their companies](protocol-task-task-t040-2cf3e88f.md) `protocol-task:task:T040`
+- [Reconcile Form 460 receipts with Form 461 major-donor outgoing reports across years](protocol-task-task-t212-8ec78d25.md) `protocol-task:task:T212`
+- [Reconcile Hall $15k/$30k/$42.3k on their distinct bases](protocol-task-task-t020-42cd74ba.md) `protocol-task:task:T020`
+- [Reconcile Lynx/Atlantic/Napa Jet Center campaign contributors to actual persons/entities](protocol-task-task-t198-fae4d51b.md) `protocol-task:task:T198`
+- [Reconcile OLE federal award dollars against publicly reported disbursements](protocol-task-task-t234-7a034264.md) `protocol-task:task:T234`
+- [Reconcile OLE Form 990 versus audited revenue reporting](protocol-task-task-t054-eb85a1b0.md) `protocol-task:task:T054`
+- [Reconcile Peter Read $9.9k versus $23.1k](protocol-task-task-t021-746eca53.md) `protocol-task:task:T021`
+- [Reconcile State Senate campaign receipts and disbursements](protocol-task-task-t060-c8eccccc.md) `protocol-task:task:T060`
+- [Reconstruct Clinic OLE / CommuniCare nonprofit merger and affiliates](protocol-task-task-t052-40366fd1.md) `protocol-task:task:T052`
+- [Reconstruct historic business changes around the date of each major beneficial government action](protocol-task-task-t102-64dde01a.md) `protocol-task:task:T102`
+- [Reconstruct recall allegations from actual filings and decisions](protocol-task-task-t062-b97a83b6.md) `protocol-task:task:T062`
+- [Reconstruct vaccine-process investigation records and costs](protocol-task-task-t063-d1f0fd5e.md) `protocol-task:task:T063`
+- [Reconstruct Waste Connections acquisition scope and closing](protocol-task-task-t027-726060eb.md) `protocol-task:task:T027`
+- [Reconstruct waste franchise contracts, renewals and no-bid assertions](protocol-task-task-t029-3278ad4a.md) `protocol-task:task:T029`
+- [Recover airport second-FBO RFP and actual bid evaluations](protocol-task-task-t036-bc8d9ac3.md) `protocol-task:task:T036`
+- [Recover complete second FBO applicant list and withdrawals or disqualifications](protocol-task-task-t188-7cede718.md) `protocol-task:task:T188`
+- [Recover county documentation of the 2021 Walt Ranch project fiscal and environmental decisions](protocol-task-task-t128-c693c335.md) `protocol-task:task:T128`
+- [Recover grand jury follow-up reporting on airport recommendation implementation](protocol-task-task-t193-6ffe36af.md) `protocol-task:task:T193`
+- [Recover OLE Health affiliate management and contractor relationships associated with county awards](protocol-task-task-t227-4eda3c13.md) `protocol-task:task:T227`
+- [Recover original 2015 deed chains for six Vinedos parcels](protocol-task-task-t012-6f7ac833.md) `protocol-task:task:T012`
+- [Recover signed 2022 waste assignment agreements and appendices](protocol-task-task-t028-ca7d3272.md) `protocol-task:task:T028`
+- [Recurse into each material waste vendor discovered through signed contracts, not only media mentions](protocol-task-task-t185-0b90f15b.md) `protocol-task:task:T185`
+- [Recurse on each losing airport bidder to test legitimate technical or financial disqualification](protocol-task-task-t205-3b732353.md) `protocol-task:task:T205`
+- [Related Official and Colleague Graph](protocol-task-task-at-12-7d7a8d2b.md) `protocol-task:task:AT-12`
+- [Require all suspicious-path outputs to include underlying eligible comparison population](protocol-task-task-t261-cdf9099e.md) `protocol-task:task:T261`
+- [Require each completed task to produce both graph writes and independent follow-on tasks](protocol-task-task-t113-35c422d4.md) `protocol-task:task:T113`
+- [Research relevant 2025-26 corporate roles with historical official-beneficiary ties](protocol-task-task-t242-3b955046.md) `protocol-task:task:T242`
+- [Resolve 39 entities plus one project versus press counts](protocol-task-task-t005-04991982.md) `protocol-task:task:T005`
+- [Resolve every unresolved Vinedos instrument-number mismatch and recording date](protocol-task-task-t136-e3f47cc3.md) `protocol-task:task:T136`
+- [Resolve Farm Bureau versus PAC subpoena instrument count](protocol-task-task-t010-8c423beb.md) `protocol-task:task:T010`
+- [Resolve Poppy Bank $2.7m collateral instruments without double counting](protocol-task-task-t015-9e0c71c2.md) `protocol-task:task:T015`
+- [Resolve project names, docket IDs and vendor names across Legistar and AgendaNet](protocol-task-task-t143-d9f151cc.md) `protocol-task:task:T143`
+- [Retrieve 2016 paper campaign filings](protocol-task-task-t019-ba53c241.md) `protocol-task:task:T019`
+- [Retrieve each annual Form 700 disclosure for service tenure](protocol-task-task-t047-ef2d05e1.md) `protocol-task:task:T047`
+- [Retrieve publicly cited documents missing from article extractions](protocol-task-task-t075-9c69e05d.md) `protocol-task:task:T075`
+- [Reverse-map each significant award beneficiary to publicly documented owners and controllers](protocol-task-task-t093-61605113.md) `protocol-task:task:T093`
+- [Review consent calendar records for individual-recusal and vote ambiguity](protocol-task-task-t067-04184c4a.md) `protocol-task:task:T067`
+- [Review in-kind contribution valuation and whether related campaign expenditures are duplicated](protocol-task-task-t213-5894faf8.md) `protocol-task:task:T213`
+- [Review public franchise rate adjustments and approval votes by period](protocol-task-task-t171-62f8460b.md) `protocol-task:task:T171`
+- [Run a devil's-advocate review of every apparent sole-source anomaly](protocol-task-task-t165-ae04b6a1.md) `protocol-task:task:T165`
+- [Run a falsification agent on each high-materiality inferred connection](protocol-task-task-t110-e93b5d6a.md) `protocol-task:task:T110`
+- [Run an independent prosecutor-style evidence sufficiency assessment on each anomaly](protocol-task-task-t111-415d8203.md) `protocol-task:task:T111`
+- [Run historical revision test on a sample of early low-confidence object edges](protocol-task-task-t286-c4dbb873.md) `protocol-task:task:T286`
+- [Run reproducibility test: regenerate key path from public raw source without private VM notes](protocol-task-task-t287-973636cb.md) `protocol-task:task:T287`
+- [Run separate negative-evidence hunt for cases where donors opposed or lost consequential decisions](protocol-task-task-t285-9ab908bd.md) `protocol-task:task:T285`
+- [Score each possible research path by public record access, materiality and expected novel evidence](protocol-task-task-t263-d1b7d44d.md) `protocol-task:task:T263`
+- [Search low-visibility administrative development approvals for repeat consultants](protocol-task-task-t046-09c4be7b.md) `protocol-task:task:T046`
+- [Separate county-funded OLE projects from all other revenue to avoid false benefit assignment](protocol-task-task-t228-727f6347.md) `protocol-task:task:T228`
+- [Separate Waste Connections acquisition date from JPA consent and operational handover dates](protocol-task-task-t175-3d1fd27b.md) `protocol-task:task:T175`
+- [Spawn new tasks for each material discovered company or contract not yet investigated](protocol-task-task-t090-f9a340ed.md) `protocol-task:task:T090`
+- [Staff and Consultant Network](protocol-task-task-at-05-eaee18e3.md) `protocol-task:task:AT-05`
+- [STOP water-rights, groundwater, diversion, reservoir and hydrology tasks; retain archived evidence only](protocol-task-task-t001-9538c483.md) `protocol-task:task:T001`
+- [Subpoena Instrument Recovery](protocol-task-task-at-09-267499e3.md) `protocol-task:task:AT-09`
+- [Test a public-payment anomaly against service volumes, contract rate structures and inflation](protocol-task-task-t183-14f19805.md) `protocol-task:task:T183`
+- [Test membership exit date against six tax checks and subsequent vote](protocol-task-task-t016-78b5874f.md) `protocol-task:task:T016`
+- [Test Vista/Clover Flat regulatory chronology against original orders](protocol-task-task-t033-a7263994.md) `protocol-task:task:T033`
+- [Test whether a beneficiary's ultimate controller changed before a large grant or contract](protocol-task-task-t160-734871b8.md) `protocol-task:task:T160`
+- [Test whether airport grand jury report conclusions rested on subsequently contradicted data](protocol-task-task-t200-62d108d5.md) `protocol-task:task:T200`
+- [Test whether every Vinedos parcel has all grantor/grantee instruments and amendment identifiers](protocol-task-task-t117-ef725fce.md) `protocol-task:task:T117`
+- [Test whether known property histories contain unrelated similarly named people/entities](protocol-task-task-t137-a93d337c.md) `protocol-task:task:T137`
+- [Test whether OLE-related recusals applied to subsequent similar appropriations](protocol-task-task-t232-4c2c213e.md) `protocol-task:task:T232`
+- [Test whether Poppy Bank's relevant public lending terms match the recorded deal's claimed structure](protocol-task-task-t122-6af4dac9.md) `protocol-task:task:T122`
+- [Test whether public political donations preceded public project applications or were after outcomes](protocol-task-task-t225-e542759a.md) `protocol-task:task:T225`
+- [Timeline Alignment Engine](protocol-task-task-at-06-710028f2.md) `protocol-task:task:AT-06`
+- [Trace $1.7m seller carryback and its recorded assignment](protocol-task-task-t014-4d56ce64.md) `protocol-task:task:T014`
+- [Trace all publicly documented MTC committee funding decisions during chairmanship](protocol-task-task-t158-7a483fbd.md) `protocol-task:task:T158`
+- [Trace donated commercial real estate used by OLE and legally documented grantors](protocol-task-task-t230-9d99b36a.md) `protocol-task:task:T230`
+- [Trace downstream public payments from material awards, including disclosed subcontractors](protocol-task-task-t094-1b0a3e5b.md) `protocol-task:task:T094`
+- [Trace landfill-operator legal entities named in each regulatory enforcement instrument](protocol-task-task-t174-4fe58b87.md) `protocol-task:task:T174`
+- [Trace material waste contracting with neighboring county agencies for market alternatives](protocol-task-task-t179-850f7ee0.md) `protocol-task:task:T179`
+- [Trace monopole project funding, contracts and subcontractors](protocol-task-task-t044-60b81549.md) `protocol-task:task:T044`
+- [Trace Napa Jet Center, Lynx and Atlantic corporate and lease succession](protocol-task-task-t037-853bb17c.md) `protocol-task:task:T037`
+- [Trace official airport commission membership and publicly disclosed business affiliations by year](protocol-task-task-t191-febb9c32.md) `protocol-task:task:T191`
+- [Trace OLE Foundation and NMTC financing/ownership chain](protocol-task-task-t053-6f514ec2.md) `protocol-task:task:T053`
+- [Trace OLE government agreements and actual disbursements](protocol-task-task-t055-448960fb.md) `protocol-task:task:T055`
+- [Trace overlapping public board membership among charity, Farm Bureau and government-linked entities](protocol-task-task-t226-11ae9d33.md) `protocol-task:task:T226`
+- [Trace Pacific Hospitality/Meritage ownership and disclosed interests](protocol-task-task-t048-5a937537.md) `protocol-task:task:T048`
+- [Trace political consultancy firm public clients to county projects that were decided during service](protocol-task-task-t246-4d05ca27.md) `protocol-task:task:T246`
+- [Trace public-company ownership and management of Circle R related ranch entities](protocol-task-task-t125-1bd91e9f.md) `protocol-task:task:T125`
+- [Trace publicly disclosed Form 803 behested payments to actual institutional beneficiaries](protocol-task-task-t211-93789e99.md) `protocol-task:task:T211`
+- [Trace publicly discussed social interactions to independently documented meetings or business connections](protocol-task-task-t101-c029faab.md) `protocol-task:task:T101`
+- [Trace publicly recorded airport capital-improvement contracts and responsible bidders](protocol-task-task-t195-5cff92c8.md) `protocol-task:task:T195`
+- [Trace the Farm Bureau PAC's campaign expenditures and governing officers through original records](protocol-task-task-t239-d80e103d.md) `protocol-task:task:T239`
+- [Trace Walt Ranch acquisition payees and financing counterparties as organizational entities](protocol-task-task-t133-76bd97e0.md) `protocol-task:task:T133`
+- [Trace waste franchise actual revenues and public payments](protocol-task-task-t031-561d97bd.md) `protocol-task:task:T031`
+- [Trace which contracts were signed under delegated purchasing authority without full Board vote](protocol-task-task-t149-cdb304c7.md) `protocol-task:task:T149`
+- [Track high-value awards through actual payments and subcontracting](protocol-task-task-t071-ddd06df5.md) `protocol-task:task:T071`
+- [Track status of Clover Flat litigation and enforcement settlements to 2026](protocol-task-task-t177-2105b095.md) `protocol-task:task:T177`
+- [Transcribe all subpoena named items and disambiguate identities](protocol-task-task-t002-ea2ab97b.md) `protocol-task:task:T002`
+- [UCC and Security Interest Sweep](protocol-task-task-at-03-a77cba46.md) `protocol-task:task:AT-03`
+- [Verify disclosed post-office professional roles and relevant business interests](protocol-task-task-at-08-4ac6bdd6.md) `protocol-task:task:AT-08`
+- [Verify documented commercial entity and registered-agent roles](protocol-task-task-at-02-9872cddf.md) `protocol-task:task:AT-02`
+- [Verify newly asserted owner/officer/agent edges from original documents](protocol-task-task-t072-25eeebf6.md) `protocol-task:task:T072`
+- [Verify parcel-value allocations and correct discount comparison](protocol-task-task-t013-4346746c.md) `protocol-task:task:T013`

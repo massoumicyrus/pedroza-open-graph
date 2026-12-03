@@ -1,0 +1,73 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G039",
+ "type": "proposed_evidence_acquisition",
+ "name": "Business-owned parcels tied to decisions",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g039-f3e4820e.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g039-f3e4820e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g039-f3e4820e.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Recorder",
+  "domain": "Entity control",
+  "id": "acquisition:G039",
+  "name": "Business-owned parcels tied to decisions",
+  "priority_as_reported": "P2",
+  "proposal_ref": "sha256:ea3a2320c124e4ce2b2121e19aedfe8f4ee434c936a2fed3d8378cb58b683b87",
+  "provenance": [
+   {
+    "locator": "acquisitions/G039",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Parcel follow-up requires project and APN",
+  "success_not_inferred": true,
+  "title": "Business-owned parcels tied to decisions",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G039"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:154c52ef6a2258186f9cb6fe058b8f6193de27b8f9895ddf6efc6ba389852793",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:ea3a2320c124e4ce2b2121e19aedfe8f4ee434c936a2fed3d8378cb58b683b87",
+     "name": "Source content ea3a2320c124",
+     "path": "graph/source_content/d3/sha256-ea3a2320c124e4ce2b2121e19aedfe8f4ee434c936a2fed3d8378-d35aaed4.json",
+     "edge_id": "edge:f6932f6a719da483f0687164faf18f4e3c139b3cfc45caca9d5b42568170d4b8",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1594",
+     "name": "Walt Ranch public assessment appeal and recorded instrument indexes",
+     "path": "graph/public_records_request/request-napa-county-26-1594-e0367a78.json",
+     "edge_id": "edge:89a0db059f9bb23b8f0f6c33dd7b423698d76876a2b03a251c74534731d08ed7",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

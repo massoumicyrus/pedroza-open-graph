@@ -1,0 +1,107 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:c-line-express",
+ "type": "company",
+ "name": "company:c-line-express",
+ "md": "graph/company/company-c-line-express-2c9f15cf.md",
+ "json": "graph/company/company-c-line-express-2c9f15cf.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-c-line-express-2c9f15cf.json",
+ "aliases": [
+  "donor:c-line-express"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:c-line-express",
+  "kind": "company",
+  "name": "company:c-line-express",
+  "props": {
+   "city": "American Canyon",
+   "employer": "",
+   "merged_alias_ids": [
+    "donor:c-line-express"
+   ],
+   "note": "County committee donor; printed forms: C Line Express; C-Line Express",
+   "occupation": "",
+   "zip": "94503"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12535",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:9c1687884ce77de7eadfdb08c8e956705a9f57177d5b9291c79fe3a2506872ff",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:dd4a27bcb0920a1914c4d29c1a51661a469211ca41b2b6ec99b03892b04793b0",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "temporal_proximity_90d": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "dec-2021-12-14-napa-21-1269",
+     "name": "PUBLIC HEARING 2:00 P.M. - 2 Hours (Walt Ranch Appeal) Consideration and possible action regarding an appeal filed by Center for Biological Diversity (Appellant",
+     "path": "graph/decision/dec-2021-12-14-napa-21-1269-20117cc5.json",
+     "edge_id": "edge:67ce36bdcf41f4599bce983d1961d4ba62e1953657c57d764c302377a2564d8f",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision:poppy-refi-2021-10-12",
+     "name": "Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 (332 Troon)",
+     "path": "graph/decision/decision-poppy-refi-2021-10-12-76e190f1.json",
+     "edge_id": "edge:5215f58b737f2a52f57213ae2f8714256a4d2ae6d65f9a69c8d3a4a684062b74",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:AT01-F270",
+     "name": "alias_of",
+     "path": "graph/fact/a9/fact-at01-f270-a9066bd2.json",
+     "edge_id": "edge:252a104c784d715de032377a476f912c07fa75fb5b2d0644cbc67ed012b116e9",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:sha256:fc15047ea1ec06be8f7a646d7efdf57c16f9b22113ff31cd8034e0dfccc118ad",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/34/fact-sha256-fc15047ea1ec06be8f7a646d7efdf57c16f9b22113ff31cd-3444427d.json",
+     "edge_id": "edge:837c2ef76a247823ca0040cf8390965b3da9569d22b87ab6e9a10c95b93de75f",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

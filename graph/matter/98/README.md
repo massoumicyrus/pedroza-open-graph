@@ -1,0 +1,53 @@
+# matter, group 98
+
+49 objects.
+
+- [(i) PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: County Executive Officer (ii) CONFERENCE WITH LABOR NEGOTIATORS (Government Code Se](matter-2023-05-30-23-0961-e26cf882-98617be6.md) `matter:2023-05-30-23-0961-e26cf882`
+- [Adopt a Resolution amending the Departmental Allocation List for the Health and Human Services Agency. (Fiscal Impact: $12,000 Expense; HHSA Fund; Budgeted; Dis](matter-2024-07-23-24-1121-3fde767a-988eb54c.md) `matter:2024-07-23-24-1121-3fde767a`
+- [Appoint Thomas Kalbrener to serve on the Napa County Commission on Aging as a Commissioner Emeritus for an indefinite term. (No Fiscal Impact)](matter-2024-11-12-24-1906-df850c22-987554a3.md) `matter:2024-11-12-24-1906-df850c22`
+- [Appointment of Vice Mayor](matter-2014-12-02-hist-11611-099fe1bf-98986ae6.md) `matter:2014-12-02-hist-11611-099fe1bf`
+- [Approve a Budget Amendment for the Napa Berryessa Resort Improvement District (NBRID) Wastewater Disposal Sprayfield Project. (Fiscal Impact: $2,809 Expense; NB](matter-2024-10-29-24-1706-98144245-98892cd7.md) `matter:2024-10-29-24-1706-98144245`
+- [Approve a Budget Amendment for the Napa Berryessa Resort Improvement District (NBRID) Wastewater Disposal Sprayfield Project. (Fiscal Impact: $2,809 Expense; NB](matter-2024-11-05-24-1891-17e596d1-984c1bc8.md) `matter:2024-11-05-24-1891-17e596d1`
+- [Approve and authorize Amendment No. 1 to Agreement 230174B with The Centre for Organization Effectiveness for a maximum annual amount of $500,000 for the term e](matter-2024-07-23-24-1237-8f0b23fd-98122ce2.md) `matter:2024-07-23-24-1237-8f0b23fd`
+- [Auditor-Controller requests adoption of a Resolution establishing the Fiscal Year 2023-24 appropriation limit and estimated revenues subject to the limit for th](matter-2023-10-10-23-1377-8def6fdc-98b7f627.md) `matter:2023-10-10-23-1377-8def6fdc`
+- [Auditor-Controller requests the adoption of a resolution establishing the fiscal year 2016-17 appropriation limit and estimated revenue subject to the limit for](matter-2016-08-30-6w-c33c2ae1-98733d9d.md) `matter:2016-08-30-6w-c33c2ae1`
+- [Award of Construction Contract for Laurel Manor](matter-2014-01-21-hist-9896-d8d0637e-9811936a.md) `matter:2014-01-21-hist-9896-d8d0637e`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes)](matter-2015-12-08-9a-a5ac27eb-98871d00.md) `matter:2015-12-08-9a-a5ac27eb`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2016-01-26-9a-1bd3b027-9876595f.md) `matter:2016-01-26-9a-1bd3b027`
+- [CLOSED SESSION: PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2020-11-10-15a-769aba18-987372e6.md) `matter:2020-11-10-15a-769aba18`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director and John Bartel, Ba](matter-2017-04-18-15c-b327a17a-986ce450.md) `matter:2017-04-18-15c-b327a17a`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2016-04-05-15a-dd64b2d4-98e46e84.md) `matter:2016-04-05-15a-dd64b2d4`
+- [County Counsel requests adoption of a Resolution that will accomplish the following: (1) authorization of and approval for the County Counsel to prepare loan do](matter-2023-07-25-23-1251-607edc6a-98e9425d.md) `matter:2023-07-25-23-1251-607edc6a`
+- [County Executive Officer and Risk/Emergency Services Manager request approval of and authorization for the Chair to sign Amendment No. 3 to Agreement No. 170365](matter-2022-06-21-22-1247-b6de00ea-981199e3.md) `matter:2022-06-21-22-1247-b6de00ea`
+- [Director of Human Resources requests adoption of a resolution implementing a salary adjustment for management positions in the County Executive Office, Agricult](matter-2016-10-18-6dd-a558eb9c-9837d861.md) `matter:2016-10-18-6dd-a558eb9c`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2017-08-01-4a-48572bd3-98630987.md) `matter:2017-08-01-4a-48572bd3`
+- [Director of Planning, Building, and Environmental Services requests the following: Adoption of a resolution amending Part III, Section 10.020 (d) of the County ](matter-2020-09-15-10a-4180b1af-988876c2.md) `matter:2020-09-15-10a-4180b1af`
+- [Director of Public Works requests acceptance of a donation in the amount of $1,500 from Mrs. Jayme Greenwell Grossi c/o HCA Family Fund to the Napa County Anima](matter-2017-03-07-6e-a1c4f118-9822fb00.md) `matter:2017-03-07-6e-a1c4f118`
+- [Director of Public Works requests adoption of a Resolution approving and authorizing the Chair to execute a maintenance agreement with the State of California D](matter-2021-12-07-21-736-87ec9582-98e5abda.md) `matter:2021-12-07-21-736-87ec9582`
+- [Director of Public Works requests approval of plans and specifications for the “Angwin Area Paving Project”, RDS 22-25, authorization to advertise for sealed bi](matter-2023-05-16-23-0800-933592fa-983dc149.md) `matter:2023-05-16-23-0800-933592fa`
+- [Director of Public Works requests the approval of a Budget Transfer for the “Oakville Grade Road Repair”, RDS 19-65 Project (4/5 vote required): 1. Increase app](matter-2023-01-24-23-0006-2bc52b6f-98db6e4b.md) `matter:2023-01-24-23-0006-2bc52b6f`
+- [Director of Public Works requests the following easements necessary for the “Scour Repairs at the Silverado Trail Bridge over Bell Canyon Creek Project - RDS 20](matter-2022-06-21-22-1232-dd72c6d0-984bd66c.md) `matter:2022-06-21-22-1232-dd72c6d0`
+- [District Manager requests adoption of a resolution amending the District Bylaws, Policy, and Procedures Manual to establish meeting dates that coincide with the](matter-2021-12-14-21-1333-deae4554-98752c6e.md) `matter:2021-12-14-21-1333-deae4554`
+- [FRANCHISES' STATUS DISCUSSION AND POSSIBLE ACTION: Agency Manager and Company to provide an update concerning the implementation of franchises' activities.](matter-2024-02-05-24-185-9c0e6499-98056e1c.md) `matter:2024-02-05-24-185-9c0e6499`
+- [INSURANCE DISCUSSION AND REQUESTED ACTION: Approval and acceptance of the Agency's proposed insurance coverage, if said coverage can be obtained.](matter-2022-06-27-22-1327-375370dd-98118a03.md) `matter:2022-06-27-22-1327-375370dd`
+- [Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Agreement No. 170145B with The Regents](matter-2018-07-31-6b-bf7d620b-98e097f5.md) `matter:2018-07-31-6b-bf7d620b`
+- [matter:2016-08-09-9E](matter-2016-08-09-9e-98883e67.md) `matter:2016-08-09-9E`
+- [matter:2016-11-22-6x-a3b27cb4](matter-2016-11-22-6x-a3b27cb4-98abfdfc.md) `matter:2016-11-22-6x-a3b27cb4`
+- [matter:2017-07-11-6O](matter-2017-07-11-6o-98201f68.md) `matter:2017-07-11-6O`
+- [matter:2017-12-05-6B](matter-2017-12-05-6b-981b5a3f.md) `matter:2017-12-05-6B`
+- [matter:2017-12-19-9F](matter-2017-12-19-9f-9876e504.md) `matter:2017-12-19-9F`
+- [matter:2019-04-16-6I](matter-2019-04-16-6i-983fd1cf.md) `matter:2019-04-16-6I`
+- [matter:2019-08-27-6A](matter-2019-08-27-6a-987575eb.md) `matter:2019-08-27-6A`
+- [matter:2019-09-17-6E](matter-2019-09-17-6e-98067734.md) `matter:2019-09-17-6E`
+- [matter:2020-03-24-6A](matter-2020-03-24-6a-988f331d.md) `matter:2020-03-24-6A`
+- [matter:2021-09-28-21-898-25bc8810](matter-2021-09-28-21-898-25bc8810-98062327.md) `matter:2021-09-28-21-898-25bc8810`
+- [matter:2022-01-11-](matter-2022-01-11-9818a8da.md) `matter:2022-01-11-`
+- [matter:2022-03-01-21-1434-27373898](matter-2022-03-01-21-1434-27373898-98c1312d.md) `matter:2022-03-01-21-1434-27373898`
+- [matter:2023-04-04-23-0392-7166ea18](matter-2023-04-04-23-0392-7166ea18-98fa4b47.md) `matter:2023-04-04-23-0392-7166ea18`
+- [matter:2026-03-24-26-330](matter-2026-03-24-26-330-98a9f215.md) `matter:2026-03-24-26-330`
+- [PROTEST HEARING 9:00 AM - INTENTION TO LEVY AND COLLECT ASSESSMENTS FOR JOINT ZONE PROJECT 96-1 (MAINTENANCE AND WATERSHED MANAGEMENT) Conduct a protest hearing](matter-2024-05-14-24-619-14846d72-986b7d11.md) `matter:2024-05-14-24-619-14846d72`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Interim Director of Planning, Building, and Environmental Services](matter-2023-07-25-23-1298-d944c666-98ba4d73.md) `matter:2023-07-25-23-1298-d944c666`
+- [PUBLIC HEARING 9:45 AM - 5 Minutes District Manager requests the following: 1. Open the Public Hearing to consider any objections or protests with respect to sp](matter-2021-06-08-21-400-d96e1c27-98ec7ede.md) `matter:2021-06-08-21-400-d96e1c27`
+- [Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (See NCFPWIA Minutes).](matter-2015-06-16-9m-b34dfae6-987b1f48.md) `matter:2015-06-16-9m-b34dfae6`
+- [Resolution Authorizing the City to Join the HERO PACE Program](matter-2014-01-21-hist-9946-2ecb4db7-98ea8993.md) `matter:2014-01-21-hist-9946-2ecb4db7`
+- [SUPPLEMENTAL ITEM Director of Planning, Building and Environmental Services requests that the Board of Supervisors adopt a resolution to form the Drought and Wa](matter-2021-12-13-21-1381-bdefa823-9813768a.md) `matter:2021-12-13-21-1381-bdefa823`

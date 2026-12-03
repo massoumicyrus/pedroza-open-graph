@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0146",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/10/fact-ep-f0146-1095a3c1.md",
+ "json": "graph/fact/10/fact-ep-f0146-1095a3c1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/10/fact-ep-f0146-1095a3c1.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0146",
+  "name": "press_story_published",
+  "observed_at": "2024-02-09",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10316",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Napa Valley Register published 'U.S. Department of Justice seeks Napa County records on airport, Clover Flat landfill, Vinedos' (2024-02-09)",
+  "src": "https://napavalleyregister.com/news/local/federal-investigation-napa-county-alfredo-pedroza-airport-clover-flat/article_6755e434-c6e6-11ee-a217-0fc84d0c8326.html | MASTER-stories.tsv S095; Topic: Airport / waste / Vinedos",
+  "subject": "facility:clover-flat-landfill",
+  "text": "Napa Valley Register published 'U.S. Department of Justice seeks Napa County records on airport, Clover Flat landfill, Vinedos' (2024-02-09)",
+  "type": "fact",
+  "value": {
+   "date": "2024-02-09",
+   "grade": "SOURCED",
+   "id": "EP-F0146",
+   "object": "Napa Valley Register published 'U.S. Department of Justice seeks Napa County records on airport, Clover Flat landfill, Vinedos' (2024-02-09)",
+   "predicate": "press_story_published",
+   "source": "https://napavalleyregister.com/news/local/federal-investigation-napa-county-alfredo-pedroza-airport-clover-flat/article_6755e434-c6e6-11ee-a217-0fc84d0c8326.html | MASTER-stories.tsv S095; Topic: Airport / waste / Vinedos",
+   "subject": "facility:clover-flat-landfill"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "facility:clover-flat-landfill",
+     "name": "Clover Flat Landfill",
+     "path": "graph/facility/facility-clover-flat-landfill-9291ec23.json",
+     "edge_id": "edge:c2e1f3ebbe1a423f1cbaf7f9ee86e4f72640f55755df0f281fe038ea1185a2cc",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

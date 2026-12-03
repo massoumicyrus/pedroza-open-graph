@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:fred-sallam",
+ "type": "person",
+ "name": "Fred Sallam",
+ "md": "graph/person/e8/person-fred-sallam-e81baeae.md",
+ "json": "graph/person/e8/person-fred-sallam-e81baeae.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/e8/person-fred-sallam-e81baeae.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:fred-sallam",
+  "kind": "person",
+  "name": "Fred Sallam",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9883",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:hands-across-the-valley",
+     "name": "Hands Across the Valley Inc.",
+     "path": "graph/organization/fc/org-hands-across-the-valley-fc7a5554.json",
+     "edge_id": "edge:aec236516f05fa5870ea8b9899dbc43ff09ef6a60eb1e8449ce3826a228ad7e6",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01065",
+     "name": "officer_of",
+     "path": "graph/fact/6a/fact-eppl-01065-6a580b28.json",
+     "edge_id": "edge:aad05eec243307dfa450987177cd92ef03570ed4c07687127756546dfb7c747b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01066",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/3f/fact-eppl-01066-3f118d48.json",
+     "edge_id": "edge:f2e4bfd3eb440e43747b52348c724000aaaee7374280affc2b4b012fa5745438",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1211",
+     "name": "officer_of",
+     "path": "graph/fact/39/fact-f-s1211-395c1fab.json",
+     "edge_id": "edge:8d3b5bcf8aea8ac15ec3c19b42541b7c0eac332dfd0fc3a0debf071f963d5ac8",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

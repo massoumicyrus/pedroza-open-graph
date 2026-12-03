@@ -1,0 +1,79 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:4535ae5d350635a165349e6ab515468e218430a108d7b84f301715ced0e2ed78",
+ "type": "source_content",
+ "name": "OLE Health Entity Disaggregation",
+ "md": "graph/source_content/86/sha256-4535ae5d350635a165349e6ab515468e218430a108d7b84f30171-86f208d1.md",
+ "json": "graph/source_content/86/sha256-4535ae5d350635a165349e6ab515468e218430a108d7b84f30171-86f208d1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/86/sha256-4535ae5d350635a165349e6ab515468e218430a108d7b84f30171-86f208d1.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:4535ae5d350635a165349e6ab515468e218430a108d7b84f301715ced0e2ed78",
+  "name": "OLE Health Entity Disaggregation",
+  "provenance": [
+   {
+    "locator": "content/sha256:4535ae5d350635a165349e6ab515468e218430a108d7b84f301715ced0e2ed78",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": "2026-11-11T04:28:04.015Z",
+   "added_at_basis": "native_task_creation",
+   "claimable": true,
+   "completed_at": null,
+   "completion_criteria": "Disaggregated nonprofit graph with benefit type tags",
+   "description": "Separate OLE Health’s legal entities, real-estate financing, major contractors, and any disclosed official relationships. Test for individual vs organizational benefit.",
+   "history": [
+    {
+     "at": "2026-11-11T04:28:04.015Z",
+     "event": "added",
+     "origin": "native_task"
+    }
+   ],
+   "id": "task:AT-15",
+   "native_completed_at": null,
+   "native_id": "T-0382",
+   "native_state": "open",
+   "removed_at": null,
+   "source_row": 21,
+   "source_state": "Open",
+   "source_where": "990s, county contracts, Form 700, property records",
+   "taken_at": null,
+   "title": "OLE Health Entity Disaggregation",
+   "type": "task",
+   "work_id": "AT-15"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:5a11aa50cd007f20f3a8162544d049b17f144f299c9bba31d4664b64bbc61d1a",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:AT-15",
+     "name": "OLE Health Entity Disaggregation",
+     "path": "graph/protocol_task/protocol-task-task-at-15-7f4a6c90.json",
+     "edge_id": "edge:56d6ce91e358cd904e92f0fa08edac74b18ccae4ed35ca412f96e0a5e4df8ae0",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

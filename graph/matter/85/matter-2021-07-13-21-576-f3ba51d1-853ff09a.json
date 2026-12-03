@@ -1,0 +1,158 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2021-07-13-21-576-f3ba51d1",
+ "type": "matter",
+ "name": "matter:2021-07-13-21-576-f3ba51d1",
+ "md": "graph/matter/85/matter-2021-07-13-21-576-f3ba51d1-853ff09a.md",
+ "json": "graph/matter/85/matter-2021-07-13-21-576-f3ba51d1-853ff09a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/85/matter-2021-07-13-21-576-f3ba51d1-853ff09a.json",
+ "aliases": [
+  "dec-2021-07-13-napa-21-576",
+  "matter:2021-07-13-21-576"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2021-07-13-21-576-f3ba51d1",
+  "kind": "matter",
+  "name": "matter:2021-07-13-21-576-f3ba51d1",
+  "props": {
+   "action": "Adopted the Resolution",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [
+    "Mountain Peak Winery",
+    "Mountain Peak Vineyards"
+   ],
+   "body": "lane4-bos-2021-2022.jsonl",
+   "competition": "not_stated_in_record",
+   "date": "2021-07-13",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "21-576",
+   "flags": [],
+   "linked_entities": [
+    "Mountain Peak Vineyards"
+   ],
+   "matrix_action": "Mountain Peak: adoption of the Findings of Fact on remand, File 21-576",
+   "matrix_beneficiary": "Mountain Peak Vineyards, LLC / Steven Rea",
+   "matrix_connection_before": "As D31/D32",
+   "matrix_evidence_grade": "PRIMARY (Legistar via Lane 4)",
+   "matrix_id": "D33",
+   "matrix_missing_proof": "None specific",
+   "merged_alias_ids": [
+    "dec-2021-07-13-napa-21-576",
+    "matter:2021-07-13-21-576"
+   ],
+   "mover": "",
+   "notes": "Result: Pass; Motion: Motion Text: Approve requested actions.RG,BW; Agenda item A.",
+   "pedroza_disposition": "aye",
+   "researched": true,
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=1827&GUID=2985F0AF-6331-4208-8B99-063E480002D9",
+   "vote_tally": "3 Yes (Alfredo Pedroza, Ryan Gregory, Brad Wagenknecht) / 1 No (Diane Dillon)",
+   "why_included": [
+    "aye+decision+counterparty/amount/link",
+    "linked_entity:Mountain Peak Vineyards"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8472",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "facility:mountain-peak-winery",
+     "name": "Mountain Peak Winery",
+     "path": "graph/facility/facility-mountain-peak-winery-6a296d32.json",
+     "edge_id": "edge:77fc09015fcecedc6f3620d301f86bd5d718e4c9b5af4632ffe86f847abca1d9",
+     "evidence_status": "researched"
+    },
+    {
+     "id": "mountain-peak-vineyards-llc",
+     "name": "Mountain Peak Vineyards, LLC",
+     "path": "graph/organization/af/mountain-peak-vineyards-llc-af7228cf.json",
+     "edge_id": "edge:bd23e3c8db4923c4751e58955e7389d9165a0436b317f23d2e84489e5b0db7d2",
+     "evidence_status": "title-hit"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:11dbf4da76acb7cda8fd8d7ebc6736e5f4676faf5925ac75f7fe1c866e3cd0cc",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06179",
+     "name": "board_action_recorded",
+     "path": "graph/fact/c5/fact-r2evote-06179-c5daab6a.json",
+     "edge_id": "edge:aacbff2b26826670227841f23caa26f7240672d3979612fc7484e8fe40d06e77",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06180",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/01/fact-r2evote-06180-01086182.json",
+     "edge_id": "edge:cdaf9d0dc6fe6b61f1b9e6b5aad943844c5d0578cb6d87e6e2c5b5eb179a27c0",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:sha256:a225b9ebcad2183ac825f9393ffbba23bc1a94464f8ef76cd0c996f272ff46f8",
+     "name": "researched_as",
+     "path": "graph/fact/21/fact-sha256-a225b9ebcad2183ac825f9393ffbba23bc1a94464f8ef76c-2147f1c5.json",
+     "edge_id": "edge:2b88759f0d64e20b285f427c03c2e1f93865a538e60b138cf56f5659415d8cb4",
+     "evidence_status": "lane record"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:33a338f7cbec95bd1cc0f4c3e6c722803b193a1d30bd6f90ad5f4eeb1e321661",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:b6814f8d3804a4a9fb218c1c5b77f14548dad5a1bb9b8b410f7b642a51466e54",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,47 @@
+# matter, group 99
+
+43 objects.
+
+- [8:00 AM CLOSED SESSION: PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Counsel (see Special 8:00 AM Board of Supervisors M](matter-2020-08-18-9a-98e1778a-995a5279.md) `matter:2020-08-18-9a-98e1778a`
+- [9:05 AM Assessor-Recorder-County Clerk ex-officio Registrar of Voters requests Board direction on paying postage on return ballot envelopes for November 2018 an](matter-2018-07-24-9a-a59f4399-9928295d.md) `matter:2018-07-24-9a-a59f4399`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Agenda).](matter-2020-06-23-9j-6f287675-9960d43b.md) `matter:2020-06-23-9j-6f287675`
+- [9:30 AM Recess to the Board of Equalization special meeting (see BOE Minutes).](matter-2018-02-06-9b-87d6f6b2-994c8ab1.md) `matter:2018-02-06-9b-87d6f6b2`
+- [_ Director of Public Works requests approval of and authorization for the Chair to sign the following agreements for the term October 9, 2018 through June 30, 2](matter-2018-10-09-6g-d8fd68a6-992e7bb2.md) `matter:2018-10-09-6g-d8fd68a6`
+- [Approve a Budget Amendment to establish appropriations in the Drought and Water Supply Sustainability project and to reimburse project expenses in the Alternati](matter-2024-03-12-24-142-1a5c77eb-99dffb90.md) `matter:2024-03-12-24-142-1a5c77eb`
+- [Approve a Budget Amendment to increase the Fire Operations Capital Assets appropriation by $1,069,196 to purchase radios, waive competitive bidding requirements](matter-2024-10-15-24-1703-b95310c9-9920a1db.md) `matter:2024-10-15-24-1703-b95310c9`
+- [Approve and authorize Addendum No. 19 to Agreement No. 170547B with the California Department of Justice for cost-sharing in a statewide Electronic Recording De](matter-2024-09-24-24-1618-a4fde8a8-996e2678.md) `matter:2024-09-24-24-1618-a4fde8a8`
+- [Chief Probation Officer requests acceptance of the FY 2014-2015 Progress Reports regarding the Juvenile Justice Crime Prevention Act which supports Functional F](matter-2015-10-06-6a-11c57caa-997ecfbc.md) `matter:2015-10-06-6a-11c57caa`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9)](matter-2019-11-19-15b-6764d146-9936f079.md) `matter:2019-11-19-15b-6764d146`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2019-11-19-15a-9edb6267-9931674b.md) `matter:2019-11-19-15a-9edb6267`
+- [County Executive Officer recommends adoption of a resolution appointing the Assistant County Executive Officer, Leanne Link, as County Alternate Representative ](matter-2015-07-14-6u-ffeac218-9969e046.md) `matter:2015-07-14-6u-ffeac218`
+- [County Executive Officer requests appointment of one member and one alternate member of the Board of Supervisors to serve on the California State Association of](matter-2021-10-19-21-937-a1383703-992d4af5.md) `matter:2021-10-19-21-937-a1383703`
+- [County Executive Officer requests approval of the following actions regarding the 2017-2018 Grand Jury Final Report: 1. Accept and file the 2017-2018 Grand Jury](matter-2018-07-10-6w-ea169398-9985151e.md) `matter:2018-07-10-6w-ea169398`
+- [Director of Public Works requests approval of a Budget Transfer for the following (4/5 vote required): 1. Increase Transfer Out appropriations by $33,300 in SB1](matter-2023-06-27-23-1123-d62edd44-9992066b.md) `matter:2023-06-27-23-1123-d62edd44`
+- [Director of Public Works requests the following for the “Silverado Trail Guardrail MM 0.00 - MM 11.0 Project” RDS 20-01 Federal Project #HSIPL 5921 (079), and “](matter-2022-06-07-22-1102-26e19644-99fb1db4.md) `matter:2022-06-07-22-1102-26e19644`
+- [Director of Public Works requests the following:Award of the contract for the Zinfandel Lane Paving Project, RDS 19-05 to Ghilotti Construction Company of Santa](matter-2020-05-19-6n-b8b45a04-99e38801.md) `matter:2020-05-19-6n-b8b45a04`
+- [District Engineer requests approval of a Budget Transfer for the following (4/5 vote required): 1. Increase intrafund transfers-out appropriations by $70,000 in](matter-2021-11-16-21-1224-3b5bf202-9922021b.md) `matter:2021-11-16-21-1224-3b5bf202`
+- [Interim County Executive Officer requests the Board receive a presentation for operating the Re-entry Facility and discuss next steps.](matter-2023-04-18-23-0650-da012d86-9951edd2.md) `matter:2023-04-18-23-0650-da012d86`
+- [matter:2014-07-11-hist-10662-93b4267e](matter-2014-07-11-hist-10662-93b4267e-99452ada.md) `matter:2014-07-11-hist-10662-93b4267e`
+- [matter:2016-05-24-9F](matter-2016-05-24-9f-990d79ba.md) `matter:2016-05-24-9F`
+- [matter:2017-06-20-6s-3efe4369](matter-2017-06-20-6s-3efe4369-9928cb5c.md) `matter:2017-06-20-6s-3efe4369`
+- [matter:2017-08-29-6Q](matter-2017-08-29-6q-99764c01.md) `matter:2017-08-29-6Q`
+- [matter:2018-04-24-6D](matter-2018-04-24-6d-99483fff.md) `matter:2018-04-24-6D`
+- [matter:2018-04-24-6J](matter-2018-04-24-6j-99ea5257.md) `matter:2018-04-24-6J`
+- [matter:2019-10-08-6K](matter-2019-10-08-6k-99abea3f.md) `matter:2019-10-08-6K`
+- [matter:2019-11-19-6P](matter-2019-11-19-6p-99d9182b.md) `matter:2019-11-19-6P`
+- [matter:2019-12-10-10C](matter-2019-12-10-10c-9961aa3d.md) `matter:2019-12-10-10C`
+- [matter:2020-01-14-6U](matter-2020-01-14-6u-993a5c6d.md) `matter:2020-01-14-6U`
+- [matter:2020-03-10-6U](matter-2020-03-10-6u-9943424b.md) `matter:2020-03-10-6U`
+- [matter:2020-06-23-9A](matter-2020-06-23-9a-99a66a5e.md) `matter:2020-06-23-9A`
+- [matter:2020-12-08-10B](matter-2020-12-08-10b-9990ab87.md) `matter:2020-12-08-10B`
+- [matter:2021-08-17-](matter-2021-08-17-99ee2d30.md) `matter:2021-08-17-`
+- [matter:2022-02-08-](matter-2022-02-08-997744a7.md) `matter:2022-02-08-`
+- [matter:2023-06-26-23-1144-05f6e218](matter-2023-06-26-23-1144-05f6e218-994a7e63.md) `matter:2023-06-26-23-1144-05f6e218`
+- [matter:2023-11-07-23-1708-9b5b3fed](matter-2023-11-07-23-1708-9b5b3fed-9904d5fe.md) `matter:2023-11-07-23-1708-9b5b3fed`
+- [matter:2024-06-25-24-1038-e3e839eb](matter-2024-06-25-24-1038-e3e839eb-99c5c2d3.md) `matter:2024-06-25-24-1038-e3e839eb`
+- [matter:2024-12-03-24-1719](matter-2024-12-03-24-1719-99b54d30.md) `matter:2024-12-03-24-1719`
+- [Napa County Mental Health Board to present its annual report covering July 1, 2015 through June 30, 2016. Napa County Mental Health Board Chair Theresa Comstock](matter-2016-10-18-9h-4605abc5-999f34df.md) `matter:2016-10-18-9h-4605abc5`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957) Title: County Counsel](matter-2021-12-07-21-1346-2fe21f3d-99be6071.md) `matter:2021-12-07-21-1346-2fe21f3d`
+- [PUBLIC HEARING 1:30 PM - 5 Minutes Auditor-Controller requests the following actions related to the Napa County Flood Control and Water Conservation District's ](matter-2021-06-22-21-323-e3d7222f-99c14fd4.md) `matter:2021-06-22-21-323-e3d7222f`
+- [REPORTS FROM JURISDICTIONS DISCUSSION ITEM: Reports by the member jurisdictions of current information relevant to the Agency: Napa County Calistoga St. Helena ](matter-2023-10-16-23-1746-a764b4f0-99cb700f.md) `matter:2023-10-16-23-1746-a764b4f0`
+- [SET MATTER 11:30 AM CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2):](matter-2023-02-07-23-0235-08f9c278-993f8f70.md) `matter:2023-02-07-23-0235-08f9c278`

@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2023-06-27-23-1091-9dad9ed4",
+ "type": "matter",
+ "name": "Presentation of a proclamation designating June 2023 as PRIDE Month in Napa County.",
+ "md": "graph/matter/db/matter-2023-06-27-23-1091-9dad9ed4-db8f8d25.md",
+ "json": "graph/matter/db/matter-2023-06-27-23-1091-9dad9ed4-db8f8d25.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/db/matter-2023-06-27-23-1091-9dad9ed4-db8f8d25.json",
+ "aliases": [
+  "matter:2023-06-27-23-1091"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2023-06-27-23-1091-9dad9ed4",
+  "kind": "matter",
+  "name": "Presentation of a proclamation designating June 2023 as PRIDE Month in Napa County.",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2023-06-27",
+   "file": "23-1091",
+   "merged_alias_ids": [
+    "matter:2023-06-27-23-1091"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=7192&GUID=3B8F2745-6FCD-4A4C-8993-E9000FE73B67"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:17088",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:32b58b7bb6e52c8ffb6ebcafc3e6146b6fb80367053cf289c9707d4a2294c2bc",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06767",
+     "name": "board_action_recorded",
+     "path": "graph/fact/3b/fact-r2evote-06767-3b45f3ff.json",
+     "edge_id": "edge:65333a58d8f7d8c5af1642e5b431cfdaf59ae9ff0e4d73e79ff1fbdbe63fabbf",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06768",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/0a/fact-r2evote-06768-0aac7d49.json",
+     "edge_id": "edge:2dcc9d8beb1d35c4f444f35a8218371e5b2209f20b056c25fab8627cbacf07f3",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:069fee4fae2d0e0d7aeee1ce2404ed064c58d64acc0c12ee2437a3ed477102b8",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3934de82a6323c57428498656ec1a08c36c85debbc4076192dff5b6e2a4f31cb",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

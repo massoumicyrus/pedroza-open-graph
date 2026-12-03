@@ -1,0 +1,92 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-9b-04371e47",
+ "type": "matter",
+ "name": "Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (See NBRID Minutes).",
+ "md": "graph/matter/c4/matter-2015-07-14-9b-04371e47-c4f8da64.md",
+ "json": "graph/matter/c4/matter-2015-07-14-9b-04371e47-c4f8da64.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/c4/matter-2015-07-14-9b-04371e47-c4f8da64.json",
+ "aliases": [
+  "matter:2015-07-14-9B"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-9b-04371e47",
+  "kind": "matter",
+  "name": "Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (See NBRID Minutes).",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "9B",
+   "merged_alias_ids": [
+    "matter:2015-07-14-9B"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:13005",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:fb8a929e2cc81d79b3b7b61a4edff8199871d2e7d1d696f3ac88276297461dc7",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00260",
+     "name": "board_action_recorded",
+     "path": "graph/fact/05/fact-r2evote-00260-0572e1e9.json",
+     "edge_id": "edge:b5ce705e39032bb7a2cb7eb86c46009d40ce97f8a5250e52f65df3c816b9c459",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:b29958f8f61452abbb8569642f020b71c1f86595ec409ac37c6335b802d1f91a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:f4b44811984dec12ecc27f91fdad91ab2b3e00e6c5337f2b4767fd335b9f4c98",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

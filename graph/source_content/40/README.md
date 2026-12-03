@@ -1,0 +1,11 @@
+# source_content, group 40
+
+7 objects.
+
+- [Board minutes: January 10, 2017](sha256-95712e6950e1c559ff7ade898ad5b09f21219e45a536f3c3f7db8-403ba218.md) `sha256:95712e6950e1c559ff7ade898ad5b09f21219e45a536f3c3f7db885d9d1d9d8a`
+- [Find independent expenditures that supported or opposed officials in related decisions](sha256-3126cfefadbd0aedbb58be70776fe908f4022789a569a712ab6e4-40ac262c.md) `sha256:3126cfefadbd0aedbb58be70776fe908f4022789a569a712ab6e493daeece88f`
+- [Pedroza County appointment instrument and transmittal](sha256-bd220b9f09f9d6e4cf8011683f1716dc975bfb1e1b66e427b6697-40164ab0.md) `sha256:bd220b9f09f9d6e4cf8011683f1716dc975bfb1e1b66e427b6697067646b160f`
+- [Source content 6d4a23ef9ee3](sha256-6d4a23ef9ee3f176588734e5a36bd6f18446c71defb5d29d66ba4-40dfbfe7.md) `sha256:6d4a23ef9ee3f176588734e5a36bd6f18446c71defb5d29d66ba457f2ad2064b`
+- [Source content 8b669bd034c0](sha256-8b669bd034c0248a4645cd8baecaa0bd8f7f9c444900e4ed42c0f-409a3ae8.md) `sha256:8b669bd034c0248a4645cd8baecaa0bd8f7f9c444900e4ed42c0fa4a328697ca`
+- [Source content da6a70ccde49](sha256-da6a70ccde49b96d7c70b58e291e66c379c52e89440de2ed9dbbe-40ce0ac9.md) `sha256:da6a70ccde49b96d7c70b58e291e66c379c52e89440de2ed9dbbe3657f7b59f4`
+- [Source content ef6899d00616](sha256-ef6899d00616584e3651a5ea73cdfa552ae7968c3163a299a3fc4-407e42e2.md) `sha256:ef6899d00616584e3651a5ea73cdfa552ae7968c3163a299a3fc41bf2f59fd27`

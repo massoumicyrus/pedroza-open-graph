@@ -1,0 +1,51 @@
+# matter, group 7a
+
+47 objects.
+
+- [9:20 AM](matter-2019-09-17-9b-9cf62999-7aa3d7bc.md) `matter:2019-09-17-9b-9cf62999`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Agenda).](matter-2018-09-11-9b-a744e4ad-7a94aa1e.md) `matter:2018-09-11-9b-a744e4ad`
+- [9:45 AM County Executive Officer seeks discussion and possible direction on a proposal to pilot a Junior Accessory Dwelling Unit Loan Program and create up to f](matter-2018-05-22-9b-cf376cbd-7a9715e6.md) `matter:2018-05-22-9b-cf376cbd`
+- [Acting Director of Human Resources and Chief Information Officer request the adoption of a resolution amending the Departmental Allocation List as follows, effe](matter-2015-07-21-6l-bd69df07-7a11a8ca.md) `matter:2015-07-21-6l-bd69df07`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests acceptance of a donation of The Turrentine Outlook, June 2016 publication from Turrentine Brok](matter-2016-07-12-6n-ff7dd4a5-7a7c7cc3.md) `matter:2016-07-12-6n-ff7dd4a5`
+- [Appointment to the Disability Access Board of Appeals and the Building and Fire Code Board of Appeals](matter-2014-06-17-hist-10985-fe343d8c-7abf56cc.md) `matter:2014-06-17-hist-10985-fe343d8c`
+- [Approve and authorize creation of Project 25009 for the “Wragg Canyon Overlay and Maintenance”; and approve a Budget Amendment. (Fiscal Impact: $500,000 Expense](matter-2024-09-10-24-1376-08da7694-7a2ca087.md) `matter:2024-09-10-24-1376-08da7694`
+- [Approve and authorize Purchase and Sale Agreement No. 250170B (FC) for the acquisition of one Flood Protection Levee Easement, one Slope Easement and one Tempor](matter-2024-10-22-24-1743-c4a10a82-7ac4fa63.md) `matter:2024-10-22-24-1743-c4a10a82`
+- [Approve Fire Services Agreement No. 250236B between Napa County and the California Department of Veteran's Affairs - Yountville Veteran's Home, for fire protect](matter-2024-10-29-24-1781-538eebca-7a5b21da.md) `matter:2024-10-29-24-1781-538eebca`
+- [Approve Purchase and Sale Agreement No.250056B (FC) for the acquisition of one Flood Protection Levee Easement, one Slope Easement, and one Temporary Constructi](matter-2024-08-13-24-1330-4026d281-7a6db700.md) `matter:2024-08-13-24-1330-4026d281`
+- [Approve the Comprehensive Memorandum of Understanding between the City of Napa and the Napa Police Officers™ Association ,,](matter-2014-09-16-hist-11367-bab5b038-7a06f797.md) `matter:2014-09-16-hist-11367-bab5b038`
+- [Auditor-Controller requests the Board to accept and instruct the Clerk of the Board to file the quarterly report of donations received for the quarter ended Mar](matter-2021-05-18-21-223-4d01a7ac-7ad6f8cf.md) `matter:2021-05-18-21-223-4d01a7ac`
+- [Authorize preparation of the necessary accounting entries to close the financial books for the fiscal year ended June 30, 2024. (Fiscal Impact: $3,554,206 Expen](matter-2024-08-20-24-1410-108277e9-7a4aec42.md) `matter:2024-08-20-24-1410-108277e9`
+- [Award of Construction Contract for Fire Station No. 1 Seismic Retrofit & Roof Replacement Project](matter-2013-08-06-hist-9203-bf208030-7a5b5f9c.md) `matter:2013-08-06-hist-9203-bf208030`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Heather Ruiz, Human Resources Director Employee Organizati](matter-2017-03-07-15c-82349230-7aa0123e.md) `matter:2017-03-07-15c-82349230`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: John and Judy Ahmann, as individuals and Trustees of the Ahm](matter-2017-04-18-15d-56558088-7a4898b3.md) `matter:2017-04-18-15d-56558088`
+- [CONSENT ITEMS](matter-2022-10-27-x-aaed338f-7a60ce7a.md) `matter:2022-10-27-x-aaed338f`
+- [County Executive Officer requests approval of the following: 1. Budget Transfer No. CEO021 increasing appropriations in the General Expenditure budget (10510), ](matter-2018-06-19-6kk-7cf2e428-7af0a4b7.md) `matter:2018-06-19-6kk-7cf2e428`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to terminate Agreement No. 170806B and sign Revenue Agr](matter-2023-02-07-23-0143-ac567b44-7ae5d108.md) `matter:2023-02-07-23-0143-ac567b44`
+- [Director of Human Resources and Auditor-Controller request adoption of a Resolution amending the Departmental Allocation List for the Auditor-Controller’s Offic](matter-2022-03-01-22-426-0dadb2ff-7ad2c324.md) `matter:2022-03-01-22-426-0dadb2ff`
+- [Director of Planning, Building and Environmental Services and County Fire Chief request approval of and authorization for the Chair to sign written comments rel](matter-2022-05-17-22-1021-df6b9f6e-7acff824.md) `matter:2022-05-17-22-1021-df6b9f6e`
+- [Director of Public Works requests the following actions related to the Airport Pavement Management System Study: 1. Approval of and authorization for the](matter-2016-06-21-6ee-fe924ddc-7a70a3b6.md) `matter:2016-06-21-6ee-fe924ddc`
+- [FRANCHISES' STATUS DISCUSSION AND POSSIBLE ACTION: Agency Manager and Company to provide an update concerning the implementation of franchises' activities.](matter-2024-10-21-24-1760-753d8af5-7a484d4e.md) `matter:2024-10-21-24-1760-753d8af5`
+- [matter:2015-06-15-9A](matter-2015-06-15-9a-7ac88f11.md) `matter:2015-06-15-9A`
+- [matter:2016-06-14-9F](matter-2016-06-14-9f-7a8a64e8.md) `matter:2016-06-14-9F`
+- [matter:2017-02-07-6O](matter-2017-02-07-6o-7a200b86.md) `matter:2017-02-07-6O`
+- [matter:2017-04-04-9H](matter-2017-04-04-9h-7aaa56cb.md) `matter:2017-04-04-9H`
+- [matter:2017-06-20-6A](matter-2017-06-20-6a-7a285f03.md) `matter:2017-06-20-6A`
+- [matter:2017-06-20-6UU](matter-2017-06-20-6uu-7aa187af.md) `matter:2017-06-20-6UU`
+- [matter:2018-04-24-6S](matter-2018-04-24-6s-7a2cc23c.md) `matter:2018-04-24-6S`
+- [matter:2018-05-08-6O](matter-2018-05-08-6o-7ae58e56.md) `matter:2018-05-08-6O`
+- [matter:2018-05-22-10D](matter-2018-05-22-10d-7a6846ce.md) `matter:2018-05-22-10D`
+- [matter:2018-12-04-6h-4e837780](matter-2018-12-04-6h-4e837780-7ae3e878.md) `matter:2018-12-04-6h-4e837780`
+- [matter:2018-12-18-6y-d76f566e](matter-2018-12-18-6y-d76f566e-7a5eb363.md) `matter:2018-12-18-6y-d76f566e`
+- [matter:2019-01-08-6B](matter-2019-01-08-6b-7ab198a0.md) `matter:2019-01-08-6B`
+- [matter:2019-02-26-6X](matter-2019-02-26-6x-7a5c360d.md) `matter:2019-02-26-6X`
+- [matter:2019-04-23-6n-e07bb6d6](matter-2019-04-23-6n-e07bb6d6-7aeab607.md) `matter:2019-04-23-6n-e07bb6d6`
+- [matter:2019-12-17-6G](matter-2019-12-17-6g-7adc08a4.md) `matter:2019-12-17-6G`
+- [matter:2020-02-11-6N](matter-2020-02-11-6n-7a6cb450.md) `matter:2020-02-11-6N`
+- [matter:2020-12-15-9I](matter-2020-12-15-9i-7aa16f50.md) `matter:2020-12-15-9I`
+- [matter:2021-06-08-21-364-5976839b](matter-2021-06-08-21-364-5976839b-7a61a764.md) `matter:2021-06-08-21-364-5976839b`
+- [matter:2024-06-04-24-379](matter-2024-06-04-24-379-7a4ab3af.md) `matter:2024-06-04-24-379`
+- [matter:2024-10-15-24-1571-782fe0e5](matter-2024-10-15-24-1571-782fe0e5-7a66b335.md) `matter:2024-10-15-24-1571-782fe0e5`
+- [Proclamation "Food Day"](matter-2013-10-15-hist-9612-2f1e85b9-7a6b6156.md) `matter:2013-10-15-hist-9612-2f1e85b9`
+- [Professional Services Agreement to prepare an Environmental Impact Report (EIR).](matter-2014-05-20-hist-10667-fbcb37d0-7a24d3f4.md) `matter:2014-05-20-hist-10667-fbcb37d0`
+- [Registrar of Voters and Chief Information Officer to discuss options and request direction from Board regarding mandatory redistricting of Supervisorial Distric](matter-2020-01-07-10a-773cb6d2-7a272ea6.md) `matter:2020-01-07-10a-773cb6d2`
+- [SET MATTER 10:00 AM - 1 Hour Director of Planning, Building and Environmental Services (PBES) requests direction on the attached draft ordinance establishing li](matter-2021-10-19-21-978-a9bb1768-7aefe6ac.md) `matter:2021-10-19-21-978-a9bb1768`

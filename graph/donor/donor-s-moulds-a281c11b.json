@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:s-moulds",
+ "type": "donor",
+ "name": "S Moulds",
+ "md": "graph/donor/donor-s-moulds-a281c11b.md",
+ "json": "graph/donor/donor-s-moulds-a281c11b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-s-moulds-a281c11b.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:s-moulds",
+  "kind": "donor",
+  "name": "S Moulds",
+  "props": {
+   "note": "County committee donor; printed forms: S Moulds"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:830",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:b7964eab006577c00aa54afbafb916bb452ffdb74e5295f63837391377c78341",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:c9586d908de207307a85ed3ed1ddc87c8869e666daa60185fb3e94305c906068",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "probable_link_not_merge": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:steve-moulds",
+     "name": "Steve Moulds",
+     "path": "graph/person/b0/person-steve-moulds-b0845fc1.json",
+     "edge_id": "edge:21a4f66c741c4038b614a1228a4ed2712790bd8c488568f3ac001af627f5ba60",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:44d00abd3f6bfd3a9071257bf85e556551eb1a77235643df8f44d0261e98d436",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/77/fact-sha256-44d00abd3f6bfd3a9071257bf85e556551eb1a77235643df-77f0e84d.json",
+     "edge_id": "edge:de4f507d4d2e43e0f569ed142188261ad0753d1c2c657196ca1854f0aa05d282",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

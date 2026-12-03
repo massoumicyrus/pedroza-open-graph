@@ -1,0 +1,69 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "business:napa-valley-petroleum-inc",
+ "type": "business",
+ "name": "Napa Valley Petroleum, Inc.",
+ "md": "graph/business/business-napa-valley-petroleum-inc-620d7146.md",
+ "json": "graph/business/business-napa-valley-petroleum-inc-620d7146.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/business/business-napa-valley-petroleum-inc-620d7146.json",
+ "aliases": [],
+ "record": {
+  "created_at": "2026-11-16T11:38:35.749Z",
+  "id": "business:napa-valley-petroleum-inc",
+  "identity_status": "Named counterparty in Agreement 180153B; no unsupported beneficial-owner attribution",
+  "name": "Napa Valley Petroleum, Inc.",
+  "provenance": [
+   {
+    "locator": "Item 6G",
+    "source_id": "document:sha256:5434e620b44addb626ff76a307a54d44504c5d628b3c62b7ccb6b60bbf766447"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "https://napa.granicus.com/MinutesViewer.php?clip_id=4544&doc_id=33ccd35e-1ed8-11eb-a4b6-0050569183fa&view_id=2",
+    "relation": "sourced_from",
+    "to": "document:sha256:5434e620b44addb626ff76a307a54d44504c5d628b3c62b7ccb6b60bbf766447"
+   }
+  ],
+  "src": "https://napa.granicus.com/MinutesViewer.php?clip_id=4544&doc_id=33ccd35e-1ed8-11eb-a4b6-0050569183fa&view_id=2",
+  "type": "business",
+  "visibility": "public"
+ },
+ "out": {
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:sha256:5434e620b44addb626ff76a307a54d44504c5d628b3c62b7ccb6b60bbf766447",
+     "name": "Napa County Board minutes, March 24, 2020",
+     "path": "graph/document/b0/document-sha256-5434e620b44addb626ff76a307a54d44504c5d628b3c-b0b1d310.json",
+     "edge_id": "edge:908d1f9ae0494e7228fb62a1f413dcf3ecf29dfe766318bd566ddf932f506692",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "article:gregory-napa-valley-petroleum-recusal",
+     "name": "Gregory recused from Napa Valley Petroleum’s 2020 contract amendment",
+     "path": "graph/article/article-gregory-napa-valley-petroleum-recusal-b584f278.json",
+     "edge_id": "edge:a9aa436763288a839d6a5369377714dbbb64ab24b21b4856e9fd2856ec6142a1",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "source_observation:napa-bos:2020-03-24:6G",
+     "name": "Agreement 180153B, Amendment 2 — Napa Valley Petroleum",
+     "path": "graph/_sheets/document-sha256-5434e620b44addb626ff76a307a54d44504c5d628b3c-b0b1d310#row-source_observation:napa-bos:2020-03-24:6G",
+     "edge_id": "edge:c03394646576a7e472b43c84023c10c7021422aef5c877745eeb31b7d4407746",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

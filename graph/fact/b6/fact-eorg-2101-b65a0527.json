@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-2101",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/b6/fact-eorg-2101-b65a0527.md",
+ "json": "graph/fact/b6/fact-eorg-2101-b65a0527.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b6/fact-eorg-2101-b65a0527.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "CONFIRMED",
+  "id": "fact:EORG-2101",
+  "name": "principal_address",
+  "observed_at": "2024-03-07",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6711",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "10 Hahnemann Lane, Napa, CA 94558 (SOI change)",
+  "src": "walt-area-census/fleet-entities/entities.md | §5",
+  "subject": "company:vinedos-ap-llc",
+  "text": "10 Hahnemann Lane, Napa, CA 94558 (SOI change)",
+  "type": "fact",
+  "value": {
+   "date": "2024-03-07",
+   "grade": "CONFIRMED",
+   "id": "EORG-2101",
+   "object": "10 Hahnemann Lane, Napa, CA 94558 (SOI change)",
+   "predicate": "principal_address",
+   "source": "walt-area-census/fleet-entities/entities.md | §5",
+   "subject": "company:vinedos-ap-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:vinedos-ap-llc",
+     "name": "Vinedos AP LLC",
+     "path": "graph/company/company-vinedos-ap-llc-da1cbc49.json",
+     "edge_id": "edge:3b6cea58e93da6fee1f043106b597b087ef5c256bc283cad74b835db74cc8796",
+     "evidence_status": "CONFIRMED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

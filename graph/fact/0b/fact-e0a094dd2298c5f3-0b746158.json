@@ -1,0 +1,106 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:e0a094dd2298c5f3",
+ "type": "fact",
+ "name": "The FPPC respondent search lists sworn complaint 2022-00267 under Conflict of Interests, opened March 25, 2022. On November 11, 2026 it showed open and pending ",
+ "md": "graph/fact/0b/fact-e0a094dd2298c5f3-0b746158.md",
+ "json": "graph/fact/0b/fact-e0a094dd2298c5f3-0b746158.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/0b/fact-e0a094dd2298c5f3-0b746158.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "verified_primary_record",
+  "id": "fact:e0a094dd2298c5f3",
+  "locator": "Exact respondent search, single matching row, case status and disposition columns",
+  "name": "The FPPC respondent search lists sworn complaint 2022-00267 under Conflict of Interests, opened March 25, 2022. On November 11, 2026 it showed open and pending ",
+  "observed_at": "2026-11-11T11:50:56.479Z",
+  "predicate": "case_status",
+  "provenance": [
+   {
+    "locator": "records/fact:e0a094dd2298c5f3",
+    "source_id": "source:gmail:attachment:1a1ca729722a9946"
+   }
+  ],
+  "quote": "2022-00267",
+  "source_date": "2022-03-25",
+  "source_ids": [
+   "page:https://sfsearch.fppc.ca.gov/sfsearch/EnfCases/Search?ChosenFilter=Respondent%20%2F%20Complainant&q=Alfredo%20Pedroza"
+  ],
+  "source_versions": {
+   "person-export-2026-11-11.1": "sha256:625044e18dcbc8f6d8ba8493dd3164b1f63c508dac7123c7a7a9cac998aa1a7f"
+  },
+  "src": "https://sfsearch.fppc.ca.gov/sfsearch/EnfCases/Search?ChosenFilter=Respondent%20%2F%20Complainant&q=Alfredo%20Pedroza",
+  "subject": "ENT-PERSON-PEDROZA",
+  "text": "The FPPC respondent search lists sworn complaint 2022-00267 under Conflict of Interests, opened March 25, 2022. On November 11, 2026 it showed open and pending and no disposition. The row does not establish a violation.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:ccf61532c8ec8285b5323a753ca3cf0766ebeddfe5b00e1158c49a6e8ffcb459",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:774611310dcf82625ada8375475f7b2765ba47ab1d8b375d4354f97782005df5",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:625044e18dcbc8f6d8ba8493dd3164b1f63c508dac7123c7a7a9cac998aa1a7f",
+     "name": "Source content 625044e18dcb",
+     "path": "graph/source_content/63/sha256-625044e18dcbc8f6d8ba8493dd3164b1f63c508dac7123c7a7a9c-6367a0eb.json",
+     "edge_id": "edge:817f5d4367f13c4cadfefdaddf0138b80b5d6dcff67e93dec56a24ceac0b6cc6",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "page:https://sfsearch.fppc.ca.gov/sfsearch/EnfCases/Search?ChosenFilter=Respondent%20%2F%20Complainant&q=Alfredo%20Pedroza",
+     "name": "Enforcement case search: Alfredo Pedroza",
+     "path": "graph/web_page/page-https-sfsearch-fppc-ca-gov-sfsearch-enfcases-search-cho-9617ec38.json",
+     "edge_id": "edge:7d8960853b0aa30a0b53e4d0d84bbbae911aa6610f64e8132b91e7d62c646aa2",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:ccc8f9734c0498ac5e739cea0f7b52c87c6a0b9f4dbc30a6b70565e24a71626d",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

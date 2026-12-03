@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-12-06-22-2044-8b1c3739",
+ "type": "matter",
+ "name": "SET MATTER 9:30 AM - Airport Director of Public Works requests the following actions regarding fixed base operator (FBO) Agreements at the Napa County Airport: ",
+ "md": "graph/matter/e5/matter-2022-12-06-22-2044-8b1c3739-e51c17e4.md",
+ "json": "graph/matter/e5/matter-2022-12-06-22-2044-8b1c3739-e51c17e4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/e5/matter-2022-12-06-22-2044-8b1c3739-e51c17e4.json",
+ "aliases": [
+  "matter:2022-12-06-22-2044"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-12-06-22-2044-8b1c3739",
+  "kind": "matter",
+  "name": "SET MATTER 9:30 AM - Airport Director of Public Works requests the following actions regarding fixed base operator (FBO) Agreements at the Napa County Airport: 1. Adoption of a resolution determining ",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-12-06",
+   "file": "22-2044",
+   "merged_alias_ids": [
+    "matter:2022-12-06-22-2044"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=5818&GUID=16BAD2DA-F4A6-455C-BF44-B1A91C829DEA"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16721",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:42c1f13ff9f27c48ffe0132ab97d0ccce1776e74d8e250a9c8b8f74bc455993e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06539",
+     "name": "board_action_recorded",
+     "path": "graph/fact/9d/fact-r2evote-06539-9d47587c.json",
+     "edge_id": "edge:271689b8f8dffcf099ca24526d2cabb5e464a46889cea2ab6519bd881ed924b1",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06540",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/dc/fact-r2evote-06540-dc560287.json",
+     "edge_id": "edge:57b806507e35c7e1f684752bfc33b71d599fde5ba0748875b49b6569c8fd3289",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3de0696c848654163bc783b348b3a54eb4eedb69b88b6e09b3e81c7222db9d1c",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d419079ed63707a73f7d5a4b8fc42b7d6ddcc59f01b68b9adb805874d9349fa8",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

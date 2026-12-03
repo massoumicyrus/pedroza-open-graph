@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:F264",
+ "type": "fact",
+ "name": "spending_profile",
+ "md": "graph/fact/2f/fact-f264-2f677fe2.md",
+ "json": "graph/fact/2f/fact-f264-2f677fe2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2f/fact-f264-2f677fe2.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:F264",
+  "name": "spending_profile",
+  "observed_at": "",
+  "predicate": "spending_profile",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:360",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "100% of itemized cash went to legal and compliance (Kaufman $7,988.53 + RCBS $3,554.25 = $11,542.78 of $12,149.00, 95.0%) plus contribution processing (eFundraising $556.22) and $50.00 unitemized; the only campaign-services vendor engaged, Corazon Media, was never paid",
+  "src": "senate-schedule-e-payees.tsv (L9 §5.4)",
+  "subject": "committee:pedroza-for-state-senate-2024",
+  "text": "100% of itemized cash went to legal and compliance (Kaufman $7,988.53 + RCBS $3,554.25 = $11,542.78 of $12,149.00, 95.0%) plus contribution processing (eFundraising $556.22) and $50.00 unitemized; the only campaign-services vendor engaged, Corazon Media, was never paid",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "PRIMARY",
+   "id": "F264",
+   "object": "100% of itemized cash went to legal and compliance (Kaufman $7,988.53 + RCBS $3,554.25 = $11,542.78 of $12,149.00, 95.0%) plus contribution processing (eFundraising $556.22) and $50.00 unitemized; the only campaign-services vendor engaged, Corazon Media, was never paid",
+   "predicate": "spending_profile",
+   "source": "senate-schedule-e-payees.tsv (L9 §5.4)",
+   "subject": "committee:1459667"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:c04bca9ee200b0f7f5e6d4fbb93fc0e75e53b60bb4ad1e4d153d2eca0d6fee13",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

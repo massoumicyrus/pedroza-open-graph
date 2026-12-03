@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00279",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/81/fact-r2evote-00279-81b5ab47.md",
+ "json": "graph/fact/81/fact-r2evote-00279-81b5ab47.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/81/fact-r2evote-00279-81b5ab47.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00279",
+  "name": "board_action_recorded",
+  "observed_at": "2015-08-11",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13854",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to approve minutes as amended.; motion passed",
+  "src": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=3090 | lane1-bos-2015-2016.jsonl date=2015-08-11 file=3A",
+  "subject": "matter:2015-08-11-3A",
+  "text": "to approve minutes as amended.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2015-08-11",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00279",
+   "object": "to approve minutes as amended.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=3090 | lane1-bos-2015-2016.jsonl date=2015-08-11 file=3A",
+   "subject": "matter:2015-08-11-3A"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2015-08-11-3A",
+     "name": "matter:2015-08-11-3A",
+     "path": "graph/matter/b4/matter-2015-08-11-3a-b4594053.json",
+     "edge_id": "edge:46553d4988f62b3682ae178882ea0e293407ee7ade0d2991c749e3fc95137093",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

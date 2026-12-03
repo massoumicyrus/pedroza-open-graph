@@ -1,0 +1,386 @@
+{
+ "about_this_file": "Rows read from one spreadsheet tab. Each row is a source_observation (where it was read) joined to its source_value (the cell values). Row ids are the graph ids.",
+ "source_id": "document:sha256:2f8b95a085f949050772db03b31114767bbd0c38b395493d14814cb682304a8b",
+ "source": {
+  "id": "document:sha256:2f8b95a085f949050772db03b31114767bbd0c38b395493d14814cb682304a8b",
+  "observed_at": "2026-11-16T10:46:45.497Z",
+  "original_bytes": 9560,
+  "original_sha256": "2f8b95a085f949050772db03b31114767bbd0c38b395493d14814cb682304a8b",
+  "provenance": [
+   {
+    "observed_at": "2026-11-16T10:46:45.497Z",
+    "sha256": "2f8b95a085f949050772db03b31114767bbd0c38b395493d14814cb682304a8b",
+    "source_url": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+   }
+  ],
+  "retrieval_state": "verified_original_bytes",
+  "source_system": "Legistar",
+  "source_url": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+  "src": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+  "title": "Official Legistar API response 2f8b95a085f9",
+  "type": "document",
+  "visibility": "public"
+ },
+ "rows": [
+  {
+   "row": null,
+   "id": "source_observation:legistar:capture:6217c465cb042d42e9c80ad3",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napacity",
+    "event_id": 1337,
+    "fields": {
+     "client": "napacity",
+     "count": 3,
+     "event_id": 1337,
+     "headers": {
+      "cache-control": "no-cache",
+      "content-length": "9560",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Mon, 16 Nov 2026 10:46:45 GMT",
+      "expires": "-1",
+      "granicusserver": "gasmp-legapi2",
+      "pragma": "no-cache",
+      "server": "Microsoft-IIS/10.0",
+      "x-aspnet-version": "4.0.30319",
+      "x-powered-by": "ASP.NET"
+     },
+     "observed_at": "2026-11-16T10:46:45.497Z",
+     "sha256": "2f8b95a085f949050772db03b31114767bbd0c38b395493d14814cb682304a8b",
+     "status": 200,
+     "url": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+    },
+    "header_capture_status": "captured",
+    "interpretation": "One observed API retrieval and its retained response metadata. The body is the existing source document, not duplicated here. A capture is not a government decision or proof that a referenced record does not exist.",
+    "observed_at": "2026-11-16T10:46:45.497Z",
+    "original_bytes": 9560,
+    "original_sha256": "2f8b95a085f949050772db03b31114767bbd0c38b395493d14814cb682304a8b",
+    "provenance": [
+     {
+      "capture_file_sha256": "25555d153040358bc7972e3f92c1f42c697e141f762ed39f3d332da13c7f0497",
+      "capture_locator": "line 89",
+      "capture_source_path": "/var/lib/misc-sheets/napa-decision-items-napacity.jsonl",
+      "observed_at": "2026-11-16T10:46:45.497Z",
+      "source_id": "document:sha256:2f8b95a085f949050772db03b31114767bbd0c38b395493d14814cb682304a8b",
+      "source_url": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "raw_document_ref": "document:sha256:2f8b95a085f949050772db03b31114767bbd0c38b395493d14814cb682304a8b",
+    "record_kind": "api_capture",
+    "retrieval_state": "original_body_hash_verified_and_linked",
+    "source_classification": {
+     "capture_source": "event_items_endpoint",
+     "endpoint_kind": "event_items",
+     "jurisdiction": "City of Napa"
+    },
+    "source_kind": "event_items",
+    "source_record_id": "6217c465cb042d42e9c80ad3",
+    "source_system": "Legistar",
+    "source_url": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "src": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Legistar retrieval metadata: napacity event_items 2026-11-16T10:46:45.497Z"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napacity:event_item:22775",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napacity",
+    "date": "2015-10-22T00:00:00",
+    "event_id": 1337,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemActionId": 363,
+     "EventItemActionName": "adopted",
+     "EventItemAgendaSequence": 1,
+     "EventItemConsent": 0,
+     "EventItemEventId": 1337,
+     "EventItemGuid": "B965D096-D99F-49E3-A798-CB2FF6128B3B",
+     "EventItemId": 22775,
+     "EventItemLastModifiedUtc": "2018-01-19T22:18:05.213",
+     "EventItemMatterAttachments": [
+      {
+       "MatterAttachmentAgiloftId": 0,
+       "MatterAttachmentFileName": "4117.pdf",
+       "MatterAttachmentGuid": "AC2B7D20-18D5-4DFB-936B-1F136BBAA4E9",
+       "MatterAttachmentHyperlink": "https://napacity.legistar1.com/napacity/attachments/4117.pdf",
+       "MatterAttachmentId": 4117,
+       "MatterAttachmentIsBoardLetter": false,
+       "MatterAttachmentIsHyperlink": false,
+       "MatterAttachmentIsMinuteOrder": false,
+       "MatterAttachmentIsSupportingDocument": false,
+       "MatterAttachmentLastModifiedUtc": "2018-01-19T22:23:26.007",
+       "MatterAttachmentMatterVersion": "0",
+       "MatterAttachmentName": " Agenda Report",
+       "MatterAttachmentPrintWithReports": false,
+       "MatterAttachmentRowVersion": "AAAAAAAhbuM=",
+       "MatterAttachmentShowOnInternetPage": true,
+       "MatterAttachmentSort": -2147483648
+      },
+      {
+       "MatterAttachmentAgiloftId": 0,
+       "MatterAttachmentFileName": "4118.pdf",
+       "MatterAttachmentGuid": "B223DFAF-E40C-4300-ACBF-11D530DD8255",
+       "MatterAttachmentHyperlink": "https://napacity.legistar1.com/napacity/attachments/4118.pdf",
+       "MatterAttachmentId": 4118,
+       "MatterAttachmentIsBoardLetter": false,
+       "MatterAttachmentIsHyperlink": false,
+       "MatterAttachmentIsMinuteOrder": false,
+       "MatterAttachmentIsSupportingDocument": false,
+       "MatterAttachmentLastModifiedUtc": "2018-01-19T22:23:26.1",
+       "MatterAttachmentMatterVersion": "0",
+       "MatterAttachmentName": " Applications_Redacted",
+       "MatterAttachmentPrintWithReports": false,
+       "MatterAttachmentRowVersion": "AAAAAAAhbuQ=",
+       "MatterAttachmentShowOnInternetPage": true,
+       "MatterAttachmentSort": -2147483648
+      }
+     ],
+     "EventItemMatterFile": "HIST-13111",
+     "EventItemMatterGuid": "E26C75F9-FA70-448F-82A5-D0C879480308",
+     "EventItemMatterId": 2775,
+     "EventItemMatterStatus": "Historical",
+     "EventItemMatterType": "Historical",
+     "EventItemMinutesSequence": 1,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAAgVpU=",
+     "EventItemTitle": "Appointment to the Parks and Recreation Advisory Commission",
+     "EventItemVersion": "1"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "City of Napa",
+    "matter_id": 2775,
+    "name": "Appointment to the Parks and Recreation Advisory Commission",
+    "provenance": [
+     {
+      "locator": "EventItemId=22775",
+      "observed_at": "2026-11-16T10:46:45.497Z",
+      "source_id": "document:sha256:2f8b95a085f949050772db03b31114767bbd0c38b395493d14814cb682304a8b",
+      "source_url": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 22775,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Appointment to the Parks and Recreation Advisory Commission"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napacity:event_item:23129",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napacity",
+    "date": "2015-10-22T00:00:00",
+    "event_id": 1337,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemActionId": 363,
+     "EventItemActionName": "adopted",
+     "EventItemAgendaSequence": 1,
+     "EventItemConsent": 0,
+     "EventItemEventId": 1337,
+     "EventItemGuid": "84DE5042-6B80-4E31-B891-B1D357BB40C1",
+     "EventItemId": 23129,
+     "EventItemLastModifiedUtc": "2018-01-19T22:18:16.187",
+     "EventItemMatterAttachments": [
+      {
+       "MatterAttachmentAgiloftId": 0,
+       "MatterAttachmentFileName": "4109.pdf",
+       "MatterAttachmentGuid": "CE477349-A3CE-4D68-A6C6-898170343D7A",
+       "MatterAttachmentHyperlink": "https://napacity.legistar1.com/napacity/attachments/4109.pdf",
+       "MatterAttachmentId": 4109,
+       "MatterAttachmentIsBoardLetter": false,
+       "MatterAttachmentIsHyperlink": false,
+       "MatterAttachmentIsMinuteOrder": false,
+       "MatterAttachmentIsSupportingDocument": false,
+       "MatterAttachmentLastModifiedUtc": "2018-01-19T22:23:25.223",
+       "MatterAttachmentMatterVersion": "0",
+       "MatterAttachmentName": " Agenda Report",
+       "MatterAttachmentPrintWithReports": false,
+       "MatterAttachmentRowVersion": "AAAAAAAhbts=",
+       "MatterAttachmentShowOnInternetPage": true,
+       "MatterAttachmentSort": -2147483648
+      },
+      {
+       "MatterAttachmentAgiloftId": 0,
+       "MatterAttachmentFileName": "4110.pdf",
+       "MatterAttachmentGuid": "02A5F04E-5EB4-4AF6-8F28-ADDC11D3262F",
+       "MatterAttachmentHyperlink": "https://napacity.legistar1.com/napacity/attachments/4110.pdf",
+       "MatterAttachmentId": 4110,
+       "MatterAttachmentIsBoardLetter": false,
+       "MatterAttachmentIsHyperlink": false,
+       "MatterAttachmentIsMinuteOrder": false,
+       "MatterAttachmentIsSupportingDocument": false,
+       "MatterAttachmentLastModifiedUtc": "2018-01-19T22:23:25.333",
+       "MatterAttachmentMatterVersion": "0",
+       "MatterAttachmentName": " Applications Redacted",
+       "MatterAttachmentPrintWithReports": false,
+       "MatterAttachmentRowVersion": "AAAAAAAhbtw=",
+       "MatterAttachmentShowOnInternetPage": true,
+       "MatterAttachmentSort": -2147483648
+      },
+      {
+       "MatterAttachmentAgiloftId": 0,
+       "MatterAttachmentFileName": "4111.pdf",
+       "MatterAttachmentGuid": "F48B165F-4931-4B29-AEFC-28B080202BB5",
+       "MatterAttachmentHyperlink": "https://napacity.legistar1.com/napacity/attachments/4111.pdf",
+       "MatterAttachmentId": 4111,
+       "MatterAttachmentIsBoardLetter": false,
+       "MatterAttachmentIsHyperlink": false,
+       "MatterAttachmentIsMinuteOrder": false,
+       "MatterAttachmentIsSupportingDocument": false,
+       "MatterAttachmentLastModifiedUtc": "2018-01-19T22:23:25.46",
+       "MatterAttachmentMatterVersion": "0",
+       "MatterAttachmentName": " Bicyle and Trails Advisory Commission",
+       "MatterAttachmentPrintWithReports": false,
+       "MatterAttachmentRowVersion": "AAAAAAAhbt0=",
+       "MatterAttachmentShowOnInternetPage": true,
+       "MatterAttachmentSort": -2147483648
+      }
+     ],
+     "EventItemMatterFile": "HIST-13091",
+     "EventItemMatterGuid": "497524FF-FC49-418B-884E-34A7E677DC80",
+     "EventItemMatterId": 2776,
+     "EventItemMatterStatus": "Historical",
+     "EventItemMatterType": "Historical",
+     "EventItemMinutesSequence": 1,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAAgWs8=",
+     "EventItemTitle": "Interviews and Appointments to the Bicycle and Trails Advisory Commission",
+     "EventItemVersion": "1"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "City of Napa",
+    "matter_id": 2776,
+    "name": "Interviews and Appointments to the Bicycle and Trails Advisory Commission",
+    "provenance": [
+     {
+      "locator": "EventItemId=23129",
+      "observed_at": "2026-11-16T10:46:45.497Z",
+      "source_id": "document:sha256:2f8b95a085f949050772db03b31114767bbd0c38b395493d14814cb682304a8b",
+      "source_url": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 23129,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Interviews and Appointments to the Bicycle and Trails Advisory Commission"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napacity:event_item:23891",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napacity",
+    "date": "2015-10-22T00:00:00",
+    "event_id": 1337,
+    "evidence_status": "official_source_record",
+    "fields": {
+     "EventItemActionId": 363,
+     "EventItemActionName": "adopted",
+     "EventItemAgendaSequence": 1,
+     "EventItemConsent": 0,
+     "EventItemEventId": 1337,
+     "EventItemGuid": "0D5E1562-9EF3-40C9-AE28-0DB71B34ECE8",
+     "EventItemId": 23891,
+     "EventItemLastModifiedUtc": "2018-01-19T22:18:43.593",
+     "EventItemMatterAttachments": [
+      {
+       "MatterAttachmentAgiloftId": 0,
+       "MatterAttachmentFileName": "7982.pdf",
+       "MatterAttachmentGuid": "1E8925D6-8205-4D95-869D-F01726956505",
+       "MatterAttachmentHyperlink": "https://napacity.legistar1.com/napacity/attachments/7982.pdf",
+       "MatterAttachmentId": 7982,
+       "MatterAttachmentIsBoardLetter": false,
+       "MatterAttachmentIsHyperlink": false,
+       "MatterAttachmentIsMinuteOrder": false,
+       "MatterAttachmentIsSupportingDocument": false,
+       "MatterAttachmentLastModifiedUtc": "2018-01-19T22:32:08.33",
+       "MatterAttachmentMatterVersion": "0",
+       "MatterAttachmentName": " Agenda Report",
+       "MatterAttachmentPrintWithReports": false,
+       "MatterAttachmentRowVersion": "AAAAAAAhfgw=",
+       "MatterAttachmentShowOnInternetPage": true,
+       "MatterAttachmentSort": -2147483648
+      },
+      {
+       "MatterAttachmentAgiloftId": 0,
+       "MatterAttachmentFileName": "7983.pdf",
+       "MatterAttachmentGuid": "0301140A-EC23-43B9-A859-5C023949C10D",
+       "MatterAttachmentHyperlink": "https://napacity.legistar1.com/napacity/attachments/7983.pdf",
+       "MatterAttachmentId": 7983,
+       "MatterAttachmentIsBoardLetter": false,
+       "MatterAttachmentIsHyperlink": false,
+       "MatterAttachmentIsMinuteOrder": false,
+       "MatterAttachmentIsSupportingDocument": false,
+       "MatterAttachmentLastModifiedUtc": "2018-01-19T22:32:08.44",
+       "MatterAttachmentMatterVersion": "0",
+       "MatterAttachmentName": " Applications Redacted",
+       "MatterAttachmentPrintWithReports": false,
+       "MatterAttachmentRowVersion": "AAAAAAAhfg0=",
+       "MatterAttachmentShowOnInternetPage": true,
+       "MatterAttachmentSort": -2147483648
+      },
+      {
+       "MatterAttachmentAgiloftId": 0,
+       "MatterAttachmentFileName": "7984.pdf",
+       "MatterAttachmentGuid": "BBEDCF4C-31F5-436A-9EEB-0AE57A68472F",
+       "MatterAttachmentHyperlink": "https://napacity.legistar1.com/napacity/attachments/7984.pdf",
+       "MatterAttachmentId": 7984,
+       "MatterAttachmentIsBoardLetter": false,
+       "MatterAttachmentIsHyperlink": false,
+       "MatterAttachmentIsMinuteOrder": false,
+       "MatterAttachmentIsSupportingDocument": false,
+       "MatterAttachmentLastModifiedUtc": "2018-01-19T22:32:08.533",
+       "MatterAttachmentMatterVersion": "0",
+       "MatterAttachmentName": " CDBG Citizens Committee Bylaws",
+       "MatterAttachmentPrintWithReports": false,
+       "MatterAttachmentRowVersion": "AAAAAAAhfg4=",
+       "MatterAttachmentShowOnInternetPage": true,
+       "MatterAttachmentSort": -2147483648
+      }
+     ],
+     "EventItemMatterFile": "HIST-13092",
+     "EventItemMatterGuid": "B83FC74C-1D88-4F4B-9514-D3418B1BE2C4",
+     "EventItemMatterId": 2774,
+     "EventItemMatterStatus": "Historical",
+     "EventItemMatterType": "Historical",
+     "EventItemMinutesSequence": 1,
+     "EventItemRollCallFlag": 0,
+     "EventItemRowVersion": "AAAAAAAgZAc=",
+     "EventItemTitle": "Interviews and Appointments to the Community Development Block Grant (CDBG) Citizens' Committee",
+     "EventItemVersion": "1"
+    },
+    "future_as_of_capture": false,
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "City of Napa",
+    "matter_id": 2774,
+    "name": "Interviews and Appointments to the Community Development Block Grant (CDBG) Citizens' Committee",
+    "provenance": [
+     {
+      "locator": "EventItemId=23891",
+      "observed_at": "2026-11-16T10:46:45.497Z",
+      "source_id": "document:sha256:2f8b95a085f949050772db03b31114767bbd0c38b395493d14814cb682304a8b",
+      "source_url": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1"
+     }
+    ],
+    "record_kind": "event_item",
+    "source_record_id": 23891,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napacity/Events/1337/EventItems?AgendaNote=1&MinutesNote=1&Attachments=1",
+    "title": "Interviews and Appointments to the Community Development Block Grant (CDBG) Citizens' Committee"
+   }
+  }
+ ]
+}

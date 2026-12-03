@@ -1,0 +1,67 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:jon-dennis",
+ "type": "person",
+ "name": "J'On Dennis",
+ "md": "graph/person/f0/person-jon-dennis-f0a9aac7.md",
+ "json": "graph/person/f0/person-jon-dennis-f0a9aac7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/f0/person-jon-dennis-f0a9aac7.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:jon-dennis",
+  "kind": "person",
+  "name": "J'On Dennis",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9597",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "business:hundred-acre",
+     "name": "Hundred Acre",
+     "path": "graph/business/business-hundred-acre-bbc4c04c.json",
+     "edge_id": "edge:7f3f0558aaa7dffefd07723123217acebe4a6048cc320b80589e25c190c59b8d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:EPPL-00439",
+     "name": "registered_agent_of",
+     "path": "graph/fact/f6/fact-eppl-00439-f60ca8f2.json",
+     "edge_id": "edge:2d1100e67d6648dbace3bbe309d918b0b931654852421f0676f738e74ab2e2ca",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0120",
+     "name": "registered_agent_of",
+     "path": "graph/fact/bf/fact-f-s0120-bfee659e.json",
+     "edge_id": "edge:0a804533428377ad59d9b591a2138a98e4226eaafbd413543db183e3f3714dea",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

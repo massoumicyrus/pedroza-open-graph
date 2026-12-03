@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00634",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/67/fact-eppl-00634-677b4601.md",
+ "json": "graph/fact/67/fact-eppl-00634-677b4601.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/67/fact-eppl-00634-677b4601.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00634",
+  "name": "officer_of",
+  "observed_at": "2005-11-21",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8995",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:zillow",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0432 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/zillow-inc.html",
+  "subject": "person:jennifer-rock",
+  "text": "company:zillow",
+  "type": "fact",
+  "value": {
+   "date": "2005-11-21",
+   "grade": "SOURCED",
+   "id": "EPPL-00634",
+   "object": "company:zillow",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0432 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/zillow-inc.html",
+   "subject": "person:jennifer-rock"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:jennifer-rock",
+     "name": "Jennifer Rock",
+     "path": "graph/person/f3/person-jennifer-rock-f31c0c59.json",
+     "edge_id": "edge:67e6ad385586a90807ee5b183081fc8232328856084839cb5a7543b19bee619f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

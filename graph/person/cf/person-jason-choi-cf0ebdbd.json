@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:jason-choi",
+ "type": "person",
+ "name": "Jason Choi",
+ "md": "graph/person/cf/person-jason-choi-cf0ebdbd.md",
+ "json": "graph/person/cf/person-jason-choi-cf0ebdbd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/cf/person-jason-choi-cf0ebdbd.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:jason-choi",
+  "kind": "person",
+  "name": "Jason Choi",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10111",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:sorrento-inc",
+     "name": "Sorrento Inc.",
+     "path": "graph/organization/ac/org-sorrento-inc-ac7ec9e1.json",
+     "edge_id": "edge:cce3dd78bf77abfab20fdbd828a8c42b4c620ce9a856078bc757b459ad595ca1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:sorrento-inc",
+     "name": "Sorrento Inc.",
+     "path": "graph/organization/ac/org-sorrento-inc-ac7ec9e1.json",
+     "edge_id": "edge:16d88c182807a7c7da78ff5d0e70b67b2652aca0faff6030a4a695a1156a2464",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01617",
+     "name": "registered_agent_of",
+     "path": "graph/fact/f5/fact-eppl-01617-f5cd7302.json",
+     "edge_id": "edge:38aef426d068788b50f52882b30d9b00a612ab3e4a4900fff5b85b350f754ba7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01618",
+     "name": "officer_of",
+     "path": "graph/fact/ee/fact-eppl-01618-ee4267ba.json",
+     "edge_id": "edge:47d52377ff3367bd84cdcb637b5660c2214161a4113bebc5cff060b771f1a9d9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01619",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/26/fact-eppl-01619-2689d25d.json",
+     "edge_id": "edge:b020aa96a57ecb32c6b5d3c19bfd8086253c0865caf413b24f565d35a39ad262",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2502",
+     "name": "registered_agent_of",
+     "path": "graph/fact/c4/fact-f-s2502-c44c994b.json",
+     "edge_id": "edge:4a21554e215e7a901a659094f6741b13a821453e64f1f274f0b8cf120580bcaa",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2503",
+     "name": "officer_of",
+     "path": "graph/fact/e2/fact-f-s2503-e2a9b2bc.json",
+     "edge_id": "edge:278447bc972b5c8251bb32cd96707f70d989c12ec49bcac6feab12122598ada0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

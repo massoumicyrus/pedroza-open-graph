@@ -1,0 +1,109 @@
+{
+ "about_this_file": "Rows read from one spreadsheet tab. Each row is a source_observation (where it was read) joined to its source_value (the cell values). Row ids are the graph ids.",
+ "source_id": "document:sha256:9d9ee191e65aff1206676f238f39589b5e21da3891562161c349a1eb4aae6893",
+ "source": {
+  "id": "document:sha256:9d9ee191e65aff1206676f238f39589b5e21da3891562161c349a1eb4aae6893",
+  "observed_at": "2026-11-16T10:46:43.626Z",
+  "original_bytes": 305,
+  "original_sha256": "9d9ee191e65aff1206676f238f39589b5e21da3891562161c349a1eb4aae6893",
+  "provenance": [
+   {
+    "observed_at": "2026-11-16T10:46:43.626Z",
+    "sha256": "9d9ee191e65aff1206676f238f39589b5e21da3891562161c349a1eb4aae6893",
+    "source_url": "https://webapi.legistar.com/v1/napa/Persons/2387/RollCalls?$top=1000&$skip=0"
+   }
+  ],
+  "retrieval_state": "verified_original_bytes",
+  "source_system": "Legistar",
+  "source_url": "https://webapi.legistar.com/v1/napa/Persons/2387/RollCalls?$top=1000&$skip=0",
+  "src": "https://webapi.legistar.com/v1/napa/Persons/2387/RollCalls?$top=1000&$skip=0",
+  "title": "Official Legistar API response 9d9ee191e65a",
+  "type": "document",
+  "visibility": "public"
+ },
+ "rows": [
+  {
+   "row": null,
+   "id": "source_observation:legistar:capture:2b8de07e503d45fc95c58e3f",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "fields": {
+     "observed_at": "2026-11-16T10:46:43.626Z",
+     "sha256": "9d9ee191e65aff1206676f238f39589b5e21da3891562161c349a1eb4aae6893",
+     "status": 200,
+     "url": "https://webapi.legistar.com/v1/napa/Persons/2387/RollCalls?$top=1000&$skip=0"
+    },
+    "header_capture_status": "not_recorded_in_this_capture",
+    "interpretation": "One observed API retrieval and its retained response metadata. The body is the existing source document, not duplicated here. A capture is not a government decision or proof that a referenced record does not exist.",
+    "observed_at": "2026-11-16T10:46:43.626Z",
+    "original_bytes": 305,
+    "original_sha256": "9d9ee191e65aff1206676f238f39589b5e21da3891562161c349a1eb4aae6893",
+    "person_id": 2387,
+    "provenance": [
+     {
+      "capture_file_sha256": "9868f9eb21951b66f7d447ea82554bc90830a607315ab0119d0d49395b3441f2",
+      "capture_locator": "pages[0]",
+      "capture_source_path": "/var/lib/misc-sheets/napa-official-napa-2387-rollcalls.json",
+      "observed_at": "2026-11-16T10:46:43.626Z",
+      "source_id": "document:sha256:9d9ee191e65aff1206676f238f39589b5e21da3891562161c349a1eb4aae6893",
+      "source_url": "https://webapi.legistar.com/v1/napa/Persons/2387/RollCalls?$top=1000&$skip=0"
+     }
+    ],
+    "raw_document_ref": "document:sha256:9d9ee191e65aff1206676f238f39589b5e21da3891562161c349a1eb4aae6893",
+    "record_kind": "api_capture",
+    "retrieval_state": "original_body_hash_verified_and_linked",
+    "source_classification": {
+     "capture_source": "person_specific_endpoint",
+     "endpoint_kind": "rollcalls",
+     "jurisdiction": "Napa County"
+    },
+    "source_kind": "rollcalls",
+    "source_record_id": "2b8de07e503d45fc95c58e3f",
+    "source_system": "Legistar",
+    "source_url": "https://webapi.legistar.com/v1/napa/Persons/2387/RollCalls?$top=1000&$skip=0",
+    "src": "https://webapi.legistar.com/v1/napa/Persons/2387/RollCalls?$top=1000&$skip=0",
+    "title": "Legistar retrieval metadata: napa rollcalls 2026-11-16T10:46:43.626Z"
+   }
+  },
+  {
+   "row": null,
+   "id": "source_observation:legistar:napa:rollcall:3489",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "napa",
+    "evidence_status": "official_source_record",
+    "fields": {
+     "RollCallEventItemId": 258786,
+     "RollCallId": 3489,
+     "RollCallLastModifiedUtc": "2023-03-03T00:27:01.423",
+     "RollCallPersonId": 2387,
+     "RollCallPersonName": "Ryan Gregory",
+     "RollCallResult": 0,
+     "RollCallRowVersion": "AAAAAACLTHM=",
+     "RollCallSort": 1,
+     "RollCallValueId": 18,
+     "RollCallValueName": "Present"
+    },
+    "interpretation": "Original source record; field dates retain their source semantics. A listed item or matter is not automatically an approved application or a completed government decision.",
+    "jurisdiction": "Napa County",
+    "name": "rollcall 3489",
+    "provenance": [
+     {
+      "locator": "RollCallId=3489",
+      "observed_at": "2026-11-16T10:46:43.626Z",
+      "source_id": "document:sha256:9d9ee191e65aff1206676f238f39589b5e21da3891562161c349a1eb4aae6893",
+      "source_url": "https://webapi.legistar.com/v1/napa/Persons/2387/RollCalls?$top=1000&$skip=0"
+     }
+    ],
+    "record_kind": "rollcall",
+    "source_record_id": 3489,
+    "source_system": "Legistar",
+    "src": "https://webapi.legistar.com/v1/napa/Persons/2387/RollCalls?$top=1000&$skip=0",
+    "title": "rollcall 3489"
+   }
+  }
+ ]
+}

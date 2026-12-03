@@ -1,0 +1,51 @@
+# matter, group f2
+
+47 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2018-01-30-9a-59a320d4-f20565eb.md) `matter:2018-01-30-9a-59a320d4`
+- [920 Third Street (Borreo Property) General Plan Amendment](matter-2013-06-18-hist-8840-064020c6-f28c48dd.md) `matter:2013-06-18-hist-8840-064020c6`
+- [Adopt a Resolution to amend the District Bylaws to add Engineering Manager for Water Resources to the list of ex-officio officers of the District and update the](matter-2024-02-20-24-246-a634ad85-f2752859.md) `matter:2024-02-20-24-246-a634ad85`
+- [APPROVAL OF MINUTES REQUESTED ACTION: Approval of the October 16, 2023 regular meeting minutes.](matter-2024-02-05-24-147-711e1a60-f2d71d19.md) `matter:2024-02-05-24-147-711e1a60`
+- [Approve and authorize the chair to sign Agreement No. 240313B with Tishna Pastrama, doing business as PRO-FILE Business Records Management, for the term of Marc](matter-2024-03-12-24-388-194d0cf1-f239c72a.md) `matter:2024-03-12-24-388-194d0cf1`
+- [Auditor-Controller requests adoption of a Resolution establishing the Fiscal Year 2022-23 appropriation limit and estimated revenue subject to the limit for the](matter-2022-09-27-22-1367-1031ae16-f246c2d7.md) `matter:2022-09-27-22-1367-1031ae16`
+- [Award of Construction Contract for California Boulevard Widening Project - Pueblo Avenue to Permanente Way](matter-2014-05-06-hist-10432-d55c0da4-f2b87ce6.md) `matter:2014-05-06-hist-10432-d55c0da4`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (3 cases) Closed s](matter-2015-03-03-15b-c1c1dad6-f201c064.md) `matter:2015-03-03-15b-c1c1dad6`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-301-025 Negotiating Party: Richard Thomasser, Flood District Mana](matter-2024-09-17-24-1485-344bab7d-f22c266a.md) `matter:2024-09-17-24-1485-344bab7d`
+- [County Executive Officer requests adoption of a resolution authorizing the Napa Valley Unified School District to borrow funds for Fiscal Year 2021-2022 and for](matter-2021-05-04-21-211-5ed74330-f277b991.md) `matter:2021-05-04-21-211-5ed74330`
+- [County Executive Officer requests approval of the following: Accept and file the 2014-15 Grand Jury Final Reports on "Are Napa County Wineries Following the Rul](matter-2015-06-02-6s-0a5aa53f-f2d402cc.md) `matter:2015-06-02-6s-0a5aa53f`
+- [County Executive Officer requests the appointment of Jenna Bolyarde, and Elisabeth Brumley as Interested Citizen Members, and Greg Clark and Jeff Dickinson as M](matter-2023-08-22-23-1248-d201cceb-f2cdcb29.md) `matter:2023-08-22-23-1248-d201cceb`
+- [County Executive Officer will provide an update on the potential impacts on County revenue due to the COVID-19 crisis, and requests direction from the Board reg](matter-2020-04-21-10a-6f7325cd-f2e8455a.md) `matter:2020-04-21-10a-6f7325cd`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Amendment No. 4 to Revenue Agreement No. 200130](matter-2023-06-27-23-1047-502d57c1-f24b6a0a.md) `matter:2023-06-27-23-1047-502d57c1`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign the following agreements for Fiscal Year 2022-2](matter-2023-03-14-23-0226-38413c76-f22d0ff8.md) `matter:2023-03-14-23-0226-38413c76`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-05-24-6g-4f7ff51d-f266906b.md) `matter:2016-05-24-6g-4f7ff51d`
+- [Director of Human Resources and Director of Health and Human Services Agency request adoption of a Resolution amending the Departmental Allocation List for the ](matter-2023-12-05-23-1952-c5b55293-f2ff69ae.md) `matter:2023-12-05-23-1952-c5b55293`
+- [Director of Public Works requests award of the contract for the "Napa River Oakville Crossroad to Oak Knoll Avenue Restoration Project Group C Site 14", PW 16-0](matter-2016-06-21-6gg-f003e2d3-f2d9038b.md) `matter:2016-06-21-6gg-f003e2d3`
+- [Director of Public Works requests the following: 1. Adoption of a resolution adopting a Mitigated Negative Declaration and a Mitigation Monitoring and Reporting](matter-2021-07-13-21-653-6bb87ec0-f2ac84e5.md) `matter:2021-07-13-21-653-6bb87ec0`
+- [Family Self Sufficiency Presentation](matter-2014-01-21-hist-9916-63339a96-f299d5b9.md) `matter:2014-01-21-hist-9916-63339a96`
+- [FRANCHISES' STATUS DISCUSSION AND POSSIBLE ACTION: Manager and Company to provide an update concerning the implementation of franchises' activities.](matter-2022-10-17-22-1935-9fd659d1-f2674200.md) `matter:2022-10-17-22-1935-9fd659d1`
+- [matter:2015-06-02-11B](matter-2015-06-02-11b-f286752b.md) `matter:2015-06-02-11B`
+- [matter:2015-08-11-6b-51f84609](matter-2015-08-11-6b-51f84609-f2b04068.md) `matter:2015-08-11-6b-51f84609`
+- [matter:2015-10-20-6b-cddc98d4](matter-2015-10-20-6b-cddc98d4-f211c006.md) `matter:2015-10-20-6b-cddc98d4`
+- [matter:2015-11-03-6a-98ab8c09](matter-2015-11-03-6a-98ab8c09-f27080bb.md) `matter:2015-11-03-6a-98ab8c09`
+- [matter:2016-03-01-3A](matter-2016-03-01-3a-f22fb7a5.md) `matter:2016-03-01-3A`
+- [matter:2017-02-07-6W](matter-2017-02-07-6w-f2eb1c8f.md) `matter:2017-02-07-6W`
+- [matter:2017-04-18-6T](matter-2017-04-18-6t-f29720c7.md) `matter:2017-04-18-6T`
+- [matter:2017-05-09-10B](matter-2017-05-09-10b-f276e25b.md) `matter:2017-05-09-10B`
+- [matter:2017-06-20-6Q](matter-2017-06-20-6q-f2ff9971.md) `matter:2017-06-20-6Q`
+- [matter:2017-07-11-6L](matter-2017-07-11-6l-f22826e7.md) `matter:2017-07-11-6L`
+- [matter:2017-09-12-6H](matter-2017-09-12-6h-f24c832b.md) `matter:2017-09-12-6H`
+- [matter:2018-09-18-9C](matter-2018-09-18-9c-f275c25e.md) `matter:2018-09-18-9C`
+- [matter:2019-06-18-6E](matter-2019-06-18-6e-f2965437.md) `matter:2019-06-18-6E`
+- [matter:2019-07-09-6G](matter-2019-07-09-6g-f294d326.md) `matter:2019-07-09-6G`
+- [matter:2019-07-09-6KK](matter-2019-07-09-6kk-f25092a5.md) `matter:2019-07-09-6KK`
+- [matter:2019-07-23-6U](matter-2019-07-23-6u-f2c33b56.md) `matter:2019-07-23-6U`
+- [matter:2019-09-24-6W](matter-2019-09-24-6w-f2ff1768.md) `matter:2019-09-24-6W`
+- [matter:2020-08-18-6T](matter-2020-08-18-6t-f2befac1.md) `matter:2020-08-18-6T`
+- [matter:2021-12-14-21-1188-9a0532a7](matter-2021-12-14-21-1188-9a0532a7-f2f7ce50.md) `matter:2021-12-14-21-1188-9a0532a7`
+- [matter:2022-04-05-22-655-8fa3ac45](matter-2022-04-05-22-655-8fa3ac45-f25d8e04.md) `matter:2022-04-05-22-655-8fa3ac45`
+- [matter:2022-08-09-22-1545-92b41ccd](matter-2022-08-09-22-1545-92b41ccd-f2a7da54.md) `matter:2022-08-09-22-1545-92b41ccd`
+- [matter:2023-02-28-23-0285](matter-2023-02-28-23-0285-f28b310d.md) `matter:2023-02-28-23-0285`
+- [matter:2023-06-13-23-0763-69e3182e](matter-2023-06-13-23-0763-69e3182e-f2b40b22.md) `matter:2023-06-13-23-0763-69e3182e`
+- [matter:2024-07-09-24-982-d52efcc3](matter-2024-07-09-24-982-d52efcc3-f25a8046.md) `matter:2024-07-09-24-982-d52efcc3`
+- [Monthly update on the progress of the Napa River/Napa Creek Flood Protection Project, including a budget update for the flood project. (No Fiscal Impact)](matter-2024-05-14-24-427-3f3a5edc-f2f85f7d.md) `matter:2024-05-14-24-427-3f3a5edc`
+- [Sheriff requests the following actions regarding the State of California Department of Parks and Recreation, Off-Highway Motor Vehicle Recreation Division Grant](matter-2021-05-18-21-398-b62869b5-f2ab368d.md) `matter:2021-05-18-21-398-b62869b5`

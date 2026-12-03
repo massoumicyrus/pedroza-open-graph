@@ -1,0 +1,44 @@
+# matter, group 2e
+
+40 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2017-04-18-9a-df93a3bc-2e14fbf5.md) `matter:2017-04-18-9a-df93a3bc`
+- [9:10 AM Bureau of Land Management to provide update on the status of the Berryessa Snow Mountain National Monument. Bureau of Land Management Field Manager Aman](matter-2018-01-30-9b-49715aaa-2e60d356.md) `matter:2018-01-30-9b-49715aaa`
+- [9:10 AM Director of Planning, Building and Environmental Services requests adoption of the 2017 Standard Conditions of Approval as recommended by the Planning C](matter-2017-01-31-9a-692ce5fc-2eb19fde.md) `matter:2017-01-31-9a-692ce5fc`
+- [9:30 AM Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (see NCFPWIA Minutes).](matter-2017-06-13-9n-752ab5f3-2e2d4948.md) `matter:2017-06-13-9n-752ab5f3`
+- [Adopt a Resolution to amend the Table and Index of Classes, the Departmental Allocation List for the Napa County Fire Department and appropriate personnel polic](matter-2024-02-27-24-265-2317536b-2e3b6671.md) `matter:2024-02-27-24-265-2317536b`
+- [Auditor-Controller, Director of Human Resources and Chief Information Officer to provide an update on the status of the Financial and Human Resource Enterprise ](matter-2019-08-20-10b-c22a3df7-2e082376.md) `matter:2019-08-20-10b-c22a3df7`
+- [Clerk of the Board requests approval of minutes from the April 18, 2023, regular meeting.](matter-2023-05-02-23-0722-6630a693-2ed9240b.md) `matter:2023-05-02-23-0722-6630a693`
+- [Clerk of the Board requests the following actions to the Napa County Mental Health Board (MHB): 1. Appointment of Rose Sheehan to fill a term to represent Inter](matter-2023-11-07-23-1784-73aca190-2e27be26.md) `matter:2023-11-07-23-1784-73aca190`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to subdivision (c) of Government Code Section 54956.9: (One case) Close](matter-2016-07-12-15a-11c1a871-2e3db5d6.md) `matter:2016-07-12-15a-11c1a871`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(c) and (d)(4))](matter-2019-09-10-15a-e055f323-2e23cacc.md) `matter:2019-09-10-15a-e055f323`
+- [CONSENT ITEMS](matter-2022-06-21-x-942ebecd-2e8db221.md) `matter:2022-06-21-x-942ebecd`
+- [County Executive Officer requests reappointment of Laura Rafaty, representing the City of St. Helena, and appointment of Laura Maguire Gabriel, representing Dis](matter-2016-12-20-6gg-ebabb493-2ef5a39a.md) `matter:2016-12-20-6gg-ebabb493`
+- [County Fire Chief requests approval of and authorization for the Chair to sign an revenue agreement with the California Department of Veterans Affairs for a max](matter-2021-06-08-21-418-71042f9f-2eef46f4.md) `matter:2021-06-08-21-418-71042f9f`
+- [County Fire Chief/Purchasing Agent requests the following (4/5 vote required): 1. Declare Asset No. 26904, a 2000 Saber Fire Engine and Asset No. 27217, a digit](matter-2022-01-25-21-1451-4d03bc7a-2ecf1bcd.md) `matter:2022-01-25-21-1451-4d03bc7a`
+- [Declare certain items of personal property as surplus and no longer required for public use; and approve and authorize the Purchasing Agent to dispose of these ](matter-2024-03-12-24-373-6a3df9e5-2ea5585f.md) `matter:2024-03-12-24-373-6a3df9e5`
+- [Deputy County Fire Chief requests the following actions in purchasing a ChemPro X Chemical Detector (4/5 vote required); 1. Approval of a Budget Transfer increa](matter-2023-05-16-23-0864-6f453d94-2e76ccb4.md) `matter:2023-05-16-23-0864-6f453d94`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-12-20-6g-086dddbe-2e02a930.md) `matter:2016-12-20-6g-086dddbe`
+- [Director of Housing & Homeless Services requests the following related to available Homeless Housing Incentive Program funding: 1. Approval of and authorization](matter-2022-11-29-22-2000-441d36b4-2ee7e6cf.md) `matter:2022-11-29-22-2000-441d36b4`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 8347 wit](matter-2018-06-19-6aa-28bff0a1-2e505f1d.md) `matter:2018-06-19-6aa-28bff0a1`
+- [Director of Public Works requests acceptance of a donation of gift cards totaling $5,112.81 and a donation of food with a total value of $2,981.70 from Pet Food](matter-2022-08-09-22-1482-90636707-2e3c9790.md) `matter:2022-08-09-22-1482-90636707`
+- [District Attorney requests approval of and authorization for the Chair to sign the following agreements for the term July 1, 2017 through June 30, 2018 with thr](matter-2018-06-19-6h-9c28f45a-2e4070ab.md) `matter:2018-06-19-6h-9c28f45a`
+- [District Manager requests approval for the Chairperson to sign Amendment No. 1 with Somach, Simmons and Dunn which increases the legal fee budget by $52,260 to ](matter-2022-08-23-22-1614-71d3df30-2ed82970.md) `matter:2022-08-23-22-1614-71d3df30`
+- [matter:2015-02-10-3A](matter-2015-02-10-3a-2e85a7ef.md) `matter:2015-02-10-3A`
+- [matter:2018-06-12-6E](matter-2018-06-12-6e-2eac0104.md) `matter:2018-06-12-6E`
+- [matter:2018-06-19-6l-fad5493b](matter-2018-06-19-6l-fad5493b-2e216d53.md) `matter:2018-06-19-6l-fad5493b`
+- [matter:2018-08-28-9C](matter-2018-08-28-9c-2e61411e.md) `matter:2018-08-28-9C`
+- [matter:2019-03-26-6A](matter-2019-03-26-6a-2e87edbe.md) `matter:2019-03-26-6A`
+- [matter:2019-07-23-6C](matter-2019-07-23-6c-2e48f269.md) `matter:2019-07-23-6C`
+- [matter:2019-08-20-9D](matter-2019-08-20-9d-2e61d4ff.md) `matter:2019-08-20-9D`
+- [matter:2020-01-28-6I](matter-2020-01-28-6i-2e481fc9.md) `matter:2020-01-28-6I`
+- [matter:2020-02-11-6S](matter-2020-02-11-6s-2e109029.md) `matter:2020-02-11-6S`
+- [matter:2020-03-10-6K](matter-2020-03-10-6k-2e23d6a7.md) `matter:2020-03-10-6K`
+- [matter:2020-03-17-6J](matter-2020-03-17-6j-2ed28c85.md) `matter:2020-03-17-6J`
+- [matter:2020-12-15-9E](matter-2020-12-15-9e-2e1cc5e6.md) `matter:2020-12-15-9E`
+- [matter:2021-05-18-21-065-18654fc7](matter-2021-05-18-21-065-18654fc7-2eae8823.md) `matter:2021-05-18-21-065-18654fc7`
+- [matter:2023-05-02-23-0540-495fc67e](matter-2023-05-02-23-0540-495fc67e-2ee0d8e1.md) `matter:2023-05-02-23-0540-495fc67e`
+- [matter:2024-06-25-24-1037-977b46b0](matter-2024-06-25-24-1037-977b46b0-2e06f6a4.md) `matter:2024-06-25-24-1037-977b46b0`
+- [matter:2024-10-15-24-1686-7ec47c6c](matter-2024-10-15-24-1686-7ec47c6c-2e173e5f.md) `matter:2024-10-15-24-1686-7ec47c6c`
+- [Mills Act Contract Request 1543 Main Street](matter-2014-12-02-hist-11698-92d90953-2e268170.md) `matter:2014-12-02-hist-11698-92d90953`
+- [PUBLIC HEARING 9:00 AM (Winegrape Pest and Disease Control District) Agricultural Commissioner/Sealer of Weights and Measures requests the following actions to ](matter-2022-06-07-22-1014-761e837c-2e42418c.md) `matter:2022-06-07-22-1014-761e837c`

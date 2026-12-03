@@ -1,0 +1,55 @@
+# matter, group 1a
+
+51 objects.
+
+- [9:15 AM](matter-2020-02-04-9b-64de141a-1af10312.md) `matter:2020-02-04-9b-64de141a`
+- [Accept and file the quarterly report of donations in the amount of $2,000 or less gifted to Library from October 1, 2023, through December 31, 2023, and authori](matter-2024-01-23-23-2058-32c823f1-1af4d907.md) `matter:2024-01-23-23-2058-32c823f1`
+- [Acceptance of Deeds and Notice of Completion and Acceptance of Pedestrian Bridge and Parking Lot Improvements](matter-2014-07-22-hist-11258-96992c6c-1a2d1546.md) `matter:2014-07-22-hist-11258-96992c6c`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests acceptance of a donation of The Turrentine Outlook, June 2015 publication from Turrentine Brok](matter-2015-10-06-6f-c12ff6c3-1a630053.md) `matter:2015-10-06-6f-c12ff6c3`
+- [Appeal of Cultural Heritage Commission Action on 1905 Third Street COA Certificate of Appropriateness Application](matter-2013-01-15-hist-8195-cfc45fec-1a257b31.md) `matter:2013-01-15-hist-8195-cfc45fec`
+- [Assessor-Recorder-County Clerk requests the following actions (4/5 vote required): 1. Approval of a Budget Adjustment in the Recorder-County Clerk budget (Fund ](matter-2022-09-27-22-1738-b29d721b-1a7d040f.md) `matter:2022-09-27-22-1738-b29d721b`
+- [Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the Audit Reports for the Napa County District Attorney's Office Auto](matter-2015-11-24-6k-8c9f6a43-1ac883e9.md) `matter:2015-11-24-6k-8c9f6a43`
+- [CALIFORNIA INTEGRATED WASTE MANAGEMENT ACT DISCUSSION AND POSSIBLE ACTION: Staff to provide an update on the status of activities relevant to the Act.](matter-2023-06-26-23-1111-80ddd409-1ac0aa4f.md) `matter:2023-06-26-23-1111-80ddd409`
+- [Chief Information Officer requests approval of Budget Transfer No. ITS002 increasing appropriations in the Records Management subdivision equipment expense acco](matter-2020-04-21-6h-4532baf0-1aacb352.md) `matter:2020-04-21-6h-4532baf0`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the March 14, 2023 meeting.](matter-2023-04-04-23-0471-22d3c550-1af92365.md) `matter:2023-04-04-23-0471-22d3c550`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the May 4, 2021, June 8, 2021, June 22, 2021, August 17, 2021, October 5, 2](matter-2022-05-03-22-633-aeacf94e-1ae4b014.md) `matter:2022-05-03-22-633-aeacf94e`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code section 54956.9(d)(1)) Double Vee Properties, LLC, et al. v. County of Napa, et al., U.S. D](matter-2024-01-09-24-80-106ed1f1-1a6d5459.md) `matter:2024-01-09-24-80-106ed1f1`
+- [CONSENT ITEMS](matter-2021-08-24-x-4efb88ce-1af4a0b4.md) `matter:2021-08-24-x-4efb88ce`
+- [County Executive Officer to discuss and request direction regarding the Application for Designation as the Area Agency on Aging for Planning and Service Area 28](matter-2018-08-21-10a-7671855f-1ab29653.md) `matter:2018-08-21-10a-7671855f`
+- [County Executive Officer will provide an update on the impacts on County revenue due to the COVID-19 pandemic, the Hennessey Fire, and the Glass Fire, and reque](matter-2020-11-17-10d-dd6faa4c-1a18bf73.md) `matter:2020-11-17-10d-dd6faa4c`
+- [County Executive Officer will provide an update on the potential impacts on County revenue due to the COVID-19 crisis and request direction from the Board.](matter-2020-04-14-10a-bdac4cb7-1a1e8394.md) `matter:2020-04-14-10a-bdac4cb7`
+- [Director of Corrections requests the Board accept and instruct the Clerk of the Board to file the letter of expenditures for the Inmate Welfare Fund for FY 2014](matter-2016-03-08-6a-60d70452-1a9d2d47.md) `matter:2016-03-08-6a-60d70452`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign certification statements for the Child Health a](matter-2022-11-08-22-1992-55551b2e-1a1dead2.md) `matter:2022-11-08-22-1992-55551b2e`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Agreement No. 220166B with the California Department of Healt](matter-2021-11-16-21-993-dfe8fca9-1a35ed3b.md) `matter:2021-11-16-21-993-dfe8fca9`
+- [Director of Housing and Intergovernmental Affairs requests adoption of a resolution approving and authorizing the](matter-2016-03-01-6i-2bf75346-1acfe5fd.md) `matter:2016-03-01-6i-2bf75346`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the Chair to communicate to the Legislature and pertinent parties s](matter-2015-03-24-11a-f7fd4770-1a14f56b.md) `matter:2015-03-24-11a-f7fd4770`
+- [Director of Human Resources and Director of Public Works request adoption of a Resolution amending the Departmental Allocation List for the Public Works Departm](matter-2021-11-02-21-1087-a4da9e71-1ace14eb.md) `matter:2021-11-02-21-1087-a4da9e71`
+- [Director of Human Resources requests the following effective February 2, 2016: 1. Adoption of a resolution requesting the California Department of Human Resourc](matter-2016-02-02-6f-3c4d39f5-1a638232.md) `matter:2016-02-02-6f-3c4d39f5`
+- [Director of Public Works requests approval for the following amendments to purchase and sale agreements, necessary for the “Chiles Pope Bridge Replacement Proje](matter-2023-06-06-23-0810-7b941edd-1aa591ea.md) `matter:2023-06-06-23-0810-7b941edd`
+- [Director of Public Works requests approval of the following Budget Transfers for the project closures of the following Roads Capital Improvement Projects (Fund ](matter-2021-05-18-21-171-2acbbda4-1a8fa4ca.md) `matter:2021-05-18-21-171-2acbbda4`
+- [District Engineer requests the following with regard to the Napa Berryessa Resort Improvement District operating budget: 1. Discussion of the current and projec](matter-2021-08-10-21-716-bdd3705c-1af0d8a9.md) `matter:2021-08-10-21-716-bdd3705c`
+- [Interim County Executive Officer requests the reappointment of Michele Grupe, Jennifer Ocon, and Kecia Lind to represent Member on the First 5 Napa County Child](matter-2023-01-10-22-2206-cb57e3f9-1abaf576.md) `matter:2023-01-10-22-2206-cb57e3f9`
+- [Interim Director of Health and Human Services requests adoption of a resolution authorizing application for the 2018 Emergency Solutions Grant program. R-2018-9](matter-2018-07-10-6g-e53a4749-1ab77991.md) `matter:2018-07-10-6g-e53a4749`
+- [Linda Vista Bridge Over Napa Creek Project Street Alignment Study](matter-2014-12-02-hist-11521-9b3e752e-1ab5a466.md) `matter:2014-12-02-hist-11521-9b3e752e`
+- [matter:2017-06-20-6Y](matter-2017-06-20-6y-1affc89c.md) `matter:2017-06-20-6Y`
+- [matter:2017-08-01-6C](matter-2017-08-01-6c-1a7a6e9e.md) `matter:2017-08-01-6C`
+- [matter:2018-01-09-10G](matter-2018-01-09-10g-1a2cfda4.md) `matter:2018-01-09-10G`
+- [matter:2018-02-27-10E](matter-2018-02-27-10e-1af53e55.md) `matter:2018-02-27-10E`
+- [matter:2019-02-12-6N](matter-2019-02-12-6n-1a609e07.md) `matter:2019-02-12-6N`
+- [matter:2019-06-18-6AA](matter-2019-06-18-6aa-1aa4dba6.md) `matter:2019-06-18-6AA`
+- [matter:2019-06-18-6OO](matter-2019-06-18-6oo-1ac17cbe.md) `matter:2019-06-18-6OO`
+- [matter:2019-08-27-6E](matter-2019-08-27-6e-1a46df1e.md) `matter:2019-08-27-6E`
+- [matter:2019-10-22-6S](matter-2019-10-22-6s-1a30394b.md) `matter:2019-10-22-6S`
+- [matter:2020-08-11-10C](matter-2020-08-11-10c-1a953cd6.md) `matter:2020-08-11-10C`
+- [matter:2022-06-07-22-1115-e444d1a3](matter-2022-06-07-22-1115-e444d1a3-1a93b58f.md) `matter:2022-06-07-22-1115-e444d1a3`
+- [matter:2022-07-26-22-1225-bdf6ce2c](matter-2022-07-26-22-1225-bdf6ce2c-1a1a3afa.md) `matter:2022-07-26-22-1225-bdf6ce2c`
+- [matter:2023-05-16-23-0742-553243fd](matter-2023-05-16-23-0742-553243fd-1a811021.md) `matter:2023-05-16-23-0742-553243fd`
+- [matter:2023-07-25-23-1147-d6ba8670](matter-2023-07-25-23-1147-d6ba8670-1a4db4f2.md) `matter:2023-07-25-23-1147-d6ba8670`
+- [matter:2023-09-12-23-1536-a46f25c3](matter-2023-09-12-23-1536-a46f25c3-1ae6da21.md) `matter:2023-09-12-23-1536-a46f25c3`
+- [matter:2024-10-15-24-1434](matter-2024-10-15-24-1434-1a6c43fe.md) `matter:2024-10-15-24-1434`
+- [matter:2026-03-24-26-407](matter-2026-03-24-26-407-1ad88b81.md) `matter:2026-03-24-26-407`
+- [Presentation of a proclamation to be received by Fire Chief Mike Marcucci, Chief Brian Ham, Battalion Chief JC Greenberg and Napa Communities Firewise Foundatio](matter-2023-05-16-23-0862-6631af9d-1a7b34ea.md) `matter:2023-05-16-23-0862-6631af9d`
+- [Repeal of the Medical Marijuana Dispensary Ordinance](matter-2013-12-03-hist-9666-987ffb46-1a9122d7.md) `matter:2013-12-03-hist-9666-987ffb46`
+- [SET MATTER 9:30 AM - 15 Minutes Presentation by Jason Martin, the Acting County Fire Chief and discussion regarding measures taken to prepare for the upcoming f](matter-2021-09-14-21-623-c3290ac9-1a33e8f8.md) `matter:2021-09-14-21-623-c3290ac9`
+- [Sheriff requests approval of the following actions for purchase of a replacement robot: 1. Establish of the Schedule of Approved Capital Assets in the Adopted B](matter-2023-05-16-23-0806-810ff45d-1a5c0fa3.md) `matter:2023-05-16-23-0806-810ff45d`
+- [Special Events Policy Update](matter-2014-05-06-hist-10604-c968164a-1a15f9c8.md) `matter:2014-05-06-hist-10604-c968164a`

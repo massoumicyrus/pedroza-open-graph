@@ -1,0 +1,651 @@
+# Type: entity
+
+647 objects.
+
+- [(no responsive records)](no-responsive-records-d95035e0.md) `(no responsive records)`
+- [-](x-3973e022.md) `-`
+- [1141 Pear Tree Lane, Napa](1141-pear-tree-lane-napa-eb1b3a3c.md) `1141 Pear Tree Lane, Napa`
+- [1260 Summit Moon LLC](1260-summit-moon-llc-b2d4bd88.md) `1260 Summit Moon LLC`
+- [2017-0013728](2017-0013728-b47dd930.md) `2017-0013728`
+- [2017-0023581](2017-0023581-67197983.md) `2017-0023581`
+- [2018-0009613](2018-0009613-67f64f18.md) `2018-0009613`
+- [2025-0014126](2025-0014126-b8a0a41d.md) `2025-0014126`
+- [2025-0014380](2025-0014380-fda8db05.md) `2025-0014380`
+- [240045B -> 250090B Dental Access $452,738](240045b-250090b-dental-access-452-738-3c2c39ec.md) `240045B -> 250090B Dental Access $452,738`
+- [26-1525](26-1525-302aff4d.md) `26-1525`
+- [26-1527](26-1527-2424de11.md) `26-1527`
+- [26-1529](26-1529-c8e05277.md) `26-1529`
+- [26-1530](26-1530-87fde18c.md) `26-1530`
+- [26-1536](26-1536-897e8d26.md) `26-1536`
+- [26-1545](26-1545-ab1adaa7.md) `26-1545`
+- [26-1547](26-1547-9af88425.md) `26-1547`
+- [26-1548](26-1548-79a74e28.md) `26-1548`
+- [26-1551](26-1551-4dfda4c1.md) `26-1551`
+- [26-1552](26-1552-cfd23ddc.md) `26-1552`
+- [26-1562](26-1562-88fcc29d.md) `26-1562`
+- [26-1567](26-1567-18c17101.md) `26-1567`
+- [26-1576](26-1576-3691fd58.md) `26-1576`
+- [26-1589](26-1589-49657b5e.md) `26-1589`
+- [26-1594](26-1594-7ec5464e.md) `26-1594`
+- [26-1597](26-1597-14fc0815.md) `26-1597`
+- [26-1607](26-1607-c1050e77.md) `26-1607`
+- [26-1609](26-1609-9905f6c5.md) `26-1609`
+- [26-1610](26-1610-61e00db3.md) `26-1610`
+- [26-1611](26-1611-6ffdd949.md) `26-1611`
+- [26-1612](26-1612-93d81e2e.md) `26-1612`
+- [26-1613](26-1613-98da4a1a.md) `26-1613`
+- [26-1614](26-1614-e2c80184.md) `26-1614`
+- [26-1615](26-1615-90c6f236.md) `26-1615`
+- [26-1616](26-1616-6b23cc13.md) `26-1616`
+- [26-1617](26-1617-c19faa91.md) `26-1617`
+- [26-1618](26-1618-98062e65.md) `26-1618`
+- [26-1619](26-1619-0e41bc33.md) `26-1619`
+- [26-1620](26-1620-33afc184.md) `26-1620`
+- [26-1621](26-1621-81943e08.md) `26-1621`
+- [26-1622](26-1622-304664bb.md) `26-1622`
+- [26-653](26-653-8d2fc089.md) `26-653`
+- [26-655](26-655-f4dfc703.md) `26-655`
+- [26-656](26-656-4304d5ff.md) `26-656`
+- [26-657](26-657-6e72a3d7.md) `26-657`
+- [26-658](26-658-97fb5619.md) `26-658`
+- [26-659](26-659-6f27fe25.md) `26-659`
+- [26-660](26-660-48a5ae23.md) `26-660`
+- [300 Hartle Court, Napa](300-hartle-court-napa-b9de47d4.md) `300 Hartle Court, Napa`
+- [3119 Mt. Veeder Road operator](3119-mt-veeder-road-operator-be4f8408.md) `3119 Mt. Veeder Road operator`
+- [3431 Broadway, American Canyon (OLE Health, Suite A8)](3431-broadway-american-canyon-ole-health-suite-a8-b13ca921.md) `3431 Broadway, American Canyon (OLE Health, Suite A8)`
+- [4484 Hess Road (contractor's yard)](4484-hess-road-contractor-s-yard-b418feab.md) `4484 Hess Road (contractor's yard)`
+- [500 B Jefferson Boulevard, West Sacramento](500-b-jefferson-boulevard-west-sacramento-adf7438d.md) `500 B Jefferson Boulevard, West Sacramento`
+- [990 Part VII FYE2025 / FYE2020](990-part-vii-fye2025-fye2020-adc32e93.md) `990 Part VII FYE2025 / FYE2020`
+- [990 Part VII tables](990-part-vii-tables-0c06c245.md) `990 Part VII tables`
+- [Aaron Barak](aaron-barak-ffc49f58.md) `Aaron Barak`
+- [Adam E. Silver](adam-e-silver-f9f4edf7.md) `Adam E. Silver`
+- [Adam Schiff](adam-schiff-07501132.md) `Adam Schiff`
+- [Air Tractor](air-tractor-c855ef84.md) `Air Tractor`
+- [Alameda County Board of Supervisors](alameda-county-board-of-supervisors-f12bbec2.md) `Alameda County Board of Supervisors`
+- [Alameda County Transportation Commission](alameda-county-transportation-commission-5e7e22f8.md) `Alameda County Transportation Commission`
+- [Aldea Children & Family Services](entity-aldea-children-family-services-5c7ddaeb.md) `entity-aldea-children-family-services`
+- [Alex Padilla](alex-padilla-86766a36.md) `Alex Padilla`
+- [Alfredo Pedroza (sole proprietorship)](alfredo-pedroza-sole-proprietorship-4a68ad5d.md) `Alfredo Pedroza (sole proprietorship)`
+- [Alfredo Pedroza / Vinedos AP LLC](alfredo-pedroza-vinedos-ap-llc-cc3962b1.md) `Alfredo Pedroza / Vinedos AP LLC`
+- [Alpha Omega Collective](alpha-omega-collective-ce3d699e.md) `Alpha Omega Collective`
+- [Alpha Omega, Chappellet, Coup de Foudre, Hall, Porter Family, Staglin](alpha-omega-chappellet-coup-de-foudre-hall-porter-family-sta-e27852ee.md) `Alpha Omega, Chappellet, Coup de Foudre, Hall, Porter Family, Staglin`
+- [Altamura (Sr./Jr.) properties](altamura-sr-jr-properties-3e280f70.md) `Altamura (Sr./Jr.) properties`
+- [Amendment No.1 to 220120B through 2031-12-31](amendment-no-1-to-220120b-through-2031-12-31-5a528a53.md) `Amendment No.1 to 220120B through 2031-12-31`
+- [Amendments 7-9 to 210018B ($4,338,140->$4,895,170)](amendments-7-9-to-210018b-4-338-140-4-895-170-e3ce0ee6.md) `Amendments 7-9 to 210018B ($4,338,140->$4,895,170)`
+- [American Cancer Society Cancer Action Network (ACS CAN)](american-cancer-society-cancer-action-network-acs-can-28cc02a2.md) `American Cancer Society Cancer Action Network (ACS CAN)`
+- [American Canyon I, LLC](american-canyon-i-llc-85b0ca72.md) `American Canyon I, LLC`
+- [American Canyon I, LLC / Napa Valley Ruins & Gardens, LLC](american-canyon-i-llc-napa-valley-ruins-gardens-llc-24e3fc4a.md) `American Canyon I, LLC / Napa Valley Ruins & Gardens, LLC`
+- [AMS.NET Agreement 250075B $29,800](ams-net-agreement-250075b-29-800-4ce8bda6.md) `AMS.NET Agreement 250075B $29,800`
+- [Amy Klobuchar](amy-klobuchar-337deb35.md) `Amy Klobuchar`
+- [Andrew Fremier](andrew-fremier-805b9f87.md) `Andrew Fremier`
+- [Andy Biggs](andy-biggs-1ca12429.md) `Andy Biggs`
+- [Andy Kim](andy-kim-6e4e70c2.md) `Andy Kim`
+- [Angela Due](angela-due-c539f43c.md) `Angela Due`
+- [Angelique Ashby](angelique-ashby-9b9daed9.md) `Angelique Ashby`
+- [Anna Paulina Luna](anna-paulina-luna-be40a5fc.md) `Anna Paulina Luna`
+- [Anne Geary Nissen](anne-geary-nissen-4d0578d0.md) `Anne Geary Nissen`
+- [APNs 032-160-072/-084/-085/-086/-087/-088](apns-032-160-072-084-085-086-087-088-3d76ef74.md) `APNs 032-160-072/-084/-085/-086/-087/-088`
+- [Arcade Capital LLC](arcade-capital-llc-381ed78d.md) `Arcade Capital LLC`
+- [Architect Magazine gallery; Building Enclosure 2019](architect-magazine-gallery-building-enclosure-2019-1c2457e5.md) `Architect Magazine gallery; Building Enclosure 2019`
+- [Ashley Moody](ashley-moody-103c729e.md) `Ashley Moody`
+- [Assembly Judiciary (CA)](assembly-judiciary-ca-f547de05.md) `Assembly Judiciary (CA)`
+- [Atlas Peak Appellation Association](atlas-peak-appellation-association-841adcae.md) `Atlas Peak Appellation Association`
+- [August D'amato](august-d-amato-c9497912.md) `August D'amato`
+- [Austin Allison](austin-allison-3ec0f7c9.md) `Austin Allison`
+- [Ayanna Pressley](ayanna-pressley-99244a46.md) `Ayanna Pressley`
+- [BACA Wines](baca-wines-c45be323.md) `BACA Wines`
+- [Barry Moore](barry-moore-440a73b2.md) `Barry Moore`
+- [Bay City News Foundation](bay-city-news-foundation-98fd8342.md) `Bay City News Foundation`
+- [Becca Balint](becca-balint-1db0f0df.md) `Becca Balint`
+- [Ben Cline](ben-cline-41f88979.md) `Ben Cline`
+- [Bernadette Brooks](bernadette-brooks-54b02a20.md) `Bernadette Brooks`
+- [Bernalillo County, New Mexico](bernalillo-county-new-mexico-0d12208c.md) `Bernalillo County, New Mexico`
+- [Bernie Moreno](bernie-moreno-4e173360.md) `Bernie Moreno`
+- [Betty I. Moore](betty-i-moore-695016eb.md) `Betty I. Moore`
+- [BIANCO GOVERNOR](bianco-governor-05ca03a6.md) `BIANCO GOVERNOR`
+- [Bill Nagel](bill-nagel-d91a74a5.md) `Bill Nagel`
+- [Billy Summers](billy-summers-7ec8d473.md) `Billy Summers`
+- [Blue Sky Helicopters](blue-sky-helicopters-8b9fca36.md) `Blue Sky Helicopters`
+- [Bob Onder](bob-onder-a97ff48e.md) `Bob Onder`
+- [Bob Pestoni and Marvin Pestoni](bob-pestoni-and-marvin-pestoni-afd45cd3.md) `Bob Pestoni and Marvin Pestoni`
+- [Boisset Collection](boisset-collection-23b95b1b.md) `Boisset Collection`
+- [BOS agenda letter Mar 22, 2016 (acquired Dec 19, 2013)](bos-agenda-letter-mar-22-2016-acquired-dec-19-2013-a7520f9e.md) `BOS agenda letter Mar 22, 2016 (acquired Dec 19, 2013)`
+- [BOS agenda letter Oct 22, 2019 Item 6M](bos-agenda-letter-oct-22-2019-item-6m-a45ec7ae.md) `BOS agenda letter Oct 22, 2019 Item 6M`
+- [BOS agenda letter Oct 8, 2019 Item 6O](bos-agenda-letter-oct-8-2019-item-6o-5d3fa0a0.md) `BOS agenda letter Oct 8, 2019 Item 6O`
+- [BOS agenda letter Sep 12, 2006 (100 Hartle Court)](bos-agenda-letter-sep-12-2006-100-hartle-court-bd6fb23c.md) `BOS agenda letter Sep 12, 2006 (100 Hartle Court)`
+- [BOS Item 6J Feb 28, 2017](bos-item-6j-feb-28-2017-549f468e.md) `BOS Item 6J Feb 28, 2017`
+- [BOS Item 6M Oct 22, 2019; F3/F4](bos-item-6m-oct-22-2019-f3-f4-7b8a2fa6.md) `BOS Item 6M Oct 22, 2019; F3/F4`
+- [BOS meeting 2016-12-20](bos-meeting-2016-12-20-fe371c35.md) `BOS meeting 2016-12-20`
+- [BOS minutes Item 9D (AgendaNet id=40187)](bos-minutes-item-9d-agendanet-id-40187-76d71beb.md) `BOS minutes Item 9D (AgendaNet id=40187)`
+- [BOS minutes Jun 20, 2017 (Pedroza's recusal statement)](bos-minutes-jun-20-2017-pedroza-s-recusal-statement-eb209e4a.md) `BOS minutes Jun 20, 2017 (Pedroza's recusal statement)`
+- [BOS minutes Nov 28, 2023](bos-minutes-nov-28-2023-63f64b3d.md) `BOS minutes Nov 28, 2023`
+- [Boys & Girls Club of Napa Valley](entity-boys-girls-club-of-napa-valley-1203618b.md) `entity-boys-girls-club-of-napa-valley`
+- [Brad Knott](brad-knott-e798c032.md) `Brad Knott`
+- [Brandon Gill](brandon-gill-3a882700.md) `Brandon Gill`
+- [Brenda C Pedroza](brenda-c-pedroza-ef1086fd.md) `Brenda C Pedroza`
+- [Brian D. Bordona](brian-d-bordona-5f36404e.md) `Brian D. Bordona`
+- [Brian Jack](brian-jack-efb38d32.md) `Brian Jack`
+- [Building Enclosure; Construction Specifier 2019](building-enclosure-construction-specifier-2019-10f96e06.md) `Building Enclosure; Construction Specifier 2019`
+- [Busch-cluster committee (Timothy R Busch / The Busch Firm / Lenawee Trust / PHG / Spectrum Hotel Group)](busch-cluster-committee-timothy-r-busch-the-busch-firm-lenaw-b27fde80.md) `Busch-cluster committee (Timothy R Busch / The Busch Firm / Lenawee Trust / PHG / Spectrum Hotel Group)`
+- [Byron Donalds](byron-donalds-c24d45ad.md) `Byron Donalds`
+- [C. G. Jung Institute of San Francisco](c-g-jung-institute-of-san-francisco-d81f6bb2.md) `C. G. Jung Institute of San Francisco`
+- [CAL FIRE Sonoma-Lake-Napa Unit](cal-fire-sonoma-lake-napa-unit-ebf12928.md) `CAL FIRE Sonoma-Lake-Napa Unit`
+- [Caleb Mosley](caleb-mosley-050ca8ab.md) `Caleb Mosley`
+- [California Latino Legislative Caucus](california-latino-legislative-caucus-67b74c66.md) `California Latino Legislative Caucus`
+- [California State Transportation Agency (CalSTA)](california-state-transportation-agency-calsta-b1e6d1d6.md) `California State Transportation Agency (CalSTA)`
+- [California Times](california-times-5e44c8df.md) `California Times`
+- [California Wildlife Conservation Board](california-wildlife-conservation-board-60f3f753.md) `California Wildlife Conservation Board`
+- [Calistoga PC Resolution; CEQA Notice of Exemption](calistoga-pc-resolution-ceqa-notice-of-exemption-7ee2fd80.md) `Calistoga PC Resolution; CEQA Notice of Exemption`
+- [CalPERS Board of Administration](calpers-board-of-administration-6fb80f80.md) `CalPERS Board of Administration`
+- [CalSTRS Board](calstrs-board-5adfe8a6.md) `CalSTRS Board`
+- [Caltrans District 4](caltrans-district-4-ef4a1ab4.md) `Caltrans District 4`
+- [CARESTAR release Nov 1, 2018; staff page](carestar-release-nov-1-2018-staff-page-942b6fe8.md) `CARESTAR release Nov 1, 2018; staff page`
+- [Carl Anthony](carl-anthony-633bc47e.md) `Carl Anthony`
+- [Cartlidge & Browne Winery](cartlidge-browne-winery-503cc361.md) `Cartlidge & Browne Winery`
+- [Castiel Estate](castiel-estate-fc93d430.md) `Castiel Estate`
+- [CAT MOY FOR SOLANO COUNTY SUPERVISOR](cat-moy-for-solano-county-supervisor-3451ce6b.md) `CAT MOY FOR SOLANO COUNTY SUPERVISOR`
+- [CBS](cbs-4a3a49bb.md) `CBS`
+- [CBS News](cbs-news-d30b16c8.md) `CBS News`
+- [CBS News and Stations](cbs-news-and-stations-8c46ac07.md) `CBS News and Stations`
+- [[requester email] NextRequest account](requester-email-nextrequest-account-93a07352.md) `[requester email] NextRequest account`
+- [Charlie F. Wagner II](charlie-f-wagner-ii-78805b20.md) `Charlie F. Wagner II`
+- [Charlotte Williams](charlotte-williams-c1f32c76.md) `Charlotte Williams`
+- [Chase Bank](chase-bank-9d18d6be.md) `Chase Bank`
+- [Cherry Pie](cherry-pie-b7eee800.md) `Cherry Pie`
+- [CHHS Licensed Facility Listing](chhs-licensed-facility-listing-7580ed4a.md) `CHHS Licensed Facility Listing`
+- [Children's Museum of Napa Valley](children-s-museum-of-napa-valley-ec7be93e.md) `Children's Museum of Napa Valley`
+- [Chip Roy](chip-roy-5b23e00f.md) `Chip Roy`
+- [Chris Coons](chris-coons-ad605726.md) `Chris Coons`
+- [Chris Shutes](chris-shutes-9c435593.md) `Chris Shutes`
+- [Christian Menefee](christian-menefee-cde266a6.md) `Christian Menefee`
+- [Christina "Christy" Pestoni Abreu](christina-christy-pestoni-abreu-d2ae6d6f.md) `Christina "Christy" Pestoni Abreu`
+- [Chuck Grassley](chuck-grassley-4c68cdd3.md) `Chuck Grassley`
+- [Chuy Garcia](chuy-garcia-1ec9bccc.md) `Chuy Garcia`
+- [Ciencia Group, LLC](ciencia-group-llc-4bcf7412.md) `Ciencia Group, LLC`
+- [Circle R Ranch LLC / Foss Valley Ranch LLC / Rocking R Ranch LLC](entity-circle-r-ranch-llc-7a44f48c.md) `entity-circle-r-ranch-llc`
+- [Circle R Ranch, LLC / Rocking R Ranch, LLC / Foss Valley Ranch, LLC](circle-r-ranch-llc-rocking-r-ranch-llc-foss-valley-ranch-llc-aaf33981.md) `Circle R Ranch, LLC / Rocking R Ranch, LLC / Foss Valley Ranch, LLC`
+- [Citizens Against Cell Tower Antennae](citizens-against-cell-tower-antennae-56ad9beb.md) `Citizens Against Cell Tower Antennae`
+- [City of American Canyon](city-of-american-canyon-9719a7e8.md) `City of American Canyon`
+- [City of Calistoga PC Resolution DR 2025-21; project narrative](city-of-calistoga-pc-resolution-dr-2025-21-project-narrative-68f44011.md) `City of Calistoga PC Resolution DR 2025-21; project narrative`
+- [City of Los Altos](city-of-los-altos-cf5ecf5b.md) `City of Los Altos`
+- [City of Orinda](city-of-orinda-4228bcf4.md) `City of Orinda`
+- [City of Pleasant Hill](city-of-pleasant-hill-e49ec03e.md) `City of Pleasant Hill`
+- [City of Vallejo](city-of-vallejo-bc981a3d.md) `City of Vallejo`
+- [Clay Higgins](clay-higgins-35a573c3.md) `Clay Higgins`
+- [Clover Flat Landfill (site)](clover-flat-landfill-site-023d01d0.md) `Clover Flat Landfill (site)`
+- [Cody Clark](cody-clark-5a47d9e6.md) `Cody Clark`
+- [Collective Napa Valley](collective-napa-valley-384e8f31.md) `Collective Napa Valley`
+- [CommuniCare final short-period 990; OLE history](communicare-final-short-period-990-ole-history-a8fab77d.md) `CommuniCare final short-period 990; OLE history`
+- [CommuniCare FYE2023 990; Friends FYE2021 990](communicare-fye2023-990-friends-fye2021-990-6ea7bf46.md) `CommuniCare FYE2023 990; Friends FYE2021 990`
+- [CommuniCare FYE2023 Schedule R](communicare-fye2023-schedule-r-70620b69.md) `CommuniCare FYE2023 Schedule R`
+- [CommuniCare Schedule K FYE2021-FYE2023; CEDA list](communicare-schedule-k-fye2021-fye2023-ceda-list-dd72f4f0.md) `CommuniCare Schedule K FYE2021-FYE2023; CEDA list`
+- [Community Action Napa Valley](entity-community-action-napa-valley-52fd5eb9.md) `entity-community-action-napa-valley`
+- [Community Leaders Coalition](community-leaders-coalition-eb4cb662.md) `Community Leaders Coalition`
+- [Congressional Wine Caucus](congressional-wine-caucus-911fd180.md) `Congressional Wine Caucus`
+- [Corazon Media & Print Inc / River City Business Services](corazon-media-print-inc-river-city-business-services-aa9271e8.md) `Corazon Media & Print Inc / River City Business Services`
+- [Cory Booker](cory-booker-490553af.md) `Cory Booker`
+- [County minutes (G3); Legistar File 24-947 Exhibit A](county-minutes-g3-legistar-file-24-947-exhibit-a-68547e04.md) `County minutes (G3); Legistar File 24-947 Exhibit A`
+- [County of Yolo](county-of-yolo-3fd835c5.md) `County of Yolo`
+- [cpra-request-26-1525](cpra-request-26-1525-70821363.md) `cpra-request-26-1525`
+- [cpra-request-26-1526](cpra-request-26-1526-4d4775c9.md) `cpra-request-26-1526`
+- [cpra-request-26-1538](cpra-request-26-1538-f633ddfb.md) `cpra-request-26-1538`
+- [cpra-request-26-1548](cpra-request-26-1548-90beea3c.md) `cpra-request-26-1548`
+- [cpra-request-26-1550](cpra-request-26-1550-be934d1b.md) `cpra-request-26-1550`
+- [cpra-request-26-1573](cpra-request-26-1573-d281dbc4.md) `cpra-request-26-1573`
+- [Craig & Kathryn Hall Foundation](craig-kathryn-hall-foundation-663f0c74.md) `Craig & Kathryn Hall Foundation`
+- [Craig Fair](craig-fair-7ded89bb.md) `Craig Fair`
+- [Craig H. Missakian](craig-h-missakian-74a23a0c.md) `Craig H. Missakian`
+- [Crystal Waugh](crystal-waugh-d1a1d911.md) `Crystal Waugh`
+- [CTR-01 planting authority](ctr-01-planting-authority-4146fd76.md) `CTR-01 planting authority`
+- [CTR-02 reserved rights](ctr-02-reserved-rights-5797ad56.md) `CTR-02 reserved rights`
+- [CTR-04 entitled acreage](ctr-04-entitled-acreage-68dd7b50.md) `CTR-04 entitled acreage`
+- [CTR-06 parcels conveyed](ctr-06-parcels-conveyed-9c3d9a5f.md) `CTR-06 parcels conveyed`
+- [CTR-08 kinship/identity](ctr-08-kinship-identity-a14378bd.md) `CTR-08 kinship/identity`
+- [Daily Mail and General Trust](daily-mail-and-general-trust-4f06cb4c.md) `Daily Mail and General Trust`
+- [Dan Goldman](dan-goldman-57c37b29.md) `Dan Goldman`
+- [Darline Graham](darline-graham-ed6645c3.md) `Darline Graham`
+- [Darrell Issa](darrell-issa-64080dd7.md) `Darrell Issa`
+- [Dave Min](dave-min-086f46b0.md) `Dave Min`
+- [David Aten Events](david-aten-events-890282f6.md) `David Aten Events`
+- [David Bainbridge](david-bainbridge-da9997f6.md) `David Bainbridge`
+- [David O. Livingston](david-o-livingston-545ec13b.md) `David O. Livingston`
+- [David R. Whitmer](david-r-whitmer-d40f3081.md) `David R. Whitmer`
+- [Dawn Ortiz-Legg](dawn-ortiz-legg-4c20c18c.md) `Dawn Ortiz-Legg`
+- [Deborah Ross](deborah-ross-7ad47d0b.md) `Deborah Ross`
+- [Debra Dommen (Treasury Wine Estates VP)](debra-dommen-treasury-wine-estates-vp-b86dd5d6.md) `Debra Dommen (Treasury Wine Estates VP)`
+- [Delicato Family Wines](delicato-family-wines-8a03bdb7.md) `Delicato Family Wines`
+- [DeMaio (surname as published in Senate Daily File)](demaio-surname-as-published-in-senate-daily-file-22503d56.md) `DeMaio (surname as published in Senate Daily File)`
+- [Derek Schmidt](derek-schmidt-0836f6b0.md) `Derek Schmidt`
+- [DHCS BHCIP Round 1 dataset](dhcs-bhcip-round-1-dataset-f8e608e3.md) `DHCS BHCIP Round 1 dataset`
+- [Diamond Mountain Vineyard Company Inc. / Diamond Creek Vineyards](diamond-mountain-vineyard-company-inc-diamond-creek-vineyard-74fb8cf0.md) `Diamond Mountain Vineyard Company Inc. / Diamond Creek Vineyards`
+- [Dick Durbin](dick-durbin-597972bb.md) `Dick Durbin`
+- [DMG Media](dmg-media-bc53ae1a.md) `DMG Media`
+- [document-74014952](document-74014952-6efeb0cc.md) `document-74014952`
+- [document-74014953](document-74014953-05a1fd9f.md) `document-74014953`
+- [document-74014954](document-74014954-167a736b.md) `document-74014954`
+- [document-74014955](document-74014955-ea6f495b.md) `document-74014955`
+- [document-74014956](document-74014956-b005be5f.md) `document-74014956`
+- [document-74014957](document-74014957-ae6f59ab.md) `document-74014957`
+- [document-74014958](document-74014958-79316f6f.md) `document-74014958`
+- [document-74014959](document-74014959-0b2737f8.md) `document-74014959`
+- [document-74157017](document-74157017-58b5d7db.md) `document-74157017`
+- [document-74157018](document-74157018-0ebea315.md) `document-74157018`
+- [document-74157019](document-74157019-2eb52d62.md) `document-74157019`
+- [DOJ Office of the Inspector General](doj-office-of-the-inspector-general-b5ca11b5.md) `DOJ Office of the Inspector General`
+- [Don Munk](don-munk-699f8e29.md) `Don Munk`
+- [Douglas Due](douglas-due-08d14030.md) `Douglas Due`
+- [EASEMENT-COPY-ORDER-2026-11-15](easement-copy-order-2026-11-15-1186c0d3.md) `EASEMENT-COPY-ORDER-2026-11-15`
+- [ELDON BROOKE PARKER FOR SOLANO COUNTY SUPERVISOR 2026](eldon-brooke-parker-for-solano-county-supervisor-2026-6b8a92ae.md) `ELDON BROOKE PARKER FOR SOLANO COUNTY SUPERVISOR 2026`
+- [Eleanor Holmes Norton](eleanor-holmes-norton-a3d50fca.md) `Eleanor Holmes Norton`
+- [Eli Crane](eli-crane-fcd59ae5.md) `Eli Crane`
+- [Elissa Slotkin](elissa-slotkin-ad7e409f.md) `Elissa Slotkin`
+- [Emily Randall](emily-randall-e0716bbf.md) `Emily Randall`
+- [Emmolo Wine Co.](emmolo-wine-co-ea352bd2.md) `Emmolo Wine Co.`
+- [Eric Burlison](eric-burlison-70ea82b2.md) `Eric Burlison`
+- [Eric Grigsby](eric-grigsby-5d92211d.md) `Eric Grigsby`
+- [Eric Schmitt](eric-schmitt-29026ab7.md) `Eric Schmitt`
+- [Eureka Appraisal](eureka-appraisal-23cc75ee.md) `Eureka Appraisal`
+- [F3 Schedule R re-tally](f3-schedule-r-re-tally-0fa36e8f.md) `F3 Schedule R re-tally`
+- [F4; NMTC books (land cost $2,732,427)](f4-nmtc-books-land-cost-2-732-427-ce15253a.md) `F4; NMTC books (land cost $2,732,427)`
+- [federal subpoenas](federal-subpoenas-8148dcbb.md) `federal subpoenas`
+- [federal-pacs](federal-pacs-674fe5d8.md) `federal-pacs`
+- [Fire Boss LLC](fire-boss-llc-47501163.md) `Fire Boss LLC`
+- [First American Title Company](first-american-title-company-ec60a085.md) `First American Title Company`
+- [Fong (surname as published in Senate Daily File)](fong-surname-as-published-in-senate-daily-file-33ffe411.md) `Fong (surname as published in Senate Daily File)`
+- [Foundation 990 Schedule O FYE2023/FYE2025](foundation-990-schedule-o-fye2023-fye2025-8dbea5a5.md) `Foundation 990 Schedule O FYE2023/FYE2025`
+- [Foundation 990 Schedule O FYE2023/FYE2025; audited FY2021-22 Note 1](foundation-990-schedule-o-fye2023-fye2025-audited-fy2021-22-545e14f9.md) `Foundation 990 Schedule O FYE2023/FYE2025; audited FY2021-22 Note 1`
+- [FPPC](fppc-4b750131.md) `FPPC`
+- [FPPC-1440663](fppc-1440663-a5e15f18.md) `FPPC-1440663`
+- [FPPC-1449337](fppc-1449337-d7926ffb.md) `FPPC-1449337`
+- [FPPC-2022-00267](fppc-2022-00267-aacc7b47.md) `FPPC-2022-00267`
+- [Friends of Alfredo Pedroza for Supervisor / Pedroza for State Senate 2024](friends-of-alfredo-pedroza-for-supervisor-pedroza-for-state-56ab1c86.md) `Friends of Alfredo Pedroza for Supervisor / Pedroza for State Senate 2024`
+- [FY2018 audited statements Note 1](fy2018-audited-statements-note-1-459c3da2.md) `FY2018 audited statements Note 1`
+- [FY2018 audited statements Note 13 (lenders NOT NAMED)](fy2018-audited-statements-note-13-lenders-not-named-99c670d7.md) `FY2018 audited statements Note 13 (lenders NOT NAMED)`
+- [Galena West](galena-west-21254e97.md) `Galena West`
+- [Gamble Holley Enterprises](gamble-holley-enterprises-e305f509.md) `Gamble Holley Enterprises`
+- [Gary Palmer](gary-palmer-899bf3ea.md) `Gary Palmer`
+- [Gary Peters](gary-peters-bcad9848.md) `Gary Peters`
+- [Ghost Block Estate Wines](ghost-block-estate-wines-b2439a9a.md) `Ghost Block Estate Wines`
+- [Glenn Grothman](glenn-grothman-7704f9ba.md) `Glenn Grothman`
+- [Gordon E. Moore](gordon-e-moore-e235628e.md) `Gordon E. Moore`
+- [government approvals (Stagecoach/Gallo acquisition)](government-approvals-stagecoach-gallo-acquisition-b2b0839b.md) `government approvals (Stagecoach/Gallo acquisition)`
+- [government decisions](government-decisions-c65f54b9.md) `government decisions`
+- [government decisions (BOS/county)](government-decisions-bos-county-bbb33cf5.md) `government decisions (BOS/county)`
+- [Grant Mulligan](grant-mulligan-08ab762a.md) `Grant Mulligan`
+- [Greg Casar](greg-casar-286d089f.md) `Greg Casar`
+- [Gross & Klein LLP](gross-klein-llp-62b707b4.md) `Gross & Klein LLP`
+- [Guardian Media Group](guardian-media-group-0677f122.md) `Guardian Media Group`
+- [Guardian News & Media](guardian-news-media-e58fa8c4.md) `Guardian News & Media`
+- [Hakai Magazine](hakai-magazine-41745477.md) `Hakai Magazine`
+- [Hale Global](hale-global-ed350710.md) `Hale Global`
+- [Hall major-donor committee (FPPC 1407660)](hall-major-donor-committee-fppc-1407660-c275c178.md) `Hall major-donor committee (FPPC 1407660)`
+- [Hank Johnson](hank-johnson-b2be405b.md) `Hank Johnson`
+- [Harriet Hageman](harriet-hageman-abe9e805.md) `Harriet Hageman`
+- [Hart (surname as published in Senate Daily File)](hart-surname-as-published-in-senate-daily-file-995d9286.md) `Hart (surname as published in Senate Daily File)`
+- [Hearst Communications](hearst-communications-25e1ce00.md) `Hearst Communications`
+- [Helen Woodbridge](helen-woodbridge-124d034f.md) `Helen Woodbridge`
+- [Hertelendy Vineyards](hertelendy-vineyards-3eaa3126.md) `Hertelendy Vineyards`
+- [Heun Chiropractic / BStrong4Life Napa Valley](heun-chiropractic-bstrong4life-napa-valley-3191754d.md) `Heun Chiropractic / BStrong4Life Napa Valley`
+- [Hoffmann Media Group](hoffmann-media-group-8d3b42c5.md) `Hoffmann Media Group`
+- [Hoopes Family Winery Partners, LP](hoopes-family-winery-partners-lp-3be1869a.md) `Hoopes Family Winery Partners, LP`
+- [House Committee on Oversight and Government Reform](house-committee-on-oversight-and-government-reform-54e2c3f1.md) `House Committee on Oversight and Government Reform`
+- [House Ethics](house-ethics-9d8a68c7.md) `House Ethics`
+- [House Judiciary Committee](house-judiciary-committee-cfb470b3.md) `House Judiciary Committee`
+- [House Natural Resources](house-natural-resources-3d41ec43.md) `House Natural Resources`
+- [House Transportation & Infrastructure](house-transportation-infrastructure-7430b8c7.md) `House Transportation & Infrastructure`
+- [House Ways & Means](house-ways-means-4f8ac6d1.md) `House Ways & Means`
+- [HRSA](hrsa-6ac23d74.md) `HRSA`
+- [Hundred Acre Wine Group Holdings LLC](hundred-acre-wine-group-holdings-llc-032d2aff.md) `Hundred Acre Wine Group Holdings LLC`
+- [If Given a Chance](if-given-a-chance-fcd1368d.md) `If Given a Chance`
+- [Indivisible Napa](indivisible-napa-e211b145.md) `Indivisible Napa`
+- [INV35-01–INV35-39](inv35-01-inv35-39-97dbbe90.md) `INV35-01–INV35-39`
+- [IQ FireWatch](iq-firewatch-6849633d.md) `IQ FireWatch`
+- [irs](irs-384c0b6d.md) `irs`
+- [IRS Auto-Revocation List](irs-auto-revocation-list-f91a22db.md) `IRS Auto-Revocation List`
+- [J.B. Holley and Associates](j-b-holley-and-associates-30e0142e.md) `J.B. Holley and Associates`
+- [Jack L. Davies Napa Valley Agricultural Land Preservation Fund](jack-l-davies-napa-valley-agricultural-land-preservation-fun-af00ec88.md) `Jack L. Davies Napa Valley Agricultural Land Preservation Fund`
+- [Jaime Araujo](jaime-araujo-e6f08529.md) `Jaime Araujo`
+- [James Comer](james-comer-b7b4809f.md) `James Comer`
+- [James Lankford](james-lankford-969b40b7.md) `James Lankford`
+- [James Walkinshaw](james-walkinshaw-d41c027c.md) `James Walkinshaw`
+- [Jamie Raskin](jamie-raskin-d852f150.md) `Jamie Raskin`
+- [Jared Moskowitz](jared-moskowitz-20f7fc59.md) `Jared Moskowitz`
+- [Jasmine Crockett](jasmine-crockett-c0293c00.md) `Jasmine Crockett`
+- [Jason Luros](jason-luros-f1125952.md) `Jason Luros`
+- [Jason M. Dooley](jason-m-dooley-01dd41ab.md) `Jason M. Dooley`
+- [Jean-Charles Boisset](jean-charles-boisset-f27eb5fe.md) `Jean-Charles Boisset`
+- [Jeff Van Drew](jeff-van-drew-527304e8.md) `Jeff Van Drew`
+- [Jeremy Wacksman](jeremy-wacksman-17524efa.md) `Jeremy Wacksman`
+- [Jeri Hansen-Gill](jeri-hansen-gill-8772a2ee.md) `Jeri Hansen-Gill`
+- [Jerrold Nadler](jerrold-nadler-6a26d694.md) `Jerrold Nadler`
+- [Jim Jordan](jim-jordan-9576ace0.md) `Jim Jordan`
+- [Joe Lacob](joe-lacob-1dbe80c8.md) `Joe Lacob`
+- [Joe Neguse](joe-neguse-eb1139fa.md) `Joe Neguse`
+- [Joe Tyler](joe-tyler-7791b285.md) `Joe Tyler`
+- [JOHN CARLI FOR SOLANO COUNTY SUPERVISOR DISTRICT 4 2026](john-carli-for-solano-county-supervisor-district-4-2026-d412f4d8.md) `JOHN CARLI FOR SOLANO COUNTY SUPERVISOR DISTRICT 4 2026`
+- [John Cornyn](john-cornyn-1be861d8.md) `John Cornyn`
+- [John Fetterman](john-fetterman-802c4450.md) `John Fetterman`
+- [John Harabedian](john-harabedian-445a36d4.md) `John Harabedian`
+- [John Kennedy](john-kennedy-4d8115c4.md) `John Kennedy`
+- [John McGuire](john-mcguire-35c05e01.md) `John McGuire`
+- [Joint Legislative Audit Committee](joint-legislative-audit-committee-49e07a36.md) `Joint Legislative Audit Committee`
+- [Joni Ernst](joni-ernst-6bbcdd8e.md) `Joni Ernst`
+- [Joseph E. Gallo](joseph-e-gallo-b1813146.md) `Joseph E. Gallo`
+- [Joseph Nordlinger](joseph-nordlinger-4c32975c.md) `Joseph Nordlinger`
+- [Josh Becker](josh-becker-fa04978e.md) `Josh Becker`
+- [Josh Hawley](josh-hawley-29092f18.md) `Josh Hawley`
+- [Josh Hoover](josh-hoover-05560eee.md) `Josh Hoover`
+- [Karen Cakebread](karen-cakebread-60aff34e.md) `Karen Cakebread`
+- [Kashy Khaledi](kashy-khaledi-9524d220.md) `Kashy Khaledi`
+- [Kate Spadarotto](kate-spadarotto-b2053920.md) `Kate Spadarotto`
+- [Katharine Viner](katharine-viner-532d60d4.md) `Katharine Viner`
+- [Katherine Ann Rowlands](katherine-ann-rowlands-ef77ec73.md) `Katherine Ann Rowlands`
+- [Katie Britt](katie-britt-284b92b9.md) `Katie Britt`
+- [Kendall Bonebrake](kendall-bonebrake-ac5d86a3.md) `Kendall Bonebrake`
+- [Kevin Kiley](kevin-kiley-04cf7393.md) `Kevin Kiley`
+- [Krupp Brothers Winery](krupp-brothers-winery-a0f32d15.md) `Krupp Brothers Winery`
+- [KSL Capital Partners, LLC](ksl-capital-partners-llc-4f9cc5e7.md) `KSL Capital Partners, LLC`
+- [KTVU](ktvu-99f7e7ae.md) `KTVU`
+- [Kweisi Mfume](kweisi-mfume-ce1fdcf7.md) `Kweisi Mfume`
+- [Lake Luciana LLC](lake-luciana-llc-78b35cfb.md) `Lake Luciana LLC`
+- [Lance Gooden](lance-gooden-c97b82d2.md) `Lance Gooden`
+- [Landon Patterson](landon-patterson-373bfe01.md) `Landon Patterson`
+- [Lane E census (county minutes)](lane-e-census-county-minutes-8002eab7.md) `Lane E census (county minutes)`
+- [Larry Selzer](larry-selzer-2c583da2.md) `Larry Selzer`
+- [Lateefah Simon](lateefah-simon-7d8d0290.md) `Lateefah Simon`
+- [Laurel Lee](laurel-lee-c40a92f0.md) `Laurel Lee`
+- [Lauren Boebert](lauren-boebert-5c560957.md) `Lauren Boebert`
+- [Layer Cake](layer-cake-59b18613.md) `Layer Cake`
+- [Le Colline Vineyards](le-colline-vineyards-a62b7dde.md) `Le Colline Vineyards`
+- [Le Colline, LLC / Cold Springs, LLC (Dave and Kathleen DiCesaris)](entity-le-colline-llc-83012bac.md) `entity-le-colline-llc`
+- [Lederer (December 7, 2023 subpoena)](entity-lederer-dec-7-2023-subpoena-4a88850a.md) `entity:lederer-dec-7-2023-subpoena`
+- [Lee Enterprises](lee-enterprises-184f946c.md) `Lee Enterprises`
+- [LegalZoom](legalzoom-ac71e634.md) `LegalZoom`
+- [Legistar File 21-1173 full text](legistar-file-21-1173-full-text-c6f760b6.md) `Legistar File 21-1173 full text`
+- [Leslie Frank](leslie-frank-d499da71.md) `Leslie Frank`
+- [Limitless Publishing](limitless-publishing-eb926018.md) `Limitless Publishing`
+- [Linda Reiff](linda-reiff-9c1c0256.md) `Linda Reiff`
+- [Lindsay Blair Hoopes](lindsay-blair-hoopes-a8281c31.md) `Lindsay Blair Hoopes`
+- [Lloyd D. Frink](lloyd-d-frink-5fa26566.md) `Lloyd D. Frink`
+- [LNU Lightning Complex](lnu-lightning-complex-1335f16c.md) `LNU Lightning Complex`
+- [Lou Correa](lou-correa-4c53d29f.md) `Lou Correa`
+- [Lucy McBath](lucy-mcbath-b23ba1f7.md) `Lucy McBath`
+- [Maggie Hassan](maggie-hassan-8a1e064f.md) `Maggie Hassan`
+- [Manuel Rios](manuel-rios-f09c9cc6.md) `Manuel Rios`
+- [Marin County Board of Supervisors](marin-county-board-of-supervisors-f8ff43e8.md) `Marin County Board of Supervisors`
+- [Mark Harris](mark-harris-58906c55.md) `Mark Harris`
+- [Mark Witsoe](mark-witsoe-47a64a4e.md) `Mark Witsoe`
+- [Marsha Blackburn](marsha-blackburn-cd646b77.md) `Marsha Blackburn`
+- [Mary Gay Scanlon](mary-gay-scanlon-fa3e9585.md) `Mary Gay Scanlon`
+- [Mary Rocca](mary-rocca-96045fb0.md) `Mary Rocca`
+- [Maxwell Frost](maxwell-frost-48cd3701.md) `Maxwell Frost`
+- [Mazie Hirono](mazie-hirono-76ff93ba.md) `Mazie Hirono`
+- [MediaNews Group](medianews-group-b632d325.md) `MediaNews Group`
+- [Megan Dahle](megan-dahle-0071040d.md) `Megan Dahle`
+- [Melanie Parker](melanie-parker-45772a6e.md) `Melanie Parker`
+- [Melanie Stansbury](melanie-stansbury-2064c052.md) `Melanie Stansbury`
+- [Meritage Collection](meritage-collection-e2dd3b51.md) `Meritage Collection`
+- [Meritage Member, LLC](meritage-member-llc-bdc7445a.md) `Meritage Member, LLC`
+- [Michael Baumgartner](michael-baumgartner-d37b8175.md) `Michael Baumgartner`
+- [Michael Cloud](michael-cloud-7ccf0d3e.md) `Michael Cloud`
+- [Michael Honig / Keep Rutherford Rural](michael-honig-keep-rutherford-rural-c2f89ef2.md) `Michael Honig / Keep Rutherford Rural`
+- [Michael Maglich](michael-maglich-45cca8c4.md) `Michael Maglich`
+- [Michelle Baggett](michelle-baggett-20962ef3.md) `Michelle Baggett`
+- [Michelle Deasy](michelle-deasy-8ad31eb2.md) `Michelle Deasy`
+- [Microfiche Publishers, Inc.](microfiche-publishers-inc-8e519ec4.md) `Microfiche Publishers, Inc.`
+- [Mike Hirby](mike-hirby-0c204a01.md) `Mike Hirby`
+- [Mike Lee](mike-lee-c3750a6d.md) `Mike Lee`
+- [Mike Turner](mike-turner-1288f7d1.md) `Mike Turner`
+- [Molly Moran Williams](molly-moran-williams-ba144cad.md) `Molly Moran Williams`
+- [Monterey County Board of Supervisors](monterey-county-board-of-supervisors-d77eb0d5.md) `Monterey County Board of Supervisors`
+- [Mother Lode Holding Company / Placer Title Company](mother-lode-holding-company-placer-title-company-86e12c83.md) `Mother Lode Holding Company / Placer Title Company`
+- [Mountain Peak Vineyards, LLC / Steven Rea](entity-mountain-peak-vineyards-llc-5208060e.md) `entity-mountain-peak-vineyards-llc`
+- [MR-001–MR-096](mr-001-mr-096-d8710b38.md) `MR-001–MR-096`
+- [Nancy Mace](nancy-mace-d1603fce.md) `Nancy Mace`
+- [Nant Capital](nant-capital-27a055bd.md) `Nant Capital`
+- [Napa County Airport (2025-10-21)](napa-county-airport-2025-10-21-166074a6.md) `Napa County Airport (2025-10-21)`
+- [Napa County Assessor-Recorder-County Clerk](napa-county-assessor-recorder-county-clerk-25fe386d.md) `Napa County Assessor-Recorder-County Clerk`
+- [Napa County Farm Bureau / Fund to Protect Napa Valley Agriculture (its PAC)](entity-napa-county-farm-bureau-1e06d506.md) `entity-napa-county-farm-bureau`
+- [Napa County Health and Human Services Agency (HHSA)](napa-county-health-and-human-services-agency-hhsa-9fe41bda.md) `Napa County Health and Human Services Agency (HHSA)`
+- [Napa County Recorder / title company](napa-county-recorder-title-company-5de716e1.md) `Napa County Recorder / title company`
+- [Napa Jet Center Inc. / Lynx FBO Network (Lynx FBO Enterprise, LLC; Lynx FBO Operating LLC)](entity-napa-jet-center-inc-73085e5a.md) `entity-napa-jet-center-inc`
+- [Napa LAFCO](napa-lafco-4e0093b3.md) `Napa LAFCO`
+- [Napa Recycling & Waste Services consortium (NRWS)](napa-recycling-waste-services-consortium-nrws-f1b1c38b.md) `Napa Recycling & Waste Services consortium (NRWS)`
+- [Napa Redevelopment Partners, LLC](napa-redevelopment-partners-llc-24bb9008.md) `Napa Redevelopment Partners, LLC`
+- [Napa Residents Against Recalling Alfredo Pedroza (anti-recall committee)](napa-residents-against-recalling-alfredo-pedroza-anti-recall-0832169e.md) `Napa Residents Against Recalling Alfredo Pedroza (anti-recall committee)`
+- [Napa Valley Farmworker Foundation](napa-valley-farmworker-foundation-96dca8e0.md) `Napa Valley Farmworker Foundation`
+- [Napa Valley Subbasin Analysis Report](napa-valley-subbasin-analysis-report-f8766617.md) `Napa Valley Subbasin Analysis Report`
+- [Napa Valley Tourism Business Improvement District](napa-valley-tourism-business-improvement-district-ed4a10e6.md) `Napa Valley Tourism Business Improvement District`
+- [Napa Valley Tourism Corporation](napa-valley-tourism-corporation-19d7e4c9.md) `Napa Valley Tourism Corporation`
+- [Napa Vineyard Massage and Wellness](napa-vineyard-massage-and-wellness-3d52d3fe.md) `Napa Vineyard Massage and Wellness`
+- [Napa-pops LLC](napa-pops-llc-dbc57b9f.md) `Napa-pops LLC`
+- [Neil Chase](neil-chase-31921a16.md) `Neil Chase`
+- [NEWS audited FS FY2023-24 Note 10 (sublease 2,960 sq ft, 2020-07-01 to 2025-06-30)](news-audited-fs-fy2023-24-note-10-sublease-2-960-sq-ft-2020-2f55cb15.md) `NEWS audited FS FY2023-24 Note 10 (sublease 2,960 sq ft, 2020-07-01 to 2025-06-30)`
+- [Nick Langworthy](nick-langworthy-cc492bfc.md) `Nick Langworthy`
+- [Nissen Family Investments, LLC](nissen-family-investments-llc-36118dec.md) `Nissen Family Investments, LLC`
+- [NMTC 990 Schedule D TY2024; round-2 Lane B synthesis](nmtc-990-schedule-d-ty2024-round-2-lane-b-synthesis-98d2520a.md) `NMTC 990 Schedule D TY2024; round-2 Lane B synthesis`
+- [NMTC 990 Schedule O TY2024](nmtc-990-schedule-o-ty2024-46b52bcc.md) `NMTC 990 Schedule O TY2024`
+- [NMTC Coalition project profile](nmtc-coalition-project-profile-1656f71b.md) `NMTC Coalition project profile`
+- [No filing by any party records a transfer](no-filing-by-any-party-records-a-transfer-7f6595c6.md) `No filing by any party records a transfer`
+- [Norman Kiken](norman-kiken-47f4c3bc.md) `Norman Kiken`
+- [NorthBay Biz](northbay-biz-392fd7ab.md) `NorthBay Biz`
+- [NorthBay Healthcare](northbay-healthcare-2cf14213.md) `NorthBay Healthcare`
+- [NorthBay Healthcare Group](northbay-healthcare-group-e5f8a849.md) `NorthBay Healthcare Group`
+- [NorthBay Medical Center / 1101 B. Gale Wilson Blvd, Fairfield](northbay-medical-center-1101-b-gale-wilson-blvd-fairfield-357fb3bc.md) `NorthBay Medical Center / 1101 B. Gale Wilson Blvd, Fairfield`
+- [NVTA Agreement 22-11 Vine Trail (CO NTE $616,709->$3,956,709)](nvta-agreement-22-11-vine-trail-co-nte-616-709-3-956-709-6d3740c6.md) `NVTA Agreement 22-11 Vine Trail (CO NTE $616,709->$3,956,709)`
+- [NVTA Res 23-25 (2023-11-15)](nvta-res-23-25-2023-11-15-96c7af1d.md) `NVTA Res 23-25 (2023-11-15)`
+- [NVV CHC 990 FYE2023 Schedule O](nvv-chc-990-fye2023-schedule-o-9b012fe5.md) `NVV CHC 990 FYE2023 Schedule O`
+- [NVV CHC 990 FYE2023/FYE2025 Part VI + Schedule O](nvv-chc-990-fye2023-fye2025-part-vi-schedule-o-94b75460.md) `NVV CHC 990 FYE2023/FYE2025 Part VI + Schedule O`
+- [NVV CHC 990 FYE2025 Part VII](nvv-chc-990-fye2025-part-vii-190f7735.md) `NVV CHC 990 FYE2025 Part VII`
+- [NVV CHC 990 Part III + Part VIII 2a FYE2023-FYE2025; OLE Schedule R](nvv-chc-990-part-iii-part-viii-2a-fye2023-fye2025-ole-schedu-1f25d298.md) `NVV CHC 990 Part III + Part VIII 2a FYE2023-FYE2025; OLE Schedule R`
+- [OCHIN, Inc. / CompHealth / Bruce Tucker Construction Inc / eClinicalWorks LLC / Falcon Cleaning & Janitorial Services](entity-ochin-inc-2cebaa37.md) `entity-ochin-inc`
+- [Office of Congressman Mike Thompson](office-of-congressman-mike-thompson-eb7a49f9.md) `Office of Congressman Mike Thompson`
+- [OLE 990 Part VII FYE2014-FYE2017](ole-990-part-vii-fye2014-fye2017-b2f3b005.md) `OLE 990 Part VII FYE2014-FYE2017`
+- [OLE 990 Part VII FYE2016-FYE2025](ole-990-part-vii-fye2016-fye2025-86cb9a97.md) `OLE 990 Part VII FYE2016-FYE2025`
+- [OLE FYE2021 Schedule R Part V](ole-fye2021-schedule-r-part-v-da113974.md) `OLE FYE2021 Schedule R Part V`
+- [OLE Health NMTC / OLE Health](ole-health-nmtc-ole-health-6899519d.md) `OLE Health NMTC / OLE Health`
+- [OLE Health NMTC structure](ole-health-nmtc-structure-d7827b3a.md) `OLE Health NMTC structure`
+- [OLE Health release Dec 14, 2021](ole-health-release-dec-14-2021-ecd69987.md) `OLE Health release Dec 14, 2021`
+- [OLE Schedule K FYE2024-FYE2025](ole-schedule-k-fye2024-fye2025-a89b292d.md) `OLE Schedule K FYE2024-FYE2025`
+- [Olson Hagel & Fishburn, LLP](olson-hagel-fishburn-llp-afa28d3d.md) `Olson Hagel & Fishburn, LLP`
+- [One True Vine LLC](one-true-vine-llc-7cd6c9c4.md) `One True Vine LLC`
+- [OVR-095](ovr-095-01c654be.md) `OVR-095`
+- [OVR-098](ovr-098-749870b5.md) `OVR-098`
+- [OVR-099](ovr-099-efbf3c24.md) `OVR-099`
+- [OVR-101](ovr-101-10b3185a.md) `OVR-101`
+- [OVR-102](ovr-102-c89ab54a.md) `OVR-102`
+- [OVR-104](ovr-104-dfe20d72.md) `OVR-104`
+- [OVR-105](ovr-105-3a1c82f9.md) `OVR-105`
+- [OVR-158](ovr-158-aea716bb.md) `OVR-158`
+- [OVR-159](ovr-159-f9624b5b.md) `OVR-159`
+- [OVR-161](ovr-161-8e961278.md) `OVR-161`
+- [OVR-162](ovr-162-30184ae5.md) `OVR-162`
+- [OVR-164](ovr-164-9f119214.md) `OVR-164`
+- [OVR-165](ovr-165-9138adc8.md) `OVR-165`
+- [OVR-187](ovr-187-6cc6424f.md) `OVR-187`
+- [OVR-203](ovr-203-b6388320.md) `OVR-203`
+- [OVR-204](ovr-204-e1606cee.md) `OVR-204`
+- [OVR-211](ovr-211-bc7de34e.md) `OVR-211`
+- [OVR-212](ovr-212-a1bd2f5e.md) `OVR-212`
+- [OVR-213](ovr-213-673e1c8f.md) `OVR-213`
+- [OVR-214](ovr-214-6ad958d0.md) `OVR-214`
+- [OVR-227](ovr-227-696ad81b.md) `OVR-227`
+- [OVR-237](ovr-237-b3460a38.md) `OVR-237`
+- [OVR-238](ovr-238-f24ef2d0.md) `OVR-238`
+- [OVR-239](ovr-239-56ded1b7.md) `OVR-239`
+- [OVR-240](ovr-240-ac75cb8f.md) `OVR-240`
+- [OVR-241](ovr-241-91cb03f9.md) `OVR-241`
+- [OVR-242](ovr-242-a9286132.md) `OVR-242`
+- [OVR-243](ovr-243-895da506.md) `OVR-243`
+- [OVR-244](ovr-244-85951d7c.md) `OVR-244`
+- [OVR-245](ovr-245-9844e9c9.md) `OVR-245`
+- [OVR-246](ovr-246-a4c4827d.md) `OVR-246`
+- [OVR-247](ovr-247-de46c72f.md) `OVR-247`
+- [OVR-248](ovr-248-e3cdba66.md) `OVR-248`
+- [OVR-249](ovr-249-dc915718.md) `OVR-249`
+- [OVR-253](ovr-253-0f8000e7.md) `OVR-253`
+- [OVR-254](ovr-254-f7098606.md) `OVR-254`
+- [OVR-255](ovr-255-83256a5f.md) `OVR-255`
+- [OVR-257](ovr-257-9bdbc08a.md) `OVR-257`
+- [OVR-258](ovr-258-157211f1.md) `OVR-258`
+- [OVR-261](ovr-261-df2f64d0.md) `OVR-261`
+- [OVR-262](ovr-262-bbd57bd1.md) `OVR-262`
+- [OVR-267](ovr-267-e1930284.md) `OVR-267`
+- [OVR-NEW-001](ovr-new-001-dd3ef045.md) `OVR-NEW-001`
+- [P06-01508](p06-01508-5ba28053.md) `P06-01508`
+- [Pacific Legal Foundation](pacific-legal-foundation-e3d4f2ab.md) `Pacific Legal Foundation`
+- [Pat Fallon](pat-fallon-50049d6b.md) `Pat Fallon`
+- [Pat Noonan](pat-noonan-b30e3370.md) `Pat Noonan`
+- [Patrick Soon-Shiong](patrick-soon-shiong-1e037423.md) `Patrick Soon-Shiong`
+- [Paul Gosar](paul-gosar-8d8670cd.md) `Paul Gosar`
+- [Pedroza committees](pedroza-committees-7cfc46c3.md) `Pedroza committees`
+- [pedroza county committee](pedroza-county-committee-97f96276.md) `pedroza county committee`
+- [Pelissa family](pelissa-family-2463c137.md) `Pelissa family`
+- [Permit Power](permit-power-f78d4ed7.md) `Permit Power`
+- [Pestoni family (Bob and Marvin Pestoni)](pestoni-family-bob-and-marvin-pestoni-75823afe.md) `Pestoni family (Bob and Marvin Pestoni)`
+- [Pete Sessions](pete-sessions-a697aa77.md) `Pete Sessions`
+- [Peter A. & Vernice H. Gasser Foundation](entity-peter-a-vernice-h-gasser-foundation-fb2910a0.md) `entity-peter-a-vernice-h-gasser-foundation`
+- [Peter Gregory Nissen](peter-gregory-nissen-81cfaff9.md) `Peter Gregory Nissen`
+- [Peter Guber](peter-guber-61e758fa.md) `Peter Guber`
+- [Peter Welch](peter-welch-490308db.md) `Peter Welch`
+- [Phillip Blake](phillip-blake-a0152d9b.md) `Phillip Blake`
+- [Pickett Fire suit (growers v. Woodbridge/Hundred Acre)](pickett-fire-suit-growers-v-woodbridge-hundred-acre-770102db.md) `Pickett Fire suit (growers v. Woodbridge/Hundred Acre)`
+- [Piero Antinori](piero-antinori-ff5ae41b.md) `Piero Antinori`
+- [Planck, LLC](planck-llc-fc4d5188.md) `Planck, LLC`
+- [PMX Global, LLC (Penske Media Corporation)](pmx-global-llc-penske-media-corporation-95bd56d6.md) `PMX Global, LLC (Penske Media Corporation)`
+- [Potrero Hills Landfill](potrero-hills-landfill-3a4fe5ea.md) `Potrero Hills Landfill`
+- [Pramila Jayapal](pramila-jayapal-4ac4637e.md) `Pramila Jayapal`
+- [Press Democrat only; absent from every filing retrieved (county-summary.md; press-donors.md; state committee list)](press-democrat-only-absent-from-every-filing-retrieved-count-5bece1a9.md) `Press Democrat only; absent from every filing retrieved (county-summary.md; press-donors.md; state committee list)`
+- [production-26-1525](production-26-1525-d241491a.md) `production-26-1525`
+- [Providence Community Health Foundation Napa Valley](providence-community-health-foundation-napa-valley-5cdb9980.md) `Providence Community Health Foundation Napa Valley`
+- [PX-16](px-16-4e720827.md) `PX-16`
+- [Quirk-Silva (surname as published in Senate Daily File)](quirk-silva-surname-as-published-in-senate-daily-file-f62741b5.md) `Quirk-Silva (surname as published in Senate Daily File)`
+- [Raja Krishnamoorthi](raja-krishnamoorthi-f756ec51.md) `Raja Krishnamoorthi`
+- [Rand Paul](rand-paul-70f83bff.md) `Rand Paul`
+- [Ransom (surname as published in Senate Daily File)](ransom-surname-as-published-in-senate-daily-file-22d1a5c4.md) `Ransom (surname as published in Senate Daily File)`
+- [Rashida Tlaib](rashida-tlaib-276a4e5f.md) `Rashida Tlaib`
+- [RES-2016-184](res-2016-184-5115aa42.md) `RES-2016-184`
+- [Reuters](reuters-57703519.md) `Reuters`
+- [Rich Frank](rich-frank-12d31b4d.md) `Rich Frank`
+- [Rich McCormick](rich-mccormick-e3b92023.md) `Rich McCormick`
+- [Richard Blumenthal](richard-blumenthal-66c8c666.md) `Richard Blumenthal`
+- [Richard N. Barton](richard-n-barton-077e46bf.md) `Richard N. Barton`
+- [Rick Hess](rick-hess-dd621ac7.md) `Rick Hess`
+- [Rick Scott](rick-scott-6f9445b1.md) `Rick Scott`
+- [Ro Khanna](ro-khanna-adcc4e36.md) `Ro Khanna`
+- [Robert "Perl" Perlmutter](robert-perl-perlmutter-472da03a.md) `Robert "Perl" Perlmutter`
+- [Robert Garcia](robert-garcia-1a346b79.md) `Robert Garcia`
+- [Robert J. Van Der Velde](robert-j-van-der-velde-d2267e15.md) `Robert J. Van Der Velde`
+- [Robert Pestoni](robert-pestoni-4a27f2b3.md) `Robert Pestoni`
+- [Rogerson Kratos](rogerson-kratos-1c97caf3.md) `Rogerson Kratos`
+- [Ron Johnson](ron-johnson-72db6ee4.md) `Ron Johnson`
+- [Ronald J. Mittelstaedt](ronald-j-mittelstaedt-d7d44148.md) `Ronald J. Mittelstaedt`
+- [Round-2 Lane C capture series; Register Apr 3, 2024](round-2-lane-c-capture-series-register-apr-3-2024-f7815736.md) `Round-2 Lane C capture series; Register Apr 3, 2024`
+- [Ruben Gallego](ruben-gallego-48afe62b.md) `Ruben Gallego`
+- [Russell Fry](russell-fry-a09ed155.md) `Russell Fry`
+- [Sabrina Cervantes](sabrina-cervantes-3d8378a8.md) `Sabrina Cervantes`
+- [Sacramento County Superior Court](sacramento-county-superior-court-c2968aa5.md) `Sacramento County Superior Court`
+- [Sally Khaledi](sally-khaledi-a23f9aa0.md) `Sally Khaledi`
+- [San Mateo County Board of Supervisors](san-mateo-county-board-of-supervisors-237cb321.md) `San Mateo County Board of Supervisors`
+- [Santa Clara County Board of Supervisors](santa-clara-county-board-of-supervisors-6840d467.md) `Santa Clara County Board of Supervisors`
+- [Savage & Cooke](savage-cooke-dde9db02.md) `Savage & Cooke`
+- [Schatzi Throckmorton](schatzi-throckmorton-6aa5b7b0.md) `Schatzi Throckmorton`
+- [Scott Fitzgerald](scott-fitzgerald-82e8acb5.md) `Scott Fitzgerald`
+- [Scott Perry](scott-perry-a9847f1e.md) `Scott Perry`
+- [Scott Trust Limited](scott-trust-limited-1301869e.md) `Scott Trust Limited`
+- [SEIU Local 1021](seiu-local-1021-c229170f.md) `SEIU Local 1021`
+- [Senate Elections (CA)](senate-elections-ca-f4856a95.md) `Senate Elections (CA)`
+- [Senate EPW](senate-epw-76a1ca9f.md) `Senate EPW`
+- [Senate Ethics](senate-ethics-3d7b60bc.md) `Senate Ethics`
+- [Senate Finance](senate-finance-dc946093.md) `Senate Finance`
+- [Senate Homeland Security and Governmental Affairs Committee](senate-homeland-security-and-governmental-affairs-committee-18966afe.md) `Senate Homeland Security and Governmental Affairs Committee`
+- [Senate Judiciary (CA)](senate-judiciary-ca-cf0f8131.md) `Senate Judiciary (CA)`
+- [Senate Judiciary Committee](senate-judiciary-committee-0da583a6.md) `Senate Judiciary Committee`
+- [Senate Judiciary Committee Office](senate-judiciary-committee-office-8f8ae491.md) `Senate Judiciary Committee Office`
+- [Senate Permanent Subcommittee on Investigations](senate-permanent-subcommittee-on-investigations-2d712dd3.md) `Senate Permanent Subcommittee on Investigations`
+- [Seran Investment Strategies](seran-investment-strategies-d13262b3.md) `Seran Investment Strategies`
+- [Shahpar Khaledi](shahpar-khaledi-f0bd27ea.md) `Shahpar Khaledi`
+- [Shane Jacobson](shane-jacobson-9c0afce1.md) `Shane Jacobson`
+- [Sheldon Whitehouse](sheldon-whitehouse-b46e96cd.md) `Sheldon Whitehouse`
+- [Sherwood Design Engineers](sherwood-design-engineers-0afe9bc0.md) `Sherwood Design Engineers`
+- [Sheryl Bratton](sheryl-bratton-9055956f.md) `Sheryl Bratton`
+- [Sheryl L. Bratton](sheryl-l-bratton-cc9eb083.md) `Sheryl L. Bratton`
+- [Shontel Brown](shontel-brown-10b8bf1a.md) `Shontel Brown`
+- [Sierra Club Napa Group](sierra-club-napa-group-32642f57.md) `Sierra Club Napa Group`
+- [SILVA FOR SOLANO COUNTY SUPERVISOR DISTRICT 4 2026](silva-for-solano-county-supervisor-district-4-2026-87a38c7b.md) `SILVA FOR SOLANO COUNTY SUPERVISOR DISTRICT 4 2026`
+- [Solano County Board of Supervisors](solano-county-board-of-supervisors-686ce56a.md) `Solano County Board of Supervisors`
+- [Sonoma County Board of Supervisors](sonoma-county-board-of-supervisors-31366968.md) `Sonoma County Board of Supervisors`
+- [Sonoma County Farm Bureau](sonoma-county-farm-bureau-81eafcb2.md) `Sonoma County Farm Bureau`
+- [Sonoma Media Investments LLC](sonoma-media-investments-llc-9e566442.md) `Sonoma Media Investments LLC`
+- [Spencer Rascoff](spencer-rascoff-4c5ecec4.md) `Spencer Rascoff`
+- [State Water Board](state-water-board-e73912ab.md) `State Water Board`
+- [state-legislators-ca](state-legislators-ca-d85467f1.md) `state-legislators-ca`
+- [Stephen Lynch](stephen-lynch-6c53c412.md) `Stephen Lynch`
+- [Steve Cohen](steve-cohen-1b8bbf32.md) `Steve Cohen`
+- [Steve Glazer](steve-glazer-0c19c1a4.md) `Steve Glazer`
+- [Steve Matthiasson](steve-matthiasson-ac61dec8.md) `Steve Matthiasson`
+- [Suhas Subramanyam](suhas-subramanyam-ee15e429.md) `Suhas Subramanyam`
+- [Summer Lee](summer-lee-27aca460.md) `Summer Lee`
+- [Sustainable St. Helena](sustainable-st-helena-feb94a31.md) `Sustainable St. Helena`
+- [Suzette Martinez Valladares](suzette-martinez-valladares-98190fff.md) `Suzette Martinez Valladares`
+- [Sydney Kamlager-Dove](sydney-kamlager-dove-888bf897.md) `Sydney Kamlager-Dove`
+- [Ted Cruz](ted-cruz-43a2d5e1.md) `Ted Cruz`
+- [Ted Lieu](ted-lieu-307149a5.md) `Ted Lieu`
+- [Terrance Maglich](terrance-maglich-f50205cd.md) `Terrance Maglich`
+- [Tesconi Event and Management Solutions (TEAMS)](tesconi-event-and-management-solutions-teams-e489a6ed.md) `Tesconi Event and Management Solutions (TEAMS)`
+- [The Busch Firm](the-busch-firm-f3305117.md) `The Busch Firm`
+- [The Markup](the-markup-0abf740d.md) `The Markup`
+- [The Mendocino Voice](the-mendocino-voice-b780ab71.md) `The Mendocino Voice`
+- [The New Lede (Environmental Working Group)](the-new-lede-environmental-working-group-5d9c9578.md) `The New Lede (Environmental Working Group)`
+- [Thom Tillis](thom-tillis-2c085dd9.md) `Thom Tillis`
+- [Thomas Massie](thomas-massie-bd105ca5.md) `Thomas Massie`
+- [Tim Burchett](tim-burchett-f73dbdca.md) `Tim Burchett`
+- [Timothy Busch](timothy-busch-4463501f.md) `Timothy Busch`
+- [Timothy R. Busch](timothy-r-busch-abee5185.md) `Timothy R. Busch`
+- [title company](title-company-af4f563f.md) `title company`
+- [Tom Cibrowski](tom-cibrowski-3932b054.md) `Tom Cibrowski`
+- [Tom McClintock](tom-mcclintock-386147c1.md) `Tom McClintock`
+- [Tom Tiffany](tom-tiffany-3e3f2f8b.md) `Tom Tiffany`
+- [Top Drop](top-drop-56c3fce5.md) `Top Drop`
+- [Treasury Wine Estates](treasury-wine-estates-100daa5c.md) `Treasury Wine Estates`
+- [Treasury Wine Estates Americas Company](treasury-wine-estates-americas-company-011ea62c.md) `Treasury Wine Estates Americas Company`
+- [Trinitas Cellars](trinitas-cellars-9bd7aca9.md) `Trinitas Cellars`
+- [Troy Nehls](troy-nehls-b8e16d2a.md) `Troy Nehls`
+- [U.S. Attorney's Office for the Northern District of California](u-s-attorney-s-office-for-the-northern-district-of-californi-271ee910.md) `U.S. Attorney's Office for the Northern District of California`
+- [U.S. House of Representatives](u-s-house-of-representatives-33fb19c2.md) `U.S. House of Representatives`
+- [U.S. Navy](u-s-navy-cedf81ec.md) `U.S. Navy`
+- [U.S. Right to Know](u-s-right-to-know-8d6f834a.md) `U.S. Right to Know`
+- [U.S. Small Business Administration](u-s-small-business-administration-e2924503.md) `U.S. Small Business Administration`
+- [University of Southern California School of Architecture](university-of-southern-california-school-of-architecture-e9411378.md) `University of Southern California School of Architecture`
+- [UNKNOWN](unknown-23759997.md) `UNKNOWN`
+- [Upper Valley Disposal Service / Clover Flat Land Fill Inc.](upper-valley-disposal-service-clover-flat-land-fill-inc-20d55ebe.md) `Upper Valley Disposal Service / Clover Flat Land Fill Inc.`
+- [Upper Valley Disposal Service / Whitehall Corporation](entity-upper-valley-disposal-service-90ef08d1.md) `entity-upper-valley-disposal-service`
+- [USASpending award details + subaward queries](usaspending-award-details-subaward-queries-8b47b42c.md) `USASpending award details + subaward queries`
+- [Vida Valiente Foundation](vida-valiente-foundation-3de5ad8f.md) `Vida Valiente Foundation`
+- [Vida Valiente Winery](vida-valiente-winery-ce56afb2.md) `Vida Valiente Winery`
+- [Virginia Foxx](virginia-foxx-296cae63.md) `Virginia Foxx`
+- [Vista Corporation / Clover Flat Landfill, Inc.](vista-corporation-clover-flat-landfill-inc-b98bbebe.md) `Vista Corporation / Clover Flat Landfill, Inc.`
+- [Voices for Public Transportation](voices-for-public-transportation-8dcaef57.md) `Voices for Public Transportation`
+- [Vox Media](vox-media-288de153.md) `Vox Media`
+- [Wagner Family of Wines](wagner-family-of-wines-ddcf67f9.md) `Wagner Family of Wines`
+- [Walt Ranch / Hall Brambletree Associates, LP](entity-walt-ranch-d75f6684.md) `entity-walt-ranch`
+- [Walter Brooks](walter-brooks-9bbdb6c5.md) `Walter Brooks`
+- [WANDA WILLIAMS FOR SOLANO CO SUPERVISOR 2026](wanda-williams-for-solano-co-supervisor-2026-bc2793da.md) `WANDA WILLIAMS FOR SOLANO CO SUPERVISOR 2026`
+- [WANDA WILLIAMS FOR SOLANO COUNTY SUPERVISOR 2026](wanda-williams-for-solano-county-supervisor-2026-e1277602.md) `WANDA WILLIAMS FOR SOLANO COUNTY SUPERVISOR 2026`
+- [Waste Connections, Inc. (via Waste Connections US, Inc. → Upper Valley Disposal Holdings, Inc.)](entity-waste-connections-inc-via-waste-connections-us-inc-up-59b394d6.md) `entity-waste-connections-inc-via-waste-connections-us-inc-upper-valley-dispos`
+- [Wesley Bell](wesley-bell-9956501d.md) `Wesley Bell`
+- [Wesley Hunt](wesley-hunt-b2b7e412.md) `Wesley Hunt`
+- [Whitehall Corporation / Vista Corporation / Clover Flat Land Fill Inc.](whitehall-corporation-vista-corporation-clover-flat-land-fil-c32cb77d.md) `Whitehall Corporation / Vista Corporation / Clover Flat Land Fill Inc.`
+- [Wildfire DefenseWorks](wildfire-defenseworks-72790072.md) `Wildfire DefenseWorks`
+- [Wildlife Conservation Board](wildlife-conservation-board-a5088824.md) `Wildlife Conservation Board`
+- [William Timmons](william-timmons-bd5c222d.md) `William Timmons`
+- [Wine Spectator](wine-spectator-73653fb0.md) `Wine Spectator`
+- [Wine-Searcher](wine-searcher-23a7eb02.md) `Wine-Searcher`
+- [WineBusiness.com / Wine Business Monthly](winebusiness-com-wine-business-monthly-39a1ae19.md) `WineBusiness.com / Wine Business Monthly`
+- [winery-subpoena](winery-subpoena-9ca01006.md) `winery-subpoena`
+- [Wipaire](wipaire-c18390e9.md) `Wipaire`
+- [Yassamin Ansari](yassamin-ansari-ee551780.md) `Yassamin Ansari`
+- [Yolanda Schonbrun](yolanda-schonbrun-634d5d3a.md) `Yolanda Schonbrun`
+- [Yolo Agreements 23-154, 23-315, 24-202, 24-267 (BOS documents)](yolo-agreements-23-154-23-315-24-202-24-267-bos-documents-6a35a980.md) `Yolo Agreements 23-154, 23-315, 24-202, 24-267 (BOS documents)`
+- [Yudiana Galvan](yudiana-galvan-71948a58.md) `Yudiana Galvan`
+- [Zoe Lofgren](zoe-lofgren-61ac0121.md) `Zoe Lofgren`

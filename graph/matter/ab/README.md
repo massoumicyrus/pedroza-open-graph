@@ -1,0 +1,55 @@
+# matter, group ab
+
+51 objects.
+
+- [9:15 AM](matter-2019-06-04-9a-da4d43de-ab9beac9.md) `matter:2019-06-04-9a-da4d43de`
+- [9:30 AM Recess to the Napa County Housing Authority (NCHA) meeting (see NCHA Minutes).](matter-2017-12-19-9e-5088eba0-abe4c5cf.md) `matter:2017-12-19-9e-5088eba0`
+- [Acting County Executive Officer requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 170689B with Bartel Associates, LL](matter-2022-08-23-22-1535-f20002bd-ab26e7d3.md) `matter:2022-08-23-22-1535-f20002bd`
+- [Acting Director of Human Resources and Director of Public Works request adoption of a resolution amending the Table and Index of Classes to add the Assistant Pu](matter-2015-07-14-6r-fdbfbda8-ab79fd6e.md) `matter:2015-07-14-6r-fdbfbda8`
+- [Approve a Budget Amendment for the Repair of Damaged Drainage Culvert at the Napa Berryessa Resort Improvement District (NBRID) Wastewater Storage Pond Access R](matter-2024-03-12-24-249-dad7ecda-abdfbc39.md) `matter:2024-03-12-24-249-dad7ecda`
+- [Approve and authorize Amendment No. 1 to Agreement No. 220086B with the law firm of Best Best & Krieger, LLP to extend the term of the Agreement to June 30, 202](matter-2024-06-25-24-949-70cb627c-abe6ff2e.md) `matter:2024-06-25-24-949-70cb627c`
+- [Approve and authorize Amendment No. 1 to Agreement No. 240035B with Adventist Health St. Helena and Adventist Health Vallejo, with no change to the contract max](matter-2024-11-05-24-1775-066dbed4-ab506fb3.md) `matter:2024-11-05-24-1775-066dbed4`
+- [Approve and authorize Amendment No. 4 to Agreement No. 170684B with Humane Society of Napa County & SPCA, Inc. to increase the contract amount by $80,000 for a ](matter-2024-04-23-24-607-2a4d814d-ab973dba.md) `matter:2024-04-23-24-607-2a4d814d`
+- [Auditor-Controller requests authorization to prepare the necessary accounting entries to close the financial books for the fiscal year ended June 30, 2022. (4/5](matter-2022-08-23-22-1334-c4a67d95-ab233935.md) `matter:2022-08-23-22-1334-c4a67d95`
+- [Chief Information Officer requests approval of and authorization for the](matter-2016-12-20-6x-5715db13-abf4f4c7.md) `matter:2016-12-20-6x-5715db13`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-06-07-6a-4c827bc7-abcc93c8.md) `matter:2016-06-07-6a-4c827bc7`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the June 27, 2023 meeting.](matter-2023-08-22-23-1339-ecb5cc12-ab3cc6be.md) `matter:2023-08-22-23-1339-ecb5cc12`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(e) (1): (4 cases) Closed s](matter-2017-08-29-15a-fea70cac-ab17f1f0.md) `matter:2017-08-29-15a-fea70cac`
+- [County Counsel requests approval of Budget Transfer No. PDE002 appropriating $55,000 in the Conflict Public Defender Budget and reducing the General Fund Contin](matter-2021-06-15-21-424-99c6dfd4-ab50d4db.md) `matter:2021-06-15-21-424-99c6dfd4`
+- [County Executive Officer and Director of Public Works request adoption of a resolution taking the following actions related to sale of County Surplus Property l](matter-2021-05-04-21-115-868b5012-aba6fa00.md) `matter:2021-05-04-21-115-868b5012`
+- [County Executive Officer requests approval of and authorization for the Chair to sign revenue agreements and a performance period extension agreement with the U](matter-2021-06-15-21-506-56bab908-aba56ef6.md) `matter:2021-06-15-21-506-56bab908`
+- [County Executive Officer requests authorization for out-of-country travel for Supervisor Dillon and Supervisor Ramos to attend the Great Wine Capitals General A](matter-2018-09-11-6r-cbc9b098-ab5cdec0.md) `matter:2018-09-11-6r-cbc9b098`
+- [County Executive Officer requests reappointment of Philip Husby and Michael Basayne to serve on the Napa County Assessment Appeals Board with terms to commence ](matter-2021-09-14-21-840-ce07c0bf-ab4bde76.md) `matter:2021-09-14-21-840-ce07c0bf`
+- [County Executive Officer requests the following actions regarding the Napa County Commission on Aging: Appointment of Stanley Jones* to represent District 5, wi](matter-2020-11-10-6x-1d3e61c5-abf8b9c2.md) `matter:2020-11-10-6x-1d3e61c5`
+- [County Executive Officer/Purchasing Agent and County Fire Chief request the following: 1. Declare safety equipment, none of which are fixed assets, as surplus a](matter-2016-11-08-6bb-7a1de0b0-ab5b4389.md) `matter:2016-11-08-6bb-7a1de0b0`
+- [Deputy County Fire Chief requests the following: 1. Declare Capital Asset No. 26103, a 1993 Ford Pickup, as surplus and no longer required for public use; 2. Au](matter-2023-09-26-23-1609-6fd92ec1-abaa02d6.md) `matter:2023-09-26-23-1609-6fd92ec1`
+- [Director of Human Resources and Napa County Sheriff request adoption of a resolution amending the Departmental Allocation List for the Napa County Sheriff's Off](matter-2020-09-15-6n-61b4a6b8-aba09e24.md) `matter:2020-09-15-6n-61b4a6b8`
+- [Director of Library Services and Community Outreach requests approval of and authorization for the](matter-2016-01-12-6c-247a3acc-ab080dcd.md) `matter:2016-01-12-6c-247a3acc`
+- [District Manager requests the Board of Directors adopt a resolution authorizing the District Manager or District Engineer the following actions related to the N](matter-2022-07-26-22-1447-04ba4802-abd0d17c.md) `matter:2022-07-26-22-1447-04ba4802`
+- [Housing Element Update Advisory Committee](matter-2013-09-03-hist-9376-e0d630e1-abdc2581.md) `matter:2013-09-03-hist-9376-e0d630e1`
+- [matter:2015-08-25-6r-514281f0](matter-2015-08-25-6r-514281f0-ab9e5207.md) `matter:2015-08-25-6r-514281f0`
+- [matter:2016-08-02-9C](matter-2016-08-02-9c-ab2ea50a.md) `matter:2016-08-02-9C`
+- [matter:2017-08-01-6D](matter-2017-08-01-6d-abe4d61e.md) `matter:2017-08-01-6D`
+- [matter:2017-09-19-6E](matter-2017-09-19-6e-ab8cd6e0.md) `matter:2017-09-19-6E`
+- [matter:2018-02-27-9B](matter-2018-02-27-9b-abbb5853.md) `matter:2018-02-27-9B`
+- [matter:2018-03-20-6O](matter-2018-03-20-6o-ab04440a.md) `matter:2018-03-20-6O`
+- [matter:2018-06-05-6p-54d1c62e](matter-2018-06-05-6p-54d1c62e-ab50ea1d.md) `matter:2018-06-05-6p-54d1c62e`
+- [matter:2018-06-12-6Q](matter-2018-06-12-6q-ab030c66.md) `matter:2018-06-12-6Q`
+- [matter:2019-04-09-6O](matter-2019-04-09-6o-abcf8fbb.md) `matter:2019-04-09-6O`
+- [matter:2019-05-07-6D](matter-2019-05-07-6d-abd4fa66.md) `matter:2019-05-07-6D`
+- [matter:2019-08-27-6C](matter-2019-08-27-6c-ab848310.md) `matter:2019-08-27-6C`
+- [matter:2019-09-24-6H](matter-2019-09-24-6h-ab85c7a6.md) `matter:2019-09-24-6H`
+- [matter:2021-06-08-21-391-8247ccf7](matter-2021-06-08-21-391-8247ccf7-abb3f08d.md) `matter:2021-06-08-21-391-8247ccf7`
+- [matter:2022-09-27-22-1811-a9a33541](matter-2022-09-27-22-1811-a9a33541-abe1a847.md) `matter:2022-09-27-22-1811-a9a33541`
+- [matter:2022-10-18-22-1853-f4e23a23](matter-2022-10-18-22-1853-f4e23a23-ab23dfb3.md) `matter:2022-10-18-22-1853-f4e23a23`
+- [matter:2023-03-14-23-0390](matter-2023-03-14-23-0390-ab239913.md) `matter:2023-03-14-23-0390`
+- [matter:2024-01-23-24-106-4ffa3711](matter-2024-01-23-24-106-4ffa3711-ab621a43.md) `matter:2024-01-23-24-106-4ffa3711`
+- [matter:2024-01-23-24-81](matter-2024-01-23-24-81-ab85af0b.md) `matter:2024-01-23-24-81`
+- [Monthly update on the progress of the Napa River/Napa Creek Flood Protection Project.](matter-2023-06-27-23-0886-4c71d901-ab97c714.md) `matter:2023-06-27-23-0886-4c71d901`
+- [Presentation of Proclamation to the Safe Families & Strong Communities Coalition regarding the recent adoption of AB4 and AB60.](matter-2014-01-21-hist-9948-764095c6-ab235f3c.md) `matter:2014-01-21-hist-9948-764095c6`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2020-09-15-15a-9bf80a47-ab3058cb.md) `matter:2020-09-15-15a-9bf80a47`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer](matter-2024-08-06-24-1339-edb48951-abe9b33a.md) `matter:2024-08-06-24-1339-edb48951`
+- [PUBLIC HEARING - 11:30 AM - 5 Minutes Director of Planning, Building and Environmental Services requests adoption of a resolution establishing certain Agricultu](matter-2021-12-07-21-1079-8020619b-ab29274b.md) `matter:2021-12-07-21-1079-8020619b`
+- [Receive a presentation of the five-year budget forecast (No fiscal impact).](matter-2024-02-27-24-210-aec35110-abdd8e08.md) `matter:2024-02-27-24-210-aec35110`
+- [SET MATTER 9:00 AM - 30 Minutes Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situat](matter-2021-06-08-21-449-646aea69-aba592fc.md) `matter:2021-06-08-21-449-646aea69`
+- [Sheriff requests adoption of a Resolution authorizing specified County officials to execute applications and related documents required to obtain federal and/or](matter-2023-07-18-23-1243-e0e79cce-ab12e5d8.md) `matter:2023-07-18-23-1243-e0e79cce`

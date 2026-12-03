@@ -1,0 +1,53 @@
+# matter, group 35
+
+49 objects.
+
+- [Acting County Executive Officer requests the reappointments of Bill Pramuk representing Napa County Resource Conservation District, and Jason Lauritsen represen](matter-2022-08-09-22-1444-349705ff-358d0a00.md) `matter:2022-08-09-22-1444-349705ff`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign Agreement No. 240183B with the California ](matter-2023-11-07-23-1748-8d8fdb16-35cb0467.md) `matter:2023-11-07-23-1748-8d8fdb16`
+- [Approve and authorize a lobbying certificate in conjunction with entering into the Project Cooperation Agreement for the Napa River/Napa Creek Flood Protection ](matter-2024-07-16-24-1208-a9c3a1a6-35b71703.md) `matter:2024-07-16-24-1208-a9c3a1a6`
+- [Approve the Memorandum of Understanding with the Administrative, Managerial and Professional Employees](matter-2014-04-01-hist-10008-253e6cc6-35c9fd50.md) `matter:2014-04-01-hist-10008-253e6cc6`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the December 6, 2022 and January 10, 2023 meetings.](matter-2023-02-07-23-0238-29c263a8-3582c31d.md) `matter:2023-02-07-23-0238-29c263a8`
+- [CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Human Resources Deputy She](matter-2022-11-29-22-2160-b4289a91-3545ec37.md) `matter:2022-11-29-22-2160-b4289a91`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: Napa County v. John Alex Bremer and Laura Joyce Bremer, Trus](matter-2018-09-18-15b-04521984-35adef8f.md) `matter:2018-09-18-15b-04521984`
+- [CONSENT ITEMS](matter-2021-07-20-x-54ea516b-356d0d46.md) `matter:2021-07-20-x-54ea516b`
+- [Council update on the Napa Pipe Project](matter-2014-11-18-hist-11568-c1986ca2-3577de9b.md) `matter:2014-11-18-hist-11568-c1986ca2`
+- [County Counsel requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 180359B with the law firm of Allen, Glaessner, Haze](matter-2018-07-10-6q-94126e6e-35d2452d.md) `matter:2018-07-10-6q-94126e6e`
+- [County Counsel requests approval of and authorization for the Chair to sign Amendment No. 5 to Agreement No. 190183B with the law firm of Goodin, MacBride, Sque](matter-2021-06-08-21-168-f1ed1fe7-3517df3a.md) `matter:2021-06-08-21-168-f1ed1fe7`
+- [County Executive Officer requests that the Board: 1. Review and accept the Fiscal Year 2015-16 Mid-Year Fiscal Review; and 2. Approve Budget Transfer No.](matter-2016-03-22-6bb-34c9efe4-358fc623.md) `matter:2016-03-22-6bb-34c9efe4`
+- [County Executive Officer requests the appointment of Choolwe Kalulu to represent Local Education Industry and Richard Rybicki to represent General Public on the](matter-2022-07-12-22-1271-b9a2c668-3581c4f1.md) `matter:2022-07-12-22-1271-b9a2c668`
+- [Director of Corrections requests approval of and authorization for the Chair to sign Amendment No. 4 to Agreement No. 160099B with Rentokil, dba The Hitmen Term](matter-2023-06-13-23-0782-5973c6bc-356d7b21.md) `matter:2023-06-13-23-0782-5973c6bc`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-05-24-6p-a6302d5c-35a4bdd2.md) `matter:2016-05-24-6p-a6302d5c`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-21-6f-83a4c800-35879de6.md) `matter:2016-06-21-6f-83a4c800`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 4 to Agreement No.](matter-2015-05-19-6e-8960c694-3528bec2.md) `matter:2015-05-19-6e-8960c694`
+- [Director of Housing & Homeless Services Department requests: 1. Authorization for the Auditor-Controller to pay eight invoices from Catholic Charities in the am](matter-2023-01-10-22-2255-fe70818c-3599ccf6.md) `matter:2023-01-10-22-2255-fe70818c`
+- [Director of Public Works requests acceptance of a donation of gift cards totaling $3,751 from Pet Food Express to the Napa County Animal Shelter and approval fo](matter-2023-03-28-23-0420-5d8cfc15-35d9402d.md) `matter:2023-03-28-23-0420-5d8cfc15`
+- [Director of Public Works requests adoption of a resolution authorizing the removal of a Yield sign and the installation of a Stop Sign facing south bound traffi](matter-2015-03-03-6g-ea79155c-35f92133.md) `matter:2015-03-03-6g-ea79155c`
+- [Director of Public Works requests approval of plans and specifications for the "Napa County Sourh Campus Frontage Landscape lmprovements" PW 1 7-09R, authorizat](matter-2017-11-14-6d-d233a7c4-3567d2d8.md) `matter:2017-11-14-6d-d233a7c4`
+- [District Engineer requests the following actions regarding the Wastewater Pond No. 2 Slide Repair Project: 1. Approval of a Budget Transfer (4/5 vote required):](matter-2023-06-27-23-0976-e3628073-35dabb4b.md) `matter:2023-06-27-23-0976-e3628073`
+- [matter:2015-02-10-6b-f82100cc](matter-2015-02-10-6b-f82100cc-35a4e79a.md) `matter:2015-02-10-6b-f82100cc`
+- [matter:2015-10-06-6i-b0f83157](matter-2015-10-06-6i-b0f83157-35e236e7.md) `matter:2015-10-06-6i-b0f83157`
+- [matter:2017-05-09-6V](matter-2017-05-09-6v-358b1452.md) `matter:2017-05-09-6V`
+- [matter:2017-07-18-6M](matter-2017-07-18-6m-35ecdc17.md) `matter:2017-07-18-6M`
+- [matter:2017-09-12-6O](matter-2017-09-12-6o-35f0a054.md) `matter:2017-09-12-6O`
+- [matter:2017-10-12-6L](matter-2017-10-12-6l-35a4d96b.md) `matter:2017-10-12-6L`
+- [matter:2018-07-24-6F](matter-2018-07-24-6f-3541a00b.md) `matter:2018-07-24-6F`
+- [matter:2019-02-26-9D](matter-2019-02-26-9d-35a7a843.md) `matter:2019-02-26-9D`
+- [matter:2019-03-19-6A](matter-2019-03-19-6a-3573ecf4.md) `matter:2019-03-19-6A`
+- [matter:2019-04-16-6G](matter-2019-04-16-6g-354a9703.md) `matter:2019-04-16-6G`
+- [matter:2019-10-08-6H](matter-2019-10-08-6h-35cd4c6e.md) `matter:2019-10-08-6H`
+- [matter:2019-10-22-10a-ab4c019c](matter-2019-10-22-10a-ab4c019c-3556cae6.md) `matter:2019-10-22-10a-ab4c019c`
+- [matter:2020-03-10-10C](matter-2020-03-10-10c-351b6f2e.md) `matter:2020-03-10-10C`
+- [matter:2020-06-23-6FF](matter-2020-06-23-6ff-35be4bc8.md) `matter:2020-06-23-6FF`
+- [matter:2020-09-01-6A](matter-2020-09-01-6a-35cb53e0.md) `matter:2020-09-01-6A`
+- [matter:2021-06-22-21-501-87484057](matter-2021-06-22-21-501-87484057-35f051bc.md) `matter:2021-06-22-21-501-87484057`
+- [matter:2022-07-12-22-1221-14c290b1](matter-2022-07-12-22-1221-14c290b1-3574139b.md) `matter:2022-07-12-22-1221-14c290b1`
+- [matter:2023-12-19-23-1874-ea935906](matter-2023-12-19-23-1874-ea935906-35748ee7.md) `matter:2023-12-19-23-1874-ea935906`
+- [matter:2024-03-12-24-421-547462f6](matter-2024-03-12-24-421-547462f6-35355abd.md) `matter:2024-03-12-24-421-547462f6`
+- [matter:2024-07-23-24-1066](matter-2024-07-23-24-1066-35587f98.md) `matter:2024-07-23-24-1066`
+- [matter:2024-12-17-24-2029](matter-2024-12-17-24-2029-35596e9e.md) `matter:2024-12-17-24-2029`
+- [PUBLIC EMPLOYEE DISCIPLINE/DISMISSAL/RELEASE (Government Code Section 54957)](matter-2024-01-23-24-111-62dc290b-353708b7.md) `matter:2024-01-23-24-111-62dc290b`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Titles: 1. Public Defender 2. County Executive Officer Closed session held. No reportable](matter-2015-11-24-15a-70789191-356fb82e.md) `matter:2015-11-24-15a-70789191`
+- [Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) meeting (See NCFPWIA Minutes).](matter-2016-04-05-9f-9eee1324-3503fca8.md) `matter:2016-04-05-9f-9eee1324`
+- [Redflex Camera Contract Extension](matter-2014-06-17-hist-11007-0aa3e623-3566b380.md) `matter:2014-06-17-hist-11007-0aa3e623`
+- [SET MATTER 11:00 AM - MSA Presentation County Executive Officer and Director of Health and Human Services request approval of the review panel’s recommendations](matter-2022-05-17-22-898-dad2c39a-35ea14cb.md) `matter:2022-05-17-22-898-dad2c39a`
+- [Sheriff requests the following actions regarding the FY 2022/2023 Boating Safety and Enforcement Financial Aid Program: 1. Adoption of a Resolution to apply for](matter-2022-02-08-21-1357-4532c634-35b41db1.md) `matter:2022-02-08-21-1357-4532c634`

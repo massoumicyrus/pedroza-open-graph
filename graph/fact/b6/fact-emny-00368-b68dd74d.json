@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00368",
+ "type": "fact",
+ "name": "schedule_E_payment_made",
+ "md": "graph/fact/b6/fact-emny-00368-b68dd74d.md",
+ "json": "graph/fact/b6/fact-emny-00368-b68dd74d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b6/fact-emny-00368-b68dd74d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00368",
+  "name": "schedule_E_payment_made",
+  "observed_at": "2020-03-03",
+  "predicate": "schedule_E_payment_made",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3170",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Re-elect Glover | $500.0 | Tran_ID EX1864 | code CTB |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2020-0216-0630.xlsx period Re-elect Glover Sch E Tran_ID EX1864",
+  "subject": "committee:1374964",
+  "text": "Re-elect Glover | $500.0 | Tran_ID EX1864 | code CTB |",
+  "type": "fact",
+  "value": {
+   "date": "2020-03-03",
+   "grade": "PRIMARY",
+   "id": "EMNY-00368",
+   "object": "Re-elect Glover | $500.0 | Tran_ID EX1864 | code CTB |",
+   "predicate": "schedule_E_payment_made",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2020-0216-0630.xlsx period Re-elect Glover Sch E Tran_ID EX1864",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:7040ede3c4c2e4aa38a976411dc65fcd1542392034a8fdcc2daf92885dec1610",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

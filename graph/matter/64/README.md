@@ -1,0 +1,42 @@
+# matter, group 64
+
+38 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2017-07-18-9a-43368167-642b4e18.md) `matter:2017-07-18-9a-43368167`
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes). Napa County Flood Control and Water Conservation District](matter-2017-05-09-9b-45a3f501-64701d9c.md) `matter:2017-05-09-9b-45a3f501`
+- [Accept and file the quarterly report of cash and non-cash donations received for the quarter-ended June 30, 2024 (Fiscal Impact: $170,655 Revenues, Various Fund](matter-2024-07-23-24-1228-f095a07c-640d7852.md) `matter:2024-07-23-24-1228-f095a07c`
+- [Adopt Revised Class Spec and salary for Parks, Trees & Facilities Manager; Amend Allocation in Appendix A of the 13-15 Five Year Staffing Plan](matter-2013-08-06-hist-9292-322769de-64982954.md) `matter:2013-08-06-hist-9292-322769de`
+- [Approve and authorize the carry forward budget amendment for fiscal year 2024-25, of estimated fiscal year 2023-24 remaining budget and related contract encumbr](matter-2024-06-25-24-1118-62da5c6f-6439acf5.md) `matter:2024-06-25-24-1118-62da5c6f`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: APN Nos. 043-103-007-000, 043-103-020-000, 043-103-021-000, 043-103-007-022](matter-2021-10-05-21-931-a20463f3-64f5971a.md) `matter:2021-10-05-21-931-a20463f3`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2021-08-17-x-3a206d54-64d982fd.md) `matter:2021-08-17-x-3a206d54`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Agreement No. 230001B with UpValley Family Cent](matter-2022-06-07-22-1066-ae245328-64a4ba82.md) `matter:2022-06-07-22-1066-ae245328`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign the following agreements in order to continue p](matter-2022-10-18-22-1773-b6afefa4-64b16848.md) `matter:2022-10-18-22-1773-b6afefa4`
+- [Director of Health and Human Services requests approval of and authorization for](matter-2016-07-12-6g-9c4579ba-6437eaec.md) `matter:2016-07-12-6g-9c4579ba`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-11-08-6i-9b085d27-6407c6e2.md) `matter:2016-11-08-6i-9b085d27`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-12-20-6j-78249925-64955340.md) `matter:2016-12-20-6j-78249925`
+- [Director of Human Resources and Sheriff request adoption of a Resolution amending the Departmental Allocation List for Sheriff’s Office by adding one 1.0 full-t](matter-2023-08-22-23-1417-49bed246-64c7cb9e.md) `matter:2023-08-22-23-1417-49bed246`
+- [Director of Planning, Building, and Environmental Services requests the following actions concerning the collection and processing of solid waste and recyclable](matter-2015-07-21-6f-53409635-644272bf.md) `matter:2015-07-21-6f-53409635`
+- [Director of Public Works requests acceptance of a donation in the amount of $1,000 from Jameson Animal Rescue Ranch (JARR) to the Napa County Animal Shelter's S](matter-2016-06-14-6p-59f66b35-640fd934.md) `matter:2016-06-14-6p-59f66b35`
+- [Director of Public Works requests approval of and authorization for the Chair to sign a Space License Agreement with Napa County Bicycle Coalition for a fee of ](matter-2017-08-01-6n-8fb32c26-64329c8a.md) `matter:2017-08-01-6n-8fb32c26`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 4375 with Air Francis, LLC, consenting to](matter-2023-10-10-23-1687-460c4759-64e354df.md) `matter:2023-10-10-23-1687-460c4759`
+- [Director of Public Works requests approval of the following budget transfer regarding the RDS 20-14 “Airport Boulevard Road Rehabilitation Project” (4/5 vote re](matter-2023-06-13-23-0967-46631210-64606d91.md) `matter:2023-06-13-23-0967-46631210`
+- [Director of Public Works requests the following actions: 1. Approval of the plans and specifications and authorization to advertise for sealed bids and opening ](matter-2022-03-08-22-437-4c7e49d6-6452a73d.md) `matter:2022-03-08-22-437-4c7e49d6`
+- [matter:2015-10-06-6d-95eb1fca](matter-2015-10-06-6d-95eb1fca-645a09ca.md) `matter:2015-10-06-6d-95eb1fca`
+- [matter:2015-11-24-6f-c6698eea](matter-2015-11-24-6f-c6698eea-6439b309.md) `matter:2015-11-24-6f-c6698eea`
+- [matter:2017-05-23-6H](matter-2017-05-23-6h-641e3d4f.md) `matter:2017-05-23-6H`
+- [matter:2017-06-20-6N](matter-2017-06-20-6n-6415c28b.md) `matter:2017-06-20-6N`
+- [matter:2017-08-15-6Q](matter-2017-08-15-6q-6442d3f1.md) `matter:2017-08-15-6Q`
+- [matter:2018-08-14-6A](matter-2018-08-14-6a-64b8d1a2.md) `matter:2018-08-14-6A`
+- [matter:2020-01-28-6G](matter-2020-01-28-6g-6497023b.md) `matter:2020-01-28-6G`
+- [matter:2020-06-23-6BB](matter-2020-06-23-6bb-64902f3e.md) `matter:2020-06-23-6BB`
+- [matter:2020-11-17-10b-7481d658](matter-2020-11-17-10b-7481d658-64e29b58.md) `matter:2020-11-17-10b-7481d658`
+- [matter:2021-06-08-](matter-2021-06-08-64b5107a.md) `matter:2021-06-08-`
+- [matter:2023-01-03-22-2310](matter-2023-01-03-22-2310-649479d8.md) `matter:2023-01-03-22-2310`
+- [matter:2023-05-16-23-0627](matter-2023-05-16-23-0627-647fc523.md) `matter:2023-05-16-23-0627`
+- [matter:2024-05-07-24-673-a56f2ac3](matter-2024-05-07-24-673-a56f2ac3-640c7977.md) `matter:2024-05-07-24-673-a56f2ac3`
+- [Presentation of a proclamation to Karla Martinez, Women, Infants and Children Health Education Specialist, declaring July 2015 as "Rethink Your Drink Month" in ](matter-2015-07-14-4b-93d1cbeb-642fc27c.md) `matter:2015-07-14-4b-93d1cbeb`
+- [Presentation of a Proclamation to Veda Florez, President of the League of Women Voters of Napa County, celebrating the League of Women Voters 100th anniversary.](matter-2020-08-18-4a-79cd0bee-649bd392.md) `matter:2020-08-18-4a-79cd0bee`
+- [Proclamation "Affordable Housing Month"](matter-2014-05-20-hist-10616-f5a8af0e-64517100.md) `matter:2014-05-20-hist-10616-f5a8af0e`
+- [PUBLIC HEARING Continuation of Fiscal Year 2016-2017 Recommended Budget Hearings in accordance with the Fiscal Year 2016-2017 Recommended Budget Hearing Schedul](matter-2016-06-14-9a-5f4d652d-64d463e4.md) `matter:2016-06-14-9a-5f4d652d`
+- [SET MATTER 11:00 AM - MSA County Executive Officer and Director of Health and Human Services request direction and possible action regarding the Tobacco Master ](matter-2022-03-08-22-461-e05de68d-64388a7f.md) `matter:2022-03-08-22-461-e05de68d`
+- [Sheriff requests the following actions regarding Fiscal Year 2024-2025 Boating Safety and Enforcement Financial Aid Program: 1. Adoption of a Resolution to appl](matter-2023-11-28-23-1719-35f16920-645de303.md) `matter:2023-11-28-23-1719-35f16920`

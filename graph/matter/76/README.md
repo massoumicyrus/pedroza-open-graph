@@ -1,0 +1,54 @@
+# matter, group 76
+
+50 objects.
+
+- [11:00 AM Director of Public Works Requests that the Board: 1. Receive staff report/presentation on the Northeast Napa Area Special Groundwater Study; and 2. Boa](matter-2017-10-24-9e-bd11f390-7649de28.md) `matter:2017-10-24-9e-bd11f390`
+- [9:20 AM](matter-2020-04-07-9d-12f83d02-762bc1d3.md) `matter:2020-04-07-9d-12f83d02`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign Amendment No.1 to Revenue Agreement No.](matter-2015-02-03-6a-395e8ece-7630f8be.md) `matter:2015-02-03-6a-395e8ece`
+- [Approval of minutes from the April 9, 2024 regular meeting. (No Fiscal Impact)](matter-2024-04-23-24-674-c7289bc0-767cd800.md) `matter:2024-04-23-24-674-c7289bc0`
+- [Approve and authorize Amendment No. 3 to Lease Agreement No. 170069B for Suites 1, 3, and 4, and Amendment No. 4 to Lease Agreement No. 170068B for Suite 6 with](matter-2024-10-29-24-1735-7433d592-765d9bfd.md) `matter:2024-10-29-24-1735-7433d592`
+- [Assessor-Recorder-County Clerk ex officio Registrar of Voters requests adoption of a Resolution consolidating two City of St. Helena measure elections and one C](matter-2022-03-08-22-344-d0fb0a15-7686d320.md) `matter:2022-03-08-22-344-d0fb0a15`
+- [Auditor-Controller requests acceptance of the County's Reissued Single Audit Reports for the fiscal years ended June 30, 2012; June 30, 2013 and June 30, 2014.](matter-2016-07-12-6aa-6993695a-76918f0c.md) `matter:2016-07-12-6aa-6993695a`
+- [Clerk of the Board requests approval of minutes from the following regular and special meetings: August 24, 2021, September 14, 2021, and February 1, 2022.](matter-2022-02-08-22-283-a72f654c-769dacbd.md) `matter:2022-02-08-22-283-a72f654c`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the June 13, 2023 meeting.](matter-2023-06-27-23-1188-1b57649d-76624f72.md) `matter:2023-06-27-23-1188-1b57649d`
+- [CONSENT ITEMS](matter-2022-01-11-x-f9f39311-769b2611.md) `matter:2022-01-11-x-f9f39311`
+- [County Executive Officer and Aging and Disability Program Manager request the appointment of Kimberly Richard to the Napa County In-Home Supportive Services (IH](matter-2022-04-05-22-669-8f835264-762feb9a.md) `matter:2022-04-05-22-669-8f835264`
+- [County Executive Officer requests appointment of Michael W. Conley as Public Member representative to serve on the Emergency Medical Care Committee (EMCC) with ](matter-2015-10-20-6u-6cafc4bb-7604ed15.md) `matter:2015-10-20-6u-6cafc4bb`
+- [County Executive Officer requests the Board to: 1. Receive a presentation of the 5-year fiscal forecast; 2. Consider Special Projects Fund and Accumulated Capit](matter-2022-03-01-22-359-7d0113fe-769e68da.md) `matter:2022-03-01-22-359-7d0113fe`
+- [County Executive Officer, acting as the Director of Emergency Services, requests adoption of a Resolution continuing the State of Local Emergency due to drought](matter-2022-06-21-22-503-f71fec06-76b8a608.md) `matter:2022-06-21-22-503-f71fec06`
+- [Director of Corrections requests approval of and authorization for the Chair to sign the following amendments extending each term through June 30, 2022, with au](matter-2019-04-23-6a-3b123a1e-76fa20a9.md) `matter:2019-04-23-6a-3b123a1e`
+- [Director of Health and Human Services requests approval of a Budget Adjustment appropriating $1,257,724 in the Sales Tax Realign - CalWORKs Special Revenue Fund](matter-2022-04-05-22-710-fa545382-76ca240b.md) `matter:2022-04-05-22-710-fa545382`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No.](matter-2015-02-10-6c-04b16a73-76364f1d.md) `matter:2015-02-10-6c-04b16a73`
+- [Director of Housing & Homeless Services requests the following related to the California Interagency Council on Homelessness (Cal ICH) Homeless Housing, Assista](matter-2022-11-29-22-2006-d5844899-76326e9f.md) `matter:2022-11-29-22-2006-d5844899`
+- [Director of Human Resources to introduce new County employees.](matter-2020-03-10-4a-c8684fa7-76d1ed95.md) `matter:2020-03-10-4a-c8684fa7`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution authorizing the following: Submittal of an application to the Depart](matter-2015-06-02-6j-507f59fc-76e999bf.md) `matter:2015-06-02-6j-507f59fc`
+- [Director of Public Works requests approval of plans and specifications for the "Napa County Replacement Detention Facility Project," PW 20-100, authorization to](matter-2022-06-14-22-992-9eb54025-76107a52.md) `matter:2022-06-14-22-992-9eb54025`
+- [Director of Public Works requests approval of plans and specifications for the “South Campus HHSA Children Welfare and Security Modification Project”, PW 21-28,](matter-2022-06-21-22-1241-90d3830e-7687e22e.md) `matter:2022-06-21-22-1241-90d3830e`
+- [Director of Public Works requests the following actions regarding the Dry Creek Road Bridge over Dry Creek Replacement Project: 1. Approval of the bridge replac](matter-2022-02-01-22-150-e44c6190-767f97ea.md) `matter:2022-02-01-22-150-e44c6190`
+- [District Manager and District Secretary request approval and adoption of the 2022 meeting calendar for the Board of Directors of the Napa County Flood Control a](matter-2021-12-07-21-1216-bd6473e8-7603f6d1.md) `matter:2021-12-07-21-1216-bd6473e8`
+- [First reading and intention to adopt an ordinance establishing a minimum wage in unincorporated Napa County.](matter-2016-04-05-9d-8bf1a083-76123844.md) `matter:2016-04-05-9d-8bf1a083`
+- [Interim County Executive Officer requests the reappointment of Patricia Sullivan representing Consumer to the Napa County Mental Health Board with a term of off](matter-2023-01-10-22-2014-6dce3df8-7643914e.md) `matter:2023-01-10-22-2014-6dce3df8`
+- [matter:2017-01-31-6L](matter-2017-01-31-6l-76230a75.md) `matter:2017-01-31-6L`
+- [matter:2017-03-21-6DD](matter-2017-03-21-6dd-76c24e35.md) `matter:2017-03-21-6DD`
+- [matter:2017-05-09-6J](matter-2017-05-09-6j-7627dbe3.md) `matter:2017-05-09-6J`
+- [matter:2018-01-09-6X](matter-2018-01-09-6x-762afb41.md) `matter:2018-01-09-6X`
+- [matter:2018-06-05-3A](matter-2018-06-05-3a-763d4a3a.md) `matter:2018-06-05-3A`
+- [matter:2018-06-19-6j-c4c23433](matter-2018-06-19-6j-c4c23433-766339b5.md) `matter:2018-06-19-6j-c4c23433`
+- [matter:2019-04-16-6D](matter-2019-04-16-6d-76215970.md) `matter:2019-04-16-6D`
+- [matter:2019-06-18-6L](matter-2019-06-18-6l-76a290b2.md) `matter:2019-06-18-6L`
+- [matter:2020-06-23-6T](matter-2020-06-23-6t-76dbe8db.md) `matter:2020-06-23-6T`
+- [matter:2020-06-23-9M](matter-2020-06-23-9m-769a23c6.md) `matter:2020-06-23-9M`
+- [matter:2020-08-18-11A](matter-2020-08-18-11a-76833fd4.md) `matter:2020-08-18-11A`
+- [matter:2022-06-27-22-1314-55292bfa](matter-2022-06-27-22-1314-55292bfa-760d7d13.md) `matter:2022-06-27-22-1314-55292bfa`
+- [matter:2022-08-23-](matter-2022-08-23-765b49a2.md) `matter:2022-08-23-`
+- [matter:2023-04-04-22-2301-d14239da](matter-2023-04-04-22-2301-d14239da-768c2b39.md) `matter:2023-04-04-22-2301-d14239da`
+- [matter:2023-07-18-23-1234-b0a8bedd](matter-2023-07-18-23-1234-b0a8bedd-7683bfd6.md) `matter:2023-07-18-23-1234-b0a8bedd`
+- [Proclamation "Latino Heritage Month"](matter-2014-09-16-hist-11336-7560d94f-76d62321.md) `matter:2014-09-16-hist-11336-7560d94f`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2015-07-21-15b-4a241975-76bd3590.md) `matter:2015-07-21-15b-4a241975`
+- [Reappointment of Kelsey Petithomme, for a second term, to represent Member with the term of office to commence immediately and expire January 1, 2028; appointme](matter-2024-01-23-24-154-7c4c750f-76d676fc.md) `matter:2024-01-23-24-154-7c4c750f`
+- [Receive and file the Section 115 Trust Annual Report regarding funding of Other Post-Employment Benefits. (No Fiscal Impact, Discretionary)](matter-2024-02-06-24-198-ed22c01b-762e82a4.md) `matter:2024-02-06-24-198-ed22c01b`
+- [Recess to the Napa County Housing Authority (NCHA) meeting (See NCHA Minutes).](matter-2015-12-15-9c-c75759e4-760ed804.md) `matter:2015-12-15-9c-c75759e4`
+- [Resolution Approving Amendment No. 1 to Public Projects Funding Agreement Between the City of Napa and Successor Agency.](matter-2014-07-22-hist-11259-f43f293a-766e8043.md) `matter:2014-07-22-hist-11259-f43f293a`
+- [Second Reading and Final Adoption Amending the Zoning of Properties at 1620 and 1624 Main Street](matter-2014-05-06-hist-10440-b38ce5d7-7614f80f.md) `matter:2014-05-06-hist-10440-b38ce5d7`
+- [SUPPLEMENTAL ITEM Approve and authorize out of state travel for Supervisor Alfredo Pedroza and Supervisor Belia Ramos to attend the National Association of Lati](matter-2024-06-11-24-1072-dfec5742-76994025.md) `matter:2024-06-11-24-1072-dfec5742`
+- [SUPPLEMENTAL ITEM Treasurer-Tax Collector requests the approval of and authorization for the Chair to sign a short-term Treasury Pool loan to Napa Valley Colleg](matter-2021-11-02-21-1157-8bb972de-764ce0e3.md) `matter:2021-11-02-21-1157-8bb972de`

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EAUD-F06",
+ "type": "fact",
+ "name": "published_tip_fees_current",
+ "md": "graph/fact/ea/fact-eaud-f06-ea7cb091.md",
+ "json": "graph/fact/ea/fact-eaud-f06-ea7cb091.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ea/fact-eaud-f06-ea7cb091.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "OPERATOR-PUBLISHED",
+  "id": "fact:EAUD-F06",
+  "name": "published_tip_fees_current",
+  "observed_at": "2026-08-08",
+  "predicate": "published_tip_fees_current",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2094",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Clover Flat published rates: general refuse $148/ton ($145 min), clean green $160/ton, treated wood $232/ton (page updated 2026-08-08)",
+  "src": "https://uvds.com/clover-flat-resource-recovery-park/ | Rate table",
+  "subject": "org:waste-connections",
+  "text": "Clover Flat published rates: general refuse $148/ton ($145 min), clean green $160/ton, treated wood $232/ton (page updated 2026-08-08)",
+  "type": "fact",
+  "value": {
+   "date": "2026-08-08",
+   "grade": "OPERATOR-PUBLISHED",
+   "id": "EAUD-F06",
+   "object": "Clover Flat published rates: general refuse $148/ton ($145 min), clean green $160/ton, treated wood $232/ton (page updated 2026-08-08)",
+   "predicate": "published_tip_fees_current",
+   "source": "https://uvds.com/clover-flat-resource-recovery-park/ | Rate table",
+   "subject": "org:waste-connections"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:waste-connections",
+     "name": "Waste Connections",
+     "path": "graph/company/org-waste-connections-fa3049cc.json",
+     "edge_id": "edge:a0ac81dd7c983adefebc2b16957c178154db82e91b0fe331105ee075015f5a41",
+     "evidence_status": "OPERATOR-PUBLISHED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

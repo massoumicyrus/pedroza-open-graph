@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2ELAND-00107",
+ "type": "fact",
+ "name": "ag_layer_intersect_acres_r2",
+ "md": "graph/fact/2f/fact-r2eland-00107-2f9f59a8.md",
+ "json": "graph/fact/2f/fact-r2eland-00107-2f9f59a8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2f/fact-r2eland-00107-2f9f59a8.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "COMPUTED",
+  "id": "fact:R2ELAND-00107",
+  "name": "ag_layer_intersect_acres_r2",
+  "observed_at": "",
+  "predicate": "ag_layer_intersect_acres_r2",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:11051",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "114.43 ac across 11 Agriculture_Public polygons intersecting the drawn parcel boundary",
+  "src": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Agriculture_Public/FeatureServer/0 | live spatial query 2026-11-16, OBJECTIDs: 66068,74258,74280,74373,74392,74448,74469,74485,75644,75740,75743",
+  "subject": "parcel:032-030-076",
+  "text": "114.43 ac across 11 Agriculture_Public polygons intersecting the drawn parcel boundary",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "COMPUTED",
+   "id": "R2ELAND-00107",
+   "object": "114.43 ac across 11 Agriculture_Public polygons intersecting the drawn parcel boundary",
+   "predicate": "ag_layer_intersect_acres_r2",
+   "source": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Agriculture_Public/FeatureServer/0 | live spatial query 2026-11-16, OBJECTIDs: 66068,74258,74280,74373,74392,74448,74469,74485,75644,75740,75743",
+   "subject": "parcel:032-030-076"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-030-076",
+     "name": "parcel:032-030-076",
+     "path": "graph/parcel/parcel-032-030-076-beb79728.json",
+     "edge_id": "edge:f930d672d5bb7d7da0d926b5f944348ae230c3e93ec76da02c81a833946b28cf",
+     "evidence_status": "COMPUTED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:mario-gutierrez",
+ "type": "person",
+ "name": "Mario Gutierrez",
+ "md": "graph/person/5b/person-mario-gutierrez-5b967596.md",
+ "json": "graph/person/5b/person-mario-gutierrez-5b967596.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/5b/person-mario-gutierrez-5b967596.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:mario-gutierrez",
+  "kind": "person",
+  "name": "Mario Gutierrez",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9818",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:puertas-abiertas-community-resource-center",
+     "name": "Puertas Abiertas Community Resource Center",
+     "path": "graph/organization/03/organization-puertas-abiertas-community-resource-center-030409bc.json",
+     "edge_id": "edge:424e5f191b67e0b3d5fb5f0348f1a70cfd8d2ca02273f088946cc464e546ac88",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00923",
+     "name": "officer_of",
+     "path": "graph/fact/10/fact-eppl-00923-10e52973.json",
+     "edge_id": "edge:05ff67ea91852907ac9ed7b112849f97f0855a8dc7c9cc8b704d514519be7eca",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00924",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/85/fact-eppl-00924-85410481.json",
+     "edge_id": "edge:573110c4793c0b17f674e4056684795aa48e01c5d14cb979343e359ca32277a6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0949",
+     "name": "officer_of",
+     "path": "graph/fact/46/fact-f-s0949-4656aaa4.json",
+     "edge_id": "edge:ea80aabef39b1123bf319e1bea0720f36e02006db180a8c17139e498de72a292",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

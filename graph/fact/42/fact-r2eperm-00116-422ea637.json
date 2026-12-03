@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00116",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/42/fact-r2eperm-00116-422ea637.md",
+ "json": "graph/fact/42/fact-r2eperm-00116-422ea637.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/42/fact-r2eperm-00116-422ea637.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00116",
+  "name": "calag_site_latest_record",
+  "observed_at": "2025-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12764",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 10D-1 CRYSTAL SPRINGS VYD; permit 2800140; permittee PEARLS FARM LABOR INC; permit_yr 2025; status Revised; version 2; effective 2025-12-30; expiry 2025-12-31; reported size 1 ACRES; geometry calc_acres 0.63523742; crop OLIVE, GRAPE, WINE; location 355 CRYSTAL SPRINGS ROAD; permit_num_site_id 280014010D-1; pk_permit 1282051; pk_site_id 14399896; version rows in service for this site: 12",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800140' AND site_id='10D-1' (latest of 12 version rows, live fetch 2026-11-16)",
+  "subject": "site:10D-1-CRYSTAL-SPRINGS-VYD",
+  "text": "site 10D-1 CRYSTAL SPRINGS VYD; permit 2800140; permittee PEARLS FARM LABOR INC; permit_yr 2025; status Revised; version 2; effective 2025-12-30; expiry 2025-12-31; reported size 1 ACRES; geometry calc_acres 0.63523742; crop OLIVE, GRAPE, WINE; location 355 CRYSTAL SPRINGS ROAD; permit_num_site_id 280014010D-1; pk_permit 1282051; pk_site_id 14399896; version rows in service for this site: 12",
+  "type": "fact",
+  "value": {
+   "date": "2025-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00116",
+   "object": "site 10D-1 CRYSTAL SPRINGS VYD; permit 2800140; permittee PEARLS FARM LABOR INC; permit_yr 2025; status Revised; version 2; effective 2025-12-30; expiry 2025-12-31; reported size 1 ACRES; geometry calc_acres 0.63523742; crop OLIVE, GRAPE, WINE; location 355 CRYSTAL SPRINGS ROAD; permit_num_site_id 280014010D-1; pk_permit 1282051; pk_site_id 14399896; version rows in service for this site: 12",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800140' AND site_id='10D-1' (latest of 12 version rows, live fetch 2026-11-16)",
+   "subject": "site:10D-1-CRYSTAL-SPRINGS-VYD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:10D-1-CRYSTAL-SPRINGS-VYD",
+     "name": "site:10D-1-CRYSTAL-SPRINGS-VYD",
+     "path": "graph/site/site-10d-1-crystal-springs-vyd-ff7f29b4.json",
+     "edge_id": "edge:a86c63282854aa401fa3483948e659a32f8790724b32397fe0b7a267a474ea89",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,67 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:tiffany-minnick",
+ "type": "person",
+ "name": "Tiffany Minnick",
+ "md": "graph/person/f6/person-tiffany-minnick-f6092c12.md",
+ "json": "graph/person/f6/person-tiffany-minnick-f6092c12.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/f6/person-tiffany-minnick-f6092c12.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:tiffany-minnick",
+  "kind": "person",
+  "name": "Tiffany Minnick",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9660",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:spottswoode-winery",
+     "name": "Spottswoode Winery",
+     "path": "graph/company/company-spottswoode-winery-17710984.json",
+     "edge_id": "edge:2e3ed77b835deb83de0e4b78974824d23323d16c12a261900404e507c392e309",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:EPPL-00587",
+     "name": "registered_agent_of",
+     "path": "graph/fact/46/fact-eppl-00587-4624d91c.json",
+     "edge_id": "edge:4d942625b532bd9e5cedfb0ca4821517fecfb52e6247b79cb2bfe7cda17a66a6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0352",
+     "name": "registered_agent_of",
+     "path": "graph/fact/dd/fact-f-s0352-ddfbbf5a.json",
+     "edge_id": "edge:81f4568956933e8331bd3519b840253f5c450ea66f16517340a11a8959f1fee0",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

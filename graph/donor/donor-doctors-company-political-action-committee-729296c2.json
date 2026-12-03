@@ -1,0 +1,109 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:doctors-company-political-action-committee",
+ "type": "donor",
+ "name": "Doctors Company Political Action Committee",
+ "md": "graph/donor/donor-doctors-company-political-action-committee-729296c2.md",
+ "json": "graph/donor/donor-doctors-company-political-action-committee-729296c2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-doctors-company-political-action-committee-729296c2.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:doctors-company-political-action-committee",
+  "kind": "donor",
+  "name": "Doctors Company Political Action Committee",
+  "props": {
+   "note": "County committee donor; printed forms: Doctors Company Political Action Committee; The Doctors Company PAC",
+   "props": {
+    "note": "County committee donor; printed forms: Doctors Company Political Action Committee; The Doctors Company PAC",
+    "source": "vm-round/vm03-donor-network/objects.jsonl (VM 03 phase 2 supply)"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:816",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:5ed22a03deed9dbae36db81f6ceac91e1fe9f12426316f7c24bee85c85d978fc",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:ebbadd1d1dd3ca7b12907eb398696808f98dcf54dcfd7663c71ab6bde967f4ca",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "temporal_proximity_90d": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "dec-2021-12-14-napa-21-1269",
+     "name": "PUBLIC HEARING 2:00 P.M. - 2 Hours (Walt Ranch Appeal) Consideration and possible action regarding an appeal filed by Center for Biological Diversity (Appellant",
+     "path": "graph/decision/dec-2021-12-14-napa-21-1269-20117cc5.json",
+     "edge_id": "edge:a066651e5cfa68cc934d2b5284db7fe37ee4d4ac2fac561e39acc6547137a439",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision:poppy-refi-2021-10-12",
+     "name": "Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 (332 Troon)",
+     "path": "graph/decision/decision-poppy-refi-2021-10-12-76e190f1.json",
+     "edge_id": "edge:4e77a0bde850051a34a4d194f7d99ae9f2c8addff540a8a4f63716d7a6c9b983",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:sha256:c8839e8f5852ab1564cd470de0e3fc8774b8fa0623a372fdaa60812f017abfef",
+     "name": "county_footprint_negative",
+     "path": "graph/fact/2f/fact-sha256-c8839e8f5852ab1564cd470de0e3fc8774b8fa0623a372fd-2f386103.json",
+     "edge_id": "edge:aa1d49d610a4c84a32dd377d8015877f04cedbec5b4b922447e8a1d5db2b4970",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:sha256:d9348cc526b53ea67f8742e0d0cd17467d79de5e7dd05a91cde816cffc03c012",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/29/fact-sha256-d9348cc526b53ea67f8742e0d0cd17467d79de5e7dd05a91-29f1ecd9.json",
+     "edge_id": "edge:a608178ba073d7aadffa2ff88f5207dc08e226273a55695e4d082d3856f477b8",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm03b2-002",
+     "name": "calaccess_donor_side_negative",
+     "path": "graph/fact/53/fact-vm03b2-002-534dbefb.json",
+     "edge_id": "edge:4e757f29d268115ca8c302594634db6b049112752b00c0024c71721dc5a02cb3",
+     "evidence_status": "PRIMARY (searched negative)"
+    }
+   ]
+  }
+ }
+}

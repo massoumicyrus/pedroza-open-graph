@@ -1,0 +1,45 @@
+# matter, group 5a
+
+41 objects.
+
+- [2014 Annual Report and Budget for the Oxbow Business Improvement Area; Schedule Public Hearing to Levy Assessments](matter-2014-03-18-hist-10299-d2c2e1e3-5a3ccbcc.md) `matter:2014-03-18-hist-10299-d2c2e1e3`
+- [9:15 AM](matter-2020-04-07-9b-cf6f1e0c-5abb53d0.md) `matter:2020-04-07-9b-cf6f1e0c`
+- [Acting County Executive Officer requests the Board of Supervisors: 1. Receive a report on the analysis of Fire Labor Costs; 2. Receive a report on the current a](matter-2022-10-18-22-1877-892565b9-5a170ab4.md) `matter:2022-10-18-22-1877-892565b9`
+- [Appointments to the Housing Element Advisory Committee](matter-2013-12-03-hist-9911-75118304-5a332800.md) `matter:2013-12-03-hist-9911-75118304`
+- [Approve and authorize Amendment No. 4 to Agreement No. 180001B with California State University, Fresno Foundation to extend the term to June 30, 2027 and repla](matter-2024-04-23-24-493-0fdd2920-5a7c8fe9.md) `matter:2024-04-23-24-493-0fdd2920`
+- [Approve the Plans and Specifications for the “Pope Valley Paving Project” and authorize the advertisement for sealed bids, and opening of the bids at a time, da](matter-2024-05-07-24-743-17e46be7-5af119f6.md) `matter:2024-05-07-24-743-17e46be7`
+- [Auditor-Controller requests the Board accept and instruct the Clerk of the Board to file the quarterly report of gifts, bequests and donations received for the ](matter-2016-02-09-6j-5808b11e-5a9860d5.md) `matter:2016-02-09-6j-5808b11e`
+- [Auditor-Controller requests the Board to accept and instruct the Clerk of the Board to file the quarterly report of donations received for the quarter ended Dec](matter-2023-02-28-23-0234-f5126561-5a406b96.md) `matter:2023-02-28-23-0234-f5126561`
+- [Authorize submittal of a comment letter authored by the NCGSA’s Groundwater Technical Advisory Group (TAG) to the State Water Board expressing concerns related ](matter-2024-12-03-24-2014-f09c6427-5aa4714f.md) `matter:2024-12-03-24-2014-f09c6427`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-05-24-6a-6d37a1a4-5a951287.md) `matter:2016-05-24-6a-6d37a1a4`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6)](matter-2020-02-11-15a-11cc6aee-5a98d126.md) `matter:2020-02-11-15a-11cc6aee`
+- [County Executive Officer requests approval of the following: 1. Accept and file the 2014-15 Grand Jury Final Report on Napa County Juvenile Hall Annual Review; ](matter-2015-03-10-6l-0182297d-5abc3c3d.md) `matter:2015-03-10-6l-0182297d`
+- [County Executive Officer requests the following actions regarding the Napa County Library Commission: 1. Appointment of one of the following applicants to repre](matter-2022-05-17-22-718-6ac8dff4-5a07897a.md) `matter:2022-05-17-22-718-6ac8dff4`
+- [Director of Health and Human Services and Director of Public Works request approval of and authorization for the Chair to sign a letter terminating the followin](matter-2021-06-22-21-415-d66b8a4b-5a39e2fe.md) `matter:2021-06-22-21-415-d66b8a4b`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-12-20-6c-7e07227e-5a5a6eb0.md) `matter:2016-12-20-6c-7e07227e`
+- [Director of Human Resources requests adoption of a resolution approving the Memoranda of Understanding for the Deputy Sheriffs’ Association (DSA) Law Enforcemen](matter-2016-10-18-6ff-f97c3c60-5a2d1780.md) `matter:2016-10-18-6ff-f97c3c60`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution authorizing the following: Submittal of an application to the Depart](matter-2020-05-19-6l-8b8c6cae-5a246729.md) `matter:2020-05-19-6l-8b8c6cae`
+- [Director of Public Works requests approval of the following Budget Transfer for Redwood Rd.- PG&E Project 23001 (4/5 vote required): 1. Increase appropriation b](matter-2023-04-04-23-0459-a59129d5-5adcdd6a.md) `matter:2023-04-04-23-0459-a59129d5`
+- [MANAGER'S REPORT, DISCUSSION AND POSSIBLE ACTION: Manager to provide an update on the status of current activities.](matter-2023-02-06-23-0157-027d2d84-5a1a6dcd.md) `matter:2023-02-06-23-0157-027d2d84`
+- [matter:2015-04-21-6t-736e5143](matter-2015-04-21-6t-736e5143-5ab489b6.md) `matter:2015-04-21-6t-736e5143`
+- [matter:2017-06-20-9Q](matter-2017-06-20-9q-5a3d433a.md) `matter:2017-06-20-9Q`
+- [matter:2017-10-06-6C](matter-2017-10-06-6c-5accbf41.md) `matter:2017-10-06-6C`
+- [matter:2018-03-20-6T](matter-2018-03-20-6t-5aeece20.md) `matter:2018-03-20-6T`
+- [matter:2018-05-22-6R](matter-2018-05-22-6r-5ae73d2b.md) `matter:2018-05-22-6R`
+- [matter:2018-06-05-6S](matter-2018-06-05-6s-5a0bcfda.md) `matter:2018-06-05-6S`
+- [matter:2018-06-19-6B](matter-2018-06-19-6b-5ad79549.md) `matter:2018-06-19-6B`
+- [matter:2018-10-23-6J](matter-2018-10-23-6j-5aea3019.md) `matter:2018-10-23-6J`
+- [matter:2018-12-18-6w-79ea7556](matter-2018-12-18-6w-79ea7556-5a0319a7.md) `matter:2018-12-18-6w-79ea7556`
+- [matter:2019-02-12-6P](matter-2019-02-12-6p-5ad4c1de.md) `matter:2019-02-12-6P`
+- [matter:2019-07-23-6B](matter-2019-07-23-6b-5aaa2785.md) `matter:2019-07-23-6B`
+- [matter:2020-06-09-6GG](matter-2020-06-09-6gg-5a766e04.md) `matter:2020-06-09-6GG`
+- [matter:2020-08-11-3A](matter-2020-08-11-3a-5abfa27b.md) `matter:2020-08-11-3A`
+- [matter:2020-10-06-10D](matter-2020-10-06-10d-5a7bca9c.md) `matter:2020-10-06-10D`
+- [matter:2022-07-12-](matter-2022-07-12-5ac00edd.md) `matter:2022-07-12-`
+- [matter:2023-06-13-23-0915-598c1bc6](matter-2023-06-13-23-0915-598c1bc6-5ad2f4a1.md) `matter:2023-06-13-23-0915-598c1bc6`
+- [matter:2024-09-10-24-1475-a5f7c474](matter-2024-09-10-24-1475-a5f7c474-5a1e005b.md) `matter:2024-09-10-24-1475-a5f7c474`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Planning, Building and Environmental Services Closed session held. No ](matter-2017-08-01-15a-22a8d7d6-5a6f018c.md) `matter:2017-08-01-15a-22a8d7d6`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Napa County Fire Chief Closed session held. No reportable action.](matter-2016-12-20-15a-8f664016-5a15029c.md) `matter:2016-12-20-15a-8f664016`
+- [Reappoint Miguel Garcia, Mathias Kondolf, Albert Filipelli, Julie Chambon, and Monica Cooper to the Napa County Technical Advisory Group with terms of office to](matter-2024-08-20-24-1309-bb47add7-5ad5e5b7.md) `matter:2024-08-20-24-1309-bb47add7`
+- [Resolution Continuing the Proclamation of Local Emergency](matter-2014-09-16-hist-11377-fb03d96d-5a478ef0.md) `matter:2014-09-16-hist-11377-fb03d96d`
+- [SET MATTER 1:45 PM Director of Planning, Building and Environmental Services requests that the Napa County Groundwater Sustainability Agency (NCGSA): 1. Authori](matter-2022-06-21-22-1285-e592592d-5a0aea1f.md) `matter:2022-06-21-22-1285-e592592d`

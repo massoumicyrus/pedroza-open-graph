@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0102",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/6b/fact-ep-f0102-6b17d283.md",
+ "json": "graph/fact/6b/fact-ep-f0102-6b17d283.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/6b/fact-ep-f0102-6b17d283.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0102",
+  "name": "press_story_published",
+  "observed_at": "2022-05-17",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10272",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Napa Valley Register published 'Napa County endorses Walt Ranch greenhouse gas plan' (2022-05-17)",
+  "src": "not captured (via Soda Canyon Road t=387) | MASTER-stories.tsv S065; Topic: Final Walt Ranch GHG approval, 4–0 without Pedroza",
+  "subject": "project:walt-ranch",
+  "text": "Napa Valley Register published 'Napa County endorses Walt Ranch greenhouse gas plan' (2022-05-17)",
+  "type": "fact",
+  "value": {
+   "date": "2022-05-17",
+   "grade": "SOURCED",
+   "id": "EP-F0102",
+   "object": "Napa Valley Register published 'Napa County endorses Walt Ranch greenhouse gas plan' (2022-05-17)",
+   "predicate": "press_story_published",
+   "source": "not captured (via Soda Canyon Road t=387) | MASTER-stories.tsv S065; Topic: Final Walt Ranch GHG approval, 4–0 without Pedroza",
+   "subject": "project:walt-ranch"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "project:walt-ranch",
+     "name": "Walt Ranch",
+     "path": "graph/project/project-walt-ranch-c9d84eef.json",
+     "edge_id": "edge:39b455baf9b9931a8dd63529f0229877c7c3d41626242efeb9216a851f1206c2",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:napa-valley-vintners-community-health-center",
+ "type": "nonprofit",
+ "name": "Napa Valley Vintners Community Health Center",
+ "md": "graph/nonprofit/org-napa-valley-vintners-community-health-center-95880bf4.md",
+ "json": "graph/nonprofit/org-napa-valley-vintners-community-health-center-95880bf4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/nonprofit/org-napa-valley-vintners-community-health-center-95880bf4.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:napa-valley-vintners-community-health-center",
+  "kind": "nonprofit",
+  "name": "Napa Valley Vintners Community Health Center",
+  "props": {
+   "props": {
+    "role": "Holds 1141 Pear Tree Lane land ($2,705,000); leases to OLE Health $120,000/yr; control moved Auction Napa Valley -> OLE Health 2022-07-01 (FYE2023 990 Schedule O); title did not move on the filings",
+    "task": "AT-04"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12511",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "nonprofit",
+  "visibility": "public"
+ },
+ "out": {
+  "leases_1141_pear_tree_lane_120000_per_yr": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:db9a47662888555f153fe3178731ebaf8b103e148f35d742d48406c837d36f7e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:AT04-F018",
+     "name": "vintners_crosswalk",
+     "path": "graph/fact/4c/fact-at04-f018-4c975654.json",
+     "edge_id": "edge:064c0664d3092f72abd8a138a842ba912f648d649a84ec6b9a43659a33974d11",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "sole_member_control_from_2022-07-01": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:5f71a6539a444e6c25c89e62c893e83d647cf1a29db2bd3fcf1b82b76ac07e14",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

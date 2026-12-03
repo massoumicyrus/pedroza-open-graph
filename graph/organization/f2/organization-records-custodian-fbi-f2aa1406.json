@@ -1,0 +1,48 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "organization:records-custodian:fbi",
+ "type": "organization",
+ "name": "FBI eFOIPA",
+ "md": "graph/organization/f2/organization-records-custodian-fbi-f2aa1406.md",
+ "json": "graph/organization/f2/organization-records-custodian-fbi-f2aa1406.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/f2/organization-records-custodian-fbi-f2aa1406.json",
+ "aliases": [],
+ "record": {
+  "custodian_context": "Recorded or proposed recipient; address alone does not establish assignment or agency receipt.",
+  "id": "organization:records-custodian:fbi",
+  "name": "FBI eFOIPA",
+  "provenance": [],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:f064264c57027860f6e242d82c138be3476f1c76e1788416468637dff34e45c4",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "addressed_to_custodian": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:fbi:FBI-eFOIPA-2026-11-10",
+     "name": "FBI records request concerning Pedroza",
+     "path": "graph/public_records_request/request-fbi-fbi-efoipa-2026-11-10-24d068ef.json",
+     "edge_id": "edge:d1eca432b34b3078332ab69f660471db7c1cd785dab4f7b068fb50b5cdff4f4b",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

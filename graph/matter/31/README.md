@@ -1,0 +1,44 @@
+# matter, group 31
+
+40 objects.
+
+- [9:25 AM Director of Health and Human Services requests direction and possible action(s) regarding the Tobacco Master Settlement Agreement (MSA) Grant Awards: 1 ](matter-2017-11-14-9d-dacb3064-3167d860.md) `matter:2017-11-14-9d-dacb3064`
+- [Adopt a Resolution authorizing the District Attorney to apply for, execute and sign grant subaward documents, including amendments, extensions and modifications](matter-2024-12-17-24-2007-ae0e6066-310846c0.md) `matter:2024-12-17-24-2007-ae0e6066`
+- [Adopt a Resolution to amend the Departmental Allocation List for the Health and Human Services Agency effective March 26, 2024, with no net increase to full tim](matter-2024-03-26-24-450-861f467c-3125381f.md) `matter:2024-03-26-24-450-861f467c`
+- [Approval of recently amended conflict of interest codes for various local agencies. (No Fiscal Impact)](matter-2024-12-03-24-1776-994003b7-3159bc60.md) `matter:2024-12-03-24-1776-994003b7`
+- [Approve and authorize six amendments to Conflict Public Defender services agreements. (Fiscal impact: $263,098 Expense; General Fund; Budgeted; Discretionary).](matter-2024-07-23-24-1217-0d7b6b95-31af4461.md) `matter:2024-07-23-24-1217-0d7b6b95`
+- [Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the Internal Audit Executive Summary completed on County-wide P-Card ](matter-2016-07-19-6i-089fd538-312db194.md) `matter:2016-07-19-6i-089fd538`
+- [Auditor-Controller requests the Board to accept, and instruct the Clerk of the Board to file, the internal audit report for County of Napa County-Wide Audit of ](matter-2021-12-14-21-1251-958e665c-31b0a336.md) `matter:2021-12-14-21-1251-958e665c`
+- [Clerk of the Board requests approval of minutes from the January 10, 2023 regular meeting.](matter-2024-09-04-23-0195-8ab17197-318219cb.md) `matter:2024-09-04-23-0195-8ab17197`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2019-03-12-15a-812eea76-3125d8fb.md) `matter:2019-03-12-15a-812eea76`
+- [County Executive Officer and Sheriff request approval of the following actions: Declare the Automated Fingerprinting Identification System (Asset ID# 27123) cap](matter-2020-04-21-6l-ceba2015-31f1a09d.md) `matter:2020-04-21-6l-ceba2015`
+- [Deny three (3) State assessed unitary property tax refund claims for return of 2019-20 taxes paid on Assessor Parcel No. 799-000-161 and 2021-22 taxes paid on A](matter-2024-05-21-24-715-8b3ab06e-314a2947.md) `matter:2024-05-21-24-715-8b3ab06e`
+- [Director of Housing & Homeless Services request approval of and authorization for the Chair to sign a Cooperative Joint Powers Homeless Services Agreement resci](matter-2022-09-13-22-1544-53428250-319f20c1.md) `matter:2022-09-13-22-1544-53428250`
+- [Director of Planning, Building and Environmental Services requests adoption of a resolution establishing the bylaws for the Agricultural Protection Advisory Com](matter-2015-03-24-6b-b57eb179-31cd1ca7.md) `matter:2015-03-24-6b-b57eb179`
+- [Director of Public Works requests acceptance of a donation in the amount of $1,680 from Pet Food Express to the Napa County Animal Shelter and approval for the](matter-2016-10-18-6w-c9090857-319b4870.md) `matter:2016-10-18-6w-c9090857`
+- [Director of Public Works requests that the Board take the following actions relating to "Sheriff's Building Repairs," PW 15-300 (the Project): 1.](matter-2016-01-12-6g-939c160c-31d35766.md) `matter:2016-01-12-6g-939c160c`
+- [Director of Public Works requests the following actions related to veterinary services for domestic animals in the care of the County: 1. Waiver of competitive ](matter-2016-12-20-6r-d497853c-31fef3b1.md) `matter:2016-12-20-6r-d497853c`
+- [matter:2014-06-03-hist-10965-37c4375a](matter-2014-06-03-hist-10965-37c4375a-3133afcf.md) `matter:2014-06-03-hist-10965-37c4375a`
+- [matter:2014-06-17-hist-10947-3c9cd1d4](matter-2014-06-17-hist-10947-3c9cd1d4-31e277a2.md) `matter:2014-06-17-hist-10947-3c9cd1d4`
+- [matter:2015-06-02-11A](matter-2015-06-02-11a-31aa2707.md) `matter:2015-06-02-11A`
+- [matter:2017-02-28-9B](matter-2017-02-28-9b-31e56c4f.md) `matter:2017-02-28-9B`
+- [matter:2017-04-04-6E](matter-2017-04-04-6e-311f84b2.md) `matter:2017-04-04-6E`
+- [matter:2017-04-18-6K](matter-2017-04-18-6k-31fe556f.md) `matter:2017-04-18-6K`
+- [matter:2017-06-20-6PP](matter-2017-06-20-6pp-31315307.md) `matter:2017-06-20-6PP`
+- [matter:2017-08-01-6i-4bbc373a](matter-2017-08-01-6i-4bbc373a-31613a66.md) `matter:2017-08-01-6i-4bbc373a`
+- [matter:2018-01-30-6E](matter-2018-01-30-6e-31d84db0.md) `matter:2018-01-30-6E`
+- [matter:2018-02-06-3A](matter-2018-02-06-3a-31f2d0db.md) `matter:2018-02-06-3A`
+- [matter:2018-03-20-6I](matter-2018-03-20-6i-31ff3d31.md) `matter:2018-03-20-6I`
+- [matter:2018-08-14-6B](matter-2018-08-14-6b-316a4dde.md) `matter:2018-08-14-6B`
+- [matter:2020-05-19-6d-bf1a1189](matter-2020-05-19-6d-bf1a1189-31b1d28c.md) `matter:2020-05-19-6d-bf1a1189`
+- [matter:2020-08-18-6K](matter-2020-08-18-6k-318bbbc6.md) `matter:2020-08-18-6K`
+- [matter:2020-08-18-6V](matter-2020-08-18-6v-312260ef.md) `matter:2020-08-18-6V`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Library Services and Community Outreach](matter-2024-12-02-24-1955-bf736b7f-31bb75b5.md) `matter:2024-12-02-24-1955-bf736b7f`
+- [PUBLIC HEARING 10:00 AM MEADOWOOD RESORT, LLC, MEADOWOOD ASSOCIATES, A LIMITED PARTNERSHIP & HMS VINEYARDS LLC, A CALIFORNIA LIMITED LIABILITY COMPANY / MEADOWO](matter-2022-09-13-22-1494-4cf678a6-31cbe273.md) `matter:2022-09-13-22-1494-4cf678a6`
+- [Release the Right of First Refusal to purchase the property located at 10 Bremen Court](matter-2014-02-18-hist-9962-ae61f129-31c8b309.md) `matter:2014-02-18-hist-9962-ae61f129`
+- [SET MATTER 9:05 AM - Public Health Officer Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID](matter-2022-07-26-22-1461-6da28213-31cd2448.md) `matter:2022-07-26-22-1461-6da28213`
+- [Sheriff requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 180111B with A&P Helicopters, extending the term through J](matter-2023-07-18-23-1232-a3aad686-3107daa0.md) `matter:2023-07-18-23-1232-a3aad686`
+- [Stormwater Program Update](matter-2014-05-20-hist-10305-b97d5b7b-31d1654f.md) `matter:2014-05-20-hist-10305-b97d5b7b`
+- [SUPPLEMENTAL ITEM CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2). (](matter-2022-06-14-22-1265-3e062aad-31606381.md) `matter:2022-06-14-22-1265-3e062aad`
+- [UC Cooperative Extension requests adoption of a Resolution: 1. Declaring a State of Local Emergency due to pervasive tree mortality; 2. Requesting the Governor ](matter-2022-09-13-22-1690-47683bcd-31425e8f.md) `matter:2022-09-13-22-1690-47683bcd`
+- [— Auditor-Controller requests the Board approve and instruct the Clerk of the Board to file the Internal Audit Plan for Fiscal Year 2018-19.](matter-2018-10-16-6h-ef9857c3-318925dc.md) `matter:2018-10-16-6h-ef9857c3`

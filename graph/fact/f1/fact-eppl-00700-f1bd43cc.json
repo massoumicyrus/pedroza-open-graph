@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00700",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/f1/fact-eppl-00700-f1bd43cc.md",
+ "json": "graph/fact/f1/fact-eppl-00700-f1bd43cc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f1/fact-eppl-00700-f1bd43cc.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00700",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9061",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> American Cancer Society",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:msn-kathleen-gallagher rel=officer_of dst=company:american-cancer-society",
+  "subject": "person:msn-kathleen-gallagher",
+  "text": "officer_of -> American Cancer Society",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00700",
+   "object": "officer_of -> American Cancer Society",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:msn-kathleen-gallagher rel=officer_of dst=company:american-cancer-society",
+   "subject": "person:msn-kathleen-gallagher"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:msn-kathleen-gallagher",
+     "name": "Msn Kathleen Gallagher",
+     "path": "graph/person/58/person-msn-kathleen-gallagher-58032787.json",
+     "edge_id": "edge:aa302e0100e1c2602e65c279e292358140fb01d23a6f67bb817455cc40d7841f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

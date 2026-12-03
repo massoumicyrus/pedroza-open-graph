@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00515",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/e3/fact-eppl-00515-e3dc5e71.md",
+ "json": "graph/fact/e3/fact-eppl-00515-e3dc5e71.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e3/fact-eppl-00515-e3dc5e71.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00515",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8876",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Pacaso",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:meagan-licata rel=officer_of dst=company:pacaso",
+  "subject": "person:meagan-licata",
+  "text": "officer_of -> Pacaso",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00515",
+   "object": "officer_of -> Pacaso",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:meagan-licata rel=officer_of dst=company:pacaso",
+   "subject": "person:meagan-licata"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:meagan-licata",
+     "name": "Meagan Licata",
+     "path": "graph/person/40/person-meagan-licata-4024df55.json",
+     "edge_id": "edge:0f94c771a27bf82e8c36c1484d46e2710e66b906c8cb1cc414309e80ad582f97",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:vm03b3-002",
+ "type": "fact",
+ "name": "disbursements_unestablished",
+ "md": "graph/fact/45/fact-vm03b3-002-457f0027.md",
+ "json": "graph/fact/45/fact-vm03b3-002-457f0027.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/45/fact-vm03b3-002-457f0027.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY (searched negative)",
+  "id": "fact:vm03b3-002",
+  "name": "disbursements_unestablished",
+  "observed_at": null,
+  "predicate": "disbursements_unestablished",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20996",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "No actual payment to BA Group is established by any public source: Napa County publishes no searchable vendor-payment or check-register source (checked 2026-11-11). Disbursement side OPEN, tracked to the 2026-11-11 CPRA vendor-payments production (VM 16). Ceiling $205,000 and disbursements (unknown) are separate facts",
+  "src": "VM 03 batch 003, 2026-11-11 (batch-003.md; ba-group/ PDFs hashed)",
+  "subject": "company-business-aviation-group",
+  "text": "No actual payment to BA Group is established by any public source: Napa County publishes no searchable vendor-payment or check-register source (checked 2026-11-11). Disbursement side OPEN, tracked to the 2026-11-11 CPRA vendor-payments production (VM 16). Ceiling $205,000 and disbursements (unknown) are separate facts",
+  "type": "fact",
+  "value": {
+   "date": null,
+   "grade": "PRIMARY (searched negative)",
+   "id": "vm03b3-002",
+   "object": "No actual payment to BA Group is established by any public source: Napa County publishes no searchable vendor-payment or check-register source (checked 2026-11-11). Disbursement side OPEN, tracked to the 2026-11-11 CPRA vendor-payments production (VM 16). Ceiling $205,000 and disbursements (unknown) are separate facts",
+   "predicate": "disbursements_unestablished",
+   "source": "VM 03 batch 003, 2026-11-11 (batch-003.md; ba-group/ PDFs hashed)",
+   "subject": "entity-business-aviation-ba-group-inc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-business-aviation-group",
+     "name": "Business Aviation Group, Inc. (BA Group)",
+     "path": "graph/company/company-business-aviation-group-a10f1f5c.json",
+     "edge_id": "edge:082f0a8de42e6ff7b277dccf4d822d86a15c88e3dd16627e4ff45334e4ff96fd",
+     "evidence_status": "PRIMARY (searched negative)"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

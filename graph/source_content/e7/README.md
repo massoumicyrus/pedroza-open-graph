@@ -1,0 +1,11 @@
+# source_content, group e7
+
+7 objects.
+
+- [Identify geographic business clusters of donors using entity locations without private residential profiling](sha256-63db25bb24a184cb8001afeb56eb36964973ba0480b64121d4aa9-e76bd1f3.md) `sha256:63db25bb24a184cb8001afeb56eb36964973ba0480b64121d4aa92067e6b8ddc`
+- [Source content 23c37492ae7b](sha256-23c37492ae7b10609c196109ec1e012def50c08f4384244d60616-e7ec955b.md) `sha256:23c37492ae7b10609c196109ec1e012def50c08f4384244d60616c1e0f9efc63`
+- [Source content 9eb32d1cf8e6](sha256-9eb32d1cf8e6031a3bfe1ed17e28ae7fa1d8be8bea1a83cb032e2-e71f6a9e.md) `sha256:9eb32d1cf8e6031a3bfe1ed17e28ae7fa1d8be8bea1a83cb032e2e44cebbc3d7`
+- [Source content a0342d1cc0b6](sha256-a0342d1cc0b6f26e885a7a7d7819e5c53ffeeea2b5c44966c2a9e-e777e2ca.md) `sha256:a0342d1cc0b6f26e885a7a7d7819e5c53ffeeea2b5c44966c2a9eb3dbb0d153a`
+- [Source content a0a2a8ff3ef4](sha256-a0a2a8ff3ef4abd25e8b5e74aeefe6db159a5b1cc60a5409dd692-e7a12f94.md) `sha256:a0a2a8ff3ef4abd25e8b5e74aeefe6db159a5b1cc60a5409dd692e798e455711`
+- [Source content ccf520919088](sha256-ccf5209190885e36239272d44e2018cfcf3a0d518e44b495f6c52-e7cb64be.md) `sha256:ccf5209190885e36239272d44e2018cfcf3a0d518e44b495f6c52159eb17ac76`
+- [Walt Ranch appeal: December 1, 2021 determination](sha256-da8277d5df8817db01cd00dfc9ee26e6c4f7f47fae71a7ba44a51-e7b3f312.md) `sha256:da8277d5df8817db01cd00dfc9ee26e6c4f7f47fae71a7ba44a512c72eb8bc46`

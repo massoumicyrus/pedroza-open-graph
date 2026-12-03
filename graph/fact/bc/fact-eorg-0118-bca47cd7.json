@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0118",
+ "type": "fact",
+ "name": "agent_address",
+ "md": "graph/fact/bc/fact-eorg-0118-bca47cd7.md",
+ "json": "graph/fact/bc/fact-eorg-0118-bca47cd7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/bc/fact-eorg-0118-bca47cd7.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0118",
+  "name": "agent_address",
+  "observed_at": "",
+  "predicate": "agent_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4728",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "251 LITTLE FALLS DRIVE, WILMINGTON, DE, 19808",
+  "src": "https://www.bizapedia.com/frank-family-vineyards-llc.html | objects.jsonl id=company:frank-family-vineyards props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:frank-family-vineyards",
+  "text": "251 LITTLE FALLS DRIVE, WILMINGTON, DE, 19808",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0118",
+   "object": "251 LITTLE FALLS DRIVE, WILMINGTON, DE, 19808",
+   "predicate": "agent_address",
+   "source": "https://www.bizapedia.com/frank-family-vineyards-llc.html | objects.jsonl id=company:frank-family-vineyards props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:frank-family-vineyards"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:frank-family-vineyards",
+     "name": "Frank Family Vineyards",
+     "path": "graph/company/company-frank-family-vineyards-b4600930.json",
+     "edge_id": "edge:4c2aeb307bcca7e7dd4714327e6d1da02571457dd6b8aa3475f6bb7c773add1b",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

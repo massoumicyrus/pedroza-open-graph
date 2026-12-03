@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00980",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/42/fact-eppl-00980-423879c0.md",
+ "json": "graph/fact/42/fact-eppl-00980-423879c0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/42/fact-eppl-00980-423879c0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00980",
+  "name": "officer_of",
+  "observed_at": "2021-05-07",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9341",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:macy-s",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0987 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/macys-inc.html",
+  "subject": "person:tracy-preston",
+  "text": "company:macy-s",
+  "type": "fact",
+  "value": {
+   "date": "2021-05-07",
+   "grade": "SOURCED",
+   "id": "EPPL-00980",
+   "object": "company:macy-s",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0987 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/macys-inc.html",
+   "subject": "person:tracy-preston"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:tracy-preston",
+     "name": "Tracy Preston",
+     "path": "graph/person/e1/person-tracy-preston-e162a763.json",
+     "edge_id": "edge:d98e69a19d1a69ffbcc31306e818fcd3bc9c24521a1f4d73149e74c383d6ca44",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,62 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "agreement-230232b-atlantic",
+ "type": "agreement",
+ "name": "Agreement No. 230232B — NJC dba Atlantic Aviation FBO lease (Dec 13, 2022)",
+ "md": "graph/agreement/agreement-230232b-atlantic-697b7b94.md",
+ "json": "graph/agreement/agreement-230232b-atlantic-697b7b94.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/agreement/agreement-230232b-atlantic-697b7b94.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "agreement-230232b-atlantic",
+  "kind": "agreement",
+  "name": "Agreement No. 230232B — NJC dba Atlantic Aviation FBO lease (Dec 13, 2022)",
+  "props": {
+   "note": "30 years + two 5-year options; ground rent $1.00/SF/yr (CPI, 5-yr appraisal resets); fuel flowage $25/100 gal jet, $12/100 gal avgas; fuel MAG $350,000/FY (+2%/yr after yr 4); tax MAG $200,000/yr; minimum capital investment $13,600,000 + $1,411,374 large-hangar; County transferred the existing fuel farm equipment to Atlantic for $1; guaranteed by Atlantic Aviation FBO, Inc. (Guaranty 230233B).",
+   "sources": [
+    "lanes/laneB-procurement.md §3.5",
+    "lanes/laneE-economics.md §2"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1599",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "agreement",
+  "visibility": "public"
+ },
+ "out": {
+  "lease_at": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-airport",
+     "name": "Napa County Airport (KAPC) - Public Works division",
+     "path": "graph/agency/agency-napa-county-airport-8886836d.json",
+     "edge_id": "edge:80cafee73f135a80595f16475f21cb5c7ca0a0264be172a5a34c1b42e21960d7",
+     "evidence_status": "PRODUCTION-DOCUMENT"
+    }
+   ]
+  }
+ },
+ "in": {
+  "guarantor_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-atlantic-aviation-fbo-inc",
+     "name": "Atlantic Aviation FBO, Inc. (guarantor, Atlantic lease)",
+     "path": "graph/company/company-atlantic-aviation-fbo-inc-1d9fec99.json",
+     "edge_id": "edge:557718374d55514b1f03cae046edf6a9387f945c01b72145ddf2f37e42964137",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

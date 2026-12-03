@@ -1,0 +1,377 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-ghilotti-construction",
+ "type": "company",
+ "name": "Ghilotti Construction Company",
+ "md": "graph/company/company-ghilotti-construction-d0d32f60.md",
+ "json": "graph/company/company-ghilotti-construction-d0d32f60.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-ghilotti-construction-d0d32f60.json",
+ "aliases": [
+  "org-ghilotti-construction"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company-ghilotti-construction",
+  "kind": "company",
+  "name": "Ghilotti Construction Company",
+  "props": {
+   "date": "2022-03",
+   "edges": [
+    {
+     "note": "direction: received award",
+     "rel": "awarded_to",
+     "to": "decision-2022-soscol-junction-award"
+    }
+   ],
+   "lanes": [
+    "d"
+   ],
+   "merged_alias_ids": [
+    "org-ghilotti-construction"
+   ],
+   "population_file": "population/06-airport-infrastructure.jsonl",
+   "priority_score": 38,
+   "process_basis": "Repeat public-works recipient across NVTA/Caltrans programs, but both awards documented as competitive (Soscol low bid $4.3M under estimate). Recurrence is a fact; on current evidence the competition presumption-defeater applies",
+   "props": {
+    "agent_address": "2350 FIRST STREET, NAPA, CA, 94559",
+    "agent_name": "J MICHAEL MURPHY",
+    "formation_date": "1992-04-23",
+    "mailing_address": "246 GHILOTTI AVENUE, SANTA ROSA, CA, 95407, United States",
+    "managers_members_officers": "ALI MOHAGHEGH-YAZDI; BILL DUTRA; BRIAN W ONGARO; BRIAN W ONGARO; BRIAN W ONGARO; IRVING TERENCE HUIE; JEAN ABIASSI; PAUL AHERNE; RICHARD A DERICCO; RICHARD W GHILOTTI; RICHARD W GHILOTTI",
+    "principal_address": "246 GHILOTTI AVENUE, SANTA ROSA, CA, 95407",
+    "sos_entity_number": "C1819837",
+    "sos_entity_type": "Stock Corporation - General",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND-VARIANT",
+    "sos_source_url": "https://www.bizapedia.com/ghilotti-construction-company-inc.html",
+    "sos_status": "Active"
+   },
+   "sources": [
+    "https://dot.ca.gov/caltrans-near-me/district-4/d4-news/2024-09-13-soscol-junction",
+    "https://nvta.ca.gov/wp-content/uploads/2024/10/NVTA-Handout-and-Presentations-Packet-10-16-24.pdf"
+   ],
+   "value_basis": "Soscol Junction construction: low bid $37.7M on a $56.7M project; also awarded the Napa Valley Vine Trail segment (Caltrans handout: AWD 5/20/2022, Ghilotti Construction Company, $6.1M construction capital)",
+   "verification": "sourced"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1525",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "CHANGE_ORDER_GROWTH_ON": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "NVTA Agreement 22-11 Vine Trail (CO NTE $616,709->$3,956,709)",
+     "name": "NVTA Agreement 22-11 Vine Trail (CO NTE $616,709->$3,956,709)",
+     "path": "graph/entity/nvta-agreement-22-11-vine-trail-co-nte-616-709-3-956-709-6d3740c6.json",
+     "edge_id": "edge:db283bf1cc924fbb5a10e63eefde44b290abe57aa9b9b9d7a7c54cf84c4647b8",
+     "evidence_status": "PROPOSED"
+    }
+   ]
+  },
+  "awarded_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2022-soscol-junction-award",
+     "name": "Soscol Junction Interchange (SR-29/221) construction award to Ghilotti Construction",
+     "path": "graph/decision/decision-2022-soscol-junction-award-45b1d46b.json",
+     "edge_id": "edge:56edf30b79910db15db6c779fd4219165eafeaf6426a5e20730d9619232a5fb6",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 22,
+   "listed": 22,
+   "items": [
+    {
+     "id": "fact:AT01-F107",
+     "name": "alias_of",
+     "path": "graph/fact/80/fact-at01-f107-8078e352.json",
+     "edge_id": "edge:697940dc9b430139f846ebc56b6992963617c141845766fe7353785989163428",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EAUD-F11",
+     "name": "vine_trail_award_terms",
+     "path": "graph/fact/18/fact-eaud-f11-18fc0bdc.json",
+     "edge_id": "edge:f6ad8154f0ef3b12c4fa99a9c01562529d7134f4f50c088f4e619a7e8810ff1d",
+     "evidence_status": "PRIMARY-AGENDA"
+    },
+    {
+     "id": "fact:EAUD-F12",
+     "name": "vine_trail_change_order_growth",
+     "path": "graph/fact/d2/fact-eaud-f12-d2e3bec8.json",
+     "edge_id": "edge:c56a48401834443698dcb8b7d71386990fb605ccd3c55fc6f2705247866d1bb7",
+     "evidence_status": "PRIMARY-AGENDA"
+    },
+    {
+     "id": "fact:EAUD-F13",
+     "name": "soscol_margin_predicate",
+     "path": "graph/fact/10/fact-eaud-f13-108b3a10.json",
+     "edge_id": "edge:ef783652e569f24a7ec70aefdc3d12b108feea39a61cf02aee87d113f5c9ac12",
+     "evidence_status": "PRIMARY-AGENCY-PACKET"
+    },
+    {
+     "id": "fact:EORG-1218",
+     "name": "entity_number",
+     "path": "graph/fact/40/fact-eorg-1218-409e53e9.json",
+     "edge_id": "edge:f9cd106692e9b5ecfc06ffe8a614a7b67e7ffe0e330d3cdcc5e0b9746aee52e4",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1219",
+     "name": "sos_status",
+     "path": "graph/fact/0e/fact-eorg-1219-0e4532bd.json",
+     "edge_id": "edge:346352acebc3fa32a32fc5423b7780490d68697fe0d4788d64b47283ad98b463",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1220",
+     "name": "entity_type",
+     "path": "graph/fact/88/fact-eorg-1220-88fcf474.json",
+     "edge_id": "edge:ba11af38132ca30842e4e09a760d1dde13fbd4d5b8ac8e38f783bdb314f674bb",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1221",
+     "name": "formation_date",
+     "path": "graph/fact/e3/fact-eorg-1221-e3646453.json",
+     "edge_id": "edge:cc6774612deddd2c3c7bc666ff94fa4cfd68a7490a38d1314e4058ae1037ad00",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1222",
+     "name": "principal_address",
+     "path": "graph/fact/38/fact-eorg-1222-38c3c8b6.json",
+     "edge_id": "edge:0b8bcb7f9e7a9044014c583faee05231f9e105de0982bb011062a03089e784d2",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1223",
+     "name": "mailing_address",
+     "path": "graph/fact/76/fact-eorg-1223-7600dc03.json",
+     "edge_id": "edge:7218cf11c9824ed37e1e68e0c85489119613a34837734e405a6bdc77433d5841",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1224",
+     "name": "agent_for_service",
+     "path": "graph/fact/40/fact-eorg-1224-40cffdae.json",
+     "edge_id": "edge:e7b09d6ca4ab9786d1be2906abcaba33d9ead219f167bb2779d016db0e95bd72",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1225",
+     "name": "agent_address",
+     "path": "graph/fact/8f/fact-eorg-1225-8f9ddabe.json",
+     "edge_id": "edge:768b3578a413fbf621722e0f9f4e809fbbebe5905c55c0391a681871087d81dc",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1768",
+     "name": "sos_entity_number",
+     "path": "graph/fact/8b/fact-f-s1768-8b798981.json",
+     "edge_id": "edge:47a21c4c31a3488d89e92b70ccce9881b423e2bf7f251f6dea0c608916e39378",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1769",
+     "name": "sos_status",
+     "path": "graph/fact/9b/fact-f-s1769-9bcc60be.json",
+     "edge_id": "edge:4243e53e88a10d599f23c44d2b960f79d0e66c075b69bb1a7575916e008e6a05",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1770",
+     "name": "formation_date",
+     "path": "graph/fact/b6/fact-f-s1770-b6c4ec4f.json",
+     "edge_id": "edge:e5f78fcc328b587b8e86a11c4454a277744b980cf3fc274e3d99608b47ac6492",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1771",
+     "name": "principal_address",
+     "path": "graph/fact/1e/fact-f-s1771-1e4845fb.json",
+     "edge_id": "edge:6d33a7e76f134a06b2215d40f69ab201a5c220b66bee5da862e4e4e3cd5140d3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2273",
+     "name": "sos_entity_number",
+     "path": "graph/fact/38/fact-f-s2273-382dc012.json",
+     "edge_id": "edge:a555933fbfb059e01eba9ff09365698728f9ab2552a98cbf23da6de5da9ccd54",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2274",
+     "name": "sos_status",
+     "path": "graph/fact/a2/fact-f-s2274-a23e8c43.json",
+     "edge_id": "edge:fc7a6b570baaf7ab3b56b979406961adde189f42e0543ff1f4bf0681cd360efb",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2275",
+     "name": "formation_date",
+     "path": "graph/fact/37/fact-f-s2275-37e02de1.json",
+     "edge_id": "edge:d464f146c17107854429861eb37a71d37ed02ebc46c68cacd2b40e30ee60c241",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2276",
+     "name": "principal_address",
+     "path": "graph/fact/ce/fact-f-s2276-ce8954ee.json",
+     "edge_id": "edge:0f00f010d4a372f883755d692f863800410de0482fffe1e5b541d9f68960c21e",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00296",
+     "name": "abc_license_search",
+     "path": "graph/fact/4f/fact-vm16-lanea-00296-4f5381f3.json",
+     "edge_id": "edge:389f81f106b301d746c8028df01a78a32426958cbe886c3bec08a3cabeb095e0",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-00395",
+     "name": "abc_license_search",
+     "path": "graph/fact/f0/fact-vm16-lanea-00395-f088e834.json",
+     "edge_id": "edge:314a0f004b6c693c3f9e448e45c0c7e5907b09e9627fa5165b263e9ec36067b6",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "awarded_construction_contract_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency-napa-county-board-of-supervisors",
+     "name": "Napa County Board of Supervisors",
+     "path": "graph/organization/3f/agency-napa-county-board-of-supervisors-3f43a9b1.json",
+     "edge_id": "edge:450515627edf9f699950dc5f19b70d4d2c155ed3022d18edbc24098dc6f2e035",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "awarded_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2022-soscol-junction-award",
+     "name": "Soscol Junction Interchange (SR-29/221) construction award to Ghilotti Construction",
+     "path": "graph/decision/decision-2022-soscol-junction-award-45b1d46b.json",
+     "edge_id": "edge:25765fdfa0006228858c1825d167b68d85751b8a3b6cf1fc47e0280588632d5a",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "matter:2018-05-22-10D",
+     "name": "matter:2018-05-22-10D",
+     "path": "graph/matter/7a/matter-2018-05-22-10d-7a6846ce.json",
+     "edge_id": "edge:1572c50f281b6ad72f33cfdfda26af0670d837fb2912f0585e2564eb4153fe9e",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "matter:2024-07-09-24-871-04b7879c",
+     "name": "matter:2024-07-09-24-871-04b7879c",
+     "path": "graph/matter/92/matter-2024-07-09-24-871-04b7879c-9243c61e.json",
+     "edge_id": "edge:28f5eb834a42f65988f5d29277665eb92e932a740a06a500565511f3e4f16aa9",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 8,
+   "listed": 8,
+   "items": [
+    {
+     "id": "person:ali-mohaghegh-yazdi",
+     "name": "Ali Mohaghegh-Yazdi",
+     "path": "graph/person/92/person-ali-mohaghegh-yazdi-92d7ec52.json",
+     "edge_id": "edge:a524d3524eaad61725458f704989209b5fd817f66ce92df6ef753489ab6b2033",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:bill-dutra",
+     "name": "Bill Dutra",
+     "path": "graph/person/6e/person-bill-dutra-6e45c507.json",
+     "edge_id": "edge:95aa7417809e497b7ec26291b9b412beec96cd11de57a3a71c8211b7578cc4dd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:brian-w-ongaro",
+     "name": "Brian W Ongaro",
+     "path": "graph/person/04/person-brian-w-ongaro-046f54ef.json",
+     "edge_id": "edge:4cf337f0d205cc1c49ab7a97d9ff49f0c9914cf789e442f18023d35be62324f0",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:irving-terence-huie",
+     "name": "Irving Terence Huie",
+     "path": "graph/person/8a/person-irving-terence-huie-8aac4d1e.json",
+     "edge_id": "edge:11c5266651037ceb292a395e9f27eaf6fbb0f9eb301b78d98cbf8f71f92c869e",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:jean-abiassi",
+     "name": "Jean Abiassi",
+     "path": "graph/person/50/person-jean-abiassi-50c605d9.json",
+     "edge_id": "edge:fc35150e576059eff366702d025b302c05a0d5a53fc54e2544ffbcbe19b31528",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:paul-aherne",
+     "name": "Paul Aherne",
+     "path": "graph/person/60/person-paul-aherne-60fbf22f.json",
+     "edge_id": "edge:18f8ce7ba1f830cf878ce23cd3bc505f2a375d8c57aed4a09ef3e0b75ce78828",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:richard-a-dericco",
+     "name": "Richard A Dericco",
+     "path": "graph/person/da/person-richard-a-dericco-dad7338f.json",
+     "edge_id": "edge:8217e5cdfbaa568c3277c344663eee656b593630f5a6aee876599e0da2a37b2c",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:richard-w-ghilotti",
+     "name": "Richard W Ghilotti",
+     "path": "graph/person/2c/person-richard-w-ghilotti-2c78176c.json",
+     "edge_id": "edge:112da9980d17aa3bdcabfe7cebb5ec5e5bb0dc72b1bc0b6acb44ba9622d9d411",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:j-michael-murphy",
+     "name": "J Michael Murphy",
+     "path": "graph/person/06/person-j-michael-murphy-06181273.json",
+     "edge_id": "edge:3ad4465dcc5a05ad2aa90c28d957501098c77c7f3a34a1181c816bad7108fe29",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

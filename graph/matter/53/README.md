@@ -1,0 +1,43 @@
+# matter, group 53
+
+39 objects.
+
+- [1:30 PM](matter-2020-02-04-9f-b08da4e4-53f14950.md) `matter:2020-02-04-9f-b08da4e4`
+- [1:30 PM Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (see NCFCWCD Agenda).](matter-2020-06-23-9q-e8bb7c19-5303fd95.md) `matter:2020-06-23-9q-e8bb7c19`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign the renewal of Cooperative Agreement No. 2](matter-2015-04-07-6h-9838b2ec-53071d8a.md) `matter:2015-04-07-6h-9838b2ec`
+- [Approve a Budget Amendment to increase appropriations in Information Technology Services for the purchase of a new Requests for Proposal Bid Solution Software a](matter-2024-10-15-24-1684-9b7f2aa5-53ec53cb.md) `matter:2024-10-15-24-1684-9b7f2aa5`
+- [Approve and Accept the Tentative Agreement between the City of Napa and the Napa City Employees™ Association](matter-2014-04-01-hist-10375-c618e5c2-530292af.md) `matter:2014-04-01-hist-10375-c618e5c2`
+- [Approve May 6, 2014 Regular Meeting Minutes of the Housing Authority of the City of Napa (HACN)](matter-2014-06-03-hist-10935-e86536eb-539a7fa2.md) `matter:2014-06-03-hist-10935-e86536eb`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 Case)](matter-2021-09-14-21-889-75a6be00-5321888e.md) `matter:2021-09-14-21-889-75a6be00`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code section 54956.9(d)(1)) Name of case: In re: National Prescription Opiate Litigation Case No](matter-2023-03-14-23-0398-a39d03d3-539819b8.md) `matter:2023-03-14-23-0398-a39d03d3`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9).](matter-2019-01-08-15a-dbeda1fe-530d21a9.md) `matter:2019-01-08-15a-dbeda1fe`
+- [CONSENT ITEMS](matter-2021-11-16-x-f3582d52-5362ebdd.md) `matter:2021-11-16-x-f3582d52`
+- [CONSENT ITEMS](matter-2022-10-18-x-aa686de1-532fcf3f.md) `matter:2022-10-18-x-aa686de1`
+- [Director of Human Resources and Director of Planning, Building & Environmental Services request adoption of a Resolution amending the Departmental Allocation Li](matter-2022-07-26-22-1441-089b7e25-53962a96.md) `matter:2022-07-26-22-1441-089b7e25`
+- [Director of Human Resources and Interim County Executive Officer request adoption of a Resolution amending the Table and Index of Classes, Appropriate Personnel](matter-2023-01-10-22-2263-20015ee6-5351742b.md) `matter:2023-01-10-22-2263-20015ee6`
+- [Director of Library Services and Community Outreach requests the Board accept, and instruct the Clerk of the Board to file, a report of donations in the amount ](matter-2016-08-09-6k-8a72940b-5344623a.md) `matter:2016-08-09-6k-8a72940b`
+- [Director of Planning, Building and Environmental Services to present a report and seek discussion and possible direction regarding the County Code Enforcement p](matter-2015-03-03-9h-d35c032f-535414e9.md) `matter:2015-03-03-9h-d35c032f`
+- [Director of Public Works requests acceptance of donation of $1,260 from Pet Food Express to the Napa County Animal Shelter and approval for the Chair to sign a ](matter-2023-01-10-22-2298-20c0fae1-531e91c8.md) `matter:2023-01-10-22-2298-20c0fae1`
+- [Director of Public Works requests acceptance of two donations in the amounts of $1,720.00 and $1,142.26 to the Animal Shelter and authorization for the Chair to](matter-2015-09-15-6x-e1d94a6a-536593e3.md) `matter:2015-09-15-6x-e1d94a6a`
+- [Director of Public Works requests adoption of a Mitigated Negative Declaration and Mitigation Monitoring and Reporting Plan for the Campbell Creek Culvert Proje](matter-2023-02-07-23-0190-68e51fe1-53796877.md) `matter:2023-02-07-23-0190-68e51fe1`
+- [Director of Public Works requests adoption of a Resolution in the support of the Napa Valley Transportation Authority’s (NVTA) “NVTA Vision Zero Plan.”](matter-2023-12-05-23-1877-5f6a0a09-534ba524.md) `matter:2023-12-05-23-1877-5f6a0a09`
+- [Director of Public Works requests approval of plans and specifications for the Devlin Road Segment E Project RDS 11-06 and authorization to advertise for sealed](matter-2018-12-18-6q-70e7a2c2-534ac4e3.md) `matter:2018-12-18-6q-70e7a2c2`
+- [Director of Public Works requests approval of the following budget transfers regarding the 2023 Lake Berryessa Improvements Paving Projects (4/5 vote required):](matter-2022-07-12-22-1352-ff448e8b-538cca38.md) `matter:2022-07-12-22-1352-ff448e8b`
+- [District Attorney and Auditor-Controller request the Board accept and instruct the Clerk of the Board to file the Audit Reports for the Napa County District Att](matter-2022-10-18-22-1932-f8264d13-53b84652.md) `matter:2022-10-18-22-1932-f8264d13`
+- [District Engineer requests approval of the following actions: 1. Authorization for the Chair to sign a Pass Through Grant Subaward for the term of July 1, 2021 ](matter-2021-11-16-21-1223-36e9efba-531f6101.md) `matter:2021-11-16-21-1223-36e9efba`
+- [Interim County Executive Officer requests authorization for out of state travel for Chair Belia Ramos and Supervisor Alfredo Pedroza to Washington, D.C. from Ma](matter-2023-02-28-23-0290-1c69d5f2-534210ac.md) `matter:2023-02-28-23-0290-1c69d5f2`
+- [matter:2016-01-26-9D](matter-2016-01-26-9d-53ca04e9.md) `matter:2016-01-26-9D`
+- [matter:2016-02-16-6A](matter-2016-02-16-6a-53f29651.md) `matter:2016-02-16-6A`
+- [matter:2017-06-20-9G](matter-2017-06-20-9g-535ecb02.md) `matter:2017-06-20-9G`
+- [matter:2017-07-18-11A](matter-2017-07-18-11a-53e1a798.md) `matter:2017-07-18-11A`
+- [matter:2017-08-15-6CC](matter-2017-08-15-6cc-53c9c009.md) `matter:2017-08-15-6CC`
+- [matter:2017-10-24-6H](matter-2017-10-24-6h-53d22bdc.md) `matter:2017-10-24-6H`
+- [matter:2019-10-08-6O](matter-2019-10-08-6o-53c8be22.md) `matter:2019-10-08-6O`
+- [matter:2019-11-12-6Q](matter-2019-11-12-6q-53f3e273.md) `matter:2019-11-12-6Q`
+- [matter:2020-02-04-6G](matter-2020-02-04-6g-53ee6664.md) `matter:2020-02-04-6G`
+- [matter:2020-02-11-6R](matter-2020-02-11-6r-53924a64.md) `matter:2020-02-11-6R`
+- [matter:2020-02-11-6Y](matter-2020-02-11-6y-535e6b7a.md) `matter:2020-02-11-6Y`
+- [matter:2021-09-28-21-824-a947ae3f](matter-2021-09-28-21-824-a947ae3f-53b893b3.md) `matter:2021-09-28-21-824-a947ae3f`
+- [matter:2024-04-09-24-483-b99771fe](matter-2024-04-09-24-483-b99771fe-53805cc4.md) `matter:2024-04-09-24-483-b99771fe`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: County Executive Officer Closed session held. No reportable action.](matter-2015-04-21-15b-5b52af4b-53e14822.md) `matter:2015-04-21-15b-5b52af4b`
+- [PUBLIC HEARING 10:00 AM - 5 Minutes Director of Health and Human Services requests adoption of a resolution establishing a revised Mental Health fee schedule an](matter-2021-06-22-21-458-f66e3924-53d689c2.md) `matter:2021-06-22-21-458-f66e3924`

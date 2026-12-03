@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00486",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/1e/fact-r2eperm-00486-1e83369b.md",
+ "json": "graph/fact/1e/fact-r2eperm-00486-1e83369b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/1e/fact-r2eperm-00486-1e83369b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00486",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13134",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 9C-4 KELHAM WINERY; permit 2800707; permittee JACK NEAL & SON; permit_yr 2026; status In Progress; version 4; effective 2026-12-30; expiry 2026-12-31; reported size 6 ACRES; geometry calc_acres 6.20269411; crop GRAPE, WINE; location 360 ZINFANDEL LANE; permit_num_site_id 28007079C-4; pk_permit 1304035; pk_site_id 14848724; version rows in service for this site: 19",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='9C-4' (latest of 19 version rows, live fetch 2026-11-16)",
+  "subject": "site:9C-4-KELHAM-WINERY",
+  "text": "site 9C-4 KELHAM WINERY; permit 2800707; permittee JACK NEAL & SON; permit_yr 2026; status In Progress; version 4; effective 2026-12-30; expiry 2026-12-31; reported size 6 ACRES; geometry calc_acres 6.20269411; crop GRAPE, WINE; location 360 ZINFANDEL LANE; permit_num_site_id 28007079C-4; pk_permit 1304035; pk_site_id 14848724; version rows in service for this site: 19",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00486",
+   "object": "site 9C-4 KELHAM WINERY; permit 2800707; permittee JACK NEAL & SON; permit_yr 2026; status In Progress; version 4; effective 2026-12-30; expiry 2026-12-31; reported size 6 ACRES; geometry calc_acres 6.20269411; crop GRAPE, WINE; location 360 ZINFANDEL LANE; permit_num_site_id 28007079C-4; pk_permit 1304035; pk_site_id 14848724; version rows in service for this site: 19",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='9C-4' (latest of 19 version rows, live fetch 2026-11-16)",
+   "subject": "site:9C-4-KELHAM-WINERY"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:9C-4-KELHAM-WINERY",
+     "name": "site:9C-4-KELHAM-WINERY",
+     "path": "graph/site/site-9c-4-kelham-winery-2b4e7564.json",
+     "edge_id": "edge:a9b7071facaba3eb5e5a2d57d4da7b8eb09921bde6262effce4af92e81a79e91",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

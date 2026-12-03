@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01254",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/b0/fact-eppl-01254-b06ebe33.md",
+ "json": "graph/fact/b0/fact-eppl-01254-b06ebe33.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b0/fact-eppl-01254-b06ebe33.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01254",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9615",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Ghilotti Construction Company",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:irving-terence-huie rel=officer_of dst=company-ghilotti-construction",
+  "subject": "person:irving-terence-huie",
+  "text": "officer_of -> Ghilotti Construction Company",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01254",
+   "object": "officer_of -> Ghilotti Construction Company",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:irving-terence-huie rel=officer_of dst=company-ghilotti-construction",
+   "subject": "person:irving-terence-huie"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:irving-terence-huie",
+     "name": "Irving Terence Huie",
+     "path": "graph/person/8a/person-irving-terence-huie-8aac4d1e.json",
+     "edge_id": "edge:2d581102f89ea519d2b6afbf9a8f9ec38ec1ee0c8d7310bd86571e92ac2ab748",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,139 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:murray:assessment-appeals-board-tenure",
+ "type": "fact",
+ "name": "Murray’s Napa County Assessment Appeals Board appointment and successor",
+ "md": "graph/fact/4b/fact-murray-assessment-appeals-board-tenure-4b6adab4.md",
+ "json": "graph/fact/4b/fact-murray-assessment-appeals-board-tenure-4b6adab4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4b/fact-murray-assessment-appeals-board-tenure-4b6adab4.json",
+ "aliases": [],
+ "record": {
+  "fact": "The County described a vacancy due to resignation in the same CPA/Public Accountant seat and appointed Molinari to the same scheduled end date. The resignation notice and exact effective date were requested separately.",
+  "id": "fact:murray:assessment-appeals-board-tenure",
+  "initial_appointment": "2018-07-10",
+  "name": "Murray’s Napa County Assessment Appeals Board appointment and successor",
+  "provenance": [
+   {
+    "locator": "Agenda item 9A, p. 2: July 10, 2018 appointments",
+    "source_id": "source:murray:aab-2018-agenda"
+   },
+   {
+    "locator": "File 23-1658, pp. 1–2",
+    "source_id": "source:murray:aab-2023-agenda"
+   },
+   {
+    "locator": "File 24-760, p. 1, CPA/Public Accountant vacancy due to resignation",
+    "source_id": "source:murray:aab-2024-vacancy"
+   },
+   {
+    "locator": "p. 3, File 24-760",
+    "source_id": "source:murray:aab-2024-minutes"
+   }
+  ],
+  "reappointment": "2023-09-26",
+  "scheduled_term_end": "2026-09-07",
+  "status": "primary_sources_verify_appointment_and_successor; exact resignation date unresolved",
+  "successor": "William Molinari",
+  "successor_appointment": "2024-05-07",
+  "title": "Murray’s Napa County Assessment Appeals Board appointment and successor",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-MICHAEL-ALAN-MURRAY",
+     "name": "Michael A. Murray",
+     "path": "graph/person/3a/ent-person-michael-alan-murray-3ad58db1.json",
+     "edge_id": "edge:c904b961298422084263412be9b5c802cdc7999c22814458b12473df255fbb51",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:6c66bd0b0339d009df0df4ca26248aa075e6ca15a0dc19c78d2e84b998f85875",
+     "evidence_status": null
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "doc:9e1171500c1d8891a7ea9f38217289328e95e39c0bd599786c349aa165c6562c",
+     "name": "Napa County Board minutes adopting the successor appointment, May 7, 2024",
+     "path": "graph/document/80/doc-9e1171500c1d8891a7ea9f38217289328e95e39c0bd599786c349aa1-80892d9e.json",
+     "edge_id": "edge:9df438c54431f496bcdb74a708dc177d143e176ed426eef1430deeb5d28e006e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "page:https://napa.legistar.com/View.ashx?GUID=14D535F7-82F3-4F74-96E9-0DEC9A358AB2&ID=1127306&M=PA",
+     "name": "Napa County AAB vacancy and successor agenda letter, File 24-760",
+     "path": "graph/web_page/page-https-napa-legistar-com-view-ashx-guid-14d535f7-82f3-4f-ea62bb8f.json",
+     "edge_id": "edge:70a085c24a4ade0dd5064fa2d82029c7d16310d4fcd8ab7a6fc906ff3642f245",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "page:https://napa.legistar.com/View.ashx?GUID=7D1C6310-49B9-47F5-A369-C5FCC5442805&ID=1008051&M=PA",
+     "name": "Napa County AAB reappointment agenda letter, File 23-1658",
+     "path": "graph/web_page/page-https-napa-legistar-com-view-ashx-guid-7d1c6310-49b9-47-117aacce.json",
+     "edge_id": "edge:7d8c406821a9cef8bcca2da6c25132ab1ff3bd789dc1782b9c9ce2d24c636964",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "page:https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/8-28-2018/9A.pdf",
+     "name": "Napa County Board agenda letter introducing the Assessment Appeals Board",
+     "path": "graph/web_page/page-https-services-napacounty-gov-agendanetdocs-agendas-bos-093cf703.json",
+     "edge_id": "edge:00eeb222ff6caadac59879a0ec18bfefc52433e560cef992bdce228382db152c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:4ce080b52b5189a7289be376fa10fd30a106377a782babcb5585ff86b34e3e3f",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "article:murray-assessment-appeals-board",
+     "name": "Murray’s assessment-board seat: appointment, reappointment and a successor",
+     "path": "graph/article/article-murray-assessment-appeals-board-8c9d0ccd.json",
+     "edge_id": "edge:2618848cfd01d1c8d21355983f07b77956501654f011c0c5bda007035d09f042",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "article:murray-pedroza",
+     "name": "Pedroza’s campaign treasurer also presented Napa’s garbage rate increase",
+     "path": "graph/article/article-murray-pedroza-eb7d4e4c.json",
+     "edge_id": "edge:cdc46258b5f275d25ce6a34fe32e3496b0fe4991b8fbdfadf8ce1e333561beeb",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

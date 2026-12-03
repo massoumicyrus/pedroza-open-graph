@@ -1,0 +1,46 @@
+# matter, group 2d
+
+42 objects.
+
+- [9:15 AM Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County meeting (see IHSS Minutes).](matter-2017-06-13-9j-d180b089-2d2cbd77.md) `matter:2017-06-13-9j-d180b089`
+- [9:15 AM Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County meeting (see IHSS Minutes).](matter-2017-06-20-9l-543a098d-2d6c6b28.md) `matter:2017-06-20-9l-543a098d`
+- [9:45 AM County Executive Officer requests that the Board receive a report from the County's federal legislative advocate, Steve Palmer, Vice President of Van Sc](matter-2017-11-21-9d-e8f03c41-2dc251e3.md) `matter:2017-11-21-9d-e8f03c41`
+- [Accept and file the quarterly report to the Napa County Housing Authority for the quarter ended March 31, 2024. (No Fiscal Impact)](matter-2024-06-04-24-776-8e4b0203-2d17b36d.md) `matter:2024-06-04-24-776-8e4b0203`
+- [Adopt a Resolution to amend the Departmental Allocation List for the District Attorney’s Office by extending an existing Attorney I/II/III - Limited Term, throu](matter-2024-10-15-24-1787-6c04db13-2df4e9c5.md) `matter:2024-10-15-24-1787-6c04db13`
+- [Adopt a Resolution to amend the Table and Index of Classes, the Departmental Allocation List for the County Executive Office, and appropriate personnel policies](matter-2024-01-23-24-88-e1d8cbbf-2d19fed0.md) `matter:2024-01-23-24-88-e1d8cbbf`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the](matter-2016-12-20-6l-6b1e0205-2d74a750.md) `matter:2016-12-20-6l-6b1e0205`
+- [Appointments to the NCTPA Active Transportation Advisory Committee](matter-2013-03-05-hist-8542-916f264e-2d96e340.md) `matter:2013-03-05-hist-8542-916f264e`
+- [Approve and authorize creation of Project 24025 for the "South County Paving Project," RDS 24-03, and appropriation for expenditures from the Measure T Special ](matter-2024-02-06-24-165-a7b666b9-2d8a02ab.md) `matter:2024-02-06-24-165-a7b666b9`
+- [Auditor-Controller requests approval of Budget Transfer No. ACO001 increasing appropriations by $87,400 in the Community Facilities District No.](matter-2016-08-09-6r-5922feed-2d1da78d.md) `matter:2016-08-09-6r-5922feed`
+- [Chief Information Officer requests ratification of the decision by the County Executive Officer, Chief Information Officer,](matter-2016-09-20-6h-323abd72-2d38495a.md) `matter:2016-09-20-6h-323abd72`
+- [Clerk of the Board/Secretary of the District Board requests approval of minutes from the June 14, 2022 meeting.](matter-2022-06-21-22-1291-46c77255-2d555e9b.md) `matter:2022-06-21-22-1291-46c77255`
+- [Community Development Block Grant (CDBG) Program Annual Plan and Budget](matter-2013-05-07-hist-8780-56bb112d-2d6c98ab.md) `matter:2013-05-07-hist-8780-56bb112d`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (1): (1 case) Claim of ](matter-2017-08-15-15a-9baf7610-2d2acfda.md) `matter:2017-08-15-15a-9baf7610`
+- [Deputy County Fire Chief will provide an annual report of fire preparedness and response.](matter-2023-12-05-23-1883-8de308a3-2d0e5ac4.md) `matter:2023-12-05-23-1883-8de308a3`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-21-6o-4483b2d6-2db1045e.md) `matter:2016-06-21-6o-4483b2d6`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign revenue agreements with the U.S. Department of Housing and Ur](matter-2019-04-23-6k-2dd7001a-2df6a9e1.md) `matter:2019-04-23-6k-2dd7001a`
+- [Director of Human Resources to introduce new County employees.](matter-2021-12-07-21-1311-dae206e1-2d241934.md) `matter:2021-12-07-21-1311-dae206e1`
+- [Director of Library Services and Community Outreach requests the following: 1. Board to accept and instruct the Clerk of the Board to file the quarterly report ](matter-2022-10-18-22-1816-6b49e077-2d531564.md) `matter:2022-10-18-22-1816-6b49e077`
+- [Director of Planning, Building and Environmental Services requests acceptance of a donation in the amount of $6,750 from Napa River Steelhead Organization to th](matter-2016-11-22-6j-877f2e07-2daa70f8.md) `matter:2016-11-22-6j-877f2e07`
+- [Director of Public Works and County Executive Officer request that the Board review the status of the "Napa County HOJ Emergency Freight Elevator Repair, PW 16-](matter-2016-10-18-6t-980f2d46-2d36c84d.md) `matter:2016-10-18-6t-980f2d46`
+- [Director of Public Works requests adoption of a Resolution of intent to conduct a public hearing on January 10, 2023 regarding the abandonment of excess right-o](matter-2022-11-29-22-1970-58875a55-2dd9252a.md) `matter:2022-11-29-22-1970-58875a55`
+- [Director of Public Works requests adoption of a resolution temporarily closing portions of Silverado Trail, Oak Knoll Avenue, Big Ranch Road, and El Centro Aven](matter-2022-02-08-22-267-ba8fe24b-2df7846b.md) `matter:2022-02-08-22-267-ba8fe24b`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-12-06-6f-69868e12-2d00ea46.md) `matter:2016-12-06-6f-69868e12`
+- [Director of Public Works requests the following for the “HSIP-9 Silverado Trail Guardrail MM0.0 - MM11.0 Project” RDS 20-01 Federal Project #HSIPL 5921 (079) Pr](matter-2022-11-08-22-1841-ea05d1e0-2d5f585a.md) `matter:2022-11-08-22-1841-ea05d1e0`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certificate of Assurance for Compliance document that authorizes the District A](matter-2023-02-07-23-0160-de2caa17-2d8d325f.md) `matter:2023-02-07-23-0160-de2caa17`
+- [Loan for Oak Creek Terrace Affordable Housing Project](matter-2013-06-18-hist-9169-db042863-2d85e833.md) `matter:2013-06-18-hist-9169-db042863`
+- [MANAGER'S REPORT DISCUSSION AND POSSIBLE ACTION: Manager to provide an update on the status of current activities and obtain Board direction on a process for us](matter-2022-04-18-22-841-051036c2-2dd2b609.md) `matter:2022-04-18-22-841-051036c2`
+- [matter:2016-03-08-6o-9038aa2f](matter-2016-03-08-6o-9038aa2f-2d8bf7f7.md) `matter:2016-03-08-6o-9038aa2f`
+- [matter:2016-07-19-6a-cf7b276f](matter-2016-07-19-6a-cf7b276f-2d375d91.md) `matter:2016-07-19-6a-cf7b276f`
+- [matter:2017-01-10-6K](matter-2017-01-10-6k-2d7f3d1a.md) `matter:2017-01-10-6K`
+- [matter:2017-06-20-6AA](matter-2017-06-20-6aa-2dd69395.md) `matter:2017-06-20-6AA`
+- [matter:2018-04-24-6P](matter-2018-04-24-6p-2d4b8f09.md) `matter:2018-04-24-6P`
+- [matter:2019-07-09-6GG](matter-2019-07-09-6gg-2d9f2f7e.md) `matter:2019-07-09-6GG`
+- [matter:2019-10-22-6L](matter-2019-10-22-6l-2da558b7.md) `matter:2019-10-22-6L`
+- [matter:2020-09-22-9A](matter-2020-09-22-9a-2d0fac52.md) `matter:2020-09-22-9A`
+- [matter:2023-06-27-23-1136-1bd04086](matter-2023-06-27-23-1136-1bd04086-2d4de35a.md) `matter:2023-06-27-23-1136-1bd04086`
+- [matter:2024-06-04-24-976-3b6433b0](matter-2024-06-04-24-976-3b6433b0-2d27c38e.md) `matter:2024-06-04-24-976-3b6433b0`
+- [matter:2024-09-17-24-1342-11c88727](matter-2024-09-17-24-1342-11c88727-2d71c1b9.md) `matter:2024-09-17-24-1342-11c88727`
+- [Presentation of a Proclamation to Nancy Watt, County Executive Officer, in recognition of 19 years of Napa County service. Presented proclamation.](matter-2016-07-12-4c-ebb4a586-2df97448.md) `matter:2016-07-12-4c-ebb4a586`
+- [Proclamation "Justin-Siena Varsity Football Team Day"](matter-2013-01-15-hist-8409-919a10ad-2d4403fc.md) `matter:2013-01-15-hist-8409-919a10ad`
+- [Recess to the Silverado Community Services District (SCSD) meeting (See SCSD Minutes).](matter-2016-06-14-9h-bb00e793-2d395e41.md) `matter:2016-06-14-9h-bb00e793`

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-07125",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/89/fact-r2evote-07125-89f6c3c8.md",
+ "json": "graph/fact/89/fact-r2evote-07125-89f6c3c8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/89/fact-r2evote-07125-89f6c3c8.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEGISTAR-API",
+  "id": "fact:R2EVOTE-07125",
+  "name": "board_action_recorded",
+  "observed_at": "2025-10-21",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20700",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Motion Text: Adopt the Resolution [Result: Pass]",
+  "src": "https://webapi.legistar.com/v1/Napa/Events/1899/EventItems | Legistar EventId=1899 EventItemId=538699 file=25-1743",
+  "subject": "matter:2025-10-21-25-1743",
+  "text": "Motion Text: Adopt the Resolution [Result: Pass]",
+  "type": "fact",
+  "value": {
+   "date": "2025-10-21",
+   "grade": "LEGISTAR-API",
+   "id": "R2EVOTE-07125",
+   "object": "Motion Text: Adopt the Resolution [Result: Pass]",
+   "predicate": "board_action_recorded",
+   "source": "https://webapi.legistar.com/v1/Napa/Events/1899/EventItems | Legistar EventId=1899 EventItemId=538699 file=25-1743",
+   "subject": "matter:2025-10-21-25-1743"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2025-10-21-25-1743",
+     "name": "matter:2025-10-21-25-1743",
+     "path": "graph/matter/dc/matter-2025-10-21-25-1743-dc27d5e3.json",
+     "edge_id": "edge:4b379ca3e7f97d1abb453b6656d701eec41dfa65f738b0922e590af81cf4fdc7",
+     "evidence_status": "LEGISTAR-API"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

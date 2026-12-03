@@ -1,0 +1,60 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-kkr-apple-holdings-corporation",
+ "type": "company",
+ "name": "KKR Apple Holdings Corporation",
+ "md": "graph/company/company-kkr-apple-holdings-corporation-bc9b0ca7.md",
+ "json": "graph/company/company-kkr-apple-holdings-corporation-bc9b0ca7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-kkr-apple-holdings-corporation-bc9b0ca7.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company-kkr-apple-holdings-corporation",
+  "kind": "company",
+  "name": "KKR Apple Holdings Corporation",
+  "props": {
+   "note": "KKR acquisition vehicle named as Transferee in the FCC transfer of NJC's radio license control from Lynx FBO Holdings, LLC (application 0009744092, Nov 15, 2021).",
+   "sources": [
+    "lanes/laneD-donations-decisions.md §5 fact 2"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1542",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00304",
+     "name": "abc_license_search",
+     "path": "graph/fact/77/fact-vm16-lanea-00304-771f0fc8.json",
+     "edge_id": "edge:d4c49e32be17fb6db8e41346c3d109ccf2e26fbf01391162d127820804af3f8c",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "transferred_fcc_license_control_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-lynx-fbo-holdings-llc",
+     "name": "Lynx FBO Holdings, LLC",
+     "path": "graph/company/company-lynx-fbo-holdings-llc-8be0855f.json",
+     "edge_id": "edge:bf8b4a0b4dc9a7a7a8c81d0bcd1ea2bdb379ec8186049eef1f518207554dea30",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

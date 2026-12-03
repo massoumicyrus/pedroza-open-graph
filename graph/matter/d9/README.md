@@ -1,0 +1,48 @@
+# matter, group d9
+
+44 objects.
+
+- [Approve a Capital Asset purchase and Budget Amendment to increase Fire Operations appropriation for signage at the Napa County Fire Department building at 951 C](matter-2024-11-12-24-1853-aa93edea-d91f97da.md) `matter:2024-11-12-24-1853-aa93edea`
+- [Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the Napa Valley Tourism Improvement District Annual Report for the fi](matter-2022-06-14-22-1125-e8c16834-d988adc3.md) `matter:2022-06-14-22-1125-e8c16834`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (24 cases) Closed ](matter-2017-05-09-15c-98dba1ad-d9f3400f.md) `matter:2017-05-09-15c-98dba1ad`
+- [County Executive Officer/Director of Emergency Services requests that the Board direct staff to submit the updated Multi-Jurisdictional Hazard Mitigation Plan C](matter-2020-04-21-6n-bbf61160-d9fe6c2f.md) `matter:2020-04-21-6n-bbf61160`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign the following agreements in accordance with new](matter-2023-08-08-23-1332-c6b2464a-d9a8d4e7.md) `matter:2023-08-08-23-1332-c6b2464a`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-04-05-6f-19337707-d9d8109b.md) `matter:2016-04-05-6f-19337707`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-07-12-6j-7335e853-d94039e0.md) `matter:2016-07-12-6j-7335e853`
+- [Director of Housing & Homeless Services requests acceptance of donation report to Housing Authority Commissioners for quarter ending September 30, 2022, Decembe](matter-2023-04-18-23-0454-3ae3675e-d9a667e3.md) `matter:2023-04-18-23-0454-3ae3675e`
+- [Director of Human Resources and Director of Health and Human Services Agency (HHSA) request adoption of a Resolution amending the Departmental Allocation List f](matter-2023-02-28-23-0300-f262b35e-d9e6952e.md) `matter:2023-02-28-23-0300-f262b35e`
+- [Director of Human Resources requests adoption of a resolution creating a policy in Napa County Policy Manual, Part I: Section 37CC, Veterans Preference Policy, ](matter-2018-11-13-10b-4a07def7-d9da713d.md) `matter:2018-11-13-10b-4a07def7`
+- [Director of Human Resources requests approval of and authorization for the](matter-2016-06-21-6mm-6127362c-d9596f0e.md) `matter:2016-06-21-6mm-6127362c`
+- [Director of Public Works requests approval of plans and specifications for the “Calistoga Area Paving Phase I Project”, RDS 22-03, authorization to advertise fo](matter-2022-04-19-22-745-fb23504a-d91ffd7f.md) `matter:2022-04-19-22-745-fb23504a`
+- [Interim County Executive Officer requests the appointment of Elmer Manaid to fill a term to represent Interested and Concerned Citizen and Victoria Spencer to f](matter-2023-07-25-23-1283-2aefdc75-d9c8981b.md) `matter:2023-07-25-23-1283-2aefdc75`
+- [Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No. 170955B with the Cal](matter-2018-08-28-6g-d4270c11-d9241039.md) `matter:2018-08-28-6g-d4270c11`
+- [matter:2015-09-15-9F](matter-2015-09-15-9f-d9873985.md) `matter:2015-09-15-9F`
+- [matter:2016-06-14-9E](matter-2016-06-14-9e-d9b04aa7.md) `matter:2016-06-14-9E`
+- [matter:2016-06-21-9R](matter-2016-06-21-9r-d950a9d2.md) `matter:2016-06-21-9R`
+- [matter:2017-01-10-6HH](matter-2017-01-10-6hh-d906445a.md) `matter:2017-01-10-6HH`
+- [matter:2017-02-07-6B](matter-2017-02-07-6b-d9a9c0f5.md) `matter:2017-02-07-6B`
+- [matter:2017-05-16-11A](matter-2017-05-16-11a-d901e66e.md) `matter:2017-05-16-11A`
+- [matter:2017-08-01-6M](matter-2017-08-01-6m-d900d972.md) `matter:2017-08-01-6M`
+- [matter:2017-08-29-6U](matter-2017-08-29-6u-d9fd4bc0.md) `matter:2017-08-29-6U`
+- [matter:2018-02-06-10A](matter-2018-02-06-10a-d99467f7.md) `matter:2018-02-06-10A`
+- [matter:2018-11-13-9D](matter-2018-11-13-9d-d958ba6f.md) `matter:2018-11-13-9D`
+- [matter:2018-12-04-6e-0b1aa4d5](matter-2018-12-04-6e-0b1aa4d5-d9b4cb5e.md) `matter:2018-12-04-6e-0b1aa4d5`
+- [matter:2019-05-14-6E](matter-2019-05-14-6e-d98808a3.md) `matter:2019-05-14-6E`
+- [matter:2019-08-20-9E](matter-2019-08-20-9e-d911377d.md) `matter:2019-08-20-9E`
+- [matter:2019-09-10-6Q](matter-2019-09-10-6q-d9de1161.md) `matter:2019-09-10-6Q`
+- [matter:2019-12-10-10A](matter-2019-12-10-10a-d9c1c2fc.md) `matter:2019-12-10-10A`
+- [matter:2020-03-10-6Q](matter-2020-03-10-6q-d9650797.md) `matter:2020-03-10-6Q`
+- [matter:2020-03-24-6H](matter-2020-03-24-6h-d96928b0.md) `matter:2020-03-24-6H`
+- [matter:2020-04-21-6f-7f4292e3](matter-2020-04-21-6f-7f4292e3-d9a3a19d.md) `matter:2020-04-21-6f-7f4292e3`
+- [matter:2021-09-28-21-911-81adaefd](matter-2021-09-28-21-911-81adaefd-d9048e55.md) `matter:2021-09-28-21-911-81adaefd`
+- [matter:2022-05-03-22-861-c5ee9afa](matter-2022-05-03-22-861-c5ee9afa-d990f6cd.md) `matter:2022-05-03-22-861-c5ee9afa`
+- [matter:2023-04-04-23-0519-35fd3f4f](matter-2023-04-04-23-0519-35fd3f4f-d9e9f7a0.md) `matter:2023-04-04-23-0519-35fd3f4f`
+- [matter:2024-12-17-24-2114-93b245f6](matter-2024-12-17-24-2114-93b245f6-d9332351.md) `matter:2024-12-17-24-2114-93b245f6`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)Title: Napa County Fire Chief](matter-2020-04-21-15a-896d7285-d9d386ec.md) `matter:2020-04-21-15a-896d7285`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (See LBRID Minutes).](matter-2016-06-21-9l-d76e2ce0-d96b1ed4.md) `matter:2016-06-21-9l-d76e2ce0`
+- [Recess to the Monticello Public Cemetery District (MPCD) special meeting (See MPCD Minutes).](matter-2015-04-21-9c-9749c986-d9e8eb46.md) `matter:2015-04-21-9c-9749c986`
+- [Recess to the Napa County Housing Authority (NCHA) meeting (see NCHA Minutes).](matter-2016-12-20-9d-048f43bf-d902ff3d.md) `matter:2016-12-20-9d-048f43bf`
+- [SET MATTER 11:00 AM (Mobile Response Team) Presentation by Director of Health and Human Services Agency (HHSA) regarding its new Mobile Response Team, a part of](matter-2022-06-07-22-1171-ecd164b0-d962be08.md) `matter:2022-06-07-22-1171-ecd164b0`
+- [SET MATTER 11:30 AM (CONTINUED TO 1:30 PM) County Fire Chief requests the following actions regarding a ballot measure, which if successful will impose a Transa](matter-2022-03-08-22-475-8babd2b3-d94681b6.md) `matter:2022-03-08-22-475-8babd2b3`
+- [SET MATTER 11:30 AM CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2):](matter-2023-05-02-23-0565-eed8fa4c-d9a515f8.md) `matter:2023-05-02-23-0565-eed8fa4c`
+- [SET MATTER 9:30 AM - Joint Meeting of the Groundwater Sustainability Agency and Technical Advisory Group Update Staff requests the Napa County Groundwater Susta](matter-2023-08-22-23-1285-cff91f5a-d908d001.md) `matter:2023-08-22-23-1285-cff91f5a`

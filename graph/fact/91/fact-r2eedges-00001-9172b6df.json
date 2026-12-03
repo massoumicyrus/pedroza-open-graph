@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EEDGES-00001",
+ "type": "fact",
+ "name": "cross_lane_committee_identity_join",
+ "md": "graph/fact/91/fact-r2eedges-00001-9172b6df.md",
+ "json": "graph/fact/91/fact-r2eedges-00001-9172b6df.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/91/fact-r2eedges-00001-9172b6df.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:R2EEDGES-00001",
+  "name": "cross_lane_committee_identity_join",
+  "observed_at": "",
+  "predicate": "cross_lane_committee_identity_join",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10860",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "One committee object, committee:farm-pac-760960, is carried in three round-2 lanes on the shared filer ID 760960: E-ORG records filer ID 760960 and Recipient Committee type on the Cal-Access list and FEC committee ID C00041954 for the same-named federal committee; E-MNY records the Cal-Access official name CALIFORNIA FARM BUREAU FEDERATION FUND TO PROTECT THE FAMILY FARM (FARM PAC) and filer phone (916) 561-5520 for ID 760960; E-AUD carries the same object as its Target 20 PAC node. Filer ID 760960 is the second identifier joining the three lane records; no edge is proposed because no second graph object is joined by these records.",
+  "src": "enrichment-2026-11-16-r2/E-ORG/facts.tsv R2EORG-00042; R2EORG-00044 + enrichment-2026-11-16-r2/E-MNY/facts.tsv R2EMNY-00490 + enrichment-2026-11-16-r2/E-AUD/facts.tsv R2EAUD-00021 | E-ORG: Cal-Access committee list letter C (filer ID) and FEC committee overview C00041954; E-MNY: Cal-Access Detail id=760960 General Information; E-AUD: A8 Target 20 predicates",
+  "subject": "committee:farm-pac-760960",
+  "text": "One committee object, committee:farm-pac-760960, is carried in three round-2 lanes on the shared filer ID 760960: E-ORG records filer ID 760960 and Recipient Committee type on the Cal-Access list and FEC committee ID C00041954 for the same-named federal committee; E-MNY records the Cal-Access official name CALIFORNIA FARM BUREAU FEDERATION FUND TO PROTECT THE FAMILY FARM (FARM PAC) and filer phone (916) 561-5520 for ID 760960; E-AUD carries the same object as its Target 20 PAC node. Filer ID 760960 is the second identifier joining the three lane records; no edge is proposed because no second graph object is joined by these records.",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "PRIMARY",
+   "id": "R2EEDGES-00001",
+   "object": "One committee object, committee:farm-pac-760960, is carried in three round-2 lanes on the shared filer ID 760960: E-ORG records filer ID 760960 and Recipient Committee type on the Cal-Access list and FEC committee ID C00041954 for the same-named federal committee; E-MNY records the Cal-Access official name CALIFORNIA FARM BUREAU FEDERATION FUND TO PROTECT THE FAMILY FARM (FARM PAC) and filer phone (916) 561-5520 for ID 760960; E-AUD carries the same object as its Target 20 PAC node. Filer ID 760960 is the second identifier joining the three lane records; no edge is proposed because no second graph object is joined by these records.",
+   "predicate": "cross_lane_committee_identity_join",
+   "source": "enrichment-2026-11-16-r2/E-ORG/facts.tsv R2EORG-00042; R2EORG-00044 + enrichment-2026-11-16-r2/E-MNY/facts.tsv R2EMNY-00490 + enrichment-2026-11-16-r2/E-AUD/facts.tsv R2EAUD-00021 | E-ORG: Cal-Access committee list letter C (filer ID) and FEC committee overview C00041954; E-MNY: Cal-Access Detail id=760960 General Information; E-AUD: A8 Target 20 predicates",
+   "subject": "committee:farm-pac-760960"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:farm-pac-760960",
+     "name": "committee:farm-pac-760960",
+     "path": "graph/committee/committee-farm-pac-760960-adabfb9c.json",
+     "edge_id": "edge:035118171efb30bb8653667eabb75499fccf46a1f742fd1c361a1a3e92f83e5c",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EL-0501",
+ "type": "fact",
+ "name": "assessed_value_enrolled_current_roll",
+ "md": "graph/fact/2f/fact-el-0501-2fe3279a.md",
+ "json": "graph/fact/2f/fact-el-0501-2fe3279a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2f/fact-el-0501-2fe3279a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:EL-0501",
+  "name": "assessed_value_enrolled_current_roll",
+  "observed_at": "",
+  "predicate": "assessed_value_enrolled_current_roll",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2742",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "$2,015,578 (assessed value, current enrolled roll per county GIS NetAssessedValues, accessed 2026-11-13 — enrolled value, NOT market value; layer prints no roll year)",
+  "src": "Napa County GIS Public Parcels layer NetAssessedValues (services1.arcgis.com Napa_County_Public_Parcels/1) | fleet-assessor/assessor.md Parts A.1-A.2",
+  "subject": "parcel:032-550-023",
+  "text": "$2,015,578 (assessed value, current enrolled roll per county GIS NetAssessedValues, accessed 2026-11-13 — enrolled value, NOT market value; layer prints no roll year)",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "EL-0501",
+   "object": "$2,015,578 (assessed value, current enrolled roll per county GIS NetAssessedValues, accessed 2026-11-13 — enrolled value, NOT market value; layer prints no roll year)",
+   "predicate": "assessed_value_enrolled_current_roll",
+   "source": "Napa County GIS Public Parcels layer NetAssessedValues (services1.arcgis.com Napa_County_Public_Parcels/1) | fleet-assessor/assessor.md Parts A.1-A.2",
+   "subject": "parcel:032-550-023"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-550-023",
+     "name": "parcel:032-550-023",
+     "path": "graph/parcel/parcel-032-550-023-b334c88a.json",
+     "edge_id": "edge:08d50f9ca01e47806025d5df51fd905ae7a87c587d4080c40e6674193aa28388",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1100",
+ "type": "fact",
+ "name": "mailing_address",
+ "md": "graph/fact/9b/fact-eorg-1100-9ba444e7.md",
+ "json": "graph/fact/9b/fact-eorg-1100-9ba444e7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/9b/fact-eorg-1100-9ba444e7.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1100",
+  "name": "mailing_address",
+  "observed_at": "",
+  "predicate": "mailing_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5710",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1050 ANDERSEN DRIVE, SAN RAFAEL, CA, 94901, United States",
+  "src": "https://www.bizapedia.com/marin-sanitary-service.html | objects.jsonl id=company:marin-sanitary-service props.sos_* (match=FOUND)",
+  "subject": "company:marin-sanitary-service",
+  "text": "1050 ANDERSEN DRIVE, SAN RAFAEL, CA, 94901, United States",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1100",
+   "object": "1050 ANDERSEN DRIVE, SAN RAFAEL, CA, 94901, United States",
+   "predicate": "mailing_address",
+   "source": "https://www.bizapedia.com/marin-sanitary-service.html | objects.jsonl id=company:marin-sanitary-service props.sos_* (match=FOUND)",
+   "subject": "company:marin-sanitary-service"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:marin-sanitary-service",
+     "name": "Marin Sanitary Service",
+     "path": "graph/company/company-marin-sanitary-service-e65dbeda.json",
+     "edge_id": "edge:e54cf3cf58ae0e5a9c46040047454df451cec0fa7f5c4c790604872195be2797",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

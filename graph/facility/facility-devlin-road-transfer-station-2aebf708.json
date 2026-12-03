@@ -1,0 +1,164 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "facility:devlin-road-transfer-station",
+ "type": "facility",
+ "name": "facility:devlin-road-transfer-station",
+ "md": "graph/facility/facility-devlin-road-transfer-station-2aebf708.md",
+ "json": "graph/facility/facility-devlin-road-transfer-station-2aebf708.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/facility/facility-devlin-road-transfer-station-2aebf708.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "facility:devlin-road-transfer-station",
+  "kind": "facility",
+  "name": "facility:devlin-road-transfer-station",
+  "props": {},
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6630",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "facility",
+  "visibility": "public"
+ },
+ "out": {
+  "disposal_contract": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "facility:potrero-hills-landfill",
+     "name": "Potrero Hills Landfill",
+     "path": "graph/facility/facility-potrero-hills-landfill-0d51e3a1.json",
+     "edge_id": "edge:edcd399e88f085433126335f583babcc191d4af6909fc04316bc3ff8ea25e658",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  },
+  "operated_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:nrows",
+     "name": "Northern Recycling Operations & Waste Services, LLC (NROWS)",
+     "path": "graph/company/company-nrows-b3f5180f.json",
+     "edge_id": "edge:65300f0577854ad67b773bd10809401ec295e5712fd443a3798a07f0a81760e3",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  },
+  "operated_by_contract": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:nrows",
+     "name": "Northern Recycling Operations & Waste Services, LLC (NROWS)",
+     "path": "graph/company/company-nrows-b3f5180f.json",
+     "edge_id": "edge:eb0a32e0a0a1ac4c20dc129b4f0b99ddf50ef9be6e05617f1c1a3c2cda1c567d",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  },
+  "owned_by": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-vallejo-waste-management-authority",
+     "name": "agency:napa-vallejo-waste-management-authority",
+     "path": "graph/agency/agency-napa-vallejo-waste-management-authority-9682fb68.json",
+     "edge_id": "edge:324bd2435349c6e97bed71e09fa83c8f24dc45c51f0acd41bf3a966566cf61a7",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 9,
+   "listed": 9,
+   "items": [
+    {
+     "id": "fact:EW-050",
+     "name": "identity_and_operator",
+     "path": "graph/fact/7f/fact-ew-050-7fceef1e.json",
+     "edge_id": "edge:215b3151892eb58ad1ea074753abadea5d55d99335c178325bf48d0ebcb7fc22",
+     "evidence_status": "DOCUMENTED"
+    },
+    {
+     "id": "fact:EW-051",
+     "name": "nrows_donor_nonjoin",
+     "path": "graph/fact/91/fact-ew-051-91a18194.json",
+     "edge_id": "edge:2426bfde6484073aca7449ff0d8cb55fa4606ca77f8e4862e6f1f2cdfd34469c",
+     "evidence_status": "DOCUMENTED"
+    },
+    {
+     "id": "fact:EW-052",
+     "name": "murray_negative",
+     "path": "graph/fact/6f/fact-ew-052-6f3fa2e7.json",
+     "edge_id": "edge:261168db54714e947b7dea6ad23ff5246d6f934bcecf37b23a6ac2a8e8f533fb",
+     "evidence_status": "DOCUMENTED-NEGATIVE"
+    },
+    {
+     "id": "fact:EW-053",
+     "name": "procurement_assistance_2005",
+     "path": "graph/fact/57/fact-ew-053-570ea241.json",
+     "edge_id": "edge:7af026f34de1ad5ae8bf4f9078fa455397f43581196c47ff480d7f153f3176df",
+     "evidence_status": "DOCUMENTED"
+    },
+    {
+     "id": "fact:R2EEDGES-00005",
+     "name": "cross_lane_operator_record_tension_preserved",
+     "path": "graph/fact/82/fact-r2eedges-00005-8219fa85.json",
+     "edge_id": "edge:2fe0628077cd51053b41a1ec46401d612ed1f329cdd485ff79cbb268e4f2301a",
+     "evidence_status": "DOCUMENTED"
+    },
+    {
+     "id": "fact:R2EWASTE-00029",
+     "name": "swfp_28AA0027_parameters",
+     "path": "graph/fact/e9/fact-r2ewaste-00029-e91206fd.json",
+     "edge_id": "edge:a639cb238ffbaec46ed716957dca2c95b63b9109a7b3efb5a6d4fef27afdf30f",
+     "evidence_status": "DOCUMENTED"
+    },
+    {
+     "id": "fact:R2EWASTE-00030",
+     "name": "revised_permit_concurrence_2022",
+     "path": "graph/fact/28/fact-r2ewaste-00030-287f9f5e.json",
+     "edge_id": "edge:a694899364afd46a5e2d92055d9b7f92c20dd49b2433b2d5dc1c108e5dc66c80",
+     "evidence_status": "DOCUMENTED"
+    },
+    {
+     "id": "fact:R2EWASTE-00032",
+     "name": "budget_adjustment_2021_contractors",
+     "path": "graph/fact/43/fact-r2ewaste-00032-4347d0af.json",
+     "edge_id": "edge:ad62073749a79ef823a48634af172b51826a06ab8c136245d9b798f314e966d7",
+     "evidence_status": "DOCUMENTED"
+    },
+    {
+     "id": "fact:R2EWASTE-00033",
+     "name": "cdlac_2007_bond_application_record",
+     "path": "graph/fact/be/fact-r2ewaste-00033-be9b3ae6.json",
+     "edge_id": "edge:0b4428293562a45b6c5f4c43e9efb7a3e88b1a0ce4817c49752afc2ec77af8f9",
+     "evidence_status": "DOCUMENTED"
+    }
+   ]
+  },
+  "operates_facility": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:nrows",
+     "name": "Northern Recycling Operations & Waste Services, LLC (NROWS)",
+     "path": "graph/company/company-nrows-b3f5180f.json",
+     "edge_id": "edge:71089d63449284ae1fe98c1c5e655931329930919bc9e6ecee7bd7d163267f4a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-04-07-6a-8b495f5a",
+ "type": "matter",
+ "name": "Public Defender requests approval of an authorization for the Chair to sign the following Agreements for the provision of Spanish interpretation, each for a max",
+ "md": "graph/matter/fd/matter-2020-04-07-6a-8b495f5a-fd5646ad.md",
+ "json": "graph/matter/fd/matter-2020-04-07-6a-8b495f5a-fd5646ad.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/fd/matter-2020-04-07-6a-8b495f5a-fd5646ad.json",
+ "aliases": [
+  "matter:2020-04-07-6A"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-04-07-6a-8b495f5a",
+  "kind": "matter",
+  "name": "Public Defender requests approval of an authorization for the Chair to sign the following Agreements for the provision of Spanish interpretation, each for a maximum of $9,900 and each for the term Apr",
+  "props": {
+   "body": "lane3-bos-2019-2020.jsonl",
+   "date": "2020-04-07",
+   "file": "6A",
+   "merged_alias_ids": [
+    "matter:2020-04-07-6A"
+   ],
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4546"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15123",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:7ead6d8887aa1bdf92e2dc9c6f4df9f2140d0631e920cbd196851b8993ae6394",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05035",
+     "name": "board_action_recorded",
+     "path": "graph/fact/02/fact-r2evote-05035-025e9c91.json",
+     "edge_id": "edge:5c6b9697f12e3c1299bfaa4dfc2aab513c3a4a6f84a5ca73279e078e0f366cad",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05036",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/e3/fact-r2evote-05036-e306af29.json",
+     "edge_id": "edge:f92b274489409d4e4b85060e3b79aa568a70cfdabfc07e2d3f875e772263a4e3",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:e34028e2b6f2822d0046618aea86872c312b0de39275c01f30d3b33b3044560e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:567acdd68ff4c309eab81db1b16ab9f93cf2dc4c722189bb5105ca6e57c6b0b0",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3d5f575b918427388008c6c1eef147cb33601aa46166e79141229944f44446cd",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:napa-county-library:Murray-Archive",
+ "type": "public_records_request",
+ "name": "Archive lookup — April 3, 2022 Napa Valley Register print edition [Murray-Archive]",
+ "md": "graph/public_records_request/request-napa-county-library-murray-archive-44e8c584.md",
+ "json": "graph/public_records_request/request-napa-county-library-murray-archive-44e8c584.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-napa-county-library-murray-archive-44e8c584.json",
+ "aliases": [],
+ "record": {
+  "agency_label": "Napa County Library",
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-16T07:52:38.262Z",
+  "events": [
+   {
+    "at": "2026-11-13T22:52:56.000Z",
+    "correspondence_id": "correspondence:gmail:1a1d71d30d0d8be2",
+    "source_id": "source:gmail:message:1a1d71d30d0d8be2",
+    "type": "outbound_message"
+   }
+  ],
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:54:01.923Z",
+    "previous_hash": "406b34781bb89e519c0bc6d0768c970c28906356b734605246ec3977b3fa539b",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:05:55.808Z",
+    "previous_hash": "2711cbc2b64ea6b5c8a0a0c3c4defa1ceeb14341c0b2bad98c6670552a8580c0",
+    "reason": "Complete the self-explaining owner request and agency request register."
+   }
+  ],
+  "id": "request:napa-county-library:Murray-Archive",
+  "latest_observed_state": "Sent — provider message observed; agency case number not evidenced",
+  "latest_status_at": "2026-11-13T22:52:56.000Z",
+  "latest_status_evidence_id": "correspondence:gmail:1a1d71d30d0d8be2",
+  "latest_status_evidence_ids": [],
+  "original_text": [
+   {
+    "correspondence_id": "correspondence:gmail:1a1d71d30d0d8be2",
+    "source_id": "correspondence:gmail:1a1d71d30d0d8be2",
+    "verification": "Sent or received CC provider message observed; public_text is a privacy-filtered transcription"
+   }
+  ],
+  "provenance": [
+   {
+    "locator": "Observed sent message or agency receipt; source correspondence linked separately",
+    "source_id": "correspondence:gmail:1a1d71d30d0d8be2"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "correspondence:gmail:1a1d71d30d0d8be2",
+    "evidence_status": "source_reported",
+    "relation": "in_case",
+    "to": "pedroza-graph"
+   }
+  ],
+  "released_document_ids": [],
+  "request_label_kind": "requester_reference_not_agency_number",
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_status": "original_sent_text_available",
+  "status_reconciled_at": "2026-11-16T07:54:01.730Z",
+  "submission_evidence_ids": [
+   "correspondence:gmail:1a1d71d30d0d8be2"
+  ],
+  "submission_state": "sent_message_verified",
+  "title": "Archive lookup — April 3, 2022 Napa Valley Register print edition [Murray-Archive]",
+  "tracking_id": "Murray-Archive",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:cc9f3fb49c6d67d6e0586fe1b2b31860054381ae08966337698101c3dcf94fd9",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "correspondence:gmail:1a1d71d30d0d8be2",
+     "name": "Archive lookup — April 3, 2022 Napa Valley Register print edition [Murray-Archive]",
+     "path": "graph/outbound_message/correspondence-gmail-1a1d71d30d0d8be2-aef547e5.json",
+     "edge_id": "edge:83d33eef543ba2d48422d92ef9d29101864c279e0cb6f3a73cafb5d83d858a58",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:napa-countywide-coverage-matrix-20261116",
+     "name": "Napa countywide records acquisition:48-category coverage matrix",
+     "path": "graph/document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.json",
+     "edge_id": "edge:c40f3e235236fac48459d22f7a2e9df7691fa3caeff98ce0c5ad4aab4ba6a525",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EORG-00029",
+ "type": "fact",
+ "name": "ceo_compensation_2020",
+ "md": "graph/fact/2c/fact-r2eorg-00029-2ce03177.md",
+ "json": "graph/fact/2c/fact-r2eorg-00029-2ce03177.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2c/fact-r2eorg-00029-2ce03177.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "CONFIRMED",
+  "id": "fact:R2EORG-00029",
+  "name": "ceo_compensation_2020",
+  "observed_at": "2020-12-31",
+  "predicate": "ceo_compensation_2020",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12556",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Douglas Parker: $210,184 reportable + $58,804 other",
+  "src": "https://irs-efile-renderer.instrumentl.com/render?object_id=202102639349301090&form=IRS990&v=1 | Part VII, Section A, row (17)",
+  "subject": "organization:land-trust-of-napa-county",
+  "text": "Douglas Parker: $210,184 reportable + $58,804 other",
+  "type": "fact",
+  "value": {
+   "date": "2020-12-31",
+   "grade": "CONFIRMED",
+   "id": "R2EORG-00029",
+   "object": "Douglas Parker: $210,184 reportable + $58,804 other",
+   "predicate": "ceo_compensation_2020",
+   "source": "https://irs-efile-renderer.instrumentl.com/render?object_id=202102639349301090&form=IRS990&v=1 | Part VII, Section A, row (17)",
+   "subject": "organization:land-trust-of-napa-county"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:land-trust-of-napa-county",
+     "name": "Land Trust of Napa County",
+     "path": "graph/organization/5e/organization-land-trust-of-napa-county-5e19fea3.json",
+     "edge_id": "edge:182ef63cd12b7ac353746207b81b45922f324b188c8a1e2cd996673dcf2e4cf8",
+     "evidence_status": "CONFIRMED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,113 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:julie-arbuckle",
+ "type": "donor",
+ "name": "Julie Arbuckle",
+ "md": "graph/donor/donor-julie-arbuckle-4aadce0f.md",
+ "json": "graph/donor/donor-julie-arbuckle-4aadce0f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-julie-arbuckle-4aadce0f.json",
+ "aliases": [
+  "person:juile-arbuckle"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "donor:julie-arbuckle",
+  "kind": "donor",
+  "name": "Julie Arbuckle",
+  "props": {
+   "merged_alias_ids": [
+    "person:juile-arbuckle"
+   ],
+   "note": "County committee donor; printed forms: Julie Arbuckle",
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:845",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:bc9324fbb269148c5678f593a4be9213c036d9f680e2d9fae458e847c9602c76",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:b8d91b982f490c6189086daced934181bacf3cd860b58fce56e9f8f7e4e4e585",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:anthem-winery",
+     "name": "Anthem Winery and Vineyards LLC / Arbuckle Family Trust",
+     "path": "graph/organization/9a/org-anthem-winery-9a5177da.json",
+     "edge_id": "edge:71f3a5108800b34860f7909d2cd1ad61634465af3c58e55fdf7a616edd27cb4f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01350",
+     "name": "member_of",
+     "path": "graph/fact/8a/fact-eppl-01350-8ab19307.json",
+     "edge_id": "edge:38a640a2903c46ee0b9e6cf75ad4c4a58e78e8c39e8c975b69705f0ccd1aafd5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01351",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/90/fact-eppl-01351-90babdec.json",
+     "edge_id": "edge:a9b7cc9e2972b75cfbe776176866448644c954c688d3a67890211691eeabce6f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1959",
+     "name": "member_of",
+     "path": "graph/fact/15/fact-f-s1959-150031b1.json",
+     "edge_id": "edge:5063efe41ed907dd6eac60686ef372dfee66f9fa422745dfe5c215850b801daa",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:sha256:d6abc705c035fb5421b3c278fff7eff3e0962279fc0419680bdbf6253af970a9",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/55/fact-sha256-d6abc705c035fb5421b3c278fff7eff3e0962279fc041968-55110e20.json",
+     "edge_id": "edge:9e94291b1e31a8ad68826fcf2df5975498d9e50a04ea10fa5be15e1e6f8e93df",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00679",
+ "type": "fact",
+ "name": "schedule_A_line",
+ "md": "graph/fact/96/fact-emny-00679-96ea85e7.md",
+ "json": "graph/fact/96/fact-emny-00679-96ea85e7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/96/fact-emny-00679-96ea85e7.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00679",
+  "name": "schedule_A_line",
+  "observed_at": "2021-06-11",
+  "predicate": "schedule_A_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3481",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Phillips, Jean | $500.0 | Tran_ID INC136 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_460_2021-H1.xlsx period A Sch A Tran_ID INC136",
+  "subject": "committee:1416219",
+  "text": "Phillips, Jean | $500.0 | Tran_ID INC136 |",
+  "type": "fact",
+  "value": {
+   "date": "2021-06-11",
+   "grade": "PRIMARY",
+   "id": "EMNY-00679",
+   "object": "Phillips, Jean | $500.0 | Tran_ID INC136 |",
+   "predicate": "schedule_A_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_460_2021-H1.xlsx period A Sch A Tran_ID INC136",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:4f6ed0411a51b120de9c8086955dae88993488132bb865aa1f8e91c5e24c5dc1",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

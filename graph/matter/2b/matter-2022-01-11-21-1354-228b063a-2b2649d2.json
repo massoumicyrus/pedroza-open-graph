@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-01-11-21-1354-228b063a",
+ "type": "matter",
+ "name": "County Executive Officer requests approval of the Fiscal Year 2022-23 Budget Policies and Budget Calendar.",
+ "md": "graph/matter/2b/matter-2022-01-11-21-1354-228b063a-2b2649d2.md",
+ "json": "graph/matter/2b/matter-2022-01-11-21-1354-228b063a-2b2649d2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/2b/matter-2022-01-11-21-1354-228b063a-2b2649d2.json",
+ "aliases": [
+  "matter:2022-01-11-21-1354"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-01-11-21-1354-228b063a",
+  "kind": "matter",
+  "name": "County Executive Officer requests approval of the Fiscal Year 2022-23 Budget Policies and Budget Calendar.",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-01-11",
+   "file": "21-1354",
+   "merged_alias_ids": [
+    "matter:2022-01-11-21-1354"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=3605&GUID=C1FB83E4-E8F5-4CE7-AE1A-3C6C84EDB4C5"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15944",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:c649661737dc3b7532f915c29ecf6955f6ec4b3dd5d3c1a9ff0835071189975e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06281",
+     "name": "board_action_recorded",
+     "path": "graph/fact/fe/fact-r2evote-06281-fe9a8d2e.json",
+     "edge_id": "edge:d5c828b7b1dfc2f0efbd87cc247bd6f80d079b830bbbe003e5e71dccb839aef3",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06282",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/53/fact-r2evote-06282-53ba6dfa.json",
+     "edge_id": "edge:104dc92f451d10aeaadfae20a20d757036275969b071cab91119af19451ffaf4",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:aa19a3efddf28055f5936cd1a00b2faa0644cc83b676e03b5ea6c87b3a12325b",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:71560b89a5da23012d5f1522f36143b9fb79347fee01d6cf50b53ed3a9481d28",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

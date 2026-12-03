@@ -1,0 +1,82 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be50d8654f24a2",
+ "type": "source_content",
+ "name": "Source content c0e10c8930d7",
+ "md": "graph/source_content/6b/sha256-c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be5-6bafdc42.md",
+ "json": "graph/source_content/6b/sha256-c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be5-6bafdc42.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/6b/sha256-c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be5-6bafdc42.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be50d8654f24a2",
+  "name": "Source content c0e10c8930d7",
+  "provenance": [
+   {
+    "locator": "content/sha256:c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be50d8654f24a2",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "evidence_status": "verified_public_index",
+   "id": "fact:51219facf2194e23",
+   "locator": "Recorder row 2022-0002256",
+   "observed_at": "2026-11-11T04:32:13.802Z",
+   "predicate": "recorded_instrument",
+   "quote": "2022-0002256",
+   "source_date": "2022-02-02",
+   "source_ids": [
+    "doc:d7e818691be2838bb05923520a98bfab990fbe8564d44e06a3743647f483d553"
+   ],
+   "src": "https://services.napacounty.gov/OfficialRecords/Home/NameParcelDetails?NameLocator=699532478&Name=VINEDOS+AP+LLC&FromDate=05%2F01%2F2021&ToDate=02%2F28%2F2022",
+   "subject": "ENT-ORG-VINEDOS-AP-LLC",
+   "text": "Deed of trust 2022-0002256 is listed in the Recorder index. The party codes are index metadata.",
+   "type": "fact",
+   "value": {
+    "document_type": "Deed of trust",
+    "instrument": "2022-0002256",
+    "selected_indexed_party_codes": {
+     "Vinedos AP LLC": "O"
+    }
+   }
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:a7a9759273779bb677f9bc6f9d818f6528d605546ee24d6e50ac8cfcf70d433c",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:51219facf2194e23",
+     "name": "Deed of trust 2022-0002256 is listed in the Recorder index. The party codes are index metadata.",
+     "path": "graph/fact/29/fact-51219facf2194e23-29ceea51.json",
+     "edge_id": "edge:2c1c40f7bc233b5941b91c37beb7a16cc27728d5bf1a14d648036a73182c47ec",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:50e9cbe08c11f3367cf13d46a4a472c4c8d88832c53febe17b1d3c0e20f14f87",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

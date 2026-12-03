@@ -1,0 +1,130 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "media outlet:los-angeles-times",
+ "type": "media outlet",
+ "name": "Los Angeles Times",
+ "md": "graph/media_outlet/media-outlet-los-angeles-times-e1d0c0c9.md",
+ "json": "graph/media_outlet/media-outlet-los-angeles-times-e1d0c0c9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/media_outlet/media-outlet-los-angeles-times-e1d0c0c9.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "media outlet:los-angeles-times",
+  "kind": "media outlet",
+  "name": "Los Angeles Times",
+  "props": {
+   "appearances_stories": "2",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B2-116",
+     "B2-032",
+     "B2-115",
+     "B4-024",
+     "B4-025",
+     "B4-026",
+     "B4-029",
+     "B4-030",
+     "B4-031",
+     "B5-112"
+    ],
+    "degree_out": [
+     {
+      "name": "Patrick Soon-Shiong",
+      "rel": "owner",
+      "source_url": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-los-angeles-times"
+     },
+     {
+      "name": "Nant Capital",
+      "rel": "parent investment vehicle (via Los Angeles Times Communications LLC)",
+      "source_url": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-los-angeles-times"
+     },
+     {
+      "name": "California Times",
+      "rel": "publisher",
+      "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Times"
+     }
+    ],
+    "interests": [
+     {
+      "description": "Owned by Los Angeles Times Communications LLC (Nant Capital), Patrick Soon-Shiong's investment vehicle; bought from Tribune Publishing in 2018 for $500M plus $90M in assumed pension liabilities",
+      "source_url": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-los-angeles-times"
+     },
+     {
+      "description": "In July 2025 owner Patrick Soon-Shiong announced plans to take the paper public (Los Angeles Times Media Group); published by California Times",
+      "source_url": "https://en.wikipedia.org/wiki/Los_Angeles_Times"
+     }
+    ],
+    "links": [
+     {
+      "title": "Wikipedia: Los Angeles Times",
+      "type": "other",
+      "url": "https://en.wikipedia.org/wiki/Los_Angeles_Times"
+     },
+     {
+      "title": "Free Press: Who Owns the Los Angeles Times (Nant Capital)",
+      "type": "other",
+      "url": "https://www.freepress.net/who-owns-media/newspaper-publishing/who-owns-media-los-angeles-times"
+     }
+    ],
+    "searches": [
+     "Los Angeles Times ownership Patrick Soon-Shiong Nant Capital executive editor Terry Tang",
+     "Los Angeles Times latimes.com official about company Patrick Soon-Shiong owner"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:161",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "media outlet",
+  "visibility": "public"
+ },
+ "out": {
+  "owner": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Patrick Soon-Shiong",
+     "name": "Patrick Soon-Shiong",
+     "path": "graph/entity/patrick-soon-shiong-1e037423.json",
+     "edge_id": "edge:c4c44c910cd57985d97ef3d95ae91aa5c1bdba9476e2aa0482ae1c271a7f6329",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "parent investment vehicle (via Los Angeles Times Communications LLC)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Nant Capital",
+     "name": "Nant Capital",
+     "path": "graph/entity/nant-capital-27a055bd.json",
+     "edge_id": "edge:75107e4d688e4178445c8caee7b391d6e2347baad67cb2ace3406f2d659bc734",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "publisher": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "California Times",
+     "name": "California Times",
+     "path": "graph/entity/california-times-5e44c8df.json",
+     "edge_id": "edge:0fad429b77d7d15b57bc5ecd0b7317bd8d59e0b019392be141a3cf77a0ad282a",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

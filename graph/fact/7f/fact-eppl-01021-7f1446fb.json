@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01021",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/7f/fact-eppl-01021-7f1446fb.md",
+ "json": "graph/fact/7f/fact-eppl-01021-7f1446fb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7f/fact-eppl-01021-7f1446fb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01021",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9382",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "member_of -> American Canyon LLC",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:sandar-aye-ko rel=member_of dst=winery-subpoena:item-23",
+  "subject": "person:sandar-aye-ko",
+  "text": "member_of -> American Canyon LLC",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01021",
+   "object": "member_of -> American Canyon LLC",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:sandar-aye-ko rel=member_of dst=winery-subpoena:item-23",
+   "subject": "person:sandar-aye-ko"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:sandar-aye-ko",
+     "name": "Sandar Aye Ko",
+     "path": "graph/person/25/person-sandar-aye-ko-259bb934.json",
+     "edge_id": "edge:ea7237d4fbeb38510e36a2badf7fe6504b2cf0cd10d9b703644a6dde55c87550",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

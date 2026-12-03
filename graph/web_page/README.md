@@ -1,0 +1,136 @@
+# Type: web_page
+
+132 objects.
+
+- [2024 Board of Supervisors appointments](page-https-www-napacounty-gov-civicalerts-aspx-aid-501-arc-8-1a54cc3a.md) `page:https://www.napacounty.gov/CivicAlerts.aspx?AID=501&ARC=834`
+- [4th District Supervisor Recall Effort Fails](page-https-www-napacounty-gov-documentcenter-view-27966-news-59e53758.md) `page:https://www.napacounty.gov/DocumentCenter/View/27966/News-Release---4th-District-Supervisor-Recall-Effort-Fails---February-10-2023`
+- [A wealthy family’s plans for a Napa vineyard have exploded into controversy](page-https-www-sfchronicle-com-food-wine-article-walt-ranch-c865d3ea.md) `page:https://www.sfchronicle.com/food/wine/article/Walt-Ranch-Napa-vineyard-16949152.php/`
+- [ABAG-MTC Leaders Applaud Passage of New Infrastructure Bill](page-https-abag-ca-gov-news-abag-mtc-leaders-applaud-passage-ce37f75f.md) `page:https://abag.ca.gov/news/abag-mtc-leaders-applaud-passage-new-infrastructure-bill`
+- [Agriculture](page-https-www-waterboards-ca-gov-waterrights-5bf07326.md) `page:https://www.waterboards.ca.gov/waterrights/`
+- [Apify actor execution API](web-page-resource-apify-run-467e5d3a.md) `web_page:resource:apify-run`
+- [Apify Fast Website Content Crawler pricing](web-page-resource-apify-html-e14f12e1.md) `web_page:resource:apify-html`
+- [Apify Google Search Results Scraper pricing](web-page-resource-apify-search-13671fb0.md) `web_page:resource:apify-search`
+- [Apify PDF Text Extractor pricing](web-page-resource-apify-pdf-89fffda3.md) `web_page:resource:apify-pdf`
+- [Biography of Alfredo Pedroza, Napa's 4th District Supervisor](page-https-nvta-ca-gov-biography-of-alfredo-pedroza-napas-4t-8be03a1c.md) `page:https://nvta.ca.gov/biography-of-alfredo-pedroza-napas-4th-district-supervisor/`
+- [Biography of Alfredo Pedroza, Napa's 4th District Supervisor](source-nvta-biography-25a573b6.md) `source:nvta:biography`
+- [Board Members Past and Present](page-https-www-napacounty-gov-2049-board-members-past-and-pr-71da706f.md) `page:https://www.napacounty.gov/2049/Board-Members-Past-and-Present`
+- [Board Members, Past and Present](source-napa-past-members-91ac2eba.md) `source:napa:past-members`
+- [Board minutes: December 20, 2016](page-https-napa-granicus-com-minutesviewer-php-clip-id-3523-a1e7c83b.md) `page:https://napa.granicus.com/MinutesViewer.php?clip_id=3523&doc_id=858bebe8-c7ab-11e6-8893-00219ba2f017&view_id=2`
+- [Board minutes: January 10, 2017](page-https-napa-granicus-com-minutesviewer-php-clip-id-3540-e7be7839.md) `page:https://napa.granicus.com/MinutesViewer.php?clip_id=3540&view_id=3`
+- [Board minutes: January 6, 2015](page-https-napa-granicus-com-minutesviewer-php-clip-id-2855-ae23f831.md) `page:https://napa.granicus.com/MinutesViewer.php?clip_id=2855&view_id=3`
+- [Board welcomes new supervisors, January 2025](page-https-www-napacounty-gov-m-newsflash-home-detail-641-cf537a67.md) `page:https://www.napacounty.gov/m/NewsFlash/Home/Detail/641`
+- [Cal-Access](page-https-cal-access-sos-ca-gov-f0c2c15b.md) `page:https://cal-access.sos.ca.gov`
+- [California business records instructions](web-page-resource-ca-bizfile-docs-508eae61.md) `web_page:resource:ca-bizfile-docs`
+- [California FPPC disclosure and enforcement search instructions](web-page-resource-ca-fppc-90ee598e.md) `web_page:resource:ca-fppc`
+- [California Secretary of State bizfile](web-page-resource-ca-bizfile-de9b371e.md) `web_page:resource:ca-bizfile`
+- [California SOS bizfile](page-https-bizfileonline-sos-ca-gov-250c5f0e.md) `page:https://bizfileonline.sos.ca.gov`
+- [CalRecycle](page-https-calrecycle-ca-gov-0c38e9ea.md) `page:https://calrecycle.ca.gov`
+- [CalRecycle notice combining Napa Materials Diversion Facility permits](page-https-www2-calrecycle-ca-gov-publicnotices-details-1418-c854824b.md) `page:https://www2.calrecycle.ca.gov/PublicNotices/Details/1418`
+- [CampaignDocs eRetrieval: candidate-name search](page-https-www-southtechhosting-com-napacounty-campaigndocsw-6c252dd4.md) `page:https://www.southtechhosting.com/NapaCounty/CampaignDocsWebRetrieval/Search/SearchByCandidateName.aspx`
+- [CampaignDocs Napa](page-https-www-southtechhosting-com-napacounty-campaigndocsw-cfe75ede.md) `page:https://www.southtechhosting.com/NapaCounty/CampaignDocsWebRetrieval/`
+- [Candidate-panel / District 4 succession article (Pedroza term-limited context)](page-https-www-winebusiness-com-news-article-282177-0becf807.md) `page:https://www.winebusiness.com/news/article/282177`
+- [CDLAC allocation awards of May 23, 2007](page-https-www-treasurer-ca-gov-cdlac-programyear-2007-02-ma-8b8d9de1.md) `page:https://www.treasurer.ca.gov/cdlac/programyear/2007/02_May_23_Allocation_Meeting/01_Allocation_of_Awards.pdf`
+- [City Council staff report on vacancies](source-napa-city-staff-1136-2017-be664f65.md) `source:napa-city:staff-1136-2017`
+- [Commission re-elects Pedroza as chair](page-https-blog-bayareametro-gov-tags-public-napa-county-cal-09f4e0ab.md) `page:https://blog.bayareametro.gov/tags-public/napa-county-calif`
+- [Commission Re-elects Pedroza as Chair, Josefowitz as Vice Chair](source-mtc-2023-chair-9de1d6b7.md) `source:mtc:2023-chair`
+- [Contra Costa County Representative Sue Noack elected MTC chair](page-https-www-mtc-ca-gov-news-contra-costa-county-represent-d40d0327.md) `page:https://www.mtc.ca.gov/news/contra-costa-county-representative-sue-noack-elected-mtc-chair`
+- [Controversial Walt Ranch development vote delayed in Napa following protests](page-https-www-sfchronicle-com-food-wine-article-controversi-8f72cf5c.md) `page:https://www.sfchronicle.com/food/wine/article/Controversial-Walt-Ranch-development-vote-delayed-16969544.php`
+- [District 4](source-napa-district-4-8a8f90ed.md) `source:napa:district-4`
+- [District 4 transition](page-https-www-napacounty-gov-m-newsflash-home-detail-641-329132c7.md) `page:https://www.napacounty.gov/m/newsflash/home/detail/641`
+- [Earth Tone color palette story (Pedroza quoted)](page-https-www-winebusiness-com-news-article-227428-83a7f44e.md) `page:https://www.winebusiness.com/news/article/227428`
+- [Enforcement case search: Alfredo Pedroza](page-https-sfsearch-fppc-ca-gov-sfsearch-enfcases-search-cho-9617ec38.md) `page:https://sfsearch.fppc.ca.gov/sfsearch/EnfCases/Search?ChosenFilter=Respondent%20%2F%20Complainant&q=Alfredo%20Pedroza`
+- [Entities](page-https-apps-irs-gov-app-eos-ec8e5ff3.md) `page:https://apps.irs.gov/app/eos/`
+- [Entities](page-https-bizfileonline-sos-ca-gov-search-business-d6087c47.md) `page:https://bizfileonline.sos.ca.gov/search/business`
+- [FAA](page-https-www-faa-gov-a8580b53.md) `page:https://www.faa.gov`
+- [Fair Political Practices Commission decides to investigate Napa County Supervisor Pedroza](page-https-napavalleyregister-com-news-local-fair-political-52087edc.md) `page:https://napavalleyregister.com/news/local/fair-political-practices-commission-decides-to-investigate-napa-county-supervisor-pedroza/article_20c14cc4-886e-50e5-ac7e-1b1126e7b361.html`
+- [FBI raided Napa County Supervisor Alfredo Pedroza's Silverado Country Club home, records show](page-https-www-pressdemocrat-com-article-napa-fbi-raided-nap-f1b72d8a.md) `page:https://www.pressdemocrat.com/article/napa/fbi-raided-napa-county-supervisor-alfredo-pedrozas-home-records-show/`
+- [FDIC BankFind Suite](web-page-resource-fdic-bankfind-e1e364ec.md) `web_page:resource:fdic-bankfind`
+- [Finance](page-https-www-napacounty-gov-771-purchasing-9c00fab5.md) `page:https://www.napacounty.gov/771/Purchasing`
+- [Finance](page-https-www-usaspending-gov-a07acf74.md) `page:https://www.usaspending.gov/`
+- [FPPC](page-https-www-fppc-ca-gov-5718b8e1.md) `page:https://www.fppc.ca.gov`
+- [Governance](page-https-services-napacounty-gov-agendanet-898a696f.md) `page:https://services.napacounty.gov/AgendaNet/`
+- [Governance](page-https-www-napacity-gov-01e6309a.md) `page:https://www.napacity.gov/`
+- [Governance](page-https-www-napacounty-gov-1709-planning-division-08058d5f.md) `page:https://www.napacounty.gov/1709/Planning-Division`
+- [Governor Brown announces appointments, December 29, 2014](page-https-archive-gov-ca-gov-archive-gov39-2014-12-29-news1-e7570269.md) `page:https://archive.gov.ca.gov/archive/gov39/2014/12/29/news18824/index.html`
+- [Governor Brown announces appointments, February 6, 2015](page-https-archive-gov-ca-gov-archive-gov39-2015-02-06-news1-143b8f99.md) `page:https://archive.gov.ca.gov/archive/gov39/2015/02/06/news18855/index.html`
+- [Hensel West Wine (Napa Wine Project)](page-https-www-napawineproject-com-hensel-west-wine-9bd644bd.md) `page:https://www.napawineproject.com/hensel-west-wine/`
+- [Historic all-female Napa County Board of Supervisors take office](source-napa-2025-board-transition-74414217.md) `source:napa:2025-board-transition`
+- [Infrastructure](page-https-nvta-ca-gov-100ba868.md) `page:https://nvta.ca.gov/`
+- [Infrastructure](page-https-www-cde-ca-gov-9fdd7f43.md) `page:https://www.cde.ca.gov/`
+- [Infrastructure](page-https-www-faa-gov-airports-56cbb56e.md) `page:https://www.faa.gov/airports`
+- [Infrastructure](page-https-www2-calrecycle-ca-gov-solidwaste-site-search-33887762.md) `page:https://www2.calrecycle.ca.gov/SolidWaste/Site/Search`
+- [John F. Kennedy Park Master Plan](page-https-www-cityofnapa-org-documentcenter-view-3891-john-b6d9a193.md) `page:https://www.cityofnapa.org/DocumentCenter/View/3891/John-F-Kennedy-Park-Master-Plan-PDF`
+- [Joseph Phelps Vineyards: producer profile (Decanter)](page-https-www-decanter-com-premium-joseph-phelps-vineyards-ec72f2cd.md) `page:https://www.decanter.com/premium/joseph-phelps-vineyards-producer-profile-442440/`
+- [Justice](page-https-pacer-uscourts-gov-661e0a92.md) `page:https://pacer.uscourts.gov/`
+- [Justice](page-https-www-napa-courts-ca-gov-f2b2186b.md) `page:https://www.napa.courts.ca.gov/`
+- [Land Trust dedicates Osos Ridge Preserve](page-https-napalandtrust-org-2026-08-03-land-trust-of-napa-c-a5147c71.md) `page:https://napalandtrust.org/2026/08/03/land-trust-of-napa-county-dedicates-2300-acre-osos-ridge-preserve/`
+- [Land use](page-https-www-napacounty-gov-1717-property-map-information-a3c4248b.md) `page:https://www.napacounty.gov/1717/Property-Map-Information`
+- [Last Minute Glitch Delays Final Approval of Walt Ranch Vineyard Project in Napa Valley (Kerana Todorov)](page-https-www-winebusiness-com-news-article-255644-19d77ba6.md) `page:https://www.winebusiness.com/news/article/255644`
+- [Los Angeles Times](page-https-www-latimes-com-abbfd5ec.md) `page:https://www.latimes.com/`
+- [Make-Up Of Napa County's New Groundwater Sustainability Agency Questionned](page-https-www-winebusiness-com-news-article-224476-35f1392e.md) `page:https://www.winebusiness.com/news/article/224476`
+- [March 3, 2020 final certified results](page-https-www-napacounty-gov-documentcenter-view-16726-fina-01b09e5f.md) `page:https://www.napacounty.gov/DocumentCenter/View/16726/Final-Certified-Results-3-3-2020-PDF`
+- [Metropolitan Transportation Commission](page-https-mtc-ca-gov-b73f1b23.md) `page:https://mtc.ca.gov/`
+- [Mothers Know Best: Persistence Pays Off with Walt Ranch, Tasty Tacos (Christina Julian)](page-https-www-northbaybiz-com-2023-04-22-mothers-know-best-79cb3d2f.md) `page:https://www.northbaybiz.com/2023/04/22/mothers-know-best-persistence-pays-off-with-walt-ranch-tasty-tacos/comment-page-1/`
+- [Mount Veeder winery project withdrawal (Pedroza quoted)](page-https-www-winebusiness-com-news-article-202235-2378f1f7.md) `page:https://www.winebusiness.com/news/article/202235`
+- [MTC](page-https-mtc-ca-gov-26bb1f76.md) `page:https://mtc.ca.gov`
+- [MTC to Seek Legislature's Approval to Put Bay Area Transportation Measure on 2026 Ballot](page-https-mtc-ca-gov-news-mtc-seek-legislatures-approval-pu-644da1c7.md) `page:https://mtc.ca.gov/news/mtc-seek-legislatures-approval-put-bay-area-transportation-measure-2026-ballot`
+- [Muse Spark 1.3 Contributor](web-page-resource-muse-contributor-a09883c7.md) `web_page:resource:muse-contributor`
+- [Napa City CPRA](page-https-cityofnapaca-nextrequest-com-2962e8f7.md) `page:https://cityofnapaca.nextrequest.com`
+- [Napa County AAB reappointment agenda letter, File 23-1658](page-https-napa-legistar-com-view-ashx-guid-7d1c6310-49b9-47-117aacce.md) `page:https://napa.legistar.com/View.ashx?GUID=7D1C6310-49B9-47F5-A369-C5FCC5442805&ID=1008051&M=PA`
+- [Napa County AAB vacancy and successor agenda letter, File 24-760](page-https-napa-legistar-com-view-ashx-guid-14d535f7-82f3-4f-ea62bb8f.md) `page:https://napa.legistar.com/View.ashx?GUID=14D535F7-82F3-4F74-96E9-0DEC9A358AB2&ID=1127306&M=PA`
+- [Napa county AgendaNet](page-https-services-napacounty-gov-1c662527.md) `page:https://services.napacounty.gov`
+- [Napa County Board agenda letter introducing the Assessment Appeals Board](page-https-services-napacounty-gov-agendanetdocs-agendas-bos-093cf703.md) `page:https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/8-28-2018/9A.pdf`
+- [Napa County franchise Amendment 5 agenda record, File 26-1303](page-https-napa-legistar-com-legislationdetail-aspx-guid-eea-0717f7ef.md) `page:https://napa.legistar.com/LegislationDetail.aspx?GUID=EEAF96AA-45A4-4D39-992B-3EFFE0D6A503&ID=8144490`
+- [Napa county government](page-https-www-napacounty-gov-b2a57ff8.md) `page:https://www.napacounty.gov`
+- [Napa county Legistar](page-https-napa-legistar-com-1c6d472a.md) `page:https://napa.legistar.com`
+- [Napa County Legistar](web-page-resource-napa-legistar-87b24c15.md) `web_page:resource:napa-legistar`
+- [Napa County Preliminarily Endorses Walt Ranch](page-https-www-winebusiness-com-wbm-article-272497-cef672d8.md) `page:https://www.winebusiness.com/wbm/article/272497`
+- [Napa County Public Records Search & Request](web-page-resource-napa-cpra-ac5a5a8a.md) `web_page:resource:napa-cpra`
+- [Napa County STILL Needs Time to Evaluate Walt Ranch Vineyard Project (Kerana Todorov)](page-https-www-winebusiness-com-news-article-257991-ef7e0def.md) `page:https://www.winebusiness.com/news/article/257991`
+- [Napa County Supervisor Alfredo Pedroza elected Latino Caucus president](page-https-www-napacounty-gov-m-newsflash-archive-item-57-ar-13ccefe4.md) `page:https://www.napacounty.gov/m/newsflash/Archive/Item/57?arcId=91`
+- [Napa County Supervisor Alfredo Pedroza Elected MTC Chair](page-https-mtc-ca-gov-news-napa-county-supervisor-alfredo-pe-f2e21516.md) `page:https://mtc.ca.gov/news/napa-county-supervisor-alfredo-pedroza-elected-mtc-chair`
+- [Napa County Supervisor Alfredo Pedroza elected MTC chair](page-https-www-mtc-ca-gov-news-napa-county-supervisor-alfred-c7d207a5.md) `page:https://www.mtc.ca.gov/news/napa-county-supervisor-alfredo-pedroza-elected-mtc-chair`
+- [Napa County Supervisor Alfredo Pedroza Elected MTC Chair](source-mtc-2021-chair-a81b9efc.md) `source:mtc:2021-chair`
+- [Napa County Supervisor Alfredo Pedroza Elected MTC Chairman](page-https-blog-bayareametro-gov-posts-napa-county-superviso-efb2d10c.md) `page:https://blog.bayareametro.gov/posts/napa-county-supervisor-alfredo-pedroza-elected-mtc-chairman`
+- [Napa County Supervisor Alfredo Pedroza won't face recall](page-https-napavalleyregister-com-news-local-govt-and-politi-337271bf.md) `page:https://napavalleyregister.com/news/local/govt-and-politics/napa-county-supervisor-alfredo-pedroza-wont-face-recall/article_450c2c38-a8cb-11ed-a17c-7716a748a211.html`
+- [Napa County Supervisor Pedroza withdraws from state Senate race](page-https-napavalleyregister-com-news-local-napa-county-sup-4d35222f.md) `page:https://napavalleyregister.com/news/local/napa-county-supervisor-pedroza-withdraws-from-state-senate-race/article_6483db02-e93e-11ed-8e40-4722aa5e0ead.html`
+- [Napa Landfill Likely Dumped (W. Blake Gray)](page-https-www-wine-searcher-com-m-2024-09-napa-landfill-lik-76b10f1c.md) `page:https://www.wine-searcher.com/m/2024/09/napa-landfill-likely-dumped`
+- [Napa Superior Court](page-https-www-napa-courts-ca-gov-91a78611.md) `page:https://www.napa.courts.ca.gov`
+- [Napa Supervisor Pedroza defended and criticized amid Vinedos matter](page-https-napavalleyregister-com-news-loctal-napa-superviso-adf8c483.md) `page:https://napavalleyregister.com/news/loctal/napa-supervisor-pedroza-defended-and-criticized-amid-vinedos-matter/article_e09267c3-ac48-5ee6-af48-36201fc44ffa.html`
+- [Napa Valley Register](page-https-napavalleyregister-com-284fce5c.md) `page:https://napavalleyregister.com/`
+- [NVWMA operator Agreement 07-03 amendment, File 25-1403](page-https-napa-legistar-com-legislationdetail-aspx-guid-783-3739a73c.md) `page:https://napa.legistar.com/LegislationDetail.aspx?GUID=78359870-40D4-4C43-85B6-55FD54693766&ID=7744550`
+- [OpenRouter chat completions API](web-page-resource-muse-api-72440e63.md) `web_page:resource:muse-api`
+- [Pedroza reappointed chair of CSAC Administration of Justice Policy Committee](page-https-www-napacounty-gov-civicalerts-aspx-aid-70-arc-90-90876e5a.md) `page:https://www.napacounty.gov/CivicAlerts.aspx?AID=70&ARC=90`
+- [People](page-https-cal-access-sos-ca-gov-03d2be22.md) `page:https://cal-access.sos.ca.gov/`
+- [People](page-https-publicpay-ca-gov-f196eaf8.md) `page:https://publicpay.ca.gov/`
+- [Politics](page-https-form700search-fppc-ca-gov-27cb1248.md) `page:https://form700search.fppc.ca.gov/`
+- [Politics](page-https-www-napacounty-gov-405-campaign-statements-d4aa6b89.md) `page:https://www.napacounty.gov/405/Campaign-Statements`
+- [Power Search](page-https-powersearch-sos-ca-gov-2354e1db.md) `page:https://powersearch.sos.ca.gov`
+- [Property](page-https-services-napacounty-gov-filedmapsearch-be52b871.md) `page:https://services.napacounty.gov/FiledMapSearch`
+- [Property](page-https-services-napacounty-gov-officialrecords-083c00ae.md) `page:https://services.napacounty.gov/OfficialRecords`
+- [Property](page-https-www-napacounty-gov-982588c3.md) `page:https://www.napacounty.gov/`
+- [Property](page-https-www-napacounty-gov-1196-geographic-information-sy-0f067ff1.md) `page:https://www.napacounty.gov/1196/Geographic-Information-Systems-GIS`
+- [ProPublica Nonprofit Explorer](page-https-projects-propublica-org-nonprofits-9d4ead78.md) `page:https://projects.propublica.org/nonprofits/`
+- [Regulation](page-https-echo-epa-gov-4bc70bd2.md) `page:https://echo.epa.gov/`
+- [Regulation](page-https-www-abc-ca-gov-licensing-license-lookup-b1457d6a.md) `page:https://www.abc.ca.gov/licensing/license-lookup/`
+- [SAM.gov](page-https-sam-gov-13db84ce.md) `page:https://sam.gov`
+- [SEC EDGAR](page-https-www-sec-gov-edgar-search-3c0cdbcc.md) `page:https://www.sec.gov/edgar/search/`
+- [Secretive FBI probe seeks records on premier Napa Valley wineries](page-https-www-latimes-com-california-story-2024-03-20-secre-0b6a1482.md) `page:https://www.latimes.com/california/story/2024-03-20/secretive-fbi-probe-seeks-records-on-premier-napa-valley-wineries`
+- [Select Committee eyes consensus on Bay Area transportation priorities](page-https-mtc-ca-gov-news-select-committee-eyes-consensus-b-36fb47aa.md) `page:https://mtc.ca.gov/news/select-committee-eyes-consensus-bay-area-transportation-priorities`
+- [SRC-AGENDACENTER](page-https-www-napacounty-gov-agendacenter-ee5c105f.md) `page:https://www.napacounty.gov/AgendaCenter`
+- [SRC-LEGISTAR-BODIES](page-https-webapi-legistar-com-v1-napa-bodies-8f2f05f0.md) `page:https://webapi.legistar.com/v1/napa/bodies`
+- [SRC-LEGISTAR-EVENTITEMS-VOTES](page-https-webapi-legistar-com-v1-napa-events-id-eventitems-5e221133.md) `page:https://webapi.legistar.com/v1/napa/events/{id}/eventitems`
+- [SRC-LEGISTAR-EVENTS](page-https-webapi-legistar-com-v1-napa-events-a6e8efe0.md) `page:https://webapi.legistar.com/v1/napa/events`
+- [SRC-LEGISTAR-MATTERS](page-https-webapi-legistar-com-v1-napa-matters-8dc54460.md) `page:https://webapi.legistar.com/v1/napa/matters`
+- [SRC-SOS-BIZFILE](page-https-bizfile-sos-ca-gov-9017cfe7.md) `page:https://bizfile.sos.ca.gov`
+- [Statement on withdrawal of regional housing bond measure](page-https-mtc-ca-gov-news-bahfa-abag-leaders-issue-statemen-fe6c727d.md) `page:https://mtc.ca.gov/news/bahfa-abag-leaders-issue-statement-withdrawal-housing-bond-measure-november-ballot`
+- [Tangled web of connections in DOJ's investigation in Napa (Phil Barber)](page-https-www-pressdemocrat-com-article-napa-tangled-web-of-ef916374.md) `page:https://www.pressdemocrat.com/article/napa/tangled-web-of-connections-in-dojs-investigation-in-napa/`
+- [The FBI is seeking documents on some of Napa’s most famous wineries](page-https-www-sfchronicle-com-food-wine-article-napa-fbi-su-d91a7442.md) `page:https://www.sfchronicle.com/food/wine/article/napa-fbi-subpoena-records-18665856.php`
+- [The Month in Numbers: October 2024](page-https-www-northbaybiz-com-2024-11-04-the-month-in-numbe-ee559af5.md) `page:https://www.northbaybiz.com/2024/11/04/the-month-in-numbers-october-2024/`
+- [The Other Side of the Walt Ranch Controversy (Igor Sill, opinion)](page-https-www-winebusiness-com-news-article-256048-3e797e23.md) `page:https://www.winebusiness.com/news/article/256048`
+- [The Press Democrat](page-https-www-pressdemocrat-com-21353c4d.md) `page:https://www.pressdemocrat.com/`
+- [The Worth of Work](page-https-www-northbaybiz-com-2017-01-04-the-worth-of-work-de520e0d.md) `page:https://www.northbaybiz.com/2017/01/04/the-worth-of-work/`
+- [U.S. Department of Justice seeks Napa County records on airport, Clover Flat landfill, Vinedos](page-https-napavalleyregister-com-news-local-federal-investi-dbf320e5.md) `page:https://napavalleyregister.com/news/local/federal-investigation-napa-county-alfredo-pedroza-airport-clover-flat/article_6755e434-c6e6-11ee-a217-0fc84d0c8326.html`
+- [USASpending](page-https-www-usaspending-gov-5d5aefa0.md) `page:https://www.usaspending.gov`
+- [UVWMA public franchise agreements and resolutions](page-https-www-napacounty-gov-1534-upper-valley-waste-manage-1a3ebab8.md) `page:https://www.napacounty.gov/1534/Upper-Valley-Waste-Management-Agency`
+- [Waste management agency subpoenaed in Napa County probe (Phil Barber)](page-https-www-pressdemocrat-com-article-news-wastemanagemen-ed86c255.md) `page:https://www.pressdemocrat.com/article/news/wastemanagementagencysubpoenaedinnapacountyprobe/`

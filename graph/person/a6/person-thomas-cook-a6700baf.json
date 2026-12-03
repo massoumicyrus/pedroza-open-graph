@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:thomas-cook",
+ "type": "person",
+ "name": "Thomas Cook",
+ "md": "graph/person/a6/person-thomas-cook-a6700baf.md",
+ "json": "graph/person/a6/person-thomas-cook-a6700baf.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/a6/person-thomas-cook-a6700baf.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:thomas-cook",
+  "kind": "person",
+  "name": "Thomas Cook",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9899",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:amr",
+     "name": "AMR Holdings, Inc. / American Medical Response West",
+     "path": "graph/organization/e1/org-amr-e1e961e4.json",
+     "edge_id": "edge:6d4ff6816eb387f652d432974659c233075e8e8e98db1082d0335e5c3bd8598a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01106",
+     "name": "officer_of",
+     "path": "graph/fact/56/fact-eppl-01106-56812e6d.json",
+     "edge_id": "edge:4a1f6803d1d4c84359de309d5e813e03fe346c48e4f7f604efd7f48957857212",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01107",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/af/fact-eppl-01107-af222623.json",
+     "edge_id": "edge:bbb84aaaae93fb4cd05055334ae42558a7b508fca67e562773a6cf17e742898d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1396",
+     "name": "officer_of",
+     "path": "graph/fact/47/fact-f-s1396-4783fd2d.json",
+     "edge_id": "edge:49796b159d766fa2f7cde7d82f195591fd082a8643c96ec531bc97f95098e2d3",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

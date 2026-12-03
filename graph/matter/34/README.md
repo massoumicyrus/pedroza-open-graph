@@ -1,0 +1,43 @@
+# matter, group 34
+
+39 objects.
+
+- [10:20 AM](matter-2019-05-07-9c-f9baa1bd-3421418d.md) `matter:2019-05-07-9c-f9baa1bd`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2017-12-05-9c-9132dfcd-3451ffea.md) `matter:2017-12-05-9c-9132dfcd`
+- [9:30 AM PUBLIC HEARING Director of Public Works recommends the following actions regarding Measure T funding: Conduct a public hearing and; Adoption of a resolu](matter-2018-09-11-9c-7a6f2d49-340b55fe.md) `matter:2018-09-11-9c-7a6f2d49`
+- [Agricultural Commissioner/Sealer of Weights & Measures requests approval of and authorization for the](matter-2016-03-22-6f-d1f658ab-34634960.md) `matter:2016-03-22-6f-d1f658ab`
+- [Approval of City Council Minutes](matter-2013-10-15-hist-9502-94b2488d-3452d973.md) `matter:2013-10-15-hist-9502-94b2488d`
+- [Approve a Budget Amendment increasing Courthouse Construction Fund appropriation to remit excess collections to the State. (Fiscal Impact: net zero; Courthouse ](matter-2024-06-04-24-593-4b5e7584-34db5242.md) `matter:2024-06-04-24-593-4b5e7584`
+- [Approve and authorize creation of Capital Improvement Project 25016 for the “2026 Bridge Preventive Maintenance Project,” RDS 26-02 and approve a Budget Amendme](matter-2024-12-17-24-1908-07285935-34054305.md) `matter:2024-12-17-24-1908-07285935`
+- [Auditor-Controller requests authorization to process Budget Adjustment No. ACO005 in order to facilitate payments for payroll expenses incurred in fiscal year 2](matter-2021-07-20-21-636-f7b7379e-34621dbd.md) `matter:2021-07-20-21-636-f7b7379e`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes)](matter-2015-12-15-9a-8a537e79-348e8185.md) `matter:2015-12-15-9a-8a537e79`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2). (2 Cases)](matter-2022-01-25-22-231-a7324fa5-34322d1a.md) `matter:2022-01-25-22-231-a7324fa5`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APN 044-314-007 Negotiating Party: Richard Thomasser, Flood District Mana](matter-2024-10-22-24-1663-9361b6ac-34236b68.md) `matter:2024-10-22-24-1663-9361b6ac`
+- [CONSENT ITEMS](matter-2022-04-19-x-4fcbf496-3410c8ec.md) `matter:2022-04-19-x-4fcbf496`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No.](matter-2015-10-06-6b-32fe9ee5-3471f34c.md) `matter:2015-10-06-6b-32fe9ee5`
+- [Director of Housing & Homeless Services requests the Board of Supervisors adopt a Resolution reserving $1,550,000 from the Affordable Housing Fund to assist Jam](matter-2023-12-05-23-1942-52d6758d-347611ca.md) `matter:2023-12-05-23-1942-52d6758d`
+- [Director of Public Works requests the following: 1. Approval of and authorization for the Chair to sign a Funding Agreement with Napa County Regional Park and O](matter-2015-08-25-6s-c02da71f-346da7a2.md) `matter:2015-08-25-6s-c02da71f`
+- [District Engineer requests the following actions regarding the Woodhaven Court Sewer Lift Station Replacement Project (4/5 vote required): 1. Approval of a waiv](matter-2023-11-07-23-1796-e89c6d23-3460b563.md) `matter:2023-11-07-23-1796-e89c6d23`
+- [Escheatment of Unclaimed Funds](matter-2014-07-22-hist-10980-f36979cd-34bc28b2.md) `matter:2014-07-22-hist-10980-f36979cd`
+- [INSURANCE DISCUSSION AND REQUESTED ACTION: Approval and acceptance of the Agency's proposed insurance coverage.](matter-2023-06-26-23-1139-8c846c6d-34e2dc99.md) `matter:2023-06-26-23-1139-8c846c6d`
+- [matter:2015-04-14-9B](matter-2015-04-14-9b-3479b766.md) `matter:2015-04-14-9B`
+- [matter:2015-05-05-6l-046b352d](matter-2015-05-05-6l-046b352d-343ca970.md) `matter:2015-05-05-6l-046b352d`
+- [matter:2017-06-20-6V](matter-2017-06-20-6v-34243320.md) `matter:2017-06-20-6V`
+- [matter:2017-08-15-6S](matter-2017-08-15-6s-34f6bf73.md) `matter:2017-08-15-6S`
+- [matter:2017-09-12-6Z](matter-2017-09-12-6z-34785ba1.md) `matter:2017-09-12-6Z`
+- [matter:2018-01-23-6M](matter-2018-01-23-6m-348275a0.md) `matter:2018-01-23-6M`
+- [matter:2019-03-26-6F](matter-2019-03-26-6f-34cd394a.md) `matter:2019-03-26-6F`
+- [matter:2019-05-07-6K](matter-2019-05-07-6k-34f7eb2a.md) `matter:2019-05-07-6K`
+- [matter:2019-07-23-9B](matter-2019-07-23-9b-343bbdde.md) `matter:2019-07-23-9B`
+- [matter:2020-05-05-6d-b2b2d742](matter-2020-05-05-6d-b2b2d742-3441e445.md) `matter:2020-05-05-6d-b2b2d742`
+- [matter:2023-06-06-23-0879-d33d769d](matter-2023-06-06-23-0879-d33d769d-34d49946.md) `matter:2023-06-06-23-0879-d33d769d`
+- [matter:2023-06-13-23-0766-fd800fab](matter-2023-06-13-23-0766-fd800fab-3491c071.md) `matter:2023-06-13-23-0766-fd800fab`
+- [matter:2023-08-15-23-1418-41a762bb](matter-2023-08-15-23-1418-41a762bb-3428c2e2.md) `matter:2023-08-15-23-1418-41a762bb`
+- [matter:2024-09-10-24-1530](matter-2024-09-10-24-1530-3480239a.md) `matter:2024-09-10-24-1530`
+- [matter:2024-11-12-24-1837](matter-2024-11-12-24-1837-3469172f.md) `matter:2024-11-12-24-1837`
+- [matter:2024-12-03-24-1996-009de409](matter-2024-12-03-24-1996-009de409-34aacd6a.md) `matter:2024-12-03-24-1996-009de409`
+- [matter:2026-03-24-26-405](matter-2026-03-24-26-405-34bf4949.md) `matter:2026-03-24-26-405`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: Fire Administrator](matter-2023-10-10-23-1698-30ec80bf-34842fca.md) `matter:2023-10-10-23-1698-30ec80bf`
+- [PUBLIC HEARING: APPROVAL OF THE 2022/2023 FISCAL YEAR BUDGET REQUESTED ACTION: Staff requests approval and adoption of Agency Resolution No. 22-05 adopting the ](matter-2022-06-27-22-1305-49aa9184-34b775a9.md) `matter:2022-06-27-22-1305-49aa9184`
+- [Resolution Authorizing a Loan Application to Safe Drinking Water State Revolving Fund for Construction of the Dwyer Road Pump Station](matter-2014-03-18-hist-10294-d2f0d50d-34d2b363.md) `matter:2014-03-18-hist-10294-d2f0d50d`
+- [WorkforceNapa Overview and Update](matter-2013-07-23-hist-8800-07396279-34a9413b.md) `matter:2013-07-23-hist-8800-07396279`

@@ -1,0 +1,15 @@
+# source_content, group c3
+
+11 objects.
+
+- [Create a ledger of retention, performance bonds, milestone payments and final acceptance where public](sha256-7555d8d5eb5b997d16fe762f405db07ecb82482051de984fed6ec-c337323a.md) `sha256:7555d8d5eb5b997d16fe762f405db07ecb82482051de984fed6ecbda6b717a0b`
+- [Resolve every unresolved Vinedos instrument-number mismatch and recording date](sha256-8e11e02aa1cbc3330b8e5d0cc5f9fa4c7c283dcd5225f52afca7b-c3816557.md) `sha256:8e11e02aa1cbc3330b8e5d0cc5f9fa4c7c283dcd5225f52afca7b9201d165b52`
+- [Source content 0942766172e3](sha256-0942766172e328b091331af1de2df8fdbd928cc2a0adae9da0f5b-c3ff5e37.md) `sha256:0942766172e328b091331af1de2df8fdbd928cc2a0adae9da0f5ba019a417a28`
+- [Source content 3894f1dfa0f9](sha256-3894f1dfa0f9a9d29732211897114ef402fcca02cfcd5767e3499-c3f91962.md) `sha256:3894f1dfa0f9a9d29732211897114ef402fcca02cfcd5767e3499c45d0006ebc`
+- [Source content 796747266914](sha256-7967472669146dc3b7c16aa0c09440599598cd9862fad62fe755d-c344cb70.md) `sha256:7967472669146dc3b7c16aa0c09440599598cd9862fad62fe755d04e5fa394ea`
+- [Source content abe1b173eaab](sha256-abe1b173eaab1fb9bc5669bf852a91a29860069cd143ef3a932fd-c3e664b9.md) `sha256:abe1b173eaab1fb9bc5669bf852a91a29860069cd143ef3a932fd66755a64dd1`
+- [Source content b154a68a70e2](sha256-b154a68a70e2719714af5294cf9850a53f54a1952548e9405eba5-c3d85f2e.md) `sha256:b154a68a70e2719714af5294cf9850a53f54a1952548e9405eba507853f8888e`
+- [Source content d66deeec1e49](sha256-d66deeec1e49a737dda13ac6a51a1e3771f82aece4dab28a7b2d5-c32eeced.md) `sha256:d66deeec1e49a737dda13ac6a51a1e3771f82aece4dab28a7b2d5737fdca87b4`
+- [Source content d8cbd059cc22](sha256-d8cbd059cc22740a5ae5052c3d718dc03254ecfeeb6cf8b1331ca-c39e47c7.md) `sha256:d8cbd059cc22740a5ae5052c3d718dc03254ecfeeb6cf8b1331cae2d45df4fea`
+- [Source content e8e8548b051c](sha256-e8e8548b051ccf781982b74747c64665ca6d5097d2e0468216bb0-c37af925.md) `sha256:e8e8548b051ccf781982b74747c64665ca6d5097d2e0468216bb09d0f4afd3fa`
+- [SRC-AGENDACENTER](sha256-6d5e97ef85b8d3c1a118ca0a629bd90959b227fe3322a0a3428bd-c316470d.md) `sha256:6d5e97ef85b8d3c1a118ca0a629bd90959b227fe3322a0a3428bd15ed1b4f633`

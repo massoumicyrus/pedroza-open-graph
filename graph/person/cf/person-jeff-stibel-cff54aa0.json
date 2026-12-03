@@ -1,0 +1,95 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:jeff-stibel",
+ "type": "person",
+ "name": "Jeff Stibel",
+ "md": "graph/person/cf/person-jeff-stibel-cff54aa0.md",
+ "json": "graph/person/cf/person-jeff-stibel-cff54aa0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/cf/person-jeff-stibel-cff54aa0.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:jeff-stibel",
+  "kind": "person",
+  "name": "Jeff Stibel",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10003",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:legalzoom-uscai",
+     "name": "LegalZoom / United States Corporation Agents, Inc.",
+     "path": "graph/organization/21/org-legalzoom-uscai-210aac41.json",
+     "edge_id": "edge:119dc0ba5465748df58112daaf95c7791cf2f6583aaff811cc4e50fabfe55ff5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "org:united-states-corporation-agents-inc",
+     "name": "United States Corporation Agents, Inc.",
+     "path": "graph/organization/68/org-united-states-corporation-agents-inc-68084523.json",
+     "edge_id": "edge:d38eab9a362e5b0506e9240819c09b9ad202f103502931a3b5a44cf653a7ec5e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01363",
+     "name": "officer_of",
+     "path": "graph/fact/c2/fact-eppl-01363-c24bcf8f.json",
+     "edge_id": "edge:cbe37e97de2210cc87094b133f78b4b6c7c1b07a49d8965a2cb801dc0e2ca5cd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01364",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/ab/fact-eppl-01364-ab53d834.json",
+     "edge_id": "edge:b58c91ddf6fa9ba3f98959defe9e726eab7223ef7a930510afbfa166902af6cd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01365",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/2c/fact-eppl-01365-2ce57948.json",
+     "edge_id": "edge:0b76517b050724bb203d18ec8fb9361c8320154e9c60ae94bc592b719f14f284",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2008",
+     "name": "officer_of",
+     "path": "graph/fact/79/fact-f-s2008-79302a5a.json",
+     "edge_id": "edge:868e1ec3697b7bb4cf9b512f5fda1a470304efbf9b9ac4d6f27ec0c756a9291f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2520",
+     "name": "officer_of",
+     "path": "graph/fact/2f/fact-f-s2520-2f4abacc.json",
+     "edge_id": "edge:c8ecbd12e3f9fe80127aa046f0bea3e2c910029ffbcb025fb110272b504b3d05",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

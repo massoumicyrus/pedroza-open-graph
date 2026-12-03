@@ -1,0 +1,78 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:88e514dd1fdb225954bc00b89fa6fab22f4e450ebb77c64291449597489b6f29",
+ "type": "source_content",
+ "name": "Verification receipt — Pedroza AT-06 (T-0373), worker pedroza-tasks-05",
+ "md": "graph/source_content/fe/sha256-88e514dd1fdb225954bc00b89fa6fab22f4e450ebb77c64291449-fe2b5b15.md",
+ "json": "graph/source_content/fe/sha256-88e514dd1fdb225954bc00b89fa6fab22f4e450ebb77c64291449-fe2b5b15.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/fe/sha256-88e514dd1fdb225954bc00b89fa6fab22f4e450ebb77c64291449-fe2b5b15.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:88e514dd1fdb225954bc00b89fa6fab22f4e450ebb77c64291449597489b6f29",
+  "name": "Verification receipt — Pedroza AT-06 (T-0373), worker pedroza-tasks-05",
+  "provenance": [
+   {
+    "locator": "content/sha256:88e514dd1fdb225954bc00b89fa6fab22f4e450ebb77c64291449597489b6f29",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "body": [],
+   "created": "2026-11-11T07:23:01.950Z",
+   "facts": {
+    "check": "Claimed T-0373 via POST /api/tasks/T-0373/take (taken_by pedroza-tasks-05 verified on re-read); merged AT-06 timeline fact records and edges into pedroza-protocol via CAS PATCH (publication version 6, hash fd2dc62b9b45ffa93b601b406bb887d20945b312f8bc0aeabf12a9b54c9fe19b) and verified the records persisted on re-read; filed evidence at graph/inbox/at-06 (23 facts, 131 edges, 9 objects).",
+    "ok": true,
+    "state": "done",
+    "status": "done",
+    "task_id": "T-0373",
+    "work_id": "AT-06",
+    "worker_id": "pedroza-tasks-05"
+   },
+   "hash": "f55493762ffbb73210dee49b57288ce3bd57f7129a5c18694a7585f3769830d0",
+   "kind": "receipt",
+   "listed": false,
+   "schema": "jarticle/1",
+   "slug": "receipt-pedroza-at-06-t-0373",
+   "sources": [],
+   "status": "published",
+   "summary": "Stored verification receipt for native task T-0373 (Pedroza AT-06 Timeline Alignment Engine): the claimed task's evidence was filed and the timeline records were merged into the Pedroza Protocol publication and read back.",
+   "title": "Verification receipt — Pedroza AT-06 (T-0373), worker pedroza-tasks-05",
+   "type": "article",
+   "updated": "2026-11-11T07:23:01.950Z",
+   "version": 1,
+   "visibility": "private"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:7a6c59c973ad4bea852242d5696db0f5d893ff36f54e85551cb567b717a7a817",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "receipt:build:pedroza-at-06-t-0373",
+     "name": "Verification receipt — Pedroza AT-06 (T-0373), worker pedroza-tasks-05",
+     "path": "graph/task_receipt/receipt-build-pedroza-at-06-t-0373-c0ec0d4f.json",
+     "edge_id": "edge:b2e99576dc8426ecc09aaf8f746feff950b6dc6c65019eab8c982380f72fef92",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

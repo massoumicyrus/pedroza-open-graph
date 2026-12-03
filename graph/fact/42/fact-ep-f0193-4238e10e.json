@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0193",
+ "type": "fact",
+ "name": "press_story_published",
+ "md": "graph/fact/42/fact-ep-f0193-4238e10e.md",
+ "json": "graph/fact/42/fact-ep-f0193-4238e10e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/42/fact-ep-f0193-4238e10e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0193",
+  "name": "press_story_published",
+  "observed_at": "2024-06-15",
+  "predicate": "press_story_published",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10363",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "North Bay Bohemian published 'Notorious Napa Valley Landfill Gets International Press' (2024-06-15)",
+  "src": "https://bohemian.com/notorious-napa-valley-landfill-gets-international-press/ | MASTER-stories.tsv S127; Topic: On the Guardian's Clover Flat piece and the landfill's notoriety",
+  "subject": "facility:clover-flat-landfill",
+  "text": "North Bay Bohemian published 'Notorious Napa Valley Landfill Gets International Press' (2024-06-15)",
+  "type": "fact",
+  "value": {
+   "date": "2024-06-15",
+   "grade": "SOURCED",
+   "id": "EP-F0193",
+   "object": "North Bay Bohemian published 'Notorious Napa Valley Landfill Gets International Press' (2024-06-15)",
+   "predicate": "press_story_published",
+   "source": "https://bohemian.com/notorious-napa-valley-landfill-gets-international-press/ | MASTER-stories.tsv S127; Topic: On the Guardian's Clover Flat piece and the landfill's notoriety",
+   "subject": "facility:clover-flat-landfill"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "facility:clover-flat-landfill",
+     "name": "Clover Flat Landfill",
+     "path": "graph/facility/facility-clover-flat-landfill-9291ec23.json",
+     "edge_id": "edge:744a3e88e841d98a35b65edba8a63263f96c152c9ab0fb0963dfe34a240a722f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

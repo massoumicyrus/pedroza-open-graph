@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01412",
+ "type": "fact",
+ "name": "schedule_A_line",
+ "md": "graph/fact/08/fact-emny-01412-086f3ad8.md",
+ "json": "graph/fact/08/fact-emny-01412-086f3ad8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/08/fact-emny-01412-086f3ad8.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01412",
+  "name": "schedule_A_line",
+  "observed_at": "2022-02-16",
+  "predicate": "schedule_A_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4214",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Villa Amorosa, Inc. and V. Sattui Vineyards, Inc. (Control Group) | $1000.0 | Tran_ID INC171 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | farm-bureau_460_2022-0101-0423.xlsx period Villa Amorosa, Inc. and V. Sattui Vineyards, Inc. (Control Group) Sch A Tran_ID INC171",
+  "subject": "committee:1416219",
+  "text": "Villa Amorosa, Inc. and V. Sattui Vineyards, Inc. (Control Group) | $1000.0 | Tran_ID INC171 |",
+  "type": "fact",
+  "value": {
+   "date": "2022-02-16",
+   "grade": "PRIMARY",
+   "id": "EMNY-01412",
+   "object": "Villa Amorosa, Inc. and V. Sattui Vineyards, Inc. (Control Group) | $1000.0 | Tran_ID INC171 |",
+   "predicate": "schedule_A_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | farm-bureau_460_2022-0101-0423.xlsx period Villa Amorosa, Inc. and V. Sattui Vineyards, Inc. (Control Group) Sch A Tran_ID INC171",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:abe0cd0515202b78998be01c90bb077ae956e9c4a37aaf1a601cd1a759cc0a2c",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

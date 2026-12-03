@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0954",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/53/fact-eorg-0954-539feba6.md",
+ "json": "graph/fact/53/fact-eorg-0954-539feba6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/53/fact-eorg-0954-539feba6.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0954",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5564",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "3216 VICHY AVE, NAPA, CA, 94558",
+  "src": "https://www.bizapedia.com/napa-county-recycling-waste-services-llc.html | objects.jsonl id=company:ncrws props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:ncrws",
+  "text": "3216 VICHY AVE, NAPA, CA, 94558",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0954",
+   "object": "3216 VICHY AVE, NAPA, CA, 94558",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/napa-county-recycling-waste-services-llc.html | objects.jsonl id=company:ncrws props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:ncrws"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:ncrws",
+     "name": "Napa County Recycling & Waste Services LLC (NCRWS)",
+     "path": "graph/company/company-ncrws-1e1d954e.json",
+     "edge_id": "edge:9e3a5fdde2110cf18bed73f7d0994227ce75020f09229884d3d65a4450db57ee",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

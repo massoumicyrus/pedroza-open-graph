@@ -1,0 +1,12 @@
+# source_content, group bd
+
+8 objects.
+
+- [Find payments made by campaign to professional consultants who also worked for governmental beneficiaries](sha256-b6551ff938f916398e12ba3c18dd921522f4adceb6f4ae419db45-bdd40231.md) `sha256:b6551ff938f916398e12ba3c18dd921522f4adceb6f4ae419db45defdbb67f01`
+- [Meyers Nave agreement 170640B actual disbursements and public approvals](sha256-39a626d7f0bcd4489012fee2de03a41de91314dd65517c7448df3-bd7c0a48.md) `sha256:39a626d7f0bcd4489012fee2de03a41de91314dd65517c7448df3a1d442f9ab2`
+- [Source content 69dc86ac2ddd](sha256-69dc86ac2ddd13577ad94475c9bb1a4e4f7288ffd16a4272de635-bd7f3dd5.md) `sha256:69dc86ac2ddd13577ad94475c9bb1a4e4f7288ffd16a4272de6358302b78f306`
+- [Source content 8af1d57c43c8](sha256-8af1d57c43c8c8851e78612d24323ee5a399983d349cdde75e5b5-bdf7bc5e.md) `sha256:8af1d57c43c8c8851e78612d24323ee5a399983d349cdde75e5b57a07f39ae73`
+- [Source content 8b5fbc71c8a6](sha256-8b5fbc71c8a6e12f7f44c5996291b6b56fb3a9ab630a301867c92-bdfa015e.md) `sha256:8b5fbc71c8a6e12f7f44c5996291b6b56fb3a9ab630a301867c92301693f69e5`
+- [Source content a397cffb6cb3](sha256-a397cffb6cb37e4c4a9e9873738992cdb38275b9ef6959f45c10f-bd61418b.md) `sha256:a397cffb6cb37e4c4a9e9873738992cdb38275b9ef6959f45c10f056fa4310e0`
+- [Source content c8e93a925c24](sha256-c8e93a925c2481c894620f2666992c501904e02fa52f2aa030d2b-bda3882e.md) `sha256:c8e93a925c2481c894620f2666992c501904e02fa52f2aa030d2b7b2d549ca98`
+- [Test membership exit date against six tax checks and subsequent vote](sha256-7e325094532fc375caeea714f4b7ee875c0b823a7d134bcdf1867-bd2953cf.md) `sha256:7e325094532fc375caeea714f4b7ee875c0b823a7d134bcdf1867bff229ca121`

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EAUD-F21",
+ "type": "fact",
+ "name": "form990_fye2025",
+ "md": "graph/fact/37/fact-eaud-f21-37a1bccb.md",
+ "json": "graph/fact/37/fact-eaud-f21-37a1bccb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/37/fact-eaud-f21-37a1bccb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SECONDARY-990-SUMMARY",
+  "id": "fact:EAUD-F21",
+  "name": "form990_fye2025",
+  "observed_at": "2025-06-30",
+  "predicate": "form990_fye2025",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2109",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Form 990 FYE2025 (via Intellispect summary): revenue $107,276,577; expenses $129,661,392; deficit -$22,384,815; net assets $74,810,202 (FYE2024: rev $86,629,327, deficit -$4,704,019)",
+  "src": "https://www.intellispect.co/organizations/237221695-ole-health | Financial summary table",
+  "subject": "organization:ole-health",
+  "text": "Form 990 FYE2025 (via Intellispect summary): revenue $107,276,577; expenses $129,661,392; deficit -$22,384,815; net assets $74,810,202 (FYE2024: rev $86,629,327, deficit -$4,704,019)",
+  "type": "fact",
+  "value": {
+   "date": "2025-06-30",
+   "grade": "SECONDARY-990-SUMMARY",
+   "id": "EAUD-F21",
+   "object": "Form 990 FYE2025 (via Intellispect summary): revenue $107,276,577; expenses $129,661,392; deficit -$22,384,815; net assets $74,810,202 (FYE2024: rev $86,629,327, deficit -$4,704,019)",
+   "predicate": "form990_fye2025",
+   "source": "https://www.intellispect.co/organizations/237221695-ole-health | Financial summary table",
+   "subject": "organization:ole-health"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:ole-health",
+     "name": "OLE Health",
+     "path": "graph/organization/88/organization-ole-health-88db2b4e.json",
+     "edge_id": "edge:5f4b12a1a37baea731eb544a19d258a2469a936fd6838b7ade729d211711246e",
+     "evidence_status": "SECONDARY-990-SUMMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,264 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:caymus-suisun-winery",
+ "type": "company",
+ "name": "Caymus-Suisun Winery",
+ "md": "graph/company/company-caymus-suisun-winery-a9ce9c87.md",
+ "json": "graph/company/company-caymus-suisun-winery-a9ce9c87.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-caymus-suisun-winery-a9ce9c87.json",
+ "aliases": [
+  "winery-subpoena:item-19"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:caymus-suisun-winery",
+  "kind": "company",
+  "name": "Caymus-Suisun Winery",
+  "props": {
+   "appearances_stories": "1",
+   "cluster": "wagner-caymus",
+   "confidence": "high",
+   "county_nexus": "County records sought; specific county matter (permit/vote/contract) not stated in instrument — must be established per item from county records, not inferred from naming alone",
+   "date": "2023-12-14",
+   "donor_or_financial_note": "No Schedule A / PAC line separately found",
+   "evidentiary_status": "primary-instrument",
+   "merged_alias_ids": [
+    "winery-subpoena:item-19"
+   ],
+   "props": {
+    "agent_address": "8700 CONN CREEK ROAD, RUTHERFORD, CA, 94573",
+    "agent_name": "MICHAEL CARLSON",
+    "formation_date": "2019-08-15",
+    "mailing_address": "PO BOX 268, RUTHERFORD, CA, 94573, United States",
+    "managers_members_officers": "CHARLES J WAGNER",
+    "principal_address": "8700 CONN CREEK ROAD, RUTHERFORD, CA, 94573",
+    "sos_entity_number": "201923410138",
+    "sos_entity_type": "Limited Liability Company",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "AMBIGUOUS",
+    "sos_source_url": "https://www.bizapedia.com/caymus-suisun-winery-llc.html",
+    "sos_status": "Active"
+   },
+   "role_in_network": "Named in Dec 14 2023 winery subpoena to Napa County Counsel — county ordered to produce any and all documents relating to this item, Jan 1 2016–Dec 14 2023",
+   "source": "DOJ_Napa_Subponea.pdf (AO 110, USAO No. 2021R00859-160, Wed GJ 22-1), Dec 14 2023, transcription round2/02-federal/pdfs/DOJ_Napa_Subponea-transcription.txt; SHA-256 e6b941d8484c65edaa3fd580faed3fd3bf62f3ccfd1a8203365b684dac8c8297 | Napa County Form 460 Schedule A, committee 1374964, line-level pull round2/04-money/county-schedule-a-lines.tsv"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:276",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "holds_license": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "license:abc-00629749",
+     "name": "CA ABC License 00629749 (CORDELIA WINERY LLC)",
+     "path": "graph/license/de/license-abc-00629749-dea493aa.json",
+     "edge_id": "edge:11b04cba27b235baa795fc1ed7576cdaf63ef02592f99f8b1b5949dcc44fca55",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 20,
+   "listed": 20,
+   "items": [
+    {
+     "id": "fact:AT01-F190",
+     "name": "alias_of",
+     "path": "graph/fact/d8/fact-at01-f190-d8a467ce.json",
+     "edge_id": "edge:c43856730184fbe6479448adc91556a2fe727868e5e7d82eb6051436ea217461",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EORG-0167",
+     "name": "entity_number",
+     "path": "graph/fact/5f/fact-eorg-0167-5f55564a.json",
+     "edge_id": "edge:91736bff5d3f320915f7c31fdefa56064afb6426cfd77398b96dfb898b01f137",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0168",
+     "name": "sos_status",
+     "path": "graph/fact/4f/fact-eorg-0168-4f00056d.json",
+     "edge_id": "edge:c26d274712309ab94ce6f5bf7f621d04f6055d38e416bb9b4e5316b94c664a99",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0169",
+     "name": "entity_type",
+     "path": "graph/fact/9f/fact-eorg-0169-9fe0d6c2.json",
+     "edge_id": "edge:4e554f9fdb7a6ec88ba2a0d39c71f4d69279b85640ea7c50d7613c701ea70041",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0170",
+     "name": "formation_date",
+     "path": "graph/fact/56/fact-eorg-0170-566a588c.json",
+     "edge_id": "edge:1f8282d719a13871699a31da058b69c3ad23967dcad2fe691368dd5dc06be4b5",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0171",
+     "name": "principal_address",
+     "path": "graph/fact/b0/fact-eorg-0171-b0d8cec1.json",
+     "edge_id": "edge:7d618e134d87d9905abf0ca9bbef68b93cdf0bd7e0ebd37e982436b1beb1fa8f",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0172",
+     "name": "mailing_address",
+     "path": "graph/fact/23/fact-eorg-0172-23a14c82.json",
+     "edge_id": "edge:e729536e778540c9d69e4cb80f524cf64d5f70e30453a12d8c3253ee60ae18ae",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0173",
+     "name": "agent_for_service",
+     "path": "graph/fact/ec/fact-eorg-0173-eccf8891.json",
+     "edge_id": "edge:a4100e8ce48ff9f7c85e37c7f7c98ffbb5485fa07ed170befd0974bf25542344",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-0174",
+     "name": "agent_address",
+     "path": "graph/fact/15/fact-eorg-0174-159eb039.json",
+     "edge_id": "edge:783721628e11e585ef630a5091d105a927c9a6896119f2680b5576afb751045b",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S0394",
+     "name": "sos_entity_number",
+     "path": "graph/fact/5b/fact-f-s0394-5bb7662e.json",
+     "edge_id": "edge:0544d5dfd173840208286352b1ef0d4bf55939651e35d25479ed9399f0589b0c",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S0395",
+     "name": "sos_status",
+     "path": "graph/fact/6a/fact-f-s0395-6a3afb8e.json",
+     "edge_id": "edge:0fa2fe7d6bbd9c05d0fc37d12ba59ea5ad46e6ab99179104ac7d2ace7c63275f",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S0396",
+     "name": "formation_date",
+     "path": "graph/fact/5d/fact-f-s0396-5de51371.json",
+     "edge_id": "edge:17a4c011274e6e73ef8bb7e98d3fff199e4a851c1b525e1deebb23b0bf1fe558",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S0397",
+     "name": "principal_address",
+     "path": "graph/fact/d0/fact-f-s0397-d03c3989.json",
+     "edge_id": "edge:d9a3364b824c4e2e6e746d24180f7b25e3bc20b44e44ce665cc35782084af3e1",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S0398",
+     "name": "sos_ambiguous_candidate",
+     "path": "graph/fact/4e/fact-f-s0398-4e404e4e.json",
+     "edge_id": "edge:808d5e18e4af5b883c13896f9712bd7b7c95a68f603aa4c8ff7c9b142b7f496a",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1054",
+     "name": "sos_entity_number",
+     "path": "graph/fact/2d/fact-f-s1054-2d533112.json",
+     "edge_id": "edge:89432069d0ff6ba3cd08b203463d93d836f3c12e5bd01ca332f8c7cb536fab34",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1055",
+     "name": "sos_status",
+     "path": "graph/fact/f8/fact-f-s1055-f8355289.json",
+     "edge_id": "edge:86ebdb00cadccf5575d5247abfba6e7e07768441ffb7d0d9119e80dadbc5b5f9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1056",
+     "name": "formation_date",
+     "path": "graph/fact/75/fact-f-s1056-75596def.json",
+     "edge_id": "edge:fb93351acf3ce294b8594fc1a358a1e142d89f6eb3b63abea3abceb3fd4214e8",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1057",
+     "name": "principal_address",
+     "path": "graph/fact/35/fact-f-s1057-35f9c2e6.json",
+     "edge_id": "edge:29675733767f4196e594182d14ef4fc1cdd0d85a57c3da4fc84a5fb5d6bb394d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-04673",
+     "name": "holds_license",
+     "path": "graph/fact/69/fact-vm16-lanea-04673-69fe3329.json",
+     "edge_id": "edge:b3a4c09e2612f47f852143811a724d4f6d190914ba2b4e9ab4e1d63dcad4cbce",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:vm16-laneA-04674",
+     "name": "holds_license",
+     "path": "graph/fact/79/fact-vm16-lanea-04674-794f8b46.json",
+     "edge_id": "edge:b47fde9f67eb96088762d2c520fe8d47ce04874f60d66b492430ec545e2b5566",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:charles-j-wagner",
+     "name": "Charles J. \"Chuck\" Wagner",
+     "path": "graph/person/1e/person-charles-j-wagner-1ece97a2.json",
+     "edge_id": "edge:6914ced43d8ca6bbd3843e5f731394fb40c6ccc9174ec451c145bd14bd5193e1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "names_item": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "instrument:winery-subpoena-2023-12-14",
+     "name": "instrument:winery-subpoena-2023-12-14",
+     "path": "graph/instrument/instrument-winery-subpoena-2023-12-14-f8cf4952.json",
+     "edge_id": "edge:a8004970a7df531dcca9e7102e98815a86c00843746eb192bef0da8c61a002fe",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "winery-subpoena",
+     "name": "winery-subpoena",
+     "path": "graph/entity/winery-subpoena-9ca01006.json",
+     "edge_id": "edge:fdb03e104d2f7ab802381f29fecbf3ab05b773cbae51136014136bff5b934c7d",
+     "evidence_status": "primary-instrument"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:michael-t-carlson",
+     "name": "Michael T Carlson",
+     "path": "graph/person/fe/person-michael-t-carlson-fe0ec2d0.json",
+     "edge_id": "edge:116a2c46268598745e3052b3ca92914480a260ea3e0f11339eda51200d709b20",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

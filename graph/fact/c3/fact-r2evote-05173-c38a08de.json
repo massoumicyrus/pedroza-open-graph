@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-05173",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/c3/fact-r2evote-05173-c38a08de.md",
+ "json": "graph/fact/c3/fact-r2evote-05173-c38a08de.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c3/fact-r2evote-05173-c38a08de.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-05173",
+  "name": "vote_tally_recorded",
+  "observed_at": "2020-05-05",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:18748",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "passed 5-0",
+  "src": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4563 | lane3-bos-2019-2020.jsonl date=2020-05-05 file=6Z",
+  "subject": "matter:2020-05-05-6z-2bb4191e",
+  "text": "passed 5-0",
+  "type": "fact",
+  "value": {
+   "date": "2020-05-05",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-05173",
+   "object": "passed 5-0",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4563 | lane3-bos-2019-2020.jsonl date=2020-05-05 file=6Z",
+   "subject": "matter:2020-05-05-6Z"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2020-05-05-6z-2bb4191e",
+     "name": "County Executive Officer requests the appointment of the following applicant to the Napa County Juvenile Justice Coordinating Council with the term of office to",
+     "path": "graph/matter/5f/matter-2020-05-05-6z-2bb4191e-5f2a8370.json",
+     "edge_id": "edge:b9e8a6fa0a3958efd6f3b5674adea418490b3ef37124413d34e8226458308a82",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

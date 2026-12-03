@@ -1,0 +1,70 @@
+# Type: outbound_message
+
+66 objects.
+
+- [Archive lookup — April 3, 2022 Napa Valley Register print edition (Murray-Archive)](correspondence-gmail-1a1d71d30d0d8be2-aef547e5.md) `correspondence:gmail:1a1d71d30d0d8be2`
+- [CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · City of Calistoga, City Clerk](correspondence-gmail-1a1dc68df96ac2dc-0377e854.md) `correspondence:gmail:1a1dc68df96ac2dc`
+- [CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · City of St. Helena, City Clerk](correspondence-gmail-1a1dc6811b81abf2-1dbbc1bd.md) `correspondence:gmail:1a1dc6811b81abf2`
+- [CPRA Request · T-01 · Member-agency copies of the 2022 UVWMA assignments · Town of Yountville, Town Clerk](correspondence-gmail-1a1dc6883811a91a-efbb7d4e.md) `correspondence:gmail:1a1dc6883811a91a`
+- [CPRA Request · T-02 · County side of Napa Pipe](correspondence-gmail-1a1dc6894f1bd768-2ddb95cc.md) `correspondence:gmail:1a1dc6894f1bd768`
+- [CPRA Request · T-03 · County side of the Walt Ranch grants](correspondence-gmail-1a1dc687abc7de64-be599a6a.md) `correspondence:gmail:1a1dc687abc7de64`
+- [CPRA Request · T-05 · Reusable payment-register request for related bodies · Napa County Office of Education](correspondence-gmail-1a1dc67b625f4813-9346ccd9.md) `correspondence:gmail:1a1dc67b625f4813`
+- [CPRA Request · T-05 · Reusable payment-register request for related bodies · Napa Sanitation District (NapaSan)](correspondence-gmail-1a1dc6846a095db6-49f0f84c.md) `correspondence:gmail:1a1dc6846a095db6`
+- [CPRA Request · T-05 · Reusable payment-register request for related bodies · Napa Valley Community College District](correspondence-gmail-1a1dc67a2b02b458-62a27a62.md) `correspondence:gmail:1a1dc67a2b02b458`
+- [CPRA Request · T-05 · Reusable payment-register request for related bodies · Napa Valley Transportation Authority (NVTA)](correspondence-gmail-1a1dc67df405dc4c-00b5317d.md) `correspondence:gmail:1a1dc67df405dc4c`
+- [CPRA Request · W3-01 · Official–franchisee email, custodian + domain + window](correspondence-gmail-1a1dc691a8e3ff89-7b307254.md) `correspondence:gmail:1a1dc691a8e3ff89`
+- [CPRA Request · W3-02 · Official–franchisee email, custodian + domain + window](correspondence-gmail-1a1dc69170bbc0a2-5133c723.md) `correspondence:gmail:1a1dc69170bbc0a2`
+- [CPRA Request · W3-03 · Calendar entries with named outside parties](correspondence-gmail-1a1dc68cc6def07b-a91a97b3.md) `correspondence:gmail:1a1dc68cc6def07b`
+- [CPRA Request · W3-04 · Texts and app messages, same custodians and windows · City of Napa](correspondence-gmail-1a1dc68b4fb45d23-4b03bc61.md) `correspondence:gmail:1a1dc68b4fb45d23`
+- [CPRA Request · W3-04 · Texts and app messages, same custodians and windows · Napa County](correspondence-gmail-1a1dc68a18888834-0c874d42.md) `correspondence:gmail:1a1dc68a18888834`
+- [mail:0:1a1ca729722a9946](mail-0-1a1ca729722a9946-57e0fa43.md) `mail:0:1a1ca729722a9946`
+- [mail:0:1a1d58410a97c82f](mail-0-1a1d58410a97c82f-ae46392e.md) `mail:0:1a1d58410a97c82f`
+- [mail:0:1a1d58414f163f4f](mail-0-1a1d58414f163f4f-89dd24ca.md) `mail:0:1a1d58414f163f4f`
+- [mail:0:1a1d5876ab8f6614](mail-0-1a1d5876ab8f6614-1f565e19.md) `mail:0:1a1d5876ab8f6614`
+- [mail:0:1a1d5876f1ae4a8c](mail-0-1a1d5876f1ae4a8c-169e7785.md) `mail:0:1a1d5876f1ae4a8c`
+- [mail:0:1a1d587745776332](mail-0-1a1d587745776332-608a967d.md) `mail:0:1a1d587745776332`
+- [mail:0:1a1d587784d39f09](mail-0-1a1d587784d39f09-839c88d1.md) `mail:0:1a1d587784d39f09`
+- [mail:0:1a1d5877e515507f](mail-0-1a1d5877e515507f-7e36c836.md) `mail:0:1a1d5877e515507f`
+- [mail:0:1a1d58789ffdff57](mail-0-1a1d58789ffdff57-4ca6a56e.md) `mail:0:1a1d58789ffdff57`
+- [mail:0:1a1d5878ddaa8f85](mail-0-1a1d5878ddaa8f85-26689ee1.md) `mail:0:1a1d5878ddaa8f85`
+- [mail:0:1a1d58906fb4a21c](mail-0-1a1d58906fb4a21c-0aecf63a.md) `mail:0:1a1d58906fb4a21c`
+- [mail:0:1a1d5890ab0941c2](mail-0-1a1d5890ab0941c2-2323a4b7.md) `mail:0:1a1d5890ab0941c2`
+- [mail:0:1a1d5890e19479be](mail-0-1a1d5890e19479be-b4265033.md) `mail:0:1a1d5890e19479be`
+- [mail:0:1a1d58b7e9db8683](mail-0-1a1d58b7e9db8683-c3291b72.md) `mail:0:1a1d58b7e9db8683`
+- [mail:0:1a1d58b82c016aec](mail-0-1a1d58b82c016aec-33d6c1de.md) `mail:0:1a1d58b82c016aec`
+- [mail:0:1a1d58b870c9c2ed](mail-0-1a1d58b870c9c2ed-0f359705.md) `mail:0:1a1d58b870c9c2ed`
+- [mail:0:1a1d58b8a77aad1b](mail-0-1a1d58b8a77aad1b-aec4bdba.md) `mail:0:1a1d58b8a77aad1b`
+- [mail:0:1a1d58cf0823be99](mail-0-1a1d58cf0823be99-f6c103eb.md) `mail:0:1a1d58cf0823be99`
+- [mail:0:1a1d58cf5e37c91e](mail-0-1a1d58cf5e37c91e-362f81ee.md) `mail:0:1a1d58cf5e37c91e`
+- [mail:0:1a1d58cf8f6db623](mail-0-1a1d58cf8f6db623-83c24c85.md) `mail:0:1a1d58cf8f6db623`
+- [mail:0:1a1d5ba6df572479](mail-0-1a1d5ba6df572479-16bbc9d4.md) `mail:0:1a1d5ba6df572479`
+- [mail:0:1a1d5bba7f69bc50](mail-0-1a1d5bba7f69bc50-19ff122b.md) `mail:0:1a1d5bba7f69bc50`
+- [mail:1:18dd7937d8814771](mail-1-18dd7937d8814771-f3fde722.md) `mail:1:18dd7937d8814771`
+- [Public Records Act Request — County campaign filing index for Michael A. Murray and Mark Luce for Supervisor 2016 (Murray-FilingIndex)](correspondence-build-es-67c2a2a288b68b220964-f95b76c6.md) `correspondence:build:es_67c2a2a288b68b220964`
+- [Public Records Act Request — County campaign filing index for Michael A. Murray and Mark Luce for Supervisor 2016 (Murray-FilingIndex)](correspondence-gmail-1a1d759d331cd241-b9071d22.md) `correspondence:gmail:1a1d759d331cd241`
+- [Public Records Act Request — County extension decision support and filed recusals (Murray-CountyDecisionGaps)](correspondence-build-es-eaf1758cb3c08a1b6f6f-7fa29e8f.md) `correspondence:build:es_eaf1758cb3c08a1b6f6f`
+- [Public Records Act Request — County extension decision support and filed recusals (Murray-CountyDecisionGaps)](correspondence-gmail-1a1d7633c26de80a-89734da1.md) `correspondence:gmail:1a1d7633c26de80a`
+- [Public Records Act Request — Devlin Road operator Agreement 07-03 (Murray-NVWMA)](correspondence-build-es-2fa19cff955685aa46bb-60e11853.md) `correspondence:build:es_2fa19cff955685aa46bb`
+- [Public Records Act Request — Devlin Road operator Agreement 07-03 (Murray-NVWMA)](correspondence-gmail-1a1d75728a3c649d-5e235344.md) `correspondence:gmail:1a1d75728a3c649d`
+- [Public Records Act Request — Napa and Northern Recycling financing applications 915(SB), 965 and 07-057 (Murray-Treasurer)](correspondence-build-es-95e9bc28a893dbabe148-99d04836.md) `correspondence:build:es_95e9bc28a893dbabe148`
+- [Public Records Act Request — Napa and Northern Recycling financing applications 915(SB), 965 and 07-057 (Murray-Treasurer)](correspondence-gmail-1a1d756938712468-58353c85.md) `correspondence:gmail:1a1d756938712468`
+- [Public Records Act Request — Napa Materials Diversion and Devlin Road permits 28-AA-0030 and 28-AA-0027 (Murray-CalRecycle)](correspondence-build-es-b8cb6105e21164b9593e-4c9521a0.md) `correspondence:build:es_b8cb6105e21164b9593e`
+- [Public Records Act Request — Napa Materials Diversion and Devlin Road permits 28-AA-0030 and 28-AA-0027 (Murray-CalRecycle)](correspondence-gmail-1a1d75e1748e3124-77c5023b.md) `correspondence:gmail:1a1d75e1748e3124`
+- [Public Records Act Request — Napa Recycling & Waste Services LLC, CSLB License 1052382 (Murray-CSLB)](correspondence-build-es-cff3338cb2fa4278ae8f-6fb87d7d.md) `correspondence:build:es_cff3338cb2fa4278ae8f`
+- [Public Records Act Request — Napa Recycling & Waste Services LLC, CSLB License 1052382 (Murray-CSLB)](correspondence-gmail-1a1d75a2759b953c-3365bf59.md) `correspondence:gmail:1a1d75a2759b953c`
+- [Public Records Act Request — Northern Recycling & Waste Services franchise, Paradise (Murray-Paradise)](correspondence-build-es-1aa55561160ea116a524-d71f107c.md) `correspondence:build:es_1aa55561160ea116a524`
+- [Public Records Act Request — Northern Recycling & Waste Services franchise, Paradise (Murray-Paradise)](correspondence-gmail-1a1d758ca7b9375f-1475a7d2.md) `correspondence:gmail:1a1d758ca7b9375f`
+- [Public Records Act Request — Public investment adviser representative history, CRD 8190731 (Murray-DFPI)](correspondence-build-es-04b4306a28b0cc552c0c-ece7cc21.md) `correspondence:build:es_04b4306a28b0cc552c0c`
+- [Public Records Act Request — Public investment adviser representative history, CRD 8190731 (Murray-DFPI)](correspondence-gmail-1a1d764eafc0e356-5081b70b.md) `correspondence:gmail:1a1d764eafc0e356`
+- [Public records request — 2018 organics procurement for Napa Recycling & Waste Services (Murray-Sonoma)](correspondence-gmail-1a1d71cc6de09557-2740e207.md) `correspondence:gmail:1a1d71cc6de09557`
+- [Public records request — Agreement 8687, waste rates, Planning Commission and permits (Murray-City)](correspondence-gmail-1a1d71aff02f64fe-fef0aadd.md) `correspondence:gmail:1a1d71aff02f64fe`
+- [Public records request — Business entity and UCC public filing histories (Murray-Bizfile)](correspondence-gmail-1a1d71bfcd69518a-7083a888.md) `correspondence:gmail:1a1d71bfcd69518a`
+- [Public records request — FBN, public roll, deeds and facility land-use records (Murray-CountyProperty)](correspondence-gmail-1a1d71cfa3ba8c48-b4627aeb.md) `correspondence:gmail:1a1d71cfa3ba8c48`
+- [Public records request — Franchise oversight and ownership exhibit supplement to PX-01 (Murray-UVWMA)](correspondence-gmail-1a1d71b96733fab6-e5004cc5.md) `correspondence:gmail:1a1d71b96733fab6`
+- [Public records request — Local People filings and campaign disclosure gaps (Murray-Elections)](correspondence-gmail-1a1d71accba06b8f-d5c5582b.md) `correspondence:gmail:1a1d71accba06b8f`
+- [Public records request — Local People Form 410 amendments and campaign filing gaps (Murray-PRD)](correspondence-gmail-1a1d71b315faa86e-2b7f72c1.md) `correspondence:gmail:1a1d71b315faa86e`
+- [Public records request — Murray appointment, disclosures and Assessment Appeals Board records (Murray-CountyOffices)](correspondence-gmail-1a1d71c62f24daac-cb647fb5.md) `correspondence:gmail:1a1d71c62f24daac`
+- [Public records request — Public case and advice records for Local People and Murray 14/1317 (Murray-FPPC)](correspondence-gmail-1a1d71b6392ea410-52f5602d.md) `correspondence:gmail:1a1d71b6392ea410`
+- [Public records request — Public license history for California CPA 63590 (Murray-CBA)](correspondence-gmail-1a1d71c2fd996de3-447d84c0.md) `correspondence:gmail:1a1d71c2fd996de3`
+- [Public records request — Public service-area records for Napa solid waste franchises (Murray-LAFCO)](correspondence-gmail-1a1d71c947a2d884-13432ad3.md) `correspondence:gmail:1a1d71c947a2d884`
+- [Public records request — Zone One franchise, rate models and 2013 R3 audit (Murray-CountyFranchise)](correspondence-gmail-1a1d71bcba5ed53b-15f4497e.md) `correspondence:gmail:1a1d71bcba5ed53b`

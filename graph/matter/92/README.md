@@ -1,0 +1,58 @@
+# matter, group 92
+
+54 objects.
+
+- [10:40 AM](matter-2019-05-07-9d-5e5226b0-929a4138.md) `matter:2019-05-07-9d-5e5226b0`
+- [11:00 AM County Executive Officer requests the Board receive a report from the County's Federal Legislative lobbyists, Van Scoyoc Associates on federal legislat](matter-2020-10-06-9e-7921a6c6-92cce6e7.md) `matter:2020-10-06-9e-7921a6c6`
+- [9:00 AM](matter-2020-01-07-9a-31c5d5ac-92bd51b7.md) `matter:2020-01-07-9a-31c5d5ac`
+- [9:15 AM Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Board direction](matter-2020-09-22-9b-4f13cc0d-92a6a7a1.md) `matter:2020-09-22-9b-4f13cc0d`
+- [9:20 AM](matter-2019-10-08-9c-074ff008-928ea3fe.md) `matter:2019-10-08-9c-074ff008`
+- [9:30 AM](matter-2019-09-10-9a-8b6e035d-92308163.md) `matter:2019-09-10-9a-8b6e035d`
+- [Amend the City-wide Classification Plan by Adopting a New Class Series and Salary Ranges for Transportation Planner I/II](matter-2013-09-17-hist-9423-cc3df969-929cb1c2.md) `matter:2013-09-17-hist-9423-cc3df969`
+- [Appropriation of Funds for Second Street Parking Garage Elevator Replacement and Modernization Project](matter-2012-12-04-hist-8130-3fdc7e86-922b9676.md) `matter:2012-12-04-hist-8130-3fdc7e86`
+- [Approve and authorize eight (8) Agreements for a maximum of $50,000 each, per fiscal year, for the term of July 1, 2024 through June 30, 2027 with an automatic ](matter-2024-07-09-24-1071-15f2bc49-9241b02e.md) `matter:2024-07-09-24-1071-15f2bc49`
+- [Auditor-Controller requests approval of and authorization for the](matter-2016-05-10-6u-8b04768f-927bf774.md) `matter:2016-05-10-6u-8b04768f`
+- [Auditor-Controller requests the acceptance of the internal audit quarterly monitoring report to the Napa County Housing Authority for the quarter ended June 30,](matter-2022-09-13-22-1607-9e57a3d6-92b6200e.md) `matter:2022-09-13-22-1607-9e57a3d6`
+- [CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Human Resources Employee O](matter-2024-04-09-24-592-0dfeb558-9265a14a.md) `matter:2024-04-09-24-592-0dfeb558`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (2 cases) Closed s](matter-2018-02-06-15a-b57ea530-9265bf19.md) `matter:2018-02-06-15a-b57ea530`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Minh C. Tran v. Sara Cakebread, Joelle Gallagher, Napa](matter-2016-03-04-15a-972d9cad-921c049e.md) `matter:2016-03-04-15a-972d9cad`
+- [Confirmation of Council Commission and Board Appointments](matter-2014-12-02-hist-11612-e87e7d17-92ebbde1.md) `matter:2014-12-02-hist-11612-e87e7d17`
+- [County Executive Officer and Director of Human Resources request adoption of a Resolution appointing Douglas Durward as Director of Child Support Services effec](matter-2023-12-19-23-2039-7d677787-92838eb4.md) `matter:2023-12-19-23-2039-7d677787`
+- [Director of Housing and Intergovernmental Affairs requests approval of and authorization for the](matter-2016-10-04-6x-f0dd4744-922bcfb6.md) `matter:2016-10-04-6x-f0dd4744`
+- [Director of Housing and Intergovernmental Affairs requests the adoption of a resolution declaring the following parcels in the Lake Berryessa Resort Improvement](matter-2016-11-08-6u-0dbbf5d9-924163ca.md) `matter:2016-11-08-6u-0dbbf5d9`
+- [Director of Housing and Intergovernmental Affairs to provide an update and seek discussion and possible direction on the Napa Pipe Development project.](matter-2015-07-21-10b-35197d35-92701f34.md) `matter:2015-07-21-10b-35197d35`
+- [Director of Human Resources and Interim Director of Health and Human Services request adoption of a resolution amending the Table and Index of Classes and the D](matter-2018-12-18-6aa-9ec35c04-92a34495.md) `matter:2018-12-18-6aa-9ec35c04`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2017-03-07-4b-2e546424-92ead604.md) `matter:2017-03-07-4b-2e546424`
+- [Director of Public Works requests the following: 1. Award of the contract for the Airport Blvd. Road Rehabilitation Project, RDS 20-14 to Granite Construction C](matter-2021-07-13-21-423-638ac57e-923ec566.md) `matter:2021-07-13-21-423-638ac57e`
+- [Future Disposition Options for the Parks and Recreation Building](matter-2014-04-15-hist-10374-912bd1d6-924e2109.md) `matter:2014-04-15-hist-10374-912bd1d6`
+- [Interviews and Appointments to the Community Development Block Grant Citizens' Committee (CDBG)](matter-2014-08-19-hist-11316-91232270-928c52cd.md) `matter:2014-08-19-hist-11316-91232270`
+- [matter:2015-07-21-6b-30ec9b28](matter-2015-07-21-6b-30ec9b28-92f6d58c.md) `matter:2015-07-21-6b-30ec9b28`
+- [matter:2016-04-05-15C](matter-2016-04-05-15c-92d40886.md) `matter:2016-04-05-15C`
+- [matter:2018-02-06-6B](matter-2018-02-06-6b-92f8b32f.md) `matter:2018-02-06-6B`
+- [matter:2018-09-18-11B](matter-2018-09-18-11b-9277208f.md) `matter:2018-09-18-11B`
+- [matter:2018-09-25-6A](matter-2018-09-25-6a-92a56136.md) `matter:2018-09-25-6A`
+- [matter:2018-10-30-6N](matter-2018-10-30-6n-921a8c48.md) `matter:2018-10-30-6N`
+- [matter:2019-01-08-10C](matter-2019-01-08-10c-9264c464.md) `matter:2019-01-08-10C`
+- [matter:2019-02-26-6Z](matter-2019-02-26-6z-92233b8c.md) `matter:2019-02-26-6Z`
+- [matter:2019-05-21-6V](matter-2019-05-21-6v-924fb5ee.md) `matter:2019-05-21-6V`
+- [matter:2019-07-09-6Z](matter-2019-07-09-6z-920ca0ab.md) `matter:2019-07-09-6Z`
+- [matter:2019-12-17-6O](matter-2019-12-17-6o-92fdaed5.md) `matter:2019-12-17-6O`
+- [matter:2020-01-14-6C](matter-2020-01-14-6c-9279b48f.md) `matter:2020-01-14-6C`
+- [matter:2020-06-16-6N](matter-2020-06-16-6n-9214833d.md) `matter:2020-06-16-6N`
+- [matter:2020-10-20-6O](matter-2020-10-20-6o-924d23fc.md) `matter:2020-10-20-6O`
+- [matter:2020-10-20-6V](matter-2020-10-20-6v-926c3e7a.md) `matter:2020-10-20-6V`
+- [matter:2020-12-15-6AA](matter-2020-12-15-6aa-924ed062.md) `matter:2020-12-15-6AA`
+- [matter:2022-04-05-22-664-f3384e74](matter-2022-04-05-22-664-f3384e74-92396089.md) `matter:2022-04-05-22-664-f3384e74`
+- [matter:2022-09-13-22-1641-ef1dd02a](matter-2022-09-13-22-1641-ef1dd02a-92503795.md) `matter:2022-09-13-22-1641-ef1dd02a`
+- [matter:2023-08-08-23-1314-3a8535e4](matter-2023-08-08-23-1314-3a8535e4-926fc917.md) `matter:2023-08-08-23-1314-3a8535e4`
+- [matter:2023-11-07-23-1828-8a902787](matter-2023-11-07-23-1828-8a902787-92e2ace3.md) `matter:2023-11-07-23-1828-8a902787`
+- [matter:2024-07-09-24-871-04b7879c](matter-2024-07-09-24-871-04b7879c-9243c61e.md) `matter:2024-07-09-24-871-04b7879c`
+- [Presentation of a Proclamation recognizing March 2024 as “Women’s History Month” in Napa County. (No Fiscal Impact)](matter-2024-03-12-24-378-295687ef-926fe3d7.md) `matter:2024-03-12-24-378-295687ef`
+- [Presentation of Proclamation to Supervisor Keith Caldwell in recognition of his 8 years of service to Napa County. Presented proclamation.](matter-2016-12-20-4b-1d1134bb-92c7d5ac.md) `matter:2016-12-20-4b-1d1134bb`
+- [Reappoint Teressa Foss for a fifth term, representing County-At-Large with the term of office to commence immediately and expire September 30, 2025; and reappoi](matter-2024-11-12-24-1907-f5707e3f-920f9f07.md) `matter:2024-11-12-24-1907-f5707e3f`
+- [Recess to the Napa Berryessa Resort Improvement District (NBRID) special meeting (See NBRID Minutes).](matter-2015-11-03-9b-dd0bd74f-9273befa.md) `matter:2015-11-03-9b-dd0bd74f`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2015-01-27-9g-77d4dcd7-9241da6f.md) `matter:2015-01-27-9g-77d4dcd7`
+- [SET MATTER 9:30 AM - PG&E Pacific Gas & Electric representatives will provide an update regarding gas transmission testing and rebuild that includes areas of tr](matter-2023-02-07-23-0151-e0f1b3ac-92b29404.md) `matter:2023-02-07-23-0151-e0f1b3ac`
+- [Sheriff requests acceptance of a donation of personal flotation devices (life vests) valued at $1,560 from Queen of the Valley Medical Center Community Outreach](matter-2018-08-28-6c-2cad4bb1-92fb8c3e.md) `matter:2018-08-28-6c-2cad4bb1`
+- [Sheriff requests approval of the following actions for purchase of two unmanned aerial systems (UAS): 1. Revision of the Schedule of Approved Capital Assets in ](matter-2023-04-04-23-0273-f22eacdd-92805c8a.md) `matter:2023-04-04-23-0273-f22eacdd`
+- [Sheriff requests establishment of capital assets for three (3) vehicles financed through capital leases. (4/5 vote required)](matter-2016-03-08-6d-d30c1f79-927b515b.md) `matter:2016-03-08-6d-d30c1f79`

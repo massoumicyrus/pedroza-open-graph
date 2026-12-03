@@ -1,0 +1,42 @@
+# the Napa Co
+
+`org:the-napa-co` · type `organization` · [JSON](org-the-napa-co-9b282303.json)
+
+## Record
+
+- **id**: org:the-napa-co
+- **type**: organization
+- **name**: the Napa Co
+- **degree**: `2`
+- **kind**: organization
+- **props**: 
+
+```json
+{
+ "props": {
+  "identified_via": "title-extraction",
+  "source": "vm04-beneficiaries"
+ }
+}
+```
+
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "objects.jsonl:7098",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+ }
+]
+```
+
+- **visibility**: public
+
+## Links in (other → this)
+
+**benefited_from** (1)
+
+- [matter:2017-01-31-6E](../../matter/c2/matter-2017-01-31-6e-c2906dbe.md) `matter:2017-01-31-6E`
+

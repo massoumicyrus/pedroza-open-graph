@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00504",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/e4/fact-r2eperm-00504-e40ed9eb.md",
+ "json": "graph/fact/e4/fact-r2eperm-00504-e40ed9eb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/e4/fact-r2eperm-00504-e40ed9eb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00504",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-05-13",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13152",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 6F-3 ERBA MONTICELLO; permit 2800810; permittee VINEDRESSER VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 4; effective 2026-05-13; expiry 2026-12-31; reported size 22 ACRES; geometry calc_acres 23.18773313; crop GRAPE, WINE; location 4541B MONTICELLO ROAD; permit_num_site_id 28008106F-3; pk_permit 1296512; pk_site_id 14623698; version rows in service for this site: 15",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800810' AND site_id='6F-3' (latest of 15 version rows, live fetch 2026-11-16)",
+  "subject": "site:6F-3-ERBA-MONTICELLO",
+  "text": "site 6F-3 ERBA MONTICELLO; permit 2800810; permittee VINEDRESSER VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 4; effective 2026-05-13; expiry 2026-12-31; reported size 22 ACRES; geometry calc_acres 23.18773313; crop GRAPE, WINE; location 4541B MONTICELLO ROAD; permit_num_site_id 28008106F-3; pk_permit 1296512; pk_site_id 14623698; version rows in service for this site: 15",
+  "type": "fact",
+  "value": {
+   "date": "2026-05-13",
+   "grade": "RECORD",
+   "id": "R2EPERM-00504",
+   "object": "site 6F-3 ERBA MONTICELLO; permit 2800810; permittee VINEDRESSER VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 4; effective 2026-05-13; expiry 2026-12-31; reported size 22 ACRES; geometry calc_acres 23.18773313; crop GRAPE, WINE; location 4541B MONTICELLO ROAD; permit_num_site_id 28008106F-3; pk_permit 1296512; pk_site_id 14623698; version rows in service for this site: 15",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800810' AND site_id='6F-3' (latest of 15 version rows, live fetch 2026-11-16)",
+   "subject": "site:6F-3-ERBA-MONTICELLO"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:6F-3-ERBA-MONTICELLO",
+     "name": "site:6F-3-ERBA-MONTICELLO",
+     "path": "graph/site/site-6f-3-erba-monticello-b95ddf69.json",
+     "edge_id": "edge:10ebf689c9a300355dce4983acc4d3f7d1daaa239cc3634b4b31157567fd86d6",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

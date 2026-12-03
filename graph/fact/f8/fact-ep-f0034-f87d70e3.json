@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EP-F0034",
+ "type": "fact",
+ "name": "press_claim_topic",
+ "md": "graph/fact/f8/fact-ep-f0034-f87d70e3.md",
+ "json": "graph/fact/f8/fact-ep-f0034-f87d70e3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f8/fact-ep-f0034-f87d70e3.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EP-F0034",
+  "name": "press_claim_topic",
+  "observed_at": "2021-02-24",
+  "predicate": "press_claim_topic",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10204",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "MTC chairmanship; release also confirms he was appointed to the BOS by Gov. Brown in 2014, elected 2016, re-elected Nov 2020 (non-probe)",
+  "src": "https://mtc.ca.gov/news/napa-county-supervisor-alfredo-pedroza-elected-mtc-chair | MASTER-stories.tsv S017 Topic field",
+  "subject": "agency:metropolitan-transportation-commission",
+  "text": "MTC chairmanship; release also confirms he was appointed to the BOS by Gov. Brown in 2014, elected 2016, re-elected Nov 2020 (non-probe)",
+  "type": "fact",
+  "value": {
+   "date": "2021-02-24",
+   "grade": "SOURCED",
+   "id": "EP-F0034",
+   "object": "MTC chairmanship; release also confirms he was appointed to the BOS by Gov. Brown in 2014, elected 2016, re-elected Nov 2020 (non-probe)",
+   "predicate": "press_claim_topic",
+   "source": "https://mtc.ca.gov/news/napa-county-supervisor-alfredo-pedroza-elected-mtc-chair | MASTER-stories.tsv S017 Topic field",
+   "subject": "agency:metropolitan-transportation-commission"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:metropolitan-transportation-commission",
+     "name": "Metropolitan Transportation Commission",
+     "path": "graph/agency/agency-metropolitan-transportation-commission-2dad28b2.json",
+     "edge_id": "edge:caa3be9d4ba01cb6e66bb7df36e556ecb9b30af4aeeb1e036c0b949d48538588",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01636",
+ "type": "fact",
+ "name": "schedule_D_line",
+ "md": "graph/fact/b3/fact-emny-01636-b31c8cc0.md",
+ "json": "graph/fact/b3/fact-emny-01636-b31c8cc0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b3/fact-emny-01636-b31c8cc0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01636",
+  "name": "schedule_D_line",
+  "observed_at": "2022-06-30",
+  "predicate": "schedule_D_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4438",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "| $2500.0 | Tran_ID DEX3311 | Newspaper Ads",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | local-people_460_2022-H1.xlsx period  Sch D Tran_ID DEX3311",
+  "subject": "committee:local-people-for-balanced-leadership",
+  "text": "| $2500.0 | Tran_ID DEX3311 | Newspaper Ads",
+  "type": "fact",
+  "value": {
+   "date": "2022-06-30",
+   "grade": "PRIMARY",
+   "id": "EMNY-01636",
+   "object": "| $2500.0 | Tran_ID DEX3311 | Newspaper Ads",
+   "predicate": "schedule_D_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | local-people_460_2022-H1.xlsx period  Sch D Tran_ID DEX3311",
+   "subject": "committee:local-people-for-balanced-leadership"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:local-people-for-balanced-leadership",
+     "name": "committee:local-people-for-balanced-leadership",
+     "path": "graph/committee/committee-local-people-for-balanced-leadership-09c8adb1.json",
+     "edge_id": "edge:888ee89ec4d068f845777d664f2ab9944808a7d85d037c218f0ac526d19f25d6",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

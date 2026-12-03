@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-09-13-22-1674-ea4850e4",
+ "type": "matter",
+ "name": "Clerk of the Board requests approval of minutes from the August 23, 2022 regular meeting.",
+ "md": "graph/matter/02/matter-2022-09-13-22-1674-ea4850e4-0280e4ed.md",
+ "json": "graph/matter/02/matter-2022-09-13-22-1674-ea4850e4-0280e4ed.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/02/matter-2022-09-13-22-1674-ea4850e4-0280e4ed.json",
+ "aliases": [
+  "matter:2022-09-13-22-1674"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-09-13-22-1674-ea4850e4",
+  "kind": "matter",
+  "name": "Clerk of the Board requests approval of minutes from the August 23, 2022 regular meeting.",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-09-13",
+   "file": "22-1674",
+   "merged_alias_ids": [
+    "matter:2022-09-13-22-1674"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=5448&GUID=59A9DBCC-F64B-4094-BE56-817AC6BA9E02"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16492",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d853c5132f2326d6d6e5fec365e72a0802c4ca1f274319d5f05485f4f3f1ad45",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06475",
+     "name": "board_action_recorded",
+     "path": "graph/fact/c9/fact-r2evote-06475-c9a34955.json",
+     "edge_id": "edge:139f2a943d65f16bf0ee1f3b4ac09db97d7c13946cffefd8402c7025771f1cbb",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06476",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/aa/fact-r2evote-06476-aac2864a.json",
+     "edge_id": "edge:14e67f3e2701b0336f93925b85fb46078fe556360c53ecfdd1846a11ac88bc9d",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:540b1b0197cd7b43c4525f0b834628eb5becdd20fdab6237628ca828ced908b7",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:ce07906d7bf17ae4078fb7783ea6c3ec683da09edd6fd859419f3d68de091049",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

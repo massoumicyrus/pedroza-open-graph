@@ -1,0 +1,14 @@
+# source_content, group 1c
+
+10 objects.
+
+- [Clover Flat and Upper Valley Disposal executed assignments and closing records](sha256-dfb12955d5200e465e4caa45d4ed294c4ce1e8a443b34bde0e627-1ce876fe.md) `sha256:dfb12955d5200e465e4caa45d4ed294c4ce1e8a443b34bde0e62721d0afe7e32`
+- [Napa City CPRA](sha256-d6266299c168aaed6caaee5dc6298c52bee08c1c0e3c1bc3d3a35-1c18f0ff.md) `sha256:d6266299c168aaed6caaee5dc6298c52bee08c1c0e3c1bc3d3a358d88f2dc91a`
+- [Napa Supervisor Pedroza defended and criticized amid Vinedos matter](sha256-7506ae92a8b9ddeceb76face598d8d5aa723be8110957a4bc6a61-1cb72083.md) `sha256:7506ae92a8b9ddeceb76face598d8d5aa723be8110957a4bc6a61e0982412f9f`
+- [Politics](sha256-9fefaf856fca5af73ae2c8ddf4ba7c9cf4ea66103af300f93adaf-1c6ae763.md) `sha256:9fefaf856fca5af73ae2c8ddf4ba7c9cf4ea66103af300f93adaf1e6dcd44746`
+- [Select Committee eyes consensus on Bay Area transportation priorities](sha256-46b6a927d4d4fe03cb9891951e54a97535cda213ee15c80219a13-1ca51b14.md) `sha256:46b6a927d4d4fe03cb9891951e54a97535cda213ee15c80219a13c3c1ad3b832`
+- [Source content 144c8b9b749b](sha256-144c8b9b749b423c14a1a31821f94cf4d312f79a61732423cf4b8-1c3f6be6.md) `sha256:144c8b9b749b423c14a1a31821f94cf4d312f79a61732423cf4b8545a11387b8`
+- [Source content 3b305059b75e](sha256-3b305059b75eea42851fe92e6c002906c939881e947e930428e43-1c34cc8b.md) `sha256:3b305059b75eea42851fe92e6c002906c939881e947e930428e43b7c80a7ef59`
+- [Source content 9adcc7958395](sha256-9adcc79583955086635b5980cbb2755dcb9ff00206117a0a7a443-1cabe5f6.md) `sha256:9adcc79583955086635b5980cbb2755dcb9ff00206117a0a7a443f71ec058f49`
+- [Source content bb5f31990700](sha256-bb5f319907006b26c8838eb53dcdf3f389e33998dfd452f050e82-1cc38d93.md) `sha256:bb5f319907006b26c8838eb53dcdf3f389e33998dfd452f050e8231043d922d8`
+- [Source content ca3ae0ba2b6b](sha256-ca3ae0ba2b6b06f7af30edbfdb9753f47d639bcdae253bb78962e-1c31f3f3.md) `sha256:ca3ae0ba2b6b06f7af30edbfdb9753f47d639bcdae253bb78962e539178defd2`

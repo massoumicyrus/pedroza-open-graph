@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:brian-gates",
+ "type": "person",
+ "name": "Brian Gates",
+ "md": "graph/person/7d/person-brian-gates-7d74d30d.md",
+ "json": "graph/person/7d/person-brian-gates-7d74d30d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/7d/person-brian-gates-7d74d30d.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:brian-gates",
+  "kind": "person",
+  "name": "Brian Gates",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10055",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-goodfellow-bros",
+     "name": "Goodfellow Bros. (California), LLC",
+     "path": "graph/organization/9d/org-goodfellow-bros-9d459d5f.json",
+     "edge_id": "edge:9255e27e49da3019a9a98f54b5951e88755a78c9410c0047a5dca2722ca5d960",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01485",
+     "name": "member_of",
+     "path": "graph/fact/d7/fact-eppl-01485-d7fb81a5.json",
+     "edge_id": "edge:d5f217a3f024d5417b522d7e051b4ae8c88079574343f5700efab6483ac44450",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01486",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/65/fact-eppl-01486-65e727cb.json",
+     "edge_id": "edge:d7a6c7522da3ef9f16df05e954106ee6712e451baa17ded93a8d4b34bf8a9acf",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2307",
+     "name": "member_of",
+     "path": "graph/fact/0e/fact-f-s2307-0ed06d48.json",
+     "edge_id": "edge:067b22f37d2f217760239711baaae00de72e4be293108f3dbcbdfae807a72f14",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

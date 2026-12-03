@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1128",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/7b/fact-eorg-1128-7b3bbc71.md",
+ "json": "graph/fact/7b/fact-eorg-1128-7b3bbc71.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7b/fact-eorg-1128-7b3bbc71.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1128",
+  "name": "entity_type",
+  "observed_at": "1999-07-30",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5738",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Limited Liability Company",
+  "src": "https://www.bizapedia.com/south-lake-refuse-company-llc.html | objects.jsonl id=company:south-lake-refuse props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company:south-lake-refuse",
+  "text": "Limited Liability Company",
+  "type": "fact",
+  "value": {
+   "date": "1999-07-30",
+   "grade": "LEAD",
+   "id": "EORG-1128",
+   "object": "Limited Liability Company",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/south-lake-refuse-company-llc.html | objects.jsonl id=company:south-lake-refuse props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company:south-lake-refuse"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:south-lake-refuse",
+     "name": "South Lake Refuse Company, LLC (SLRC)",
+     "path": "graph/company/company-south-lake-refuse-9d989c6b.json",
+     "edge_id": "edge:64a071fa83c85856f8024215b092889e22e688cace06605a8e12c109fa9750fc",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

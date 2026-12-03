@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00706",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/5c/fact-r2evote-00706-5cbf8d2f.md",
+ "json": "graph/fact/5c/fact-r2evote-00706-5cbf8d2f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5c/fact-r2evote-00706-5cbf8d2f.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00706",
+  "name": "board_action_recorded",
+  "observed_at": "2016-12-20",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:14281",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to approve budget transfer in Item No. 5.; motion passed",
+  "src": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=40981 | lane1-bos-2015-2016.jsonl date=2016-12-20 file=9H",
+  "subject": "matter:2016-12-20-9H",
+  "text": "to approve budget transfer in Item No. 5.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2016-12-20",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00706",
+   "object": "to approve budget transfer in Item No. 5.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=40981 | lane1-bos-2015-2016.jsonl date=2016-12-20 file=9H",
+   "subject": "matter:2016-12-20-9H"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2016-12-20-9H",
+     "name": "matter:2016-12-20-9H",
+     "path": "graph/matter/9d/matter-2016-12-20-9h-9d01dbc6.json",
+     "edge_id": "edge:9d67820b8480a1765da43515d228d5c1313c9c22a27394a6c8004d05ef98d30b",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

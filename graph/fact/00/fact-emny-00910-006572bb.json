@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00910",
+ "type": "fact",
+ "name": "schedule_C_line",
+ "md": "graph/fact/00/fact-emny-00910-006572bb.md",
+ "json": "graph/fact/00/fact-emny-00910-006572bb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/00/fact-emny-00910-006572bb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00910",
+  "name": "schedule_C_line",
+  "observed_at": "2024-07-15",
+  "predicate": "schedule_C_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3712",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Napa County Farm Bureau | $408.0 | Tran_ID NON356 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_460_2024-0701-1231.xlsx period C Sch C Tran_ID NON356",
+  "subject": "committee:1416219",
+  "text": "Napa County Farm Bureau | $408.0 | Tran_ID NON356 |",
+  "type": "fact",
+  "value": {
+   "date": "2024-07-15",
+   "grade": "PRIMARY",
+   "id": "EMNY-00910",
+   "object": "Napa County Farm Bureau | $408.0 | Tran_ID NON356 |",
+   "predicate": "schedule_C_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/portal-lines.tsv | farm-bureau_460_2024-0701-1231.xlsx period C Sch C Tran_ID NON356",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:2d8db5db0077a35835195e14ef2b08d40d1c60ebef163e74d207eecb78dd1465",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

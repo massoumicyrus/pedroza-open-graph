@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:yolanda-schonbrun",
+ "type": "person",
+ "name": "Yolanda Schonbrun",
+ "md": "graph/person/e2/person-yolanda-schonbrun-e2c1ae33.md",
+ "json": "graph/person/e2/person-yolanda-schonbrun-e2c1ae33.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/e2/person-yolanda-schonbrun-e2c1ae33.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:yolanda-schonbrun",
+  "kind": "person",
+  "name": "Yolanda Schonbrun",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10123",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "league-of-women-voters-of-napa-county",
+     "name": "League of Women Voters of Napa County",
+     "path": "graph/organization/7e/league-of-women-voters-of-napa-county-7edd5b6d.json",
+     "edge_id": "edge:9502a61955bea22735326846d7e08d8da047c0870ae3860c919eeb1714ee5694",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01648",
+     "name": "officer_of",
+     "path": "graph/fact/7e/fact-eppl-01648-7ec95607.json",
+     "edge_id": "edge:6b92f006f0eb5bdd0b520914a37e26c9a8f062b51925e120d00ba0317f7684fd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01649",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/0c/fact-eppl-01649-0c67e94b.json",
+     "edge_id": "edge:9f0d380f0bdf2d97a4c4102f1087b206ad4c1013190658d842e5a70de66363ea",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2579",
+     "name": "officer_of",
+     "path": "graph/fact/94/fact-f-s2579-94fc7ac1.json",
+     "edge_id": "edge:0f7420effca82bd5270ba47834c0493feeb95bde5fa1cd952f040a504aa37ad9",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

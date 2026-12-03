@@ -1,0 +1,95 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "instrument:farm-bureau-subpoena-dec2023",
+ "type": "subpoena",
+ "name": "Federal subpoena served on the Napa County Farm Bureau, Dec 2023",
+ "md": "graph/subpoena/instrument-farm-bureau-subpoena-dec2023-f13f3904.md",
+ "json": "graph/subpoena/instrument-farm-bureau-subpoena-dec2023-f13f3904.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/subpoena/instrument-farm-bureau-subpoena-dec2023-f13f3904.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "instrument:farm-bureau-subpoena-dec2023",
+  "kind": "subpoena",
+  "name": "Federal subpoena served on the Napa County Farm Bureau, Dec 2023",
+  "props": {
+   "props": {
+    "provenance": "Recipient is the Bureau itself (not the County). Interim CEO Tawny Tesconi confirmed receipt and declined comment; Ryan Klobas was CEO at service and died in Jan 2024 (sequence only — no causation edge recorded, per vm01 flagged non-edge). No item-level text public. Provenance: LA Times 2024-03-20; vm-round/vm01 + vm11 laneC-subpoena."
+   },
+   "source": "cited in provenance"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12572",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "subpoena",
+  "visibility": "public"
+ },
+ "out": {
+  "pac_separately_subpoenaed": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:fund-to-protect-napa-valley-agriculture",
+     "name": "Fund to Protect Napa Valley Agriculture (Farm Bureau PAC)",
+     "path": "graph/organization/d0/org-fund-to-protect-napa-valley-agriculture-d012754c.json",
+     "edge_id": "edge:07b687e123cc45b09dc4384b8ea6606e4da38b07666061c0ae6c45e0c16d4105",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "part_of_matter_family": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:usao-ndca-matter-2021r00859",
+     "name": "USAO Matter No. 2021R00859 (Wed GJ 22-1)",
+     "path": "graph/organization/c6/org-usao-ndca-matter-2021r00859-c679fd8c.json",
+     "edge_id": "edge:563acf12d753bd4952335a85ecb72adf9275bbe3e84aa1ad0029fe43ee0f7830",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:AT09-F044",
+     "name": "instrument_provenance_and_named_items",
+     "path": "graph/fact/f8/fact-at09-f044-f8b73086.json",
+     "edge_id": "edge:173db2e6cab3d643aa7c6da7cc84c33c2350db16868e57128bc6cd980df9c27e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:AT09-F050",
+     "name": "pac_separate_recipient",
+     "path": "graph/fact/e4/fact-at09-f050-e44c772b.json",
+     "edge_id": "edge:5a07af94807d9946f7c031427a9356abfe5577c1b711e37bbb7cce4557f43eef",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:EFED-010",
+     "name": "status_refresh_2026-11-16",
+     "path": "graph/fact/37/fact-efed-010-379843e5.json",
+     "edge_id": "edge:6c275b9a47ea42d39e6c4008c6e3e1b6f01650a0d5660792fef11c9bb3e4a6f5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:R2EFED-00023",
+     "name": "status_refresh_r2",
+     "path": "graph/fact/84/fact-r2efed-00023-84f3f2a8.json",
+     "edge_id": "edge:ece249a9a74ec99bf81081cd9f50d10a99b61215da4e38d1e6fafdf5924106dd",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

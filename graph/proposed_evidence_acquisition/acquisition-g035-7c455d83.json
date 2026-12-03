@@ -1,0 +1,73 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G035",
+ "type": "proposed_evidence_acquisition",
+ "name": "Legal entity historical officers/managers",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g035-7c455d83.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g035-7c455d83.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g035-7c455d83.json",
+ "aliases": [],
+ "record": {
+  "custodian": "California Secretary of State",
+  "domain": "Entity control",
+  "id": "acquisition:G035",
+  "name": "Legal entity historical officers/managers",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:305a0b6f1e37034ffffc3fa3432b34e77d926631d837af712e2737cc1c478cc6",
+  "provenance": [
+   {
+    "locator": "acquisitions/G035",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Public registry search after legal-entity ID",
+  "success_not_inferred": true,
+  "title": "Legal entity historical officers/managers",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G035"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:ea1168660fd1aab14ffac1963f99e4a7d90fb480a4db97949175564120cf0993",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:305a0b6f1e37034ffffc3fa3432b34e77d926631d837af712e2737cc1c478cc6",
+     "name": "Source content 305a0b6f1e37",
+     "path": "graph/source_content/c7/sha256-305a0b6f1e37034ffffc3fa3432b34e77d926631d837af712e273-c7b711e8.json",
+     "edge_id": "edge:974a52c3d3af8d8b3a972bdcc18a1cbcca8d1e9a211475ba2c6554de14af4dce",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1597",
+     "name": "Post-tenure County consulting contracts, payments and appointments",
+     "path": "graph/public_records_request/request-napa-county-26-1597-9f1507b2.json",
+     "edge_id": "edge:24668e97cd8888634cc36d9d434c4360bd862369298544354b926d70a6d274c2",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

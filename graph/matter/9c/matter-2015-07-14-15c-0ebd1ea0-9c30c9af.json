@@ -1,0 +1,92 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-15c-0ebd1ea0",
+ "type": "matter",
+ "name": "CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (Two cases) Closed",
+ "md": "graph/matter/9c/matter-2015-07-14-15c-0ebd1ea0-9c30c9af.md",
+ "json": "graph/matter/9c/matter-2015-07-14-15c-0ebd1ea0-9c30c9af.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/9c/matter-2015-07-14-15c-0ebd1ea0-9c30c9af.json",
+ "aliases": [
+  "matter:2015-07-14-15C"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-15c-0ebd1ea0",
+  "kind": "matter",
+  "name": "CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (Two cases) Closed session held. No reportable action.",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "15C",
+   "merged_alias_ids": [
+    "matter:2015-07-14-15C"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:13009",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:e1b2fe690941fcfce1f9eab303505cde6a9bfd5e9447d41cfd07ea7d3eafe442",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00272",
+     "name": "board_action_recorded",
+     "path": "graph/fact/08/fact-r2evote-00272-08f79561.json",
+     "edge_id": "edge:ee513fa01fcae7b4614b4444dcb4a9f6ef169536321cf0870a768eaf5753a7bb",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:4d32751b906ca6c9cfd4db31d2abc84277f0f095af41839706ff6969f7f23492",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:427c43b58ae48be72faec560b5e5e264bb9addd0a1651e73da9cdae83f103f40",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

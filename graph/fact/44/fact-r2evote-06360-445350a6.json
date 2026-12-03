@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06360",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/44/fact-r2evote-06360-445350a6.md",
+ "json": "graph/fact/44/fact-r2evote-06360-445350a6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/44/fact-r2evote-06360-445350a6.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06360",
+  "name": "vote_tally_recorded",
+  "observed_at": "2022-04-19",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:19935",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "4 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Belia Ramos) / 1 Recused (Alfredo Pedroza)",
+  "src": "https://napa.legistar.com/LegislationDetail.aspx?ID=4379&GUID=426750F0-CE62-4E63-B172-43F6226BDD11 | lane4-bos-2021-2022.jsonl date=2022-04-19 file=22-605",
+  "subject": "matter:2022-04-19-22-605-74ccd39b",
+  "text": "4 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Belia Ramos) / 1 Recused (Alfredo Pedroza)",
+  "type": "fact",
+  "value": {
+   "date": "2022-04-19",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06360",
+   "object": "4 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Belia Ramos) / 1 Recused (Alfredo Pedroza)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/LegislationDetail.aspx?ID=4379&GUID=426750F0-CE62-4E63-B172-43F6226BDD11 | lane4-bos-2021-2022.jsonl date=2022-04-19 file=22-605",
+   "subject": "matter:2022-04-19-22-605"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2022-04-19-22-605-74ccd39b",
+     "name": "matter:2022-04-19-22-605-74ccd39b",
+     "path": "graph/matter/51/matter-2022-04-19-22-605-74ccd39b-519d07f2.json",
+     "edge_id": "edge:475e03e0155b46e9c073338bee8691313d64e0097abdeb0a23b65290c4c81350",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

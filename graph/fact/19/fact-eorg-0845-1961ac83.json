@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0845",
+ "type": "fact",
+ "name": "agent_for_service",
+ "md": "graph/fact/19/fact-eorg-0845-1961ac83.md",
+ "json": "graph/fact/19/fact-eorg-0845-1961ac83.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/19/fact-eorg-0845-1961ac83.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0845",
+  "name": "agent_for_service",
+  "observed_at": "",
+  "predicate": "agent_for_service",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5455",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "C T CORPORATION SYSTEM",
+  "src": "https://www.bizapedia.com/skyserviceus-california-llc.html | objects.jsonl id=org:skyservice-us props.sos_* (match=FOUND)",
+  "subject": "org:skyservice-us",
+  "text": "C T CORPORATION SYSTEM",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0845",
+   "object": "C T CORPORATION SYSTEM",
+   "predicate": "agent_for_service",
+   "source": "https://www.bizapedia.com/skyserviceus-california-llc.html | objects.jsonl id=org:skyservice-us props.sos_* (match=FOUND)",
+   "subject": "org:skyservice-us"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:skyservice-us",
+     "name": "SkyserviceUS California LLC",
+     "path": "graph/organization/2d/org-skyservice-us-2d45b3af.json",
+     "edge_id": "edge:f68f888e827654e6d4fb888e09e820af9c3f3837565d77c8ef1bf9e4bcde0d0f",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

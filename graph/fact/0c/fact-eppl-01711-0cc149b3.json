@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01711",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/0c/fact-eppl-01711-0cc149b3.md",
+ "json": "graph/fact/0c/fact-eppl-01711-0cc149b3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/0c/fact-eppl-01711-0cc149b3.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01711",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10072",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Illingworth & Rodkin, Inc.",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:paul-r-donavan rel=officer_of dst=firm:illingworth-rodkin-inc",
+  "subject": "person:paul-r-donavan",
+  "text": "officer_of -> Illingworth & Rodkin, Inc.",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01711",
+   "object": "officer_of -> Illingworth & Rodkin, Inc.",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:paul-r-donavan rel=officer_of dst=firm:illingworth-rodkin-inc",
+   "subject": "person:paul-r-donavan"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:paul-r-donavan",
+     "name": "Paul R Donavan",
+     "path": "graph/person/08/person-paul-r-donavan-08d22c09.json",
+     "edge_id": "edge:edd23eba85ebdfa00baddc894dd097f36c49033e9f01c830eddefec9d605a43f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

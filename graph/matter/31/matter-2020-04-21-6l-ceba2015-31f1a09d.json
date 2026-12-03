@@ -1,0 +1,112 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-04-21-6l-ceba2015",
+ "type": "matter",
+ "name": "County Executive Officer and Sheriff request approval of the following actions: Declare the Automated Fingerprinting Identification System (Asset ID# 27123) cap",
+ "md": "graph/matter/31/matter-2020-04-21-6l-ceba2015-31f1a09d.md",
+ "json": "graph/matter/31/matter-2020-04-21-6l-ceba2015-31f1a09d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/31/matter-2020-04-21-6l-ceba2015-31f1a09d.json",
+ "aliases": [
+  "matter:2020-04-21-6L"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-04-21-6l-ceba2015",
+  "kind": "matter",
+  "name": "County Executive Officer and Sheriff request approval of the following actions: Declare the Automated Fingerprinting Identification System (Asset ID# 27123) capital asset as surplus and no longer requ",
+  "props": {
+   "body": "lane3-bos-2019-2020.jsonl",
+   "date": "2020-04-21",
+   "file": "6L",
+   "merged_alias_ids": [
+    "matter:2020-04-21-6L"
+   ],
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4557"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15159",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:5c255ccb431e659074e87f56bd68eaaa497976d6cb0a1262b4a29b20c51cafd2",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05106",
+     "name": "board_action_recorded",
+     "path": "graph/fact/1d/fact-r2evote-05106-1dafa721.json",
+     "edge_id": "edge:4f46ba19ecd678ed13c41dc3eef412ce53abe5a1c1f24299f7e95a70401c5af3",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05107",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/0e/fact-r2evote-05107-0e284bff.json",
+     "edge_id": "edge:4aea982be833c1d3b29d9c67abfd52397ca91ba8fbe31d036e5fa2b8fceceee5",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:c2f44d9d59f0ff1118b062b991d1a0e5de037181cb3bcf8dc48262536f525c7a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gregory",
+     "name": "person:gregory",
+     "path": "graph/person/75/person-gregory-758d1cca.json",
+     "edge_id": "edge:05b1bca52c8760367c107e866770074fcfadc7604dd7725eccc930220a7987ed",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:1892ab71b2091e90294c34128a23a8437d14d111b0a7f3c5b344c4591368466e",
+     "evidence_status": "consent calendar, passed as block, no individual vote recorded"
+    }
+   ]
+  }
+ }
+}

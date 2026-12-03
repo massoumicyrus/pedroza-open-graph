@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2ELAND-00488",
+ "type": "fact",
+ "name": "ag_layer_intersection_r2",
+ "md": "graph/fact/0b/fact-r2eland-00488-0be42d76.md",
+ "json": "graph/fact/0b/fact-r2eland-00488-0be42d76.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/0b/fact-r2eland-00488-0be42d76.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2ELAND-00488",
+  "name": "ag_layer_intersection_r2",
+  "observed_at": "",
+  "predicate": "ag_layer_intersection_r2",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:11432",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "NO Agriculture_Public polygon intersects this parcel in live spatial query 2026-11-16",
+  "src": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Agriculture_Public/FeatureServer/0 | live spatial query 2026-11-16, esriSpatialRelIntersects against drawn parcel boundary",
+  "subject": "parcel:032-490-013",
+  "text": "NO Agriculture_Public polygon intersects this parcel in live spatial query 2026-11-16",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "R2ELAND-00488",
+   "object": "NO Agriculture_Public polygon intersects this parcel in live spatial query 2026-11-16",
+   "predicate": "ag_layer_intersection_r2",
+   "source": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Agriculture_Public/FeatureServer/0 | live spatial query 2026-11-16, esriSpatialRelIntersects against drawn parcel boundary",
+   "subject": "parcel:032-490-013"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-490-013",
+     "name": "parcel:032-490-013",
+     "path": "graph/parcel/parcel-032-490-013-27971eb5.json",
+     "edge_id": "edge:e53a89206bd74adff8234c15ec6cf47401aba7ba56a9322b091b65ba63d4058d",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

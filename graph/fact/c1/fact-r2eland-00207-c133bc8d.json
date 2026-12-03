@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2ELAND-00207",
+ "type": "fact",
+ "name": "street_address_gis_live_r2",
+ "md": "graph/fact/c1/fact-r2eland-00207-c133bc8d.md",
+ "json": "graph/fact/c1/fact-r2eland-00207-c133bc8d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c1/fact-r2eland-00207-c133bc8d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2ELAND-00207",
+  "name": "street_address_gis_live_r2",
+  "observed_at": "",
+  "predicate": "street_address_gis_live_r2",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:11151",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "4110 ATLAS PEAK RD",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Parcels_Public/FeatureServer/0 | live query 2026-11-16, attribute streetaddr",
+  "subject": "parcel:032-160-089",
+  "text": "4110 ATLAS PEAK RD",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "R2ELAND-00207",
+   "object": "4110 ATLAS PEAK RD",
+   "predicate": "street_address_gis_live_r2",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Parcels_Public/FeatureServer/0 | live query 2026-11-16, attribute streetaddr",
+   "subject": "parcel:032-160-089"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-160-089",
+     "name": "parcel:032-160-089",
+     "path": "graph/parcel/parcel-032-160-089-770d1285.json",
+     "edge_id": "edge:a6960d2f0d58f745958a6b2ef667b6566ae577e4bc36d65f63f4b39ad41df253",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

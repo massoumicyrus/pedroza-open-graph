@@ -1,0 +1,49 @@
+# matter, group ef
+
+45 objects.
+
+- [8:00 AM Special Meeting - Closed Session PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Agricultural Commissioner/Sealer of Weigh](matter-2022-05-03-21-631-febae770-efab3ffa.md) `matter:2022-05-03-21-631-febae770`
+- [Acting Director of Human Resources request adoption of a resolution creating a new policy in the Napa County Policy Manual, Part I: Section 37CC - Pets in the W](matter-2018-07-24-6m-7af5c142-ef9ff02b.md) `matter:2018-07-24-6m-7af5c142`
+- [Adopt a Resolution reserving $1,500,000 of Affordable Housing Funds for a 77-unit project, known as Monarch Landing, located in the City of Napa. (Fiscal Impact](matter-2024-04-09-24-586-12ee0271-ef3f9d8d.md) `matter:2024-04-09-24-586-12ee0271`
+- [Agreement for Work Order and Asset Management Software and Implementation Services](matter-2013-11-19-hist-9324-cbc1d9dd-ef62efcf.md) `matter:2013-11-19-hist-9324-cbc1d9dd`
+- [Approve a Budget Amendment to increase the appropriations by $70,000 in Fire Operations to purchase a 2023 Ford Expedition and 6 Motorola Dual Band Radios, waiv](matter-2024-08-20-24-1397-fd05f8e7-efebceed.md) `matter:2024-08-20-24-1397-fd05f8e7`
+- [Approve and authorize Purchase and Sale Agreement No. 250069B (FC) for the acquisition of one Flood Protection Levee Easement, one Slope Easement, and one Tempo](matter-2024-09-17-24-1584-7b836f7f-ef9c5528.md) `matter:2024-09-17-24-1584-7b836f7f`
+- [Auditor-Controller to present and request acceptance of the County’s Single Audit Report for the fiscal year ended June 30, 2014.](matter-2015-03-24-6i-d3738ac3-ef9a5aff.md) `matter:2015-03-24-6i-d3738ac3`
+- [Authorize the purchase of a capital asset for a Large Volume Lead/Lag System (Arsenic Water Treatment); approve and authorize Amendment No. 1 to Agreement No. 2](matter-2024-09-10-24-1458-2501c5e7-ef7c0ad4.md) `matter:2024-09-10-24-1458-2501c5e7`
+- [Chief Information Officer requests approval of and authorization for the Chair to sign the following for the term July 1, 2015 to June 30, 2016, with an automat](matter-2015-06-09-6i-a7b8ad01-ef7c0466.md) `matter:2015-06-09-6i-a7b8ad01`
+- [CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Human Resources Deputy She](matter-2022-10-04-22-1829-5288dd23-ef630570.md) `matter:2022-10-04-22-1829-5288dd23`
+- [CONSENT ITEMS](matter-2022-04-05-x-c66f4af9-ef6fbde9.md) `matter:2022-04-05-x-c66f4af9`
+- [County Executive Officer/Director of Emergency Services requests the following related to the Bay Area Air Quality Management District (BAAQMD) programs distrib](matter-2022-05-03-22-914-cb4fd4f0-ef7d2358.md) `matter:2022-05-03-22-914-cb4fd4f0`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-04-05-6a-8740306f-ef79898d.md) `matter:2016-04-05-6a-8740306f`
+- [Director of Housing and Homeless Services requests the following related to housing and homeless services programs: 1. Adoption of a resolution to apply for and](matter-2020-04-14-6q-5b42616c-eff01556.md) `matter:2020-04-14-6q-5b42616c`
+- [Director of Public Works requests approval of a Budget Amendment for the following (4/5 vote required): 1. Creation of a new Roads Capital Improvement Project f](matter-2023-12-05-23-1902-03c944a2-efc2cfe5.md) `matter:2023-12-05-23-1902-03c944a2`
+- [Director of Public Works requests approval of plans and specifications for the "Napa County Hall of Justice Earthquake Epoxy Injection Repairs Project," PW 15-1](matter-2015-12-08-6f-73ba70b5-efeda1f4.md) `matter:2015-12-08-6f-73ba70b5`
+- [Director of Public Works requests approval of the following actions regarding the purchase of paint sprayer: 1. Approval of a Budget Transfer increasing appropr](matter-2021-09-14-21-863-1f2e6a05-efca5093.md) `matter:2021-09-14-21-863-1f2e6a05`
+- [DISCUSSION AND POSSIBLE ACTION: Staff to provide an analysis of a request for grant funding in the amount of $98,500 from the Town of Yountville for the purchas](matter-2023-02-06-23-0188-d75cfc45-ef3c0454.md) `matter:2023-02-06-23-0188-d75cfc45`
+- [District Manager requests approval of and authorization for the Chairperson to sign the following amendments to agreements for water supply associated with the ](matter-2022-04-05-22-673-de19733c-efdfad6c.md) `matter:2022-04-05-22-673-de19733c`
+- [Housing Choice Voucher Program Administrative Plan Amendments](matter-2013-04-02-hist-8555-a3c1b8a1-ef804d54.md) `matter:2013-04-02-hist-8555-a3c1b8a1`
+- [Interim County Executive Officer the following related to the American Rescue Plan Act (ARPA) (4/5 vote required): 1. A Budget Adjustment funding Behavioral Hea](matter-2022-12-13-22-2251-efe9b5a5-efe837aa.md) `matter:2022-12-13-22-2251-efe9b5a5`
+- [matter:2015-04-21-6d-39da0935](matter-2015-04-21-6d-39da0935-ef21eba1.md) `matter:2015-04-21-6d-39da0935`
+- [matter:2015-12-15-10A](matter-2015-12-15-10a-ef8b3054.md) `matter:2015-12-15-10A`
+- [matter:2016-01-05-10B](matter-2016-01-05-10b-ef1f2de0.md) `matter:2016-01-05-10B`
+- [matter:2016-06-14-9G](matter-2016-06-14-9g-ef1f89ff.md) `matter:2016-06-14-9G`
+- [matter:2017-01-10-6I](matter-2017-01-10-6i-ef0f7ee4.md) `matter:2017-01-10-6I`
+- [matter:2017-06-13-6O](matter-2017-06-13-6o-ef287f70.md) `matter:2017-06-13-6O`
+- [matter:2017-08-29-6V](matter-2017-08-29-6v-ef390ca6.md) `matter:2017-08-29-6V`
+- [matter:2017-12-28-6C](matter-2017-12-28-6c-ef565c35.md) `matter:2017-12-28-6C`
+- [matter:2018-02-06-9C](matter-2018-02-06-9c-ef43b937.md) `matter:2018-02-06-9C`
+- [matter:2018-03-20-6Z](matter-2018-03-20-6z-ef608988.md) `matter:2018-03-20-6Z`
+- [matter:2018-07-10-6t-3a94ed13](matter-2018-07-10-6t-3a94ed13-ef3c0a85.md) `matter:2018-07-10-6t-3a94ed13`
+- [matter:2018-07-24-6h-e0fdc1ae](matter-2018-07-24-6h-e0fdc1ae-efb9fbcf.md) `matter:2018-07-24-6h-e0fdc1ae`
+- [matter:2019-01-15-9A](matter-2019-01-15-9a-efef2ae5.md) `matter:2019-01-15-9A`
+- [matter:2019-07-09-6O](matter-2019-07-09-6o-efa584e0.md) `matter:2019-07-09-6O`
+- [matter:2020-06-23-6B](matter-2020-06-23-6b-ef4b0081.md) `matter:2020-06-23-6B`
+- [matter:2020-11-17-6W](matter-2020-11-17-6w-efb73d21.md) `matter:2020-11-17-6W`
+- [matter:2021-06-22-21-346-404ce7a2](matter-2021-06-22-21-346-404ce7a2-ef81672e.md) `matter:2021-06-22-21-346-404ce7a2`
+- [matter:2021-12-07-21-1276-23608198](matter-2021-12-07-21-1276-23608198-ef65202b.md) `matter:2021-12-07-21-1276-23608198`
+- [matter:2022-05-03-22-925-fe908df3](matter-2022-05-03-22-925-fe908df3-ef2415f0.md) `matter:2022-05-03-22-925-fe908df3`
+- [matter:2023-03-14-23-0389](matter-2023-03-14-23-0389-ef48bc70.md) `matter:2023-03-14-23-0389`
+- [matter:2023-05-02-23-0612-41c34ad2](matter-2023-05-02-23-0612-41c34ad2-effd5621.md) `matter:2023-05-02-23-0612-41c34ad2`
+- [matter:2024-02-27-23-464-6ac503b1](matter-2024-02-27-23-464-6ac503b1-effb4d33.md) `matter:2024-02-27-23-464-6ac503b1`
+- [matter:2024-07-09-24-1112-4351f14d](matter-2024-07-09-24-1112-4351f14d-ef467081.md) `matter:2024-07-09-24-1112-4351f14d`
+- [Prevailing Wage Requirements for Public Works Contracts](matter-2014-10-21-hist-11424-ed057173-efa78238.md) `matter:2014-10-21-hist-11424-ed057173`

@@ -1,0 +1,50 @@
+# matter, group 20
+
+46 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2018-05-08-9a-278e8da9-20e4e690.md) `matter:2018-05-08-9a-278e8da9`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2017-05-09-9c-af620d85-20850804.md) `matter:2017-05-09-9c-af620d85`
+- [Accept and file the quarterly report to the Napa County Housing Authority for the quarter ended December 31, 2023. (No Fiscal Impact; Discretionary)](matter-2024-03-12-24-191-5bf52895-20cd14e5.md) `matter:2024-03-12-24-191-5bf52895`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests the Board accept the itemized report of the costs of the abatement work performed at 7460 Wild](matter-2016-02-09-6f-cd86f87d-20602f6c.md) `matter:2016-02-09-6f-cd86f87d`
+- [Auditor-Controller requests adoption of a resolution establishing the Fiscal Year 2021-2022 appropriation limit and estimated revenue subject to the limit for t](matter-2021-09-28-21-825-9211a28c-20d7cc3f.md) `matter:2021-09-28-21-825-9211a28c`
+- [Authorize District Manager to sign water supply contracts with current and new customers (subcontractors) for a portion of the District’s Solano Project Water a](matter-2024-02-20-24-159-5e17f087-200fe228.md) `matter:2024-02-20-24-159-5e17f087`
+- [Basic Financial Statements for the year ended June 30, 2012](matter-2013-06-04-hist-9097-cc0ac385-20619cd2.md) `matter:2013-06-04-hist-9097-cc0ac385`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (One case) Closed session hel](matter-2017-02-07-15c-4973d33a-2062765f.md) `matter:2017-02-07-15c-4973d33a`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Properties: APNs 044-220-004, 044-220-008, 044-220-024 Negotiating Party: Richard Tho](matter-2023-12-05-23-1937-75b28a3f-20733022.md) `matter:2023-12-05-23-1937-75b28a3f`
+- [CONSENT ITEMS](matter-2022-12-06-x-20db4fde-20574dbc.md) `matter:2022-12-06-x-20db4fde`
+- [County Counsel requests approval of and authorization for the](matter-2016-03-01-6h-b2486e9b-201e3c3c.md) `matter:2016-03-01-6h-b2486e9b`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-05-24-6n-d77fd22a-20bb855a.md) `matter:2016-05-24-6n-d77fd22a`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 190259B with the Department ](matter-2021-08-17-21-679-7645f2d4-2000e213.md) `matter:2021-08-17-21-679-7645f2d4`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 3 to Agreement No. 7956 with Stericycle, decrea](matter-2015-04-07-6e-c7a54507-20ddb397.md) `matter:2015-04-07-6e-c7a54507`
+- [Director of Human Resources to introduce new County employees.](matter-2023-01-10-23-0058-ce20cc3e-20eee2aa.md) `matter:2023-01-10-23-0058-ce20cc3e`
+- [Director of Library Services and Community Outreach requests the Board to accept and instruct the Clerk of the Board to file the quarterly report of donations i](matter-2021-11-02-21-1161-ec46c518-207b1faa.md) `matter:2021-11-02-21-1161-ec46c518`
+- [Director of Public Works requests approval of a Budget Adjustment increasing appropriations in the Airport Operations Capital Asset account (Fund 5010, Org 5010](matter-2023-03-14-23-0419-861f23b6-2052920f.md) `matter:2023-03-14-23-0419-861f23b6`
+- [Director of Public Works requests approval of a Budget Adjustment increasing Construction Services appropriations by $28,325 in Project 22020-Child Welfare Serv](matter-2023-10-10-23-1680-eed7305e-20b8bc2b.md) `matter:2023-10-10-23-1680-eed7305e`
+- [Director of Public Works requests approval of a Budget Amendment increasing Depreciation Expenses appropriations by $10,000 and Equipment appropriations by $33,](matter-2023-11-28-23-1875-2d624a76-20e8ed2f.md) `matter:2023-11-28-23-1875-2d624a76`
+- [Director of Public Works requests approval of plans and specifications for the "Administration Building Earthquake Exterior Envelope and Structural Repairs Proj](matter-2015-02-03-6e-da3ae968-20e4776f.md) `matter:2015-02-03-6e-da3ae968`
+- [District Attorney requests approval of and authorization for the](matter-2016-10-04-6b-991d75ea-20c14469.md) `matter:2016-10-04-6b-991d75ea`
+- [matter:2015-09-15-6h-be26764d](matter-2015-09-15-6h-be26764d-204b52c1.md) `matter:2015-09-15-6h-be26764d`
+- [matter:2016-06-21-11A](matter-2016-06-21-11a-208cb5bb.md) `matter:2016-06-21-11A`
+- [matter:2017-05-16-6R](matter-2017-05-16-6r-20c9decd.md) `matter:2017-05-16-6R`
+- [matter:2017-08-15-6L](matter-2017-08-15-6l-20c3377b.md) `matter:2017-08-15-6L`
+- [matter:2019-02-26-6G](matter-2019-02-26-6g-20e62ee4.md) `matter:2019-02-26-6G`
+- [matter:2019-08-27-9D](matter-2019-08-27-9d-205dd10e.md) `matter:2019-08-27-9D`
+- [matter:2019-11-12-6S](matter-2019-11-12-6s-20a021a3.md) `matter:2019-11-12-6S`
+- [matter:2020-03-24-6K](matter-2020-03-24-6k-200f9e10.md) `matter:2020-03-24-6K`
+- [matter:2020-06-23-6II](matter-2020-06-23-6ii-20943acc.md) `matter:2020-06-23-6II`
+- [matter:2020-10-20-10A](matter-2020-10-20-10a-20378a10.md) `matter:2020-10-20-10A`
+- [matter:2020-10-20-6C](matter-2020-10-20-6c-20fb7ac7.md) `matter:2020-10-20-6C`
+- [matter:2020-11-10-6k-76d41d97](matter-2020-11-10-6k-76d41d97-20b1d4ce.md) `matter:2020-11-10-6k-76d41d97`
+- [matter:2021-08-10-21-774-2d976442](matter-2021-08-10-21-774-2d976442-20bb1aca.md) `matter:2021-08-10-21-774-2d976442`
+- [matter:2021-08-24-21-755-979a5ccd](matter-2021-08-24-21-755-979a5ccd-20a75d2d.md) `matter:2021-08-24-21-755-979a5ccd`
+- [matter:2021-09-14-21-614-f9538b81](matter-2021-09-14-21-614-f9538b81-20203825.md) `matter:2021-09-14-21-614-f9538b81`
+- [matter:2023-04-18-23-0327](matter-2023-04-18-23-0327-2073ec68.md) `matter:2023-04-18-23-0327`
+- [matter:2023-05-16-23-0785-f6cae771](matter-2023-05-16-23-0785-f6cae771-201c6ee3.md) `matter:2023-05-16-23-0785-f6cae771`
+- [matter:2023-06-27-23-1133-a1aa17fe](matter-2023-06-27-23-1133-a1aa17fe-20bf4a8e.md) `matter:2023-06-27-23-1133-a1aa17fe`
+- [matter:2024-05-21-24-745](matter-2024-05-21-24-745-20afd07b.md) `matter:2024-05-21-24-745`
+- [matter:2026-03-24-26-375](matter-2026-03-24-26-375-20e1aaa4.md) `matter:2026-03-24-26-375`
+- [Presentation of a proclamation to Joelle Gallagher, Executive](matter-2016-04-05-4a-dfcb7fe0-200448d0.md) `matter:2016-04-05-4a-dfcb7fe0`
+- [Presentation of a proclamation to the District Attorney's Office, Victim Services declaring April 10 through 16, 2016, as "National Crime Victims' Rights Week".](matter-2016-04-05-4b-0679d036-201582ac.md) `matter:2016-04-05-4b-0679d036`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)Title: Acting Director of Corrections Closed session held. No reportable action.](matter-2018-12-18-15a-aa8f0352-20f7cc2b.md) `matter:2018-12-18-15a-aa8f0352`
+- [PUBLIC HEARING 2:00 PM - Fiscal Year 2024-25 Monticello Public Cemetery District (MPCD) Budget Conduct a Public Hearing to consider testimony on the Fiscal Year](matter-2024-06-11-24-629-edda5ca0-20d009a5.md) `matter:2024-06-11-24-629-edda5ca0`
+- [Update on the Traffic Study and Analysis of Streets West of Downtown Napa Project (TS11PW01)](matter-2013-01-15-hist-8235-f5013bb3-200412ab.md) `matter:2013-01-15-hist-8235-f5013bb3`

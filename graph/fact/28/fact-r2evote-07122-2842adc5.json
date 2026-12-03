@@ -1,0 +1,41 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-07122",
+ "type": "fact",
+ "name": "legistar_per_member_votes_retrieved_2023_2024_completed",
+ "md": "graph/fact/28/fact-r2evote-07122-2842adc5.md",
+ "json": "graph/fact/28/fact-r2evote-07122-2842adc5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/28/fact-r2evote-07122-2842adc5.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEGISTAR-API",
+  "id": "fact:R2EVOTE-07122",
+  "name": "legistar_per_member_votes_retrieved_2023_2024_completed",
+  "observed_at": "",
+  "predicate": "legistar_per_member_votes_retrieved_2023_2024_completed",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20697",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "190 event items with per-member Legistar votes (round-1 held subset was 189)",
+  "src": "https://webapi.legistar.com/v1/Napa/EventItems/{EventItemId}/Votes | votes-2023-2026.json harvest: every lane-5 candidate EventItemId (matter file plus action name or passed flag) queried",
+  "subject": "body:napacounty-bos",
+  "text": "190 event items with per-member Legistar votes (round-1 held subset was 189)",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEGISTAR-API",
+   "id": "R2EVOTE-07122",
+   "object": "190 event items with per-member Legistar votes (round-1 held subset was 189)",
+   "predicate": "legistar_per_member_votes_retrieved_2023_2024_completed",
+   "source": "https://webapi.legistar.com/v1/Napa/EventItems/{EventItemId}/Votes | votes-2023-2026.json harvest: every lane-5 candidate EventItemId (matter file plus action name or passed flag) queried",
+   "subject": "body:napacounty-bos"
+  },
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {}
+}

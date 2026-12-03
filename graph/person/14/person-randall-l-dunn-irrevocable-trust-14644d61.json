@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:randall-l-dunn-irrevocable-trust",
+ "type": "person",
+ "name": "Randall L Dunn Irrevocable Trust",
+ "md": "graph/person/14/person-randall-l-dunn-irrevocable-trust-14644d61.md",
+ "json": "graph/person/14/person-randall-l-dunn-irrevocable-trust-14644d61.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/14/person-randall-l-dunn-irrevocable-trust-14644d61.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:randall-l-dunn-irrevocable-trust",
+  "kind": "person",
+  "name": "Randall L Dunn Irrevocable Trust",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9669",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:dunn-vineyards",
+     "name": "Dunn Vineyards",
+     "path": "graph/company/company-dunn-vineyards-4c407674.json",
+     "edge_id": "edge:eccd95d61c51c47493382c2ca8285dce14c9b81038c67db8e62e9b3d679b66af",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00604",
+     "name": "member_of",
+     "path": "graph/fact/e8/fact-eppl-00604-e82d2d36.json",
+     "edge_id": "edge:c7696bb563f64e4497bb373a469c795b3d791fc7cf4f89a712ea466f7829166b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00605",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/e9/fact-eppl-00605-e9d4a422.json",
+     "edge_id": "edge:62870d8ccd18b27efc8659b1711cb72119905961a2effb6f0e09085198db27ca",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0373",
+     "name": "member_of",
+     "path": "graph/fact/20/fact-f-s0373-20dde4fb.json",
+     "edge_id": "edge:8be56e730a0562982d113dedcad018fb15ce1a453e955d65d3297d8e52464178",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

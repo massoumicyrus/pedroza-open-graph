@@ -1,0 +1,103 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:ridge-tolbert",
+ "type": "person",
+ "name": "Ridge Tolbert",
+ "md": "graph/person/b1/person-ridge-tolbert-b1c8f978.md",
+ "json": "graph/person/b1/person-ridge-tolbert-b1c8f978.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/b1/person-ridge-tolbert-b1c8f978.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person:ridge-tolbert",
+  "kind": "person",
+  "name": "Ridge Tolbert",
+  "props": {
+   "disposition": "new",
+   "lanes": [
+    4
+   ],
+   "note": "Patient board member on the merged CommuniCare+OLE board, entered via the Yolo County / CommuniCare side of the 2023 merger. Surname match with Sonia Tolbert resolved toward coincidence: independent origins documented; any relationship UNSOURCED and not indicated."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1608",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:communicare-health-centers",
+     "name": "CommuniCare Health Centers",
+     "path": "graph/organization/cd/org-communicare-health-centers-cd74b3d3.json",
+     "edge_id": "edge:39a7e8bc95e83f22e178a0e77b3b7965ba57a1ca74fdf41192dda4fa74177d6d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:sonia-tolbert",
+     "name": "Sonia Tolbert",
+     "path": "graph/person/a3/person-sonia-tolbert-a38085b0.json",
+     "edge_id": "edge:ae5bc6e39a034f512e5daad91d9cf9d3ef345480049fb0865cb6f87084106091",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-00300",
+     "name": "role_or_description",
+     "path": "graph/fact/7d/fact-eppl-00300-7d1fc1db.json",
+     "edge_id": "edge:3f884ab50a1f13597a0607ba1770635747bd94ee02982d4b09ae839c567bb80a",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-00301",
+     "name": "officer_of",
+     "path": "graph/fact/af/fact-eppl-00301-afcae191.json",
+     "edge_id": "edge:5ea4df8784ea33fb39068682be2ad15ccdacd687f0a8bca6bafe268fe42c830a",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00302",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/8e/fact-eppl-00302-8e3d885b.json",
+     "edge_id": "edge:9c8a3540bcb32034e186500715e8441a40c3052591c39d10e3b4c286cab8e9c9",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2103",
+     "name": "officer_of",
+     "path": "graph/fact/ce/fact-f-s2103-ceb52121.json",
+     "edge_id": "edge:352a93a77f5c199257bcc568005a61739fb54373e2ecd53aeebc2d25ba68bd81",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2104",
+     "name": "officer_of",
+     "path": "graph/fact/41/fact-f-s2104-418c3b54.json",
+     "edge_id": "edge:38de5ed15c88485341135ca21c5674f481b8f12af7bbe9c3377ff4387c3d13eb",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

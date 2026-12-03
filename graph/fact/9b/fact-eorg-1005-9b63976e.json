@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1005",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/9b/fact-eorg-1005-9b63976e.md",
+ "json": "graph/fact/9b/fact-eorg-1005-9b63976e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/9b/fact-eorg-1005-9b63976e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1005",
+  "name": "entity_type",
+  "observed_at": "1999-07-30",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5615",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Limited Liability Company",
+  "src": "https://www.bizapedia.com/pestoni-brothers-llc.html | objects.jsonl id=company:pestoni-brothers-llc props.sos_* (match=FOUND)",
+  "subject": "company:pestoni-brothers-llc",
+  "text": "Limited Liability Company",
+  "type": "fact",
+  "value": {
+   "date": "1999-07-30",
+   "grade": "LEAD",
+   "id": "EORG-1005",
+   "object": "Limited Liability Company",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/pestoni-brothers-llc.html | objects.jsonl id=company:pestoni-brothers-llc props.sos_* (match=FOUND)",
+   "subject": "company:pestoni-brothers-llc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:pestoni-brothers-llc",
+     "name": "Pestoni Brothers, LLC",
+     "path": "graph/company/company-pestoni-brothers-llc-2140b37a.json",
+     "edge_id": "edge:ff2ab9b7f90c0b2504a79279f11eeca37a55f35b123c2349c252136972077aa4",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

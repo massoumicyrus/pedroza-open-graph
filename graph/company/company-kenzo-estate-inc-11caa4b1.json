@@ -1,0 +1,87 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:kenzo-estate-inc",
+ "type": "company",
+ "name": "Kenzo Estate, Inc.",
+ "md": "graph/company/company-kenzo-estate-inc-11caa4b1.md",
+ "json": "graph/company/company-kenzo-estate-inc-11caa4b1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-kenzo-estate-inc-11caa4b1.json",
+ "aliases": [
+  "donor:kenzo-estate-inc"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "company:kenzo-estate-inc",
+  "kind": "company",
+  "name": "Kenzo Estate, Inc.",
+  "props": {
+   "city": "Napa",
+   "employer": "",
+   "merged_alias_ids": [
+    "donor:kenzo-estate-inc"
+   ],
+   "note": "County committee donor; printed forms: Kenzo Estate Inc; Kenzo Estate, Inc.",
+   "occupation": "",
+   "zip": "94558"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:19006",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:0b96c9d065904011a32a38875bbaa967b7607b7aa01bb5f1f0b4fd701b8800de",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:9a4f1d251eeeb23620c93d7274cd4a4411cf53b9b9242912f4e24314814d07e1",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:AT01-F298",
+     "name": "alias_of",
+     "path": "graph/fact/eb/fact-at01-f298-ebef8dd0.json",
+     "edge_id": "edge:c740676e1f666af6da15e66a17b3b1e1fd65c730f42c2148a18a261ee855cea2",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:sha256:5fde03f0415b61a794cec62bbea3feeba0af24901746a02b8086899dd614deda",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/be/fact-sha256-5fde03f0415b61a794cec62bbea3feeba0af24901746a02b-be59a905.json",
+     "edge_id": "edge:dedc4ae5742231bbae353b1a2b29a91af15d9b025df6fea2ecd314934e50e75a",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

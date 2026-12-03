@@ -1,0 +1,103 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "request:napa-county:26-1718",
+ "type": "public_records_request",
+ "name": "District 4 appointment records for Alfredo Pedroza",
+ "md": "graph/public_records_request/request-napa-county-26-1718-b3aed051.md",
+ "json": "graph/public_records_request/request-napa-county-26-1718-b3aed051.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_records_request/request-napa-county-26-1718-b3aed051.json",
+ "aliases": [],
+ "record": {
+  "agency_id": "organization:napacounty.gov",
+  "agency_label": "Napa County",
+  "aliases": [
+   "D4-APPT-01"
+  ],
+  "classification": "tracked_request_or_submission",
+  "created_at": "2026-11-18T06:44:35.783Z",
+  "events": [
+   {
+    "at": "2026-11-17",
+    "date_precision": "calendar_day_pt",
+    "source_id": "https://countyofnapa.nextrequest.com/requests/26-1718",
+    "type": "agency_submission_receipt"
+   }
+  ],
+  "id": "request:napa-county:26-1718",
+  "latest_observed_state": "Filed — agency receipt verified",
+  "latest_state_note": "D4-APPT-01 seeks the County-held signed appointment instrument, transmittal, receipt, oath and effective date. State Archives said it could not confirm the transfer. Agency portal receipt verified.",
+  "name": "District 4 appointment records for Alfredo Pedroza",
+  "portal_url": "https://countyofnapa.nextrequest.com/requests/26-1718",
+  "provenance": [
+   {
+    "locator": "Agency case and receipt",
+    "source_id": "https://countyofnapa.nextrequest.com/requests/26-1718"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "https://countyofnapa.nextrequest.com/requests/26-1718",
+    "evidence_status": "source_reported",
+    "relation": "addressed_to_custodian",
+    "to": "organization:napacounty.gov"
+   },
+   {
+    "evidence": "https://countyofnapa.nextrequest.com/requests/26-1718",
+    "evidence_status": "source_reported",
+    "relation": "about",
+    "to": "ENT-PERSON-PEDROZA"
+   }
+  ],
+  "return_state": "no_return_linked_in_reconciled_corpus",
+  "scope_summaries": [
+   {
+    "representation": "Verified agency receipt and available scope summary.",
+    "source_id": "https://countyofnapa.nextrequest.com/requests/26-1718",
+    "summary": "D4-APPT-01 seeks the County-held signed appointment instrument, transmittal, receipt, oath and effective date. State Archives said it could not confirm the transfer. Agency portal receipt verified."
+   }
+  ],
+  "src": "https://countyofnapa.nextrequest.com/requests/26-1718",
+  "submission_audit": [
+   {
+    "agency_case_number": "26-1718",
+    "evidence_ref": "https://countyofnapa.nextrequest.com/requests/26-1718",
+    "filing_id": "D4-APPT-01",
+    "status_reported": "Filed — agency receipt verified"
+   }
+  ],
+  "submission_state": "agency_receipt_verified",
+  "title": "District 4 appointment records for Alfredo Pedroza",
+  "tracking_id": "26-1718",
+  "type": "public_records_request",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:8e0741c25a295a748521db00a99890d4ff2720cb5b90ae9d8fd311a9b0921820",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "addressed_to_custodian": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:napacounty.gov",
+     "name": "County of Napa",
+     "path": "graph/organization/8a/organization-napacounty-gov-8adfbcfc.json",
+     "edge_id": "edge:37dccf67626dd829ac430722191c7c7795f85e3eefa7ef54d1274942a79797e9",
+     "evidence_status": "source_reported"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

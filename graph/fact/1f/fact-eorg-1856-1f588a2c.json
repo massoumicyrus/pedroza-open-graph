@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1856",
+ "type": "fact",
+ "name": "entity_type",
+ "md": "graph/fact/1f/fact-eorg-1856-1f588a2c.md",
+ "json": "graph/fact/1f/fact-eorg-1856-1f588a2c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/1f/fact-eorg-1856-1f588a2c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1856",
+  "name": "entity_type",
+  "observed_at": "2016-03-14",
+  "predicate": "entity_type",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6466",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Stock Corporation - General",
+  "src": "https://www.bizapedia.com/water-audit-california.html | objects.jsonl id=org:water-audit-california props.sos_* (match=FOUND)",
+  "subject": "org:water-audit-california",
+  "text": "Stock Corporation - General",
+  "type": "fact",
+  "value": {
+   "date": "2016-03-14",
+   "grade": "LEAD",
+   "id": "EORG-1856",
+   "object": "Stock Corporation - General",
+   "predicate": "entity_type",
+   "source": "https://www.bizapedia.com/water-audit-california.html | objects.jsonl id=org:water-audit-california props.sos_* (match=FOUND)",
+   "subject": "org:water-audit-california"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:water-audit-california",
+     "name": "Water Audit California",
+     "path": "graph/organization/d1/org-water-audit-california-d1e2edec.json",
+     "edge_id": "edge:62e444b487f2629277f3a89d5e968c9e201688febf4525b9bc682ebec50c5e19",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

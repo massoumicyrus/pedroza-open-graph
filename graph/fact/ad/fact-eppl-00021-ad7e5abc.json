@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00021",
+ "type": "fact",
+ "name": "manager_of",
+ "md": "graph/fact/ad/fact-eppl-00021-ad7e5abc.md",
+ "json": "graph/fact/ad/fact-eppl-00021-ad7e5abc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ad/fact-eppl-00021-ad7e5abc.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EPPL-00021",
+  "name": "manager_of",
+  "observed_at": "2021-01-29",
+  "predicate": "manager_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8382",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:vinedos-ap-llc",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0006 source=CA SOS bizfile, pulled 2026-11-10; record:",
+  "subject": "person:esteban-llamas",
+  "text": "company:vinedos-ap-llc",
+  "type": "fact",
+  "value": {
+   "date": "2021-01-29",
+   "grade": "PRIMARY",
+   "id": "EPPL-00021",
+   "object": "company:vinedos-ap-llc",
+   "predicate": "manager_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0006 source=CA SOS bizfile, pulled 2026-11-10; record:",
+   "subject": "person:esteban-llamas"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:esteban-llamas",
+     "name": "Esteban Llamas",
+     "path": "graph/person/8a/person-esteban-llamas-8a1b2705.json",
+     "edge_id": "edge:2817de0cb9e7aa821b194638f307c9b3d25c9168d7075c16f4ea15d99a20d58d",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

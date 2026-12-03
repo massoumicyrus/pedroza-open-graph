@@ -1,0 +1,100 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G050",
+ "type": "proposed_evidence_acquisition",
+ "name": "Political committee treasurer/vendor crosswalk",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g050-2baa1827.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g050-2baa1827.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g050-2baa1827.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / Registrar",
+  "domain": "Declared incentives",
+  "id": "acquisition:G050",
+  "name": "Political committee treasurer/vendor crosswalk",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:a0dcc5fca22c4a32442ac596f309c41371599b363454535cf7e3003ef30a4dc1",
+  "provenance": [
+   {
+    "locator": "acquisitions/G050",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Political committee treasurer/vendor crosswalk",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G050"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1547",
+     "name": "Campaign filing records",
+     "path": "graph/public_records_request/request-napa-county-26-1547-0cd22fcd.json",
+     "edge_id": "edge:3cb522aaee73194a03da2673f617f0e00fc7fd189846c1d95f7a29ff57674fde",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:535ce9c95a797be09c52afa3061503beb46cdf2b50cf8ed322a14e199a08c872",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:a0dcc5fca22c4a32442ac596f309c41371599b363454535cf7e3003ef30a4dc1",
+     "name": "Source content a0dcc5fca22c",
+     "path": "graph/source_content/6e/sha256-a0dcc5fca22c4a32442ac596f309c41371599b363454535cf7e30-6e8638dc.json",
+     "edge_id": "edge:ad09baad748fecbb0dcac5e1a6be196a4012efdcdacae5ea4227792a5f126088",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:california-secretary-of-state-political-reform-division:PX-16",
+     "name": "State-held campaign filings and independent expenditure indexes",
+     "path": "graph/public_records_request/request-california-secretary-of-state-political-reform-divis-77b0b6aa.json",
+     "edge_id": "edge:a1e7469bac737f92262fed16280635f6bb7d08928ed8a90becff54b31d438667",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:city-of-napa:PX-07",
+     "name": "Public disclosures and political-finance filing index",
+     "path": "graph/public_records_request/request-city-of-napa-px-07-3a3334d0.json",
+     "edge_id": "edge:c0ad57a3208fb0b6e9345ca952887faa3856e8878a0d4b312fc7bfc87a37580e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1588",
+     "name": "Remaining public campaign and disclosure indexes and amendments",
+     "path": "graph/public_records_request/request-napa-county-26-1588-75aa8e12.json",
+     "edge_id": "edge:a0e439983ff3deca8006ba4eb483b43ecc25ff761b120cd2ec3c53a7d64f4515",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

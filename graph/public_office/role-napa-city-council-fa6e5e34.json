@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "role:napa-city-council",
+ "type": "public_office",
+ "name": "Napa City Council member",
+ "md": "graph/public_office/role-napa-city-council-fa6e5e34.md",
+ "json": "graph/public_office/role-napa-city-council-fa6e5e34.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/public_office/role-napa-city-council-fa6e5e34.json",
+ "aliases": [],
+ "record": {
+  "detail": "Elected in 2012; resignation effective January 2, 2015.",
+  "end": "2015-01-02",
+  "evidence_status": "official_sources_verified",
+  "id": "role:napa-city-council",
+  "name": "Napa City Council member",
+  "organization_id": "organization:cityofnapa.org",
+  "person_id": "ENT-PERSON-PEDROZA",
+  "provenance": [
+   {
+    "source_id": "source:mtc:2021-chair"
+   },
+   {
+    "source_id": "source:napa-city:staff-1136-2017"
+   }
+  ],
+  "start": "2012",
+  "title": "Napa City Council member",
+  "type": "public_office",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:e75b3e260d7c55697a6aeefc25f6c16d115bceffdd64e024a03b79e963c2d28e",
+     "evidence_status": null
+    }
+   ]
+  },
+  "office_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:cityofnapa.org",
+     "name": "City of Napa",
+     "path": "graph/organization/2b/organization-cityofnapa-org-2be4a339.json",
+     "edge_id": "edge:2c6e9d31b5916ccfad891e2474f1e86edbe9ff23257a431aa4b0d2ffafba4d96",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "held_public_office": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3e173ae4fb1c9f6dcf01593afe8539c3dc664720897d5b903ac00518bea6bd2c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPERM-0678",
+ "type": "fact",
+ "name": "operator_permit_history_summary",
+ "md": "graph/fact/ce/fact-eperm-0678-ce0603a8.md",
+ "json": "graph/fact/ce/fact-eperm-0678-ce0603a8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/ce/fact-eperm-0678-ce0603a8.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:EPERM-0678",
+  "name": "operator_permit_history_summary",
+  "observed_at": "",
+  "predicate": "operator_permit_history_summary",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8158",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "records 7; permit(s) 2800216; years 2022-2026; distinct sites 2: 7E-1 BROWN RANCH; 8F-1 ELAN COMPANY",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | R-PERMITS operator_histories.json (pass2 permittee queries, S0979)",
+  "subject": "operator:2800216",
+  "text": "records 7; permit(s) 2800216; years 2022-2026; distinct sites 2: 7E-1 BROWN RANCH; 8F-1 ELAN COMPANY",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "EPERM-0678",
+   "object": "records 7; permit(s) 2800216; years 2022-2026; distinct sites 2: 7E-1 BROWN RANCH; 8F-1 ELAN COMPANY",
+   "predicate": "operator_permit_history_summary",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | R-PERMITS operator_histories.json (pass2 permittee queries, S0979)",
+   "subject": "operator:2800216"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "operator:2800216",
+     "name": "operator:2800216",
+     "path": "graph/operator/operator-2800216-cd495620.json",
+     "edge_id": "edge:70de6b405852bc62b5d24c8f0bae377d5d74fee6503831f36d5c3c65c5d9a60f",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

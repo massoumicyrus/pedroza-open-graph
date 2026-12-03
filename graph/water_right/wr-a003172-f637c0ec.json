@@ -1,0 +1,73 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "wr-a003172",
+ "type": "water_right",
+ "name": "Water Right A003172 / Permit 1821 / License 5208 (City of Napa, Milliken Creek)",
+ "md": "graph/water_right/wr-a003172-f637c0ec.md",
+ "json": "graph/water_right/wr-a003172-f637c0ec.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/water_right/wr-a003172-f637c0ec.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "wr-a003172",
+  "kind": "water_right",
+  "name": "Water Right A003172 / Permit 1821 / License 5208 (City of Napa, Milliken Creek)",
+  "props": {
+   "lanes": [
+    "a"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1917",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "water_right",
+  "visibility": "public"
+ },
+ "out": {
+  "diverts_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "milliken-creek",
+     "name": "Milliken Creek",
+     "path": "graph/property/milliken-creek-b58ed2fc.json",
+     "edge_id": "edge:06f707697d3ecb23c8f6d22e94bf68813248a8c5ebd591c804f6641e57dcc674",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:19f5336b8a4eb177e2a512a6530c9e1c1aa96c2192fcd09e020aa44b229d7266",
+     "name": "fact:sha256:19f5336b8a4eb177e2a512a6530c9e1c1aa96c2192fcd09e020aa44b229d7266",
+     "path": "graph/fact/53/fact-sha256-19f5336b8a4eb177e2a512a6530c9e1c1aa96c2192fcd09e-53a2c25b.json",
+     "edge_id": "edge:b39a52db68d69651032ca953bb8c4297c8b3d04ac46eb3f28a2fd5a85113f65a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "holds": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:city-of-napa",
+     "name": "City of Napa",
+     "path": "graph/agency/agency-city-of-napa-c94b626f.json",
+     "edge_id": "edge:afe7fc558ff63c218cdf8e01940aeec7bc48ade15b7a961eb00af103a28a00d7",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

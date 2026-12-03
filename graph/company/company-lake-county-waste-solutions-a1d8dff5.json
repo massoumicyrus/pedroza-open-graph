@@ -1,0 +1,192 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:lake-county-waste-solutions",
+ "type": "company",
+ "name": "Lake County Waste Solutions Inc. (LCWS)",
+ "md": "graph/company/company-lake-county-waste-solutions-a1d8dff5.md",
+ "json": "graph/company/company-lake-county-waste-solutions-a1d8dff5.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-lake-county-waste-solutions-a1d8dff5.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company:lake-county-waste-solutions",
+  "kind": "company",
+  "name": "Lake County Waste Solutions Inc. (LCWS)",
+  "props": {
+   "_sources": [
+    "laneE"
+   ],
+   "note": "NEW. Waste Connections affiliate in Lake County (formerly C&S Waste Solutions); assumed operational control of SLRC by Oct 2025; both franchises amended Oct 28, 2025.",
+   "props": {
+    "agent_address": "251 LITTLE FALLS DRIVE, WILMINGTON, DE, 19808",
+    "agent_name": "CSC - LAWYERS INCORPORATING SERVICE",
+    "formation_date": "2007-05-24",
+    "mailing_address": "",
+    "managers_members_officers": "MARY ANNE WHITNEY; PATRICK SHEA; RONALD J MITTELSTAEDT; RONALD J MITTELSTAEDT",
+    "principal_address": "3 WATERWAY SQUARE PL STE 110, THE WOODLANDS, TX, 77380",
+    "sos_entity_number": "C2999314",
+    "sos_entity_type": "Corporation",
+    "sos_jurisdiction": "California",
+    "sos_match_status": "FOUND-VARIANT",
+    "sos_source_url": "https://www.bizapedia.com/lake-county-waste-solutions-inc.html",
+    "sos_status": "Active"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1492",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "operational_control_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:south-lake-refuse",
+     "name": "South Lake Refuse Company, LLC (SLRC)",
+     "path": "graph/company/company-south-lake-refuse-9d989c6b.json",
+     "edge_id": "edge:7653979619c7addb8784e0730f4372cec8e7393439d753d121530d93850d2488",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 12,
+   "listed": 12,
+   "items": [
+    {
+     "id": "fact:EORG-1141",
+     "name": "entity_number",
+     "path": "graph/fact/55/fact-eorg-1141-553d8c73.json",
+     "edge_id": "edge:3be1d4d56c6e1a40fa94da883e59c4194e40d50ea1d8426cf9aceff1941cbb46",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1142",
+     "name": "sos_status",
+     "path": "graph/fact/83/fact-eorg-1142-831799d5.json",
+     "edge_id": "edge:614c64bb5a1a80555d1f09fb7342eb94b6e5c642b3a395e04d55f31bf30d51bd",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1143",
+     "name": "entity_type",
+     "path": "graph/fact/9f/fact-eorg-1143-9f41a10c.json",
+     "edge_id": "edge:6e2f59d043ffd62fd46f5dc423f4add6c594b396c3111c7112e32991934bc921",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1144",
+     "name": "formation_date",
+     "path": "graph/fact/48/fact-eorg-1144-4858efb0.json",
+     "edge_id": "edge:52d658a372575b69d12d990f722a86fe3c34e84b3514df84455a169f37b30540",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1145",
+     "name": "principal_address",
+     "path": "graph/fact/27/fact-eorg-1145-276ee30a.json",
+     "edge_id": "edge:e695baa99f6ea5299f8fbda77e4b7db0127491b5afd0f9498318e312333ff0d2",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1146",
+     "name": "agent_for_service",
+     "path": "graph/fact/a3/fact-eorg-1146-a3b10d57.json",
+     "edge_id": "edge:8ef8541a53a54517f9b23a304f25abaf3f7fbfbae03a11e66c000d4fea724420",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EORG-1147",
+     "name": "agent_address",
+     "path": "graph/fact/cb/fact-eorg-1147-cb4608cb.json",
+     "edge_id": "edge:d5a14acae23a686b0865d0f090d593cd3448a9c666e7b864dbed4cb5ba734f99",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:F-S1689",
+     "name": "sos_entity_number",
+     "path": "graph/fact/42/fact-f-s1689-427fdf3f.json",
+     "edge_id": "edge:867dd8f0f3c6d22c1956c8dc1a43eab0e0b69fec5f127faa7af494299840f520",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1690",
+     "name": "sos_status",
+     "path": "graph/fact/62/fact-f-s1690-62ffb504.json",
+     "edge_id": "edge:c0d88230225a9974f95ee3fa3064d79a87a131a69880a9b74206cc3d39bba3e7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1691",
+     "name": "formation_date",
+     "path": "graph/fact/2b/fact-f-s1691-2bb8d2dc.json",
+     "edge_id": "edge:37740bb0edecf6a4105296fe4b2363d25d22014bcd60cbfa72fe72c0e91a07bd",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1692",
+     "name": "principal_address",
+     "path": "graph/fact/fe/fact-f-s1692-fe6a827a.json",
+     "edge_id": "edge:66eba2d757e6877e9d5193915fd8270815de9621fa7b8ffcbbd22c39a85d10b3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00279",
+     "name": "abc_license_search",
+     "path": "graph/fact/a7/fact-vm16-lanea-00279-a7105f74.json",
+     "edge_id": "edge:0cec97504ef20f98c7c3772319340951eb30ad323b5d56b52cdb88974baed8e6",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "officer_of": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "person:mary-anne-whitney",
+     "name": "Mary Anne Whitney",
+     "path": "graph/person/b0/person-mary-anne-whitney-b047f4ff.json",
+     "edge_id": "edge:c3242422df790effe19c3ed88a0bb877725699e37555402a2b2bf93c7a8ff57d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:patrick-j-shea",
+     "name": "Patrick J. Shea",
+     "path": "graph/person/6a/person-patrick-j-shea-6aee0797.json",
+     "edge_id": "edge:bd7dd040692d4b34e4297c172f0fdcc0d0a64bf02532381c0ac308d5f85a70de",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "person:ronald-j-mittelstaedt",
+     "name": "Ronald J. Mittelstaedt",
+     "path": "graph/person/73/person-ronald-j-mittelstaedt-736eea46.json",
+     "edge_id": "edge:a1f8cd405134053ca8db7c52c1f7c4cd5b7688d1c0fb988bae36ae9f6bce9c1e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:csc-lawyers-incorporating-service",
+     "name": "Csc - Lawyers Incorporating Service",
+     "path": "graph/company/company-csc-lawyers-incorporating-service-72ae7ca9.json",
+     "edge_id": "edge:4bb6126a13f6c5a9f7ad8da927e49a45ecddf93c1c64a1a13a1edd41b271407d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

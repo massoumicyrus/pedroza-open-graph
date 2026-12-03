@@ -1,0 +1,51 @@
+# press_story_published
+
+`fact:EP-F0126` · type `fact` · [JSON](fact-ep-f0126-7ad03d76.json)
+
+## Record
+
+- **id**: fact:EP-F0126
+- **type**: fact
+- **name**: press_story_published
+- **text**: Napa Valley Register published 'Napa County Supervisor Alfredo Pedroza won't face recall' (2023-03-30)
+- **quote**: Napa Valley Register published 'Napa County Supervisor Alfredo Pedroza won't face recall' (2023-03-30)
+- **src**: https://napavalleyregister.com/news/local/govt-and-politics/napa-county-supervisor-alfredo-pedroza-wont-face-recall/article_450c2c38-a8cb-11ed-a17c-7716a748a211.html | MASTER-stories.tsv S082; Topic: Recall
+- **evidence_status**: SOURCED
+- **observed_at**: 2023-03-30
+- **predicate**: press_story_published
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "facts.jsonl:10296",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+ }
+]
+```
+
+- **subject**: matter:pedroza-recall-2022-23
+- **visibility**: public
+
+- **value**: 
+
+```json
+{
+ "date": "2023-03-30",
+ "grade": "SOURCED",
+ "id": "EP-F0126",
+ "object": "Napa Valley Register published 'Napa County Supervisor Alfredo Pedroza won't face recall' (2023-03-30)",
+ "predicate": "press_story_published",
+ "source": "https://napavalleyregister.com/news/local/govt-and-politics/napa-county-supervisor-alfredo-pedroza-wont-face-recall/article_450c2c38-a8cb-11ed-a17c-7716a748a211.html | MASTER-stories.tsv S082; Topic: Recall",
+ "subject": "matter:pedroza-recall-2022-23"
+}
+```
+
+
+## Links out (this → other)
+
+**about** (1)
+
+- [Recall of Supervisor Alfredo Pedroza (2022-2023)](../../recall_effort/matter-pedroza-recall-2022-23-1f6312db.md) `matter:pedroza-recall-2022-23`
+

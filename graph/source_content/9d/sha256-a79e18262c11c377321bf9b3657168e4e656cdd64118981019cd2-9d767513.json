@@ -1,0 +1,77 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:a79e18262c11c377321bf9b3657168e4e656cdd64118981019cd2c7d861a2576",
+ "type": "source_content",
+ "name": "Audit campaign Meritage payments by vendor, date and amount",
+ "md": "graph/source_content/9d/sha256-a79e18262c11c377321bf9b3657168e4e656cdd64118981019cd2-9d767513.md",
+ "json": "graph/source_content/9d/sha256-a79e18262c11c377321bf9b3657168e4e656cdd64118981019cd2-9d767513.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/9d/sha256-a79e18262c11c377321bf9b3657168e4e656cdd64118981019cd2-9d767513.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:a79e18262c11c377321bf9b3657168e4e656cdd64118981019cd2c7d861a2576",
+  "name": "Audit campaign Meritage payments by vendor, date and amount",
+  "provenance": [
+   {
+    "locator": "content/sha256:a79e18262c11c377321bf9b3657168e4e656cdd64118981019cd2c7d861a2576",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": null,
+   "completion_criteria": "Distinct campaign spending ledger",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    }
+   ],
+   "id": "task:T051",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 3",
+   "source_row": 52,
+   "source_state": "BLOCKED — OWNER DECISION",
+   "source_where": "Campaign expenses",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Audit campaign Meritage payments by vendor, date and amount",
+   "type": "task",
+   "work_id": "T051"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:dfb72ad7ed80d40f534c93055989cc9322a9ba48c76315a61d413b51e373ea7b",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T051",
+     "name": "Audit campaign Meritage payments by vendor, date and amount",
+     "path": "graph/protocol_task/protocol-task-task-t051-d4bffb4a.json",
+     "edge_id": "edge:997c65f19c6741b7e7c720211fbb4b653718388922c31b0e024ee24a8c16efa5",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

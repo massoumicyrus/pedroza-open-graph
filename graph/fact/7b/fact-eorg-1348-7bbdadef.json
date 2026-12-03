@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1348",
+ "type": "fact",
+ "name": "agent_address",
+ "md": "graph/fact/7b/fact-eorg-1348-7bbdadef.md",
+ "json": "graph/fact/7b/fact-eorg-1348-7bbdadef.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/7b/fact-eorg-1348-7bbdadef.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1348",
+  "name": "agent_address",
+  "observed_at": "",
+  "predicate": "agent_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:5958",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "1401 21ST STREET SUITE R, SACRAMENTO, CA, 95811",
+  "src": "https://www.bizapedia.com/empire-aviation-usa-inc.html | objects.jsonl id=company-empire-aviation-usa props.sos_* (match=FOUND-VARIANT)",
+  "subject": "company-empire-aviation-usa",
+  "text": "1401 21ST STREET SUITE R, SACRAMENTO, CA, 95811",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1348",
+   "object": "1401 21ST STREET SUITE R, SACRAMENTO, CA, 95811",
+   "predicate": "agent_address",
+   "source": "https://www.bizapedia.com/empire-aviation-usa-inc.html | objects.jsonl id=company-empire-aviation-usa props.sos_* (match=FOUND-VARIANT)",
+   "subject": "company-empire-aviation-usa"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-empire-aviation-usa",
+     "name": "Empire Aviation USA",
+     "path": "graph/company/company-empire-aviation-usa-83ee42ab.json",
+     "edge_id": "edge:367df62bf082f45eb8d767bd3442439a445e5efc86ba5ae0678cadb279d6cae7",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

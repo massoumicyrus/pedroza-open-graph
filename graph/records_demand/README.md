@@ -1,0 +1,131 @@
+# Type: records-demand
+
+127 objects.
+
+- ['Public Comment with John Dunbar & Alfredo Pedroza' podcast record: platform show pages archived; host bio verbatim; pro](records-demand-t123-8cb8c497.md) `records-demand:T123`
+- [ABC license records: Jessup Cellars, J. Gregory Cellars, Vinedos AP / Provecho alcohol licenses](records-demand-t69-3bcc9710.md) `records-demand:T69`
+- [Accounts-payable / vendor payment records (Tyler Munis) for decision-class contract holders (waste, airport FBOs, OLE + ](records-demand-t27-45790f36.md) `records-demand:T27`
+- [Alicia Hardy departure / succession record | OLE board announcement + Health Plan of San Mateo appointment record](records-demand-t111-0ee9b93a.md) `records-demand:T111`
+- [Any non-grand-jury source naming the "one Supervisor" in the Jan 25, 2022 closed-session leak allegation — or an express](records-demand-t94-7487952b.md) `records-demand:T94`
+- [Assessor full-county products (Property Characteristics file; Custom Assessment Data sec. 40.080(a); Map File; sales sub](records-demand-t65-37d79176.md) `records-demand:T65`
+- [Attorney Little's post-death email to Cyrus offering him out of the grape contract](records-demand-t99-0764879f.md) `records-demand:T99`
+- [Board-overlap governing records | NVV Community Health Center board rosters; OLE/Foundation minutes + biographies for th](records-demand-t113-50045052.md) `records-demand:T113`
+- [Brenda Llamas Pedroza compensation backstop | 990 Part VII + Schedule J name search all years; Transparent California ne](records-demand-t56-81e91d8c.md) `records-demand:T56`
+- [Brenda Pedroza employment-record completion set | (a) Foundation Part VII + Schedule J FYE2014-FYE2025 read directly; (b](records-demand-t105-4e53ac87.md) `records-demand:T105`
+- [CA DOJ Registry of Charities file | RRF forms, filed audited financial statements, registry correspondence for OLE entit](records-demand-t48-f180fd06.md) `records-demand:T48`
+- [CA SOS UCC portal debtor-name searches: Vinedos AP LLC; Circle R Ranch LLC; Read Real Estate II LLC; Rocking R Ranch LLC; Foss Valley Ranch LLC; Upper Valley Di](records-demand-at03-ucc-portal-search-700d1446.md) `records-demand:at03-ucc-portal-search`
+- [Capital Impact Partners financing record for the claimed $1M Solano-expansion loan (CPCA Ventures program)](records-demand-t110-9a3a2d73.md) `records-demand:T110`
+- [CEDA bond documents (indenture / official statement) for OLE Health and CommuniCare](records-demand-t109-ab48a569.md) `records-demand:T109`
+- [Children's Museum of Napa Valley Form 990 + donor list](records-demand-t114-39a722ff.md) `records-demand:T114`
+- [City of Napa City Council records 2012-2014, complete: minutes gaps, the Jun 4 2013 recusal context (HIST-9096), Pedroza](records-demand-t77-a7035f7a.md) `records-demand:T77`
+- [Civil Grand Jury reports and agency responses: complete archive count + full-text pull of reports touching the Board, El](records-demand-t74-a694a83c.md) `records-demand:T74`
+- [Clerk agreements database full export; Legistar established export formats and report definitions](records-demand-t04-eaa8499e.md) `records-demand:T04`
+- [Clinic Ole / OLE Health board roster + minutes 2014-2016, Pedroza appointment + resignation dates; full Sept 20, 2016 mi](records-demand-t103-d471a90d.md) `records-demand:T103`
+- [Clover Flat Landfill (SWIS 28-AA-0002) facility file: inspections, enforcement, land owner/operator records; Napa County](records-demand-t43-f51f88e0.md) `records-demand:T43`
+- [Committee assignments and attendance records, all bodies he sat on](records-demand-t15-9018ba71.md) `records-demand:T15`
+- [Complete public-pay series: Pedroza and Gregory, Napa County, all years (Transparent California) + county payroll export](records-demand-t79-8ee56676.md) `records-demand:T79`
+- [Complete Walt Ranch project file: applications, staff reports + drafts, EIR record, applicant-team communications in fil](records-demand-t20-cf123ec9.md) `records-demand:T20`
+- [Contra Costa County Sheriff-Coroner's final report on Ryan Klobas: manner and cause of death, and date of birth of recor](records-demand-t89-1d0ef730.md) `records-demand:T89`
+- [Contracts and amendments approved by the Board, tenure-wide, as a series (Clerk agreements database)](records-demand-t26-f5c2a233.md) `records-demand:T26`
+- [Correspondence with contractors, franchisees and vendors (waste, airport, public works)](records-demand-t10-de2c335c.md) `records-demand:T10`
+- [Correspondence with developers and project applicants, all projects, incl. Hall/Walt Ranch team](records-demand-t09-02db928e.md) `records-demand:T09`
+- [Correspondence with lobbyists, land-use consultants and expediters](records-demand-t11-a8085ca7.md) `records-demand:T11`
+- [Correspondence with state/federal agencies and other elected officials, incl. Sen. Dodd's office; FPPC communications ou](records-demand-t12-a169cc69.md) `records-demand:T12`
+- [County committee formation and early records: Form 410 | bank-designation filings | 2016 cycle statements](records-demand-t40-ca54671a.md) `records-demand:T40`
+- [County copies of the federal grand jury subpoenas served on Napa County + transmittal/response correspondence + inventor](records-demand-t57-3f28a5ab.md) `records-demand:T57`
+- [County CPRA request log 2023-2025 (NextRequest export): requester, text, dept, disposition, exemptions](records-demand-t03-fa8760a3.md) `records-demand:T03`
+- [County destruction log + retention-schedule citation for the subpoenaed grand-jury material the County destroyed](records-demand-t95-6a565984.md) `records-demand:T95`
+- [County records on the six Vinedos parcels, APNs 032-160-072/-084/-085/-086/-087/-088 (PBES, Assessor, Public Works)](records-demand-t21-abe5ac28.md) `records-demand:T21`
+- [County-issued device, vehicle and cell-phone assignment records and billing statements](records-demand-t32-b4047e77.md) `records-demand:T32`
+- [County-side federal contact file: FBI/DOJ contact and preservation letters; wiretap inventory/notification letters recei](records-demand-t58-fdf90341.md) `records-demand:T58`
+- [Crawford settlement agreement, its Gov. Code 54957.1 closed-session report-out, and the payment record](records-demand-t120-97cc2eb6.md) `records-demand:T120`
+- [District 4 appointment logs, visitor logs, sign-in records — if they exist](records-demand-t14-d4c9d143.md) `records-demand:T14`
+- [District 4 land-use project files, complete series](records-demand-t25-6d014517.md) `records-demand:T25`
+- [District 4 staff and Clerk of the Board email re Pedroza matters, Dec 2014-Dec 2024](records-demand-t06-6275e75f.md) `records-demand:T06`
+- [Erosion-control plan (ECPA) approvals, tenure-wide, as a series](records-demand-t23-8376230e.md) `records-demand:T23`
+- [FAA records on Napa County Airport (KAPC): FAA correspondence, inspections, grant assurances; ADIP / Form 5010 data](records-demand-t46-70ee8c9e.md) `records-demand:T46`
+- [Farm Bureau subpoena — a copy from the recipient or its counsel, or a written statement from the Bureau giving its date,](records-demand-t87-507e488e.md) `records-demand:T87`
+- [FBI and DOJ FOIA set: FBI investigative-file references to Pedroza / Napa County public corruption; USAO N.D. Cal. corre](records-demand-t61-a34abc3d.md) `records-demand:T61`
+- [FEC bulk individual-contribution files, all cycles, filtered: Pedroza (with the Wells Fargo namesake exclusion), Llamas,](records-demand-t63-b29658ce.md) `records-demand:T63`
+- [Federal court records: PACER party and case searches (Pedroza, Llamas, Jessup; Vinedos AP LLC, 1207 Coombs St LLC, Prove](records-demand-t60-c852dbb2.md) `records-demand:T60`
+- [Fictitious Business Name filings: Pedroza (consulting), Llamas, Jessup, Provecho, Vinedos](records-demand-t67-f229e1db.md) `records-demand:T67`
+- [Form 460 complete set | committee FPPC 1374964 | all years and schedules](records-demand-t33-f7a1a1d7.md) `records-demand:T33`
+- [Form 461 major-donor statements naming his committees | all donors | all years](records-demand-t34-508e9efe.md) `records-demand:T34`
+- [Form 5227 + full Schedule R identifying information for Charitable Remainder Unitrust (1) - the $1,232,000 contribution ](records-demand-t108-e2bba293.md) `records-demand:T108`
+- [Form 700 Statements of Economic Interests | all years | all offices | assuming-office 2014/2015 through leaving-office J](records-demand-t35-d7a4ffac.md) `records-demand:T35`
+- [Form 803 behested payment reports | all years](records-demand-t36-38ed1757.md) `records-demand:T36`
+- [Form 990 complete series 2014-2025 | OLE Health, Foundation, NMTC, NVV Community Health Center](records-demand-t47-e24d0f54.md) `records-demand:T47`
+- [Forms 801/802 (gift payments | tickets) and agency gift records](records-demand-t37-576b4211.md) `records-demand:T37`
+- [FPPC public file on Pedroza: advice letters | public correspondence | any disposition document | case-resolutions checks](records-demand-t59-63ad0de5.md) `records-demand:T59`
+- [FPPC records route: (a) complete advice-letter file | (b) any disposition document on closure | (c) complaint status via](records-demand-t124-e4b3afee.md) `records-demand:T124`
+- [Friends of CommuniCare Health Centers post-2021 Form 990s + post-merger disposition (asset transfer, dissolution, or con](records-demand-t107-3ededd87.md) `records-demand:T107`
+- [Fund to Protect Napa Valley Agriculture Form 460s | all years | and the FPPC ID for Napa County Farm Bureau Fund](records-demand-t96-d9a4822d.md) `records-demand:T96`
+- [Grant deed for APN 049-242-001-000 (3162 Vichy Ave): grantor, grantee, document number, consideration (the Aug 19, 2021 ](records-demand-t83-a6abe20c.md) `records-demand:T83`
+- [HCAI Annual Utilization Reports, Section 6, facility-level, every OLE licensed clinic, all available years](records-demand-t53-1abf0402.md) `records-demand:T53`
+- [HRSA UDS center-level tables, grantee H80CS04219, all years (Tables 4, 5, 8A, 9D, 9E) + pre-merger CommuniCare grantee t](records-demand-t49-693afc57.md) `records-demand:T49`
+- [HRSA/HHS award file | Section 330 base award per year, notices of award, conditions | H80CS04219 + H8F41680 + H8L51285 +](records-demand-t50-5cc093e7.md) `records-demand:T50`
+- [Legistar structured vote export, tenure-wide, all bodies, incl. attachment index](records-demand-t17-6ec13763.md) `records-demand:T17`
+- [Maiden names and family origins of Mark Jessup's wives (Pamela; Kandice) from public sources; search of Krupp's 'Forging](records-demand-t102-bb0c8262.md) `records-demand:T102`
+- [Measure C signature pages: the argument against and the rebuttal | signer by signer | Elections office file](records-demand-t118-9e4cccd6.md) `records-demand:T118`
+- [Medi-Cal PPS rate history per OLE site/NPI; Medicare FQHC PPS locality GAF for Napa; Partnership HealthPlan contracted r](records-demand-t52-ff30fb6a.md) `records-demand:T52`
+- [Meeting audio/video (Granicus clips) for heading-only 'Draft Summary' minutes and every recusal announcement, 2015-2024](records-demand-t19-7f3fb5be.md) `records-demand:T19`
+- [MTC Chair-office records: calendars, meeting records, Chair correspondence, 2017-2025](records-demand-t16-98b2c855.md) `records-demand:T16`
+- [MTC-administered transportation funding allocations to Napa County and its cities during his MTC service, incl. Chair pe](records-demand-t76-a2c1e7e6.md) `records-demand:T76`
+- [Named minutes set (Clerk): Apr 7 2020 Item 6C; Aug 27 2019 6G; May 7 2019 6N; Jun 9 2020 6K; Jun 16 2020 10A; Oct 20 202](records-demand-t93-c4fb910f.md) `records-demand:T93`
+- [Napa County Agricultural Crop Reports: district/Coombsville and Napa-average Cabernet prices per contract year vs the $3](records-demand-t101-964578dd.md) `records-demand:T101`
+- [Napa County Airport FBO selection record 2016-2022: second-FBO RFP, Lynx proposals, scoring, evaluators, lease negotiati](records-demand-t30-c720307c.md) `records-demand:T30`
+- [Napa County Airport leases and concessions, complete set: Agreement 3371 and subleases, Lynx FBO / Atlantic Aviation, Sk](records-demand-t45-f3013892.md) `records-demand:T45`
+- [Napa County campaign-finance limit ordinance: every version in force 2016-2024 with amendment history](records-demand-t97-1d158d0d.md) `records-demand:T97`
+- [Napa Police Department theft report filed Dec 27, 2023 (Klobas briefcase), including any contents description](records-demand-t90-5f820823.md) `records-demand:T90`
+- [Napa Superior Court name searches and case files: Pedroza, Llamas, Jessup and the T66 entities — civil, probate, family,](records-demand-t68-d54b9d5b.md) `records-demand:T68`
+- [Newsroom-held documents: (a) the Press Democrat's Mar 3, 2024 cluster enumeration — the 13 subpoena clusters and their m](records-demand-t126-8bd38f2b.md) `records-demand:T126`
+- [NMTC closing + unwind file | QLICI loan documents as recorded, Chase NMTC OLE Health Investment Fund leverage-loan recor](records-demand-t55-04b084be.md) `records-demand:T55`
+- [NVTA decision records: minutes, vote records, rosters, 2015-2025 (incl. Pedroza's chair tenure ~2020-2022)](records-demand-t92-6cbfaa59.md) `records-demand:T92`
+- [NVWMA records for any period Pedroza held or exercised a Napa seat or alternate role; Clover Flat Landfill records](records-demand-t42-17328178.md) `records-demand:T42`
+- [OLE government contracts complete set | Napa agreements (250090B, 8013, A-8601 lease, MSA awards), Yolo 24-267 + amendme](records-demand-t51-52f3d402.md) `records-demand:T51`
+- [OLE Health board minutes (incl. compensation-committee minutes for the Marshall severance, $219,531) + auditor managemen](records-demand-t106-25ec6f24.md) `records-demand:T106`
+- [OLE Health Foundation donor records by year (annual-report donor lists as public residue; donor database extract is priv](records-demand-t112-0275361e.md) `records-demand:T112`
+- [OLE real-estate closer package | APNs + title for 300 Hartle Court, 1141 Pear Tree Lane (incl. land), 470 Chadbourne Rd,](records-demand-t54-17e25fbd.md) `records-demand:T54`
+- [One independent second source for the petition burning (any outlet, filing, or on-record statement not derived from the ](records-demand-t122-7be50a11.md) `records-demand:T122`
+- [Pedroza county email, complete, Dec 2014-Dec 2024, incl. archived mailboxes and PST/O365 eDiscovery exports](records-demand-t05-8434dc50.md) `records-demand:T05`
+- [PEDROZA FOR STATE SENATE 2024 (FPPC 1459667) complete filing set](records-demand-t39-916d787d.md) `records-demand:T39`
+- [Pedroza official calendar, complete native export (all fields), Dec 2014-Dec 2024](records-demand-t13-4fc69f83.md) `records-demand:T13`
+- [Planning Commission records for matters appealed to or decided by the Board](records-demand-t24-603bf6b7.md) `records-demand:T24`
+- [Poppy Bank loan file route for Docs 2021-31848 / 2021-31857 (borrower/guarantor pages, guarantee agreements, signature c](records-demand-t82-1098b065.md) `records-demand:T82`
+- [Post-office closer set: FPPC/SOS lobbyist registrations, Governor's appointment releases, board rosters, Senate-campaign](records-demand-t78-5d4a2b83.md) `records-demand:T78`
+- [Pre-Apr-2021 AgendaNet minutes/attachments backfill, all bodies, incl. 7 missing UVWMA minutes PDFs (2022-06-27; 2022-08](records-demand-t18-c74271b9.md) `records-demand:T18`
+- [Press archive completion: Daily Mail original URL/text; CBS Feb 10 2024 recall item; paywalled Register investigation fu](records-demand-t75-8ca40ca8.md) `records-demand:T75`
+- [Procurement files: solicitations, all proposals, evaluation records for Board-awarded contracts (waste, airport, public-](records-demand-t28-265d96fb.md) `records-demand:T28`
+- [Public-business communications in personal accounts/devices, with custodian search attestations (San Jose method)](records-demand-t08-8712a72c.md) `records-demand:T08`
+- [Recorder complete instrument pull (grantor/grantee + entity + parcel instruments)](records-demand-t64-c71c9a94.md) `records-demand:T64`
+- [Records retention schedules, all departments and JPAs](records-demand-t02-28f7adcc.md) `records-demand:T02`
+- [Recusal and conflict file: Clerk recusal announcements | agency conflict determinations | FPPC advice letters (public) |](records-demand-t38-957b5297.md) `records-demand:T38`
+- [Registrar's recall file: Notice of Intention naming the 36 proponents | filing log Aug 2022 - Feb 2023 | Tuteur Jan 9 20](records-demand-t119-274b78e9.md) `records-demand:T119`
+- [RSA+ project records naming Ryan Gregory's role in the Gasser / Riverside Drive work; Community Action Napa Valley recor](records-demand-t115-a8c9e609.md) `records-demand:T115`
+- [Ryan Gregory Form 700s (2016-2024) | Clerk recusal disclosure forms for Files 21-735 | 23-0772 | 23-1234 | 24-947 | 24-1](records-demand-t104-a02ee057.md) `records-demand:T104`
+- [SB 272 enterprise-system catalog; system inventory; data dictionaries/schemas (Munis, Accela, Legistar, NextRequest, Cam](records-demand-t01-9f6bdde4.md) `records-demand:T01`
+- [Scheduled-report and export-format inventory for Elections systems (CampaignDocs | eDisclosure)](records-demand-t80-0dd78216.md) `records-demand:T80`
+- [Search-warrant returns and inventories: Dec 18, 2023 search of the Silverado Springs Drive home; Aug 7, 2024 UVDS St. He](records-demand-t86-2fc6f5c4.md) `records-demand:T86`
+- [Sheriff's Office Dec 18, 2023 call-for-service log page for the Pedroza home search (FBI notification call, SA Shaun Owe](records-demand-t88-0d99f11b.md) `records-demand:T88`
+- [Soda Canyon Road compilation behind the $42,300 Hall figure (forum.php?t=387): each component dated and sourced — or a r](records-demand-t98-70dea840.md) `records-demand:T98`
+- [SOS bizfile: Business Entities Master Unload; entity files (Vinedos AP LLC; 1207 Coombs St LLC SOS doc 202354815808; Pro](records-demand-t66-0987829b.md) `records-demand:T66`
+- [State license files for decision-class actors: CSLB, DRE, DCA boards (status, principals, discipline)](records-demand-t70-8e92635c.md) `records-demand:T70`
+- [Target letter or any subpoena naming Alfredo Pedroza personally — existence determination](records-demand-t91-c57dece4.md) `records-demand:T91`
+- [Tax-defaulted and delinquent status for target parcels and entities; per-sale tax-defaulted lists](records-demand-t72-617d9ca8.md) `records-demand:T72`
+- [Texts/messaging-app records on county-issued devices (Pedroza + D4 staff), incl. auto-delete/retention settings and MDM ](records-demand-t07-0a0cbd74.md) `records-demand:T07`
+- [The 10-year exclusive grape contract (Cyrus's mother – Mark Jessup, via the Llamas introduction): any copy in any produc](records-demand-t100-69ed11bb.md) `records-demand:T100`
+- [The County's CPRA production behind the Sep 2020 monopole account (documents produced to the Patch requester showing a d](records-demand-t116-18c8b5f0.md) `records-demand:T116`
+- [The Jan 22 2021 monopole permit + identification of the instrument that authorized the Silverado Trail installation](records-demand-t117-0c270e2b.md) `records-demand:T117`
+- [Title III docket entries and interception orders, N.D. Cal. (Judge Seeborg): orders of Oct 18, Nov 9, and Nov 22, 2023 —](records-demand-t85-46da2519.md) `records-demand:T85`
+- [Tran separation records: separation agreement + payment specifics (amount, instrument, date, payer) — or the County's ex](records-demand-t121-b8704ebf.md) `records-demand:T121`
+- [Travel, lodging, meal and expense reimbursements, Pedroza and D4 office](records-demand-t31-e6e3cd71.md) `records-demand:T31`
+- [Unredacted Treasurer-Tax Collector payment records for the six Vinedos parcels' Dec 10 2021 installments + the County's ](records-demand-t125-0ec89106.md) `records-demand:T125`
+- [USASpending complete award history: OLE Health and affiliates; Napa County federal grants and pass-throughs](records-demand-t62-85235252.md) `records-demand:T62`
+- [Use permits and modifications decided by the Board, tenure-wide, as a series (Accela/PBES export)](records-demand-t22-6c63356d.md) `records-demand:T22`
+- [UVWMA / UVDS franchise proceedings evaluation record for Res. 22-06 and 22-07 (Oct 17 2022)](records-demand-t29-698638b5.md) `records-demand:T29`
+- [UVWMA complete agency record 2015-2024: agendas, minutes, attachments, franchise agreements, rate proceedings, member/st](records-demand-t41-60e4b62b.md) `records-demand:T41`
+- [Vinedos AP LLC operating agreement, membership ledger, exit instruments (Jan 29 – Nov 1, 2021 membership period)](records-demand-t81-2d18290d.md) `records-demand:T81`
+- [Voter registration file extracts (restricted): Pedroza/Llamas/Jessup registration history](records-demand-t73-6b37ae43.md) `records-demand:T73`
+- [Waste franchise economics: rate studies, hauler audits, right-to-audit reports, diversion reports for UVDS / Waste Conne](records-demand-t44-a0bf9ab4.md) `records-demand:T44`
+- [Williamson Act contracts and conservation easements touching the six Vinedos parcels and Circle R Ranch parcels](records-demand-t71-5e4792f1.md) `records-demand:T71`
+- [Wiretap inventory / notification letter of Sept 18, 2024 (Robbins / Boome) — NVTA's recipient copy, complete](records-demand-t84-2df7869d.md) `records-demand:T84`

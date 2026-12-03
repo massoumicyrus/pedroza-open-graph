@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:jason-potter",
+ "type": "person",
+ "name": "Jason Potter",
+ "md": "graph/person/55/person-jason-potter-552b2654.md",
+ "json": "graph/person/55/person-jason-potter-552b2654.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/55/person-jason-potter-552b2654.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:jason-potter",
+  "kind": "person",
+  "name": "Jason Potter",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9657",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:grocery-outlet",
+     "name": "Grocery Outlet",
+     "path": "graph/company/company-grocery-outlet-5db3e84f.json",
+     "edge_id": "edge:aa3ede8b4464f7bcbcb476c90f2212df14bee4c33f8f064e376f6dfb0029833e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-00579",
+     "name": "officer_of",
+     "path": "graph/fact/17/fact-eppl-00579-17fc7bf9.json",
+     "edge_id": "edge:06f066ba3e061f4a4a2b2de292de0a1e2606e677e358b67930b46795880402c3",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00580",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/bc/fact-eppl-00580-bc636ee2.json",
+     "edge_id": "edge:a469a49bdffe335d20fdaef3cb3cad0b08406ab95205e993687d6f6f3eaa5c6d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0334",
+     "name": "officer_of",
+     "path": "graph/fact/2c/fact-f-s0334-2c20ff65.json",
+     "edge_id": "edge:5e13625776fef717fb51b06330274b78423142c6ebe9c92f1967b402c76a0007",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0335",
+     "name": "officer_of",
+     "path": "graph/fact/1c/fact-f-s0335-1cc02bf1.json",
+     "edge_id": "edge:c97ecb22cfd99eee84acd6451d16d70cffd49cc6aa62b6ce6020607e82183f13",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-0360",
+ "type": "fact",
+ "name": "mailing_address",
+ "md": "graph/fact/18/fact-eorg-0360-18bd8624.md",
+ "json": "graph/fact/18/fact-eorg-0360-18bd8624.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/18/fact-eorg-0360-18bd8624.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-0360",
+  "name": "mailing_address",
+  "observed_at": "",
+  "predicate": "mailing_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4970",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "3003 TASMAN DRIVE, SANTA CLARA, CA, 95054, United States",
+  "src": "https://www.bizapedia.com/silicon-valley-bank.html | objects.jsonl id=company:silicon-valley-bank props.sos_* (match=FOUND)",
+  "subject": "company:silicon-valley-bank",
+  "text": "3003 TASMAN DRIVE, SANTA CLARA, CA, 95054, United States",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-0360",
+   "object": "3003 TASMAN DRIVE, SANTA CLARA, CA, 95054, United States",
+   "predicate": "mailing_address",
+   "source": "https://www.bizapedia.com/silicon-valley-bank.html | objects.jsonl id=company:silicon-valley-bank props.sos_* (match=FOUND)",
+   "subject": "company:silicon-valley-bank"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:silicon-valley-bank",
+     "name": "Silicon Valley Bank",
+     "path": "graph/company/company-silicon-valley-bank-5f0128fb.json",
+     "edge_id": "edge:cfb3ffe41b49fc07e7be26a9fe323d34e5225d8dfc173769af2a8f5a746c89bd",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

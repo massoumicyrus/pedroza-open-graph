@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:joshua-ramey",
+ "type": "person",
+ "name": "Joshua Ramey",
+ "md": "graph/person/db/person-joshua-ramey-db3bb9c3.md",
+ "json": "graph/person/db/person-joshua-ramey-db3bb9c3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/db/person-joshua-ramey-db3bb9c3.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:joshua-ramey",
+  "kind": "person",
+  "name": "Joshua Ramey",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10046",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-argonaut-constructors",
+     "name": "Argonaut Constructors",
+     "path": "graph/organization/76/org-argonaut-constructors-7651272e.json",
+     "edge_id": "edge:98d572f3e67e518ea53244e482179349702c60661ed58754c70df87d66df886c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01466",
+     "name": "officer_of",
+     "path": "graph/fact/dd/fact-eppl-01466-dd9dd410.json",
+     "edge_id": "edge:04d1881804a615777c88e88cb9d27c94392808e0ff3a6f37820dcec3af5587d0",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01467",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/da/fact-eppl-01467-dae90240.json",
+     "edge_id": "edge:8570ed22263668ea94c2ed123770274983af8e7000abd31c375a8caf8c398122",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2256",
+     "name": "officer_of",
+     "path": "graph/fact/6a/fact-f-s2256-6ac5d6c2.json",
+     "edge_id": "edge:2538c64f4816b30358c9991eace20a515503e9b9877ad3f183920eae901c46d2",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2257",
+     "name": "officer_of",
+     "path": "graph/fact/d0/fact-f-s2257-d0fd1351.json",
+     "edge_id": "edge:3779dfc304db89da5767044334f03c14658e638a02d2805fd079af58fd70b73d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00563",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/a7/fact-eppl-00563-a7724286.md",
+ "json": "graph/fact/a7/fact-eppl-00563-a7724286.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a7/fact-eppl-00563-a7724286.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00563",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8924",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> V. Sattui Winery",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:daryl-sattui rel=officer_of dst=company:v-sattui-winery",
+  "subject": "person:daryl-sattui",
+  "text": "officer_of -> V. Sattui Winery",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-00563",
+   "object": "officer_of -> V. Sattui Winery",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:daryl-sattui rel=officer_of dst=company:v-sattui-winery",
+   "subject": "person:daryl-sattui"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:daryl-sattui",
+     "name": "Daryl Sattui",
+     "path": "graph/person/39/person-daryl-sattui-393ff692.json",
+     "edge_id": "edge:c1533be9d7af2fafa5299d060ecc989f39d4403c1850512a4dc9bc2b56ae9b7f",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

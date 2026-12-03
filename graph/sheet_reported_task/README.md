@@ -1,0 +1,292 @@
+# Type: sheet_reported_task
+
+288 objects.
+
+- [Analyze donation concentration relative to all donors across multiple supervisors and election cycles](sheet-task-t214-d7eef6e7.md) `sheet-task:T214`
+- [Analyze OLE procurement transparency where public grants fund contracted services](sheet-task-t233-2423d134.md) `sheet-task:T233`
+- [Ask journalists about original publicly releasable sources behind disputed figures](sheet-task-t076-913f7890.md) `sheet-task:T076`
+- [Ask original reporters for publicly shareable document IDs underlying disputed seller/lender facts](sheet-task-t140-d3247f8d.md) `sheet-task:T140`
+- [Assess whether there was a market-structure explanation for noncompetitive waste franchises](sheet-task-t181-a375dfbc.md) `sheet-task:T181`
+- [Assign adversarial model to challenge each proposed beneficial ownership link](sheet-task-t265-2aae905d.md) `sheet-task:T265`
+- [Assign auditor model to detect repeated accounting transactions across recipient entities](sheet-task-t266-e78b3a99.md) `sheet-task:T266`
+- [Assign chronology model to find impossible relationships based on formation dates and roles](sheet-task-t268-bfefa31a.md) `sheet-task:T268`
+- [Assign coordinator to split each material new object into bounded fact-finding and cross-examined subtask](sheet-task-t273-5459fa49.md) `sheet-task:T273`
+- [Assign independent verification model to recompute every major financial total](sheet-task-t264-a500c767.md) `sheet-task:T264`
+- [Assign legal-elements review model to distinguish conflict rules, bribery and procurement irregularities](sheet-task-t267-b46e42ce.md) `sheet-task:T267`
+- [Assign model to compare official explanations with contemporaneous public documentary evidence](sheet-task-t270-adff75f7.md) `sheet-task:T270`
+- [Assign model to review sampling bias in donor/recipient correlations](sheet-task-t272-ed8e680d.md) `sheet-task:T272`
+- [Assign model to test whether apparently unexplained decisions were mandatory rather than discretionary](sheet-task-t271-0ac22be2.md) `sheet-task:T271`
+- [Assign source-genealogy model to collapse copied media reporting into one source family](sheet-task-t269-a3cda2f1.md) `sheet-task:T269`
+- [Audit all outstanding tasks for already-completed underlying evidence to prevent duplicate sessions](sheet-task-t274-d7b0c80f.md) `sheet-task:T274`
+- [Audit campaign Meritage payments by vendor, date and amount](sheet-task-t051-bbd1796f.md) `sheet-task:T051`
+- [Audit evidence classification of active investigative records versus resolved proceedings](sheet-task-t282-3f63b96e.md) `sheet-task:T282`
+- [Audit gaps in public record requests for precise document types and dates, not broad fishing](sheet-task-t283-1177c9c8.md) `sheet-task:T283`
+- [Audit graph for social media handles attributed solely through matching names](sheet-task-t281-255d4b59.md) `sheet-task:T281`
+- [Audit influence hypotheses against policy consistency and administrative precedent](sheet-task-t222-1866cc6b.md) `sheet-task:T222`
+- [Audit no-water exclusion across proposed VM task outputs and task generator rules](sheet-task-t284-c8ed4cee.md) `sheet-task:T284`
+- [Audit node-to-node relationships for temporal impossibilities and name collisions](sheet-task-t115-16414cfa.md) `sheet-task:T115`
+- [Audit previously verified allegations for known retractions, corrections or official exonerating documents](sheet-task-t280-5fdd39e1.md) `sheet-task:T280`
+- [Audit source retrievability: links, archived mirrors, document hashes and API identifiers](sheet-task-t275-244209d3.md) `sheet-task:T275`
+- [Audit task coverage against all 141 media items and their material entities](sheet-task-t276-52f82522.md) `sheet-task:T276`
+- [Audit task coverage against all original subpoena named companies and persons](sheet-task-t277-e6132cf0.md) `sheet-task:T277`
+- [Audit task coverage against all relevant public-official positions and decision bodies](sheet-task-t279-9ad52bfe.md) `sheet-task:T279`
+- [Audit task coverage against all significant public contract beneficiaries](sheet-task-t278-6320859c.md) `sheet-task:T278`
+- [Build a graph query to identify paths composed only of primary-source-confirmed edges](sheet-task-t259-67e961ac.md) `sheet-task:T259`
+- [Build a graph query to show counterevidence on the same entity path](sheet-task-t260-fc728214.md) `sheet-task:T260`
+- [Build a recipient-side public contract benefit index for every material donor-controlled entity](sheet-task-t220-f4277e6c.md) `sheet-task:T220`
+- [Build an explicit beneficiary-of-vote ontology, distinguishing applicants from ultimate payees](sheet-task-t104-e0743e57.md) `sheet-task:T104`
+- [Build chronological graph snapshots to prevent future ownership from being projected backward](sheet-task-t262-46c22bdf.md) `sheet-task:T262`
+- [Build complete donation-to-meeting-to-decision intervals using public official calendars when available](sheet-task-t209-5c6c67a7.md) `sheet-task:T209`
+- [Build distinct lists of all Napa county agreements with monetary ceiling and actual appropriation](sheet-task-t142-099d070e.md) `sheet-task:T142`
+- [Build independent comparison of similar denied applications with differing political connections](sheet-task-t164-d65c0d2e.md) `sheet-task:T164`
+- [Build publicly filed political-spending timeline for every material donor in subpoena named set](sheet-task-t206-adab2bc7.md) `sheet-task:T206`
+- [Check campaign committee termination and residual transfers using original final forms](sheet-task-t216-d503837a.md) `sheet-task:T216`
+- [Check for publicly registered lobbying after leaving office and distinguish entity namesakes](sheet-task-t243-a3a76b51.md) `sheet-task:T243`
+- [Close a task only with citations, contradictory evidence, graph updates and downstream tasks](sheet-task-t091-c3519788.md) `sheet-task:T091`
+- [Compare 2015 original Read-assemblage instruments with 2021 six-parcel transfer boundaries](sheet-task-t126-6ace1b64.md) `sheet-task:T126`
+- [Compare donor and non-donor outcomes using complete application populations](sheet-task-t068-2e8c773f.md) `sheet-task:T068`
+- [Compare final payments to engineering estimates for material public works contracts](sheet-task-t154-6f887ae8.md) `sheet-task:T154`
+- [Compare known Vinedos collateral releases with debt payoff or refinancing records](sheet-task-t120-b7830199.md) `sheet-task:T120`
+- [Compare OLE public-finance anomalies to similarly situated health centers](sheet-task-t238-9d16e1e6.md) `sheet-task:T238`
+- [Compare original airport redevelopment promises against subsequent outcomes](sheet-task-t196-c51febc1.md) `sheet-task:T196`
+- [Compare permitted landfill uses and actual findings in agency inspection history](sheet-task-t176-c688e4ae.md) `sheet-task:T176`
+- [Compare sole-source winners against open-bid winners in similar service categories](sheet-task-t147-38e3884d.md) `sheet-task:T147`
+- [Connect post-2025 professional counterparties to prior official decisions and benefits](sheet-task-t095-beaa18a6.md) `sheet-task:T095`
+- [Create a ledger of retention, performance bonds, milestone payments and final acceptance where public](sheet-task-t152-2bf9bfd2.md) `sheet-task:T152`
+- [Cross-check public Pedroza-related commercial real-estate entity interests against Form 700 disclosure dates](sheet-task-t123-57a1643a.md) `sheet-task:T123`
+- [Cross-check waste-related donated wine, in-kind contributions and monetary donations for duplicate reporting](sheet-task-t184-cc2301f1.md) `sheet-task:T184`
+- [Cross-examine airport grand jury's 16 findings against county responses](sheet-task-t039-2964cbf4.md) `sheet-task:T039`
+- [Cross-examine every claimed recusal and associated related decisions](sheet-task-t024-56a4f8f3.md) `sheet-task:T024`
+- [Cross-examine OLE recusals against related historical actions](sheet-task-t056-1989877d.md) `sheet-task:T056`
+- [Cross-examine when officials received ownership-related information versus dates of each decision](sheet-task-t131-3af487a5.md) `sheet-task:T131`
+- [Cross-index recurring lawyers, brokers and consultants across cases](sheet-task-t073-e542ffb5.md) `sheet-task:T073`
+- [Cross-validate FBO market-competition analysis against comparable California county airports](sheet-task-t201-46f4efcc.md) `sheet-task:T201`
+- [Deduplicate 136 proposed records requests against existing public releases](sheet-task-t077-c91acd49.md) `sheet-task:T077`
+- [Define deduplication of repeated articles and replicated filings to prevent fake evidence multiplication](sheet-task-t114-e4a8290c.md) `sheet-task:T114`
+- [Define two-degree traversal on canonical meaningful edges rather than source mention counts](sheet-task-t258-59c39a07.md) `sheet-task:T258`
+- [Determine actual scope/dates of reported Poppy Bank consultancy](sheet-task-t017-c38efa21.md) `sheet-task:T017`
+- [Determine each identified lender's documented relationship with other Napa public projects](sheet-task-t135-a57812e9.md) `sheet-task:T135`
+- [Determine every financial condition or guarantee attached to the waste franchise transfer](sheet-task-t170-6faa96b8.md) `sheet-task:T170`
+- [Determine publicly named counterparties to OLE NMTC debt and any subsequent restructuring](sheet-task-t229-f0656879.md) `sheet-task:T229`
+- [Determine published professional counterparties of Public Comment podcast and relevant sponsorships](sheet-task-t244-e918831d.md) `sheet-task:T244`
+- [Determine whether FBO selection criteria or evaluation weights changed during the process](sheet-task-t189-ed698c22.md) `sheet-task:T189`
+- [Determine whether Vinedos LLC manager/member changes were recorded after 2021](sheet-task-t119-536ac02a.md) `sheet-task:T119`
+- [Determine which identifiable entities received public funds through OLE Health programs](sheet-task-t097-7b8184e7.md) `sheet-task:T097`
+- [Discover actual waste competing bidders and comparators](sheet-task-t030-60be85e4.md) `sheet-task:T030`
+- [Draft targeted airport bidding/evaluation record request](sheet-task-t078-3f9a3c11.md) `sheet-task:T078`
+- [Draft targeted contractor accounts-payable records request](sheet-task-t080-d3f68616.md) `sheet-task:T080`
+- [Draft targeted waste franchise procurement/payment record request](sheet-task-t079-3926b038.md) `sheet-task:T079`
+- [Enrich Read seller LLCs and recorded related transactions](sheet-task-t018-9501dd77.md) `sheet-task:T018`
+- [Enrich relevant Pestoni-affiliated companies separately](sheet-task-t032-168d9d4e.md) `sheet-task:T032`
+- [Enumerate every grounded two-degree path between Pedroza and a public-decision beneficiary](sheet-task-t092-05786098.md) `sheet-task:T092`
+- [Examine BA Group consulting contracts and actual payments](sheet-task-t038-d11a94f7.md) `sheet-task:T038`
+- [Examine regional contracting authorities where Pedroza had delegated voting or chair authority](sheet-task-t157-de41812f.md) `sheet-task:T157`
+- [Find actual consulting company legal entity and related public contracts](sheet-task-t050-2ad33e62.md) `sheet-task:T050`
+- [Find airport FBO lease guarantors, assignees and relevant parent companies](sheet-task-t187-3770617c.md) `sheet-task:T187`
+- [Find county airport grant awards related to redevelopment decisions](sheet-task-t203-03468b8d.md) `sheet-task:T203`
+- [Find county-published professional communications about relevant Vinedos financing/decision disclosures](sheet-task-t139-2ffc9142.md) `sheet-task:T139`
+- [Find cross-cluster owner, officer and consultant overlap among Vinedos, waste and airport](sheet-task-t096-7015e87e.md) `sheet-task:T096`
+- [Find downstream waste subcontractors, processors and successor operators](sheet-task-t035-d6c242b8.md) `sheet-task:T035`
+- [Find every county contract that changed recipient after original authorization](sheet-task-t145-4fde7e55.md) `sheet-task:T145`
+- [Find every vote that increased an existing contract's authorized ceiling](sheet-task-t144-28431641.md) `sheet-task:T144`
+- [Find firms repeatedly retained through amendments rather than new competitive awards](sheet-task-t148-2bbd7e99.md) `sheet-task:T148`
+- [Find full Napa airport FBO legal lease terms and amendments by operating zone](sheet-task-t186-320e338c.md) `sheet-task:T186`
+- [Find independent expenditures that supported or opposed officials in related decisions](sheet-task-t215-ffff5c4e.md) `sheet-task:T215`
+- [Find material entities in 141 articles with no independent investigation](sheet-task-t074-9f53bdb4.md) `sheet-task:T074`
+- [Find original franchise agreements for UVDS and Clover Flat across all effective predecessor agencies](sheet-task-t166-70d5b0a4.md) `sheet-task:T166`
+- [Find payments made by campaign to professional consultants who also worked for governmental beneficiaries](sheet-task-t210-fcb3cf5a.md) `sheet-task:T210`
+- [Find recorded project-specific professional consultants and who retained them](sheet-task-t129-e24567e8.md) `sheet-task:T129`
+- [Find repeat public-contract beneficiaries and rejected bidders](sheet-task-t069-b6d1f874.md) `sheet-task:T069`
+- [Find shared registered addresses and agents as discovery candidates, then independently verify control](sheet-task-t103-ed8f5903.md) `sheet-task:T103`
+- [Generate parcel-to-owner-to-lender-to-decision path queries with property-level provenance](sheet-task-t141-fd0a650c.md) `sheet-task:T141`
+- [Generate per-donor machine-readable full citation packet and all graph neighbors](sheet-task-t224-c69e5516.md) `sheet-task:T224`
+- [Generate query: company owner -> multiple firms -> distinct county benefits](sheet-task-t109-28c3e436.md) `sheet-task:T109`
+- [Generate query: donor -> controls company -> sought award -> decision -> funds disbursed](sheet-task-t105-6b3f4656.md) `sheet-task:T105`
+- [Generate query: former official -> current counterpart -> historical award beneficiary](sheet-task-t106-961a64c1.md) `sheet-task:T106`
+- [Generate query: recusal -> conflict entity -> related earlier/later decisions](sheet-task-t108-4cfe2666.md) `sheet-task:T108`
+- [Generate query: subpoena item -> affiliate -> agency contract -> decision-maker](sheet-task-t107-1c75260e.md) `sheet-task:T107`
+- [Identify airport bidder donors to other officials in the decision panel](sheet-task-t199-3b8fef87.md) `sheet-task:T199`
+- [Identify all county-paid consultants who designed or evaluated airport FBO bids](sheet-task-t190-d21af7e3.md) `sheet-task:T190`
+- [Identify all emergency or sole-source procurement approvals over Pedroza tenure](sheet-task-t146-65896af0.md) `sheet-task:T146`
+- [Identify any publicly recorded commissioner recusal or disclosure relating to airport bidders](sheet-task-t192-6acd4c77.md) `sheet-task:T192`
+- [Identify board/staff recommendations leading to the waste transfer approval](sheet-task-t169-78fbb812.md) `sheet-task:T169`
+- [Identify cases where donor-linked companies lost bids or received unfavorable votes](sheet-task-t221-b663eb5b.md) `sheet-task:T221`
+- [Identify competitors named in antitrust subpoenas and their public operating footprints](sheet-task-t180-88c57540.md) `sheet-task:T180`
+- [Identify contributions by corporate principals using verified identities rather than surname matches](sheet-task-t207-973e1321.md) `sheet-task:T207`
+- [Identify exact legal persons signing Vinedos deeds, mortgages and assignments in representative capacity](sheet-task-t118-1ae4324d.md) `sheet-task:T118`
+- [Identify firms with shared officers among the top public procurement recipients](sheet-task-t161-45088d59.md) `sheet-task:T161`
+- [Identify geographic business clusters of donors using entity locations without private residential profiling](sheet-task-t218-39efd94b.md) `sheet-task:T218`
+- [Identify nonprofit professional board intersections with material public contractors](sheet-task-t235-5f06265c.md) `sheet-task:T235`
+- [Identify procurement evaluators and their disclosed public professional relationships](sheet-task-t150-1f90df7c.md) `sheet-task:T150`
+- [Identify projects receiving multiple county/regional funding streams through connected entities](sheet-task-t159-2fc262c5.md) `sheet-task:T159`
+- [Identify projects repeatedly delayed and who received extension compensation](sheet-task-t155-f0fdd668.md) `sheet-task:T155`
+- [Identify publicly documented post-office organizations and business roles](sheet-task-t061-4fc18656.md) `sheet-task:T061`
+- [Identify publicly filed nonprofit related-party transactions and whether ordinary disclosure covers them](sheet-task-t236-e4d92de3.md) `sheet-task:T236`
+- [Identify relevant public professional profiles and official social posts by principals and entities](sheet-task-t100-fd1594c3.md) `sheet-task:T100`
+- [Identify unusually amended awards and actual economic changes](sheet-task-t070-8a8f60be.md) `sheet-task:T070`
+- [Identify which public agencies paid each waste operator and under what agreement](sheet-task-t172-936751e5.md) `sheet-task:T172`
+- [Index 170 disclosed subpoena records and settle records-versus-pages dispute](sheet-task-t011-116268d2.md) `sheet-task:T011`
+- [Inspect airport enterprise fund, vendor contracts and economic alternatives](sheet-task-t041-1536df62.md) `sheet-task:T041`
+- [Inspect business-aviation supplier/contractor relationships evidenced in published procurement](sheet-task-t204-a4f7b9d4.md) `sheet-task:T204`
+- [Inspect contractor change orders for scope inflation relative to the original bid](sheet-task-t153-5c5055d5.md) `sheet-task:T153`
+- [Inspect public lobbying registration and appearance logs for significant award recipients](sheet-task-t162-6f66c3da.md) `sheet-task:T162`
+- [Investigate (street address omitted) LLC through its current and prior public commercial transactions](sheet-task-t124-f93ee1a9.md) `sheet-task:T124`
+- [Investigate all named individuals' relevant documented business and public roles](sheet-task-t004-07503aea.md) `sheet-task:T004`
+- [Investigate commercial relationships of the entities that sold Walt Ranch to the Land Trust](sheet-task-t134-2c05c801.md) `sheet-task:T134`
+- [Investigate Crawford settlement through public litigation files](sheet-task-t064-b973e2e9.md) `sheet-task:T064`
+- [Investigate documented county consulting clients in independent public nonprofit and corporation records](sheet-task-t241-1fe7a966.md) `sheet-task:T241`
+- [Investigate each named subpoena company's history, management and relevant contracting](sheet-task-t003-c57a30f0.md) `sheet-task:T003`
+- [Investigate historical business identity of all sellers in the 2021 Vinedos purchase](sheet-task-t138-cfcaa965.md) `sheet-task:T138`
+- [Investigate Le Colline applicant, LLCs, counsel and consultants](sheet-task-t042-01c3f22c.md) `sheet-task:T042`
+- [Investigate Measure C complaint and public FPPC outcome](sheet-task-t045-33ced25a.md) `sheet-task:T045`
+- [Investigate Mountain Peak applicant, owners and legal intermediaries](sheet-task-t043-4ebb78ed.md) `sheet-task:T043`
+- [Investigate new (street address omitted) LLC and reported managers](sheet-task-t025-e3a1e37e.md) `sheet-task:T025`
+- [Investigate OLE property project lenders and contractors](sheet-task-t057-40f671a9.md) `sheet-task:T057`
+- [Investigate political consultants and publicly recorded campaign payees](sheet-task-t059-4b7bf73f.md) `sheet-task:T059`
+- [Investigate publicly documented compensation/contract services to nonprofit insiders only where filed](sheet-task-t237-67e99b40.md) `sheet-task:T237`
+- [Investigate publicly documented consulting roles with Pacaso, Farm Bureau and Poppy](sheet-task-t049-210f3074.md) `sheet-task:T049`
+- [Investigate relevant Waste Connections public campaign expenditures and lobbying on state/local waste legislation](sheet-task-t178-11bad8c1.md) `sheet-task:T178`
+- [Investigate significant campaign vendor entities and publicly documented other clients](sheet-task-t217-8aa4603f.md) `sheet-task:T217`
+- [Investigate Skyservice as distinct entity and any public Napa airport agreements](sheet-task-t197-5cf4baf5.md) `sheet-task:T197`
+- [Investigate the corporate histories of each Poppy Bank transaction counterparty](sheet-task-t121-6db67be7.md) `sheet-task:T121`
+- [Investigate top 30 donors' relevant companies, contracts and applicants](sheet-task-t023-a9d60d9a.md) `sheet-task:T023`
+- [Investigate waste-worker claims via docket judgments, not allegations alone](sheet-task-t034-4e70160d.md) `sheet-task:T034`
+- [Investigate whether current commercial entities received county contracts before 2025](sheet-task-t247-87cb658c.md) `sheet-task:T247`
+- [Investigate whether recorded loan/ownership events preceded, followed or were unrelated to official decisions](sheet-task-t132-e091072b.md) `sheet-task:T132`
+- [Join new canonical entities across all VM findings](sheet-task-t087-41b9f66b.md) `sheet-task:T087`
+- [Locate documented paid current roles from publicly filed statements without assuming hidden income](sheet-task-t245-b3b8f29a.md) `sheet-task:T245`
+- [Locate published recusals or conflict declarations by other officials in same matter](sheet-task-t163-25b37d90.md) `sheet-task:T163`
+- [Map airport property-lease subsidiaries and controlling corporate group structures](sheet-task-t202-e11b42f4.md) `sheet-task:T202`
+- [Map all project approvals affecting Walt Ranch and adjoining Vinedos business interests](sheet-task-t130-3636ddb3.md) `sheet-task:T130`
+- [Map all subpoena entities to directly affiliated companies and those companies' county awards](sheet-task-t098-cb03bcc5.md) `sheet-task:T098`
+- [Map county employee and agency roles responsible for contract performance oversight](sheet-task-t182-784e52d3.md) `sheet-task:T182`
+- [Map county-wide Farm Bureau endorsements against voting and grant outcomes without causal leaps](sheet-task-t240-7d3244f4.md) `sheet-task:T240`
+- [Map Farm Bureau/PAC directors, funding and public policy activity](sheet-task-t058-077b53f3.md) `sheet-task:T058`
+- [Map public procurement complaints or bid protests to resulting decisions](sheet-task-t156-8d2ba6af.md) `sheet-task:T156`
+- [Map publicly documented recycling or hauling subcontracts with municipal money](sheet-task-t173-20e6a680.md) `sheet-task:T173`
+- [Map second-degree relevant affiliates of subpoena-listed entities](sheet-task-t099-446119d3.md) `sheet-task:T099`
+- [Match all major donor companies to material county decisions](sheet-task-t065-96bfd6c5.md) `sheet-task:T065`
+- [Match all major donors to publicly documented land-use applicants and company officers](sheet-task-t208-33dd9fc7.md) `sheet-task:T208`
+- [Match concession/franchise assignment legal entities against SOS registered names](sheet-task-t167-df3cd71b.md) `sheet-task:T167`
+- [Normalize all major donor aliases and entity IDs](sheet-task-t022-35d6e7b9.md) `sheet-task:T022`
+- [Obtain airport subpoena and related production index](sheet-task-t009-af342cdc.md) `sheet-task:T009`
+- [Obtain Dec 7 Public Works antitrust subpoena; resolve conflicting return dates](sheet-task-t007-5a394dec.md) `sheet-task:T007`
+- [Obtain Jan 18 UVWMA antitrust subpoena](sheet-task-t008-69218547.md) `sheet-task:T008`
+- [Produce prioritized next 25 tasks strictly from highest-yield unresolved new graph nodes](sheet-task-t288-6a885968.md) `sheet-task:T288`
+- [Publish machine-readable path query examples and regression tests against the enriched graph](sheet-task-t116-96806f72.md) `sheet-task:T116`
+- [Quantify airport lease rent, concession revenue, and publicly reported tenant obligations](sheet-task-t194-3ec07403.md) `sheet-task:T194`
+- [Quantify legal effect of term reset and extension in October 2022 Waste Connections deal](sheet-task-t168-fcd6b3e4.md) `sheet-task:T168`
+- [Query beneficiary -> owner -> another beneficiary across two distinct official bodies](sheet-task-t249-e2fc454f.md) `sheet-task:T249`
+- [Query campaign vendor -> other campaign clients -> public award counterparties](sheet-task-t254-b9c58c65.md) `sheet-task:T254`
+- [Query corporate restructuring -> contract assignment -> public payment](sheet-task-t253-1a0f9a22.md) `sheet-task:T253`
+- [Query grant recipient -> vendor -> public official affiliation](sheet-task-t255-e469b006.md) `sheet-task:T255`
+- [Query intermediary -> participated in procurement -> donor/recipient with date constraints](sheet-task-t250-b060c88e.md) `sheet-task:T250`
+- [Query lender -> secured property -> entity -> official approval](sheet-task-t251-6baf72b2.md) `sheet-task:T251`
+- [Query official absence/recusal -> other official approval -> recipient entity](sheet-task-t252-e1a00624.md) `sheet-task:T252`
+- [Query previously unconnected business entity -> relevant public contract -> donor-controlled parent](sheet-task-t257-b9f99136.md) `sheet-task:T257`
+- [Query professional adviser -> many decision beneficiaries -> awarded amounts](sheet-task-t256-ad5684a6.md) `sheet-task:T256`
+- [Rank new branches by public-money amount, decision discretion, missing ownership and expected information gain](sheet-task-t112-9f32a1af.md) `sheet-task:T112`
+- [Re-check litigation and administrative claims for later disposition](sheet-task-t086-8a5d796c.md) `sheet-task:T086`
+- [Re-examine donation correlations with non-donor controls](sheet-task-t083-6606521f.md) `sheet-task:T083`
+- [Re-examine every recusal conclusion after full related-vote histories](sheet-task-t084-4515d59a.md) `sheet-task:T084`
+- [Re-examine subpoena findings after primary document recovery](sheet-task-t081-28a0fe34.md) `sheet-task:T081`
+- [Re-examine Vinedos price/financing with alternative innocent explanations](sheet-task-t082-6bc54f33.md) `sheet-task:T082`
+- [Re-run previously negative searches using newly discovered IDs](sheet-task-t089-e29250a4.md) `sheet-task:T089`
+- [Re-run top donor entity resolution independently with separate model before accepting links](sheet-task-t223-59a31d80.md) `sheet-task:T223`
+- [Re-test firm ownership and agency claims for mistaken identities](sheet-task-t085-6b0016b9.md) `sheet-task:T085`
+- [Reassess every current-versus-historical connection against alternative ordinary professional explanations](sheet-task-t248-180e93dc.md) `sheet-task:T248`
+- [Rebuild UVDS, Clover Flat, Whitehall and Vista ownership histories](sheet-task-t026-5ddb1c9d.md) `sheet-task:T026`
+- [Recalculate 26-of-40 donor overlap from original filing rows](sheet-task-t006-f7e21ef2.md) `sheet-task:T006`
+- [Reconcile 10,847 canonical votes with 10,823 imported rows](sheet-task-t066-c1af0f63.md) `sheet-task:T066`
+- [Reconcile 2021 parcel assessed values with transaction price without equating assessment to market value](sheet-task-t127-a6fe1c59.md) `sheet-task:T127`
+- [Reconcile (street address omitted) title and related special-purpose legal entity over time](sheet-task-t231-115bf5d0.md) `sheet-task:T231`
+- [Reconcile anomalous public flows against ordinary accounting treatments](sheet-task-t088-0ea2abda.md) `sheet-task:T088`
+- [Reconcile awarded vendors against accounts-payable naming and tax-ID variants if public](sheet-task-t151-1bb82853.md) `sheet-task:T151`
+- [Reconcile employer entries for donors to actual legal entity names at contribution date](sheet-task-t219-bfed2372.md) `sheet-task:T219`
+- [Reconcile FBO-linked donations and their companies](sheet-task-t040-97c60baf.md) `sheet-task:T040`
+- [Reconcile Form 460 receipts with Form 461 major-donor outgoing reports across years](sheet-task-t212-30944167.md) `sheet-task:T212`
+- [Reconcile Hall $15k/$30k/$42.3k on their distinct bases](sheet-task-t020-6165221f.md) `sheet-task:T020`
+- [Reconcile Lynx/Atlantic/Napa Jet Center campaign contributors to actual persons/entities](sheet-task-t198-48939f66.md) `sheet-task:T198`
+- [Reconcile OLE federal award dollars against publicly reported disbursements](sheet-task-t234-87b0cf53.md) `sheet-task:T234`
+- [Reconcile OLE Form 990 versus audited revenue reporting](sheet-task-t054-d484d304.md) `sheet-task:T054`
+- [Reconcile Peter Read $9.9k versus $23.1k](sheet-task-t021-2d0b535d.md) `sheet-task:T021`
+- [Reconcile State Senate campaign receipts and disbursements](sheet-task-t060-9249dfb7.md) `sheet-task:T060`
+- [Reconstruct Clinic OLE / CommuniCare nonprofit merger and affiliates](sheet-task-t052-07aae39b.md) `sheet-task:T052`
+- [Reconstruct historic business changes around the date of each major beneficial government action](sheet-task-t102-9e86ccf8.md) `sheet-task:T102`
+- [Reconstruct recall allegations from actual filings and decisions](sheet-task-t062-30ee0d38.md) `sheet-task:T062`
+- [Reconstruct vaccine-process investigation records and costs](sheet-task-t063-35287a30.md) `sheet-task:T063`
+- [Reconstruct Waste Connections acquisition scope and closing](sheet-task-t027-e694da4f.md) `sheet-task:T027`
+- [Reconstruct waste franchise contracts, renewals and no-bid assertions](sheet-task-t029-36ff2445.md) `sheet-task:T029`
+- [Recover airport second-FBO RFP and actual bid evaluations](sheet-task-t036-53ca33c3.md) `sheet-task:T036`
+- [Recover complete second FBO applicant list and withdrawals or disqualifications](sheet-task-t188-8b0cab1c.md) `sheet-task:T188`
+- [Recover county documentation of the 2021 Walt Ranch project fiscal and environmental decisions](sheet-task-t128-b3e5594c.md) `sheet-task:T128`
+- [Recover grand jury follow-up reporting on airport recommendation implementation](sheet-task-t193-0aa19abb.md) `sheet-task:T193`
+- [Recover OLE Health affiliate management and contractor relationships associated with county awards](sheet-task-t227-57b90bc4.md) `sheet-task:T227`
+- [Recover original 2015 deed chains for six Vinedos parcels](sheet-task-t012-53c98f72.md) `sheet-task:T012`
+- [Recover signed 2022 waste assignment agreements and appendices](sheet-task-t028-39464efa.md) `sheet-task:T028`
+- [Recurse into each material waste vendor discovered through signed contracts, not only media mentions](sheet-task-t185-13edbcf8.md) `sheet-task:T185`
+- [Recurse on each losing airport bidder to test legitimate technical or financial disqualification](sheet-task-t205-2c2f1765.md) `sheet-task:T205`
+- [Require all suspicious-path outputs to include underlying eligible comparison population](sheet-task-t261-cb2c06a5.md) `sheet-task:T261`
+- [Require each completed task to produce both graph writes and independent follow-on tasks](sheet-task-t113-844fd33e.md) `sheet-task:T113`
+- [Research relevant 2025-26 corporate roles with historical official-beneficiary ties](sheet-task-t242-bd47814d.md) `sheet-task:T242`
+- [Resolve 39 entities plus one project versus press counts](sheet-task-t005-f7858b19.md) `sheet-task:T005`
+- [Resolve every unresolved Vinedos instrument-number mismatch and recording date](sheet-task-t136-17648bae.md) `sheet-task:T136`
+- [Resolve Farm Bureau versus PAC subpoena instrument count](sheet-task-t010-df7c2427.md) `sheet-task:T010`
+- [Resolve Poppy Bank $2.7m collateral instruments without double counting](sheet-task-t015-5bbb077b.md) `sheet-task:T015`
+- [Resolve project names, docket IDs and vendor names across Legistar and AgendaNet](sheet-task-t143-467fd75b.md) `sheet-task:T143`
+- [Retrieve 2016 paper campaign filings](sheet-task-t019-808db3bd.md) `sheet-task:T019`
+- [Retrieve each annual Form 700 disclosure for service tenure](sheet-task-t047-266d00db.md) `sheet-task:T047`
+- [Retrieve publicly cited documents missing from article extractions](sheet-task-t075-d1ee3146.md) `sheet-task:T075`
+- [Reverse-map each significant award beneficiary to publicly documented owners and controllers](sheet-task-t093-b51064f3.md) `sheet-task:T093`
+- [Review consent calendar records for individual-recusal and vote ambiguity](sheet-task-t067-7bbb4861.md) `sheet-task:T067`
+- [Review in-kind contribution valuation and whether related campaign expenditures are duplicated](sheet-task-t213-70dc6aa2.md) `sheet-task:T213`
+- [Review public franchise rate adjustments and approval votes by period](sheet-task-t171-c8cbbe2c.md) `sheet-task:T171`
+- [Run a devil's-advocate review of every apparent sole-source anomaly](sheet-task-t165-18b175f4.md) `sheet-task:T165`
+- [Run a falsification agent on each high-materiality inferred connection](sheet-task-t110-f6f03d62.md) `sheet-task:T110`
+- [Run an independent prosecutor-style evidence sufficiency assessment on each anomaly](sheet-task-t111-9fb986b0.md) `sheet-task:T111`
+- [Run historical revision test on a sample of early low-confidence object edges](sheet-task-t286-ddc2a66d.md) `sheet-task:T286`
+- [Run reproducibility test: regenerate key path from public raw source without private VM notes](sheet-task-t287-b5207d94.md) `sheet-task:T287`
+- [Run separate negative-evidence hunt for cases where donors opposed or lost consequential decisions](sheet-task-t285-72f92e0e.md) `sheet-task:T285`
+- [Score each possible research path by public record access, materiality and expected novel evidence](sheet-task-t263-fefd7f04.md) `sheet-task:T263`
+- [Search low-visibility administrative development approvals for repeat consultants](sheet-task-t046-90f04c97.md) `sheet-task:T046`
+- [Separate county-funded OLE projects from all other revenue to avoid false benefit assignment](sheet-task-t228-cf1d29d0.md) `sheet-task:T228`
+- [Separate Waste Connections acquisition date from JPA consent and operational handover dates](sheet-task-t175-7a7f0fb5.md) `sheet-task:T175`
+- [Spawn new tasks for each material discovered company or contract not yet investigated](sheet-task-t090-78b968cb.md) `sheet-task:T090`
+- [STOP water-rights, groundwater, diversion, reservoir and hydrology tasks; retain archived evidence only](sheet-task-t001-3e0603bc.md) `sheet-task:T001`
+- [Test a public-payment anomaly against service volumes, contract rate structures and inflation](sheet-task-t183-2aaceb3f.md) `sheet-task:T183`
+- [Test membership exit date against six tax checks and subsequent vote](sheet-task-t016-b1e3d815.md) `sheet-task:T016`
+- [Test Vista/Clover Flat regulatory chronology against original orders](sheet-task-t033-bd9669d5.md) `sheet-task:T033`
+- [Test whether a beneficiary's ultimate controller changed before a large grant or contract](sheet-task-t160-7ec55018.md) `sheet-task:T160`
+- [Test whether airport grand jury report conclusions rested on subsequently contradicted data](sheet-task-t200-d2d98518.md) `sheet-task:T200`
+- [Test whether every Vinedos parcel has all grantor/grantee instruments and amendment identifiers](sheet-task-t117-1d176034.md) `sheet-task:T117`
+- [Test whether known property histories contain unrelated similarly named people/entities](sheet-task-t137-363015ee.md) `sheet-task:T137`
+- [Test whether OLE-related recusals applied to subsequent similar appropriations](sheet-task-t232-f784c2a6.md) `sheet-task:T232`
+- [Test whether Poppy Bank's relevant public lending terms match the recorded deal's claimed structure](sheet-task-t122-05cd8027.md) `sheet-task:T122`
+- [Test whether public political donations preceded public project applications or were after outcomes](sheet-task-t225-e4e28419.md) `sheet-task:T225`
+- [Trace $1.7m seller carryback and its recorded assignment](sheet-task-t014-475d73f1.md) `sheet-task:T014`
+- [Trace all publicly documented MTC committee funding decisions during chairmanship](sheet-task-t158-fc9da095.md) `sheet-task:T158`
+- [Trace donated commercial real estate used by OLE and legally documented grantors](sheet-task-t230-94797f15.md) `sheet-task:T230`
+- [Trace downstream public payments from material awards, including disclosed subcontractors](sheet-task-t094-188bbd86.md) `sheet-task:T094`
+- [Trace landfill-operator legal entities named in each regulatory enforcement instrument](sheet-task-t174-0bf4ca93.md) `sheet-task:T174`
+- [Trace material waste contracting with neighboring county agencies for market alternatives](sheet-task-t179-3bb58f64.md) `sheet-task:T179`
+- [Trace monopole project funding, contracts and subcontractors](sheet-task-t044-1bc93c4d.md) `sheet-task:T044`
+- [Trace Napa Jet Center, Lynx and Atlantic corporate and lease succession](sheet-task-t037-4ed064b6.md) `sheet-task:T037`
+- [Trace official airport commission membership and publicly disclosed business affiliations by year](sheet-task-t191-d865363b.md) `sheet-task:T191`
+- [Trace OLE Foundation and NMTC financing/ownership chain](sheet-task-t053-ebbe05b0.md) `sheet-task:T053`
+- [Trace OLE government agreements and actual disbursements](sheet-task-t055-bfbd5a51.md) `sheet-task:T055`
+- [Trace overlapping public board membership among charity, Farm Bureau and government-linked entities](sheet-task-t226-32c1e544.md) `sheet-task:T226`
+- [Trace Pacific Hospitality/Meritage ownership and disclosed interests](sheet-task-t048-8a0e67b7.md) `sheet-task:T048`
+- [Trace political consultancy firm public clients to county projects that were decided during service](sheet-task-t246-bbda9845.md) `sheet-task:T246`
+- [Trace public-company ownership and management of Circle R related ranch entities](sheet-task-t125-bc7919eb.md) `sheet-task:T125`
+- [Trace publicly disclosed Form 803 behested payments to actual institutional beneficiaries](sheet-task-t211-b966adcc.md) `sheet-task:T211`
+- [Trace publicly discussed social interactions to independently documented meetings or business connections](sheet-task-t101-5977b1ea.md) `sheet-task:T101`
+- [Trace publicly recorded airport capital-improvement contracts and responsible bidders](sheet-task-t195-a97e38d2.md) `sheet-task:T195`
+- [Trace the Farm Bureau PAC's campaign expenditures and governing officers through original records](sheet-task-t239-af542f44.md) `sheet-task:T239`
+- [Trace Walt Ranch acquisition payees and financing counterparties as organizational entities](sheet-task-t133-680cec77.md) `sheet-task:T133`
+- [Trace waste franchise actual revenues and public payments](sheet-task-t031-cd3464b7.md) `sheet-task:T031`
+- [Trace which contracts were signed under delegated purchasing authority without full Board vote](sheet-task-t149-d6ddfdcd.md) `sheet-task:T149`
+- [Track high-value awards through actual payments and subcontracting](sheet-task-t071-2621bc4f.md) `sheet-task:T071`
+- [Track status of Clover Flat litigation and enforcement settlements to 2026](sheet-task-t177-42dc7304.md) `sheet-task:T177`
+- [Transcribe all subpoena named items and disambiguate identities](sheet-task-t002-a3a002c3.md) `sheet-task:T002`
+- [Verify newly asserted owner/officer/agent edges from original documents](sheet-task-t072-d94f8381.md) `sheet-task:T072`
+- [Verify parcel-value allocations and correct discount comparison](sheet-task-t013-ba515cb8.md) `sheet-task:T013`

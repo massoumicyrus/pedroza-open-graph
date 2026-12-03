@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2023-05-02-23-0746-d6cea75f",
+ "type": "matter",
+ "name": "Presentation of a proclamation to the Chair of the Napa County Mental Health Board, Robert Palmer, Vice Chair of the Napa County Mental Health Board, Kristine H",
+ "md": "graph/matter/db/matter-2023-05-02-23-0746-d6cea75f-db3de981.md",
+ "json": "graph/matter/db/matter-2023-05-02-23-0746-d6cea75f-db3de981.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/db/matter-2023-05-02-23-0746-d6cea75f-db3de981.json",
+ "aliases": [
+  "matter:2023-05-02-23-0746"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2023-05-02-23-0746-d6cea75f",
+  "kind": "matter",
+  "name": "Presentation of a proclamation to the Chair of the Napa County Mental Health Board, Robert Palmer, Vice Chair of the Napa County Mental Health Board, Kristine Haataja, and Deputy Director of HHSA - Be",
+  "props": {
+   "body": "lane5-bos-2023-2024.jsonl",
+   "date": "2023-05-02",
+   "file": "23-0746",
+   "merged_alias_ids": [
+    "matter:2023-05-02-23-0746"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=6848&GUID=6BF739DC-EE57-49AE-90D2-86E5742A8673"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16970",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:f8eccafcf8e080184c1999a250e3c23308c0a7888968dd2841e4edebc8b9b738",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06673",
+     "name": "board_action_recorded",
+     "path": "graph/fact/7d/fact-r2evote-06673-7da37c4a.json",
+     "edge_id": "edge:c3fcf5ea06a48f28ad9cb93ec4754cdb29f2c9de0120ef17be1ab02a9c8e0a38",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06674",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/ab/fact-r2evote-06674-abb65a9c.json",
+     "edge_id": "edge:cd72911182595185ba5a9577de988b54ea46f62dfeca4b09ea44172bcd74320b",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3690f6b84a3fc87cdf2ae3fa6a747471e45ac4e7b68c004e1e192eb7faae33b0",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:1fe0b9bebd63c0958fd1efeb36f71670dc08ee70c8d1ba5667ecf6e1bb044db4",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

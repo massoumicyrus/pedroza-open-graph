@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-6m-10ff049a",
+ "type": "matter",
+ "name": "County Counsel and County Executive Officer/Director of Emergency Services request the affirmation of Resolution No. 2015-36 extending the Proclamation of Local",
+ "md": "graph/matter/75/matter-2015-07-14-6m-10ff049a-75da464e.md",
+ "json": "graph/matter/75/matter-2015-07-14-6m-10ff049a-75da464e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/75/matter-2015-07-14-6m-10ff049a-75da464e.json",
+ "aliases": [
+  "matter:2015-07-14-6M"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-6m-10ff049a",
+  "kind": "matter",
+  "name": "County Counsel and County Executive Officer/Director of Emergency Services request the affirmation of Resolution No. 2015-36 extending the Proclamation of Local Emergency due to the South Napa County ",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "6M",
+   "merged_alias_ids": [
+    "matter:2015-07-14-6M"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12996",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:2b1db78118c21f00f90e4a43a3bed79bbfa8bec3b316e8f1e7259302fcff30d6",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00239",
+     "name": "board_action_recorded",
+     "path": "graph/fact/27/fact-r2evote-00239-276de20c.json",
+     "edge_id": "edge:a25a207601fc8aee6f5e7e758157798789aa9628d4c84f67dc8915bc56f61d50",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00240",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/ba/fact-r2evote-00240-babed23c.json",
+     "edge_id": "edge:fd594be08011f191cc15c14dcf0eca03c4f05f218f2de6e44af8205497546612",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3b12b3c87ff4c479ae544cb8020a3bb9673fcf7791bbee07547ca7326834fc80",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:9cf30c2bb22c1125e177cd6ff7f26cd2c7d4ef1b03cc4b81d6ff363d352c133b",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

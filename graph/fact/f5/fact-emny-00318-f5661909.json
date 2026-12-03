@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00318",
+ "type": "fact",
+ "name": "schedule_E_payment_made",
+ "md": "graph/fact/f5/fact-emny-00318-f5661909.md",
+ "json": "graph/fact/f5/fact-emny-00318-f5661909.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f5/fact-emny-00318-f5661909.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00318",
+  "name": "schedule_E_payment_made",
+  "observed_at": "2020-01-19",
+  "predicate": "schedule_E_payment_made",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:3120",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Printmarket Solutions | $1905.32 | Tran_ID BP31 | code CMP |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2020-0119-0215.xlsx period Printmarket Solutions Sch E Tran_ID BP31",
+  "subject": "committee:1374964",
+  "text": "Printmarket Solutions | $1905.32 | Tran_ID BP31 | code CMP |",
+  "type": "fact",
+  "value": {
+   "date": "2020-01-19",
+   "grade": "PRIMARY",
+   "id": "EMNY-00318",
+   "object": "Printmarket Solutions | $1905.32 | Tran_ID BP31 | code CMP |",
+   "predicate": "schedule_E_payment_made",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/county-schedule-cdefgi-lines.tsv | pedroza_460_2020-0119-0215.xlsx period Printmarket Solutions Sch E Tran_ID BP31",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:be7816ebd3e0d8556d2b04a6105e616a5cfaf43cf5969ecc8e19fe0fd14fdba6",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

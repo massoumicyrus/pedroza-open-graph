@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-02141",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/5c/fact-r2evote-02141-5cb0e9ec.md",
+ "json": "graph/fact/5c/fact-r2evote-02141-5cb0e9ec.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5c/fact-r2evote-02141-5cb0e9ec.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-02141",
+  "name": "vote_tally_recorded",
+  "observed_at": "2017-11-21",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:15716",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "5-0",
+  "src": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=44390 | lane2-bos-2017-2018.jsonl date=2017-11-21 file=6C",
+  "subject": "matter:2017-11-21-6C",
+  "text": "5-0",
+  "type": "fact",
+  "value": {
+   "date": "2017-11-21",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-02141",
+   "object": "5-0",
+   "predicate": "vote_tally_recorded",
+   "source": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=44390 | lane2-bos-2017-2018.jsonl date=2017-11-21 file=6C",
+   "subject": "matter:2017-11-21-6C"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2017-11-21-6C",
+     "name": "matter:2017-11-21-6C",
+     "path": "graph/matter/7e/matter-2017-11-21-6c-7e5c89b9.json",
+     "edge_id": "edge:ee2733790f5f79ebfa203bac58e9289ffe3b60b4a62b20c1933de819333d4076",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

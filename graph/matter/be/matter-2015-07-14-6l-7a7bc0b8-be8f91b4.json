@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2015-07-14-6l-7a7bc0b8",
+ "type": "matter",
+ "name": "Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the Compliance Audit Division's Agreed-Upon Procedures Report of the ",
+ "md": "graph/matter/be/matter-2015-07-14-6l-7a7bc0b8-be8f91b4.md",
+ "json": "graph/matter/be/matter-2015-07-14-6l-7a7bc0b8-be8f91b4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/be/matter-2015-07-14-6l-7a7bc0b8-be8f91b4.json",
+ "aliases": [
+  "matter:2015-07-14-6L"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2015-07-14-6l-7a7bc0b8",
+  "kind": "matter",
+  "name": "Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the Compliance Audit Division's Agreed-Upon Procedures Report of the Napa Valley Tourism Improvement District",
+  "props": {
+   "body": "lane1-bos-2015-2016.jsonl",
+   "date": "2015-07-14",
+   "file": "6L",
+   "merged_alias_ids": [
+    "matter:2015-07-14-6L"
+   ],
+   "source_url": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=35931"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12995",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d90585a76d74aa953004cc338decec01ad1554e1401b1ad87c23aa76b505d91c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-00237",
+     "name": "board_action_recorded",
+     "path": "graph/fact/f3/fact-r2evote-00237-f32c2ec1.json",
+     "edge_id": "edge:5cba1348ea7b6a08180379e1e2548ec00cf6998e829621c0916c6550c716e135",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-00238",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/48/fact-r2evote-00238-486a468d.json",
+     "edge_id": "edge:dda840bc7cf8727ad14d50365ee0b927f6f217271aba07b91350c9630caa3888",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_absent": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d0517f15e9fe38fbe51dea71f4c601547c05decac62c8caa460e4d0045ff3a10",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:665cf168da1d7de17ea19697552d51a3102fb03fd7c864bc214740fc7a2348cb",
+     "evidence_status": "absent"
+    }
+   ]
+  }
+ }
+}

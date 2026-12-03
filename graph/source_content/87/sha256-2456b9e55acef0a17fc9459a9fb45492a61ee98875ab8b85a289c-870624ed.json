@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:2456b9e55acef0a17fc9459a9fb45492a61ee98875ab8b85a289cdb4b670aba6",
+ "type": "source_content",
+ "name": "Find every vote that increased an existing contract's authorized ceiling",
+ "md": "graph/source_content/87/sha256-2456b9e55acef0a17fc9459a9fb45492a61ee98875ab8b85a289c-870624ed.md",
+ "json": "graph/source_content/87/sha256-2456b9e55acef0a17fc9459a9fb45492a61ee98875ab8b85a289c-870624ed.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/87/sha256-2456b9e55acef0a17fc9459a9fb45492a61ee98875ab8b85a289c-870624ed.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:2456b9e55acef0a17fc9459a9fb45492a61ee98875ab8b85a289cdb4b670aba6",
+  "name": "Find every vote that increased an existing contract's authorized ceiling",
+  "provenance": [
+   {
+    "locator": "content/sha256:2456b9e55acef0a17fc9459a9fb45492a61ee98875ab8b85a289cdb4b670aba6",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T20:15:00-08:00",
+   "completion_criteria": "Before/after authorized-value series",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T20:15:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T144",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 7",
+   "source_row": 145,
+   "source_state": "COMPLETED",
+   "source_where": "BOS minutes, amendment documents",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Find every vote that increased an existing contract's authorized ceiling",
+   "type": "task",
+   "work_id": "T144"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:31693ab77ca8c840b621554a2e16dace41aa09b7bc09c33a5bec6671c0d629ad",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T144",
+     "name": "Find every vote that increased an existing contract's authorized ceiling",
+     "path": "graph/protocol_task/protocol-task-task-t144-b6301752.json",
+     "edge_id": "edge:1d531a9b4de7d4fdd859199341c220855c45c40f3123e7b5cf9c5634721b9b20",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

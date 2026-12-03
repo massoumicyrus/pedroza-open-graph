@@ -1,0 +1,123 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:51219facf2194e23",
+ "type": "fact",
+ "name": "Deed of trust 2022-0002256 is listed in the Recorder index. The party codes are index metadata.",
+ "md": "graph/fact/29/fact-51219facf2194e23-29ceea51.md",
+ "json": "graph/fact/29/fact-51219facf2194e23-29ceea51.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/29/fact-51219facf2194e23-29ceea51.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "verified_public_index",
+  "id": "fact:51219facf2194e23",
+  "locator": "Recorder row 2022-0002256",
+  "name": "Deed of trust 2022-0002256 is listed in the Recorder index. The party codes are index metadata.",
+  "observed_at": "2026-11-11T04:32:13.802Z",
+  "predicate": "recorded_instrument",
+  "provenance": [
+   {
+    "locator": "records/fact:51219facf2194e23",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:51219facf2194e23",
+    "source_id": "source:build:public:pedroza-protocol:v3"
+   },
+   {
+    "locator": "records/fact:51219facf2194e23",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "quote": "2022-0002256",
+  "source_date": "2022-02-02",
+  "source_ids": [
+   "doc:d7e818691be2838bb05923520a98bfab990fbe8564d44e06a3743647f483d553"
+  ],
+  "source_versions": {
+   "archive-v8": "sha256:c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be50d8654f24a2",
+   "build-v9": "sha256:c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be50d8654f24a2",
+   "public-v3": "sha256:c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be50d8654f24a2"
+  },
+  "src": "https://services.napacounty.gov/OfficialRecords/Home/NameParcelDetails?NameLocator=699532478&Name=VINEDOS+AP+LLC&FromDate=05%2F01%2F2021&ToDate=02%2F28%2F2022",
+  "subject": "ENT-ORG-VINEDOS-AP-LLC",
+  "text": "Deed of trust 2022-0002256 is listed in the Recorder index. The party codes are index metadata.",
+  "type": "fact",
+  "value": {
+   "document_type": "Deed of trust",
+   "instrument": "2022-0002256",
+   "selected_indexed_party_codes": {
+    "Vinedos AP LLC": "O"
+   }
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-ORG-VINEDOS-AP-LLC",
+     "name": "Vinedos AP LLC",
+     "path": "graph/business/ent-org-vinedos-ap-llc-2e90cb3e.json",
+     "edge_id": "edge:3459fb03e586825bf966ff7543927fd988754063ced95d7709fb5066673cb90e",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:6e4f8b11edcb488b800815ef01d15a794a1c6b0358446b02bc24dc2cd9ca872d",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be50d8654f24a2",
+     "name": "Source content c0e10c8930d7",
+     "path": "graph/source_content/6b/sha256-c0e10c8930d77a12000691e89515246c1641544eacbcab8c70be5-6bafdc42.json",
+     "edge_id": "edge:2c1c40f7bc233b5941b91c37beb7a16cc27728d5bf1a14d648036a73182c47ec",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:d7e818691be2838bb05923520a98bfab990fbe8564d44e06a3743647f483d553",
+     "name": "Vinedos AP LLC public instrument index",
+     "path": "graph/document/d5/doc-d7e818691be2838bb05923520a98bfab990fbe8564d44e06a3743647-d5fdf35a.json",
+     "edge_id": "edge:477074c86d5714627f36c890bc34eb6572abc18118d596a584890bb6675e5fb0",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:1e98846381bd6507a0675b8f60bae1cdecf4d0a673f4796dc831086def3125dd",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

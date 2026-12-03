@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-06292",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/9a/fact-r2evote-06292-9ac0b492.md",
+ "json": "graph/fact/9a/fact-r2evote-06292-9ac0b492.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/9a/fact-r2evote-06292-9ac0b492.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-06292",
+  "name": "vote_tally_recorded",
+  "observed_at": "2022-02-01",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:19867",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "5 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos)",
+  "src": "https://napa.legistar.com/MeetingDetail.aspx?LEGID=1048 | lane4-bos-2021-2022.jsonl date=2022-02-01 file=",
+  "subject": "matter:2022-02-01-",
+  "text": "5 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos)",
+  "type": "fact",
+  "value": {
+   "date": "2022-02-01",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-06292",
+   "object": "5 Yes (Ryan Gregory, Brad Wagenknecht, Diane Dillon, Alfredo Pedroza, Belia Ramos)",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.legistar.com/MeetingDetail.aspx?LEGID=1048 | lane4-bos-2021-2022.jsonl date=2022-02-01 file=",
+   "subject": "matter:2022-02-01-"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2022-02-01-",
+     "name": "matter:2022-02-01-",
+     "path": "graph/matter/7d/matter-2022-02-01-7d0d7174.json",
+     "edge_id": "edge:397002a20641282c3aab8eaa05cd165910ae1600964d4c68df8633029b93ab22",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

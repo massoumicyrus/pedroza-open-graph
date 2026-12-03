@@ -1,0 +1,48 @@
+# matter, group 94
+
+44 objects.
+
+- [9:15 AM Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Board direction](matter-2020-07-21-9d-30e9b1d1-94878938.md) `matter:2020-07-21-9d-30e9b1d1`
+- [Adopt Amendments to the Junior Engineer, Assistant Engineer, Associate Civil Engineer and Senior Civil Engineer Classification Specifications](matter-2014-03-04-hist-10264-ddcbe896-94f050a1.md) `matter:2014-03-04-hist-10264-ddcbe896`
+- [APPROVAL OF MINUTES REQUESTED ACTION: Approval of the October 17, 2022 Special meeting minutes.](matter-2023-02-06-23-0153-08da31a5-9464c084.md) `matter:2023-02-06-23-0153-08da31a5`
+- [Auditor-Controller requests authorization to deny four State assessed unitary property tax refund claims for return of 2015-16 taxes paid on Assessor Parcel Num](matter-2020-05-05-6t-25f621dd-946fe14e.md) `matter:2020-05-05-6t-25f621dd`
+- [CALIFORNIA INTEGRATED WASTE MANAGEMENT ACT DISCUSSION AND POSSIBLE ACTION: Staff to provide an update on the status of activities relevant to the Act.](matter-2022-04-18-22-791-5ae0df9f-94f164a6.md) `matter:2022-04-18-22-791-5ae0df9f`
+- [Chief Information Officer requests approval of a budget adjustment increasing appropriations by $421,005 in Applications and Development (4200001-51100), Infras](matter-2023-06-27-23-1145-2fa442bc-94bfc748.md) `matter:2023-06-27-23-1145-2fa442bc`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (1 case) Closed se](matter-2015-02-10-15a-0a70b899-947ef0bb.md) `matter:2015-02-10-15a-0a70b899`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d)(2): (One case) Closed s](matter-2015-06-23-15b-89b03b1a-947ca7d0.md) `matter:2015-06-23-15b-89b03b1a`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2019-08-20-15b-cfb30341-9499c905.md) `matter:2019-08-20-15b-cfb30341`
+- [County Counsel requests the adoption of a resolution setting a time, date, and place of hearing to consider a petition to change the boundary line between Napa ](matter-2023-10-10-23-1709-74f8b4f2-94c0b8ef.md) `matter:2023-10-10-23-1709-74f8b4f2`
+- [County Executive Officer requests the following actions regarding the Napa County Fire Services Advisory Committee (FSAC): 1. Appointment of Mike Carlson and Ch](matter-2022-06-21-22-1024-f8d6e5ae-94d10704.md) `matter:2022-06-21-22-1024-f8d6e5ae`
+- [County Executive Officer/Purchasing Agent and](matter-2016-09-20-6j-3c456453-943accc1.md) `matter:2016-09-20-6j-3c456453`
+- [County Fire Chief requests approval of and authorization for the](matter-2016-05-24-6c-c3fdcc3c-94426841.md) `matter:2016-05-24-6c-c3fdcc3c`
+- [Director of Human Resources and Director of Health and Human Services Agency (HHSA) request adoption of a Resolution amending the Departmental Allocation List f](matter-2022-11-08-22-1949-9f89c256-944d31f4.md) `matter:2022-11-08-22-1949-9f89c256`
+- [Director of Human Resources requests adoption of a Resolution amending Napa County Policy Manual Part I: Section 37C-4, Management Compensation Plan - Confident](matter-2022-07-26-22-1268-1dd04ca7-94481d53.md) `matter:2022-07-26-22-1268-1dd04ca7`
+- [Director of Human Resources to introduce new County employees.](matter-2015-04-07-4a-1aae3891-94d01506.md) `matter:2015-04-07-4a-1aae3891`
+- [Director of Planning, Building and Environmental Services requests the following: 1. Accept the Napa County Groundwater Sustainability: Annual Report - Water Ye](matter-2021-05-04-21-280-e5785e7b-946f9f5e.md) `matter:2021-05-04-21-280-e5785e7b`
+- [Director of Public Works requests approval of a $10,000 Budget Transfer from the streets and roads available fund balance (Fund 2800005, Line Item 33100) to fun](matter-2023-08-08-23-1345-e9293514-94a72029.md) `matter:2023-08-08-23-1345-e9293514`
+- [Director of Public Works requests authorization for the Chair to sign a Quitclaim Deed releasing the County’s interest in and to Parrett Field (College Airport)](matter-2022-09-13-22-1460-7dc13687-949d7103.md) `matter:2022-09-13-22-1460-7dc13687`
+- [District Engineer requests the approval of Plans and Specifications for the Wastewater Disposal Sprayfields Project, NB 23-02 and authorization to advertise for](matter-2023-09-12-23-1485-538cb812-94e9caef.md) `matter:2023-09-12-23-1485-538cb812`
+- [District Manager requests approval of and authorization for the Chairperson to sign Amendment No. 1 to Agreement No. 190221B with the Napa County Resource Conse](matter-2021-06-22-21-520-2bafbf42-94141f45.md) `matter:2021-06-22-21-520-2bafbf42`
+- [Election of Officers for Calendar Year 2024: 1. Board of Supervisors (Chair and Vice Chair) 2. Napa County Groundwater Sustainability Agency (Chair and Vice Cha](matter-2024-01-08-24-46-b9b4a0e5-945a38df.md) `matter:2024-01-08-24-46-b9b4a0e5`
+- [Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Revenue Agreement No. 180246B with](matter-2018-12-04-6c-404fbf9d-949e01b2.md) `matter:2018-12-04-6c-404fbf9d`
+- [matter:2015-06-23-6w-b26ff5da](matter-2015-06-23-6w-b26ff5da-9414344d.md) `matter:2015-06-23-6w-b26ff5da`
+- [matter:2017-04-18-6BB](matter-2017-04-18-6bb-94636cc2.md) `matter:2017-04-18-6BB`
+- [matter:2017-05-09-6Z](matter-2017-05-09-6z-945cfd57.md) `matter:2017-05-09-6Z`
+- [matter:2017-07-11-9B](matter-2017-07-11-9b-943085af.md) `matter:2017-07-11-9B`
+- [matter:2017-12-05-3A](matter-2017-12-05-3a-946b1ec5.md) `matter:2017-12-05-3A`
+- [matter:2018-11-13-6N](matter-2018-11-13-6n-941c6a1e.md) `matter:2018-11-13-6N`
+- [matter:2018-12-18-6l-77c2be62](matter-2018-12-18-6l-77c2be62-94c97ea6.md) `matter:2018-12-18-6l-77c2be62`
+- [matter:2019-05-21-6AA](matter-2019-05-21-6aa-94e17fc1.md) `matter:2019-05-21-6AA`
+- [matter:2019-10-15-9B](matter-2019-10-15-9b-945c82d9.md) `matter:2019-10-15-9B`
+- [matter:2019-11-12-10B](matter-2019-11-12-10b-94aa159e.md) `matter:2019-11-12-10B`
+- [matter:2020-11-10-6h-de01ffeb](matter-2020-11-10-6h-de01ffeb-94472171.md) `matter:2020-11-10-6h-de01ffeb`
+- [matter:2021-05-18-](matter-2021-05-18-94493b5c.md) `matter:2021-05-18-`
+- [matter:2022-06-07-22-1150-451f8e49](matter-2022-06-07-22-1150-451f8e49-94ea7d4e.md) `matter:2022-06-07-22-1150-451f8e49`
+- [matter:2022-06-21-22-1223-5a53f950](matter-2022-06-21-22-1223-5a53f950-947fad61.md) `matter:2022-06-21-22-1223-5a53f950`
+- [matter:2023-06-06-23-0912-f3036ebd](matter-2023-06-06-23-0912-f3036ebd-94172bb8.md) `matter:2023-06-06-23-0912-f3036ebd`
+- [matter:2024-12-17-24-2037-b6282c98](matter-2024-12-17-24-2037-b6282c98-94483fd7.md) `matter:2024-12-17-24-2037-b6282c98`
+- [Proclamation recognizing Jason Martin for his service and contributions as Deputy County Fire Chief for Napa County.](matter-2024-11-05-24-1903-fc1463c2-94043ade.md) `matter:2024-11-05-24-1903-fc1463c2`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: Interim County Counsel](matter-2021-09-23-21-938-b9a53700-94f8247e.md) `matter:2021-09-23-21-938-b9a53700`
+- [PUBLIC HEARING 2:00 PM -Fiscal Year 2024-25 Lake Berryessa Resort Improvement District (LBRID) Budget Conduct a Public Hearing to consider testimony on the auto](matter-2024-06-11-24-780-ff0713dd-94a03e87.md) `matter:2024-06-11-24-780-ff0713dd`
+- [Recess to the Board of Equalization meeting (See BOE Minutes).](matter-2016-02-09-9b-93fb3511-9428aee5.md) `matter:2016-02-09-9b-93fb3511`
+- [Sheriff requests the following regarding the purchase of a 2017 sixteen (16) foot Bomb Truck: Approval of Budget Transfer No.](matter-2016-10-18-6c-e57210ba-94edc230.md) `matter:2016-10-18-6c-e57210ba`

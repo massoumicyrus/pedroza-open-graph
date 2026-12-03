@@ -1,0 +1,48 @@
+# matter, group 9e
+
+44 objects.
+
+- [9:15 AM Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Board direction](matter-2020-11-10-9b-f0857d96-9e30ad33.md) `matter:2020-11-10-9b-f0857d96`
+- [Appointment to the Napa County Mosquito Abatement District Board](matter-2013-11-05-hist-9668-3aeed18b-9ebd92df.md) `matter:2013-11-05-hist-9668-3aeed18b`
+- [Approve and authorize allocation of Board of Supervisors’ funds for non-profit support and community engagement event in Supervisorial District 1 on December 11](matter-2024-12-03-24-2059-43d5f36f-9e3b6a7d.md) `matter:2024-12-03-24-2059-43d5f36f`
+- [Approve and authorize Amendment No. 1 to Joint Powers Agreement No. 230100B with the Napa County Resource Conservation District (RCD) for a maximum of $595,000 ](matter-2024-04-09-24-562-fb25a3a1-9eaca621.md) `matter:2024-04-09-24-562-fb25a3a1`
+- [Auditor-Controller requests authorization to deny one (1) State assessed unitary property tax refund claim for return of 2018-19 tax paid on Assessor Parcel Num](matter-2023-04-18-23-0602-640421c9-9e16deea.md) `matter:2023-04-18-23-0602-640421c9`
+- [Authorize and approve the creation of Project 25013 for the “2025 Annual Guardrail Repair, RDS 25-04,” and approve a Budget Amendment. (Fiscal Impact: $88,000 E](matter-2024-11-05-24-1820-1821483a-9e92059a.md) `matter:2024-11-05-24-1820-1821483a`
+- [Budget Appropriation for Westview Drive Resurfacing Project](matter-2014-10-07-hist-11405-4e24abb6-9eaf0883.md) `matter:2014-10-07-hist-11405-4e24abb6`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4). (1 Case)](matter-2021-09-23-21-939-b878f5ec-9e5476ff.md) `matter:2021-09-23-21-939-b878f5ec`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Katina Davis, et al. v. Napa County United States Dist](matter-2022-01-04-21-1453-de418560-9e7fd1c1.md) `matter:2022-01-04-21-1453-de418560`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Napa County v. Brian R. Silver and Diane S. Silver, Na](matter-2016-03-08-15b-435c62a0-9e5b3701.md) `matter:2016-03-08-15b-435c62a0`
+- [Consider and approve dissolution of the Board’s Legislative Subcommittee as a standing committee. (No Fiscal Impact)](matter-2024-12-03-24-1935-0b853978-9e2a9793.md) `matter:2024-12-03-24-1935-0b853978`
+- [County Executive Officer requests adoption of a resolution supporting the Land Trust of Napa County’s easement proposal to the California Department of Conserva](matter-2018-07-10-6x-f219de70-9e4ecd92.md) `matter:2018-07-10-6x-f219de70`
+- [County Executive Officer requests the Board direct staff to continue preparing phase one of the Facilities Master Plan and to affirm or revise Downtown Napa for](matter-2023-08-22-23-1425-bf27d253-9e2d4b4a.md) `matter:2023-08-22-23-1425-bf27d253`
+- [County Executive Officer/Purchasing Agent and Chief Information Officer request the following: Declare certain items of personal property as surplus and no long](matter-2015-06-02-6r-b24727af-9eea6af7.md) `matter:2015-06-02-6r-b24727af`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-04-19-6e-26028b64-9ea157e0.md) `matter:2016-04-19-6e-26028b64`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No.](matter-2015-05-05-6d-637222d9-9ec696ad.md) `matter:2015-05-05-6d-637222d9`
+- [Director of Housing & Homeless Services requests permission to apply for and accept U.S. Department of Housing & Urban Development (HUD) Fiscal Year 2023 Contin](matter-2023-08-22-23-1454-f5b41333-9e186e17.md) `matter:2023-08-22-23-1454-f5b41333`
+- [Director of Human Resources and Director of Health and Human Services Agency request adoption of a Resolution amending the Departmental Allocation List for the ](matter-2022-10-04-22-1825-5086512e-9e522c8a.md) `matter:2022-10-04-22-1825-5086512e`
+- [Director of Human Resources requests: 1. Adoption of a Resolution approving a Total Tentative Agreement (TTA) with the Deputy Sheriffs’ Association (DSA) Law En](matter-2022-12-13-22-2180-d8f6b9d2-9e9a38c5.md) `matter:2022-12-13-22-2180-d8f6b9d2`
+- [Director of Public Works requests adoption of a Resolution establishing stop control for the eastbound and westbound traffic on Coombsville Road at its intersec](matter-2023-09-12-23-1511-70c5538f-9e8d31c0.md) `matter:2023-09-12-23-1511-70c5538f`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-07-12-6t-cdc425c2-9eb17732.md) `matter:2016-07-12-6t-cdc425c2`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-10-04-6m-e5e2086a-9e7825b6.md) `matter:2016-10-04-6m-e5e2086a`
+- [matter:2015-06-23-9C](matter-2015-06-23-9c-9e5760d0.md) `matter:2015-06-23-9C`
+- [matter:2015-09-15-3A](matter-2015-09-15-3a-9e7f24da.md) `matter:2015-09-15-3A`
+- [matter:2017-01-10-9M](matter-2017-01-10-9m-9e49fe41.md) `matter:2017-01-10-9M`
+- [matter:2017-02-28-6H](matter-2017-02-28-6h-9e4d1695.md) `matter:2017-02-28-6H`
+- [matter:2017-06-06-6DD](matter-2017-06-06-6dd-9e34ba3e.md) `matter:2017-06-06-6DD`
+- [matter:2017-08-22-6a-a0052bd9](matter-2017-08-22-6a-a0052bd9-9e2d5c37.md) `matter:2017-08-22-6a-a0052bd9`
+- [matter:2017-08-29-10A](matter-2017-08-29-10a-9e3289b0.md) `matter:2017-08-29-10A`
+- [matter:2017-09-26-6A](matter-2017-09-26-6a-9ef94f69.md) `matter:2017-09-26-6A`
+- [matter:2018-03-20-10E](matter-2018-03-20-10e-9e0d7ba9.md) `matter:2018-03-20-10E`
+- [matter:2019-03-19-9A](matter-2019-03-19-9a-9e858bbf.md) `matter:2019-03-19-9A`
+- [matter:2020-03-17-6O](matter-2020-03-17-6o-9e7adb86.md) `matter:2020-03-17-6O`
+- [matter:2020-09-22-6I](matter-2020-09-22-6i-9ed6f5c3.md) `matter:2020-09-22-6I`
+- [matter:2021-06-08-21-386-8a460a03](matter-2021-06-08-21-386-8a460a03-9e2a7eeb.md) `matter:2021-06-08-21-386-8a460a03`
+- [matter:2021-06-22-21-473-e2094c4c](matter-2021-06-22-21-473-e2094c4c-9ef38327.md) `matter:2021-06-22-21-473-e2094c4c`
+- [matter:2022-06-07-22-1192-f4bdf83c](matter-2022-06-07-22-1192-f4bdf83c-9ebf5c10.md) `matter:2022-06-07-22-1192-f4bdf83c`
+- [matter:2024-08-06-24-1287](matter-2024-08-06-24-1287-9e3efad7.md) `matter:2024-08-06-24-1287`
+- [Napa Skate Park Design Build Agreement](matter-2013-11-19-hist-9681-401ea906-9e4e9f6c.md) `matter:2013-11-19-hist-9681-401ea906`
+- [Police Department Staffing and Budget Allocation from Office of Traffic Safety (OTS) Grant Funds](matter-2014-10-21-hist-11428-605e37c6-9e99398c.md) `matter:2014-10-21-hist-11428-605e37c6`
+- [Presentation of a proclamation to Shari Kamimori, member of the Napa County Landmarks Board of Directors, recognizing May 2022 as Historic Preservation Month in](matter-2022-05-17-22-1004-b0ca3050-9e197a88.md) `matter:2022-05-17-22-1004-b0ca3050`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2019-05-14-15a-5212331d-9e024060.md) `matter:2019-05-14-15a-5212331d`
+- [PUBLIC HEARING 1:45 PM Director of Planning, Building and Environmental Services and Auditor-Controller request the following pertaining to the Fiscal Year 2022](matter-2022-06-14-22-1025-ad6811cd-9ee24000.md) `matter:2022-06-14-22-1025-ad6811cd`
+- [Second Reading and Final Adoption of an Ordinance Amending Napa Municipal Code Chapters 8.16 Public Nuisances and 8.36 Storm Water Quality Control](matter-2014-11-18-hist-11467-aed80e8a-9e000472.md) `matter:2014-11-18-hist-11467-aed80e8a`

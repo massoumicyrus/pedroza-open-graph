@@ -1,0 +1,47 @@
+# matter, group 12
+
+43 objects.
+
+- [11:30 AM](matter-2019-07-23-9f-1e6d8d90-1201aea1.md) `matter:2019-07-23-9f-1e6d8d90`
+- [1:30 PM](matter-2020-05-19-9h-53cc7d9e-127a94ac.md) `matter:2020-05-19-9h-53cc7d9e`
+- [8:30 AM County Executive Officer requests the Board hold the first of three strategic planning retreat sessions to identify the Board's priorities over the next](matter-2017-03-13-9a-a3187721-123003a1.md) `matter:2017-03-13-9a-a3187721`
+- [9:30 AM](matter-2019-06-18-9m-e4d63b25-120145df.md) `matter:2019-06-18-9m-e4d63b25`
+- [Accept and file a report on Space License Agreements and Lease Agreements executed by the County Executive Officer during the period July 1, 2023, through Decem](matter-2024-01-09-24-09-f1d5acc2-12b9001b.md) `matter:2024-01-09-24-09-f1d5acc2`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval and authorization for the Chair to sign an agreement with the Department of Pesticide](matter-2015-05-05-6j-31ef86f4-12d0cbb9.md) `matter:2015-05-05-6j-31ef86f4`
+- [Approve November 5, 2013 Regular Meeting Minutes of the Housing Authority of the City of Napa (HACN)](matter-2014-01-21-hist-9912-94dace20-12a23925.md) `matter:2014-01-21-hist-9912-94dace20`
+- [Approve the Comprehensive Memorandum of Understanding between the City of Napa and the Napa Chief Fire Officers](matter-2014-06-03-hist-10418-7f37c5a7-12a9adb8.md) `matter:2014-06-03-hist-10418-7f37c5a7`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (Three cases) Closed session ](matter-2016-04-19-15a-a410b68b-12e65a9f.md) `matter:2016-04-19-15a-a410b68b`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d)(2). (1 Case)](matter-2021-07-27-21-711-0bdc084d-124c5135.md) `matter:2021-07-27-21-711-0bdc084d`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9)](matter-2019-05-21-15a-dc9c3412-123e0bdf.md) `matter:2019-05-21-15a-dc9c3412`
+- [Deputy County Fire Chief requests approval of and authorization for the Chair to sign a Memorandum of Agreement (MOA) No. 240057B with the Napa County Resource ](matter-2023-06-27-23-1137-84a36112-12e9982d.md) `matter:2023-06-27-23-1137-84a36112`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No.](matter-2015-11-24-6c-a07b63d8-125a78b5.md) `matter:2015-11-24-6c-a07b63d8`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the Acceptance of an Initial Real-time Allotment from the Cal](matter-2022-03-08-22-427-0879ebf2-1206572d.md) `matter:2022-03-08-22-427-0879ebf2`
+- [Director of Health and Human Services requests approval to increase the Public Guardian/Public Conservator's imprest cash fund from $1,500 to $3,000. Community ](matter-2016-06-07-6j-0a22d365-12364113.md) `matter:2016-06-07-6j-0a22d365`
+- [Director of Human Resources requests approval of and authorization to increase the County's self-funded rate from $94.92 per employee and retiree per month, to ](matter-2023-12-19-23-1975-2e112981-126a70bb.md) `matter:2023-12-19-23-1975-2e112981`
+- [Director of Human Resources to introduce new County employees.](matter-2022-04-19-22-733-b9adce50-1208be78.md) `matter:2022-04-19-22-733-b9adce50`
+- [Director of Planning, Building and Environmental Services requests the following regarding the required update to the Housing Element for the Sixth Cycle Planni](matter-2021-06-22-21-431-0c92f1ed-1294b737.md) `matter:2021-06-22-21-431-0c92f1ed`
+- [Director of Public Works requests the approval of plans and specifications for the “Silverado Trail, Petrified Forest, Whitehall Lane Pavement Repair Project,” ](matter-2023-05-16-23-0793-3af6884d-125bed55.md) `matter:2023-05-16-23-0793-3af6884d`
+- [FRANCHISES' STATUS DISCUSSION AND POSSIBLE ACTION: Manager and Company to provide an update concerning the implementation of franchises' activities.](matter-2023-04-17-23-0351-7674506a-1269ae51.md) `matter:2023-04-17-23-0351-7674506a`
+- [FUTURE AGENDA ITEMS DISCUSSION ITEM: Discussion of any items Board members wish to have addressed at a future meeting date.](matter-2022-04-18-22-843-a29833bf-120a4445.md) `matter:2022-04-18-22-843-a29833bf`
+- [matter:2015-06-02-6e-fde5bc39](matter-2015-06-02-6e-fde5bc39-12e28bbd.md) `matter:2015-06-02-6e-fde5bc39`
+- [matter:2015-06-02-6q-3780d68d](matter-2015-06-02-6q-3780d68d-129a0e92.md) `matter:2015-06-02-6q-3780d68d`
+- [matter:2016-08-30-10A](matter-2016-08-30-10a-1282b0fa.md) `matter:2016-08-30-10A`
+- [matter:2017-08-15-6R](matter-2017-08-15-6r-128a33ec.md) `matter:2017-08-15-6R`
+- [matter:2018-02-27-6BB](matter-2018-02-27-6bb-1216e985.md) `matter:2018-02-27-6BB`
+- [matter:2018-02-27-6I](matter-2018-02-27-6i-12c24e62.md) `matter:2018-02-27-6I`
+- [matter:2018-09-25-6B](matter-2018-09-25-6b-125f8887.md) `matter:2018-09-25-6B`
+- [matter:2019-12-10-6J](matter-2019-12-10-6j-12fd1f34.md) `matter:2019-12-10-6J`
+- [matter:2020-03-17-6D](matter-2020-03-17-6d-12a45f1b.md) `matter:2020-03-17-6D`
+- [matter:2020-06-23-6Z](matter-2020-06-23-6z-123740c1.md) `matter:2020-06-23-6Z`
+- [matter:2020-12-08-6F](matter-2020-12-08-6f-123cbdeb.md) `matter:2020-12-08-6F`
+- [matter:2022-05-17-22-957-fbeacfec](matter-2022-05-17-22-957-fbeacfec-1243d5e4.md) `matter:2022-05-17-22-957-fbeacfec`
+- [matter:2022-12-06-22-2029-07bbfe0f](matter-2022-12-06-22-2029-07bbfe0f-12eba2e5.md) `matter:2022-12-06-22-2029-07bbfe0f`
+- [matter:2023-06-06-23-0965-1a4a9d26](matter-2023-06-06-23-0965-1a4a9d26-1277d5e8.md) `matter:2023-06-06-23-0965-1a4a9d26`
+- [matter:2024-04-23-24-470-71a8946e](matter-2024-04-23-24-470-71a8946e-1250cad2.md) `matter:2024-04-23-24-470-71a8946e`
+- [Presentation of a Proclamation recognizing September 2024 as “Hispanic Heritage Month” in Napa County. (No Fiscal Impact)](matter-2024-09-24-24-1660-61bb1fd9-12a517b5.md) `matter:2024-09-24-24-1660-61bb1fd9`
+- [PUBLIC EMPLOYEE DISCIPLINE/DISMISSAL/RELEASE (Government Code Section 54957(b)(1)) Closed session held. No reportable action.](matter-2017-07-11-15d-8815702c-12cdfe6c.md) `matter:2017-07-11-15d-8815702c`
+- [PUBLIC EMPLOYEE DISCIPLINE/DISMISSAL/RELEASE (Government Code Section 54957) Acting County Counsel Jeff Brax advised there was no reportable action as a result ](matter-2018-07-24-15a-88b42593-1216b010.md) `matter:2018-07-24-15a-88b42593`
+- [PUBLIC HEARING 9:00 AM - Introduction of Ordinance County Counsel and Director of Health and Human Services Agency (HHSA) request the introduction and motion of](matter-2023-12-19-23-1927-79efb04f-12ed0b3c.md) `matter:2023-12-19-23-1927-79efb04f`
+- [PUBLIC HEARING 9:00 AM District Manager and Auditor-Controller request the following pertaining to the Fiscal Year 2022-23 Monticello Public Cemetery District b](matter-2022-06-14-22-1041-d9f794f8-12ab749d.md) `matter:2022-06-14-22-1041-d9f794f8`
+- [SET MATTER 9:35 AM County Fire Chief will provide information regarding measures taken to prepare for the current fire season and seek Board direction and possi](matter-2022-07-12-22-1360-095d95fb-12bcf0f4.md) `matter:2022-07-12-22-1360-095d95fb`
+- [Sheriff requests approval of a Budget Transfer transferring $5,655 from Law Enforcement Supplies to Equipment appropriation within Sheriff’s budget and establis](matter-2021-10-19-21-959-c39b9d5f-12f78b45.md) `matter:2021-10-19-21-959-c39b9d5f`

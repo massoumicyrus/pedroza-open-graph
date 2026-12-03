@@ -1,0 +1,63 @@
+# matter, group e3
+
+59 objects.
+
+- [8:00 AM CLOSED SESSION PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Napa County Fire Chief](matter-2022-04-05-22-589-69cc3c41-e3ba18e1.md) `matter:2022-04-05-22-589-69cc3c41`
+- [Acceptance of a donation to the Napa County Library in the amount of $10,000 from an anonymous donor. (Fiscal Impact, $10,000 Revenue; Napa County, Library Fund](matter-2024-06-04-24-921-82303da5-e37e0737.md) `matter:2024-06-04-24-921-82303da5`
+- [APPROVAL OF MINUTES REQUESTED ACTION: Approval of the June 27, 2022 regular meeting minutes.](matter-2022-10-17-22-1842-23f825a8-e3dd086c.md) `matter:2022-10-17-22-1842-23f825a8`
+- [Approve Special Meeting Minutes of the Housing Authority of the City of Napa (HACN)](matter-2013-10-01-hist-9481-d4f056cd-e3d86b84.md) `matter:2013-10-01-hist-9481-d4f056cd`
+- [Auditor-Controller requests adoption of a resolution authorizing the implementation of the Teeter Plan as follows: 1. Authorize the issuance of a promissory not](matter-2021-08-24-21-773-6791be59-e3eadbf3.md) `matter:2021-08-24-21-773-6791be59`
+- [Auditor-Controller requests the following actions related to the Local Agency Formation Commission (LAFCO): 1. Establishment of Budget Unit 10280 - LAFCO in the](matter-2015-09-22-6k-64af264b-e3e1244f.md) `matter:2015-09-22-6k-64af264b`
+- [Borreo Property Sale Next Steps](matter-2013-09-03-hist-9379-b27b1903-e3e624fc.md) `matter:2013-09-03-hist-9379-b27b1903`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceno, Director of Human Resources Employee Or](matter-2021-05-04-21-262-d5226d04-e310a964.md) `matter:2021-05-04-21-262-d5226d04`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to subdivision (b) of Government Code Section 54956.9: (One c](matter-2018-05-18-15c-53560541-e36c7fd7.md) `matter:2018-05-18-15c-53560541`
+- [CONSENT ITEMS](matter-2022-05-17-x-c0c904b5-e316ebdd.md) `matter:2022-05-17-x-c0c904b5`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2022-10-18-x-e5a08649-e365f396.md) `matter:2022-10-18-x-e5a08649`
+- [CONSIDER REQUEST FOR GRANT FUNDS FROM CALISTOGA AND ST. HELENA DISCUSSION AND POSSIBLE ACTION: Staff to provide an analysis of a request for grant funding in th](matter-2023-06-26-23-1140-50a2d170-e3b29e52.md) `matter:2023-06-26-23-1140-50a2d170`
+- [Consolidated Annual Performance and Evaluation Report (CAPER) for 2013-2014](matter-2014-09-16-hist-11318-e43da8d8-e30edfb6.md) `matter:2014-09-16-hist-11318-e43da8d8`
+- [County Counsel requests approval of and authorization for the](matter-2016-04-19-6aa-f3d79f5f-e357bc13.md) `matter:2016-04-19-6aa-f3d79f5f`
+- [County Executive Officer requests reappointment of Lonnie Payne-Clark to represent the County of Napa on the Napa County Library Commission with the term of off](matter-2016-01-26-6n-f624c68e-e3cb52bb.md) `matter:2016-01-26-6n-f624c68e`
+- [County Executive Officer requests the appointment of Eduardo Moreno to represent the position of At Large to the Napa County Veterans’ Commission with the term ](matter-2023-10-10-23-1690-c33e2bcc-e370ddf3.md) `matter:2023-10-10-23-1690-c33e2bcc`
+- [County Executive Officer requests two new appointments and one reappointment to the Napa County Gang and Youth Violence Commission with the terms of office to c](matter-2016-07-19-6l-f77592cd-e3f0501e.md) `matter:2016-07-19-6l-f77592cd`
+- [County Executive Officer will provide a report on pending future agenda items requested by individual Board members at the January 25, 2022, and the February 1,](matter-2022-02-08-22-278-742a71ec-e3b2b25e.md) `matter:2022-02-08-22-278-742a71ec`
+- [Director of Housing and Intergovernmental Affairs requests approval of Budget Transfer No. CEO011, increasing appropriations in the amount of $83,000 in the Nap](matter-2015-04-21-6p-08c207dc-e3edddee.md) `matter:2015-04-21-6p-08c207dc`
+- [Director of Human Resources and County Executive Officer request adoption of a Resolution amending the Departmental Allocation List for multiple divisions of th](matter-2021-09-28-21-923-06f366c0-e31cacd8.md) `matter:2021-09-28-21-923-06f366c0`
+- [Director of Human Resources and Director of Planning, Building, and Environmental Services Department request the adoption of a resolution amending the Departme](matter-2018-10-23-6h-27b3a60c-e39cfb63.md) `matter:2018-10-23-6h-27b3a60c`
+- [Director of Human Resources and Interim County Executive Officer request adoption of a Resolution amending the Departmental Allocation List for the Housing and ](matter-2022-12-13-22-2249-dc6835b8-e3d5e1b9.md) `matter:2022-12-13-22-2249-dc6835b8`
+- [Director of Planning, Building and Environmental Services requests approval and authorization for the Chairperson to sign a resolution to amend the bylaws of th](matter-2013-06-04-hist-8864-dda38ef7-e3fb497c.md) `matter:2013-06-04-hist-8864-dda38ef7`
+- [Director of Public Works requests adoption of a Resolution amending the County's Policy Manual Part III, Fees, Part 30 Airport, effective July 1, 2023, increasi](matter-2023-06-06-23-0906-6fa10013-e32a5779.md) `matter:2023-06-06-23-0906-6fa10013`
+- [Director of Public Works requests the following actions regarding various heating, ventilation, and air conditioning (HVAC) projects: 1. Creation of new Capital](matter-2021-12-14-21-1272-366b2d70-e373318b.md) `matter:2021-12-14-21-1272-366b2d70`
+- [Director of Public Works requests the following regarding the "Napa County HOJ Emergency Water Heater Replacement, PW 15-15E": 1.](matter-2016-03-22-6x-1e76e8e2-e3d11601.md) `matter:2016-03-22-6x-1e76e8e2`
+- [District Engineer requests the following: 1. Award of a construction contract for the “Wastewater Disposal Sprayfields Rehabilitation Project, NB 23-02, to Brig](matter-2023-11-28-23-1670-4a0e840d-e322d7bf.md) `matter:2023-11-28-23-1670-4a0e840d`
+- [FUTURE AGENDA ITEMS DISCUSSION ITEM: Discussion of any items Board members wish to have addressed at a future meeting date.](matter-2023-04-17-23-0355-fad8c744-e35bf9d9.md) `matter:2023-04-17-23-0355-fad8c744`
+- [Interim Director of Health and Human Services requests approval of and authorization for the Chair to sign: 1. The Intergovernmental Agreement Regarding the Tra](matter-2018-07-10-6c-7faa38f4-e3a9c667.md) `matter:2018-07-10-6c-7faa38f4`
+- [Interim Director of Health and Human Services requests the Board accept $2 Million in grant funding from the California Department of Finance for the Community-](matter-2018-10-16-6c-68ed83ca-e3a4d767.md) `matter:2018-10-16-6c-68ed83ca`
+- [matter:2015-02-03-3A](matter-2015-02-03-3a-e30e5314.md) `matter:2015-02-03-3A`
+- [matter:2015-06-02-6l-516fa9a5](matter-2015-06-02-6l-516fa9a5-e3de19a2.md) `matter:2015-06-02-6l-516fa9a5`
+- [matter:2015-06-23-6d-27599629](matter-2015-06-23-6d-27599629-e3508a66.md) `matter:2015-06-23-6d-27599629`
+- [matter:2016-11-22-3A](matter-2016-11-22-3a-e31bb577.md) `matter:2016-11-22-3A`
+- [matter:2017-03-21-6U](matter-2017-03-21-6u-e3f4f49d.md) `matter:2017-03-21-6U`
+- [matter:2017-09-12-6X](matter-2017-09-12-6x-e3ea02e0.md) `matter:2017-09-12-6X`
+- [matter:2017-09-19-6b-8f0568a1](matter-2017-09-19-6b-8f0568a1-e33688ec.md) `matter:2017-09-19-6b-8f0568a1`
+- [matter:2018-07-10-6L](matter-2018-07-10-6l-e3a133de.md) `matter:2018-07-10-6L`
+- [matter:2018-09-11-6j-12a1adeb](matter-2018-09-11-6j-12a1adeb-e38d5d52.md) `matter:2018-09-11-6j-12a1adeb`
+- [matter:2019-08-27-6P](matter-2019-08-27-6p-e3207878.md) `matter:2019-08-27-6P`
+- [matter:2019-10-08-6P](matter-2019-10-08-6p-e3203d61.md) `matter:2019-10-08-6P`
+- [matter:2020-02-11-6E](matter-2020-02-11-6e-e3d8850b.md) `matter:2020-02-11-6E`
+- [matter:2020-02-11-6V](matter-2020-02-11-6v-e3ec57ed.md) `matter:2020-02-11-6V`
+- [matter:2020-03-24-10B](matter-2020-03-24-10b-e3349d2d.md) `matter:2020-03-24-10B`
+- [matter:2020-11-17-6B](matter-2020-11-17-6b-e39670e7.md) `matter:2020-11-17-6B`
+- [matter:2021-11-01-21-044-5ba145dc](matter-2021-11-01-21-044-5ba145dc-e3c04921.md) `matter:2021-11-01-21-044-5ba145dc`
+- [matter:2022-06-21-22-1227-ad16cddf](matter-2022-06-21-22-1227-ad16cddf-e3fdd3b4.md) `matter:2022-06-21-22-1227-ad16cddf`
+- [matter:2022-07-12-22-1143-288ff99b](matter-2022-07-12-22-1143-288ff99b-e3f5ac7e.md) `matter:2022-07-12-22-1143-288ff99b`
+- [matter:2022-12-13-22-2165-23bfef90](matter-2022-12-13-22-2165-23bfef90-e3c565cd.md) `matter:2022-12-13-22-2165-23bfef90`
+- [matter:2023-06-12-23-1018](matter-2023-06-12-23-1018-e34972c2.md) `matter:2023-06-12-23-1018`
+- [matter:2023-08-08-23-1361](matter-2023-08-08-23-1361-e38c653e.md) `matter:2023-08-08-23-1361`
+- [matter:2024-03-26-24-320](matter-2024-03-26-24-320-e3d71e2c.md) `matter:2024-03-26-24-320`
+- [matter:2024-09-10-24-1589-09cbc073](matter-2024-09-10-24-1589-09cbc073-e33b2859.md) `matter:2024-09-10-24-1589-09cbc073`
+- [matter:2024-12-17-24-2107](matter-2024-12-17-24-2107-e30ccf60.md) `matter:2024-12-17-24-2107`
+- [Presentation of a Proclamation recognizing June 2024 as “Elder Abuse Awareness Month” in Napa County. (No Fiscal Impact)](matter-2024-06-04-24-711-cc588b53-e36a1b14.md) `matter:2024-06-04-24-711-cc588b53`
+- [Presentation of a Proclamation recognizing the Napa Valley Grapegrowers “Grower of the Year”. (No Fiscal Impact)](matter-2024-06-25-24-584-5c616f57-e3d6b1ec.md) `matter:2024-06-25-24-584-5c616f57`
+- [PUBLIC EMPLOYEE DISCIPLINE/DISMISSAL/RELEASE (Government Code Section 54957)](matter-2024-02-06-24-194-575c5b3f-e3d02fa8.md) `matter:2024-02-06-24-194-575c5b3f`
+- [PUBLIC HEARING 9:00 AM In-Home Supportive Services Public Authority (IHSS PA) and Auditor-Controller request the following pertaining to the Fiscal Year 2022-23](matter-2022-06-14-21-1407-84410ea3-e347efba.md) `matter:2022-06-14-21-1407-84410ea3`
+- [Second Reading and Final Adoption Visitor Accommodations Zoning Amendment](matter-2013-03-19-hist-8559-a6080813-e3c9b440.md) `matter:2013-03-19-hist-8559-a6080813`

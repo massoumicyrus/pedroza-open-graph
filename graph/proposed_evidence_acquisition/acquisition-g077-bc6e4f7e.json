@@ -1,0 +1,93 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G077",
+ "type": "proposed_evidence_acquisition",
+ "name": "Meyers Nave and investigation counsel spending",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g077-bc6e4f7e.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g077-bc6e4f7e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g077-bc6e4f7e.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / purchasing",
+  "domain": "High-value tracks",
+  "id": "acquisition:G077",
+  "name": "Meyers Nave and investigation counsel spending",
+  "priority_as_reported": "P2",
+  "proposal_ref": "sha256:d042d92b6697554c8ff695dfbb5cc94c0b4a716084c81f48ddf706ff98c4d42b",
+  "provenance": [
+   {
+    "locator": "acquisitions/G077",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts verified | Existing invoice scope excluded from actual-payment request",
+  "success_not_inferred": true,
+  "title": "Meyers Nave and investigation counsel spending",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G077"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1542",
+     "name": "Meyers Nave investigation invoices",
+     "path": "graph/public_records_request/request-napa-county-26-1542-5e3f1f5d.json",
+     "edge_id": "edge:54a0a0a2aa9bd23f4a3e3fdd46a47ef4f9f03be7590b14cb8e787d8c34b27f50",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:4bf612d15aff84586c0c4981394ac66d5b5f170c6d74489c6139afb104d779df",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:d042d92b6697554c8ff695dfbb5cc94c0b4a716084c81f48ddf706ff98c4d42b",
+     "name": "Source content d042d92b6697",
+     "path": "graph/source_content/d2/sha256-d042d92b6697554c8ff695dfbb5cc94c0b4a716084c81f48ddf70-d2cba9c3.json",
+     "edge_id": "edge:29f3b0c8f9e115cbcba1cfd89b87f42c6dcbb126ca3eb62aa4e068f62ba957f8",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:napa-county:26-1589",
+     "name": "Prior request scope and release-index reconciliation",
+     "path": "graph/public_records_request/request-napa-county-26-1589-3f88ae1b.json",
+     "edge_id": "edge:7d7efaafe6b4b683797b8ce6baae1612c3d784efaf624fd505d3d36da6968bc8",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1592",
+     "name": "Meyers Nave agreement 170640B actual disbursements and public approvals",
+     "path": "graph/public_records_request/request-napa-county-26-1592-72e4bbcb.json",
+     "edge_id": "edge:0502012506c85d5175c61a4677ce50ff30b021dee412b5245157580496adec24",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

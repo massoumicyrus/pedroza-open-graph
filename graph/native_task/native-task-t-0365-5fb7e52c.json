@@ -1,0 +1,102 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "native-task:T-0365",
+ "type": "native_task",
+ "name": "Pedroza T036 | Recover airport second-FBO RFP and actual bid evaluations",
+ "md": "graph/native_task/native-task-t-0365-5fb7e52c.md",
+ "json": "graph/native_task/native-task-t-0365-5fb7e52c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/native_task/native-task-t-0365-5fb7e52c.json",
+ "aliases": [],
+ "record": {
+  "case_snapshot_ref": "sha256:e340f9d75095f8d6d4963da53707cc8be33aef9bb9b8cb1dfcacbbc7addfe5a9",
+  "current_state": "open",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:25:06.181Z",
+    "previous_hash": "ccea2f3c6f0fdabfdba02936f76b5fa9b1dceb846a677b8116981939af3af908",
+    "reason": "Reconcile current request and task evidence without changing underlying agency or native task states."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:25:57.547Z",
+    "previous_hash": "f0e8f09cb119cafbb3e1672b915bdd42e66868339cd6b3cdcd7bde64370b43fc",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "native-task:T-0365",
+  "name": "Pedroza T036 | Recover airport second-FBO RFP and actual bid evaluations",
+  "native_id": "T-0365",
+  "owning_api": "/api/tasks/T-0365",
+  "owning_api_hash": "sha256:a7d69a8573c33d1649883f265a31459987b8e46213cabf718e8328f62729bdc2",
+  "owning_api_verified_at": "2026-11-21T02:22:12Z",
+  "provenance": [
+   {
+    "locator": "T-0365",
+    "source_id": "source:build:native-tasks"
+   }
+  ],
+  "source": "build native task API",
+  "source_state_note": "Current state and November 20 evidence verified through the owning task API.",
+  "title": "Pedroza T036 | Recover airport second-FBO RFP and actual bid evaluations",
+  "type": "native_task",
+  "updated": "2026-11-21T02:22:10.777Z",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:f9430deaac699a13e35da0d2ad2e49061482eef7a03df694e6a0e3b3cabf01cd",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:e340f9d75095f8d6d4963da53707cc8be33aef9bb9b8cb1dfcacbbc7addfe5a9",
+     "name": "Pedroza T036 | Recover airport second-FBO RFP and actual bid evaluations",
+     "path": "graph/source_content/fa/sha256-e340f9d75095f8d6d4963da53707cc8be33aef9bb9b8cb1dfcacb-faec72e5.json",
+     "edge_id": "edge:924d5fedc57f7e73dd5ddbbff921ae99b63b40b0e9642847bb09734b8bef8d4c",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "has_case_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:8f8b1dd651de4069294dafa105cf34c1b554d1035c8e991fb1c352622227936f",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "linked_to_native_task": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T036",
+     "name": "Recover airport second-FBO RFP and actual bid evaluations",
+     "path": "graph/protocol_task/protocol-task-task-t036-bc8d9ac3.json",
+     "edge_id": "edge:bcc388500c385fbb43242aa6207a21ab8f98a1ed20de970b403f56277a9f014e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00069",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/b6/fact-r2eperm-00069-b605f8ea.md",
+ "json": "graph/fact/b6/fact-r2eperm-00069-b605f8ea.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b6/fact-r2eperm-00069-b605f8ea.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00069",
+  "name": "calag_site_latest_record",
+  "observed_at": "",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12717",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 6D-9 CUNAT FIELD OF DREAMS; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2026; status In Progress; version 9; effective ; expiry 2026-12-31; reported size 12.3 ACRES; geometry calc_acres 12.06469463; crop GRAPE, WINE; location 5001 SILVERADO TRAIL; permit_num_site_id 28000456D-9; pk_permit 1303607; pk_site_id 14832377; version rows in service for this site: 32",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='6D-9' (latest of 32 version rows, live fetch 2026-11-16)",
+  "subject": "site:6D-9-CUNAT-FIELD-OF-DREAMS",
+  "text": "site 6D-9 CUNAT FIELD OF DREAMS; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2026; status In Progress; version 9; effective ; expiry 2026-12-31; reported size 12.3 ACRES; geometry calc_acres 12.06469463; crop GRAPE, WINE; location 5001 SILVERADO TRAIL; permit_num_site_id 28000456D-9; pk_permit 1303607; pk_site_id 14832377; version rows in service for this site: 32",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "R2EPERM-00069",
+   "object": "site 6D-9 CUNAT FIELD OF DREAMS; permit 2800045; permittee OAK KNOLL FARMING CORPORATION; permit_yr 2026; status In Progress; version 9; effective ; expiry 2026-12-31; reported size 12.3 ACRES; geometry calc_acres 12.06469463; crop GRAPE, WINE; location 5001 SILVERADO TRAIL; permit_num_site_id 28000456D-9; pk_permit 1303607; pk_site_id 14832377; version rows in service for this site: 32",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800045' AND site_id='6D-9' (latest of 32 version rows, live fetch 2026-11-16)",
+   "subject": "site:6D-9-CUNAT-FIELD-OF-DREAMS"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:6D-9-CUNAT-FIELD-OF-DREAMS",
+     "name": "site:6D-9-CUNAT-FIELD-OF-DREAMS",
+     "path": "graph/site/site-6d-9-cunat-field-of-dreams-e077cc57.json",
+     "edge_id": "edge:0dcab35edba2be50df15eeeb612c8f63a03e3c411f574d2c4dd35a463ca46ca9",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

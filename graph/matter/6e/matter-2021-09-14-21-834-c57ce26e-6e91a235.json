@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2021-09-14-21-834-c57ce26e",
+ "type": "matter",
+ "name": "District Engineer requests adoption of a resolution noticing intent to increase water and sewer rates, setting a public hearing for November 2, 2021, at 9:20 A.",
+ "md": "graph/matter/6e/matter-2021-09-14-21-834-c57ce26e-6e91a235.md",
+ "json": "graph/matter/6e/matter-2021-09-14-21-834-c57ce26e-6e91a235.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/6e/matter-2021-09-14-21-834-c57ce26e-6e91a235.json",
+ "aliases": [
+  "matter:2021-09-14-21-834"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2021-09-14-21-834-c57ce26e",
+  "kind": "matter",
+  "name": "District Engineer requests adoption of a resolution noticing intent to increase water and sewer rates, setting a public hearing for November 2, 2021, at 9:20 A.M. and authorizing mailing of notice of ",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2021-09-14",
+   "file": "21-834",
+   "merged_alias_ids": [
+    "matter:2021-09-14-21-834"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=3085&GUID=BC1404D5-F236-4846-A41E-E608E378D4F3"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:15701",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:38a38f1d89f9b8684fc530a0b82c5200578a1f970ffb5ff63f62e4d1f940c119",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06205",
+     "name": "board_action_recorded",
+     "path": "graph/fact/9a/fact-r2evote-06205-9a0bb446.json",
+     "edge_id": "edge:9798313a8f62b4c3c5ccc98c08c879f746afc7884bd91b5bf77716c1d2492257",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06206",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/c8/fact-r2evote-06206-c8d59c70.json",
+     "edge_id": "edge:c3a4874d67a5ee67882bcc906b81e3cccee7cffebc3f8dc6dd6fd03c8acd540f",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:fcf86b1092dce719eddeb85ab40de46d4fc4f14b960646016036035fdfd840cb",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:7421b361dddc1d1b98dffa9447817902510f437e3c1330c5b5cf9c90cc742e9b",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:f6c9ea053d88f5bc2a2cfb9b62279ccd2539900d8d2da9a355958b684069cdb9",
+ "type": "source_content",
+ "name": "Reconcile FBO-linked donations and their companies",
+ "md": "graph/source_content/b0/sha256-f6c9ea053d88f5bc2a2cfb9b62279ccd2539900d8d2da9a355958-b059f6bf.md",
+ "json": "graph/source_content/b0/sha256-f6c9ea053d88f5bc2a2cfb9b62279ccd2539900d8d2da9a355958-b059f6bf.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/b0/sha256-f6c9ea053d88f5bc2a2cfb9b62279ccd2539900d8d2da9a355958-b059f6bf.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:f6c9ea053d88f5bc2a2cfb9b62279ccd2539900d8d2da9a355958b684069cdb9",
+  "name": "Reconcile FBO-linked donations and their companies",
+  "provenance": [
+   {
+    "locator": "content/sha256:f6c9ea053d88f5bc2a2cfb9b62279ccd2539900d8d2da9a355958b684069cdb9",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T15:51:00-08:00",
+   "completion_criteria": "Verified donation chronology",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T15:51:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T040",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 2",
+   "source_row": 41,
+   "source_state": "COMPLETED",
+   "source_where": "2016-2022 460/461",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "timestamp_conflict": "source reports completion before its recorded assignment",
+   "title": "Reconcile FBO-linked donations and their companies",
+   "type": "task",
+   "work_id": "T040"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:d164a7904b9687304b4e410a63b7f30661539cbd85c31d793773ad71fabafa0f",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T040",
+     "name": "Reconcile FBO-linked donations and their companies",
+     "path": "graph/protocol_task/protocol-task-task-t040-2cf3e88f.json",
+     "edge_id": "edge:04f8c15054d31a722c7348f0eb34de22c2c9dde3a68f50be92c99404bac9a38b",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

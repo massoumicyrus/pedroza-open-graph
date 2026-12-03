@@ -1,0 +1,65 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:4156822e5545d632cf0eeccd0505f9e6ca984cc3c26f954e6e85eea7cfa46398",
+ "type": "source_content",
+ "name": "Source content 4156822e5545",
+ "md": "graph/source_content/b5/sha256-4156822e5545d632cf0eeccd0505f9e6ca984cc3c26f954e6e85e-b59aa8b3.md",
+ "json": "graph/source_content/b5/sha256-4156822e5545d632cf0eeccd0505f9e6ca984cc3c26f954e6e85e-b59aa8b3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/b5/sha256-4156822e5545d632cf0eeccd0505f9e6ca984cc3c26f954e6e85e-b59aa8b3.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:4156822e5545d632cf0eeccd0505f9e6ca984cc3c26f954e6e85eea7cfa46398",
+  "name": "Source content 4156822e5545",
+  "provenance": [
+   {
+    "locator": "content/sha256:4156822e5545d632cf0eeccd0505f9e6ca984cc3c26f954e6e85eea7cfa46398",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "custodian": "County Clerk / agencies",
+   "domain": "Discovery infrastructure",
+   "drafting_rule": "Existing electronic records; exact IDs/date windows; ask zero-cost existing format; avoid duplicate productions",
+   "id": "G081",
+   "overlap_with_filed": "26-1532",
+   "priority": "P2",
+   "record_class": "Government-held public-interest correspondence by decision",
+   "relation_gained": "person_or_entity→communicated_about→decision",
+   "scope": "For a particular identified decision, official business messages and attachments with named applicant/agent",
+   "status": "Portal receipts verified | Requires decision/actor/date window",
+   "trigger": "Only after specific high-value decision ID"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:d4f60eabd1176207e2d3fee858f74085a873d45b21138c1273596ff2cbb3a7c0",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "acquisition:G081",
+     "name": "Government-held public-interest correspondence by decision",
+     "path": "graph/proposed_evidence_acquisition/acquisition-g081-368e4b29.json",
+     "edge_id": "edge:9cbe99c1ad5791f56e7f5cccfda2b5ee64da86db637d3855de95a8e5e77054dc",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

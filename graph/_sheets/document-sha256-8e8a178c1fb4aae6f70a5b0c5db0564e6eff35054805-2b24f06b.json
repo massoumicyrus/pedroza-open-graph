@@ -1,0 +1,71 @@
+{
+ "about_this_file": "Rows read from one spreadsheet tab. Each row is a source_observation (where it was read) joined to its source_value (the cell values). Row ids are the graph ids.",
+ "source_id": "document:sha256:8e8a178c1fb4aae6f70a5b0c5db0564e6eff350548055d1eeecf21ba16c75a51",
+ "source": {
+  "id": "document:sha256:8e8a178c1fb4aae6f70a5b0c5db0564e6eff350548055d1eeecf21ba16c75a51",
+  "observed_at": "2026-11-16T11:46:10.764Z",
+  "original_bytes": 40234,
+  "original_sha256": "8e8a178c1fb4aae6f70a5b0c5db0564e6eff350548055d1eeecf21ba16c75a51",
+  "provenance": [
+   {
+    "capture_file": "/var/lib/misc-sheets/napa-agendanet-bos-queries-20261116.jsonl",
+    "capture_line": 307,
+    "observed_at": "2026-11-16T11:46:10.764Z",
+    "query_capture_id": "source_observation:agendanet:BOS:capture:6fe79ae5a1942a536cead200",
+    "sha256": "8e8a178c1fb4aae6f70a5b0c5db0564e6eff350548055d1eeecf21ba16c75a51",
+    "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search"
+   }
+  ],
+  "retrieval_state": "verified_original_bytes",
+  "source_system": "AgendaNet",
+  "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search",
+  "src": "https://app.napacounty.gov/AgendaNetSearch?handler=Search",
+  "title": "Official AgendaNet response 8e8a178c1fb4",
+  "type": "document",
+  "visibility": "public"
+ },
+ "rows": [
+  {
+   "row": null,
+   "id": "source_observation:agendanet:BOS:item:3215",
+   "value_ref": null,
+   "values": null,
+   "observation": {
+    "client": "BOS",
+    "date": "2005-09-27T00:00:00",
+    "date_semantics": "AgendaDate is the recorded agenda date, not an application filing, completeness, approval or final decision date.",
+    "evidence_status": "official_source_record",
+    "fields": {
+     "Agency": "Board of Supervisors",
+     "AgendaDate": "2005-09-27T00:00:00",
+     "Category": "CLOSED SESSION",
+     "Department": "County Executive Office",
+     "ID": 3215,
+     "Subject": "Closed Session - Anticipated Litigation"
+    },
+    "interpretation": "Original historical agenda index row. Preserve31 null fields as not supplied in this response; do not infer votes, participation, approvals, ownership, beneficiaries, outcomes or timing.",
+    "name": "Closed Session - Anticipated Litigation",
+    "provenance": [
+     {
+      "capture_file": "/var/lib/misc-sheets/napa-agendanet-bos-queries-20261116.jsonl",
+      "capture_line": 307,
+      "index_path": "/var/lib/misc-sheets/napa-agendanet-bos-index-20261116.json",
+      "index_row_index": 1805,
+      "locator": "embedded data[35]; ID=3215",
+      "observed_at": "2026-11-16T11:46:10.764Z",
+      "query_capture_id": "source_observation:agendanet:BOS:capture:6fe79ae5a1942a536cead200",
+      "source_id": "document:sha256:8e8a178c1fb4aae6f70a5b0c5db0564e6eff350548055d1eeecf21ba16c75a51",
+      "source_row_index": 35,
+      "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search"
+     }
+    ],
+    "record_kind": "historical_agenda_item",
+    "source_agency_abbr": "BOS",
+    "source_record_id": 3215,
+    "source_system": "AgendaNet",
+    "src": "https://app.napacounty.gov/AgendaNetSearch/ItemView/3215",
+    "title": "Closed Session - Anticipated Litigation"
+   }
+  }
+ ]
+}

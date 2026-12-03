@@ -1,0 +1,51 @@
+# officer_of
+
+`fact:EPPL-00104` · type `fact` · [JSON](fact-eppl-00104-bf762ce4.json)
+
+## Record
+
+- **id**: fact:EPPL-00104
+- **type**: fact
+- **name**: officer_of
+- **text**: organization:napa-county-land-trust
+- **quote**: organization:napa-county-land-trust
+- **src**: SRC-GRAPH-FACTS | facts.jsonl id=F-S0164 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/napa-county-land-trust.h
+- **evidence_status**: SOURCED
+- **observed_at**: 1976-01-23
+- **predicate**: officer_of
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "facts.jsonl:8465",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+ }
+]
+```
+
+- **subject**: person:robin-baggett
+- **visibility**: public
+
+- **value**: 
+
+```json
+{
+ "date": "1976-01-23",
+ "grade": "SOURCED",
+ "id": "EPPL-00104",
+ "object": "organization:napa-county-land-trust",
+ "predicate": "officer_of",
+ "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S0164 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/napa-county-land-trust.h",
+ "subject": "person:robin-baggett"
+}
+```
+
+
+## Links out (this → other)
+
+**about** (1)
+
+- [Robin Baggett](../../person/a4/person-robin-baggett-a4951f5c.md) `person:robin-baggett`
+

@@ -1,0 +1,87 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G045",
+ "type": "proposed_evidence_acquisition",
+ "name": "Peer officials conflict disclosures",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g045-9c844a2a.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g045-9c844a2a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g045-9c844a2a.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / FPPC filing officer",
+  "domain": "Declared incentives",
+  "id": "acquisition:G045",
+  "name": "Peer officials conflict disclosures",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:00f8542e92c8e0b2ed725ad1b60783ad4be5f49801595fb5c1e2b46c5232c2fa",
+  "provenance": [
+   {
+    "locator": "acquisitions/G045",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Peer officials conflict disclosures",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G045"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:5bc94e4fd9a52d76844b88bc5af48fb0568c085602e79086c2f115d0a49cf9e4",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:00f8542e92c8e0b2ed725ad1b60783ad4be5f49801595fb5c1e2b46c5232c2fa",
+     "name": "Source content 00f8542e92c8",
+     "path": "graph/source_content/05/sha256-00f8542e92c8e0b2ed725ad1b60783ad4be5f49801595fb5c1e2b-05b74ce8.json",
+     "edge_id": "edge:697e39136fedc18a8cc4a4b9cd48f07221cd70fe2e663460cd6f277ed11a1a56",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:california-fair-political-practices-commission:PX-15",
+     "name": "Public records of case 2022-00267 and office-specific disclosures",
+     "path": "graph/public_records_request/request-california-fair-political-practices-commission-px-15-2610241d.json",
+     "edge_id": "edge:67ee27908c9fe897df146354717309f3e4aaf52aa0a8a1c4c1a4ad5bf447752b",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:city-of-napa:PX-07",
+     "name": "Public disclosures and political-finance filing index",
+     "path": "graph/public_records_request/request-city-of-napa-px-07-3a3334d0.json",
+     "edge_id": "edge:490992ecabdee056ba1355e731e493bdd9b692f4753bac040d666802df272505",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1588",
+     "name": "Remaining public campaign and disclosure indexes and amendments",
+     "path": "graph/public_records_request/request-napa-county-26-1588-75aa8e12.json",
+     "edge_id": "edge:f133b21d2167a0198a358f1d71f0beb6cac8f72cf36e7fe0b60d18fec0651b70",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

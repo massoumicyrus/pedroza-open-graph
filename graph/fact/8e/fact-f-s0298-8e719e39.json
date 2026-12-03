@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:F-S0298",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/8e/fact-f-s0298-8e719e39.md",
+ "json": "graph/fact/8e/fact-f-s0298-8e719e39.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/8e/fact-f-s0298-8e719e39.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:F-S0298",
+  "name": "officer_of",
+  "observed_at": "1993-10-21",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:21689",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "company:smith-madrone-vineyards",
+  "src": "Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/smithmadrone-vineyards-and-winery.html",
+  "subject": "person:stuart-smith",
+  "text": "company:smith-madrone-vineyards",
+  "type": "fact",
+  "value": {
+   "date": "1993-10-21",
+   "grade": "SOURCED",
+   "id": "F-S0298",
+   "object": "company:smith-madrone-vineyards",
+   "predicate": "officer_of",
+   "source": "Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/smithmadrone-vineyards-and-winery.html",
+   "subject": "person:stuart-smith"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:stuart-smith",
+     "name": "Stuart Smith",
+     "path": "graph/person/d2/person-stuart-smith-d2068133.json",
+     "edge_id": "edge:08a1a6d7900125d5dd3eb4e744e2088c74620581b47490a40cbfd60d1dec432d",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

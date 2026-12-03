@@ -1,0 +1,76 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-the-wickers-group-llc",
+ "type": "business",
+ "name": "The Wickers Group LLC",
+ "md": "graph/business/company-the-wickers-group-llc-4a36c49a.md",
+ "json": "graph/business/company-the-wickers-group-llc-4a36c49a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/business/company-the-wickers-group-llc-4a36c49a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_reported_entity",
+  "id": "company-the-wickers-group-llc",
+  "identity_status": "source_registry_identity",
+  "name": "The Wickers Group LLC",
+  "ontology": "02 Federal investigation; 04 Campaign money & donors",
+  "provenance": [
+   {
+    "locator": "canonical_name and entity_type",
+    "source_id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:18316"
+   }
+  ],
+  "roles_as_reported": "PAC donor of $29,250; not in the subpoenas",
+  "source_entity_type": "company / business (legal form as sourced)",
+  "type": "business",
+  "visibility": "public"
+ },
+ "out": {
+  "classified_as": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "ontology:pedroza:7d179dd61a4ca370",
+     "name": "04 Campaign money & donors",
+     "path": "graph/ontology/ontology-pedroza-7d179dd61a4ca370-b36d2d26.json",
+     "edge_id": "edge:e444da54dac9b20386ef20a691172f118029eb90f8a204357abb1714cb947950",
+     "evidence_status": null
+    },
+    {
+     "id": "ontology:pedroza:caef58ed52e869fc",
+     "name": "02 Federal investigation",
+     "path": "graph/ontology/ontology-pedroza-caef58ed52e869fc-3bc0300e.json",
+     "edge_id": "edge:57208afaf6c239cd2d3ecc7365127dda7790988e3b79b82bf5d2f6d20bce3bf1",
+     "evidence_status": null
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:4d8d3f8cdd55dd058b09ba0b9e44330ad5c151a22ec278fd5015d7e6c543aae0",
+     "evidence_status": null
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:18316",
+     "name": "WAR ROOM — entity registry",
+     "path": "graph/_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9#row-18316",
+     "edge_id": "edge:499edc08535a2e89a209fb45b813f141d44b52f09b49670a73c66c36dfefc4bc",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EW-059",
+ "type": "fact",
+ "name": "doj_antitrust_subpoena_2024",
+ "md": "graph/fact/24/fact-ew-059-243957c0.md",
+ "json": "graph/fact/24/fact-ew-059-243957c0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/24/fact-ew-059-243957c0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRESS-READING",
+  "id": "fact:EW-059",
+  "name": "doj_antitrust_subpoena_2024",
+  "observed_at": "2024-01-18",
+  "predicate": "doj_antitrust_subpoena_2024",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10833",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "DOJ Antitrust Division subpoena Jan 18 2024 to UVWMA: mostly a carbon copy of the Dec 7 2023 instrument, with organizational records from Jan 1 2006 and no time limit on the bids category; in UVWMA's copy the company name was not redacted: Upper Valley Disposal & Recycling Services (UVDS); production deadline Feb 20 2024",
+  "src": "local:murray-sweep/MURRAY-COMPLETE-RECORD.md | §10.6",
+  "subject": "agency:upper-valley-waste-management-agency",
+  "text": "DOJ Antitrust Division subpoena Jan 18 2024 to UVWMA: mostly a carbon copy of the Dec 7 2023 instrument, with organizational records from Jan 1 2006 and no time limit on the bids category; in UVWMA's copy the company name was not redacted: Upper Valley Disposal & Recycling Services (UVDS); production deadline Feb 20 2024",
+  "type": "fact",
+  "value": {
+   "date": "2024-01-18",
+   "grade": "PRESS-READING",
+   "id": "EW-059",
+   "object": "DOJ Antitrust Division subpoena Jan 18 2024 to UVWMA: mostly a carbon copy of the Dec 7 2023 instrument, with organizational records from Jan 1 2006 and no time limit on the bids category; in UVWMA's copy the company name was not redacted: Upper Valley Disposal & Recycling Services (UVDS); production deadline Feb 20 2024",
+   "predicate": "doj_antitrust_subpoena_2024",
+   "source": "local:murray-sweep/MURRAY-COMPLETE-RECORD.md | §10.6",
+   "subject": "agency:upper-valley-waste-management-agency"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:upper-valley-waste-management-agency",
+     "name": "Upper Valley Waste Management Agency",
+     "path": "graph/agency/agency-upper-valley-waste-management-agency-7b10be8f.json",
+     "edge_id": "edge:705ec2dc1b9354a140625fa1c2aa4d9e82714f0001e6cdc8989c6737f712cc00",
+     "evidence_status": "PRESS-READING"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

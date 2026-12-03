@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:ali-mohaghegh-yazdi",
+ "type": "person",
+ "name": "Ali Mohaghegh-Yazdi",
+ "md": "graph/person/92/person-ali-mohaghegh-yazdi-92d7ec52.md",
+ "json": "graph/person/92/person-ali-mohaghegh-yazdi-92d7ec52.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/92/person-ali-mohaghegh-yazdi-92d7ec52.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:ali-mohaghegh-yazdi",
+  "kind": "person",
+  "name": "Ali Mohaghegh-Yazdi",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9952",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-ghilotti-construction",
+     "name": "Ghilotti Construction Company",
+     "path": "graph/company/company-ghilotti-construction-d0d32f60.json",
+     "edge_id": "edge:a524d3524eaad61725458f704989209b5fd817f66ce92df6ef753489ab6b2033",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01247",
+     "name": "officer_of",
+     "path": "graph/fact/9e/fact-eppl-01247-9ec6a436.json",
+     "edge_id": "edge:dfa14b1954beed1bc4f3654eeeea769fed311b3d0d4760fb7ea376ee504ac160",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01248",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/f3/fact-eppl-01248-f35cc4a2.json",
+     "edge_id": "edge:fb2ee9ef13f6ebe9793c054f8150a42132b219e96883594091a34af7b2057bbf",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1773",
+     "name": "officer_of",
+     "path": "graph/fact/91/fact-f-s1773-919275c3.json",
+     "edge_id": "edge:edaee18911b902c4dd00b5e3c6fd4cbbf48faab55b942e6a378067f83491b497",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2278",
+     "name": "officer_of",
+     "path": "graph/fact/06/fact-f-s2278-066384fe.json",
+     "edge_id": "edge:bffbae67d266090877eabb7f7e9f8dfed67f2560c3ebf13436440c3a130d5075",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

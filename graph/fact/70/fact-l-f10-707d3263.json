@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:L-F10",
+ "type": "fact",
+ "name": "state_lobbying",
+ "md": "graph/fact/70/fact-l-f10-707d3263.md",
+ "json": "graph/fact/70/fact-l-f10-707d3263.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/70/fact-l-f10-707d3263.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:L-F10",
+  "name": "state_lobbying",
+  "observed_at": "2026-11-10",
+  "predicate": "state_lobbying",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29525",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Waste Connections US, Inc. is a registered CA lobbyist employer using two firms: Capitol Strategies Group, Inc. (employers section) and Capitolo and Associates LLC (firms-section client list). The local operating companies it acquired (UVDS, Clover Flat) are not themselves listed (UPPER VALLEY/UVDS: 0 hits).",
+  "src": "https://prd.cdn.sos.ca.gov/Lobbying_Directory.pdf",
+  "subject": "org:waste-connections",
+  "text": "Waste Connections US, Inc. is a registered CA lobbyist employer using two firms: Capitol Strategies Group, Inc. (employers section) and Capitolo and Associates LLC (firms-section client list). The local operating companies it acquired (UVDS, Clover Flat) are not themselves listed (UPPER VALLEY/UVDS: 0 hits).",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-10",
+   "grade": "SOURCED",
+   "id": "L-F10",
+   "object": "Waste Connections US, Inc. is a registered CA lobbyist employer using two firms: Capitol Strategies Group, Inc. (employers section) and Capitolo and Associates LLC (firms-section client list). The local operating companies it acquired (UVDS, Clover Flat) are not themselves listed (UPPER VALLEY/UVDS: 0 hits).",
+   "predicate": "state_lobbying",
+   "source": "https://prd.cdn.sos.ca.gov/Lobbying_Directory.pdf",
+   "subject": "org:waste-connections"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:waste-connections",
+     "name": "Waste Connections",
+     "path": "graph/company/org-waste-connections-fa3049cc.json",
+     "edge_id": "edge:515ce650cc18eafd149282e4e82b8675020c686a939c54151cd562c6e294f91c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

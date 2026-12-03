@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1940",
+ "type": "fact",
+ "name": "agent_for_service",
+ "md": "graph/fact/a8/fact-eorg-1940-a8d9cba9.md",
+ "json": "graph/fact/a8/fact-eorg-1940-a8d9cba9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a8/fact-eorg-1940-a8d9cba9.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1940",
+  "name": "agent_for_service",
+  "observed_at": "",
+  "predicate": "agent_for_service",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6550",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "DARIUS ANDERSON",
+  "src": "https://www.bizapedia.com/platinum-advisors-llc.html | objects.jsonl id=firm:platinum-advisors props.sos_* (match=FOUND-VARIANT)",
+  "subject": "firm:platinum-advisors",
+  "text": "DARIUS ANDERSON",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1940",
+   "object": "DARIUS ANDERSON",
+   "predicate": "agent_for_service",
+   "source": "https://www.bizapedia.com/platinum-advisors-llc.html | objects.jsonl id=firm:platinum-advisors props.sos_* (match=FOUND-VARIANT)",
+   "subject": "firm:platinum-advisors"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "firm:platinum-advisors",
+     "name": "firm:platinum-advisors",
+     "path": "graph/firm/firm-platinum-advisors-5aaf47b1.json",
+     "edge_id": "edge:bd94c3f421c2f6cb977ea7697720d20d9ba236a7cb17d1c42006e8c0a3ea5818",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

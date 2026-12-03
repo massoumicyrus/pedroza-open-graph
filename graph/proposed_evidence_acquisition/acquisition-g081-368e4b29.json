@@ -1,0 +1,100 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G081",
+ "type": "proposed_evidence_acquisition",
+ "name": "Government-held public-interest correspondence by decision",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g081-368e4b29.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g081-368e4b29.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g081-368e4b29.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Clerk / agencies",
+  "domain": "Discovery infrastructure",
+  "id": "acquisition:G081",
+  "name": "Government-held public-interest correspondence by decision",
+  "priority_as_reported": "P2",
+  "proposal_ref": "sha256:4156822e5545d632cf0eeccd0505f9e6ca984cc3c26f954e6e85eea7cfa46398",
+  "provenance": [
+   {
+    "locator": "acquisitions/G081",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts verified | Requires decision/actor/date window",
+  "success_not_inferred": true,
+  "title": "Government-held public-interest correspondence by decision",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G081"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1532",
+     "name": "Original scope unavailable",
+     "path": "graph/public_records_request/request-napa-county-26-1532-2454ef9f.json",
+     "edge_id": "edge:a62d7df2d5ed9fe33cf38fd505c69b0da8cb44b0986c9d2b0ca1b7ae995898ce",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:82b6fdabafadcfdbb2181c86e3df14433a708261f1cfd5e9b1a4b3fc2aed8499",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:4156822e5545d632cf0eeccd0505f9e6ca984cc3c26f954e6e85eea7cfa46398",
+     "name": "Source content 4156822e5545",
+     "path": "graph/source_content/b5/sha256-4156822e5545d632cf0eeccd0505f9e6ca984cc3c26f954e6e85e-b59aa8b3.json",
+     "edge_id": "edge:9cbe99c1ad5791f56e7f5cccfda2b5ee64da86db637d3855de95a8e5e77054dc",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:napa-county:26-1589",
+     "name": "Prior request scope and release-index reconciliation",
+     "path": "graph/public_records_request/request-napa-county-26-1589-3f88ae1b.json",
+     "edge_id": "edge:c460a1b90bf73150eaa637d94dcfdbd44454bb3f253fff2133fe3a72f6b69752",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1595",
+     "name": "Project authorizations and official contact records outside prior requests",
+     "path": "graph/public_records_request/request-napa-county-26-1595-cc383326.json",
+     "edge_id": "edge:f60bc93968551ca5c596e4f8d5712ebde32c4b380bcd134253a0ff28fabd2cc8",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1596",
+     "name": "Public-business messaging retention and Walt Ranch channel-specific residual",
+     "path": "graph/public_records_request/request-napa-county-26-1596-8852fe8f.json",
+     "edge_id": "edge:e1be8956033cf9148f4f5e6ae6c6947795d6661c68c10af6ece30e33fbebfd7e",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,42 @@
+# matter, group 22
+
+38 objects.
+
+- [11:00 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (see LBRID Minutes).](matter-2020-10-20-9d-635ba765-224e1d54.md) `matter:2020-10-20-9d-635ba765`
+- [8:00 A.M. Special Meeting - Closed Session PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Child Support Services](matter-2021-08-10-21-626-8ad7b3dc-228181e5.md) `matter:2021-08-10-21-626-8ad7b3dc`
+- [Acting County Executive Officer recommends the Board jointly convene with stakeholder representatives from the Napa County League of Governments community membe](matter-2022-10-06-22-1847-7d2be329-22172885.md) `matter:2022-10-06-22-1847-7d2be329`
+- [Chief Information Officer requests the following actions regarding replacement of the current power system at Atlas Peak, which in an integral part of Public Sa](matter-2023-08-08-23-1306-e3907377-22fb9b53.md) `matter:2023-08-08-23-1306-e3907377`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: Napa County v. John Alex Bremer and Laura Joyce Bremer, Trus](matter-2018-10-30-15a-180e0f8a-222972e5.md) `matter:2018-10-30-15a-180e0f8a`
+- [County Executive Officer requests adoption of a resolution making findings in accordance with Assembly Bill (AB) 361 and Government Code Section 54953, for Coun](matter-2022-01-11-22-21-eba6e1dd-225e7af5.md) `matter:2022-01-11-22-21-eba6e1dd`
+- [County Executive Officer requests the nomination of Jeffrey Davis to the Napa Valley Transportation Authority (NVTA) Active Transportation Advisory Committee (A](matter-2021-08-10-21-720-af56418b-229eed77.md) `matter:2021-08-10-21-720-af56418b`
+- [County Fire Chief requests approval of and authorization for the](matter-2016-08-30-6b-1227f66e-22b0d395.md) `matter:2016-08-30-6b-1227f66e`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign the following agreements, for a term upon appro](matter-2023-01-10-22-2291-00f5620a-226e9d59.md) `matter:2023-01-10-22-2291-00f5620a`
+- [Director of Public Works requests acceptance of a donation in the amount of $1,000 from Maddie's Fund to the Napa County Animal Shelter and approval for the](matter-2016-11-22-6q-1cc705ce-2297281c.md) `matter:2016-11-22-6q-1cc705ce`
+- [Interim County Executive Officer requests the reappointment of Charles Koch to represent the General Public on the Napa County Airport Land Use Commission (ALUC](matter-2023-01-10-22-2003-b76af551-226cc3dd.md) `matter:2023-01-10-22-2003-b76af551`
+- [matter:2015-08-11-6c-9dbd60fd](matter-2015-08-11-6c-9dbd60fd-22c9235a.md) `matter:2015-08-11-6c-9dbd60fd`
+- [matter:2015-12-15-6j-fc1b01ff](matter-2015-12-15-6j-fc1b01ff-22386d83.md) `matter:2015-12-15-6j-fc1b01ff`
+- [matter:2017-06-20-6d-0425b045](matter-2017-06-20-6d-0425b045-22c70a91.md) `matter:2017-06-20-6d-0425b045`
+- [matter:2017-12-19-6H](matter-2017-12-19-6h-22e1e5f6.md) `matter:2017-12-19-6H`
+- [matter:2018-01-09-6V](matter-2018-01-09-6v-22674026.md) `matter:2018-01-09-6V`
+- [matter:2018-05-22-10C](matter-2018-05-22-10c-22700a64.md) `matter:2018-05-22-10C`
+- [matter:2018-10-23-6b-df100d86](matter-2018-10-23-6b-df100d86-2221053a.md) `matter:2018-10-23-6b-df100d86`
+- [matter:2019-01-29-10C](matter-2019-01-29-10c-22ea182f.md) `matter:2019-01-29-10C`
+- [matter:2019-08-27-6H](matter-2019-08-27-6h-2221960d.md) `matter:2019-08-27-6H`
+- [matter:2020-06-23-10D](matter-2020-06-23-10d-225768eb.md) `matter:2020-06-23-10D`
+- [matter:2020-07-21-6H](matter-2020-07-21-6h-22fb2b2a.md) `matter:2020-07-21-6H`
+- [matter:2020-09-15-6l-c3cff74a](matter-2020-09-15-6l-c3cff74a-22c0cd08.md) `matter:2020-09-15-6l-c3cff74a`
+- [matter:2021-09-28-21-842-658f4359](matter-2021-09-28-21-842-658f4359-22dd3e93.md) `matter:2021-09-28-21-842-658f4359`
+- [matter:2022-04-19-22-687-ec1ebf7b](matter-2022-04-19-22-687-ec1ebf7b-228f18dd.md) `matter:2022-04-19-22-687-ec1ebf7b`
+- [matter:2022-09-27-22-1794-9ea15046](matter-2022-09-27-22-1794-9ea15046-22d002a6.md) `matter:2022-09-27-22-1794-9ea15046`
+- [matter:2022-10-17-22-1952-bc10bc01](matter-2022-10-17-22-1952-bc10bc01-22f4ac8b.md) `matter:2022-10-17-22-1952-bc10bc01`
+- [matter:2023-03-14-23-0295](matter-2023-03-14-23-0295-22999f34.md) `matter:2023-03-14-23-0295`
+- [matter:2023-07-25-23-1227](matter-2023-07-25-23-1227-2292cafb.md) `matter:2023-07-25-23-1227`
+- [matter:2023-08-22-23-1321](matter-2023-08-22-23-1321-2289c9a0.md) `matter:2023-08-22-23-1321`
+- [matter:2024-05-07-24-368](matter-2024-05-07-24-368-22281178.md) `matter:2024-05-07-24-368`
+- [Proclamation "Arbor Day"](matter-2013-08-20-hist-9294-86852ace-221b5771.md) `matter:2013-08-20-hist-9294-86852ace`
+- [PUBLIC HEARING - Napa River/Napa Creek Flood Protection Project, Flood Walls North of the Bypass Conduct a Public Hearing to adopt a Resolution of Necessity wit](matter-2024-09-17-24-1603-6e56890e-22a10c07.md) `matter:2024-09-17-24-1603-6e56890e`
+- [Recess to the In-Home Supportive Services (IHSS) Public Authority of Napa County meeting (See IHSS Minutes).](matter-2016-10-04-9c-b6673ec3-228a0532.md) `matter:2016-10-04-9c-b6673ec3`
+- [Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (See NBRID Minutes).](matter-2016-09-13-9c-49e264df-2204dd1e.md) `matter:2016-09-13-9c-49e264df`
+- [SET MATTER 11:00 AM - Economic Outlook Dr. Robert Eyler, Economist at Sonoma State University will provide the Board with an update on the economic outlook for ](matter-2023-01-24-23-0014-cec12b72-223b86ec.md) `matter:2023-01-24-23-0014-cec12b72`
+- [Sheriff requests approval of and authorization for the Chair to sign Amendment No. 7 to Cooperative Joint Powers Dispatching Services Agreement No. 170779B, inc](matter-2021-12-14-21-1321-d2fbd9d1-227537c6.md) `matter:2021-12-14-21-1321-d2fbd9d1`
+- [SUPPLEMENTAL ITEM CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of case: Water Audit California v. County of ](matter-2021-12-13-21-1376-062c8bee-22484d9d.md) `matter:2021-12-13-21-1376-062c8bee`

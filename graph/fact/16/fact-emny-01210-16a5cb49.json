@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-01210",
+ "type": "fact",
+ "name": "schedule_A_line",
+ "md": "graph/fact/16/fact-emny-01210-16a5cb49.md",
+ "json": "graph/fact/16/fact-emny-01210-16a5cb49.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/16/fact-emny-01210-16a5cb49.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-01210",
+  "name": "schedule_A_line",
+  "observed_at": "2019-06-29",
+  "predicate": "schedule_A_line",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:4012",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Nissen Vineyards Services, Inc. | $500.0 | Tran_ID INC30 |",
+  "src": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | farm-bureau_460_2019-H1.xlsx period Nissen Vineyards Services, Inc. Sch A Tran_ID INC30",
+  "subject": "committee:1416219",
+  "text": "Nissen Vineyards Services, Inc. | $500.0 | Tran_ID INC30 |",
+  "type": "fact",
+  "value": {
+   "date": "2019-06-29",
+   "grade": "PRIMARY",
+   "id": "EMNY-01210",
+   "object": "Nissen Vineyards Services, Inc. | $500.0 | Tran_ID INC30 |",
+   "predicate": "schedule_A_line",
+   "source": "/home/hatch/workspace/napa-graph/vm-round/vm03-donor-network/other-committees-lines.tsv | farm-bureau_460_2019-H1.xlsx period Nissen Vineyards Services, Inc. Sch A Tran_ID INC30",
+   "subject": "committee:1416219"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1416219",
+     "name": "Napa County Farm Bureau Fund to Protect Napa Valley Agriculture",
+     "path": "graph/committee/committee-1416219-f2ed5334.json",
+     "edge_id": "edge:46960a9b8bf8ae71f3421329b019d4ce0576e7206381291b9d9a0b1551094883",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

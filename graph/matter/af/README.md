@@ -1,0 +1,48 @@
+# matter, group af
+
+44 objects.
+
+- [9:15 AM Presentation by Dr. Karen Relucio, the County's Public Health Officer and discussion regarding the Coronavirus (COVID-19) situation, for Board direction](matter-2020-09-15-9b-fadf195f-afa43fd3.md) `matter:2020-09-15-9b-fadf195f`
+- [9:50 AM](matter-2020-05-19-9d-6273d27d-afcf1201.md) `matter:2020-05-19-9d-6273d27d`
+- [Accept and instruct the Clerk of the Board to file the Napa Valley Tourism Improvement District (NVTID) Annual Report for Fiscal Year 2023-2024. (No Fiscal Impa](matter-2024-12-03-24-1982-14cd1684-afe8dd98.md) `matter:2024-12-03-24-1982-14cd1684`
+- [Agreement for Light Emitting Diode (LED) Streetlight Conversion Project](matter-2013-08-20-hist-9315-8e49dca9-af609b0c.md) `matter:2013-08-20-hist-9315-8e49dca9`
+- [Approval of plans and specifications for the “South Campus Building A&B Window Maintenance Project,” PW 21-37 and authorization to advertise for sealed bids, an](matter-2024-08-06-24-1298-0b947ab6-af0b4b36.md) `matter:2024-08-06-24-1298-0b947ab6`
+- [Award of Construction Contract for Parking Garage Painting Project “ Clay Street and Pearl Street Garages](matter-2013-05-07-hist-8746-f67c27d0-afbf26d7.md) `matter:2013-05-07-hist-8746-f67c27d0`
+- [Class Specification and Compensation Schedule for Water Treatment Manager](matter-2013-06-18-hist-8863-51c0d449-af209839.md) `matter:2013-06-18-hist-8863-51c0d449`
+- [Clerk of the Board requests approval of minutes from the October 10, 2023 regular meeting.](matter-2023-10-17-23-1736-686a767c-afbfe937.md) `matter:2023-10-17-23-1736-686a767c`
+- [Conference with Legal Counsel - Existing Litigation (Government Code Section 54956.9(d)(1))(2 Cases) Name of Case: Hoopes Vineyard LLC, Summit Lake Vineyards & ](matter-2024-10-15-24-1767-1e8d6e3e-afb5e1fe.md) `matter:2024-10-15-24-1767-1e8d6e3e`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2023-08-22-23-1449-0ca7da74-afaa1420.md) `matter:2023-08-22-23-1449-0ca7da74`
+- [County Executive Officer requests appointment of Frank Thomas Feutz to the Napa County Airport Advisory Commission to represent the category of General Public m](matter-2015-02-03-6k-9311df2e-af78da86.md) `matter:2015-02-03-6k-9311df2e`
+- [County Executive Officer requests appointment of the following applicant to the Napa County Advisory Board on Alcohol and Drug Programs with the term of office ](matter-2018-09-11-6v-e5c2257a-af8c85d8.md) `matter:2018-09-11-6v-e5c2257a`
+- [Director of Child Support Services requests authorization to sign the revised Plan of Cooperation with the California Department of Child Support Services (DCSS](matter-2017-11-14-6a-ba07fd12-af5a1d90.md) `matter:2017-11-14-6a-ba07fd12`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a Memorandum of Understanding with the Napa County Office of ](matter-2020-05-19-6j-f5c1fb20-af81b04e.md) `matter:2020-05-19-6j-f5c1fb20`
+- [Director of Health and Human Services requests the following: 1. Adoption of a Resolution of the Board of Supervisors to Accept Funding from the California Heal](matter-2016-08-30-6e-0540994b-af98ca75.md) `matter:2016-08-30-6e-0540994b`
+- [Director of Human Resources requests discussion and appointment of two (2) members of the Board of Supervisors to sit as an Ad Hoc Committee with the CEO to int](matter-2018-12-04-10b-5a5fd73b-af94cfec.md) `matter:2018-12-04-10b-5a5fd73b`
+- [Director of Human Resources to introduce new County employees.](matter-2023-05-16-23-0848-476ab758-af274486.md) `matter:2023-05-16-23-0848-476ab758`
+- [Director of Library Services and Community Outreach requests acceptance of the Fiscal Year 2015/2016 California Library Literacy Services (CLLS) baseline funds ](matter-2015-09-15-6o-2cdda11b-af28e345.md) `matter:2015-09-15-6o-2cdda11b`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 3 to Agreement No. 7899 with Paula Stabler, doing business a](matter-2015-12-08-6c-11ca2c80-af071dd9.md) `matter:2015-12-08-6c-11ca2c80`
+- [Director of Public Works requests approval of and authorization for the Chair to sign an agreement with 2NDNATURE LLC. (formerly No.](matter-2015-09-22-6d-4345b732-af66da5b.md) `matter:2015-09-22-6d-4345b732`
+- [Director of Public Works requests the following actions to provide automated aircraft identification, landing and parking fee invoicing, and revenue collection ](matter-2023-04-04-23-0524-8f9c1d59-afc43b29.md) `matter:2023-04-04-23-0524-8f9c1d59`
+- [District Attorney requests approval of and authorization for the Chair to sign the following amendments to agreements extending the term through June 30, 2023 w](matter-2021-09-28-21-672-d3dcde9e-af82f53a.md) `matter:2021-09-28-21-672-d3dcde9e`
+- [MANAGER'S REPORT DISCUSSION AND POSSIBLE ACTION: Manager to provide an update on the status of current activities.](matter-2024-02-05-24-187-62166c41-af8c2032.md) `matter:2024-02-05-24-187-62166c41`
+- [matter:2013-12-03-hist-9893-f83973ab](matter-2013-12-03-hist-9893-f83973ab-afec805f.md) `matter:2013-12-03-hist-9893-f83973ab`
+- [matter:2015-06-23-6s-49c1030f](matter-2015-06-23-6s-49c1030f-af4d96a9.md) `matter:2015-06-23-6s-49c1030f`
+- [matter:2016-06-14-9C](matter-2016-06-14-9c-af151abe.md) `matter:2016-06-14-9C`
+- [matter:2016-06-21-9F](matter-2016-06-21-9f-af98279d.md) `matter:2016-06-21-9F`
+- [matter:2016-07-12-10B](matter-2016-07-12-10b-afa40dfd.md) `matter:2016-07-12-10B`
+- [matter:2017-08-22-9B](matter-2017-08-22-9b-af4e1479.md) `matter:2017-08-22-9B`
+- [matter:2018-10-16-10B](matter-2018-10-16-10b-afe53095.md) `matter:2018-10-16-10B`
+- [matter:2019-01-08-6C](matter-2019-01-08-6c-af4965a2.md) `matter:2019-01-08-6C`
+- [matter:2019-11-19-6I](matter-2019-11-19-6i-af1dbec9.md) `matter:2019-11-19-6I`
+- [matter:2020-02-11-6K](matter-2020-02-11-6k-af156598.md) `matter:2020-02-11-6K`
+- [matter:2020-02-11-6W](matter-2020-02-11-6w-af5296df.md) `matter:2020-02-11-6W`
+- [matter:2020-03-10-6DD](matter-2020-03-10-6dd-af4c743f.md) `matter:2020-03-10-6DD`
+- [matter:2020-08-18-6P](matter-2020-08-18-6p-afa9699a.md) `matter:2020-08-18-6P`
+- [matter:2020-10-06-10B](matter-2020-10-06-10b-af9709a9.md) `matter:2020-10-06-10B`
+- [matter:2020-12-15-6U](matter-2020-12-15-6u-af6defb9.md) `matter:2020-12-15-6U`
+- [matter:2022-11-08-22-1883-b9900d07](matter-2022-11-08-22-1883-b9900d07-aff53e54.md) `matter:2022-11-08-22-1883-b9900d07`
+- [matter:2022-12-06-22-2162-1a72b11a](matter-2022-12-06-22-2162-1a72b11a-af142a6d.md) `matter:2022-12-06-22-2162-1a72b11a`
+- [matter:2023-02-07-23-0218-a9312e8a](matter-2023-02-07-23-0218-a9312e8a-afca25a7.md) `matter:2023-02-07-23-0218-a9312e8a`
+- [matter:2023-04-18-23-0665-185a05e5](matter-2023-04-18-23-0665-185a05e5-af8e8260.md) `matter:2023-04-18-23-0665-185a05e5`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Child Support Services](matter-2022-11-08-22-1893-10211933-afc06dc9.md) `matter:2022-11-08-22-1893-10211933`
+- [Recreational Trails Program Grant Application](matter-2012-12-18-hist-8218-5ff08326-af563aae.md) `matter:2012-12-18-hist-8218-5ff08326`

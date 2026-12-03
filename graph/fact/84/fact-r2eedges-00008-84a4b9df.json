@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EEDGES-00008",
+ "type": "fact",
+ "name": "cross_lane_filing_production_join",
+ "md": "graph/fact/84/fact-r2eedges-00008-84a4b9df.md",
+ "json": "graph/fact/84/fact-r2eedges-00008-84a4b9df.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/84/fact-r2eedges-00008-84a4b9df.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "CONFIRMED",
+  "id": "fact:R2EEDGES-00008",
+  "name": "cross_lane_filing_production_join",
+  "observed_at": "2026-11-13",
+  "predicate": "cross_lane_filing_production_join",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10867",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "The records lane's landed production joins the money lane's committee objects: E-REQ records PX-16 as landed, with the released Form 410 PDFs held in the corpus for FPPC 1374964, 1454118 and 1459667 (production received 2026-11-13, 3 redacted PDFs / 9 Form 410s / 23 pages), and E-MNY carries 246 filed contribution facts for committee:1374964 and the treasurer and contribution records for committee:1454118. The shared FPPC numbers join the landed filing set to the money lane's committee records.",
+  "src": "enrichment-2026-11-16-r2/E-REQ/facts.tsv R2EREQ-00032; R2EREQ-00043 + enrichment-2026-11-16-r2/E-MNY/facts.tsv R2EMNY-00192 | E-REQ: watch manifest rows for PX-16 and sos-pedroza directory listing 2026-11-16 (1374964_Redacted.pdf); E-MNY: filed contribution lines for committee 1374964, portal-lines.tsv",
+  "subject": "committee:1374964",
+  "text": "The records lane's landed production joins the money lane's committee objects: E-REQ records PX-16 as landed, with the released Form 410 PDFs held in the corpus for FPPC 1374964, 1454118 and 1459667 (production received 2026-11-13, 3 redacted PDFs / 9 Form 410s / 23 pages), and E-MNY carries 246 filed contribution facts for committee:1374964 and the treasurer and contribution records for committee:1454118. The shared FPPC numbers join the landed filing set to the money lane's committee records.",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-13",
+   "grade": "CONFIRMED",
+   "id": "R2EEDGES-00008",
+   "object": "The records lane's landed production joins the money lane's committee objects: E-REQ records PX-16 as landed, with the released Form 410 PDFs held in the corpus for FPPC 1374964, 1454118 and 1459667 (production received 2026-11-13, 3 redacted PDFs / 9 Form 410s / 23 pages), and E-MNY carries 246 filed contribution facts for committee:1374964 and the treasurer and contribution records for committee:1454118. The shared FPPC numbers join the landed filing set to the money lane's committee records.",
+   "predicate": "cross_lane_filing_production_join",
+   "source": "enrichment-2026-11-16-r2/E-REQ/facts.tsv R2EREQ-00032; R2EREQ-00043 + enrichment-2026-11-16-r2/E-MNY/facts.tsv R2EMNY-00192 | E-REQ: watch manifest rows for PX-16 and sos-pedroza directory listing 2026-11-16 (1374964_Redacted.pdf); E-MNY: filed contribution lines for committee 1374964, portal-lines.tsv",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:4b34bee3a4d7cae31e0095d6e1db7b28564f7eddffd817f455afd8ad23855aa0",
+     "evidence_status": "CONFIRMED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

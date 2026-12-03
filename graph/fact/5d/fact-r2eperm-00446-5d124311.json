@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00446",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/5d/fact-r2eperm-00446-5d124311.md",
+ "json": "graph/fact/5d/fact-r2eperm-00446-5d124311.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5d/fact-r2eperm-00446-5d124311.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00446",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13094",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 10D-5 PRIM-WHITE COTTAGE; permit 2800707; permittee JACK NEAL & SON; permit_yr 2026; status In Progress; version 4; effective 2026-12-30; expiry 2026-12-31; reported size 1 ACRES; geometry calc_acres 0.95628368; crop GRAPE, WINE; location 14 WHITE COTTAGE ROAD; permit_num_site_id 280070710D-5; pk_permit 1304035; pk_site_id 14848717; version rows in service for this site: 22",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='10D-5' (latest of 22 version rows, live fetch 2026-11-16)",
+  "subject": "site:10D-5-PRIM-WHITE-COTTAGE",
+  "text": "site 10D-5 PRIM-WHITE COTTAGE; permit 2800707; permittee JACK NEAL & SON; permit_yr 2026; status In Progress; version 4; effective 2026-12-30; expiry 2026-12-31; reported size 1 ACRES; geometry calc_acres 0.95628368; crop GRAPE, WINE; location 14 WHITE COTTAGE ROAD; permit_num_site_id 280070710D-5; pk_permit 1304035; pk_site_id 14848717; version rows in service for this site: 22",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00446",
+   "object": "site 10D-5 PRIM-WHITE COTTAGE; permit 2800707; permittee JACK NEAL & SON; permit_yr 2026; status In Progress; version 4; effective 2026-12-30; expiry 2026-12-31; reported size 1 ACRES; geometry calc_acres 0.95628368; crop GRAPE, WINE; location 14 WHITE COTTAGE ROAD; permit_num_site_id 280070710D-5; pk_permit 1304035; pk_site_id 14848717; version rows in service for this site: 22",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800707' AND site_id='10D-5' (latest of 22 version rows, live fetch 2026-11-16)",
+   "subject": "site:10D-5-PRIM-WHITE-COTTAGE"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:10D-5-PRIM-WHITE-COTTAGE",
+     "name": "site:10D-5-PRIM-WHITE-COTTAGE",
+     "path": "graph/site/site-10d-5-prim-white-cottage-90284fec.json",
+     "edge_id": "edge:7334a16cbe14888d1a124d25070297fda109d2dacb1edb7800f25bbab0b5797f",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

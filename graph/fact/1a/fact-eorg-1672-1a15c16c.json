@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1672",
+ "type": "fact",
+ "name": "agent_address",
+ "md": "graph/fact/1a/fact-eorg-1672-1a15c16c.md",
+ "json": "graph/fact/1a/fact-eorg-1672-1a15c16c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/1a/fact-eorg-1672-1a15c16c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1672",
+  "name": "agent_address",
+  "observed_at": "",
+  "predicate": "agent_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6282",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "251 LITTLE FALLS DRIVE, WILMINGTON, DE, 19808",
+  "src": "https://www.bizapedia.com/analytical-environmental-services.html | objects.jsonl id=org-aes props.sos_* (match=AMBIGUOUS)",
+  "subject": "analytical-environmental-services",
+  "text": "251 LITTLE FALLS DRIVE, WILMINGTON, DE, 19808",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1672",
+   "object": "251 LITTLE FALLS DRIVE, WILMINGTON, DE, 19808",
+   "predicate": "agent_address",
+   "source": "https://www.bizapedia.com/analytical-environmental-services.html | objects.jsonl id=org-aes props.sos_* (match=AMBIGUOUS)",
+   "subject": "org-aes"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "analytical-environmental-services",
+     "name": "Analytical Environmental Services",
+     "path": "graph/organization/48/analytical-environmental-services-487d695c.json",
+     "edge_id": "edge:b04506bbf9ad45da7371213b1048e943c4ede9d8d70ab3721cd69ae66c5f1597",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

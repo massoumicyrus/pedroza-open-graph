@@ -1,0 +1,42 @@
+# matter, group 04
+
+38 objects.
+
+- [Adopt a Resolution continuing the State of Local Emergency due to pervasive tree mortality in Napa County. (No Fiscal Impact; Discretionary)](matter-2024-11-05-24-1888-963378cb-0453407a.md) `matter:2024-11-05-24-1888-963378cb`
+- [Approve and authorize Agreement No. 250266B with Matrix Consulting Group, Ltd with maximum compensation of $28,500 through June 30, 2025 to prepare a cost alloc](matter-2024-12-17-24-2131-6f13ce9e-04475044.md) `matter:2024-12-17-24-2131-6f13ce9e`
+- [Approve and authorize Memorandum of Understanding Agreement No. 240250B with the City of Napa, City of American Canyon Fire Protection District, City of St. Hel](matter-2024-01-23-24-135-de9dc2bf-044c2d92.md) `matter:2024-01-23-24-135-de9dc2bf`
+- [Auditor-Controller requests the Board to accept and instruct the Clerk of the Board to file the quarterly report of donations received for the quarter ended Jun](matter-2023-08-08-23-1224-291dcbd5-04afbc4d.md) `matter:2023-08-08-23-1224-291dcbd5`
+- [Authorize the purchase of a capital asset; and approval of a Budget Amendment for an ice machine for the cafeteria located at South Campus for use by Winston’s ](matter-2024-10-15-24-1692-76df1b22-046ceba0.md) `matter:2024-10-15-24-1692-76df1b22`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2016-09-20-9a-d259d74b-043eb595.md) `matter:2016-09-20-9a-d259d74b`
+- [Clerk of the Board requests approval of minutes from the November 28, 2023 & December 5, 2023 regular meetings.](matter-2023-12-19-23-2034-0649db44-04b4f43f.md) `matter:2023-12-19-23-2034-0649db44`
+- [County Executive Officer requests approval of and authorization for the](matter-2016-03-22-6u-c6d2e695-04462ebd.md) `matter:2016-03-22-6u-c6d2e695`
+- [County Executive Officer requests three (3) reappointments of Larry Bettinelli, James Frisinger and Laurence Hyde to serve on the Napa County Winegrape Pest and](matter-2016-03-22-6w-d83c809a-04679dbe.md) `matter:2016-03-22-6w-d83c809a`
+- [Director of Planning, Building and Environmental Services requests adoption of a Resolution to amend the bylaws of the Napa County Groundwater Sustainability Ag](matter-2013-05-21-hist-8766-bfa88936-04aec6b8.md) `matter:2013-05-21-hist-8766-bfa88936`
+- [Director of Public Works requests acceptance of a donation of $1,000 to the Animal Shelter’s Spay/Neuter fund and approval for the Chair to sign a letter of app](matter-2015-06-23-6bb-46316295-04ef0dbc.md) `matter:2015-06-23-6bb-46316295`
+- [Director of Public Works requests the following actions regarding the Calistoga Area Paving Phase I project (4/5 vote required): 1. Creation of a new Capital Im](matter-2022-01-25-21-1436-ad57be6b-044cf6dd.md) `matter:2022-01-25-21-1436-ad57be6b`
+- [Director of Public Works requests the following actions regarding the South Napa County Earthquake which may be ordered by the County Executive Officer or](matter-2015-02-03-10a-54511d25-0418234d.md) `matter:2015-02-03-10a-54511d25`
+- [Interim County Executive Officer requests the adoption of a Resolution, pursuant to Section 9314 of the Public Resources Code, to reappoint Bruce Barge, Jim Lin](matter-2022-11-29-22-1821-a2d12ae5-044f7aa3.md) `matter:2022-11-29-22-1821-a2d12ae5`
+- [Interim Director of Planning, Building and Environmental Services requests adoption of a Resolution to: 1. Dissolve the Independent Hearing Panel on Solid Waste](matter-2023-06-13-22-2300-07820d7f-041a8ee4.md) `matter:2023-06-13-22-2300-07820d7f`
+- [January 21, 2014 Regular City Council Meeting Minutes](matter-2014-02-18-hist-10025-1fc9bdf7-04c4d503.md) `matter:2014-02-18-hist-10025-1fc9bdf7`
+- [matter:2014-08-05-hist-10934-33b140e5](matter-2014-08-05-hist-10934-33b140e5-0432125d.md) `matter:2014-08-05-hist-10934-33b140e5`
+- [matter:2015-07-14-9C](matter-2015-07-14-9c-045041fc.md) `matter:2015-07-14-9C`
+- [matter:2016-06-14-9D](matter-2016-06-14-9d-04f196e3.md) `matter:2016-06-14-9D`
+- [matter:2017-03-21-6B](matter-2017-03-21-6b-04de2af5.md) `matter:2017-03-21-6B`
+- [matter:2017-10-24-6V](matter-2017-10-24-6v-04386956.md) `matter:2017-10-24-6V`
+- [matter:2018-02-06-6Q](matter-2018-02-06-6q-046725a7.md) `matter:2018-02-06-6Q`
+- [matter:2018-10-30-6A](matter-2018-10-30-6a-04bfbb3b.md) `matter:2018-10-30-6A`
+- [matter:2019-04-23-6s-eaf051e9](matter-2019-04-23-6s-eaf051e9-04338a8a.md) `matter:2019-04-23-6s-eaf051e9`
+- [matter:2019-07-30-6a-79c22202](matter-2019-07-30-6a-79c22202-0493c6c2.md) `matter:2019-07-30-6a-79c22202`
+- [matter:2020-06-09-6K](matter-2020-06-09-6k-047ea748.md) `matter:2020-06-09-6K`
+- [matter:2020-09-15-6g-1eca4233](matter-2020-09-15-6g-1eca4233-0493e1c9.md) `matter:2020-09-15-6g-1eca4233`
+- [matter:2021-07-20-](matter-2021-07-20-04ffcb6d.md) `matter:2021-07-20-`
+- [matter:2022-10-18-22-1872-37938f13](matter-2022-10-18-22-1872-37938f13-04ba4afc.md) `matter:2022-10-18-22-1872-37938f13`
+- [matter:2023-04-04-23-0404-6a7cafe3](matter-2023-04-04-23-0404-6a7cafe3-04b5fa11.md) `matter:2023-04-04-23-0404-6a7cafe3`
+- [Napa County Child Abuse Prevention Council (CAPC) to present their annual report for FY 2013 - 14, and a report on the status of children and families in the co](matter-2015-04-21-9d-ffe48644-041e3f6d.md) `matter:2015-04-21-9d-ffe48644`
+- [PUBLIC HEARING - Napa River/Napa Creek Flood Control Project, Flood Walls North of the Bypass Conduct a Public Hearing to adopt a Resolution of Necessity with r](matter-2024-10-22-24-1726-d361cfd1-04b1ea69.md) `matter:2024-10-22-24-1726-d361cfd1`
+- [Recess to the Lake Berryessa Resort Improvement District (LBRID) special meeting (See LBRID Minutes).](matter-2016-07-19-9b-0a7d9065-04557331.md) `matter:2016-07-19-9b-0a7d9065`
+- [Second Reading and Final Adoption of Ordinance Amending Napa Municipal Code Section 2.91.010 Prevailing Wage Requirements for Public Works Contracts](matter-2014-11-18-hist-11468-d69ede07-04d2ea2a.md) `matter:2014-11-18-hist-11468-d69ede07`
+- [SET MATTER 9:05 AM - Public Health Officer Presentation by Dr. Karen Relucio, the County's Public Health Officer, regarding Coronavirus (COVID-19), Legionnaires](matter-2022-08-09-22-1512-4b2a3634-042d52bc.md) `matter:2022-08-09-22-1512-4b2a3634`
+- [SET MATTER 9:35 AM Deputy Fire Chief will provide information regarding measures taken to prepare for the current fire season and seek Board direction and possi](matter-2022-10-04-22-1795-5d6683a9-0486e86a.md) `matter:2022-10-04-22-1795-5d6683a9`
+- [Special Meeting of the Napa County - Board of Supervisors County Executive Officer requests adoption of a resolution amending the County Policy Manual Part I, S](matter-2016-12-13-6b-c1150bc4-04468d50.md) `matter:2016-12-13-6b-c1150bc4`
+- [— Agricultural Commissioner/Sealer of Weights & Measures requests approval of and authorization for the Chair to sign an agreement for Statewide Soft, Inc. fora](matter-2017-08-15-6h-6c231c76-04ff62ba.md) `matter:2017-08-15-6h-6c231c76`

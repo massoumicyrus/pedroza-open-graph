@@ -1,0 +1,42 @@
+# matter, group 05
+
+38 objects.
+
+- [1:30 PM](matter-2019-02-05-9c-bc6d08ac-054db762.md) `matter:2019-02-05-9c-bc6d08ac`
+- [1:30 PM PUBLIC HEARING Director of Public Works requests adoption of a resolution abandoning a portion of Golden Gate Drive lying westerly of Stanly Lane to its](matter-2020-07-14-9e-1fde13d5-053eacdf.md) `matter:2020-07-14-9e-1fde13d5`
+- [9:00 AM Recess to the Board of Equalization meeting (see BOE Minutes).](matter-2017-10-24-9a-108ae962-05335d3d.md) `matter:2017-10-24-9a-108ae962`
+- [Acquisition of Real Property Identified as APN 044-314-008](matter-2013-08-20-hist-9314-4bd201c8-0534bd4a.md) `matter:2013-08-20-hist-9314-4bd201c8`
+- [Acting Director of Human Resources and Director of Health and Human Services request adoption of a resolution amending Departmental Allocation Lists for the Com](matter-2015-09-15-6ee-bc3afacc-056823a3.md) `matter:2015-09-15-6ee-bc3afacc`
+- [Acting Director of Human Resources and Director of Health and Human Services request adoption of the attached resolutions amending the Departmental Allocation L](matter-2015-11-24-6p-f8752a32-053f9737.md) `matter:2015-11-24-6p-f8752a32`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval and authorization for the](matter-2016-01-05-6b-4b6eb985-05d38300.md) `matter:2016-01-05-6b-4b6eb985`
+- [Appointments to the Bicycle and Trails Advisory Commission](matter-2014-10-07-hist-11303-549f8f67-0507a033.md) `matter:2014-10-07-hist-11303-549f8f67`
+- [Approve and authorize the carry forward budget amendment for fiscal year 2024-25, of estimated fiscal year 2023-24 remaining budget and related contract encumbr](matter-2024-06-25-24-1117-554b3ae6-0531f479.md) `matter:2024-06-25-24-1117-554b3ae6`
+- [Auditor-Controller requests the following actions: 1. Approve the Internal Audit Plan for fiscal year 2023-24; and 2. Accept and file the Internal Audit Plan Re](matter-2023-07-18-23-1219-395333d9-05ce0833.md) `matter:2023-07-18-23-1219-395333d9`
+- [Chief Information Officer requests the approval of and authorization for the Chair to sign Memorandum of Understanding No. 8672 among the Counties of Marin, Men](matter-2023-12-05-23-1978-ca7d168e-05b76d47.md) `matter:2023-12-05-23-1978-ca7d168e`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011-140-0](matter-2022-03-22-22-563-4583b872-056307ba.md) `matter:2022-03-22-22-563-4583b872`
+- [County Executive Officer requests approval of the following Arts and Culture Advisory Committee grant award recommendations and authorization for the Chair to s](matter-2021-07-13-21-578-fd9a76ff-0517d8bb.md) `matter:2021-07-13-21-578-fd9a76ff`
+- [County Executive Officer requests the following actions to the First 5 Napa County Children and Families Commission: 1. Reappointment of Monica Koenig represent](matter-2022-02-01-21-1415-7385b4c6-0586b12c.md) `matter:2022-02-01-21-1415-7385b4c6`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Agreement No. 230364B with California Departmen](matter-2023-04-04-23-0472-db2738ee-05b02706.md) `matter:2023-04-04-23-0472-db2738ee`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Agreement No. 230389B with Luis Gonzalez, LCSW,](matter-2023-08-08-23-1312-7fe11b3d-0571fac2.md) `matter:2023-08-08-23-1312-7fe11b3d`
+- [Director of Library Services and Community Outreach requests the following: 1. A waiver of competitive bidding requirements and sole source award from Midwest T](matter-2023-07-18-23-0989-2933dc0c-0550ccc7.md) `matter:2023-07-18-23-0989-2933dc0c`
+- [Director of Public Works requests approval of and authorization for the Chair to sign a Certificate of Acceptance for the dedication of a strip of land for road](matter-2018-12-18-6n-c808a633-0564f7b7.md) `matter:2018-12-18-6n-c808a633`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement 210324B with GHD increasing compensation by $](matter-2023-12-19-23-1988-8ed2a4f5-051ed9bf.md) `matter:2023-12-19-23-1988-8ed2a4f5`
+- [Director of Public Works requests approval of and authorization for the Chair to sign Certificates of Acceptance of Avigation and Hazard Easement Deeds from CG ](matter-2023-11-07-23-1827-155dc253-0566c4dc.md) `matter:2023-11-07-23-1827-155dc253`
+- [Director of Public Works requests authorization for the Chair to sign a Certificate of Acceptance of a Right of Way and Storm Drain Easement Deed from Nancy E. ](matter-2021-09-14-21-843-7f8e1d18-05c3ea9c.md) `matter:2021-09-14-21-843-7f8e1d18`
+- [Director of Public Works requests the following: 1. Creation of a new Capital Improvement Project (CIP) within the Public Works Capital Improvement Program budg](matter-2021-05-18-21-218-6358b6b6-051814c0.md) `matter:2021-05-18-21-218-6358b6b6`
+- [matter:2015-02-03-10C](matter-2015-02-03-10c-056d69c4.md) `matter:2015-02-03-10C`
+- [matter:2015-04-21-3A](matter-2015-04-21-3a-0563a098.md) `matter:2015-04-21-3A`
+- [matter:2015-04-21-6q-00337367](matter-2015-04-21-6q-00337367-053398c8.md) `matter:2015-04-21-6q-00337367`
+- [matter:2015-06-16-9B](matter-2015-06-16-9b-05ac7db1.md) `matter:2015-06-16-9B`
+- [matter:2016-06-21-9D](matter-2016-06-21-9d-05ee94f8.md) `matter:2016-06-21-9D`
+- [matter:2018-01-09-6O](matter-2018-01-09-6o-05524b48.md) `matter:2018-01-09-6O`
+- [matter:2018-03-20-6m-2ef9fed8](matter-2018-03-20-6m-2ef9fed8-05278d44.md) `matter:2018-03-20-6m-2ef9fed8`
+- [matter:2019-02-26-9F](matter-2019-02-26-9f-05ac3b52.md) `matter:2019-02-26-9F`
+- [matter:2019-03-12-6Q](matter-2019-03-12-6q-05e27eb7.md) `matter:2019-03-12-6Q`
+- [matter:2019-04-09-6P](matter-2019-04-09-6p-05207e3e.md) `matter:2019-04-09-6P`
+- [matter:2020-01-07-10B](matter-2020-01-07-10b-053e66eb.md) `matter:2020-01-07-10B`
+- [matter:2020-03-10-6B](matter-2020-03-10-6b-050de414.md) `matter:2020-03-10-6B`
+- [matter:2024-02-27-24-174-68bc9089](matter-2024-02-27-24-174-68bc9089-05c2e18f.md) `matter:2024-02-27-24-174-68bc9089`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Corrections](matter-2024-12-02-24-1954-c2f7cf27-05fcf689.md) `matter:2024-12-02-24-1954-c2f7cf27`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2016-07-19-9c-b037a472-05ba8823.md) `matter:2016-07-19-9c-b037a472`
+- [SET MATTER 9:00 AM Auditor-Controller requests authorization to carry forward estimated Fiscal Year 2021-22 remaining budget and related contract encumbrances f](matter-2022-06-21-22-1184-c7a3fd8f-0578cffd.md) `matter:2022-06-21-22-1184-c7a3fd8f`

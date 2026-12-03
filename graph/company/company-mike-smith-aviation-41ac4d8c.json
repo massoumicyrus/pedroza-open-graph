@@ -1,0 +1,87 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-mike-smith-aviation",
+ "type": "company",
+ "name": "Mike Smith Aviation (flight school)",
+ "md": "graph/company/company-mike-smith-aviation-41ac4d8c.md",
+ "json": "graph/company/company-mike-smith-aviation-41ac4d8c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-mike-smith-aviation-41ac4d8c.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company-mike-smith-aviation",
+  "kind": "company",
+  "name": "Mike Smith Aviation (flight school)",
+  "props": {
+   "date": "2019-05-07",
+   "edges": [
+    {
+     "note": "direction: received sublease consent",
+     "rel": "awarded_to",
+     "to": "decision-2019-sublease-consents"
+    }
+   ],
+   "population_file": "population/06-airport-infrastructure.jsonl",
+   "priority_score": 40,
+   "process_basis": "FBO-chosen subtenant ratified by County consent (2019); by 2024 it held a lease with Atlantic and was publicly complaining at the Airport Advisory Commission that promised check-ride office space did not materialize after signing (AAC minutes, Oct 7, 2024; Kimberly Smith) - a small tenant dependent on the incumbent's goodwill inside a negotiated monopoly structure",
+   "sources": [
+    "https://services.napacounty.gov/AgendaNetDocs/Agendas/BOS/5-7-2019/6N.pdf",
+    "https://www.napacounty.gov/AgendaCenter/ViewFile/Minutes/_10072024-1539"
+   ],
+   "value_basis": "Flight-school sublease inside the FBO leasehold; Airport royalty = 1% of charges for aircraft rental and flight instruction; rent UNVERIFIED",
+   "verification": "sourced"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1524",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "awarded_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2019-sublease-consents",
+     "name": "County consent to Lynx subleases: Go Rentals (car rental) and Mike Smith Aviation (flight school) under Agreement No. 3371",
+     "path": "graph/decision/decision-2019-sublease-consents-cee5eb40.json",
+     "edge_id": "edge:fe52ae67c14b5380b2e4e7d75ca1227123387abdc6b8ae98e12ceb0af32d3022",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00295",
+     "name": "abc_license_search",
+     "path": "graph/fact/e4/fact-vm16-lanea-00295-e46239a1.json",
+     "edge_id": "edge:6b9f51b3c890a7ddf43fe8d8f810dd20e6551d740e33af5de93e054b6fbe7632",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "awarded_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "decision-2019-sublease-consents",
+     "name": "County consent to Lynx subleases: Go Rentals (car rental) and Mike Smith Aviation (flight school) under Agreement No. 3371",
+     "path": "graph/decision/decision-2019-sublease-consents-cee5eb40.json",
+     "edge_id": "edge:84e5b6e9024d46421aed1a2509d93e174e82fab9344bea91ba06332cad20aa25",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

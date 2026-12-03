@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-00037",
+ "type": "fact",
+ "name": "state_lobbyist_registration",
+ "md": "graph/fact/23/fact-eppl-00037-23cbaa8a.md",
+ "json": "graph/fact/23/fact-eppl-00037-23cbaa8a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/23/fact-eppl-00037-23cbaa8a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-00037",
+  "name": "state_lobbyist_registration",
+  "observed_at": "2026-11-10",
+  "predicate": "state_lobbyist_registration",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8398",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "NOT FOUND as an individual — DODD occurs 9 times in the directory, every occurrence inside 'DODD AND CHAABAN STRATEGIES LLC'. His firm is registered; he is not.",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=L-F06 source=https://prd.cdn.sos.ca.gov/Lobbying_Directory.pdf",
+  "subject": "person:bill-dodd",
+  "text": "NOT FOUND as an individual — DODD occurs 9 times in the directory, every occurrence inside 'DODD AND CHAABAN STRATEGIES LLC'. His firm is registered; he is not.",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-10",
+   "grade": "SOURCED",
+   "id": "EPPL-00037",
+   "object": "NOT FOUND as an individual — DODD occurs 9 times in the directory, every occurrence inside 'DODD AND CHAABAN STRATEGIES LLC'. His firm is registered; he is not.",
+   "predicate": "state_lobbyist_registration",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=L-F06 source=https://prd.cdn.sos.ca.gov/Lobbying_Directory.pdf",
+   "subject": "person:bill-dodd"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:bill-dodd",
+     "name": "Bill Dodd",
+     "path": "graph/person/08/person-bill-dodd-085e57fa.json",
+     "edge_id": "edge:ecb6f6fd725404e71d33124cd992af1d7855a85646cfac4af4827a9b3c16e501",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

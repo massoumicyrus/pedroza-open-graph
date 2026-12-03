@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:george-c-lytal",
+ "type": "person",
+ "name": "George C Lytal",
+ "md": "graph/person/22/person-george-c-lytal-2235daf6.md",
+ "json": "graph/person/22/person-george-c-lytal-2235daf6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/22/person-george-c-lytal-2235daf6.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:george-c-lytal",
+  "kind": "person",
+  "name": "George C Lytal",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:10131",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:crestwood-behavioral-health-inc",
+     "name": "company:crestwood-behavioral-health-inc",
+     "path": "graph/company/company-crestwood-behavioral-health-inc-4c155444.json",
+     "edge_id": "edge:dbdff17ff7ef84a2935316c8fafa5f0e85a26a5b7a55ec7e4ce7d1d549eb2844",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-01663",
+     "name": "officer_of",
+     "path": "graph/fact/0d/fact-eppl-01663-0d258d6a.json",
+     "edge_id": "edge:2afcd9414615b0639f108514bfc4bf460065e94a07aadde6ed84ee1a7d7741c6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01664",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/ea/fact-eppl-01664-ea54f97a.json",
+     "edge_id": "edge:6f1c746111006e4d8b0943142bee7d8c2214b243f5e89f20457d96b4cee7a7b6",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2616",
+     "name": "officer_of",
+     "path": "graph/fact/5a/fact-f-s2616-5a348eed.json",
+     "edge_id": "edge:85309375f7287927b88c01016494b705d04ca01173a3c10fc6b6444d3dc51b47",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

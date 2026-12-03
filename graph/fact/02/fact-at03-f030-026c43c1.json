@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT03-F030",
+ "type": "fact",
+ "name": "ucc_affiliate_filings",
+ "md": "graph/fact/02/fact-at03-f030-026c43c1.md",
+ "json": "graph/fact/02/fact-at03-f030-026c43c1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/02/fact-at03-f030-026c43c1.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:AT03-F030",
+  "name": "ucc_affiliate_filings",
+  "observed_at": "2026-11-10",
+  "predicate": "ucc_affiliate_filings",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:29966",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "NO UCC record for the exact debtor 'ATLANTIC AVIATION'. Its Plano, TX affiliate debtors carry 8 filings in the CA index: ATLANTIC AVIATION OF SANTA MONICA, L.P. and ATLANTIC AVIATION INVESTORS, INC., each with Jefferies Finance LLC as collateral agent (Active, filed 2021-09-24, lapse 2031-09-24), KKR Loan Administration Services LLC as collateral agent (filed 2021-09-28, lapsed 2026-09-28), Wells Fargo Bank, N.A. (2016, lapsed 2021) and JPMorgan Chase Bank, N.A. (2018, lapsed 2023). Separately, 'LGB CA HOLDINGS DBA ATLANTIC AVIATION' (Long Beach) appears as SECURED PARTY on a 2026 judgment lien (U260001741214) against AMBEYO LLC dba Airman Flight Training. None of these names the Napa FBO entity itself.",
+  "src": "CA Secretary of State UCC portal debtor-name search, bizfileonline.sos.ca.gov/search/ucc, run 2026-11-10 (portal: documents processed through 2026-11-05; free, no login; portal states its data is not a complete or certified record)",
+  "subject": "company:atlantic-aviation",
+  "text": "NO UCC record for the exact debtor 'ATLANTIC AVIATION'. Its Plano, TX affiliate debtors carry 8 filings in the CA index: ATLANTIC AVIATION OF SANTA MONICA, L.P. and ATLANTIC AVIATION INVESTORS, INC., each with Jefferies Finance LLC as collateral agent (Active, filed 2021-09-24, lapse 2031-09-24), KKR Loan Administration Services LLC as collateral agent (filed 2021-09-28, lapsed 2026-09-28), Wells Fargo Bank, N.A. (2016, lapsed 2021) and JPMorgan Chase Bank, N.A. (2018, lapsed 2023). Separately, 'LGB CA HOLDINGS DBA ATLANTIC AVIATION' (Long Beach) appears as SECURED PARTY on a 2026 judgment lien (U260001741214) against AMBEYO LLC dba Airman Flight Training. None of these names the Napa FBO entity itself.",
+  "type": "fact",
+  "value": {
+   "date": "2026-11-10",
+   "grade": "PRIMARY",
+   "id": "AT03-F030",
+   "object": "NO UCC record for the exact debtor 'ATLANTIC AVIATION'. Its Plano, TX affiliate debtors carry 8 filings in the CA index: ATLANTIC AVIATION OF SANTA MONICA, L.P. and ATLANTIC AVIATION INVESTORS, INC., each with Jefferies Finance LLC as collateral agent (Active, filed 2021-09-24, lapse 2031-09-24), KKR Loan Administration Services LLC as collateral agent (filed 2021-09-28, lapsed 2026-09-28), Wells Fargo Bank, N.A. (2016, lapsed 2021) and JPMorgan Chase Bank, N.A. (2018, lapsed 2023). Separately, 'LGB CA HOLDINGS DBA ATLANTIC AVIATION' (Long Beach) appears as SECURED PARTY on a 2026 judgment lien (U260001741214) against AMBEYO LLC dba Airman Flight Training. None of these names the Napa FBO entity itself.",
+   "predicate": "ucc_affiliate_filings",
+   "source": "CA Secretary of State UCC portal debtor-name search, bizfileonline.sos.ca.gov/search/ucc, run 2026-11-10 (portal: documents processed through 2026-11-05; free, no login; portal states its data is not a complete or certified record)",
+   "subject": "org:atlantic-aviation"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:atlantic-aviation",
+     "name": "Atlantic Aviation",
+     "path": "graph/company/company-atlantic-aviation-2ac12646.json",
+     "edge_id": "edge:7be31fd1a9b686c3bf2a47ec9af1dfda719503df05cb07a9155fb112ff356add",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

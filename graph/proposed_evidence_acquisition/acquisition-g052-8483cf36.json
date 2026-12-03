@@ -1,0 +1,100 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G052",
+ "type": "proposed_evidence_acquisition",
+ "name": "Campaign debt and outstanding loans",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g052-8483cf36.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g052-8483cf36.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g052-8483cf36.json",
+ "aliases": [],
+ "record": {
+  "custodian": "FPPC / local filing officer",
+  "domain": "Declared incentives",
+  "id": "acquisition:G052",
+  "name": "Campaign debt and outstanding loans",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:2e2464f8cb83d1a410a1a21af5c18c085a7baa2f0bd5a641bd4df8c03209b500",
+  "provenance": [
+   {
+    "locator": "acquisitions/G052",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Campaign debt and outstanding loans",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G052"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1547",
+     "name": "Campaign filing records",
+     "path": "graph/public_records_request/request-napa-county-26-1547-0cd22fcd.json",
+     "edge_id": "edge:ac1e54ba9fa762f29245ddf02c303faa74cbf961c8a5c451a45e3e62d28d3699",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:d6c3c172cbd79bd933eda2b84a925be05a6cbcb1120ecf44d203f888832c5473",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:2e2464f8cb83d1a410a1a21af5c18c085a7baa2f0bd5a641bd4df8c03209b500",
+     "name": "Source content 2e2464f8cb83",
+     "path": "graph/source_content/02/sha256-2e2464f8cb83d1a410a1a21af5c18c085a7baa2f0bd5a641bd4df-028895c0.json",
+     "edge_id": "edge:959bfdeec53ac291fd9dca415e160ec4fadb9d0ec9e5311dfb04284f00e1bc4e",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:california-secretary-of-state-political-reform-division:PX-16",
+     "name": "State-held campaign filings and independent expenditure indexes",
+     "path": "graph/public_records_request/request-california-secretary-of-state-political-reform-divis-77b0b6aa.json",
+     "edge_id": "edge:1f59dacfd4e4d5de63b8c7e940dde9238bb83e7532a65b60b6a740a02b6dee82",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:city-of-napa:PX-07",
+     "name": "Public disclosures and political-finance filing index",
+     "path": "graph/public_records_request/request-city-of-napa-px-07-3a3334d0.json",
+     "edge_id": "edge:ed354c2c6088603f26e20134e5b538eaea4cd947d269b89d3351db0967b6cfd2",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1588",
+     "name": "Remaining public campaign and disclosure indexes and amendments",
+     "path": "graph/public_records_request/request-napa-county-26-1588-75aa8e12.json",
+     "edge_id": "edge:68836a82884d797cff8b584b30459a81f53f8a7aae59837b9ae755d5643f6425",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

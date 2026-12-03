@@ -1,0 +1,14 @@
+# document, group 7a
+
+10 objects.
+
+- [Official AgendaNet response 5d7fc5ef6d2a](document-sha256-5d7fc5ef6d2a5638661a81ca524b7f425ee5f010e850-7a06a75a.md) `document:sha256:5d7fc5ef6d2a5638661a81ca524b7f425ee5f010e850aed6a789fafbac81905a`
+- [Official AgendaNet response c9496558e088](document-sha256-c9496558e08812cb7a286647c0c03ae3f715b0b54eac-7a534522.md) `document:sha256:c9496558e08812cb7a286647c0c03ae3f715b0b54eac62b85063bb6c6812d994`
+- [Official AgendaNet response d72d04adcea1](document-sha256-d72d04adcea1513cd0e597ea328fd7b3042e7a9cd80f-7ac6c071.md) `document:sha256:d72d04adcea1513cd0e597ea328fd7b3042e7a9cd80fdf3a0f4476ca5bfdd1fe`
+- [Official AgendaNet response d85db369690b](document-sha256-d85db369690beec1eb0c913fb2801ec7a91b600d3b8f-7a41323a.md) `document:sha256:d85db369690beec1eb0c913fb2801ec7a91b600d3b8fe971ea4651ada93bd326`
+- [Official Legistar API response 04e24c86b306](document-sha256-04e24c86b306c491e101b847c2d73df99ece0e9f28f0-7accb434.md) `document:sha256:04e24c86b306c491e101b847c2d73df99ece0e9f28f0e5160aa9cedb2bc58a47`
+- [Official Legistar API response 4021093b9fa7](document-sha256-4021093b9fa784d5fece859b81ee0d0461c5aa9d84a9-7a57517e.md) `document:sha256:4021093b9fa784d5fece859b81ee0d0461c5aa9d84a917e90427f9ef65eb52cc`
+- [Official Legistar API response 560fc9067216](document-sha256-560fc9067216531aedc2fad8fb41f08828c1880da214-7a725659.md) `document:sha256:560fc9067216531aedc2fad8fb41f08828c1880da214fed996993ca445edfeb6`
+- [Official Legistar API response 715fb755b508](document-sha256-715fb755b50810a4dbfa7e6d1600daebcb0adc367be6-7ada36ef.md) `document:sha256:715fb755b50810a4dbfa7e6d1600daebcb0adc367be6287544efb3e8ef81b713`
+- [Official Legistar API response c462857348a9](document-sha256-c462857348a9a0619fff210dfd167ef1f9f3950981a8-7a89917b.md) `document:sha256:c462857348a9a0619fff210dfd167ef1f9f3950981a8db6509e78ba2a5d8f210`
+- [Official Legistar API response c4f10a87332e](document-sha256-c4f10a87332e2eda61d707efd043ea1086b783ed7a15-7a45f7e5.md) `document:sha256:c4f10a87332e2eda61d707efd043ea1086b783ed7a159c87ac4c07dba332d45f`

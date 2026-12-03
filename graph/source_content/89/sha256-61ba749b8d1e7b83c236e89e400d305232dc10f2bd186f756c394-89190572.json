@@ -1,0 +1,69 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:61ba749b8d1e7b83c236e89e400d305232dc10f2bd186f756c394b2378a85763",
+ "type": "source_content",
+ "name": "2016 county election results",
+ "md": "graph/source_content/89/sha256-61ba749b8d1e7b83c236e89e400d305232dc10f2bd186f756c394-89190572.md",
+ "json": "graph/source_content/89/sha256-61ba749b8d1e7b83c236e89e400d305232dc10f2bd186f756c394-89190572.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/89/sha256-61ba749b8d1e7b83c236e89e400d305232dc10f2bd186f756c394-89190572.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:61ba749b8d1e7b83c236e89e400d305232dc10f2bd186f756c394b2378a85763",
+  "name": "2016 county election results",
+  "provenance": [
+   {
+    "locator": "content/sha256:61ba749b8d1e7b83c236e89e400d305232dc10f2bd186f756c394b2378a85763",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "id": "doc:a14c5a0d2c0cd20943f113fed55cfe307196d358078fe46879ca0c4dae893e3e",
+   "media_type": "application/pdf",
+   "publisher": "California Secretary of State",
+   "sha256": "a14c5a0d2c0cd20943f113fed55cfe307196d358078fe46879ca0c4dae893e3e",
+   "source_date": "2016-06-07",
+   "title": "2016 county election results",
+   "type": "document",
+   "url": "https://elections.cdn.sos.ca.gov/county-city-school-district-election-results/2016/county2016.pdf"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:db068a6627cbebc07c79cbad56ad020348dadc8d6edcea77827482f6bf215639",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "doc:a14c5a0d2c0cd20943f113fed55cfe307196d358078fe46879ca0c4dae893e3e",
+     "name": "2016 county election results",
+     "path": "graph/document/dd/doc-a14c5a0d2c0cd20943f113fed55cfe307196d358078fe46879ca0c4d-dd189f1a.json",
+     "edge_id": "edge:21e856552ff555d791f229ab44b674383be26da8d5ca67e91366de41ea8e64e1",
+     "evidence_status": "retained_source_reference"
+    },
+    {
+     "id": "sha256:4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e0786f5d875cd69",
+     "name": "Pedroza original export manifest",
+     "path": "graph/source_content/58/sha256-4db333577d6cf57dc5efc64e65e0ec21c2cdb29ffc9bc1f00e078-589a62ad.json",
+     "edge_id": "edge:3dd07b9d7ac85c06088b9bb15b2c6f3dad7d8557544f569ec1eb23c344c21a28",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

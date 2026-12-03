@@ -1,0 +1,60 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:corporation-service-company-as-representative",
+ "type": "secured-party",
+ "name": "Corporation Service Company, as Representative",
+ "md": "graph/secured_party/org-corporation-service-company-as-representative-0592a30d.md",
+ "json": "graph/secured_party/org-corporation-service-company-as-representative-0592a30d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/secured_party/org-corporation-service-company-as-representative-0592a30d.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "org:corporation-service-company-as-representative",
+  "kind": "secured-party",
+  "name": "Corporation Service Company, as Representative",
+  "props": {
+   "props": {
+    "source": "CA Secretary of State UCC portal debtor-name search, bizfileonline.sos.ca.gov/search/ucc, run 2026-11-10 (portal: documents processed through 2026-11-05; free, no login; portal states its data is not a complete or certified record)",
+    "task": "AT-03"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:12499",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "secured-party",
+  "visibility": "public"
+ },
+ "out": {},
+ "in": {
+  "ucc_secured_party__U200023609827": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:upper-valley-disposal-service",
+     "name": "Upper Valley Disposal Service",
+     "path": "graph/company/company-upper-valley-disposal-service-e7f8b462.json",
+     "edge_id": "edge:e69ab987d0678bbb0ef9f5ccc27357956510cb8d58b74e6bfaae795fd2d96c5e",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "ucc_secured_party__U200023615921": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:upper-valley-disposal-service",
+     "name": "Upper Valley Disposal Service",
+     "path": "graph/company/company-upper-valley-disposal-service-e7f8b462.json",
+     "edge_id": "edge:91e43e694ff73896ba8a970d7ffcab696b8399acd4e24260a1703ff764325d9c",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

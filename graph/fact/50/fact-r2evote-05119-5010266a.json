@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-05119",
+ "type": "fact",
+ "name": "vote_tally_recorded",
+ "md": "graph/fact/50/fact-r2evote-05119-5010266a.md",
+ "json": "graph/fact/50/fact-r2evote-05119-5010266a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/50/fact-r2evote-05119-5010266a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-05119",
+  "name": "vote_tally_recorded",
+  "observed_at": "2020-05-05",
+  "predicate": "vote_tally_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:18694",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "passed 5-0",
+  "src": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4563 | lane3-bos-2019-2020.jsonl date=2020-05-05 file=6A",
+  "subject": "matter:2020-05-05-6a-d35553f9",
+  "text": "passed 5-0",
+  "type": "fact",
+  "value": {
+   "date": "2020-05-05",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-05119",
+   "object": "passed 5-0",
+   "predicate": "vote_tally_recorded",
+   "source": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4563 | lane3-bos-2019-2020.jsonl date=2020-05-05 file=6A",
+   "subject": "matter:2020-05-05-6A"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2020-05-05-6a-d35553f9",
+     "name": "Sheriff requests approval of the following actions related to the donation of a 53 foot refrigerated trailer to the Coroner's Office from Hub City Terminals, In",
+     "path": "graph/matter/8a/matter-2020-05-05-6a-d35553f9-8a4f9ec9.json",
+     "edge_id": "edge:31b00357a4419ffdfdbb80ac416af246a60f3ae935bc615ab2dd9db45aa55e30",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,49 @@
+# matter, group fd
+
+45 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Agenda).](matter-2018-10-16-9a-030ba9d6-fd491d32.md) `matter:2018-10-16-9a-030ba9d6`
+- [9:15 AM](matter-2019-10-08-9a-81b73e7d-fd792485.md) `matter:2019-10-08-9a-81b73e7d`
+- [Accept the Williams Monitoring Report provided by the Napa County Superintendent of Schools. (No Fiscal Impact)](matter-2024-11-12-24-1831-6dd81324-fd91a5e5.md) `matter:2024-11-12-24-1831-6dd81324`
+- [Alumbaugh Annexation of a six acre parcel at 29 Forest Drive](matter-2012-12-04-hist-7961-c08b9f6a-fda253df.md) `matter:2012-12-04-hist-7961-c08b9f6a`
+- [Approve and authorize 17 agreements with 14 different organizations for Napa County Arts and Culture Advisory Committee grant awards and a Napa Valley Tourism I](matter-2024-07-23-24-1184-a0e45fb7-fd812923.md) `matter:2024-07-23-24-1184-a0e45fb7`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2015-01-27-9a-dac5c72f-fdcd906f.md) `matter:2015-01-27-9a-dac5c72f`
+- [Chief Probation Officer requests approval of and authorization for the](matter-2016-08-09-6a-ecd32b98-fd47c490.md) `matter:2016-08-09-6a-ecd32b98`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Real property adjacent to intersection of Devlin Road and Soscol Ferry Road](matter-2024-06-04-24-984-eeb1bbb4-fdda2a43.md) `matter:2024-06-04-24-984-eeb1bbb4`
+- [County Executive Officer requests the Board open the Fiscal Year 2021-2022 Recommended Budget Hearings and accept: (See Fiscal Year 2021-2022 Recommended Budget](matter-2021-06-14-21-462-37a88dd0-fde539dc.md) `matter:2021-06-14-21-462-37a88dd0`
+- [County Executive Officer requests the following: 1. Approval of a Budget Amendment increasing Fire-Building Rents (2100000-52605) by $90,000 from available fund](matter-2023-12-05-23-1551-0da45188-fdaaaffa.md) `matter:2023-12-05-23-1551-0da45188`
+- [Director of Corrections requests the following related to the purchase of a chopper pump: 1. Approval of Budget Transfer No.](matter-2016-11-22-6b-5fe757d3-fdb13b06.md) `matter:2016-11-22-6b-5fe757d3`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No. 7955 with the California](matter-2015-12-15-6e-18436ff7-fd6a2579.md) `matter:2015-12-15-6e-18436ff7`
+- [Director of Housing and Intergovernmental Affairs requests the Board receive a report from the Arts Council Napa Valley ("ACNV") on the ACNV's: Update on Napa C](matter-2016-06-14-9o-08e25506-fdc5ed9f.md) `matter:2016-06-14-9o-08e25506`
+- [Director of Human Resources and Director of Planning, Building & Environmental Services request adoption of a Resolution amending the Table and Index and the De](matter-2022-09-13-22-1650-9c34eb59-fde2537e.md) `matter:2022-09-13-22-1650-9c34eb59`
+- [Director of Human Resources to introduce new County employees.](matter-2019-04-09-4c-673ae7bb-fdb86658.md) `matter:2019-04-09-4c-673ae7bb`
+- [Director of Public Works requests acceptance of a donation in the amount of $2,500 from the Center for Volunteer and Nonprofit Leadership to the Napa County Ani](matter-2018-04-10-6v-7eb979ae-fd3b67b6.md) `matter:2018-04-10-6v-7eb979ae`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-04-05-6m-8e3294ca-fd160014.md) `matter:2016-04-05-6m-8e3294ca`
+- [Interviews and Appointments to the Planning Commission](matter-2012-12-18-hist-8210-ec6bd60d-fd7ee189.md) `matter:2012-12-18-hist-8210-ec6bd60d`
+- [Maintenance and Watershed Management Agreement](matter-2014-11-18-hist-11497-37a32945-fdb07fe5.md) `matter:2014-11-18-hist-11497-37a32945`
+- [matter:2015-12-08-9E](matter-2015-12-08-9e-fd965f2e.md) `matter:2015-12-08-9E`
+- [matter:2017-01-10-3A](matter-2017-01-10-3a-fd50a7ed.md) `matter:2017-01-10-3A`
+- [matter:2019-05-14-6B](matter-2019-05-14-6b-fd1fc7d6.md) `matter:2019-05-14-6B`
+- [matter:2019-05-21-6N](matter-2019-05-21-6n-fdb69393.md) `matter:2019-05-21-6N`
+- [matter:2019-06-04-6K](matter-2019-06-04-6k-fda61e83.md) `matter:2019-06-04-6K`
+- [matter:2019-06-18-6X](matter-2019-06-18-6x-fdc1d847.md) `matter:2019-06-18-6X`
+- [matter:2019-09-10-10C](matter-2019-09-10-10c-fd108201.md) `matter:2019-09-10-10C`
+- [matter:2020-06-09-3A](matter-2020-06-09-3a-fd3defdb.md) `matter:2020-06-09-3A`
+- [matter:2020-06-16-6O](matter-2020-06-16-6o-fd43e87d.md) `matter:2020-06-16-6O`
+- [matter:2020-07-21-10C](matter-2020-07-21-10c-fdb9bbc9.md) `matter:2020-07-21-10C`
+- [matter:2021-12-14-21-1355-7b00aade](matter-2021-12-14-21-1355-7b00aade-fdb8d2ba.md) `matter:2021-12-14-21-1355-7b00aade`
+- [matter:2022-12-13-22-2141-051699b5](matter-2022-12-13-22-2141-051699b5-fddefed8.md) `matter:2022-12-13-22-2141-051699b5`
+- [matter:2023-04-18-23-0616-c1c81909](matter-2023-04-18-23-0616-c1c81909-fd6826cd.md) `matter:2023-04-18-23-0616-c1c81909`
+- [matter:2023-08-22-23-1406-472f0aee](matter-2023-08-22-23-1406-472f0aee-fd655bcc.md) `matter:2023-08-22-23-1406-472f0aee`
+- [matter:2024-02-27-24-270-679de097](matter-2024-02-27-24-270-679de097-fddcfad2.md) `matter:2024-02-27-24-270-679de097`
+- [matter:2024-05-21-24-816-80e30dbf](matter-2024-05-21-24-816-80e30dbf-fd608a6a.md) `matter:2024-05-21-24-816-80e30dbf`
+- [matter:2024-08-13-24-1333-eb5b15fc](matter-2024-08-13-24-1333-eb5b15fc-fdd71c14.md) `matter:2024-08-13-24-1333-eb5b15fc`
+- [matter:2024-09-10-24-1399-99be2ab0](matter-2024-09-10-24-1399-99be2ab0-fd3ebcc2.md) `matter:2024-09-10-24-1399-99be2ab0`
+- [matter:2024-12-03-24-2025-5e602a9a](matter-2024-12-03-24-2025-5e602a9a-fd320bf3.md) `matter:2024-12-03-24-2025-5e602a9a`
+- [Public Defender requests approval of an authorization for the Chair to sign the following Agreements for the provision of Spanish interpretation, each for a max](matter-2020-04-07-6a-8b495f5a-fd5646ad.md) `matter:2020-04-07-6a-8b495f5a`
+- [PUBLIC HEARING 9:00 AM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for Monticello Public Cemetery District for Fiscal Y](matter-2022-06-21-22-1146-30e0577c-fd0053ce.md) `matter:2022-06-21-22-1146-30e0577c`
+- [Recess to the Board of Equalization special meeting (See BOE Minutes).](matter-2015-03-24-9a-655d0092-fd04c6e1.md) `matter:2015-03-24-9a-655d0092`
+- [Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (See NCFPWIA Minutes).](matter-2016-01-05-9e-d8417b93-fdb340aa.md) `matter:2016-01-05-9e-d8417b93`
+- [Second reading and adoption of an ordinance amending Section 18.10.020 of Chapter 18.10 (Zoning Administrator); Section 18.124.130 of Chapter 18.124 (Use Permit](matter-2022-04-05-22-670-395005f7-fd671d07.md) `matter:2022-04-05-22-670-395005f7`
+- [Second Reading and Final Adoption of an Ordinance for Amendment to Residential Office Zoning District](matter-2012-12-04-hist-8175-ddd8e831-fd76edf9.md) `matter:2012-12-04-hist-8175-ddd8e831`
+- [Second reading of an Ordinance to adopt the 2022 California Building Standards Code (Title 24, California Code of Regulations) as approved by the California Bui](matter-2022-11-29-22-2071-43c88cdf-fd2d719c.md) `matter:2022-11-29-22-2071-43c88cdf`

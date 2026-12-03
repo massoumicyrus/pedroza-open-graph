@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EEDGE-00007",
+ "type": "fact",
+ "name": "merge_candidate_documented",
+ "md": "graph/fact/05/fact-r2eedge-00007-05fff61e.md",
+ "json": "graph/fact/05/fact-r2eedge-00007-05fff61e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/05/fact-r2eedge-00007-05fff61e.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "One SOS entity number is carried for the same corporation under multiple object IDs",
+  "id": "fact:R2EEDGE-00007",
+  "name": "merge_candidate_documented",
+  "observed_at": "",
+  "predicate": "merge_candidate_documented",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10874",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Three IDs carry Corazon Media & Print Inc, CA SOS entity C4194512 (org:corazon-media, org:corazon-media-print-inc, and the River City Business Services entity record); base-graph edges split across the first two IDs. Shared identifier: SOS entity number C4194512 (fact F-S1429). Proposal only; no merge performed",
+  "src": "graph/facts.jsonl | F-S1429 (SOS C4194512); graph/edges.jsonl corazon rows",
+  "subject": "org:corazon-media",
+  "text": "Three IDs carry Corazon Media & Print Inc, CA SOS entity C4194512 (org:corazon-media, org:corazon-media-print-inc, and the River City Business Services entity record); base-graph edges split across the first two IDs. Shared identifier: SOS entity number C4194512 (fact F-S1429). Proposal only; no merge performed",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "One SOS entity number is carried for the same corporation under multiple object IDs",
+   "id": "R2EEDGE-00007",
+   "object": "Three IDs carry Corazon Media & Print Inc, CA SOS entity C4194512 (org:corazon-media, org:corazon-media-print-inc, and the River City Business Services entity record); base-graph edges split across the first two IDs. Shared identifier: SOS entity number C4194512 (fact F-S1429). Proposal only; no merge performed",
+   "predicate": "merge_candidate_documented",
+   "source": "graph/facts.jsonl | F-S1429 (SOS C4194512); graph/edges.jsonl corazon rows",
+   "subject": "org:corazon-media"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:corazon-media",
+     "name": "Corazon Media & Print Inc",
+     "path": "graph/organization/c8/org-corazon-media-c831d509.json",
+     "edge_id": "edge:fa3a55f399652f19d5f7d0be860a8f18e158ed9f502f3352d2d79fe009566a25",
+     "evidence_status": "One SOS entity number is carried for the same corporation under multiple object IDs"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

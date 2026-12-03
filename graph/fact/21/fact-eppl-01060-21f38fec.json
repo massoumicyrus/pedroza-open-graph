@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01060",
+ "type": "fact",
+ "name": "officer_of",
+ "md": "graph/fact/21/fact-eppl-01060-21f38fec.md",
+ "json": "graph/fact/21/fact-eppl-01060-21f38fec.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/21/fact-eppl-01060-21f38fec.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01060",
+  "name": "officer_of",
+  "observed_at": "1973-10-09",
+  "predicate": "officer_of",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9421",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "org:placer-title",
+  "src": "SRC-GRAPH-FACTS | facts.jsonl id=F-S1196 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/placer-title-company.htm",
+  "subject": "person:william-j-aulbert",
+  "text": "org:placer-title",
+  "type": "fact",
+  "value": {
+   "date": "1973-10-09",
+   "grade": "SOURCED",
+   "id": "EPPL-01060",
+   "object": "org:placer-title",
+   "predicate": "officer_of",
+   "source": "SRC-GRAPH-FACTS | facts.jsonl id=F-S1196 source=Bizapedia mirror of CA SOS bizfile record, pulled 2026-11-10; record: https://www.bizapedia.com/placer-title-company.htm",
+   "subject": "person:william-j-aulbert"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:william-j-aulbert",
+     "name": "William J Aulbert",
+     "path": "graph/person/fb/person-william-j-aulbert-fbbf304c.json",
+     "edge_id": "edge:c81e343e10ca0194994d1e422f947a1fa3e638d3c4b4c36f9053e22cddead232",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

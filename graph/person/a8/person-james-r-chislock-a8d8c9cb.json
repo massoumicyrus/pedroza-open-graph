@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:james-r-chislock",
+ "type": "person",
+ "name": "James R. Chislock",
+ "md": "graph/person/a8/person-james-r-chislock-a8d8c9cb.md",
+ "json": "graph/person/a8/person-james-r-chislock-a8d8c9cb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/a8/person-james-r-chislock-a8d8c9cb.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:james-r-chislock",
+  "kind": "person",
+  "name": "James R. Chislock",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9968",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-global-aerospace-inc",
+     "name": "Global Aerospace, Inc.",
+     "path": "graph/company/company-global-aerospace-inc-80b5a9c2.json",
+     "edge_id": "edge:0bd32306b502a92e2b4415728bd4601d307a32ac3791842b3131eea370df198a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-global-aerospace-inc",
+     "name": "Global Aerospace, Inc.",
+     "path": "graph/company/company-global-aerospace-inc-80b5a9c2.json",
+     "edge_id": "edge:e7da0a4e4bc96e323fe30fd6273a7430319ec798ecf8709bd0a5295b030dc9bb",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-01280",
+     "name": "registered_agent_of",
+     "path": "graph/fact/60/fact-eppl-01280-60360285.json",
+     "edge_id": "edge:e7550dc227a89c09148cf6062fe19acb3623ca57a7a74da69d5dd51394af64a4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01281",
+     "name": "officer_of",
+     "path": "graph/fact/0b/fact-eppl-01281-0bd29f8a.json",
+     "edge_id": "edge:a6357b39440911e9452ff53bc91f4ce6b74d04ca729e8c7a6ac9882148b0332f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01282",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/b6/fact-eppl-01282-b6d410c7.json",
+     "edge_id": "edge:6be247c78a7668ea88a29d8fb20f1dd53681a4194a56e81aaa263ea7ee99b209",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1830",
+     "name": "registered_agent_of",
+     "path": "graph/fact/e0/fact-f-s1830-e011a567.json",
+     "edge_id": "edge:65efb746033c0417dfbe432b1ac77e4c4d20789dccd79429df83698436f93929",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1831",
+     "name": "officer_of",
+     "path": "graph/fact/bb/fact-f-s1831-bb9ffb76.json",
+     "edge_id": "edge:efd17375c3d0a7dcbb0a443b33108ffbcb88cc2c09599ec20e97c476a0e178d1",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

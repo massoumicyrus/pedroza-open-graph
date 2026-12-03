@@ -1,0 +1,42 @@
+# matter, group c1
+
+38 objects.
+
+- [Adopt a Resolution granting a loan from the County in the amount of $1,160,366 to the Napa Berryessa Resort Improvement District in accordance with the promisso](matter-2024-07-23-24-1173-4442c347-c16fb271.md) `matter:2024-07-23-24-1173-4442c347`
+- [Adopt the Classification Specification and Salary Range for the Class of Personnel Manager and Amend the Citywide Staffing Plan](matter-2014-11-18-hist-11474-14600dc9-c130f123.md) `matter:2014-11-18-hist-11474-14600dc9`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the](matter-2016-07-12-6m-9cc215b9-c1d7fcc6.md) `matter:2016-07-12-6m-9cc215b9`
+- [Assessor-Recorder-County Clerk requests approval of a Budget Transfer increasing appropriations by $40,000 in Assessor, Maintenance Software (1140000-52515) wit](matter-2023-06-27-23-1181-0962e130-c1c6cf51.md) `matter:2023-06-27-23-1181-0962e130`
+- [Auditor-Controller requests the Board accept and instruct the Clerk of the Board to file the Internal Audit Letter for the Napa County Library - Merchant Gift C](matter-2015-02-03-6f-c94c38f1-c1183266.md) `matter:2015-02-03-6f-c94c38f1`
+- [County Executive Officer will provide an update on the impacts on County revenue due to the COVID-19 pandemic, the Hennessey Fire, and the Glass Fire, and reque](matter-2020-12-15-10d-e968acc0-c144af53.md) `matter:2020-12-15-10d-e968acc0`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-10-04-6f-c38c8703-c1e4f262.md) `matter:2016-10-04-6f-c38c8703`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign a Revenue Agreement with the Department of Health Care Servic](matter-2015-05-05-6g-7c89a78d-c112091e.md) `matter:2015-05-05-6g-7c89a78d`
+- [Director of Housing and Intergovernmental Affairs requests adoption of a resolution providing for the following: 1. Acceptance of the Engineer's Report relating](matter-2015-05-19-6x-758db708-c18c712b.md) `matter:2015-05-19-6x-758db708`
+- [Director of Human Resources requests adoption of a Resolution amending Napa County Policy Manual Part I: Section 37K, Discrimination, Harassment, and Retaliatio](matter-2021-08-10-21-461-e78978df-c1cb2bb6.md) `matter:2021-08-10-21-461-e78978df`
+- [Director of Human Resources requests adoption of a Resolution rescinding and replacing Resolution No. 2023-39, adopted March 14, 2023, to make a correction to E](matter-2023-04-18-23-0618-362e1497-c1bd6937.md) `matter:2023-04-18-23-0618-362e1497`
+- [Director of Public Works and Acting County Executive Officer/Director of Emergency Services requests approval of the following actions: 1. Award the “Capell and](matter-2022-08-23-22-1491-f43a4886-c16216a5.md) `matter:2022-08-23-22-1491-f43a4886`
+- [Director of Public Works requests adoption of a Resolution amending the County's Policy Manual Part III, Fees, Part 30 Airport, effective July 1, 2022, increasi](matter-2022-05-17-22-982-3e9ed768-c14dc1ba.md) `matter:2022-05-17-22-982-3e9ed768`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-06-07-6o-b182a2c6-c134f56e.md) `matter:2016-06-07-6o-b182a2c6`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-12-20-6p-2f2938c5-c19592d4.md) `matter:2016-12-20-6p-2f2938c5`
+- [Director of Public Works requests approval of plans and specifications for the “LNU Fire Complex Spanish Flat Equipment Yard Repair Project”, RDS 20-53, authori](matter-2022-04-19-22-661-ae5d53a6-c18c14d5.md) `matter:2022-04-19-22-661-ae5d53a6`
+- [Director of Public Works requests approval of the following budget transfers regarding the 2023 Road Rehabilitation and Striping Maintenance Projects (4/5 vote ](matter-2022-12-13-22-2210-38ef67b8-c1997013.md) `matter:2022-12-13-22-2210-38ef67b8`
+- [Director of Public Works requests the Board take the following actions relating to "Sheriff's Building Repairs," PW 15-300 (the Project): 1.](matter-2016-02-02-6d-2c40556b-c16ff11e.md) `matter:2016-02-02-6d-2c40556b`
+- [District Manager requests review and discussion of a presentation on the District’s responsibility to manage vegetation along waterways and how the work relates](matter-2022-02-01-22-09-2d4a8286-c1aadfe9.md) `matter:2022-02-01-22-09-2d4a8286`
+- [matter:2015-05-05-6n-2cfe0fca](matter-2015-05-05-6n-2cfe0fca-c185cbeb.md) `matter:2015-05-05-6n-2cfe0fca`
+- [matter:2016-10-18-3A](matter-2016-10-18-3a-c10ff7e4.md) `matter:2016-10-18-3A`
+- [matter:2017-02-07-6J](matter-2017-02-07-6j-c1d50feb.md) `matter:2017-02-07-6J`
+- [matter:2017-05-09-6CC](matter-2017-05-09-6cc-c1a0f735.md) `matter:2017-05-09-6CC`
+- [matter:2017-06-20-10C](matter-2017-06-20-10c-c16b12d6.md) `matter:2017-06-20-10C`
+- [matter:2017-08-29-6F](matter-2017-08-29-6f-c1613bd7.md) `matter:2017-08-29-6F`
+- [matter:2018-06-05-6q-dffa4454](matter-2018-06-05-6q-dffa4454-c14a301d.md) `matter:2018-06-05-6q-dffa4454`
+- [matter:2018-06-19-6cc-2d3c99bc](matter-2018-06-19-6cc-2d3c99bc-c12e54cf.md) `matter:2018-06-19-6cc-2d3c99bc`
+- [matter:2018-08-14-6T](matter-2018-08-14-6t-c147f74f.md) `matter:2018-08-14-6T`
+- [matter:2019-06-04-6H](matter-2019-06-04-6h-c1e4f1b8.md) `matter:2019-06-04-6H`
+- [matter:2020-03-10-6Y](matter-2020-03-10-6y-c15b8dcd.md) `matter:2020-03-10-6Y`
+- [matter:2020-12-15-10E](matter-2020-12-15-10e-c195a8d4.md) `matter:2020-12-15-10E`
+- [matter:2021-06-15-](matter-2021-06-15-c1ad6758.md) `matter:2021-06-15-`
+- [matter:2022-06-21-22-1162-1fe430f4](matter-2022-06-21-22-1162-1fe430f4-c1a76e12.md) `matter:2022-06-21-22-1162-1fe430f4`
+- [matter:2022-11-29-22-2056-eadfa8c4](matter-2022-11-29-22-2056-eadfa8c4-c1a250cf.md) `matter:2022-11-29-22-2056-eadfa8c4`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Director of Public Works Closed session held. No reportable action.](matter-2017-04-04-15a-ecee3b2a-c156ac39.md) `matter:2017-04-04-15a-ecee3b2a`
+- [PUBLIC HEARING 1:45 PM Auditor-Controller requests adoption of a Resolution adopting the recommended budget for the Groundwater Sustainability Agency for Fiscal](matter-2022-06-21-22-1159-5dfd79c6-c1178330.md) `matter:2022-06-21-22-1159-5dfd79c6`
+- [PUBLIC HEARING 2:00 PM - Fiscal Year 2024-25 Milliken-Sarco-Tulocay (MST) Budget Conduct a Public Hearing to consider testimony on the Fiscal Year 2024-25 Recom](matter-2024-06-11-24-425-3749320d-c1901d5d.md) `matter:2024-06-11-24-425-3749320d`
+- [SET MATTER 9:30 A.M. - 15 Minutes Presentation by Jason Martin, the County Fire Chief and discussion regarding measures taken to prepare for the upcoming fire s](matter-2021-12-14-21-1301-58ec3d2c-c1bb2c8d.md) `matter:2021-12-14-21-1301-58ec3d2c`

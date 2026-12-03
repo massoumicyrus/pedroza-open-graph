@@ -1,0 +1,45 @@
+# matter, group 17
+
+41 objects.
+
+- [10:00 AM](matter-2020-06-16-9l-90a2c015-179a1c34.md) `matter:2020-06-16-9l-90a2c015`
+- [1:30 PM](matter-2020-01-28-9c-b95d92e6-1734f201.md) `matter:2020-01-28-9c-b95d92e6`
+- [9:00 AM Recess to the Board of Equalization meeting (see BOE Minutes).](matter-2017-03-21-9a-99d02675-173dc516.md) `matter:2017-03-21-9a-99d02675`
+- [9:30 AM Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (see NCFPWIA Minutes).](matter-2018-06-19-9n-96ca2727-1719443c.md) `matter:2018-06-19-9n-96ca2727`
+- [Adopt a Resolution establishing a $1,800 Matching Employer Contribution for Management, Confidential, and Non-Classified Officers and Non-Classified employees w](matter-2024-12-17-24-1934-fd6faa04-175646d9.md) `matter:2024-12-17-24-1934-fd6faa04`
+- [Approval of contract for Revenue Audit and Consulting Services](matter-2014-12-02-hist-11567-b6f0cd82-17cb28c2.md) `matter:2014-12-02-hist-11567-b6f0cd82`
+- [Approve and authorize creation of Capital Improvement Project 24033 for the “Measure T Solano Avenue and Big Ranch Road Pavement Repair Project” PW 25-01, and a](matter-2024-06-11-24-997-bd303466-177a9651.md) `matter:2024-06-11-24-997-bd303466`
+- [Clerk of the Board requests approval of minutes from the September 27, 2022 regular meeting.](matter-2022-10-04-22-1830-bcccbd39-17832268.md) `matter:2022-10-04-22-1830-bcccbd39`
+- [CONSENT ITEMS](matter-2021-06-15-x-36e84fa7-17d670de.md) `matter:2021-06-15-x-36e84fa7`
+- [Director of Health and Human Services Agency (HHSA) requests the Board Receive the Napa County Mental Health Board annual report covering Fiscal Year July 1, 20](matter-2023-12-19-23-1974-12d8a119-170b4e62.md) `matter:2023-12-19-23-1974-12d8a119`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No.](matter-2015-06-23-6j-9d1ed52a-178f1e0b.md) `matter:2015-06-23-6j-9d1ed52a`
+- [Director of Health and Human Services requests approval of the following actions: Adoption of a resolution appointing Karen Relucio, M.D. to serve at the will o](matter-2015-06-23-6o-aba692c8-17784743.md) `matter:2015-06-23-6o-aba692c8`
+- [Director of Human Resources and Director of Public Works request adoption of a Resolution amending the Table and Index of Classes and the Departmental Allocatio](matter-2023-08-22-23-1431-a0516e7c-17e02570.md) `matter:2023-08-22-23-1431-a0516e7c`
+- [Director of Human Resources requests adoption of a Resolution amending the Table and Index of Classes to reflect a salary increase for members of the Board of S](matter-2022-01-04-21-1418-fbe1e588-17e64673.md) `matter:2022-01-04-21-1418-fbe1e588`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2016-08-02-4a-7d6acd23-17322b32.md) `matter:2016-08-02-4a-7d6acd23`
+- [Family Self Sufficiency Presentation](matter-2014-11-18-hist-11427-ee2c6b13-17c37a7b.md) `matter:2014-11-18-hist-11427-ee2c6b13`
+- [matter:2015-01-06-3A](matter-2015-01-06-3a-17ec0aca.md) `matter:2015-01-06-3A`
+- [matter:2015-02-10-6l-449e37ec](matter-2015-02-10-6l-449e37ec-17517eac.md) `matter:2015-02-10-6l-449e37ec`
+- [matter:2017-08-15-10A](matter-2017-08-15-10a-17cac852.md) `matter:2017-08-15-10A`
+- [matter:2017-11-14-6b-901a19bd](matter-2017-11-14-6b-901a19bd-17bd53a4.md) `matter:2017-11-14-6b-901a19bd`
+- [matter:2018-01-09-6F](matter-2018-01-09-6f-17218953.md) `matter:2018-01-09-6F`
+- [matter:2018-02-06-6S](matter-2018-02-06-6s-17477723.md) `matter:2018-02-06-6S`
+- [matter:2018-03-28-15A](matter-2018-03-28-15a-1706451a.md) `matter:2018-03-28-15A`
+- [matter:2018-06-05-6K](matter-2018-06-05-6k-170eb8c5.md) `matter:2018-06-05-6K`
+- [matter:2018-06-19-9G](matter-2018-06-19-9g-17d48fbf.md) `matter:2018-06-19-9G`
+- [matter:2018-07-10-6b-451847c2](matter-2018-07-10-6b-451847c2-1711344b.md) `matter:2018-07-10-6b-451847c2`
+- [matter:2018-10-30-6F](matter-2018-10-30-6f-172e418a.md) `matter:2018-10-30-6F`
+- [matter:2019-02-12-6C](matter-2019-02-12-6c-174cfde5.md) `matter:2019-02-12-6C`
+- [matter:2019-02-26-6V](matter-2019-02-26-6v-17a03ffa.md) `matter:2019-02-26-6V`
+- [matter:2019-05-07-10B](matter-2019-05-07-10b-17789c11.md) `matter:2019-05-07-10B`
+- [matter:2019-06-18-6N](matter-2019-06-18-6n-17360f90.md) `matter:2019-06-18-6N`
+- [matter:2019-09-10-6D](matter-2019-09-10-6d-1741a9ce.md) `matter:2019-09-10-6D`
+- [matter:2020-02-04-6F](matter-2020-02-04-6f-1712abb2.md) `matter:2020-02-04-6F`
+- [matter:2020-09-01-6I](matter-2020-09-01-6i-17cef5b2.md) `matter:2020-09-01-6I`
+- [matter:2022-01-04-21-1423](matter-2022-01-04-21-1423-17b2a134.md) `matter:2022-01-04-21-1423`
+- [matter:2023-06-13-23-1059](matter-2023-06-13-23-1059-171973f3.md) `matter:2023-06-13-23-1059`
+- [matter:2023-08-22-23-1206-91bef559](matter-2023-08-22-23-1206-91bef559-17835c45.md) `matter:2023-08-22-23-1206-91bef559`
+- [Presentation of a proclamation to Arnulfo Solorio, named the 2022 Grower of the Year by the Napa Valley Grapegrowers.](matter-2022-06-07-22-1174-dbbaebfc-17bce293.md) `matter:2022-06-07-22-1174-dbbaebfc`
+- [Presentation of a Retirement Proclamation to Maria Caldwell, Juvenile Hall Counselor II, in recognition of 20 years of service.](matter-2018-09-11-4a-8b7b61c5-170f8e63.md) `matter:2018-09-11-4a-8b7b61c5`
+- [Treasurer-Tax Collector requests the adoption of a Resolution to update the authorized signers for the County Treasury Pool’s Local Agency Investment Fund accou](matter-2023-05-16-23-0802-1b2e7467-172c43e4.md) `matter:2023-05-16-23-0802-1b2e7467`
+- [| PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title: Napa County Fire Chief Closed session held. No reportable action.](matter-2018-10-16-15a-ec5b4350-175dc249.md) `matter:2018-10-16-15a-ec5b4350`

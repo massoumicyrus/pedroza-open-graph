@@ -1,0 +1,187 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "organization:golden-state-warriors",
+ "type": "organization",
+ "name": "Golden State Warriors",
+ "md": "graph/organization/b1/organization-golden-state-warriors-b15d9bb8.md",
+ "json": "graph/organization/b1/organization-golden-state-warriors-b15d9bb8.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/b1/organization-golden-state-warriors-b15d9bb8.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "organization:golden-state-warriors",
+  "kind": "organization",
+  "name": "Golden State Warriors",
+  "props": {
+   "appearances_stories": "3",
+   "props": {
+    "aliases": [],
+    "branch_ids": [
+     "B1-106"
+    ],
+    "degree_out": [
+     {
+      "name": "Joe Lacob",
+      "rel": "principal owner / CEO",
+      "source_url": "https://en.wikipedia.org/wiki/Joe_Lacob"
+     },
+     {
+      "name": "Peter Guber",
+      "rel": "co-owner",
+      "source_url": "https://en.wikipedia.org/wiki/Joe_Lacob"
+     }
+    ],
+    "interests": [
+     {
+      "description": "NBA franchise; ownership group led by Joe Lacob (principal owner/CEO) and Peter Guber bought the team in 2010 for $450M; parent entity Golden State Group; the group also owns the WNBA Golden State Valkyries; home arena Chase Center. No verbatim official-site URL was captured in search results, so none is recorded. The party's graph relevance is the Robin Baggett general-counsel edge (B1-106)",
+      "source_url": "https://en.wikipedia.org/wiki/Joe_Lacob"
+     }
+    ],
+    "links": [
+     {
+      "title": "Joe Lacob — Wikipedia (Warriors ownership record)",
+      "type": "other",
+      "url": "https://en.wikipedia.org/wiki/Joe_Lacob"
+     }
+    ],
+    "searches": [
+     "Golden State Warriors ownership Joe Lacob Peter Guber Golden State Group"
+    ],
+    "social_profiles": [],
+    "status": "expanded"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:99",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "co-owner": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Peter Guber",
+     "name": "Peter Guber",
+     "path": "graph/entity/peter-guber-61e758fa.json",
+     "edge_id": "edge:669d16dd9040fcdab8f6c9bfc0503fc4419d04dfd7907754dde7066ff91dfffe",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "principal owner / CEO": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "Joe Lacob",
+     "name": "Joe Lacob",
+     "path": "graph/entity/joe-lacob-1dbe80c8.json",
+     "edge_id": "edge:334685dca86f4ca15ecb140a89ac9bf496ff801a3b7df5ea286fa596035fdffb",
+     "evidence_status": "published-profile"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:F-S0135",
+     "name": "sos_entity_number",
+     "path": "graph/fact/a2/fact-f-s0135-a29ed8f4.json",
+     "edge_id": "edge:c883e18958961dfc22a0459fd066d635def4bc29bf3c3a8145110a05cdb50698",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0136",
+     "name": "sos_status",
+     "path": "graph/fact/01/fact-f-s0136-01e2f3f3.json",
+     "edge_id": "edge:d79ac053fb30eafee53dc74928e758f189824b7cadd2e0dd7d7e3ceb88664d63",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0137",
+     "name": "formation_date",
+     "path": "graph/fact/08/fact-f-s0137-08b188a6.json",
+     "edge_id": "edge:49d88cf6a99cccf1dc45a667b74404f25e5b6f00e7033a248f88624289953eaf",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0138",
+     "name": "principal_address",
+     "path": "graph/fact/90/fact-f-s0138-90fd4592.json",
+     "edge_id": "edge:00045e03928a63fa85b59085dc1e57b5abd4ac88eeeb86c9348d74a639be61cb",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:vm16-laneA-00024",
+     "name": "abc_license_search",
+     "path": "graph/fact/4e/fact-vm16-lanea-00024-4e2c74db.json",
+     "edge_id": "edge:365176c5680ff4c10c904c78e0424ec1695f3b1b28047884c4ce752cd83b637b",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "former_general_counsel_of (Baggett, before Alpha Omega)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:robin-baggett",
+     "name": "Robin Baggett",
+     "path": "graph/person/a4/person-robin-baggett-a4951f5c.json",
+     "edge_id": "edge:511059aca09b326dc1724c9b4a4ebb741c8068ecc3074a6bb3525241095c635b",
+     "evidence_status": "REPORTING"
+    }
+   ]
+  },
+  "general counsel, 1993–2001 (the B1-106 / B4-027 connection)": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:robin-baggett",
+     "name": "Robin Baggett",
+     "path": "graph/person/a4/person-robin-baggett-a4951f5c.json",
+     "edge_id": "edge:8b81c77dab07706db85bb05c6ece90e67025ec4e3afa047bb696de948bff1d3f",
+     "evidence_status": "published-profile"
+    }
+   ]
+  },
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:gsw-sports-llc",
+     "name": "Gsw Sports Llc",
+     "path": "graph/person/c2/person-gsw-sports-llc-c2bf2a6d.json",
+     "edge_id": "edge:cbcec53bce949ee5f08d6f01417d0c3198269cf2725b20decab238fb0e7f6bd4",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:c-t-corporation-system",
+     "name": "C T Corporation System",
+     "path": "graph/company/company-c-t-corporation-system-47a339b4.json",
+     "edge_id": "edge:2f24c7cfb576dcadc041df99a88746709af746e67145cd7aea513c1653df345e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

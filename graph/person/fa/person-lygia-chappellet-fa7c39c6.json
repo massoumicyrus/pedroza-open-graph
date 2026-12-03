@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:lygia-chappellet",
+ "type": "person",
+ "name": "Lygia Chappellet",
+ "md": "graph/person/fa/person-lygia-chappellet-fa7c39c6.md",
+ "json": "graph/person/fa/person-lygia-chappellet-fa7c39c6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/fa/person-lygia-chappellet-fa7c39c6.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:lygia-chappellet",
+  "kind": "person",
+  "name": "Lygia Chappellet",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9724",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:chappellet-winery",
+     "name": "Chappellet winery",
+     "path": "graph/company/company-chappellet-winery-e86804d4.json",
+     "edge_id": "edge:a0a830080794962b0d577a39cee9792583f6653bfbc0f5b48f0b9d2509f8575b",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00728",
+     "name": "officer_of",
+     "path": "graph/fact/73/fact-eppl-00728-734c018c.json",
+     "edge_id": "edge:b13a59ca0da8d97d2c1e86d2341f27bd685db64cb8b848dd04803ac62d085d35",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00729",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/88/fact-eppl-00729-888b5945.json",
+     "edge_id": "edge:cdba54ff333d1b8d963954272be96c83e48d71b468d5e49a42714e7d9fb3e5f4",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0595",
+     "name": "officer_of",
+     "path": "graph/fact/c4/fact-f-s0595-c42561d5.json",
+     "edge_id": "edge:7e2ceee99fe92f7baaac15018b45c8818ba711cf9ff7c1af0117096a2c099a99",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

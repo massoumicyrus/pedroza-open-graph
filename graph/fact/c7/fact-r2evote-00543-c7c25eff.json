@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00543",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/c7/fact-r2evote-00543-c7c25eff.md",
+ "json": "graph/fact/c7/fact-r2evote-00543-c7c25eff.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c7/fact-r2evote-00543-c7c25eff.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00543",
+  "name": "board_action_recorded",
+  "observed_at": "2016-06-14",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:14118",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "to tentatively approve the recommended total appropriations for Fiscal Year 2016-2017 and continue the public hearing to June 21, 2016 at 9:00 a.m.; motion passed",
+  "src": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=3355 | lane1-bos-2015-2016.jsonl date=2016-06-14 file=9F",
+  "subject": "matter:2016-06-14-9F",
+  "text": "to tentatively approve the recommended total appropriations for Fiscal Year 2016-2017 and continue the public hearing to June 21, 2016 at 9:00 a.m.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2016-06-14",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00543",
+   "object": "to tentatively approve the recommended total appropriations for Fiscal Year 2016-2017 and continue the public hearing to June 21, 2016 at 9:00 a.m.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=3355 | lane1-bos-2015-2016.jsonl date=2016-06-14 file=9F",
+   "subject": "matter:2016-06-14-9F"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2016-06-14-9F",
+     "name": "matter:2016-06-14-9F",
+     "path": "graph/matter/7a/matter-2016-06-14-9f-7a8a64e8.json",
+     "edge_id": "edge:98d6f78da5eec0931027d974664da712d1e4c383c7328bc738f95a239a5e880b",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

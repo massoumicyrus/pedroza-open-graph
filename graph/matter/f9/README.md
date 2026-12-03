@@ -1,0 +1,43 @@
+# matter, group f9
+
+39 objects.
+
+- [9:00 AM Recess to the Monticello Public Cemetery District (MPCD) special meeting (see MPCD Minutes).](matter-2018-01-09-9d-b290e140-f95b6b54.md) `matter:2018-01-09-9d-b290e140`
+- [9:20 AM](matter-2019-04-09-9c-35d92d09-f997f8b5.md) `matter:2019-04-09-9c-35d92d09`
+- [9:30 AM](matter-2019-08-20-9c-67c85c56-f968b308.md) `matter:2019-08-20-9c-67c85c56`
+- [9:30 AM Recess to the Napa County Housing Authority (NCHA) special meeting (see NCHA Minutes).](matter-2018-10-30-9c-a6d69a9c-f964b11e.md) `matter:2018-10-30-9c-a6d69a9c`
+- [Accept and file report on Space License Agreements and Lease Agreements executed by the County Executive Officer during the period January 1, 2024 through July ](matter-2024-08-06-24-1278-66fce05f-f9ed12dd.md) `matter:2024-08-06-24-1278-66fce05f`
+- [Additional Appropriations for Trancas Street Bridge Scour Repair Project](matter-2013-08-06-hist-9274-8ad313fd-f913c9e2.md) `matter:2013-08-06-hist-9274-8ad313fd`
+- [Auditor-Controller requests the acceptance of the internal audit quarterly monitoring report to the Napa County Housing Authority for the quarter ended March 31](matter-2022-06-07-22-1050-9698ebe2-f91ec26a.md) `matter:2022-06-07-22-1050-9698ebe2`
+- [Auditor-Controller requests the Board accept, and instruct the Clerk of the Board to file, the report for the property tax administrative fee cost allocation to](matter-2015-04-07-6q-3a2d73ce-f9c3a9ea.md) `matter:2015-04-07-6q-3a2d73ce`
+- [Chief Information Officer, Auditor-Controller and Director of Human Resources shall provide a status report regarding the implementation of Financial and Human ](matter-2023-06-27-23-0918-8c7a9284-f9fa2671.md) `matter:2023-06-27-23-0918-8c7a9284`
+- [Clerk of the Board requests the appointment of Cassidy Nolan to represent the position of At Large to the Napa County Veterans’ Commission with the term of offi](matter-2023-11-07-23-1816-f1c7ed6d-f96256aa.md) `matter:2023-11-07-23-1816-f1c7ed6d`
+- [Conference with Legal Counsel - Existing Litigation Conference with Legal Counsel; Existing Litigation (Gov. Code, § 54956.9, subd. (d)(1).) The Board of Direct](matter-2023-06-26-23-1201-914464b5-f9c398c9.md) `matter:2023-06-26-23-1201-914464b5`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign the following agreements in accordance with new](matter-2023-10-10-23-1279-d902628c-f90cae2f.md) `matter:2023-10-10-23-1279-d902628c`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Agreement No. 220103B Acceptance of a Real-time Allotment Awa](matter-2021-09-14-21-763-25900b7e-f9ecacb8.md) `matter:2021-09-14-21-763-25900b7e`
+- [Director of Human Resources and Assessor-Recorder-County Clerk request adoption of a Resolution amending the Departmental Allocation List for the Assessor-Recor](matter-2023-01-10-23-0011-f2af3a70-f9ca4984.md) `matter:2023-01-10-23-0011-f2af3a70`
+- [Director of Public Works requests adoption of a resolution authorizing Napa County to join and allow the inclusion of properties within unincorporated areas of ](matter-2015-09-22-6f-5e61eaa7-f9469c6e.md) `matter:2015-09-22-6f-5e61eaa7`
+- [Director of Public Works requests adoption of a resolution temporarily closing a portion of Silverado Trail from 7:00 A.M. to 11:00 A.M. on Sunday, April 17, 20](matter-2016-03-22-6h-2c38a2d7-f94a3b32.md) `matter:2016-03-22-6h-2c38a2d7`
+- [Director of Public Works requests revising the currently executed Contract for Construction for the "Spanish Flat Equipment Yard Repair Project", RDS 20-53, Nap](matter-2022-09-13-22-1677-4889e2b9-f939c5af.md) `matter:2022-09-13-22-1677-4889e2b9`
+- [Director of Public Works requests the following actions regarding on-call contracts providing construction testing inspection and management of various road pro](matter-2022-05-03-22-549-c890a680-f9454abe.md) `matter:2022-05-03-22-549-c890a680`
+- [Election of Officers for Calendar Year 2023: A. Board of Supervisors (Chair and Vice Chair) B. Napa County Groundwater Sustainability Agency (Chair and Vice Cha](matter-2023-01-03-22-2312-9693584f-f933e6ad.md) `matter:2023-01-03-22-2312-9693584f`
+- [Interim County Executive Officer requests reappointment of the following applicants to the Napa County Arts and Culture Advisory Committee: Jesse Petrick repres](matter-2022-11-08-22-1619-741f2cb5-f9e318e3.md) `matter:2022-11-08-22-1619-741f2cb5`
+- [matter:2016-02-09-9C](matter-2016-02-09-9c-f9514699.md) `matter:2016-02-09-9C`
+- [matter:2017-04-18-6D](matter-2017-04-18-6d-f90a3e83.md) `matter:2017-04-18-6D`
+- [matter:2017-05-09-6R](matter-2017-05-09-6r-f95ec0c4.md) `matter:2017-05-09-6R`
+- [matter:2017-09-12-6S](matter-2017-09-12-6s-f9f302c1.md) `matter:2017-09-12-6S`
+- [matter:2017-11-14-6h-13df8071](matter-2017-11-14-6h-13df8071-f9d55f57.md) `matter:2017-11-14-6h-13df8071`
+- [matter:2018-01-09-10F](matter-2018-01-09-10f-f94075cc.md) `matter:2018-01-09-10F`
+- [matter:2018-03-20-10D](matter-2018-03-20-10d-f9bafcf9.md) `matter:2018-03-20-10D`
+- [matter:2018-03-20-6A](matter-2018-03-20-6a-f9ed8624.md) `matter:2018-03-20-6A`
+- [matter:2018-06-12-9N](matter-2018-06-12-9n-f985744a.md) `matter:2018-06-12-9N`
+- [matter:2019-01-08-6H](matter-2019-01-08-6h-f9e706cf.md) `matter:2019-01-08-6H`
+- [matter:2019-07-23-6M](matter-2019-07-23-6m-f9b75585.md) `matter:2019-07-23-6M`
+- [matter:2019-09-10-6A](matter-2019-09-10-6a-f979c4a0.md) `matter:2019-09-10-6A`
+- [matter:2020-03-17-10A](matter-2020-03-17-10a-f98c0cca.md) `matter:2020-03-17-10A`
+- [Napa County Flood Control and Water Conservation Districts Board’s organization for 2023: Election of Officers (Chairperson and Vice-Chairperson).](matter-2023-01-10-22-2316-597ab311-f9c29cfe.md) `matter:2023-01-10-22-2316-597ab311`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957) Title:](matter-2015-04-21-15a-19777254-f9dd32a6.md) `matter:2015-04-21-15a-19777254`
+- [PUBLIC HEARING - Introduction of Ordinance Introduction and intention to adopt an Ordinance adopting local modifications of the 2022 edition of the California E](matter-2024-07-09-24-913-00b13ff8-f9e32b79.md) `matter:2024-07-09-24-913-00b13ff8`
+- [PUBLIC HEARING 2:00 PM - (Benjamin Ranch Winery) Consideration and possible action regarding an appeal filed by Michael Honig/Keep Rutherford Rural (Appellant) ](matter-2022-06-07-22-1195-6c5c98e5-f994ba0c.md) `matter:2022-06-07-22-1195-6c5c98e5`
+- [Public Notice Radius Code Amendment](matter-2013-09-03-hist-9279-1c0e5003-f9845a2c.md) `matter:2013-09-03-hist-9279-1c0e5003`
+- [Second reading and adoption of an ordinance adding a new Chapter 2.49 to establish an Assessment Appeals Board. ENVIRONMENTAL DETERMINATION: The proposed action](matter-2018-04-10-6dd-fe7f2140-f9628598.md) `matter:2018-04-10-6dd-fe7f2140`

@@ -1,0 +1,46 @@
+# matter, group 26
+
+42 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Meeting Minutes). Napa County – Board of Supervisors Meeting](matter-2018-12-04-9a-afa6ab44-262bf273.md) `matter:2018-12-04-9a-afa6ab44`
+- [Accept a donation in the amount of $50,000 from the Friends of the Napa Library and sign a letter of appreciation. (Fiscal Impact, $50,000 Revenue; Napa County ](matter-2024-10-29-24-1774-e07f9e65-260ffed5.md) `matter:2024-10-29-24-1774-e07f9e65`
+- [Acting Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2015-11-03-4b-ce00ba68-26cf6cd9.md) `matter:2015-11-03-4b-ce00ba68`
+- [Adopt a Resolution approving acceptance of grant funds from the California Coastal Conservancy for the Acquisition Phase of Napa River Estuary Acquisition Proje](matter-2024-01-16-23-2054-69a171c7-26687628.md) `matter:2024-01-16-23-2054-69a171c7`
+- [Approve recommendations for Tobacco Master Settlement Agreement (MSA) grant awards to support community health. (Fiscal Impact, $5,000,000 Expense; General Fund](matter-2024-06-04-24-947-7010804c-26570860.md) `matter:2024-06-04-24-947-7010804c`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceno, Director of Human Resources Employee Or](matter-2021-05-18-21-267-ed062ba0-26197600.md) `matter:2021-05-18-21-267-ed062ba0`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Potential initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 matter)](matter-2023-06-06-23-1007-e19f7ec2-263586a0.md) `matter:2023-06-06-23-1007-e19f7ec2`
+- [County Executive Officer requests adoption of a resolution allocating eight dollars ($8) from existing initial civil filing fees to fund the Dispute Resolution ](matter-2015-01-13-6f-6d23b954-26740709.md) `matter:2015-01-13-6f-6d23b954`
+- [County Executive Officer requests reappointment of Supervisor Dillon to serve on the Local Agency Formation Commission (LAFCO) as a regular member for a four-ye](matter-2022-04-05-22-657-183a4780-26f96f7c.md) `matter:2022-04-05-22-657-183a4780`
+- [County Fire Chief requests the following actions regarding the purchase of fire apparatus in the Yountville and Deer Park station subdivisions: 1. Approval of a](matter-2021-11-02-21-1165-f93e05e5-269f63c7.md) `matter:2021-11-02-21-1165-f93e05e5`
+- [Director of Health and Human Services Agency (HHSA) requests approval of and authorization for the Chair to sign Agreement No. 230092B with the Regents of the U](matter-2022-11-08-22-1988-b517051f-26883413.md) `matter:2022-11-08-22-1988-b517051f`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-04-05-6c-16dccb9b-264a6e78.md) `matter:2016-04-05-6c-16dccb9b`
+- [Director of Human Resources and Chief Information Officer request adoption of a Resolution amending the Departmental Allocation List for the Information Technol](matter-2023-01-24-23-0098-067ffe27-26e20488.md) `matter:2023-01-24-23-0098-067ffe27`
+- [Director of Human Resources and Director of Planning, Building, & Environmental Services request the adoption of a Resolution amending the Departmental Allocati](matter-2022-04-05-22-562-52f48a0a-2648471f.md) `matter:2022-04-05-22-562-52f48a0a`
+- [Director of Human Resources requests adoption of a resolution approving the Side Letter Roll Over Agreement to the Memoranda of Understanding (MOU) extending th](matter-2021-07-13-21-647-aadb3275-26a22b26.md) `matter:2021-07-13-21-647-aadb3275`
+- [Director of Library Services and Community Outreach requests approval of revised Yountville Library open hours.](matter-2016-07-12-6q-7065ff63-2687f4e1.md) `matter:2016-07-12-6q-7065ff63`
+- [Director of Library Services and Community Outreach requests the following regarding Lyngsoe Systems: 1. A waiver of competitive bidding requirements and sole s](matter-2022-07-26-22-1286-269805c2-26fd5dfb.md) `matter:2022-07-26-22-1286-269805c2`
+- [Director of Public Works requests the following actions regarding Silverado Trail at Yountville Crossroad Safety Improvements and Rumble Strips Project, RDS 14-](matter-2016-05-10-6r-2d5eb37d-2656a891.md) `matter:2016-05-10-6r-2d5eb37d`
+- [District Engineer requests the Governing Board confirm an emergency situation still exists due to damage caused by the 2020 LNU Lighting Complex Fire, requiring](matter-2021-11-01-21-047-b07fdab9-2679af4f.md) `matter:2021-11-01-21-047-b07fdab9`
+- [FUTURE AGENDA ITEMS DISCUSSION ITEM: Discussion of any items Board members wish to have addressed at a future meeting date.](matter-2023-02-06-23-0159-06f6bd56-2667a9ae.md) `matter:2023-02-06-23-0159-06f6bd56`
+- [matter:2015-10-20-10C](matter-2015-10-20-10c-268f6627.md) `matter:2015-10-20-10C`
+- [matter:2015-12-15-9F](matter-2015-12-15-9f-26c77447.md) `matter:2015-12-15-9F`
+- [matter:2017-01-10-6GG](matter-2017-01-10-6gg-2663900c.md) `matter:2017-01-10-6GG`
+- [matter:2017-01-31-6N](matter-2017-01-31-6n-268bebe9.md) `matter:2017-01-31-6N`
+- [matter:2017-06-20-6OO](matter-2017-06-20-6oo-26ec7d43.md) `matter:2017-06-20-6OO`
+- [matter:2017-12-19-6J](matter-2017-12-19-6j-26b9018c.md) `matter:2017-12-19-6J`
+- [matter:2018-04-10-6f-894d3b74](matter-2018-04-10-6f-894d3b74-2613c045.md) `matter:2018-04-10-6f-894d3b74`
+- [matter:2019-03-12-6A](matter-2019-03-12-6a-261a930c.md) `matter:2019-03-12-6A`
+- [matter:2019-10-15-6F](matter-2019-10-15-6f-26d70b37.md) `matter:2019-10-15-6F`
+- [matter:2020-03-10-6G](matter-2020-03-10-6g-26f8a1f1.md) `matter:2020-03-10-6G`
+- [matter:2021-05-04-21-131-3fb0d6fc](matter-2021-05-04-21-131-3fb0d6fc-2602deb0.md) `matter:2021-05-04-21-131-3fb0d6fc`
+- [matter:2021-09-28-21-855-db408b5b](matter-2021-09-28-21-855-db408b5b-2680a871.md) `matter:2021-09-28-21-855-db408b5b`
+- [matter:2022-01-25-22-10-5bbd02f1](matter-2022-01-25-22-10-5bbd02f1-26d27a9e.md) `matter:2022-01-25-22-10-5bbd02f1`
+- [matter:2022-06-21-22-1215-8e0084ff](matter-2022-06-21-22-1215-8e0084ff-26bf3481.md) `matter:2022-06-21-22-1215-8e0084ff`
+- [matter:2022-07-12-22-1326-3360d651](matter-2022-07-12-22-1326-3360d651-26cf6dc4.md) `matter:2022-07-12-22-1326-3360d651`
+- [matter:2022-12-06-](matter-2022-12-06-262de6cd.md) `matter:2022-12-06-`
+- [matter:2024-07-23-24-1260-a507af5b](matter-2024-07-23-24-1260-a507af5b-26c3986c.md) `matter:2024-07-23-24-1260-a507af5b`
+- [Proclamation "American Red Cross Month March 2013"](matter-2013-03-05-hist-8487-4872ba77-265974e0.md) `matter:2013-03-05-hist-8487-4872ba77`
+- [Program Management Services for Napa Renewable Resources Project,](matter-2014-12-02-hist-11610-4b9fd5a6-26436c2e.md) `matter:2014-12-02-hist-11610-4b9fd5a6`
+- [PUBLIC EMPLOYEE DISCIPLINE/DISMISSAL/RELEASE (Government Code Section 54954.5(e))](matter-2019-06-04-15a-90de58ec-26bf7e3a.md) `matter:2019-06-04-15a-90de58ec`
+- [Second Reading and Final Adoption of Ordinance Amending Council Compensation](matter-2014-04-15-hist-10407-132b8497-264a724d.md) `matter:2014-04-15-hist-10407-132b8497`
+- [Second Reading and Final Adoption Ordinance for Cottage Food Operations Zoning Amendment](matter-2013-05-21-hist-8802-6d3a6f2d-26347d91.md) `matter:2013-05-21-hist-8802-6d3a6f2d`

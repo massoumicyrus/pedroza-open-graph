@@ -1,0 +1,123 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:celani-thomas",
+ "type": "person",
+ "name": "Celani, Thomas",
+ "md": "graph/person/e8/person-celani-thomas-e8479f5d.md",
+ "json": "graph/person/e8/person-celani-thomas-e8479f5d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/e8/person-celani-thomas-e8479f5d.json",
+ "aliases": [
+  "donor:celani-thomas",
+  "donor:thomas-celani"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "person:celani-thomas",
+  "kind": "person",
+  "name": "Celani, Thomas",
+  "props": {
+   "city": "Bloomfield Hills",
+   "employer": "Celani Vineyards",
+   "merged_alias_ids": [
+    "donor:thomas-celani",
+    "donor:celani-thomas"
+   ],
+   "note": "County committee donor; printed forms: Celani, Thomas",
+   "occupation": "CEO",
+   "zip": "483020775"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:19013",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:da3baefa3aa59d9b42fab237fa85834d1afb4b834c334f1e7ff67f417e1cbad5",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:21baf3f3d13d7e4035e3de142d56f5f4d40eeec4e321f6b6247570ffe67d556b",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:a4a1bd21182dcea0164576bd86586a6fde68bc6c08599d67a8e0c4ae9b6f103c",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:AT01-F283",
+     "name": "alias_of",
+     "path": "graph/fact/4e/fact-at01-f283-4e85d020.json",
+     "edge_id": "edge:c76f697d6a22530aeb0c15a3440a163663c0843ca4068253235558c2035d5dca",
+     "evidence_status": "HIGH (same name, corpus-verified)"
+    },
+    {
+     "id": "fact:EPPL-01772",
+     "name": "role_or_description",
+     "path": "graph/fact/25/fact-eppl-01772-25a007d0.json",
+     "edge_id": "edge:11bf0b729cbfea5fe775b87e16b6fc8faf649497535e636f9939f3eecbac1f75",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:R2EMNY-00266",
+     "name": "contribution_as_filed",
+     "path": "graph/fact/89/fact-r2emny-00266-89acff1f.json",
+     "edge_id": "edge:7498cce46d1d5f1549682a24b8141c54f97bb57f2393f252d4580b0047e39d18",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:R2EMNY-00366",
+     "name": "contribution_as_filed",
+     "path": "graph/fact/04/fact-r2emny-00366-044a8443.json",
+     "edge_id": "edge:63dbd2616fe27f76598523fcc4b24633354e7b6b9b05df6b47ebd6a34741ecf3",
+     "evidence_status": "PRIMARY"
+    },
+    {
+     "id": "fact:sha256:6213414bcd51c85bc884c3fb3a483861f8853d9edeefc8decf699b2a7f507398",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/0f/fact-sha256-6213414bcd51c85bc884c3fb3a483861f8853d9edeefc8de-0ffd9027.json",
+     "edge_id": "edge:c5e375139882ce3ebf8df60c9b107648437d9385ee5bcf14abc68b4d0469b165",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

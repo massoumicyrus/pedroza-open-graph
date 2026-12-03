@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1772",
+ "type": "fact",
+ "name": "principal_address",
+ "md": "graph/fact/75/fact-eorg-1772-75c5eee6.md",
+ "json": "graph/fact/75/fact-eorg-1772-75c5eee6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/75/fact-eorg-1772-75c5eee6.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1772",
+  "name": "principal_address",
+  "observed_at": "",
+  "predicate": "principal_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6382",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "3003 OAK RD STE 500, WALNUT CREEK, CA, 94597-4541",
+  "src": "https://www.bizapedia.com/wreco.html | objects.jsonl id=org-wreco props.sos_* (match=FOUND)",
+  "subject": "org-wreco",
+  "text": "3003 OAK RD STE 500, WALNUT CREEK, CA, 94597-4541",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-1772",
+   "object": "3003 OAK RD STE 500, WALNUT CREEK, CA, 94597-4541",
+   "predicate": "principal_address",
+   "source": "https://www.bizapedia.com/wreco.html | objects.jsonl id=org-wreco props.sos_* (match=FOUND)",
+   "subject": "org-wreco"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org-wreco",
+     "name": "WRECO",
+     "path": "graph/organization/b0/org-wreco-b0408ac4.json",
+     "edge_id": "edge:648fb580efa1bf9c1791b7781743f34c38ff031d3cf2b2f33d9d4b31610af2b6",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

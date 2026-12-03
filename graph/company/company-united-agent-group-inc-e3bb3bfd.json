@@ -1,0 +1,61 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:united-agent-group-inc",
+ "type": "company",
+ "name": "United Agent Group Inc.",
+ "md": "graph/company/company-united-agent-group-inc-e3bb3bfd.md",
+ "json": "graph/company/company-united-agent-group-inc-e3bb3bfd.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-united-agent-group-inc-e3bb3bfd.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "company:united-agent-group-inc",
+  "kind": "company",
+  "name": "United Agent Group Inc.",
+  "props": {
+   "props": {
+    "role": "registered agent (corporate)",
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9680",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:zillow",
+     "name": "Zillow",
+     "path": "graph/company/company-zillow-7e792d47.json",
+     "edge_id": "edge:c69c50b0daf5f1be16b5b7aab5b2e8f91e157f064ee0fbc0afcfde320dc5ecf5",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:F-S0430",
+     "name": "registered_agent_of",
+     "path": "graph/fact/60/fact-f-s0430-60c14019.json",
+     "edge_id": "edge:110062740ade25d653f8629a6f0f9c8d4d7262d06e86d661a1bd5200d11152a6",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

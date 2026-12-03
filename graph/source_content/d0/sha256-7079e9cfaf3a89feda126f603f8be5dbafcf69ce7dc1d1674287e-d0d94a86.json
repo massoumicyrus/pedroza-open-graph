@@ -1,0 +1,65 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:7079e9cfaf3a89feda126f603f8be5dbafcf69ce7dc1d1674287e1a844d4a80a",
+ "type": "source_content",
+ "name": "Source content 7079e9cfaf3a",
+ "md": "graph/source_content/d0/sha256-7079e9cfaf3a89feda126f603f8be5dbafcf69ce7dc1d1674287e-d0d94a86.md",
+ "json": "graph/source_content/d0/sha256-7079e9cfaf3a89feda126f603f8be5dbafcf69ce7dc1d1674287e-d0d94a86.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/d0/sha256-7079e9cfaf3a89feda126f603f8be5dbafcf69ce7dc1d1674287e-d0d94a86.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:7079e9cfaf3a89feda126f603f8be5dbafcf69ce7dc1d1674287e1a844d4a80a",
+  "name": "Source content 7079e9cfaf3a",
+  "provenance": [
+   {
+    "locator": "content/sha256:7079e9cfaf3a89feda126f603f8be5dbafcf69ce7dc1d1674287e1a844d4a80a",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "custodian": "County Clerk / BOS",
+   "domain": "Decision universe",
+   "drafting_rule": "Existing electronic records; exact IDs/date windows; ask zero-cost existing format; avoid duplicate productions",
+   "id": "G005",
+   "overlap_with_filed": "",
+   "priority": "P2",
+   "record_class": "Closed-session public reporting",
+   "relation_gained": "decision→closed_session_outcome→beneficiary",
+   "scope": "Existing agendas and legally required public report-outs of reportable action; nonexempt final agreements",
+   "status": "Portal receipts and email sends",
+   "trigger": "Whole tenure; narrowed by decision IDs"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:28ce7b338a1233333dc021e42fccf4b19199b4699a0481d0ed5d3266ba57748f",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "acquisition:G005",
+     "name": "Closed-session public reporting",
+     "path": "graph/proposed_evidence_acquisition/acquisition-g005-2e56c373.json",
+     "edge_id": "edge:7375dc29db4ea985a6fc8bc7aedbaf80ec442adb61b917325a8be14199342ad3",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

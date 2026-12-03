@@ -1,0 +1,75 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:75c90fe5738f2dce",
+ "type": "fact",
+ "name": "HALL Wines legal identity",
+ "md": "graph/fact/b3/fact-75c90fe5738f2dce-b3837937.md",
+ "json": "graph/fact/b3/fact-75c90fe5738f2dce-b3837937.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b3/fact-75c90fe5738f2dce-b3837937.json",
+ "aliases": [
+  "fact:hall-wines:legal-identity:official"
+ ],
+ "record": {
+  "at": "2026-11-15T00:41:59.570Z",
+  "created_at": "2026-11-15T00:55:02.239Z",
+  "evidence_status": "verified_primary_source",
+  "id": "fact:75c90fe5738f2dce",
+  "name": "HALL Wines legal identity",
+  "observed_at": "2026-11-15T00:41:59.570Z",
+  "quote": "Hall Wines, LLC, dba HALL Wines",
+  "relations": [
+   {
+    "evidence": "https://hallwines.com/pages/hall-wines-terms-of-service",
+    "relation": "about",
+    "to": "company-hall-wines"
+   }
+  ],
+  "src": "https://hallwines.com/pages/hall-wines-terms-of-service",
+  "text": "HALL Wines identifies its legal operator as Hall Wines, LLC, doing business as HALL Wines.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-hall-wines",
+     "name": "Hall Wines",
+     "path": "graph/business/company-hall-wines-9271577d.json",
+     "edge_id": "edge:31fa9da85c71d7ee0bbf6ebf2cc98613c420a4169cd5bf018373b0540bf3014c",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:fefb8c96cb8b71bdba7c82a5f5b8ff4dd9ea9b9381798c0e01fd2e1f22ed689a",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:hall-wines-ownership",
+     "name": "HALL Wines and its owners",
+     "path": "graph/article/article-hall-wines-ownership-12aaabb7.json",
+     "edge_id": "edge:49107636c8f82a20f3ce1ee9f031fd7e7c55bb08b6c384324a2785ea349eac51",
+     "evidence_status": "verified_primary_source"
+    }
+   ]
+  }
+ }
+}

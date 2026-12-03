@@ -1,0 +1,102 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "article:murray-pearls-refund",
+ "type": "article",
+ "name": "The $2,500 Pearls refund appears on Pedroza’s campaign books",
+ "md": "graph/article/article-murray-pearls-refund-91085359.md",
+ "json": "graph/article/article-murray-pearls-refund-91085359.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/article/article-murray-pearls-refund-91085359.json",
+ "aliases": [],
+ "record": {
+  "canonical_url": "https://miscsubjects.com/a/murray-pearls-refund",
+  "created_at": "2026-11-16T06:15:15.379Z",
+  "fact_ids": [
+   "fact:murray:pearls-refund",
+   "fact:murray:2022-ad-package"
+  ],
+  "id": "article:murray-pearls-refund",
+  "kind": "article",
+  "name": "The $2,500 Pearls refund appears on Pedroza’s campaign books",
+  "provenance": [
+   {
+    "hash": "c6ff6ece7aed3fc30c7a779415a1ec1af5276adeb7a52de673d53171ea7e91a1",
+    "observed_at": "2026-11-16T06:15:15.204Z",
+    "source": "https://miscsubjects.com/a/murray-pearls-refund.json"
+   }
+  ],
+  "relations": [
+   {
+    "evidence": "https://miscsubjects.com/a/murray-pearls-refund",
+    "relation": "about",
+    "to": "ENT-PERSON-MICHAEL-ALAN-MURRAY"
+   },
+   {
+    "evidence": "https://miscsubjects.com/a/murray-pearls-refund",
+    "relation": "sourced_from",
+    "to": "fact:murray:pearls-refund"
+   },
+   {
+    "evidence": "https://miscsubjects.com/a/murray-pearls-refund",
+    "relation": "sourced_from",
+    "to": "fact:murray:2022-ad-package"
+   }
+  ],
+  "source_hash": "c6ff6ece7aed3fc30c7a779415a1ec1af5276adeb7a52de673d53171ea7e91a1",
+  "src": "https://miscsubjects.com/a/murray-pearls-refund.json",
+  "status": "published",
+  "summary": "A returned contribution connects the advertising reports to a later payment by the beneficiary committee.",
+  "title": "The $2,500 Pearls refund appears on Pedroza’s campaign books",
+  "type": "article",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-MICHAEL-ALAN-MURRAY",
+     "name": "Michael A. Murray",
+     "path": "graph/person/3a/ent-person-michael-alan-murray-3ad58db1.json",
+     "edge_id": "edge:966d3b2a362c5bc3c7447be7ba5d8e42a33b98c7156fb2f00b47e313b0568911",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:murray:2022-ad-package",
+     "name": "Matching committee reports show one $13,639.67 package of noncash advertising",
+     "path": "graph/fact/b2/fact-murray-2022-ad-package-b2ad262a.json",
+     "edge_id": "edge:a760c2e5dcc432a761b6eeed5cda6746a98a421fbdfdb551b41699ce8d832e4b",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "fact:murray:pearls-refund",
+     "name": "Pedroza’s campaign reported returning the Pearls Farm Labor contribution",
+     "path": "graph/fact/e9/fact-murray-pearls-refund-e9cc295b.json",
+     "edge_id": "edge:cd022fce0de4a1966914c68d1a536cf2f7680111413a69cf3d2f5b525e6a0532",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:5e23bbccb0e1619254eac2ebfe8276d7734bc7da37bfd6d0460c5bd7fce6c91a",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

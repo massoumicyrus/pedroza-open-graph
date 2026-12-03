@@ -1,0 +1,46 @@
+# matter, group bf
+
+42 objects.
+
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the Chair to sign the renewal of Revenue Agreement No.](matter-2015-06-02-6h-3f9ea723-bf47337e.md) `matter:2015-06-02-6h-3f9ea723`
+- [Amend the Classification Specification for the Class of Fire Battalion Chief](matter-2014-11-18-hist-11472-60c3c003-bf86c86d.md) `matter:2014-11-18-hist-11472-60c3c003`
+- [Amendment to Communications Site Lease Agreement](matter-2013-10-15-hist-9496-9954630f-bf81f46d.md) `matter:2013-10-15-hist-9496-9954630f`
+- [Appointment of Alejandra Mendieta-Bedolla to represent Interested Citizen Representing Victims on the Napa County Community Corrections Partnership (CCP) with t](matter-2024-02-06-24-199-7e6ac1df-bf817b14.md) `matter:2024-02-06-24-199-7e6ac1df`
+- [Approval of minutes from the August 6, 2024 regular meeting. (No Fiscal Impact)](matter-2024-08-20-24-930-1bafec35-bfbec432.md) `matter:2024-08-20-24-930-1bafec35`
+- [Commissioner Appreciation for Nadine Wade-Gravett](matter-2014-11-18-hist-11492-e2d1822b-bfe15aeb.md) `matter:2014-11-18-hist-11492-e2d1822b`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Initiation of litigation pursuant to Government Code Section 54956.9(d)(4): (1 Case)](matter-2021-12-07-21-1062-bbe47655-bf8a9e0a.md) `matter:2021-12-07-21-1062-bbe47655`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) . Property: 1435 North Oak Street, Calistoga, California Agency Negotiator: Elizabeth](matter-2018-01-23-15b-c8087547-bf014406.md) `matter:2018-01-23-15b-c8087547`
+- [County Executive Officer requests the following actions related to the Napa County Transportation and Planning Agency and the Napa Valley Transportation Authori](matter-2016-02-09-6p-624b0a28-bf849b03.md) `matter:2016-02-09-6p-624b0a28`
+- [Director of Health and Human Services requests approval of and authorization for the Mental Health Director to sign the following allowing for the release and r](matter-2016-09-20-6b-28228c37-bffa1f0e.md) `matter:2016-09-20-6b-28228c37`
+- [Director of Health and Human Services requests approval of the following actions the contractors to continue providing Prevention and Early Intervention (PEI) s](matter-2021-06-22-21-316-86d55485-bf53bca9.md) `matter:2021-06-22-21-316-86d55485`
+- [Director of Human Resources requests approval of the following Budget Transfers for Fiscal Year 2022-23 (4/5 vote required): 1. Increase appropriations in Emplo](matter-2023-06-27-23-1173-1ed22fac-bf519ef8.md) `matter:2023-06-27-23-1173-1ed22fac`
+- [Director of Human Resources requests the adoption of a Resolution correcting Schedule D, tied to Resolution No. 2021-80, by reclassifying a vacant Legal Secreta](matter-2021-08-10-21-747-089fb7e8-bf8681a4.md) `matter:2021-08-10-21-747-089fb7e8`
+- [Director of Library Services and Community Outreach requests the following regarding Fiscal Year 2022-2023 California Library Literacy Services (CLLS) allocatio](matter-2022-11-08-22-2005-2d396b96-bff37e30.md) `matter:2022-11-08-22-2005-2d396b96`
+- [Director of Public Works requests adoption of a resolution temporarily closing a portion of Duhig Road from 6:00 A.M. to 8:00 A.M. on Sunday, July 17, 2016, for](matter-2016-05-24-6cc-40b6dd8f-bf55af4a.md) `matter:2016-05-24-6cc-40b6dd8f`
+- [Director of Public Works requests approval of the following Budget Transfers for the project closures of the following Roads Capital Improvement Projects (Fund ](matter-2021-06-08-21-319-c4dbe19b-bfa1dad2.md) `matter:2021-06-08-21-319-c4dbe19b`
+- [Interim County Executive Officer requests the adoption of a Resolution designating certain emergency interim successors for each member of the Board of Supervis](matter-2023-07-18-23-1217-b0013101-bf9c3ad2.md) `matter:2023-07-18-23-1217-b0013101`
+- [matter:2013-11-05-hist-9614-16494378](matter-2013-11-05-hist-9614-16494378-bf6eb3ab.md) `matter:2013-11-05-hist-9614-16494378`
+- [matter:2017-03-21-6BB](matter-2017-03-21-6bb-bf0f5119.md) `matter:2017-03-21-6BB`
+- [matter:2017-07-11-6N](matter-2017-07-11-6n-bfc26c54.md) `matter:2017-07-11-6N`
+- [matter:2017-08-15-9C](matter-2017-08-15-9c-bf694059.md) `matter:2017-08-15-9C`
+- [matter:2018-06-05-6R](matter-2018-06-05-6r-bf2fa7c2.md) `matter:2018-06-05-6R`
+- [matter:2019-02-26-6H](matter-2019-02-26-6h-bf1466bb.md) `matter:2019-02-26-6H`
+- [matter:2019-12-10-6N](matter-2019-12-10-6n-bf01cd25.md) `matter:2019-12-10-6N`
+- [matter:2021-06-22-21-495-6d3dec58](matter-2021-06-22-21-495-6d3dec58-bf621eec.md) `matter:2021-06-22-21-495-6d3dec58`
+- [matter:2021-07-13-21-437-e8cde3a3](matter-2021-07-13-21-437-e8cde3a3-bf8c3f82.md) `matter:2021-07-13-21-437-e8cde3a3`
+- [matter:2021-10-05-21-676-2e5e9362](matter-2021-10-05-21-676-2e5e9362-bf68aea8.md) `matter:2021-10-05-21-676-2e5e9362`
+- [matter:2022-05-17-22-970-9f731fe0](matter-2022-05-17-22-970-9f731fe0-bf1c8180.md) `matter:2022-05-17-22-970-9f731fe0`
+- [matter:2023-01-10-22-2199-b61c7dcc](matter-2023-01-10-22-2199-b61c7dcc-bf646dfe.md) `matter:2023-01-10-22-2199-b61c7dcc`
+- [matter:2023-01-24-23-0004-09bd0722](matter-2023-01-24-23-0004-09bd0722-bf69cdfe.md) `matter:2023-01-24-23-0004-09bd0722`
+- [matter:2023-03-28-23-0494-b91c4117](matter-2023-03-28-23-0494-b91c4117-bf9b09a5.md) `matter:2023-03-28-23-0494-b91c4117`
+- [matter:2024-02-27-24-315-2cd4f759](matter-2024-02-27-24-315-2cd4f759-bfb83eba.md) `matter:2024-02-27-24-315-2cd4f759`
+- [matter:2024-05-21-24-587-a0ce8d81](matter-2024-05-21-24-587-a0ce8d81-bf430f47.md) `matter:2024-05-21-24-587-a0ce8d81`
+- [Presentation of a Proclamation to Bill Carter, Mental Health Director, and Juanita Peña, Napa Citizens for Mental Health, declaring May 2016 as "Mental Health A](matter-2016-05-10-4a-3813b14a-bf384c76.md) `matter:2016-05-10-4a-3813b14a`
+- [Presentation of a proclamation to Malia Schilling, Events & Outreach Manager for Save the Bay, declaring October 1, 2016, and every first Saturday of October th](matter-2016-09-20-4b-87998dcb-bf084c40.md) `matter:2016-09-20-4b-87998dcb`
+- [Proclamation "iWALK Napa County"](matter-2014-05-06-hist-10466-4883a1a0-bf456f68.md) `matter:2014-05-06-hist-10466-4883a1a0`
+- [PUBLIC HEARING - Introduction of Ordinance Introduction and intention to adopt an Ordinance adopting local modifications of the 2022 edition of the California E](matter-2024-04-09-24-369-ec011a60-bf98b008.md) `matter:2024-04-09-24-369-ec011a60`
+- [PUBLIC HEARING 2:00 PM - Fiscal Year 2024-25 Silverado Community Services District (SCSD) Budget Conduct a Public Hearing to consider testimony on the Fiscal Ye](matter-2024-06-11-24-631-eb6c9ac7-bfa58855.md) `matter:2024-06-11-24-631-eb6c9ac7`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes District Manager requests the Board of Directors conduct the first reading and intention to adopt an ordinance to Provide Inf](matter-2021-09-28-21-675-21fd0364-bf7d02dc.md) `matter:2021-09-28-21-675-21fd0364`
+- [Recess to the Napa County Flood Protection and Watershed Improvement Authority (NCFPWIA) special meeting (See NCFPWIA Minutes).](matter-2016-10-04-9b-bec40990-bf5faa96.md) `matter:2016-10-04-9b-bec40990`
+- [SET MATTER 1:45 PM Director of Planning, Building and Environmental Services requests adoption of a Resolution to amend the Bylaws of the Napa County Groundwate](matter-2022-06-21-22-1290-4a9d8807-bf2fd050.md) `matter:2022-06-21-22-1290-4a9d8807`
+- [SET MATTER 9:15 AM Napa County Child Abuse Prevention Council (CAPC) to present an annual report for 2023 on the status of children and families in the communit](matter-2023-04-18-23-0476-21e6e065-bf52c1d0.md) `matter:2023-04-18-23-0476-21e6e065`

@@ -1,0 +1,45 @@
+# matter, group f6
+
+41 objects.
+
+- [1:30 PM](matter-2019-09-17-9d-652e09cd-f6d2c10e.md) `matter:2019-09-17-9d-652e09cd`
+- [2013 Annual Report and Budget for the Napa Parking & Business Improvement Area 1, Zone 2; Schedule Public Hearing to Levy Taxes](matter-2013-05-21-hist-8785-ba76c32a-f65cba43.md) `matter:2013-05-21-hist-8785-ba76c32a`
+- [Adopt a Resolution authorizing an amendment to loan documents with Our Town St. Helena, waiving the application fee and loan modification fee and allow funds fr](matter-2024-12-03-24-2010-8775d219-f6e3c9d7.md) `matter:2024-12-03-24-2010-8775d219`
+- [Adopt two Resolutions accepting funds from the Wildlife Conservation Board (WCB) and the Environmental Protection Agency (EPA) and authorize the District Manage](matter-2024-05-14-24-679-8fa03bf3-f68a44a5.md) `matter:2024-05-14-24-679-8fa03bf3`
+- [Amendment 15 to Agreement 1482 with Napa County Flood Control and Water Conservation District (NCFCWCD 1573)](matter-2013-10-15-hist-9497-5b2578cc-f6727d8f.md) `matter:2013-10-15-hist-9497-5b2578cc`
+- [Annual Report on Development Impact Fees for Fiscal Year 2013](matter-2014-01-21-hist-9931-267cd728-f64fcde7.md) `matter:2014-01-21-hist-9931-267cd728`
+- [Approval of minutes from the February 27, 2024 regular meeting. (No Fiscal Impact)](matter-2024-03-12-24-397-392a8ea9-f6baa183.md) `matter:2024-03-12-24-397-392a8ea9`
+- [Approve the 2025 Napa County State and Federal Legislative & Regulatory Platform. (No Fiscal Impact)](matter-2024-12-03-24-1910-b512a6ec-f6ad2290.md) `matter:2024-12-03-24-1910-b512a6ec`
+- [Award of Construction Contract for Drainage Improvements Project “ White Cliff Circle, Meadowbrook Drive, Twin Oaks Drive and Quail Court](matter-2013-03-05-hist-8488-6809b252-f6d9554e.md) `matter:2013-03-05-hist-8488-6809b252`
+- [Budget Appropriations for the Storm Drain Improvement Project at Second and Juarez Streets and the Spruce Street Drainage Channel Headwall Project](matter-2013-12-03-hist-9894-0481369c-f6aa2c63.md) `matter:2013-12-03-hist-9894-0481369c`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9(d)(1)) Name of Case: 3030 Airport Road, LLC vs. County of Napa et. al., Nap](matter-2021-07-20-21-695-6a7e267d-f6e58296.md) `matter:2021-07-20-21-695-6a7e267d`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code section 54956.9(d)(1)) Name of case: Napa County v. Mt. Veeder Property LLC, et al. Napa Co](matter-2023-02-28-23-0340-f2409bee-f6e94f6f.md) `matter:2023-02-28-23-0340-f2409bee`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2019-06-04-15b-62e81048-f622ffa5.md) `matter:2019-06-04-15b-62e81048`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Lake Berryessa - Berryessa Point Agency Negotiator: Minh C. Tran, County Ex](matter-2022-04-05-22-692-102464de-f69debf6.md) `matter:2022-04-05-22-692-102464de`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2022-06-21-x-8d9cc902-f6c5af2e.md) `matter:2022-06-21-x-8d9cc902`
+- [County Executive Officer will provide a report on pending future agenda items and seek direction from the Board for each item.](matter-2019-12-17-10d-3e79efcc-f63b3954.md) `matter:2019-12-17-10d-3e79efcc`
+- [County Executive Officer will provide an update on the impacts on County revenue due to the COVID-19 crisis and request direction from the Board.](matter-2020-09-22-10b-3984e466-f6ce58e4.md) `matter:2020-09-22-10b-3984e466`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Renewal Agreement No. 190019B with M. Susan Haun, MA doing bu](matter-2022-01-11-21-1390-89147773-f6e241c0.md) `matter:2022-01-11-21-1390-89147773`
+- [Director of Housing and Homeless Services requests adoption of a resolution consenting to, adopting, and ratifying the terms and conditions relating to the 2020](matter-2020-11-10-6s-139d1223-f61f16ee.md) `matter:2020-11-10-6s-139d1223`
+- [Director of Human Resources and Sheriff request the adoption of a resolution amending the Departmental Allocation List for the Sheriff’s Office, as follows, eff](matter-2021-05-04-21-135-ef669f3e-f63f04f7.md) `matter:2021-05-04-21-135-ef669f3e`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-03-08-6i-f0449184-f6257930.md) `matter:2016-03-08-6i-f0449184`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-04-19-6r-1b323424-f673d495.md) `matter:2016-04-19-6r-1b323424`
+- [Director of Public Works requests approval of the following actions (4/5 vote required): 1 . Creation of a new Capital Improvement Project (CIP) Program within ](matter-2018-04-10-6r-ea3f233e-f61c82e4.md) `matter:2018-04-10-6r-ea3f233e`
+- [matter:2015-04-07-10A](matter-2015-04-07-10a-f6ea6d0b.md) `matter:2015-04-07-10A`
+- [matter:2015-08-11-6r-183bb928](matter-2015-08-11-6r-183bb928-f6ca45b0.md) `matter:2015-08-11-6r-183bb928`
+- [matter:2016-01-05-10A](matter-2016-01-05-10a-f6ba1534.md) `matter:2016-01-05-10A`
+- [matter:2016-07-11-9A](matter-2016-07-11-9a-f64661ae.md) `matter:2016-07-11-9A`
+- [matter:2017-08-01-11A](matter-2017-08-01-11a-f65a2745.md) `matter:2017-08-01-11A`
+- [matter:2017-09-12-6G](matter-2017-09-12-6g-f6db4c70.md) `matter:2017-09-12-6G`
+- [matter:2018-04-24-6K](matter-2018-04-24-6k-f661d9a0.md) `matter:2018-04-24-6K`
+- [matter:2018-11-13-6L](matter-2018-11-13-6l-f6a2c668.md) `matter:2018-11-13-6L`
+- [matter:2019-04-09-6L](matter-2019-04-09-6l-f6523d84.md) `matter:2019-04-09-6L`
+- [matter:2019-07-09-6DD](matter-2019-07-09-6dd-f6d86f34.md) `matter:2019-07-09-6DD`
+- [matter:2021-06-08-21-395-57ec08fb](matter-2021-06-08-21-395-57ec08fb-f6b45c9e.md) `matter:2021-06-08-21-395-57ec08fb`
+- [matter:2023-02-07-23-0176-6a381d0c](matter-2023-02-07-23-0176-6a381d0c-f6a72e21.md) `matter:2023-02-07-23-0176-6a381d0c`
+- [matter:2023-12-19-23-2012-252065a3](matter-2023-12-19-23-2012-252065a3-f62442cd.md) `matter:2023-12-19-23-2012-252065a3`
+- [Napa Valley Corporate Park Landscape and Lighting Assessment District, Fiscal Year 2014-2015](matter-2014-05-20-hist-10316-8c2c2f3c-f6f81562.md) `matter:2014-05-20-hist-10316-8c2c2f3c`
+- [Presentation of a proclamation to Humberto Izquierdo, Assistant Agricultural Commissioner, declaring October 24th as Food Day in Napa County. Presented proclama](matter-2015-10-20-4b-c256bcc5-f68e94c9.md) `matter:2015-10-20-4b-c256bcc5`
+- [Presentation of a proclamation to Jon Gjestvang, Chief Information Officer, declaring October 2016 as “Cyber Security Awareness Month” in Napa County. Presented](matter-2016-10-04-4b-fc5effb0-f6c601fc.md) `matter:2016-10-04-4b-fc5effb0`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2016-09-20-9e-6823fb37-f6eb6263.md) `matter:2016-09-20-9e-6823fb37`
+- [SET MATTER 10:30 AM Interim County Executive Officer requests the Board of Supervisors receive annual reports from the County’s State and Federal Advocates.](matter-2022-12-13-22-1483-3386d753-f62218c4.md) `matter:2022-12-13-22-1483-3386d753`

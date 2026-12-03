@@ -1,0 +1,44 @@
+# matter, group f1
+
+40 objects.
+
+- [Accept grant funding from the California Department of Health Care Services (DHCS) and approve a Budget Amendment, for the term April 1, 2024, through submissio](matter-2024-06-11-23-2044-a1782cb4-f17da08b.md) `matter:2024-06-11-23-2044-a1782cb4`
+- [Appointment of Jimmy T. Kontras to represent Regular Member on the Napa County Dangerous Animal Hearing Panel with term of office to commence immediately and ex](matter-2024-08-20-24-1366-cb2a0f70-f13bbb05.md) `matter:2024-08-20-24-1366-cb2a0f70`
+- [CONFERENCE WITH LABOR NEGOTIATOR (Government Code Section 54957.6)](matter-2019-08-27-15a-2150987e-f14e8e30.md) `matter:2019-08-27-15a-2150987e`
+- [County Executive Officer requests approval of and authorization for the](matter-2016-12-20-6ee-24dce902-f145cab7.md) `matter:2016-12-20-6ee-24dce902`
+- [Director of Housing and Homeless Services requests approval to increase appropriations in Housing and Homeless Services Subdivision (Fund 2030, Subdivision 2030](matter-2022-02-08-22-282-a60c8e04-f1b18122.md) `matter:2022-02-08-22-282-a60c8e04`
+- [Director of Library Services and Community Outreach requests the Board accept, and instruct the Clerk of the Board to file, a report of donations in the amount ](matter-2016-04-19-6o-f9a8b50f-f111c9f7.md) `matter:2016-04-19-6o-f9a8b50f`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-07-12-6w-5dcf7900-f107f771.md) `matter:2016-07-12-6w-5dcf7900`
+- [Director of Public Works requests the following actions: 1. Award of the contract for the Napa River Oakville Crossroad to Oak Knoll Avenue Restoration Project ](matter-2021-05-04-21-179-1e59f2cc-f1c4f262.md) `matter:2021-05-04-21-179-1e59f2cc`
+- [District Attorney and Auditor-Controller request the Board accept and instruct the Clerk of the Board to file the Audit Reports for the Napa County District Att](matter-2020-11-10-6a-1afa5067-f1a93385.md) `matter:2020-11-10-6a-1afa5067`
+- [District Attorney requests approval of and authorization for the Chair to sign a Certification of Assurance of Compliance document that authorizes the District ](matter-2023-06-06-23-0960-ed3a6d2e-f1417894.md) `matter:2023-06-06-23-0960-ed3a6d2e`
+- [MANAGER'S REPORT DISCUSSION AND POSSIBLE ACTION: Manager to provide an update on the status of current activities and obtain Board direction on a process for us](matter-2022-10-17-22-1901-420f7a9e-f1c356cb.md) `matter:2022-10-17-22-1901-420f7a9e`
+- [matter:2015-05-05-6c-4690a8ac](matter-2015-05-05-6c-4690a8ac-f1e93458.md) `matter:2015-05-05-6c-4690a8ac`
+- [matter:2015-05-12-6c-44824741](matter-2015-05-12-6c-44824741-f10ff0d4.md) `matter:2015-05-12-6c-44824741`
+- [matter:2015-06-02-6a-c8b4732a](matter-2015-06-02-6a-c8b4732a-f193aed4.md) `matter:2015-06-02-6a-c8b4732a`
+- [matter:2017-04-18-6M](matter-2017-04-18-6m-f1733cf3.md) `matter:2017-04-18-6M`
+- [matter:2017-10-06-6F](matter-2017-10-06-6f-f13a1103.md) `matter:2017-10-06-6F`
+- [matter:2017-11-21-6H](matter-2017-11-21-6h-f11db993.md) `matter:2017-11-21-6H`
+- [matter:2017-12-19-6E](matter-2017-12-19-6e-f135e85a.md) `matter:2017-12-19-6E`
+- [matter:2018-03-20-6K](matter-2018-03-20-6k-f18fba4c.md) `matter:2018-03-20-6K`
+- [matter:2018-07-10-9D](matter-2018-07-10-9d-f1a8589f.md) `matter:2018-07-10-9D`
+- [matter:2019-06-04-6X](matter-2019-06-04-6x-f1e0cec5.md) `matter:2019-06-04-6X`
+- [matter:2019-11-19-3A](matter-2019-11-19-3a-f15d67bc.md) `matter:2019-11-19-3A`
+- [matter:2020-01-14-6M](matter-2020-01-14-6m-f1a7c01f.md) `matter:2020-01-14-6M`
+- [matter:2020-03-24-6O](matter-2020-03-24-6o-f1d83df2.md) `matter:2020-03-24-6O`
+- [matter:2020-05-19-10a-7b17894c](matter-2020-05-19-10a-7b17894c-f156d7f2.md) `matter:2020-05-19-10a-7b17894c`
+- [matter:2020-06-16-6C](matter-2020-06-16-6c-f1807366.md) `matter:2020-06-16-6C`
+- [matter:2020-07-28-6C](matter-2020-07-28-6c-f1c0fb1f.md) `matter:2020-07-28-6C`
+- [matter:2020-09-22-6J](matter-2020-09-22-6j-f19b9be1.md) `matter:2020-09-22-6J`
+- [matter:2020-10-01-6A](matter-2020-10-01-6a-f101aad1.md) `matter:2020-10-01-6A`
+- [matter:2021-12-14-21-1240-d35b7154](matter-2021-12-14-21-1240-d35b7154-f10005fa.md) `matter:2021-12-14-21-1240-d35b7154`
+- [matter:2023-04-04-23-0436](matter-2023-04-04-23-0436-f132c7a7.md) `matter:2023-04-04-23-0436`
+- [matter:2023-07-18-23-0283-97e4fb1d](matter-2023-07-18-23-0283-97e4fb1d-f1ee5dda.md) `matter:2023-07-18-23-0283-97e4fb1d`
+- [matter:2023-11-28-23-1739-bdce3afa](matter-2023-11-28-23-1739-bdce3afa-f12b0cf5.md) `matter:2023-11-28-23-1739-bdce3afa`
+- [matter:2024-05-21-24-870-be6d8292](matter-2024-05-21-24-870-be6d8292-f1eece78.md) `matter:2024-05-21-24-870-be6d8292`
+- [matter:2024-08-20-24-1252-d4605e42](matter-2024-08-20-24-1252-d4605e42-f1398a19.md) `matter:2024-08-20-24-1252-d4605e42`
+- [Presentation of a Proclamation recognizing September 2022 as “Preparedness Month” in Napa County.](matter-2022-09-27-22-1813-39796f9e-f183cc73.md) `matter:2022-09-27-22-1813-39796f9e`
+- [Priority Development Area Planning Grant Application](matter-2013-07-23-hist-9192-3e0e7e97-f1da413a.md) `matter:2013-07-23-hist-9192-3e0e7e97`
+- [PUBLIC EMPLOYEE APPOINTMENT (Government Code Section 54957(b)(1)) Title: Director of Child Support Services](matter-2023-11-28-23-1882-c0781547-f17149b1.md) `matter:2023-11-28-23-1882-c0781547`
+- [Receive a presentation from Kara Vernor, Executive Director of the Napa County Bicycle Coalition, about updates in connectivity for bike and pedestrian infrastr](matter-2024-09-24-24-1481-5ad92240-f1eac32f.md) `matter:2024-09-24-24-1481-5ad92240`
+- [Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (See NBRID Minutes).](matter-2015-09-15-9c-408bef4b-f12d735d.md) `matter:2015-09-15-9c-408bef4b`

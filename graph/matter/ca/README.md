@@ -1,0 +1,50 @@
+# matter, group ca
+
+46 objects.
+
+- [10:30 AM Presentation of recognitions relating to the 2017 Napa Fire Complex. Presented proclamations.](matter-2017-11-21-9f-4972d082-ca37f296.md) `matter:2017-11-21-9f-4972d082`
+- [10:45 AM](matter-2019-07-23-9d-1922a983-ca4e0145.md) `matter:2019-07-23-9d-1922a983`
+- [Auditor-Controller requests the adoption of a resolution establishing the fiscal year 2015-2016 appropriation limit and estimated revenue subject to the limit f](matter-2015-09-22-6j-6038763f-ca5bdd35.md) `matter:2015-09-22-6j-6038763f`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code section 54956.9(d)(2). (1 Case)](matter-2022-07-15-22-1429-fbd4f77c-ca7dc695.md) `matter:2022-07-15-22-1429-fbd4f77c`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9) Name of case: John and Judy Ahmann, as individuals and Trustees of the Ahm](matter-2017-09-12-15a-b9b027f0-cae80e0e.md) `matter:2017-09-12-15a-b9b027f0`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8) Property: Napa County Fairgrounds, Calistoga, California (APNs 011-140-006, 011- . 14](matter-2018-10-09-15a-a2a88b44-ca5606bc.md) `matter:2018-10-09-15a-a2a88b44`
+- [County Executive Officer requests the Board of Supervisors receive a demonstration of the Granicus VoteCast system which provides the ability to electronically ](matter-2022-03-01-22-402-488697f2-ca5674f5.md) `matter:2022-03-01-22-402-488697f2`
+- [County Executive Officer requests two (2) reappointments to the Napa County Measure A Financial Oversight Committee of Peter Murphy representing the City of St.](matter-2015-09-15-6ff-b84076a8-ca39b4df.md) `matter:2015-09-15-6ff-b84076a8`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-12-20-6i-fac8d12c-ca4cf3ea.md) `matter:2016-12-20-6i-fac8d12c`
+- [Director of Human Resources and Chief Probation Officer request the adoption of a resolution amending the Departmental Allocation List for the Probation Departm](matter-2016-11-08-6x-7bd832a0-ca60e53f.md) `matter:2016-11-08-6x-7bd832a0`
+- [Director of Human Resources and Director of Corrections request adoption of a Resolution amending the Departmental Allocation List for the Napa County Departmen](matter-2022-04-19-22-732-535644d8-ca2d7d15.md) `matter:2022-04-19-22-732-535644d8`
+- [Director of Human Resources and District Attorney request adoption of a Resolution amending the Departmental Allocation List for the District Attorney’s Office,](matter-2021-12-07-21-1339-81f8cb17-cae2cf56.md) `matter:2021-12-07-21-1339-81f8cb17`
+- [Director of Library Services and Community Outreach requests authorization to accept the final distribution of the Kunasek Estate’s bequest to the Napa County L](matter-2015-06-23-6q-aacfbdf2-ca2f02cf.md) `matter:2015-06-23-6q-aacfbdf2`
+- [Director of Napa County In-Home Supportive Services Public Authority requests adoption of a resolution authorizing the submission of a packet to California Depa](matter-2018-10-16-6d-5a22093d-caccd577.md) `matter:2018-10-16-6d-5a22093d`
+- [Director of Planning Building and Environmental Services (PBES) requests direction on the adoption of an ordinance regarding remote wineries. Director of Planni](matter-2018-09-25-10b-00daa8e0-ca0676dc.md) `matter:2018-09-25-10b-00daa8e0`
+- [Director of Public Works requests acceptance of a donation in the amount of $1,070 from Pet Food Express to the Napa County Animal Shelter and approval for the](matter-2016-03-22-6i-af2a1f95-cabdf346.md) `matter:2016-03-22-6i-af2a1f95`
+- [Director of Public Works requests adoption of a resolution temporarily closing a portion of Silverado Trail, from the Calistoga Mineral Water Works to 3479 Silv](matter-2018-04-10-6u-9ea6e322-ca933ccc.md) `matter:2018-04-10-6u-9ea6e322`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-05-10-6j-1bbf3e67-ca951f9e.md) `matter:2016-05-10-6j-1bbf3e67`
+- [Director of Public Works requests approval of plans and specifications for the "Napa County Staff Secure Facility Project," PW 17-100, authorization to advertis](matter-2016-12-06-6g-ec90623b-ca66e050.md) `matter:2016-12-06-6g-ec90623b`
+- [Director of Public Works requests the following actions related to the Airport Runway and Airport Geographic Information System (AGIS) Projects: 1. Approval of ](matter-2016-08-30-6l-7d03410f-ca6ba562.md) `matter:2016-08-30-6l-7d03410f`
+- [Director of Public Works requests the following regarding the Chiles Pope Valley Bridge Replacement Project, RDS 15-23 for a total of $400,160: 1. Approval of a](matter-2022-03-22-22-360-6e24c3a5-ca3e4d11.md) `matter:2022-03-22-22-360-6e24c3a5`
+- [Interim County Executive Officer and Clerk of the Board request appointment/reappointment to the following boards of the Association of Bay Area Governments (AB](matter-2023-05-02-23-0724-a9a722e2-ca6b90c2.md) `matter:2023-05-02-23-0724-a9a722e2`
+- [matter:2015-02-10-11B](matter-2015-02-10-11b-ca8a856e.md) `matter:2015-02-10-11B`
+- [matter:2016-05-10-9E](matter-2016-05-10-9e-ca767a43.md) `matter:2016-05-10-9E`
+- [matter:2016-06-21-9B](matter-2016-06-21-9b-ca69cc05.md) `matter:2016-06-21-9B`
+- [matter:2017-06-06-6L](matter-2017-06-06-6l-cad72efd.md) `matter:2017-06-06-6L`
+- [matter:2017-09-26-6S](matter-2017-09-26-6s-ca5ac621.md) `matter:2017-09-26-6S`
+- [matter:2017-09-26-6W](matter-2017-09-26-6w-ca19f76b.md) `matter:2017-09-26-6W`
+- [matter:2017-10-24-6J](matter-2017-10-24-6j-ca736383.md) `matter:2017-10-24-6J`
+- [matter:2018-01-09-6Q](matter-2018-01-09-6q-ca600ce4.md) `matter:2018-01-09-6Q`
+- [matter:2018-05-08-6L](matter-2018-05-08-6l-ca8160e2.md) `matter:2018-05-08-6L`
+- [matter:2018-08-14-6N](matter-2018-08-14-6n-ca294821.md) `matter:2018-08-14-6N`
+- [matter:2018-09-25-6H](matter-2018-09-25-6h-ca4dc6be.md) `matter:2018-09-25-6H`
+- [matter:2018-12-18-6k-19d33462](matter-2018-12-18-6k-19d33462-ca35999d.md) `matter:2018-12-18-6k-19d33462`
+- [matter:2019-11-12-6F](matter-2019-11-12-6f-ca993a3d.md) `matter:2019-11-12-6F`
+- [matter:2020-02-11-6Z](matter-2020-02-11-6z-ca4224ff.md) `matter:2020-02-11-6Z`
+- [matter:2020-03-24-6I](matter-2020-03-24-6i-cae3f557.md) `matter:2020-03-24-6I`
+- [matter:2020-10-20-6N](matter-2020-10-20-6n-ca17636f.md) `matter:2020-10-20-6N`
+- [matter:2020-12-08-6Y](matter-2020-12-08-6y-ca935ba4.md) `matter:2020-12-08-6Y`
+- [matter:2021-06-08-21-160-1b9e985a](matter-2021-06-08-21-160-1b9e985a-ca21b40e.md) `matter:2021-06-08-21-160-1b9e985a`
+- [matter:2021-06-22-21-245-398fe6fd](matter-2021-06-22-21-245-398fe6fd-cae3d3ec.md) `matter:2021-06-22-21-245-398fe6fd`
+- [matter:2022-07-12-22-1254-d6d36418](matter-2022-07-12-22-1254-d6d36418-cac43903.md) `matter:2022-07-12-22-1254-d6d36418`
+- [Potential Napa River Dredging Special Financing District Formation](matter-2014-05-20-hist-10328-385dc50d-cad08d7c.md) `matter:2014-05-20-hist-10328-385dc50d`
+- [Present a proclamation recognizing January 2024 as “6th Annual Positive Parenting Awareness Month” in Napa County.](matter-2024-01-09-24-44-4b15e513-caa61f35.md) `matter:2024-01-09-24-44-4b15e513`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) meeting (See NCFCWCD Minutes).](matter-2015-06-16-9n-5067c7b9-ca8eee27.md) `matter:2015-06-16-9n-5067c7b9`
+- [Report on Actions Taken Regarding Properties in Foreclosure and Release of Option to Purchase](matter-2012-12-04-hist-8132-4cac0a68-cae30037.md) `matter:2012-12-04-hist-8132-4cac0a68`

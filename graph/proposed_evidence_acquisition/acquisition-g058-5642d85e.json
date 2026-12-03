@@ -1,0 +1,100 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G058",
+ "type": "proposed_evidence_acquisition",
+ "name": "Market comparables and appraisals",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g058-5642d85e.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g058-5642d85e.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g058-5642d85e.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County finance",
+  "domain": "Scarcity comparators",
+  "id": "acquisition:G058",
+  "name": "Market comparables and appraisals",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:c14acb0a2ab2df171088cad9625cb5cfba0c1a02cd42432779415274fa2b16cb",
+  "provenance": [
+   {
+    "locator": "acquisitions/G058",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends | Specific comparables require lease or award IDs",
+  "success_not_inferred": true,
+  "title": "Market comparables and appraisals",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G058"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1574",
+     "name": "Airport operator executed agreements, amendments and payment terms",
+     "path": "graph/public_records_request/request-napa-county-26-1574-4b99fe54.json",
+     "edge_id": "edge:f2cdd707ae34b59f1b0383c118e20a9e7e8f58399b3502686dda306d1f6bbe70",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:73903d8dcee0334af0156e55c1a0e91e665c24771f6661bebf99966709de002e",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:c14acb0a2ab2df171088cad9625cb5cfba0c1a02cd42432779415274fa2b16cb",
+     "name": "Source content c14acb0a2ab2",
+     "path": "graph/source_content/88/sha256-c14acb0a2ab2df171088cad9625cb5cfba0c1a02cd42432779415-885d9dc1.json",
+     "edge_id": "edge:d763f3fcf8f09cbc73a5f6214e5a74bc4aa115d20599286a3649ae705bf5bb5c",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-05",
+     "name": "City discretionary benefits, recipient and payment indexes, 2012–2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-05-8e6eddeb.json",
+     "edge_id": "edge:8c9ff9e748071281d95a54b1da4454b0cbb88a0245d93da3a0a72f2bf24edb80",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:faa:PX-18",
+     "name": "Napa County Airport APC federal grants and FBO compliance",
+     "path": "graph/public_records_request/request-faa-px-18-ec665666.json",
+     "edge_id": "edge:7235c1777658aa7aa47e4ee8452314dd03a3787bb741a7f0d380a13ee26340de",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1587",
+     "name": "County award, payment, entitlement and fee registers, 2015–2024",
+     "path": "graph/public_records_request/request-napa-county-26-1587-21c04083.json",
+     "edge_id": "edge:fcbd4a6d0734553dd9dafc26998c51cd71d91ef214be6dcc14d2151f2f032022",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

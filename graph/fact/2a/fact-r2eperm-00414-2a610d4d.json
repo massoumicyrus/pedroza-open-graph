@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00414",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/2a/fact-r2eperm-00414-2a610d4d.md",
+ "json": "graph/fact/2a/fact-r2eperm-00414-2a610d4d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/2a/fact-r2eperm-00414-2a610d4d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00414",
+  "name": "calag_site_latest_record",
+  "observed_at": "2025-07-01",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13062",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 9B-3 NEWTON VINEYARD LLC; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2025; status Revised; version 10; effective 2025-07-01; expiry 2025-12-31; reported size 93 ACRES; geometry calc_acres 108.74907266; crop GRAPE, WINE; location 255 MADRONA AVENUE; permit_num_site_id 28005019B-3; pk_permit 1261519; pk_site_id 14043459; version rows in service for this site: 25",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='9B-3' (latest of 25 version rows, live fetch 2026-11-16)",
+  "subject": "site:9B-3-NEWTON-VINEYARD-LLC",
+  "text": "site 9B-3 NEWTON VINEYARD LLC; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2025; status Revised; version 10; effective 2025-07-01; expiry 2025-12-31; reported size 93 ACRES; geometry calc_acres 108.74907266; crop GRAPE, WINE; location 255 MADRONA AVENUE; permit_num_site_id 28005019B-3; pk_permit 1261519; pk_site_id 14043459; version rows in service for this site: 25",
+  "type": "fact",
+  "value": {
+   "date": "2025-07-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00414",
+   "object": "site 9B-3 NEWTON VINEYARD LLC; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2025; status Revised; version 10; effective 2025-07-01; expiry 2025-12-31; reported size 93 ACRES; geometry calc_acres 108.74907266; crop GRAPE, WINE; location 255 MADRONA AVENUE; permit_num_site_id 28005019B-3; pk_permit 1261519; pk_site_id 14043459; version rows in service for this site: 25",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='9B-3' (latest of 25 version rows, live fetch 2026-11-16)",
+   "subject": "site:9B-3-NEWTON-VINEYARD-LLC"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:9B-3-NEWTON-VINEYARD-LLC",
+     "name": "site:9B-3-NEWTON-VINEYARD-LLC",
+     "path": "graph/site/site-9b-3-newton-vineyard-llc-4e494d29.json",
+     "edge_id": "edge:64aa6ec661100127a51691cc6e5c7a6e3c5398eebd64f4a654a63ee86ffa54cc",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,119 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2017-04-18-6b-701c454d",
+ "type": "matter",
+ "name": "matter:2017-04-18-6b-701c454d",
+ "md": "graph/matter/1e/matter-2017-04-18-6b-701c454d-1ec8c56a.md",
+ "json": "graph/matter/1e/matter-2017-04-18-6b-701c454d-1ec8c56a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/1e/matter-2017-04-18-6b-701c454d-1ec8c56a.json",
+ "aliases": [
+  "matter:2017-04-18-6B"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2017-04-18-6b-701c454d",
+  "kind": "matter",
+  "name": "matter:2017-04-18-6b-701c454d",
+  "props": {
+   "body": "lane2-bos-2017-2018.jsonl",
+   "date": "2017-04-18",
+   "file": "6B",
+   "merged_alias_ids": [
+    "matter:2017-04-18-6B"
+   ],
+   "source_url": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=42227"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:8177",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "benefited_from": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "org:california",
+     "name": "California",
+     "path": "graph/organization/84/org-california-8421a4ae.json",
+     "edge_id": "edge:b4a9fed632dd47483a486e249e57dc4a74b1326666ac2eb753627085395db077",
+     "evidence_status": "title-extracted"
+    },
+    {
+     "id": "person:the-california-institute",
+     "name": "The California Institute",
+     "path": "graph/person/77/person-the-california-institute-776515e2.json",
+     "edge_id": "edge:f77628aaaf61fd67cfd3003d2f26c3300b3d8ba060922f80748b3f5849b0882c",
+     "evidence_status": "title-extracted"
+    }
+   ]
+  },
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:f3a7424dc26a361be1a859463c7cb5844692190d3fad191590716fab40197ee2",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-01146",
+     "name": "board_action_recorded",
+     "path": "graph/fact/7f/fact-r2evote-01146-7f3af817.json",
+     "edge_id": "edge:f6ed758bbc0050bdb7c740c7d464df01c7f33729694874180e589cece3040167",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-01147",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/be/fact-r2evote-01147-be08e068.json",
+     "edge_id": "edge:25f688d17ad8f87ea20af87a7e127632e1a43d29a0bc0acecb975f0f2511aa65",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:db0241dd755fa927fdc0d02256b8d54412240e1e2e74b8c5079df4525cec3226",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:1d8ec93c29685dc598536d37935cad717b064be1a852f7c45708545d3557c41f",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ }
+}

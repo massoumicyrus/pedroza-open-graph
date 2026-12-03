@@ -1,0 +1,58 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "organization:mtc.ca.gov",
+ "type": "organization",
+ "name": "Metropolitan Transportation Commission",
+ "md": "graph/organization/19/organization-mtc-ca-gov-1903417f.md",
+ "json": "graph/organization/19/organization-mtc-ca-gov-1903417f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/19/organization-mtc-ca-gov-1903417f.json",
+ "aliases": [],
+ "record": {
+  "id": "organization:mtc.ca.gov",
+  "name": "Metropolitan Transportation Commission",
+  "provenance": [
+   {
+    "source_id": "source:mtc:2021-chair"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:2a17c69457d896c28b589ac29f947f1833208b98ce964156133c8db428e2d7da",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "office_of": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "role:mtc-chair",
+     "name": "MTC Chair",
+     "path": "graph/public_office/role-mtc-chair-99bfba93.json",
+     "edge_id": "edge:d92b612f925c1c0d5d377d6c744b1a67a51ac664638ab8f3077ca06328a2171e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "role:mtc-member",
+     "name": "MTC representative for Napa County and its cities",
+     "path": "graph/public_office/role-mtc-member-17b46fc7.json",
+     "edge_id": "edge:9046524ffaef46e3feeac92f0b0e3dc72b797b8d265ed40dca8ff28e48fc61a8",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

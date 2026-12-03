@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPPL-01273",
+ "type": "fact",
+ "name": "affiliation_via_edge",
+ "md": "graph/fact/5c/fact-eppl-01273-5ca7a5bf.md",
+ "json": "graph/fact/5c/fact-eppl-01273-5ca7a5bf.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/5c/fact-eppl-01273-5ca7a5bf.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:EPPL-01273",
+  "name": "affiliation_via_edge",
+  "observed_at": "",
+  "predicate": "affiliation_via_edge",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:9634",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "officer_of -> Coleman Environmental Engineering, Inc. (Upper Lake)",
+  "src": "SRC-GRAPH-EDGES | edges.jsonl src=person:kenna-l-o-morrow rel=officer_of dst=company-coleman-environmental-engineering",
+  "subject": "person:kenna-l-o-morrow",
+  "text": "officer_of -> Coleman Environmental Engineering, Inc. (Upper Lake)",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "SOURCED",
+   "id": "EPPL-01273",
+   "object": "officer_of -> Coleman Environmental Engineering, Inc. (Upper Lake)",
+   "predicate": "affiliation_via_edge",
+   "source": "SRC-GRAPH-EDGES | edges.jsonl src=person:kenna-l-o-morrow rel=officer_of dst=company-coleman-environmental-engineering",
+   "subject": "person:kenna-l-o-morrow"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:kenna-l-o-morrow",
+     "name": "Kenna L.O. Morrow",
+     "path": "graph/person/83/person-kenna-l-o-morrow-83d22a87.json",
+     "edge_id": "edge:edd62c24de885fe39122c9fd1149c63ae322fdfce74c7805000e33d70e9bf8df",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

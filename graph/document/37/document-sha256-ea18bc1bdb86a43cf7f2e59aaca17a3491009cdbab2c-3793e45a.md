@@ -1,0 +1,134 @@
+# Official AgendaNet response ea18bc1bdb86
+
+`document:sha256:ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c5fa04ec1fe07915bb237` · type `document` · [JSON](document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.json)
+
+## Record
+
+- **id**: document:sha256:ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c5fa04ec1fe07915bb237
+- **type**: document
+- **title**: Official AgendaNet response ea18bc1bdb86
+- **src**: https://app.napacounty.gov/AgendaNetSearch?handler=Search
+- **observed_at**: 2026-11-16T11:40:47.795Z
+- **original_bytes**: `85486`
+- **original_sha256**: ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c5fa04ec1fe07915bb237
+- **provenance**: 
+
+```json
+[
+ {
+  "capture_file": "/var/lib/misc-sheets/napa-agendanet-napasan-queries-20261116.jsonl",
+  "capture_line": 35,
+  "observed_at": "2026-11-16T11:40:47.795Z",
+  "query_capture_id": "source_observation:agendanet:NAPASAN:capture:c192fb4bfd2bad5ae8fff1b9",
+  "sha256": "ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c5fa04ec1fe07915bb237",
+  "source_url": "https://app.napacounty.gov/AgendaNetSearch?handler=Search"
+ }
+]
+```
+
+- **retrieval_state**: verified_original_bytes
+- **source_system**: AgendaNet
+- **source_url**: https://app.napacounty.gov/AgendaNetSearch?handler=Search
+- **visibility**: public
+
+## Links in (other → this)
+
+**sourced_from** (96)
+
+- [Napa Sanitation District historical AgendaNet index](../d6/document-agendanet-napasan-inventory-2026-11-16-d63f62d6.md) `document:agendanet:NAPASAN:inventory:2026-11-16`
+- [AgendaNet query capture NAPASAN 2026-11-16T11:40:47.795Z](../../_sheets/unknown-b23a6a84.md#row-source_observation:agendanet:NAPASAN:capture:c192fb4bfd2bad5ae8fff1b9) `source_observation:agendanet:NAPASAN:capture:c192fb4bfd2bad5ae8fff1b9`
+- [Accept Completion of the Aeration Basin Diffusers, Instrumentation and Controls Project (CIP 15713)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:27000) `source_observation:agendanet:NAPASAN:item:27000`
+- [Concur with CEQA Determination, Set Bond Amount, and Authorize Execution of Improvement Agreement for the Harvest Village Subdivision](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:28014) `source_observation:agendanet:NAPASAN:item:28014`
+- [Concur with CEQA Determination, Set Bond Amount and Authorize Execution of Agreements for the Warren Street Parcel Map](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:28261) `source_observation:agendanet:NAPASAN:item:28261`
+- [Receive General Manager's Report for February, 2017.](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:28289) `source_observation:agendanet:NAPASAN:item:28289`
+- [Receive and file the Quarterly Report and Priority Project Status for January, February, March 2017](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:28373) `source_observation:agendanet:NAPASAN:item:28373`
+- [Award Construction Contract for the Soscol/Sousa Trunk Rehabilitation Project (CIP 17705)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:28392) `source_observation:agendanet:NAPASAN:item:28392`
+- [Award Task Order for Headworks Equipment Replacement Project (CIP 17726) Design Services](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:28457) `source_observation:agendanet:NAPASAN:item:28457`
+- [Award Construction Contract for the MST Recycled Water Expansion Project (CIP 16722)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:28641) `source_observation:agendanet:NAPASAN:item:28641`
+- [Approve Minutes ](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:28867) `source_observation:agendanet:NAPASAN:item:28867`
+- [Approve Minutes ](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:28868) `source_observation:agendanet:NAPASAN:item:28868`
+- [Strategic Planning Workshop](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:28916) `source_observation:agendanet:NAPASAN:item:28916`
+- [Approve Minutes ](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:28991) `source_observation:agendanet:NAPASAN:item:28991`
+- [Receive a Presentation on the Proposed FY 2017/18 Operating Budget](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29015) `source_observation:agendanet:NAPASAN:item:29015`
+- [Consideration of Proposed FY 2017/18 Capital Project Appropriation Request and Update of FY 2017/18 to FY 2026/27 Ten-Year Capital Improvement Plan](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29016) `source_observation:agendanet:NAPASAN:item:29016`
+- [Adoption of FY 2017/18 Operating and Capital Budgets](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29017) `source_observation:agendanet:NAPASAN:item:29017`
+- [Receive Presentation from Staff on Updates to the Sanitary Sewer and Recycled Water Standards](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29118) `source_observation:agendanet:NAPASAN:item:29118`
+- [Approve Changes to Administrative Services Records Retention Policy](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29150) `source_observation:agendanet:NAPASAN:item:29150`
+- [Approve Minutes ](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29155) `source_observation:agendanet:NAPASAN:item:29155`
+- [Approve Minutes ](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29156) `source_observation:agendanet:NAPASAN:item:29156`
+- [Approve NapaSan's Strategic Plan Update](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29272) `source_observation:agendanet:NAPASAN:item:29272`
+- [Accept Completion of the Stationary Gas Detectors - Phase II Project (CIP 17722)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29278) `source_observation:agendanet:NAPASAN:item:29278`
+- [Public Employee Performance Evaluation - General Manager](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29304) `source_observation:agendanet:NAPASAN:item:29304`
+- [Public Employee Performance Evaluation - General Manager](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29305) `source_observation:agendanet:NAPASAN:item:29305`
+- [Receive General Manager's Report for March, 2017.](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29343) `source_observation:agendanet:NAPASAN:item:29343`
+- [Receive General Manager's Report for April, 2017.](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29344) `source_observation:agendanet:NAPASAN:item:29344`
+- [Receive County of Napa Voucher Register Dated 2/14/17 through 2/27/17](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29345) `source_observation:agendanet:NAPASAN:item:29345`
+- [Receive County of Napa Voucher Register Dated 2/28/17 through 3/20/17](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29346) `source_observation:agendanet:NAPASAN:item:29346`
+- [Receive County of Napa Voucher Register Dated 3/21/17 through 4/3/17](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29347) `source_observation:agendanet:NAPASAN:item:29347`
+- [Receive County of Napa Voucher Register Dated 4/4/17 through 4/17/17.](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29348) `source_observation:agendanet:NAPASAN:item:29348`
+- [Receive County of Napa Voucher Register Dated 4/18/17 through 5/1/17.](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29349) `source_observation:agendanet:NAPASAN:item:29349`
+- [Receive County of Napa Voucher Register Dated 5/2/17 through 5/22/17.](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29350) `source_observation:agendanet:NAPASAN:item:29350`
+- [Receive County of Napa Voucher Register Dated 5/23/17 through 6/5/17.](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29351) `source_observation:agendanet:NAPASAN:item:29351`
+- [Concur with CEQA Determination, Set Bond Amount and Authorize Execution of Agreements for Napa Creek Condominiums](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29418) `source_observation:agendanet:NAPASAN:item:29418`
+- [Approve Amendment to Reimbursement Agreement with Napa County for MST Pipeline Extension Project](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29421) `source_observation:agendanet:NAPASAN:item:29421`
+- [Approve Minutes ](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29452) `source_observation:agendanet:NAPASAN:item:29452`
+- [Approve Minutes ](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29453) `source_observation:agendanet:NAPASAN:item:29453`
+- [Receive Presentation from Staff on Interagency Project Forecasting Tool](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29494) `source_observation:agendanet:NAPASAN:item:29494`
+- [Authorize Senior Accountant to Travel to Denver, Colorado for the Government Finance Officers Association 111th Annual Conference](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29516) `source_observation:agendanet:NAPASAN:item:29516`
+- [Receive Presentation from Staff on Collection System Rehabilitation - Future Projects](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29518) `source_observation:agendanet:NAPASAN:item:29518`
+- [North Bay Watershed Association (3/03/17)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29528) `source_observation:agendanet:NAPASAN:item:29528`
+- [Personnel Committee Meeting (3/09/17)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29531) `source_observation:agendanet:NAPASAN:item:29531`
+- [Authorize Napa County ITS Agreement Amendment for FY 2017-18](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29532) `source_observation:agendanet:NAPASAN:item:29532`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29584) `source_observation:agendanet:NAPASAN:item:29584`
+- [Receive Presentation from Rolando Herrera of Mi Sueno Winery](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29585) `source_observation:agendanet:NAPASAN:item:29585`
+- [Cancel Regular Meeting on July 5, 2017](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29586) `source_observation:agendanet:NAPASAN:item:29586`
+- [Award Task Order for the Soscol/Sousa Trunk Rehabilitation Project (CIP 17705) Construction Management and Inspection Services](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29610) `source_observation:agendanet:NAPASAN:item:29610`
+- [Award Task Order for the MST Recycled Water Expansion Project (CIP 16722) Construction Management and Inspection Services](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29611) `source_observation:agendanet:NAPASAN:item:29611`
+- [Award Task Order for the MST Recycled Water Expansion Project (CIP 16722) Engineering Services During Construction](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29612) `source_observation:agendanet:NAPASAN:item:29612`
+- [North Bay Watershed Association (4/07/17)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29617) `source_observation:agendanet:NAPASAN:item:29617`
+- [Conference with Legal Counsel - Aniticipated Litigation](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29626) `source_observation:agendanet:NAPASAN:item:29626`
+- [Authorize Purchasing Agent to Execute Agreements for Solar Energy Project](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29641) `source_observation:agendanet:NAPASAN:item:29641`
+- [Conference with Legal Counsel - Aniticipated Litigation](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29647) `source_observation:agendanet:NAPASAN:item:29647`
+- [NBWRA Board Meeting (3/27/17)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29660) `source_observation:agendanet:NAPASAN:item:29660`
+- [Finance Committee meetings (4/07/17)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29661) `source_observation:agendanet:NAPASAN:item:29661`
+- [Adopt Resolution Fixing a Fair and Equitable Capacity Charge for Eligible Buildings with Existing Permitted Industrial Users](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29672) `source_observation:agendanet:NAPASAN:item:29672`
+- [Receive Presentation on Asset Management Plan](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29715) `source_observation:agendanet:NAPASAN:item:29715`
+- [Concur with CEQA Determination, Set Bond Amount, and Authorize Execution of Improvement Agreement for the Napa Park Homes Community Building](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29777) `source_observation:agendanet:NAPASAN:item:29777`
+- [Authorize Travel to Chicago for the Water Environment Federation Annual Technical Exhibition and Conference](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29785) `source_observation:agendanet:NAPASAN:item:29785`
+- [Approve Sewer Service Charge Refund - 3175 California Blvd.](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29791) `source_observation:agendanet:NAPASAN:item:29791`
+- [Award Contract for the 2017 Sanitary Sewer Manhole Adjustment Project, Phase VI (CIP 13702)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29830) `source_observation:agendanet:NAPASAN:item:29830`
+- [Indemnification Agreement - Napa Park Homes](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29844) `source_observation:agendanet:NAPASAN:item:29844`
+- [Approve NapaSan's Strategic Plan Update](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29845) `source_observation:agendanet:NAPASAN:item:29845`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29847) `source_observation:agendanet:NAPASAN:item:29847`
+- [CONFERENCE WITH LABOR NEGOTIATORS](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29848) `source_observation:agendanet:NAPASAN:item:29848`
+- [Conference with Legal Counsel - Aniticipated Litigation](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29849) `source_observation:agendanet:NAPASAN:item:29849`
+- [Long Term Planning Committee meeting (04/21/17)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29850) `source_observation:agendanet:NAPASAN:item:29850`
+- [Approve Industrial User Permit and Agreement for Payment of Past Sewer Service Charges with Gustavo Wine](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29869) `source_observation:agendanet:NAPASAN:item:29869`
+- [Receive Presentation from Staff on Chloride Levels](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29893) `source_observation:agendanet:NAPASAN:item:29893`
+- [Adopt Resolution Directing Preparation and Filing of Written Report to Collect Sewer Service Charges on the Tax Roll for FY 2017-18](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29904) `source_observation:agendanet:NAPASAN:item:29904`
+- [Approve Project and Concur with Staff's CEQA Determination for the 2017 Manhole Adjustment Project (CIP 13702)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29917) `source_observation:agendanet:NAPASAN:item:29917`
+- [North Bay Watershed Association (6/02/17)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29919) `source_observation:agendanet:NAPASAN:item:29919`
+- [NBWRA Board Meeting (5/22/17)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29920) `source_observation:agendanet:NAPASAN:item:29920`
+- [Approve the 12kV Improvements Project (CIP 16714) and Concur with CEQA Determination](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29925) `source_observation:agendanet:NAPASAN:item:29925`
+- [Cancel Regular Meeting on August 2, 2017](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29936) `source_observation:agendanet:NAPASAN:item:29936`
+- [Adopt Resolution Fixing a Fair and Equitable Capacity Charge for Eligible Buildings with Existing Permitted Industrial Users](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29978) `source_observation:agendanet:NAPASAN:item:29978`
+- [Concur with CEQA Determination, Set Bond Amount, and Authorize Execution of Improvement Agreement for the Gasser Drive Extension Project](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29985) `source_observation:agendanet:NAPASAN:item:29985`
+- [Provide Direction to Staff on Accessory Dwelling Units Policy](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29990) `source_observation:agendanet:NAPASAN:item:29990`
+- [Recognize Awards from California Water Environment Association (CWEA): Steven Chavis' Award for Operator of the Year 2016, and NapaSan's Award for Second Place ](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:29998) `source_observation:agendanet:NAPASAN:item:29998`
+- [Conference with Legal Counsel - Aniticipated Litigation](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30001) `source_observation:agendanet:NAPASAN:item:30001`
+- [Approve the Project and Authorize the General Manager to Issue Notice Inviting Bids for the Upper Lateral Rehabilitation - Basin L (Pilot #2) (CIP 17702)](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30003) `source_observation:agendanet:NAPASAN:item:30003`
+- [Approve the Project, concur with CEQA determination, and Authorize the General Manager to Issue Notice Inviting Bids for the Manhole Rehabilitation - Basin H Pr](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30004) `source_observation:agendanet:NAPASAN:item:30004`
+- [CONFERENCE WITH LABOR NEGOTIATORS](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30121) `source_observation:agendanet:NAPASAN:item:30121`
+- [Presentation on Scholarship Recipients](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30122) `source_observation:agendanet:NAPASAN:item:30122`
+- [Accept for Maintenance and Operation - Gasser Drive Extension Sewer Trunk Main Replacement](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30149) `source_observation:agendanet:NAPASAN:item:30149`
+- [Provide Direction on Assessment Ballot Measure for Farmworker Housing and Provide Authorization](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30159) `source_observation:agendanet:NAPASAN:item:30159`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30160) `source_observation:agendanet:NAPASAN:item:30160`
+- [Provide Direction to Staff on Accessory Dwelling Units Policy](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30206) `source_observation:agendanet:NAPASAN:item:30206`
+- [Authorize Travel for Human Resources Officer/Clerk of the Board to San Antonio, Texas for the annual IPMA/HR International Training Conference & Expo](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30215) `source_observation:agendanet:NAPASAN:item:30215`
+- [Consider CASA Conference Attendance](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30227) `source_observation:agendanet:NAPASAN:item:30227`
+- [Adopt Proclamation Honoring Frank Ziliotto for His Service to the District](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30237) `source_observation:agendanet:NAPASAN:item:30237`
+- [Present Proclamation to Frank Ziliotto Recognizing his Dedicated Service to the Napa Sanitation District](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30238) `source_observation:agendanet:NAPASAN:item:30238`
+- [Introduction of New Operations Supervisor, Daniel Fritz](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30239) `source_observation:agendanet:NAPASAN:item:30239`
+- [Approve Industrial User Permit and Agreement for Payment of Past Sewer Service Charges with Mi Sueno Winery](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30274) `source_observation:agendanet:NAPASAN:item:30274`
+- [CONFERENCE WITH LABOR NEGOTIATORS](../../_sheets/document-sha256-ea18bc1bdb86a43cf7f2e59aaca17a3491009cdbab2c-3793e45a.md#row-source_observation:agendanet:NAPASAN:item:30279) `source_observation:agendanet:NAPASAN:item:30279`
+

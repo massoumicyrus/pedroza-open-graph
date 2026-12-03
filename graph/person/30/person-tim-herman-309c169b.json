@@ -1,0 +1,81 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:tim-herman",
+ "type": "person",
+ "name": "Tim Herman",
+ "md": "graph/person/30/person-tim-herman-309c169b.md",
+ "json": "graph/person/30/person-tim-herman-309c169b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/30/person-tim-herman-309c169b.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:tim-herman",
+  "kind": "person",
+  "name": "Tim Herman",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9886",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "member_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:uptown-theatre-llc",
+     "name": "Uptown Theatre, LLC",
+     "path": "graph/organization/7c/org-uptown-theatre-llc-7cefbf6a.json",
+     "edge_id": "edge:a194a532bd9ff47fe8b6e6cea6d33e649d621801c7c8648db86db64f31a0f37e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-01070",
+     "name": "member_of",
+     "path": "graph/fact/1a/fact-eppl-01070-1a9e5d23.json",
+     "edge_id": "edge:8a1e29cd309dacbe7f204b39ec180094541eb5ed7f1151fd19388ea14711aa1c",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-01071",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/29/fact-eppl-01071-291c2395.json",
+     "edge_id": "edge:a012245b63687ac23578c55ceaacfc6d07eed0717664e9b514ba7549019b03e7",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1221",
+     "name": "member_of",
+     "path": "graph/fact/bc/fact-f-s1221-bc85b3be.json",
+     "edge_id": "edge:8e3cd8fafdf865599763da88de71e5ff3a081b2419c25ce765fb329357b52c56",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1222",
+     "name": "member_of",
+     "path": "graph/fact/1a/fact-f-s1222-1a630186.json",
+     "edge_id": "edge:d2f4b1518ca2bc43df74462c47f56e86e4f275f745d9207dc1ec8aa9ae5cbb0e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company:registered-agents-inc",
+ "type": "company",
+ "name": "Registered Agents Inc",
+ "md": "graph/company/company-registered-agents-inc-7b086b57.md",
+ "json": "graph/company/company-registered-agents-inc-7b086b57.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-registered-agents-inc-7b086b57.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "company:registered-agents-inc",
+  "kind": "company",
+  "name": "Registered Agents Inc",
+  "props": {
+   "props": {
+    "role": "registered agent (corporate)",
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9991",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "registered_agent_of": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "company-empire-aviation-usa",
+     "name": "Empire Aviation USA",
+     "path": "graph/company/company-empire-aviation-usa-83ee42ab.json",
+     "edge_id": "edge:b3071cfa8ea5db38e3874dda8a55f197b97360e01f31d1e56f7f5cfb588c3f5f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "org-hdr-engineering",
+     "name": "HDR Engineering, Inc.",
+     "path": "graph/organization/05/org-hdr-engineering-058e197c.json",
+     "edge_id": "edge:cfbda24a2f163b5f8aa19632c5fdfdadba300b09992924e27844dd0bb7e2837c",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "org-wreco",
+     "name": "WRECO",
+     "path": "graph/organization/b0/org-wreco-b0408ac4.json",
+     "edge_id": "edge:5bbc44a43fd28ad4b382571ab42852ea70b73d1be243628e0f5c25cece224db5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "org:anthem-winery",
+     "name": "Anthem Winery and Vineyards LLC / Arbuckle Family Trust",
+     "path": "graph/organization/9a/org-anthem-winery-9a5177da.json",
+     "edge_id": "edge:db69a4fd3ddc0827dfe04a243b9911cecd39d0e5084fdad93e9bbaa8e36a54d2",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:F-S1909",
+     "name": "registered_agent_of",
+     "path": "graph/fact/91/fact-f-s1909-9128da3d.json",
+     "edge_id": "edge:3cd423e754d48a9ea41744ea6a0ead33cb2670702e5f44b599956ebbec7bed1c",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1958",
+     "name": "registered_agent_of",
+     "path": "graph/fact/71/fact-f-s1958-71552617.json",
+     "edge_id": "edge:5afea0b846dfeb628b0f56e50dd17cd3cc0dabbda7ab3668ac15fe10800defb5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2322",
+     "name": "registered_agent_of",
+     "path": "graph/fact/a1/fact-f-s2322-a1461ef8.json",
+     "edge_id": "edge:22eb27f5a6fa7cbeaf0821bf28ff370ab7872234fd0af58ad50c6d86ab33d187",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S2423",
+     "name": "registered_agent_of",
+     "path": "graph/fact/d8/fact-f-s2423-d8cdf20a.json",
+     "edge_id": "edge:e82aafbf586a05f5f2f32a3d65f507be4ea76c3f76b1631667bad038ac9f5589",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

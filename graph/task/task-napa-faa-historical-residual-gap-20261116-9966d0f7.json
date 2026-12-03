@@ -1,0 +1,98 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "task:napa-faa-historical-residual-gap-20261116",
+ "type": "task",
+ "name": "Reconcile FAA earlier request and historical airport gaps",
+ "md": "graph/task/task-napa-faa-historical-residual-gap-20261116-9966d0f7.md",
+ "json": "graph/task/task-napa-faa-historical-residual-gap-20261116-9966d0f7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/task/task-napa-faa-historical-residual-gap-20261116-9966d0f7.json",
+ "aliases": [],
+ "record": {
+  "as_of": "2026-11-16T11:47:45.804336+00:00",
+  "created_at": "2026-11-16T11:50:17.025Z",
+  "delivery_status": "FAA receipt and agency airport competition correspondence are linked. The historic request and outstanding grant and airport files still require a scope comparison.",
+  "fees_authorized_usd": 0,
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T11:50:25.805Z",
+    "previous_hash": "52d6cdac89c5e727b2b808237b1166d9ac0a888634243e6ca2887e36e7876a47",
+    "reason": "Connect prepared coverage, tracker and gap evidence using existing canonical objects and relationship conventions"
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-21T02:22:08.232Z",
+    "previous_hash": "30eda49cd0526122c79340c283d17b712069b3d447792937c9f442a7d98a20cc",
+    "reason": "November 20 reconciliation of the agency correspondence, retained source documents and current task evidence."
+   }
+  ],
+  "id": "task:napa-faa-historical-residual-gap-20261116",
+  "provenance": [
+   {
+    "basis": "Reconciled276 canonical request objects,145 prior inventory records,112 Dodd ledger scopes,18 exact portal submissions,tracked Recorder receipt and actual parcel replies",
+    "observed_at": "2026-11-16T11:47:45.804336+00:00",
+    "source_id": "task:napa-countywide-records-acquisition-2026-11-16"
+   }
+  ],
+  "result_ids": [
+   "request:faa:FAA-FOIA-2026-11-10",
+   "fact:cf04b2ba345f1cc9"
+  ],
+  "spec": "Recover exact earlier FAA request scope,receipt and any production; compare PX-18 limited2019–2024 grant/FBO records with County26-1617. Identify residual federal years/subjects and finalize only nonduplicative supplement. Preserve agency receipt/case/production unknowns; no send or fee authorization.",
+  "state": "open",
+  "submissions_authorized": false,
+  "title": "Reconcile FAA earlier request and historical airport gaps",
+  "type": "task",
+  "visibility": "public"
+ },
+ "out": {
+  "part_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "task:napa-countywide-records-acquisition-2026-11-16",
+     "name": "Napa County historical decision inventory and adversarial records audit",
+     "path": "graph/task/task-napa-countywide-records-acquisition-2026-11-16-faee2f8f.json",
+     "edge_id": "edge:e82eeb2fdbea8278e528b33671f6bc910641a860fba46a1152b498c35c92de4f",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  },
+  "related_to": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "document:napa-countywide-unsent-gap-supplements-20261116",
+     "name": "Napa precise residual acquisition supplements — submitted and unsent",
+     "path": "graph/document/2d/document-napa-countywide-unsent-gap-supplements-20261116-2db70721.json",
+     "edge_id": "edge:d0422686078fe961581ac9505018eae302dc01c33f54f86f023edd8e1c20750e",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "request:faa:FAA-FOIA-2026-11-10",
+     "name": "Earlier FAA request for Napa County Airport records",
+     "path": "graph/public_records_request/request-faa-faa-foia-2026-11-10-b7c20792.json",
+     "edge_id": "edge:d0418020f19de865adf0511cdbd5be2906157b018f7265b724827b0afda198b2",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "request:faa:PX-18",
+     "name": "Napa County Airport APC federal grants and FBO compliance",
+     "path": "graph/public_records_request/request-faa-px-18-ec665666.json",
+     "edge_id": "edge:823be249ca58b9af1ba0ae640798b261fdf542635e1bb04070e1526a2aeef81f",
+     "evidence_status": "owner_submitted"
+    },
+    {
+     "id": "request:napa-county:26-1617",
+     "name": "Airport historical land, operations, procurement and financial records",
+     "path": "graph/public_records_request/request-napa-county-26-1617-2f4d54cc.json",
+     "edge_id": "edge:2be7e9ced52b13269c8f79da39ca11d39859a2544f0d257e3e102aeae4a5978a",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

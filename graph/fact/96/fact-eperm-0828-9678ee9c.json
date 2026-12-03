@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPERM-0828",
+ "type": "fact",
+ "name": "ag_layer_mapped_vineyard_acres_by_year",
+ "md": "graph/fact/96/fact-eperm-0828-9678ee9c.md",
+ "json": "graph/fact/96/fact-eperm-0828-9678ee9c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/96/fact-eperm-0828-9678ee9c.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "COMPUTED",
+  "id": "fact:EPERM-0828",
+  "name": "ag_layer_mapped_vineyard_acres_by_year",
+  "observed_at": "2002",
+  "predicate": "ag_layer_mapped_vineyard_acres_by_year",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8308",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "year 2002: Vineyard 0.0 ac; Under Development 0.0 ac",
+  "src": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Agriculture_Public/FeatureServer/0 | cv-aglayer/raw/analysis_output.txt (ag layer x 11 retained APNs, EPSG:2226); cv-aglayer/verdicts.md sec.2",
+  "subject": "property:circle-s-ranch",
+  "text": "year 2002: Vineyard 0.0 ac; Under Development 0.0 ac",
+  "type": "fact",
+  "value": {
+   "date": "2002",
+   "grade": "COMPUTED",
+   "id": "EPERM-0828",
+   "object": "year 2002: Vineyard 0.0 ac; Under Development 0.0 ac",
+   "predicate": "ag_layer_mapped_vineyard_acres_by_year",
+   "source": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Agriculture_Public/FeatureServer/0 | cv-aglayer/raw/analysis_output.txt (ag layer x 11 retained APNs, EPSG:2226); cv-aglayer/verdicts.md sec.2",
+   "subject": "property:circle-s-ranch"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "property:circle-s-ranch",
+     "name": "property:circle-s-ranch",
+     "path": "graph/property/property-circle-s-ranch-1cae3289.json",
+     "edge_id": "edge:b3485902c3a695f01c240b3b0a9524158c14a74337ad27fc25a82fae729b5de4",
+     "evidence_status": "COMPUTED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,97 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "mail:0:1a1d5878ddaa8f85",
+ "type": "outbound_message",
+ "name": "mail:0:1a1d5878ddaa8f85",
+ "md": "graph/outbound_message/mail-0-1a1d5878ddaa8f85-26689ee1.md",
+ "json": "graph/outbound_message/mail-0-1a1d5878ddaa8f85-26689ee1.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/outbound_message/mail-0-1a1d5878ddaa8f85-26689ee1.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-13T15:29:52.000Z",
+  "attachment_metadata": [],
+  "body_ref": "sha256:f0c38a1bb6b53d870463cfc8d22a4580dcb854eb38b9fd9263a7d339fdbe6dcb",
+  "cc": "",
+  "date_note": "Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:25.738Z",
+    "previous_hash": "a03ec7380074eb220ad5a26e6aa16413ef247b019e4ca865125fbb2b6f122e8d",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:49:13.920Z",
+    "previous_hash": "3c1d239cd617be48522609af9170029e266434fac7ae0372782d81d2ce306fbf",
+    "reason": "Reconcile current evidence dates and missing request-return edges."
+   }
+  ],
+  "id": "mail:0:1a1d5878ddaa8f85",
+  "labels": [
+   "SENT"
+  ],
+  "name": "mail:0:1a1d5878ddaa8f85",
+  "observed_at": null,
+  "observed_request_state": "Sent — provider message observed",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "source_id": "source:mail:0:1a1d5878ddaa8f85"
+   }
+  ],
+  "provider_message_id": "1a1d5878ddaa8f85",
+  "public_text": "To the California Transportation Commission records custodian:\n\nFor the Madison and Oakville Crossroad intersection improvements and City of Napa Jefferson Street and Freeway Drive segments identified by Napa agencies in 2022–2025, please provide any existing Commission item and project identifiers, final allocation or amendment actions, schedules and recorded sponsor, if these projects received Commission action. Please provide exact public links or an existing index where available and limit records to the Commission’s own programming or allocation actions.\n\nPlease acknowledge receipt and provide a tracking number. Please provide existing, reasonably segregable, nonexempt electronic records in the native or routinely exported format where available. Exact links to complete records are welcome. Please identify any withheld categories and the basis for withholding, and refer me to the correct custodian for records you do not hold. No fees are authorized. If a fee might apply, please give an estimate and a free electronic or inspection alternative before incurring any charge. Please omit nonpublic personal information and produce readily available records in batches where practical. This request does not seek a new report or custom programming.\n\nThank you,\nCyrus Massoumi\n[email omitted]",
+  "recipient": "Douglas.Remedios@catc.ca.gov",
+  "representation": "text/plain",
+  "request_id": "request:california-transportation-commission:PX-22",
+  "sender": "Cyrus Massoumi <[requester email]>",
+  "source_id": "source:mail:0:1a1d5878ddaa8f85",
+  "subject": "California Public Records Act request PX-22 — Commission transportation allocations for named Napa projects",
+  "type": "outbound_message",
+  "verified_at": "2026-11-16T08:49:13.148Z",
+  "visibility": "public"
+ },
+ "out": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:california-transportation-commission:PX-22",
+     "name": "Commission transportation allocations for named Napa projects",
+     "path": "graph/public_records_request/request-california-transportation-commission-px-22-3a574e50.json",
+     "edge_id": "edge:25657c90862d773a6a4cbe6283965e5e028e9bc2e69c015abf9ee202b2e1390c",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:7a7cba9169ec6591ec10e7a0e585f6b8aacdd0df7a295da59f24c024ed5c9ec4",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:f0c38a1bb6b53d870463cfc8d22a4580dcb854eb38b9fd9263a7d339fdbe6dcb",
+     "name": "Source content f0c38a1bb6b5",
+     "path": "graph/source_content/dc/sha256-f0c38a1bb6b53d870463cfc8d22a4580dcb854eb38b9fd9263a7d-dc281596.json",
+     "edge_id": "edge:d9bbfe5ca7da43c972d6a0fd886f261df784938d892e139fdbacae4faf39b7a8",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

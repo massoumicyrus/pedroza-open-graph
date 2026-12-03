@@ -1,0 +1,71 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:fulton-family-winery",
+ "type": "donor",
+ "name": "Fulton Family Winery",
+ "md": "graph/donor/donor-fulton-family-winery-021b0bc9.md",
+ "json": "graph/donor/donor-fulton-family-winery-021b0bc9.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-fulton-family-winery-021b0bc9.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:fulton-family-winery",
+  "kind": "donor",
+  "name": "Fulton Family Winery",
+  "props": {
+   "note": "County committee donor; printed forms: Fulton Family Winery"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:835",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:88d74338d55d937888149651a63463942b4a254fe7b46ef98dc7cb539dfac27f",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:4e768d5352c237fbebd6f4fb2a80ccbd59fa007300f2c9fe2dab07d4074886b1",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:db570f09e57b57246010e212cb6db90e54d803848540c09e3a175437acb73fc4",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/cf/fact-sha256-db570f09e57b57246010e212cb6db90e54d803848540c09e-cf2054cd.json",
+     "edge_id": "edge:433ad2e3d9758bbee0dba5ddc2fc506774ce3fef14b78a92c891eca207033deb",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

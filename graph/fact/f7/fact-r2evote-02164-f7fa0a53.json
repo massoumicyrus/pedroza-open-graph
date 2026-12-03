@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-02164",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/f7/fact-r2evote-02164-f7fa0a53.md",
+ "json": "graph/fact/f7/fact-r2evote-02164-f7fa0a53.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/f7/fact-r2evote-02164-f7fa0a53.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-02164",
+  "name": "board_action_recorded",
+  "observed_at": "2017-11-21",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:15739",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Motion moved by Brad Wagenknecht, seconded by Diane Dillon, to continue the public hearing to a special meeting on Monday, November 27, 2017 at 9:00 a.m. Motion passed 5-0.",
+  "src": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=44390 | lane2-bos-2017-2018.jsonl date=2017-11-21 file=9H",
+  "subject": "matter:2017-11-21-9H",
+  "text": "Motion moved by Brad Wagenknecht, seconded by Diane Dillon, to continue the public hearing to a special meeting on Monday, November 27, 2017 at 9:00 a.m. Motion passed 5-0.",
+  "type": "fact",
+  "value": {
+   "date": "2017-11-21",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-02164",
+   "object": "Motion moved by Brad Wagenknecht, seconded by Diane Dillon, to continue the public hearing to a special meeting on Monday, November 27, 2017 at 9:00 a.m. Motion passed 5-0.",
+   "predicate": "board_action_recorded",
+   "source": "https://services.countyofnapa.org/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=44390 | lane2-bos-2017-2018.jsonl date=2017-11-21 file=9H",
+   "subject": "matter:2017-11-21-9H"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2017-11-21-9H",
+     "name": "matter:2017-11-21-9H",
+     "path": "graph/matter/88/matter-2017-11-21-9h-885f84f4.json",
+     "edge_id": "edge:697a8797d1f1005de448d123c539a33d2d792f3f75ad4f1edb06d7eb33074a3a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

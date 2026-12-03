@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EVOTE-00313",
+ "type": "fact",
+ "name": "board_action_recorded",
+ "md": "graph/fact/45/fact-r2evote-00313-45ce227b.md",
+ "json": "graph/fact/45/fact-r2evote-00313-45ce227b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/45/fact-r2evote-00313-45ce227b.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "MINUTES-EXTRACT",
+  "id": "fact:R2EVOTE-00313",
+  "name": "board_action_recorded",
+  "observed_at": "2015-08-25",
+  "predicate": "board_action_recorded",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13888",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "The Board voted unanimously to authorize County Counsel to join other counties in submitting an amicus brief in support of the County of Los Angeles in the case 926 North Ardmore Avenue LLC v. County of Los Angeles (California Supreme Court, Case No. S 222329) on the issue of Document Transfer Tax.; motion passed",
+  "src": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=36018 | lane1-bos-2015-2016.jsonl date=2015-08-25 file=15A",
+  "subject": "matter:2015-08-25-15A",
+  "text": "The Board voted unanimously to authorize County Counsel to join other counties in submitting an amicus brief in support of the County of Los Angeles in the case 926 North Ardmore Avenue LLC v. County of Los Angeles (California Supreme Court, Case No. S 222329) on the issue of Document Transfer Tax.; motion passed",
+  "type": "fact",
+  "value": {
+   "date": "2015-08-25",
+   "grade": "MINUTES-EXTRACT",
+   "id": "R2EVOTE-00313",
+   "object": "The Board voted unanimously to authorize County Counsel to join other counties in submitting an amicus brief in support of the County of Los Angeles in the case 926 North Ardmore Avenue LLC v. County of Los Angeles (California Supreme Court, Case No. S 222329) on the issue of Document Transfer Tax.; motion passed",
+   "predicate": "board_action_recorded",
+   "source": "https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=36018 | lane1-bos-2015-2016.jsonl date=2015-08-25 file=15A",
+   "subject": "matter:2015-08-25-15A"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "matter:2015-08-25-15A",
+     "name": "matter:2015-08-25-15A",
+     "path": "graph/matter/cd/matter-2015-08-25-15a-cda9355f.json",
+     "edge_id": "edge:3b9f86b0912d30148ccd48b55607065e870ec123ca239333f37f495073849cf4",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,97 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "mail:0:1a1d58b870c9c2ed",
+ "type": "outbound_message",
+ "name": "mail:0:1a1d58b870c9c2ed",
+ "md": "graph/outbound_message/mail-0-1a1d58b870c9c2ed-0f359705.md",
+ "json": "graph/outbound_message/mail-0-1a1d58b870c9c2ed-0f359705.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/outbound_message/mail-0-1a1d58b870c9c2ed-0f359705.json",
+ "aliases": [],
+ "record": {
+  "at": "2026-11-13T15:34:13.000Z",
+  "attachment_metadata": [],
+  "body_ref": "sha256:8b5fbc71c8a6e12f7f44c5996291b6b56fb3a9ab630a301867c92301693f69e5",
+  "cc": "",
+  "date_note": "Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T07:53:22.530Z",
+    "previous_hash": "e7fc9c5a188597cb57907cbcc34f3a6e8935d5a0495345163149b9ed4479e271",
+    "reason": "Reconcile canonical request, dated agency evidence and return references."
+   },
+   {
+    "action": "edit",
+    "at": "2026-11-16T08:49:38.179Z",
+    "previous_hash": "9ae6b31d0270a932b6e370099446ed7139e81ce79240d463edb2ce6b0f91b550",
+    "reason": "Reconcile current evidence dates and missing request-return edges."
+   }
+  ],
+  "id": "mail:0:1a1d58b870c9c2ed",
+  "labels": [
+   "SENT"
+  ],
+  "name": "mail:0:1a1d58b870c9c2ed",
+  "observed_at": null,
+  "observed_request_state": "Sent — provider message observed",
+  "privacy_note": "Readable projection omits links carrying access credentials and private contact values. The original message remains in the owning mailbox.",
+  "provenance": [
+   {
+    "source_id": "source:mail:0:1a1d58b870c9c2ed"
+   }
+  ],
+  "provider_message_id": "1a1d58b870c9c2ed",
+  "public_text": "To the CalRecycle records custodian:\n\nPlease route this written request to the public records coordinator for the named agency. The online submission form requires a portal account. Please confirm receipt and provide the reference number when assigned.\n\nFor Clover Flat Landfill, SWIS 28-AA-0002, January 2019 through November 11, 2026, please provide CalRecycle-held final facility permit and amendments, operator transfer or concurrence records, rated capacity and any changes, final state inspection or enforcement determinations and published corrective-action closeout. Please provide only state-held records that are not identical to complete posted SWIS materials or local enforcement records, and identify the custodian of any omitted series.\n\nPlease acknowledge receipt and provide a tracking number. Please provide existing, reasonably segregable, nonexempt electronic records in the native or routinely exported format where available. Exact links to complete records are welcome. Please identify any withheld categories and the basis for withholding, and refer me to the correct custodian for records you do not hold. No fees are authorized. If a fee might apply, please give an estimate and a free electronic or inspection alternative before incurring any charge. Please omit nonpublic personal information and produce readily available records in batches where practical. This request does not seek a new report or custom programming.\n\nThank you,\nCyrus Massoumi\n[email omitted]",
+  "recipient": "GovQAassistance@calrecycle.ca.gov",
+  "representation": "text/plain",
+  "request_id": "request:calrecycle:PX-20",
+  "sender": "Cyrus Massoumi <[requester email]>",
+  "source_id": "source:mail:0:1a1d58b870c9c2ed",
+  "subject": "California Public Records Act request PX-20 — Clover Flat state solid-waste permit and compliance file",
+  "type": "outbound_message",
+  "verified_at": "2026-11-16T08:49:37.169Z",
+  "visibility": "public"
+ },
+ "out": {
+  "correspondence_for_request": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:calrecycle:PX-20",
+     "name": "Clover Flat state solid-waste permit and compliance file",
+     "path": "graph/public_records_request/request-calrecycle-px-20-066c5d19.json",
+     "edge_id": "edge:124ec51049dac256ee3b6002cf2c0b27f681d9a63b08d58a1d7ad5e933623e2e",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:5a298190d2cde972768f79d189c0342be5739478e522f0773c8bd9fe0be504ed",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:8b5fbc71c8a6e12f7f44c5996291b6b56fb3a9ab630a301867c92301693f69e5",
+     "name": "Source content 8b5fbc71c8a6",
+     "path": "graph/source_content/bd/sha256-8b5fbc71c8a6e12f7f44c5996291b6b56fb3a9ab630a301867c92-bdfa015e.json",
+     "edge_id": "edge:f0b91fedb32304d02f004cd67ab1a4d41ac7f659d034209c6f009d2ca069f2a3",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

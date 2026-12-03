@@ -1,0 +1,13 @@
+# source_content, group cc
+
+9 objects.
+
+- [Last Minute Glitch Delays Final Approval of Walt Ranch Vineyard Project in Napa Valley (Kerana Todorov)](sha256-eeb19bb1225076be590e748ade03a6b8e7fd83449cb98ebde5b26-ccc2ba44.md) `sha256:eeb19bb1225076be590e748ade03a6b8e7fd83449cb98ebde5b2691d0b63e7a8`
+- [Source content 7041d1afc743](sha256-7041d1afc743f906c405406125f14f9a5881b8c4013e9ca926923-cc3752db.md) `sha256:7041d1afc743f906c405406125f14f9a5881b8c4013e9ca926923d805baa259c`
+- [Source content 92a93bd0f418](sha256-92a93bd0f418ff6cb7915742547b97df76b02b0d20a5e0dfebdda-cc8ad22c.md) `sha256:92a93bd0f418ff6cb7915742547b97df76b02b0d20a5e0dfebdda9d88059aa01`
+- [Source content b48032238a45](sha256-b48032238a458f41b79da001fb25e3d34096c88ce8c3196c67fdc-ccff2ae3.md) `sha256:b48032238a458f41b79da001fb25e3d34096c88ce8c3196c67fdcdbac281c1d2`
+- [Source content ccba5a5b4e54](sha256-ccba5a5b4e54050b60984918e13b6e728c7ff81bd5b33f915cfdd-cce64a9e.md) `sha256:ccba5a5b4e54050b60984918e13b6e728c7ff81bd5b33f915cfddc30522602e4`
+- [Source content cfac9221fa3d](sha256-cfac9221fa3de5e09b31529edd9ee5c9ce5ee2da34b26830a2944-cc08a3e3.md) `sha256:cfac9221fa3de5e09b31529edd9ee5c9ce5ee2da34b26830a2944c2ad8de4b81`
+- [Source content d59438093efc](sha256-d59438093efc6a057af7aa823fe1f865b6ff1285d48792bb0b57e-cc03a8e6.md) `sha256:d59438093efc6a057af7aa823fe1f865b6ff1285d48792bb0b57e271a7d67354`
+- [Source content f0248288102a](sha256-f0248288102abf59a191ae82630c6ccf312d9f93a148a1a82068e-cc78240f.md) `sha256:f0248288102abf59a191ae82630c6ccf312d9f93a148a1a82068e81039208fdd`
+- [Trace waste franchise actual revenues and public payments](sha256-1a3f0c0f0ec1204cba3fc7d1576d7a70ec51274f13fac0cf11581-cc0be8e1.md) `sha256:1a3f0c0f0ec1204cba3fc7d1576d7a70ec51274f13fac0cf11581eca931c19f5`

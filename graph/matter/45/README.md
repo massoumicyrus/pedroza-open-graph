@@ -1,0 +1,46 @@
+# matter, group 45
+
+42 objects.
+
+- [8:00 AM Board of Supervisors (BOS) - Closed Session (see Special 8:00 AM BOS Minutes).](matter-2018-03-20-9a-f9722de6-4572a0bd.md) `matter:2018-03-20-9a-f9722de6`
+- [9:05 AM](matter-2019-05-14-9b-fdb53395-45422ac7.md) `matter:2019-05-14-9b-fdb53395`
+- [Accept and file the In-Home Supportive Services Agency financial audit report for the fiscal year ended June 30, 2024. (No Fiscal Impact, Mandatory)](matter-2024-12-17-24-2110-a0e5147d-459d1860.md) `matter:2024-12-17-24-2110-a0e5147d`
+- [Acting County Executive Officer requests the Board of Supervisors approve a Budget Adjustment totaling approximately $9 million to fund Salaries and Wages incre](matter-2022-10-18-22-1882-384bd0db-45d9cd10.md) `matter:2022-10-18-22-1882-384bd0db`
+- [Adopt an Ordinance approving an update to Part 180 of the Napa County Policy Manual adding a 25% enhanced collection fee for certain delinquent unsecured proper](matter-2024-03-12-24-342-96df7b5e-45d5c4ae.md) `matter:2024-03-12-24-342-96df7b5e`
+- [Approve Purchase and Sale Agreement 250012B (FC) for the full acquisition of fee title of property located at 501 North Bay Drive (APN 044-220-017), Napa, Calif](matter-2024-07-16-24-980-7aa56a8a-45416026.md) `matter:2024-07-16-24-980-7aa56a8a`
+- [Auditor-Controller requests acceptance of a Financial Audit Report for the Fiscal Year Ended June 30, 2022 performed by Brown Armstrong, Certified Public Accoun](matter-2023-01-24-23-0062-69e94708-453d4522.md) `matter:2023-01-24-23-0062-69e94708`
+- [Auditor-Controller requests acceptance of the internal audit quarterly monitoring report to the Napa County Housing Authority for the quarter-ended June 30, 202](matter-2023-09-12-23-1481-a184e21e-45da0b37.md) `matter:2023-09-12-23-1481-a184e21e`
+- [CONFERENCE WITH LABOR NEGOTIATORS (Government Code Section 54957.6) Agency Designated Representatives: Christine Briceño, Director of Human Resources Employee O](matter-2024-05-21-24-855-318fb9a6-45c8d7d6.md) `matter:2024-05-21-24-855-318fb9a6`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION](matter-2020-02-04-15a-49c0560c-45740760.md) `matter:2020-02-04-15a-49c0560c`
+- [County Counsel and County Executive Officer/Director of Emergency Services request the affirmation of Resolution No. 2015-36 extending the Proclamation of Local](matter-2016-04-19-6z-2f48575a-45746070.md) `matter:2016-04-19-6z-2f48575a`
+- [County Counsel requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 190309B with Liebert Cassidy Whitmore amending the ](matter-2021-06-15-21-290-708fc538-457918e0.md) `matter:2021-06-15-21-290-708fc538`
+- [County Counsel requests that the Board appoint in lieu of election the qualified candidates to the following special district boards in which the number of cand](matter-2020-11-10-6n-87bdc8bf-45e77a43.md) `matter:2020-11-10-6n-87bdc8bf`
+- [County Executive Officer requests the reappointment of Joice Beatty to the Board of Directors of the Area Agency on Aging serving Napa and Solano Counties to re](matter-2015-12-15-6x-0dce1a19-45cf259a.md) `matter:2015-12-15-6x-0dce1a19`
+- [County Fire Chief requests approval of and authorization to sign an Assistance by Hire Agreement with the California Department of Forestry and Fire Protection ](matter-2015-07-14-6a-0ab7e1a2-4539e716.md) `matter:2015-07-14-6a-0ab7e1a2`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-11-08-6g-b0d1fd7d-45446d9c.md) `matter:2016-11-08-6g-b0d1fd7d`
+- [Director of Health and Human Services requests the following regarding Emergency Medical Services (EMS): 1. Presentation of a proclamation to Brian Henricksen, ](matter-2015-05-19-9b-fd4f4bfc-4528274d.md) `matter:2015-05-19-9b-fd4f4bfc`
+- [Director of Housing and Intergovernmental Affairs requests adoption of a resolution authorizing the California Statewide Communities Development Authority to fo](matter-2016-03-22-6o-b5f2cf1c-45cc9b67.md) `matter:2016-03-22-6o-b5f2cf1c`
+- [Director of Library Services and Community Outreach requests authorization to accept an American Library Association (ALA) grant in the amount of $2,000 for the](matter-2015-10-06-6g-1ae36069-45d4f90f.md) `matter:2015-10-06-6g-1ae36069`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-05-24-6x-4c4fcd00-4545ecc4.md) `matter:2016-05-24-6x-4c4fcd00`
+- [Director of Public Works requests award of the contract for the Silverado Trail Overlay, Phase H, City of Saint Helena (MPM 14.78) to Zinfandel Lane (MPM 16.65)](matter-2017-04-18-6r-b75224fe-45ae1082.md) `matter:2017-04-18-6r-b75224fe`
+- [Housing Choice Voucher Program Administrative Plan Amendments](matter-2014-07-11-hist-10434-6d986f2a-4576e1e5.md) `matter:2014-07-11-hist-10434-6d986f2a`
+- [Interim County Executive Officer requests the reappointment of Pamela Kindig and David Bailey to the Bay Area Toll Authority Regional Measure 3 Independent Over](matter-2023-07-18-23-0984-c9d1acf6-4592784d.md) `matter:2023-07-18-23-0984-c9d1acf6`
+- [matter:2014-08-19-hist-11256-ab704c05](matter-2014-08-19-hist-11256-ab704c05-4591ed5f.md) `matter:2014-08-19-hist-11256-ab704c05`
+- [matter:2015-06-02-6k-96d94e4b](matter-2015-06-02-6k-96d94e4b-45e9b9d7.md) `matter:2015-06-02-6k-96d94e4b`
+- [matter:2015-06-09-6k-cf98699a](matter-2015-06-09-6k-cf98699a-45d16379.md) `matter:2015-06-09-6k-cf98699a`
+- [matter:2016-03-08-6B](matter-2016-03-08-6b-453351ab.md) `matter:2016-03-08-6B`
+- [matter:2019-04-23-6M](matter-2019-04-23-6m-45a6f41b.md) `matter:2019-04-23-6M`
+- [matter:2019-06-18-6SS](matter-2019-06-18-6ss-453fb3af.md) `matter:2019-06-18-6SS`
+- [matter:2019-11-12-6M](matter-2019-11-12-6m-45783e03.md) `matter:2019-11-12-6M`
+- [matter:2020-03-17-6R](matter-2020-03-17-6r-45ea7426.md) `matter:2020-03-17-6R`
+- [matter:2020-06-09-6CC](matter-2020-06-09-6cc-45d35029.md) `matter:2020-06-09-6CC`
+- [matter:2020-08-18-6U](matter-2020-08-18-6u-45db034d.md) `matter:2020-08-18-6U`
+- [matter:2020-12-08-10A](matter-2020-12-08-10a-45d20f97.md) `matter:2020-12-08-10A`
+- [matter:2022-12-13-22-2260-4aa6ec43](matter-2022-12-13-22-2260-4aa6ec43-45d625f1.md) `matter:2022-12-13-22-2260-4aa6ec43`
+- [matter:2024-06-11-24-1027-e9c6c3cb](matter-2024-06-11-24-1027-e9c6c3cb-4525db0e.md) `matter:2024-06-11-24-1027-e9c6c3cb`
+- [matter:2024-11-05-24-1841-a9a1832a](matter-2024-11-05-24-1841-a9a1832a-455cab2f.md) `matter:2024-11-05-24-1841-a9a1832a`
+- [One Bay Area Grant Application](matter-2013-04-02-hist-8584-d7d20774-45e8c0a0.md) `matter:2013-04-02-hist-8584-d7d20774`
+- [Ordinance and Urgency Ordinance to Convert Portions of First and Second Streets to Two-Way and Reverse the One-Way Direction of Franklin Street](matter-2014-08-05-hist-11286-8488d9b5-4529e446.md) `matter:2014-08-05-hist-11286-8488d9b5`
+- [Presentation of a proclamation to Ted Hall, named by the Napa Valley Grapegrowers as its 2017 Grower of the Year. Presented proclamation. Napa County Flood Cont](matter-2017-05-09-4b-c033c275-458cf8f2.md) `matter:2017-05-09-4b-c033c275`
+- [Release the Right of First Refusal to Purchase the Property Located at 42 Bremen Court](matter-2014-06-03-hist-10956-9da7e21f-4505f506.md) `matter:2014-06-03-hist-10956-9da7e21f`
+- [SET MATTER 9:30 AM - Microbusiness COVID-19 Relief Grant Solano-Napa Small Business Development Center representatives will provide an update regarding administ](matter-2023-03-14-23-0294-ac51c4d2-45ec1cd3.md) `matter:2023-03-14-23-0294-ac51c4d2`

@@ -1,0 +1,187 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2020-06-16-9Q",
+ "type": "matter",
+ "name": "matter:2020-06-16-9Q",
+ "md": "graph/matter/77/matter-2020-06-16-9q-778587db.md",
+ "json": "graph/matter/77/matter-2020-06-16-9q-778587db.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/77/matter-2020-06-16-9q-778587db.json",
+ "aliases": [
+  "dec-2020-06-16-napa-9q",
+  "matter:2020-06-16-9q-67dbc33d"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2020-06-16-9Q",
+  "kind": "matter",
+  "name": "matter:2020-06-16-9Q",
+  "props": {
+   "action": "Motion by Brad Wagenknecht, second by Belia Ramos, to approve the requested action as amended. Motion passed 3-0 with Chair Diane Dillon, Belia Ramos, and Brad Wagenknecht voting yes.",
+   "amounts_in_title": [],
+   "beneficiary_candidates": [],
+   "body": "Napa County Board of Supervisors",
+   "competition": "not_stated_in_record",
+   "date": "2020-06-16",
+   "disposition_basis": "individual vote recorded in source",
+   "evidence_grade": "lane record (minutes/API as cited in source row)",
+   "file": "9Q",
+   "flags": [
+    "amendment_or_extension"
+   ],
+   "linked_entities": [],
+   "matrix_id": null,
+   "merged_alias_ids": [
+    "dec-2020-06-16-napa-9q",
+    "matter:2020-06-16-9q-67dbc33d"
+   ],
+   "mover": "",
+   "notes": "",
+   "pedroza_disposition": "recused",
+   "seconder": "",
+   "source": "vote_lanes",
+   "source_url": "https://napa.granicus.com/MinutesViewer.php?view_id=2&clip_id=4585",
+   "vote_tally": "passed 3-0",
+   "why_included": [
+    "disposition:recused"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:6054",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:a583263739d9ee5b62aeb2ac746e897577deedbd991cb88ebb61148a4a4617ed",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-05377",
+     "name": "board_action_recorded",
+     "path": "graph/fact/0e/fact-r2evote-05377-0e2fb235.json",
+     "edge_id": "edge:e1be3023695f847ec0e4f9dc0d4ac1af935572b2e14bf447ef1a6054e8dff7c3",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-05378",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/f3/fact-r2evote-05378-f358fc78.json",
+     "edge_id": "edge:a7dc6f3313a53293da11500abee73eba6799770a80c623eb85af523b92253e6e",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "moved": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:22e0c7e005a7ea401659d54c5e1944f9fed36882ee4adc5701a56ab67f43f354",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "recused_on": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:3d39c9cbaf1e769b8a052ecbccc4156caaadc03add96fded23f738f6d754c389",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "seconded": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:ramos",
+     "name": "person:ramos",
+     "path": "graph/person/cb/person-ramos-cb63936e.json",
+     "edge_id": "edge:b1b14281de97c16b2634f1349ec3b992696a2d50e8312c2c99cd94306af1c633",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "person:dillon",
+     "name": "person:dillon",
+     "path": "graph/person/04/person-dillon-041b0463.json",
+     "edge_id": "edge:4ba7be8acbd242e207dc7f0bcc0a59e380b860dae59160e928279ce65fa514e4",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:ramos",
+     "name": "person:ramos",
+     "path": "graph/person/cb/person-ramos-cb63936e.json",
+     "edge_id": "edge:2ecce94eca8f88260563cdb41baa4e720aa6b0eb5367b4a1d46139fd1aa20ba3",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "person:wagenknecht",
+     "name": "person:wagenknecht",
+     "path": "graph/person/86/person-wagenknecht-862bf897.json",
+     "edge_id": "edge:543c4c38a3e6789f57d19beabf3c8354f417dd6ae1073fb581b567f5d519ec91",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_recused": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:d47eafb5fe29fdd7c9530c2c84b900d79cb6effecbbfaf27281e8cda960e2e75",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:76b81693db95a8810d0351fef62cfbb2d92da7565c3ce662f8e39d178092cfe5",
+     "evidence_status": "recused"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-04-19-22-543-d3735df7",
+ "type": "matter",
+ "name": "PUBLIC HEARING 9:00 AM Sheriff requests the following actions regarding California State Assembly Bill 481: 1. Introduction and intention to adopt an ordinance ",
+ "md": "graph/matter/bc/matter-2022-04-19-22-543-d3735df7-bc9ae50d.md",
+ "json": "graph/matter/bc/matter-2022-04-19-22-543-d3735df7-bc9ae50d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/bc/matter-2022-04-19-22-543-d3735df7-bc9ae50d.json",
+ "aliases": [
+  "matter:2022-04-19-22-543"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-04-19-22-543-d3735df7",
+  "kind": "matter",
+  "name": "PUBLIC HEARING 9:00 AM Sheriff requests the following actions regarding California State Assembly Bill 481: 1. Introduction and intention to adopt an ordinance approving a military equipment use polic",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-04-19",
+   "file": "22-543",
+   "merged_alias_ids": [
+    "matter:2022-04-19-22-543"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=4317&GUID=66CFE217-BC11-421D-8B20-236FDD868293"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16156",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:77cef541f9d3367ee861a347e31e2a0fab45fa5ea5edaaab072f02952ca2db0c",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06355",
+     "name": "board_action_recorded",
+     "path": "graph/fact/c7/fact-r2evote-06355-c7c4ce93.json",
+     "edge_id": "edge:59892c08643a1895c04d23c976bcf489cd1b1b3662f1f8d86bcad35b7b09fa33",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06356",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/3a/fact-r2evote-06356-3aae8889.json",
+     "edge_id": "edge:7bbbf2ec95032c7a0ca14dcfed5ebbc2168b0a8927ecbfd61a12742338981d7a",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:4569d859d4ea9fd4b79a83d34aaafdb364e2c3ddca56d6d4cb5ef8433d768929",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:27eba20af7c382cce9cc5a9d17fcabdb361be0dd42b71af462cfbf8a78670c3b",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

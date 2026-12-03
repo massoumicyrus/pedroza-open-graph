@@ -1,0 +1,42 @@
+# matter, group 0d
+
+38 objects.
+
+- [9:15 AM Recess to the Lake Berryessa Resort Improvement District (LBRID) meeting (see LBRID Minutes).](matter-2017-04-04-9c-e0a70741-0da35dbb.md) `matter:2017-04-04-9c-e0a70741`
+- [Adopt a Resolution to amend Napa County Policy Manual Part I to add Section 37DD - Lactation Accommodation Policy. (No Fiscal Impact)](matter-2024-08-20-24-1306-63f09699-0d79369e.md) `matter:2024-08-20-24-1306-63f09699`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests adoption of a resolution reauthorizing the existence of the Napa County Winegrape Pest and Dis](matter-2016-10-18-6l-862feca1-0d39b75e.md) `matter:2016-10-18-6l-862feca1`
+- [Approve a Budget Amendment to increase appropriations and assignments detailed below with use of available fund balance; decrease assignment of fund balance for](matter-2024-02-06-24-89-a3f8c051-0d515f4a.md) `matter:2024-02-06-24-89-a3f8c051`
+- [Approve the Regular Meeting Minutes](matter-2013-05-21-hist-8804-6bf47a66-0d8610e9.md) `matter:2013-05-21-hist-8804-6bf47a66`
+- [Auditor-Controller requests adoption of a Resolution establishing the Fiscal Year 2023-24 appropriation limit and revenues subject to the limit for the Napa Ber](matter-2023-09-26-23-1382-5d0894ec-0d4b3b90.md) `matter:2023-09-26-23-1382-5d0894ec`
+- [Board of Supervisors (BOS) - Closed Session (See Special 8:00 AM BOS Minutes).](matter-2016-02-09-9a-9c2504ed-0d143a2e.md) `matter:2016-02-09-9a-9c2504ed`
+- [County Executive Officer requests reappointment of Frank Cabral to serve as the Napa County representative on the Napa County Mosquito Abatement District Board ](matter-2016-12-20-6ii-ae6dc199-0d62e454.md) `matter:2016-12-20-6ii-ae6dc199`
+- [County Executive Officer, on behalf of the Legislative Subcommittee, requests discussion and possible approval of Napa County's 2020 State Legislative & Regulat](matter-2020-01-07-11b-2626bba6-0d79d4e4.md) `matter:2020-01-07-11b-2626bba6`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-12-20-6e-06a5d282-0d8ca6e7.md) `matter:2016-12-20-6e-06a5d282`
+- [Director of Public Works requests acceptance of a donation in the amount of $1,060.93 to the Animal Shelter and authorization for the Chair to sign a letter of ](matter-2015-05-05-6q-e7a31ca2-0d99c222.md) `matter:2015-05-05-6q-e7a31ca2`
+- [Director of Public Works requests approval of and authorization for the](matter-2016-06-21-6bb-ad7be52e-0ddc1e9f.md) `matter:2016-06-21-6bb-ad7be52e`
+- [Director of Public Works requests approval of plans and specifications for the “JJC Domestic Water System Rehabilitation Project,” PW 21-36, authorization to ad](matter-2022-08-23-22-1600-c6ef1136-0dea7fff.md) `matter:2022-08-23-22-1600-c6ef1136`
+- [Director of Public Works requests the following actions regarding the Dry Creek Rd MPM 6.2 Storm Slide Repair project: 1. Approval of and authorization for the ](matter-2021-12-14-21-1250-6b532bf6-0d68487a.md) `matter:2021-12-14-21-1250-6b532bf6`
+- [Interim County Executive Officer requests approval of and authorization for the Chair to sign Agreement No. 230373B with MGT of America Consulting, LLC (MGT), f](matter-2023-04-18-23-0640-4e1fea21-0dc69ee9.md) `matter:2023-04-18-23-0640-4e1fea21`
+- [matter:2015-04-21-6V](matter-2015-04-21-6v-0d6e8e11.md) `matter:2015-04-21-6V`
+- [matter:2015-05-19-6g-b8e0c974](matter-2015-05-19-6g-b8e0c974-0d820991.md) `matter:2015-05-19-6g-b8e0c974`
+- [matter:2015-11-03-6b-4a191acb](matter-2015-11-03-6b-4a191acb-0da66662.md) `matter:2015-11-03-6b-4a191acb`
+- [matter:2017-04-04-6U](matter-2017-04-04-6u-0dfedc25.md) `matter:2017-04-04-6U`
+- [matter:2017-05-09-6AA](matter-2017-05-09-6aa-0dc99f4b.md) `matter:2017-05-09-6AA`
+- [matter:2017-08-29-6T](matter-2017-08-29-6t-0dd29c76.md) `matter:2017-08-29-6T`
+- [matter:2017-11-07-6E](matter-2017-11-07-6e-0da38f52.md) `matter:2017-11-07-6E`
+- [matter:2018-05-22-6D](matter-2018-05-22-6d-0dda459a.md) `matter:2018-05-22-6D`
+- [matter:2019-01-29-6B](matter-2019-01-29-6b-0d608f8b.md) `matter:2019-01-29-6B`
+- [matter:2019-08-27-10A](matter-2019-08-27-10a-0d9100c0.md) `matter:2019-08-27-10A`
+- [matter:2019-10-15-6B](matter-2019-10-15-6b-0d4cd63d.md) `matter:2019-10-15-6B`
+- [matter:2019-10-15-6D](matter-2019-10-15-6d-0d58b82a.md) `matter:2019-10-15-6D`
+- [matter:2020-06-09-6D](matter-2020-06-09-6d-0d5aa5c7.md) `matter:2020-06-09-6D`
+- [matter:2020-10-20-6E](matter-2020-10-20-6e-0df321d1.md) `matter:2020-10-20-6E`
+- [matter:2022-04-05-22-617-c969d8e1](matter-2022-04-05-22-617-c969d8e1-0d5f0344.md) `matter:2022-04-05-22-617-c969d8e1`
+- [matter:2022-10-18-22-1596-cd4dda0b](matter-2022-10-18-22-1596-cd4dda0b-0df94604.md) `matter:2022-10-18-22-1596-cd4dda0b`
+- [matter:2024-01-23-24-07-38288996](matter-2024-01-23-24-07-38288996-0d8655dd.md) `matter:2024-01-23-24-07-38288996`
+- [matter:2024-05-07-24-665-1fc9eebd](matter-2024-05-07-24-665-1fc9eebd-0d16e957.md) `matter:2024-05-07-24-665-1fc9eebd`
+- [matter:2024-06-04-24-954-ecdd782a](matter-2024-06-04-24-954-ecdd782a-0d28f6b0.md) `matter:2024-06-04-24-954-ecdd782a`
+- [matter:2024-06-25-24-1107](matter-2024-06-25-24-1107-0d1b4c99.md) `matter:2024-06-25-24-1107`
+- [Presentation of a Proclamation to Richard Faenzi of the Napa County Chapter of the California Grand Jurors’ Association declaring March 2015 as Napa County Gran](matter-2015-03-03-4c-4e9f54b6-0d3d8674.md) `matter:2015-03-03-4c-4e9f54b6`
+- [PUBLIC EMPLOYEE PERFORMANCE EVALUATION (Government Code Section 54957)](matter-2019-05-21-15a-4b46742a-0d33921b.md) `matter:2019-05-21-15a-4b46742a`
+- [Recess to the Napa County Flood Control and Water Conservation District (NCFCWCD) special meeting (See NCFCWCD Minutes).](matter-2015-11-03-9e-0067b6b2-0de9b8a5.md) `matter:2015-11-03-9e-0067b6b2`

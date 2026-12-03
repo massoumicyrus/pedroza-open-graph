@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:b5b1d8911efc3e58bcef7fe50d1c47462443664d177f06a8e84ae8d63766c84c",
+ "type": "fact",
+ "name": "money_flow",
+ "md": "graph/fact/db/fact-sha256-b5b1d8911efc3e58bcef7fe50d1c47462443664d177f06a8-db05a263.md",
+ "json": "graph/fact/db/fact-sha256-b5b1d8911efc3e58bcef7fe50d1c47462443664d177f06a8-db05a263.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/db/fact-sha256-b5b1d8911efc3e58bcef7fe50d1c47462443664d177f06a8-db05a263.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:sha256:b5b1d8911efc3e58bcef7fe50d1c47462443664d177f06a8e84ae8d63766c84c",
+  "name": "money_flow",
+  "observed_at": "2024",
+  "predicate": "money_flow",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:32576",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "{\"date\": \"2024\", \"payer\": \"Napa County\", \"payee\": \"American Environmental Aviation Inc. (Airport Fuel Farm Improvement Project PW 24-30)\", \"amount\": \"907460.00 (board item fiscal impact)\", \"instrument_or_source\": \"County File 24-1119 (population/04)\", \"ontology\": \"08 Airport\", \"evidence_grade\": \"INDEPENDENT-SECONDARY\", \"independently_verified\": \"Partial\", \"duplicate_or_overlap\": \"Fiscal impact may exceed the construction contract alone - do not state it as the contract price\"}",
+  "src": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+  "subject": "agency:napa-county",
+  "text": "{\"date\": \"2024\", \"payer\": \"Napa County\", \"payee\": \"American Environmental Aviation Inc. (Airport Fuel Farm Improvement Project PW 24-30)\", \"amount\": \"907460.00 (board item fiscal impact)\", \"instrument_or_source\": \"County File 24-1119 (population/04)\", \"ontology\": \"08 Airport\", \"evidence_grade\": \"INDEPENDENT-SECONDARY\", \"independently_verified\": \"Partial\", \"duplicate_or_overlap\": \"Fiscal impact may exceed the construction contract alone - do not state it as the contract price\"}",
+  "type": "fact",
+  "value": {
+   "date": "2024",
+   "grade": "",
+   "id": "",
+   "object": "{\"date\": \"2024\", \"payer\": \"Napa County\", \"payee\": \"American Environmental Aviation Inc. (Airport Fuel Farm Improvement Project PW 24-30)\", \"amount\": \"907460.00 (board item fiscal impact)\", \"instrument_or_source\": \"County File 24-1119 (population/04)\", \"ontology\": \"08 Airport\", \"evidence_grade\": \"INDEPENDENT-SECONDARY\", \"independently_verified\": \"Partial\", \"duplicate_or_overlap\": \"Fiscal impact may exceed the construction contract alone - do not state it as the contract price\"}",
+   "predicate": "money_flow",
+   "source": "adversarial-war-room/04-money-flows/money-ledger.tsv",
+   "subject": "Napa County"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "agency:napa-county",
+     "name": "Napa County",
+     "path": "graph/agency/agency-napa-county-f20d04c8.json",
+     "edge_id": "edge:59c5d1b57ee4f830ca70a4977de0d4b2a81cb0a5a98a9b8d852f00ec3f16e934",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

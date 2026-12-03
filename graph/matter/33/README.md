@@ -1,0 +1,45 @@
+# matter, group 33
+
+41 objects.
+
+- [1:30 PM](matter-2019-08-20-9g-14f5b933-337bc2c2.md) `matter:2019-08-20-9g-14f5b933`
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2018-11-13-9b-02bac5bd-33c58456.md) `matter:2018-11-13-9b-02bac5bd`
+- [9:25 AM Napa County Child Abuse Prevention Council (CAPC) to present their annual report for Fiscal Year 2015-2016, and a report on the status of children and f](matter-2017-04-04-9e-f57f1657-33397833.md) `matter:2017-04-04-9e-f57f1657`
+- [Acting County Executive Officer and Risk/Emergency Services Manager request the following actions regarding Fiscal Year 2019 Public Safety Power Shutoff (PSPS) ](matter-2022-09-13-22-1640-6b673346-339933d0.md) `matter:2022-09-13-22-1640-6b673346`
+- [Approval of Agreement for Animal and Licensing Services](matter-2014-05-06-hist-10469-d85c0d2f-33c5941d.md) `matter:2014-05-06-hist-10469-d85c0d2f`
+- [Approve and authorize Agreement No. 170213B with the California Department of Food & Agriculture for a maximum of $184,841 for reimbursement of expenditures rel](matter-2024-09-24-24-1636-8e5bfe56-334081b7.md) `matter:2024-09-24-24-1636-8e5bfe56`
+- [Approve and authorize the disposal of 16 county surplus vehicles and one surplus piece of equipment and authorize the sale of these vehicles and equipment at au](matter-2024-12-03-24-1913-a34ee9de-33c36eef.md) `matter:2024-12-03-24-1913-a34ee9de`
+- [Clerk of the Board requests approval of minutes from the September 13, 2022 regular meeting.](matter-2022-09-27-22-1785-03ebbb46-33843fd7.md) `matter:2022-09-27-22-1785-03ebbb46`
+- [Clerk of the Board requests approval of minutes from the September 26, 2023 regular meeting.](matter-2023-10-10-23-1691-f51347f6-33ca5c01.md) `matter:2023-10-10-23-1691-f51347f6`
+- [CONFERENCE WITH LEGAL COUNSEL - EXISTING LITIGATION (Government Code Section 54956.9)](matter-2019-10-22-15b-398ef300-33b8401d.md) `matter:2019-10-22-15b-398ef300`
+- [CONSENT ITEMS - SPECIAL DISTRICTS](matter-2022-12-06-x-b5f8f0c2-33595f5a.md) `matter:2022-12-06-x-b5f8f0c2`
+- [County Executive Officer requests adoption of a resolution appointing Geoff Belyea as the County Fire Chief to serve at the will of the Board of Supervisors, ef](matter-2019-04-23-6u-d3647753-33c682bc.md) `matter:2019-04-23-6u-d3647753`
+- [County Executive Officer requests authorization for out of state travel for Supervisors Diane Dillon and Ryan Gregory to attend the National Association of Coun](matter-2021-12-14-21-1315-6989151e-337b1eda.md) `matter:2021-12-14-21-1315-6989151e`
+- [County Executive Officer requests the following actions: 1. Approve Budget Transfer No. CEO009, making adjustments to revenues and expenditures in a variety of ](matter-2016-04-05-6s-afaa59f6-33766cda.md) `matter:2016-04-05-6s-afaa59f6`
+- [County Executive Officer requests the reappointment of Jonathan Karpuk, Bernardo Narvaez, and Thomas Sabo representing Veteran, and Frank Lucier and Rose Sheeha](matter-2022-03-08-22-449-1b6b949a-33d4750b.md) `matter:2022-03-08-22-449-1b6b949a`
+- [County Executive Officer requests three (3) reappointments and one (1) new appointment to the Napa County Measure A Financial Oversight Committee with the terms](matter-2016-06-07-6y-e2534b77-337a36a0.md) `matter:2016-06-07-6y-e2534b77`
+- [Declare certain items of personal property as surplus and no longer required for public use; and approve and authorize the Purchasing Agent to dispose of these ](matter-2024-10-15-24-1736-5e32ad5b-3374f6c1.md) `matter:2024-10-15-24-1736-5e32ad5b`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-03-01-6b-97a5bad8-3323d0d4.md) `matter:2016-03-01-6b-97a5bad8`
+- [Director of Health and Human Services requests approval of and authorization for the](matter-2016-06-21-6i-e2417329-334a3ea9.md) `matter:2016-06-21-6i-e2417329`
+- [Director of Human Resources and Director of Health and Human Services Agency request the adoption of a resolution amending the Departmental Allocation List for ](matter-2016-09-13-6j-0fa1b76b-33d7af2d.md) `matter:2016-09-13-6j-0fa1b76b`
+- [Director of Human Resources to introduce new County employees. Introduced new employees.](matter-2015-03-03-4a-ac46cc7a-3329ebde.md) `matter:2015-03-03-4a-ac46cc7a`
+- [Director of Public Works requests adoption of a resolution establishing Yield control at the intersection of Howell Mountain Road and Pope Valley Road.](matter-2016-10-18-6u-53b65dd9-33baab6f.md) `matter:2016-10-18-6u-53b65dd9`
+- [District Manager requests adoption of a resolution to establish meeting dates that coincide with the meeting dates of the Napa County Board of Supervisors.](matter-2021-12-14-21-1360-b2c3e976-33997110.md) `matter:2021-12-14-21-1360-b2c3e976`
+- [Interim County Executive Officer requests the appointment of Daisy Zamora to fill a term to represent Consumer Member on the Napa County Mental Health Board (MH](matter-2023-05-16-23-0855-6aa6306e-334f2064.md) `matter:2023-05-16-23-0855-6aa6306e`
+- [matter:2015-07-21-10A](matter-2015-07-21-10a-3389813c.md) `matter:2015-07-21-10A`
+- [matter:2017-02-07-6U](matter-2017-02-07-6u-337d9d23.md) `matter:2017-02-07-6U`
+- [matter:2017-09-12-10C](matter-2017-09-12-10c-33cfb2c9.md) `matter:2017-09-12-10C`
+- [matter:2017-10-24-6C](matter-2017-10-24-6c-331b4f44.md) `matter:2017-10-24-6C`
+- [matter:2017-12-05-6K](matter-2017-12-05-6k-335ccfd5.md) `matter:2017-12-05-6K`
+- [matter:2018-01-09-6A](matter-2018-01-09-6a-336e834b.md) `matter:2018-01-09-6A`
+- [matter:2019-01-08-6K](matter-2019-01-08-6k-33bfd360.md) `matter:2019-01-08-6K`
+- [matter:2020-12-08-9E](matter-2020-12-08-9e-3386f999.md) `matter:2020-12-08-9E`
+- [matter:2020-12-15-6M](matter-2020-12-15-6m-333404a5.md) `matter:2020-12-15-6M`
+- [matter:2020-12-15-6O](matter-2020-12-15-6o-33155a71.md) `matter:2020-12-15-6O`
+- [matter:2021-12-14-21-1277-73423cf7](matter-2021-12-14-21-1277-73423cf7-33df4d76.md) `matter:2021-12-14-21-1277-73423cf7`
+- [matter:2023-06-27-23-1063](matter-2023-06-27-23-1063-33a1cba7.md) `matter:2023-06-27-23-1063`
+- [matter:2024-09-10-24-1143](matter-2024-09-10-24-1143-3304fb89.md) `matter:2024-09-10-24-1143`
+- [matter:2024-12-17-24-2017-c7936701](matter-2024-12-17-24-2017-c7936701-33009bae.md) `matter:2024-12-17-24-2017-c7936701`
+- [Presentation of a Certificate of Appreciation to the Board of Supervisors by Browns Valley Elementary School students: Ella Webb, Olivia Palomar, and Sofia Benn](matter-2017-12-19-3a-faf30208-33303870.md) `matter:2017-12-19-3a-faf30208`
+- [Presentation of a Retirement Proclamation to District Attorney Gary Lieberstein in recognition of his 31 years of service. Presented proclamation.](matter-2016-12-20-4a-3740c35f-339ab77f.md) `matter:2016-12-20-4a-3740c35f`
+- [Sale of Real Property Located at 9 and 11 Bulson Court](matter-2014-11-18-hist-11523-f7d41492-33ea4bfb.md) `matter:2014-11-18-hist-11523-f7d41492`

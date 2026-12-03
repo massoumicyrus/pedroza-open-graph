@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00412",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/cd/fact-r2eperm-00412-cd204154.md",
+ "json": "graph/fact/cd/fact-r2eperm-00412-cd204154.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/cd/fact-r2eperm-00412-cd204154.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00412",
+  "name": "calag_site_latest_record",
+  "observed_at": "2024-03-01",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13060",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 8C-1 BLANK; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2024; status Revised; version 2; effective 2024-03-01; expiry 2024-12-31; reported size 2 ACRES; geometry calc_acres 1.8128922; crop GRAPE, WINE; location 8754 CONN CREEK RD; permit_num_site_id 28005018C-1; pk_permit 1205634; pk_site_id 13079671; version rows in service for this site: 5",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='8C-1' (latest of 5 version rows, live fetch 2026-11-16)",
+  "subject": "site:8C-1-BLANK",
+  "text": "site 8C-1 BLANK; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2024; status Revised; version 2; effective 2024-03-01; expiry 2024-12-31; reported size 2 ACRES; geometry calc_acres 1.8128922; crop GRAPE, WINE; location 8754 CONN CREEK RD; permit_num_site_id 28005018C-1; pk_permit 1205634; pk_site_id 13079671; version rows in service for this site: 5",
+  "type": "fact",
+  "value": {
+   "date": "2024-03-01",
+   "grade": "RECORD",
+   "id": "R2EPERM-00412",
+   "object": "site 8C-1 BLANK; permit 2800501; permittee T & M AGRICULTURAL SERVICES LLC; permit_yr 2024; status Revised; version 2; effective 2024-03-01; expiry 2024-12-31; reported size 2 ACRES; geometry calc_acres 1.8128922; crop GRAPE, WINE; location 8754 CONN CREEK RD; permit_num_site_id 28005018C-1; pk_permit 1205634; pk_site_id 13079671; version rows in service for this site: 5",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800501' AND site_id='8C-1' (latest of 5 version rows, live fetch 2026-11-16)",
+   "subject": "site:8C-1-BLANK"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:8C-1-BLANK",
+     "name": "site:8C-1-BLANK",
+     "path": "graph/site/site-8c-1-blank-d46e7ac3.json",
+     "edge_id": "edge:b114ae1c18c617f082aa9d9a7585dc875a71c409a25a6a79927f1c517e92c259",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

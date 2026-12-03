@@ -1,0 +1,84 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "org:bonita-bonita-llc",
+ "type": "organization",
+ "name": "BONITA BONITA, LLC",
+ "md": "graph/organization/4d/org-bonita-bonita-llc-4df5b970.md",
+ "json": "graph/organization/4d/org-bonita-bonita-llc-4df5b970.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/organization/4d/org-bonita-bonita-llc-4df5b970.json",
+ "aliases": [
+  "org:bonita-bonita"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "org:bonita-bonita-llc",
+  "kind": "organization",
+  "name": "BONITA BONITA, LLC",
+  "props": {
+   "cluster": "coombs",
+   "merged_alias_ids": [
+    "org:bonita-bonita"
+   ],
+   "role_in_network": "The Bonita Bonita wine brand's entity (registered at 2515 Napa Valley Corporate Dr per the SD DOR Q3-2025 brand register). Holds the ONLY license at 1207 Coombs St in the ABC full export: Type 02 winegrower #657230, 1st floor — the tasting-room premises (Lane A/B). No Pedroza link beyond the shared building is documented."
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1992",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "organization",
+  "visibility": "public"
+ },
+ "out": {
+  "licensee_at_type_02_657230": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "property:1207-coombs-st",
+     "name": "1207 Coombs Street, Napa",
+     "path": "graph/property/property-1207-coombs-st-387d399b.json",
+     "edge_id": "edge:1d0873b9d98c36d39fe3a3d4345053d2a5f41747e24cc9045cdb774184f3250b",
+     "evidence_status": "sourced — ABC export, first-hand pull"
+    }
+   ]
+  },
+  "tenant_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:1207-coombs-st-llc",
+     "name": "1207 Coombs St LLC",
+     "path": "graph/organization/b5/org-1207-coombs-st-llc-b57b830b.json",
+     "edge_id": "edge:9786544b49f984bbb32dd2a98df980c845dde6865ee0a097eb7900e75236b8ca",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:sha256:4c4ebee7bb7b2ed0900805eb2bba8e9e0984cfd6063ca469b900a440494f4227",
+     "name": "abc_license_scoped_absence",
+     "path": "graph/fact/21/fact-sha256-4c4ebee7bb7b2ed0900805eb2bba8e9e0984cfd6063ca469-21238572.json",
+     "edge_id": "edge:29a23df80485445f77f44e34072bdf4e3d6976642d8b08ce4a50eb71d09ba85e",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "fact:sha256:9f884ddedb105f3d66e7438d4371826df9ab8f01e328eaff7a4b858b69d4935b",
+     "name": "entity_and_brand_record",
+     "path": "graph/fact/cb/fact-sha256-9f884ddedb105f3d66e7438d4371826df9ab8f01e328eaff-cb76bb5c.json",
+     "edge_id": "edge:c9520accd9876e58db84865c313b5ace1182bba326fc7b5c2b9120c8fd87094f",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

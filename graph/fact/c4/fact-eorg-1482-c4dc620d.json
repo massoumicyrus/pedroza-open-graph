@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-1482",
+ "type": "fact",
+ "name": "entity_number",
+ "md": "graph/fact/c4/fact-eorg-1482-c4dc620d.md",
+ "json": "graph/fact/c4/fact-eorg-1482-c4dc620d.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/c4/fact-eorg-1482-c4dc620d.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-1482",
+  "name": "entity_number",
+  "observed_at": "2011-09-23",
+  "predicate": "entity_number",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6092",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "201127810236",
+  "src": "https://www.bizapedia.com/on-q-wines-llc.html | objects.jsonl id=org:on-q-wines props.sos_* (match=FOUND-VARIANT)",
+  "subject": "org:on-q-wines",
+  "text": "201127810236",
+  "type": "fact",
+  "value": {
+   "date": "2011-09-23",
+   "grade": "LEAD",
+   "id": "EORG-1482",
+   "object": "201127810236",
+   "predicate": "entity_number",
+   "source": "https://www.bizapedia.com/on-q-wines-llc.html | objects.jsonl id=org:on-q-wines props.sos_* (match=FOUND-VARIANT)",
+   "subject": "org:on-q-wines"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "org:on-q-wines",
+     "name": "On Q Wines",
+     "path": "graph/organization/37/org-on-q-wines-3747f4f8.json",
+     "edge_id": "edge:294cbf1d67e855bfb4bdaebf647d266c0ef3643f28814620656e43c63e2a78c1",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

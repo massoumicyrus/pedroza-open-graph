@@ -1,0 +1,91 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:srga-lp",
+ "type": "donor",
+ "name": "SRGA LP",
+ "md": "graph/donor/donor-srga-lp-da755e76.md",
+ "json": "graph/donor/donor-srga-lp-da755e76.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-srga-lp-da755e76.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:srga-lp",
+  "kind": "donor",
+  "name": "SRGA LP",
+  "props": {
+   "note": "County committee donor; printed forms: SRGA LP"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:840",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:1dd1b20d9c1e2f261f74901a8bb73a349ad7d703816be400c6de397391388cc4",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "donated_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:1c64581465f51edf02420899dacc78a5f2b679b877746879db17978684cd8ba2",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  },
+  "temporal_proximity_90d": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "dec-2021-12-14-napa-21-1269",
+     "name": "PUBLIC HEARING 2:00 P.M. - 2 Hours (Walt Ranch Appeal) Consideration and possible action regarding an appeal filed by Center for Biological Diversity (Appellant",
+     "path": "graph/decision/dec-2021-12-14-napa-21-1269-20117cc5.json",
+     "edge_id": "edge:d2091046f49e86d68b01a8a1cd3d493a4542e3dfb9ae2b91918fe62507216f96",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "decision:poppy-refi-2021-10-12",
+     "name": "Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 (332 Troon)",
+     "path": "graph/decision/decision-poppy-refi-2021-10-12-76e190f1.json",
+     "edge_id": "edge:4cd2c53fbd697b89a233fce45e8dbd86731b3c58f93af3f33472b17af3fef723",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:84b8423b05ad8e6e8fcf0635a93775b6e5cd2c55dee960d45ccfa1c6da594152",
+     "name": "gave_to_committee_total",
+     "path": "graph/fact/2a/fact-sha256-84b8423b05ad8e6e8fcf0635a93775b6e5cd2c55dee960d4-2a543caf.json",
+     "edge_id": "edge:8a8a3e36880f12812c640ae701698caa4f0284629575652876cbc51ccece4b17",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

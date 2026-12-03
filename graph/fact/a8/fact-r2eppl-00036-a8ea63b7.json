@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPPL-00036",
+ "type": "fact",
+ "name": "campaign_donor",
+ "md": "graph/fact/a8/fact-r2eppl-00036-a8ea63b7.md",
+ "json": "graph/fact/a8/fact-r2eppl-00036-a8ea63b7.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/a8/fact-r2eppl-00036-a8ea63b7.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "SOURCED",
+  "id": "fact:R2EPPL-00036",
+  "name": "campaign_donor",
+  "observed_at": "2024-02-01",
+  "predicate": "campaign_donor",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:13491",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Circle R Ranch owner Peter Read contributed $5,000 to Pete Mott's 2024 District 4 campaign, among Mott's top reported donors (Mott reported $52,404 to Manfree's $120,785 as of 2024-02-01 reporting)",
+  "src": "http://lakeberryessanews.com/resources/Past--Issues/February-2024.pdf | February 2024 issue, campaign-donor report excerpt",
+  "subject": "person:pete-mott",
+  "text": "Circle R Ranch owner Peter Read contributed $5,000 to Pete Mott's 2024 District 4 campaign, among Mott's top reported donors (Mott reported $52,404 to Manfree's $120,785 as of 2024-02-01 reporting)",
+  "type": "fact",
+  "value": {
+   "date": "2024-02-01",
+   "grade": "SOURCED",
+   "id": "R2EPPL-00036",
+   "object": "Circle R Ranch owner Peter Read contributed $5,000 to Pete Mott's 2024 District 4 campaign, among Mott's top reported donors (Mott reported $52,404 to Manfree's $120,785 as of 2024-02-01 reporting)",
+   "predicate": "campaign_donor",
+   "source": "http://lakeberryessanews.com/resources/Past--Issues/February-2024.pdf | February 2024 issue, campaign-donor report excerpt",
+   "subject": "person:pete-mott"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:pete-mott",
+     "name": "Pete Mott",
+     "path": "graph/person/7e/person-pete-mott-7e092428.json",
+     "edge_id": "edge:a162e3eb5ad8fd7bd4480cba125538050f722d20a64ec030135e030cb3912fed",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

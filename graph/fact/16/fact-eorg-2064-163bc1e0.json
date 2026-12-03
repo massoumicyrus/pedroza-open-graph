@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EORG-2064",
+ "type": "fact",
+ "name": "agent_address",
+ "md": "graph/fact/16/fact-eorg-2064-163bc1e0.md",
+ "json": "graph/fact/16/fact-eorg-2064-163bc1e0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/16/fact-eorg-2064-163bc1e0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LEAD",
+  "id": "fact:EORG-2064",
+  "name": "agent_address",
+  "observed_at": "",
+  "predicate": "agent_address",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:6674",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "463 AVIATION BLVD, SANTA ROSA, CA, 95403",
+  "src": "https://www.bizapedia.com/summit-engineering-inc.html | objects.jsonl id=firm:summit-engineering-inc props.sos_* (match=FOUND)",
+  "subject": "firm:summit-engineering-inc",
+  "text": "463 AVIATION BLVD, SANTA ROSA, CA, 95403",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LEAD",
+   "id": "EORG-2064",
+   "object": "463 AVIATION BLVD, SANTA ROSA, CA, 95403",
+   "predicate": "agent_address",
+   "source": "https://www.bizapedia.com/summit-engineering-inc.html | objects.jsonl id=firm:summit-engineering-inc props.sos_* (match=FOUND)",
+   "subject": "firm:summit-engineering-inc"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "firm:summit-engineering-inc",
+     "name": "Summit Engineering, Inc.",
+     "path": "graph/firm/firm-summit-engineering-inc-f156d010.json",
+     "edge_id": "edge:75e291c2c9f4f8cf44910c1a6b31f48d6bbeaf4698b89392befedebf610efe17",
+     "evidence_status": "LEAD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

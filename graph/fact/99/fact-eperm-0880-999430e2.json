@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EPERM-0880",
+ "type": "fact",
+ "name": "graph_object_permit_cross_reference",
+ "md": "graph/fact/99/fact-eperm-0880-999430e2.md",
+ "json": "graph/fact/99/fact-eperm-0880-999430e2.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/99/fact-eperm-0880-999430e2.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "LINK-ONLY",
+  "id": "fact:EPERM-0880",
+  "name": "graph_object_permit_cross_reference",
+  "observed_at": "",
+  "predicate": "graph_object_permit_cross_reference",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:8360",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Use-permit condition, not an ECP GIS record; the Mountain Peak parcel (032-500-033) intersects ECP GIS permits P13-00144, P10-00112, P24-00109, P19-00351 and legacy FILENUM 98267 in the T1 spatial query",
+  "src": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Erosion_Control_Plans_public/FeatureServer/0 | graph/objects.jsonl object id as subject; register/T1 status as value",
+  "subject": "mp-groundwater-cap-condition",
+  "text": "Use-permit condition, not an ECP GIS record; the Mountain Peak parcel (032-500-033) intersects ECP GIS permits P13-00144, P10-00112, P24-00109, P19-00351 and legacy FILENUM 98267 in the T1 spatial query",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "LINK-ONLY",
+   "id": "EPERM-0880",
+   "object": "Use-permit condition, not an ECP GIS record; the Mountain Peak parcel (032-500-033) intersects ECP GIS permits P13-00144, P10-00112, P24-00109, P19-00351 and legacy FILENUM 98267 in the T1 spatial query",
+   "predicate": "graph_object_permit_cross_reference",
+   "source": "https://services1.arcgis.com/Ko5rxt00spOfjMqj/arcgis/rest/services/Erosion_Control_Plans_public/FeatureServer/0 | graph/objects.jsonl object id as subject; register/T1 status as value",
+   "subject": "mp-groundwater-cap-condition"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "mp-groundwater-cap-condition",
+     "name": "Mountain Peak Conditions of Approval — winery groundwater cap 3.44 AF/yr (P13-00320-UP)",
+     "path": "graph/permit/mp-groundwater-cap-condition-41882ee1.json",
+     "edge_id": "edge:45ef7b2948e73cd5af361f13f06bf1e0b1a762d9a6a8aa2d7fe2f1b0c1f20d9d",
+     "evidence_status": "LINK-ONLY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

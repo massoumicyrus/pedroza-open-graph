@@ -1,0 +1,101 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:karen-strolia",
+ "type": "person",
+ "name": "Karen Strolia",
+ "md": "graph/person/fb/person-karen-strolia-fbe1525a.md",
+ "json": "graph/person/fb/person-karen-strolia-fbe1525a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/fb/person-karen-strolia-fbe1525a.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:karen-strolia",
+  "kind": "person",
+  "name": "Karen Strolia",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9761",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:san-rafael-chamber-of-commerce",
+     "name": "San Rafael Chamber of Commerce",
+     "path": "graph/organization/51/organization-san-rafael-chamber-of-commerce-518da741.json",
+     "edge_id": "edge:c8401749edb5c1bd33e9cf5074b705067ff8f147e3cdb9905b92a8b00441f303",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  },
+  "registered_agent_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:san-rafael-chamber-of-commerce",
+     "name": "San Rafael Chamber of Commerce",
+     "path": "graph/organization/51/organization-san-rafael-chamber-of-commerce-518da741.json",
+     "edge_id": "edge:03df7d1415eb8d1391bc8f7ee20a8b318fae3c426f6dacc2ae4dad3ff6d0ad1b",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 5,
+   "listed": 5,
+   "items": [
+    {
+     "id": "fact:EPPL-00801",
+     "name": "registered_agent_of",
+     "path": "graph/fact/ef/fact-eppl-00801-ef237fe9.json",
+     "edge_id": "edge:bcb1ff5898b12c04ccac1a2a9a9bafd543d0832bb5c1f45439d7025ac960904b",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00802",
+     "name": "officer_of",
+     "path": "graph/fact/10/fact-eppl-00802-10634e05.json",
+     "edge_id": "edge:a6f05d23da102e3c15547ca65dfcc2836e008e9487a91b9698f59a75f7151a3d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00803",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/59/fact-eppl-00803-5990cece.json",
+     "edge_id": "edge:66e30cd6a26f0c13e99fcf326cd9bf1a5319840d3cf9dd33d7545d9165591c40",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0699",
+     "name": "registered_agent_of",
+     "path": "graph/fact/62/fact-f-s0699-625f4742.json",
+     "edge_id": "edge:c167bc6273ddfde27e05759f0b6ef29d0c79d269a436d1eadad635f5c1618f26",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0702",
+     "name": "officer_of",
+     "path": "graph/fact/0e/fact-f-s0702-0e42d4c1.json",
+     "edge_id": "edge:a6941fb893304768d6adbbaafc38c0cda2bef9df23447fe6daa198c9ee70b715",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

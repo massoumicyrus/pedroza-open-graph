@@ -1,0 +1,37 @@
+# Children's Museum of Napa Valley
+
+`Children's Museum of Napa Valley` · type `entity` · [JSON](children-s-museum-of-napa-valley-ec7be93e.json)
+
+## Record
+
+- **id**: Children's Museum of Napa Valley
+- **type**: entity
+- **name**: Children's Museum of Napa Valley
+- **degree**: `1`
+- **kind**: entity
+- **props**: 
+
+```json
+{}
+```
+
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "objects.jsonl:9397",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+ }
+]
+```
+
+- **visibility**: public
+
+## Links in (other → this)
+
+**board member — FUNdraising Chair** (1)
+
+- [Brenda Pedroza](../person/3b/person-brenda-pedroza-3b825820.md) `person:brenda-pedroza`
+

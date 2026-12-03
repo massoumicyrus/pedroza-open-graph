@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EMNY-00043",
+ "type": "fact",
+ "name": "schedule_A_contribution_received",
+ "md": "graph/fact/90/fact-emny-00043-90c88442.md",
+ "json": "graph/fact/90/fact-emny-00043-90c88442.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/90/fact-emny-00043-90c88442.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:EMNY-00043",
+  "name": "schedule_A_contribution_received",
+  "observed_at": "",
+  "predicate": "schedule_A_contribution_received",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:2845",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Silverado Partners | $1000.00 | Tran_ID none printed | occ  / emp",
+  "src": "/home/hatch/workspace/napa-graph/round2/04-money/county-schedule-a-lines.tsv | filing A12 period A Sch A Tran_ID",
+  "subject": "committee:1374964",
+  "text": "Silverado Partners | $1000.00 | Tran_ID none printed | occ  / emp",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "PRIMARY",
+   "id": "EMNY-00043",
+   "object": "Silverado Partners | $1000.00 | Tran_ID none printed | occ  / emp",
+   "predicate": "schedule_A_contribution_received",
+   "source": "/home/hatch/workspace/napa-graph/round2/04-money/county-schedule-a-lines.tsv | filing A12 period A Sch A Tran_ID",
+   "subject": "committee:1374964"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:e74bf5530f4f9ebf5055da9ac6902254b4ebed41e41ceb742b6417b8f5e85c0c",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:gwen-mayer",
+ "type": "person",
+ "name": "Gwen Mayer",
+ "md": "graph/person/9e/person-gwen-mayer-9e56aac3.md",
+ "json": "graph/person/9e/person-gwen-mayer-9e56aac3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/9e/person-gwen-mayer-9e56aac3.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:gwen-mayer",
+  "kind": "person",
+  "name": "Gwen Mayer",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9763",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:san-rafael-chamber-of-commerce",
+     "name": "San Rafael Chamber of Commerce",
+     "path": "graph/organization/51/organization-san-rafael-chamber-of-commerce-518da741.json",
+     "edge_id": "edge:af37ef9a6b544180e11a2474458c27f0cc61387021f1bcaf3af6401cf4965c6c",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00806",
+     "name": "officer_of",
+     "path": "graph/fact/87/fact-eppl-00806-87a090b5.json",
+     "edge_id": "edge:3b54055b97b05d828549a917f2876220e3cc8c9b9eae9398777f499103279e99",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00807",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/1e/fact-eppl-00807-1ee8fc78.json",
+     "edge_id": "edge:641e036c4de4c412d4d175b5cba84e79f0fb23fd1aa1106a14b6762b6429a5e5",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S0701",
+     "name": "officer_of",
+     "path": "graph/fact/55/fact-f-s0701-5560c4e2.json",
+     "edge_id": "edge:e6056b21cd5413fa645997ec4c149ab7e36d65f504eb1a34f11137dc2f5d9d0e",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

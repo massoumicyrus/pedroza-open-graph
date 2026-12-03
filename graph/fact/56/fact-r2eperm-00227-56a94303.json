@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00227",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/56/fact-r2eperm-00227-56a94303.md",
+ "json": "graph/fact/56/fact-r2eperm-00227-56a94303.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/56/fact-r2eperm-00227-56a94303.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00227",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-06-08",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12875",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 3C-2 EMPRESS VINEYARD; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2026; status Issued; version 4; effective 2026-06-08; expiry 2026-12-31; reported size 4.8 ACRES; geometry calc_acres 4.00800125; crop GRAPE, WINE; location 210 SOSCOL CREEK ROAD; permit_num_site_id 28002013C-2; pk_permit 1297433; pk_site_id 14645048; version rows in service for this site: 21",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800201' AND site_id='3C-2' (latest of 21 version rows, live fetch 2026-11-16)",
+  "subject": "site:3C-2-EMPRESS-VINEYARD",
+  "text": "site 3C-2 EMPRESS VINEYARD; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2026; status Issued; version 4; effective 2026-06-08; expiry 2026-12-31; reported size 4.8 ACRES; geometry calc_acres 4.00800125; crop GRAPE, WINE; location 210 SOSCOL CREEK ROAD; permit_num_site_id 28002013C-2; pk_permit 1297433; pk_site_id 14645048; version rows in service for this site: 21",
+  "type": "fact",
+  "value": {
+   "date": "2026-06-08",
+   "grade": "RECORD",
+   "id": "R2EPERM-00227",
+   "object": "site 3C-2 EMPRESS VINEYARD; permit 2800201; permittee HERITAGE VINEYARD MGMT., INC.; permit_yr 2026; status Issued; version 4; effective 2026-06-08; expiry 2026-12-31; reported size 4.8 ACRES; geometry calc_acres 4.00800125; crop GRAPE, WINE; location 210 SOSCOL CREEK ROAD; permit_num_site_id 28002013C-2; pk_permit 1297433; pk_site_id 14645048; version rows in service for this site: 21",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800201' AND site_id='3C-2' (latest of 21 version rows, live fetch 2026-11-16)",
+   "subject": "site:3C-2-EMPRESS-VINEYARD"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:3C-2-EMPRESS-VINEYARD",
+     "name": "site:3C-2-EMPRESS-VINEYARD",
+     "path": "graph/site/site-3c-2-empress-vineyard-71d218b3.json",
+     "edge_id": "edge:ca00e37864dcef0ea982b713ffdac426b91ece7bad7aaf21cb52e752acb412d0",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

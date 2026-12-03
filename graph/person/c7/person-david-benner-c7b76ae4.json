@@ -1,0 +1,82 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person-david-benner",
+ "type": "person",
+ "name": "David Benner",
+ "md": "graph/person/c7/person-david-benner-c7b76ae4.md",
+ "json": "graph/person/c7/person-david-benner-c7b76ae4.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/c7/person-david-benner-c7b76ae4.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "person-david-benner",
+  "kind": "person",
+  "name": "David Benner",
+  "props": {
+   "note": "AMCG; presented the PMCD update work to the AAC Mar 5, 2018.",
+   "sources": [
+    "lanes/laneB-procurement.md §6"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1583",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-amcg",
+     "name": "Aviation Management Consulting Group, Inc. (AMCG)",
+     "path": "graph/company/company-amcg-77e59b95.json",
+     "edge_id": "edge:674d609beccb45f00d2e3581d935107281cf69d9808735af391d8dc1326f7f4a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 4,
+   "listed": 4,
+   "items": [
+    {
+     "id": "fact:EPPL-00275",
+     "name": "role_or_description",
+     "path": "graph/fact/21/fact-eppl-00275-21591eb1.json",
+     "edge_id": "edge:2de9f397ef628134411ddd4c107ee8b0c152b83dcd16f3c7d0c2eae99ef8a27e",
+     "evidence_status": "LEAD"
+    },
+    {
+     "id": "fact:EPPL-00276",
+     "name": "officer_of",
+     "path": "graph/fact/a3/fact-eppl-00276-a385828a.json",
+     "edge_id": "edge:d673fd0ffe8a3c50de5a1ba0cc5d50a90c2432e9b91c6f438b95dd1523a1124d",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00277",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/0b/fact-eppl-00277-0b1feaf5.json",
+     "edge_id": "edge:2c29de92cefbe23e10a3493438c72323a1d51b18c5569df88e0840345b706b2f",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1888",
+     "name": "officer_of",
+     "path": "graph/fact/af/fact-f-s1888-af8fbb05.json",
+     "edge_id": "edge:1681816fe24c2735f543b38480494a87ad9f15d4eb67e068b1d65989bb378a88",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

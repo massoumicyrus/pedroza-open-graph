@@ -1,0 +1,61 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-instar-asset-management",
+ "type": "company",
+ "name": "InstarAGF Asset Management Inc. / Instar Asset Management",
+ "md": "graph/company/company-instar-asset-management-6f7fe524.md",
+ "json": "graph/company/company-instar-asset-management-6f7fe524.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/company/company-instar-asset-management-6f7fe524.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "company-instar-asset-management",
+  "kind": "company",
+  "name": "InstarAGF Asset Management Inc. / Instar Asset Management",
+  "props": {
+   "note": "Toronto; majority owner of Skyservice Investments Inc. from Sep 2017 (Essential Infrastructure Fund); shared primary ownership of Skyservice and Leading Edge Jet Center from 2019.",
+   "sources": [
+    "lanes/laneA-history-ownership.md facts 50, 52"
+   ]
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:1548",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "company",
+  "visibility": "public"
+ },
+ "out": {
+  "majority_owner_from_2017": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company-skyservice-investments-inc",
+     "name": "Skyservice Investments Inc.",
+     "path": "graph/company/company-skyservice-investments-inc-83ceec54.json",
+     "edge_id": "edge:fca3905891c6790fcc22c37d6bc6e362219f1f1e9620bd87a524160b94f64998",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:vm16-laneA-00310",
+     "name": "abc_license_search",
+     "path": "graph/fact/a8/fact-vm16-lanea-00310-a8fdb830.json",
+     "edge_id": "edge:63f67701ed7315720f8d19edd613813c30972e88d492f5fd017eccb1e93c14b8",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

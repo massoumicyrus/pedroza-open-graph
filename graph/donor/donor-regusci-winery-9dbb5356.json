@@ -1,0 +1,58 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "donor:regusci-winery",
+ "type": "donor",
+ "name": "Regusci Winery (as printed)",
+ "md": "graph/donor/donor-regusci-winery-9dbb5356.md",
+ "json": "graph/donor/donor-regusci-winery-9dbb5356.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/donor/donor-regusci-winery-9dbb5356.json",
+ "aliases": [],
+ "record": {
+  "degree": 1,
+  "id": "donor:regusci-winery",
+  "kind": "donor",
+  "name": "Regusci Winery (as printed)",
+  "props": {
+   "note": "Nonmonetary contributor form in the county record"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:928",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "donor",
+  "visibility": "public"
+ },
+ "out": {
+  "contributed_nonmonetary_to": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:547170e6dfc335557a4f15ca54d9e06509b8949432b187e3979d783a0d199a5d",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "fact:sha256:fcf29a4ac8692056b895e8fc57de4af1ace5c9003a948730c354825de7e6ca80",
+     "name": "gave_nonmonetary_total",
+     "path": "graph/fact/59/fact-sha256-fcf29a4ac8692056b895e8fc57de4af1ace5c9003a948730-59a024f7.json",
+     "edge_id": "edge:d0f63b63030704178a333e15b4867c0754b4e9ba946e85754aef7d9aee7b7b16",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ }
+}

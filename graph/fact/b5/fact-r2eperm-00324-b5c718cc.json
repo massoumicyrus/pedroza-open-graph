@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EPERM-00324",
+ "type": "fact",
+ "name": "calag_site_latest_record",
+ "md": "graph/fact/b5/fact-r2eperm-00324-b5c718cc.md",
+ "json": "graph/fact/b5/fact-r2eperm-00324-b5c718cc.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/b5/fact-r2eperm-00324-b5c718cc.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2EPERM-00324",
+  "name": "calag_site_latest_record",
+  "observed_at": "2026-12-30",
+  "predicate": "calag_site_latest_record",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12972",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "site 6D-2 TRUBODY REVERS; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 16 ACRES; geometry calc_acres 16.5066172; crop GRAPE, WINE; location 5444 TRUBODY LN; permit_num_site_id 28004876D-2; pk_permit 1303003; pk_site_id 14809457; version rows in service for this site: 2",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800487' AND site_id='6D-2' (latest of 2 version rows, live fetch 2026-11-16)",
+  "subject": "site:6D-2-TRUBODY-REVERS",
+  "text": "site 6D-2 TRUBODY REVERS; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 16 ACRES; geometry calc_acres 16.5066172; crop GRAPE, WINE; location 5444 TRUBODY LN; permit_num_site_id 28004876D-2; pk_permit 1303003; pk_site_id 14809457; version rows in service for this site: 2",
+  "type": "fact",
+  "value": {
+   "date": "2026-12-30",
+   "grade": "RECORD",
+   "id": "R2EPERM-00324",
+   "object": "site 6D-2 TRUBODY REVERS; permit 2800487; permittee CORTINA VINEYARD MANAGEMENT; permit_yr 2026; status Issued; version 3; effective 2026-12-30; expiry 2026-12-31; reported size 16 ACRES; geometry calc_acres 16.5066172; crop GRAPE, WINE; location 5444 TRUBODY LN; permit_num_site_id 28004876D-2; pk_permit 1303003; pk_site_id 14809457; version rows in service for this site: 2",
+   "predicate": "calag_site_latest_record",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/CalAgPermits_Field_Boundaries/FeatureServer/0 | query?where=permit_number='2800487' AND site_id='6D-2' (latest of 2 version rows, live fetch 2026-11-16)",
+   "subject": "site:6D-2-TRUBODY-REVERS"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "site:6D-2-TRUBODY-REVERS",
+     "name": "site:6D-2-TRUBODY-REVERS",
+     "path": "graph/site/site-6d-2-trubody-revers-e406fd43.json",
+     "edge_id": "edge:f26a09ee0acca4c4c81289b39866f5e5508ae56acb1a305d6c2784c0506b630d",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

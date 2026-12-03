@@ -1,0 +1,100 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G046",
+ "type": "proposed_evidence_acquisition",
+ "name": "Behested payments and amendments",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g046-622f6f7f.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g046-622f6f7f.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g046-622f6f7f.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County filing officer",
+  "domain": "Declared incentives",
+  "id": "acquisition:G046",
+  "name": "Behested payments and amendments",
+  "priority_as_reported": "P1",
+  "proposal_ref": "sha256:c3065c3598b6d073bfc88c9524396de8818fd3e23dd7cebfb19e17e97fa8a32d",
+  "provenance": [
+   {
+    "locator": "acquisitions/G046",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Behested payments and amendments",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G046"
+ },
+ "out": {
+  "candidate_scope_overlap": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "request:napa-county:26-1547",
+     "name": "Campaign filing records",
+     "path": "graph/public_records_request/request-napa-county-26-1547-0cd22fcd.json",
+     "edge_id": "edge:57f685aa6a88e20457a20374c5cd0a3cb8545cdba0150663cc5f06ac8c576b08",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:bfdc165f6298caf4de49a49a1140413acfcac2d14f8d616539b0d3086d98dce2",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:c3065c3598b6d073bfc88c9524396de8818fd3e23dd7cebfb19e17e97fa8a32d",
+     "name": "Source content c3065c3598b6",
+     "path": "graph/source_content/51/sha256-c3065c3598b6d073bfc88c9524396de8818fd3e23dd7cebfb19e1-51960c8f.json",
+     "edge_id": "edge:1177b9e09af848e0d5c891896cb00643bca6fadaa2ed99c98fed31c4238c9819",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "request:california-fair-political-practices-commission:PX-15",
+     "name": "Public records of case 2022-00267 and office-specific disclosures",
+     "path": "graph/public_records_request/request-california-fair-political-practices-commission-px-15-2610241d.json",
+     "edge_id": "edge:eb1ca2abc1619c5fef38b87785dbf9d00bf8eae9750344072ec1120cff8242e3",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:city-of-napa:PX-07",
+     "name": "Public disclosures and political-finance filing index",
+     "path": "graph/public_records_request/request-city-of-napa-px-07-3a3334d0.json",
+     "edge_id": "edge:4a1876ee37fb498d547e2aeb494ecfe203e2076f640a3b084f4b72162f8a8328",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1588",
+     "name": "Remaining public campaign and disclosure indexes and amendments",
+     "path": "graph/public_records_request/request-napa-county-26-1588-75aa8e12.json",
+     "edge_id": "edge:2014b0b28b411e0cd4cc38f30b0fe1357ecee7acd889ca681da42cb69482e726",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

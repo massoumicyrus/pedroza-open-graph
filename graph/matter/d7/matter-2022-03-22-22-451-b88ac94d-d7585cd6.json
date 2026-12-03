@@ -1,0 +1,99 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "matter:2022-03-22-22-451-b88ac94d",
+ "type": "matter",
+ "name": "County Executive Officer requests the following actions regarding the Napa County Wildlife Conservation Commission: 1. The appointment of one of the following a",
+ "md": "graph/matter/d7/matter-2022-03-22-22-451-b88ac94d-d7585cd6.md",
+ "json": "graph/matter/d7/matter-2022-03-22-22-451-b88ac94d-d7585cd6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/matter/d7/matter-2022-03-22-22-451-b88ac94d-d7585cd6.json",
+ "aliases": [
+  "matter:2022-03-22-22-451"
+ ],
+ "record": {
+  "degree": 1,
+  "id": "matter:2022-03-22-22-451-b88ac94d",
+  "kind": "matter",
+  "name": "County Executive Officer requests the following actions regarding the Napa County Wildlife Conservation Commission: 1. The appointment of one of the following applicants: Thomas Collins, Bryce Luhn, o",
+  "props": {
+   "body": "lane4-bos-2021-2022.jsonl",
+   "date": "2022-03-22",
+   "file": "22-451",
+   "merged_alias_ids": [
+    "matter:2022-03-22-22-451"
+   ],
+   "source_url": "https://napa.legistar.com/LegislationDetail.aspx?ID=4225&GUID=0FCAA905-71A0-4F29-B520-AAC4F070EADF"
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:16075",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "matter",
+  "visibility": "public"
+ },
+ "out": {
+  "decided_by_board_incl": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:ce7dab08c59772afcaeff784bc4cc8fa7dc1534532ddf6e68baca4cf1c1284b3",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "fact:R2EVOTE-06325",
+     "name": "board_action_recorded",
+     "path": "graph/fact/ed/fact-r2evote-06325-edc28dbd.json",
+     "edge_id": "edge:7275bc14283fd9dcfb8fd3977a7aad77f3abdfd7eb91a584ceb1ce9c78914bb6",
+     "evidence_status": "MINUTES-EXTRACT"
+    },
+    {
+     "id": "fact:R2EVOTE-06326",
+     "name": "vote_tally_recorded",
+     "path": "graph/fact/aa/fact-r2evote-06326-aa66043c.json",
+     "edge_id": "edge:ec5c579c4e4b0457b9d3d85a1940bf25ab7a73d40a887b413e485533de168255",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "vote_aye": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:e6231cb3a66678a80593da0709eb182318104fd6973a71234291e5a894f578ff",
+     "evidence_status": "MINUTES-EXTRACT"
+    }
+   ]
+  },
+  "voted": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-PERSON-PEDROZA",
+     "name": "Alfredo Pedroza",
+     "path": "graph/person/de/ent-person-pedroza-ded5664a.json",
+     "edge_id": "edge:6edeedb054e5427fab19baa6141b440274acb041a2ab9b985bf2397f84db7af8",
+     "evidence_status": "aye"
+    }
+   ]
+  }
+ }
+}

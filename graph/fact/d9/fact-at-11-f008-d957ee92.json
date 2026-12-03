@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:AT-11-F008",
+ "type": "fact",
+ "name": "form460_period_totals",
+ "md": "graph/fact/d9/fact-at-11-f008-d957ee92.md",
+ "json": "graph/fact/d9/fact-at-11-f008-d957ee92.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/d9/fact-at-11-f008-d957ee92.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "source_record",
+  "id": "fact:AT-11-F008",
+  "name": "form460_period_totals",
+  "observed_at": "2021-07-01",
+  "predicate": "form460_period_totals",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:30154",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "filing A5 period 2021-07-01/2021-12-31: Line 6 payments $60563.65; Line 11 total expenditures $85743.65; ending cash $118512.19; outstanding debts $25180.00",
+  "src": "round2/04-money/county-forms-inventory.tsv (filed Form 460 family, round-2 portal pull)",
+  "subject": "committee:1374964",
+  "text": "filing A5 period 2021-07-01/2021-12-31: Line 6 payments $60563.65; Line 11 total expenditures $85743.65; ending cash $118512.19; outstanding debts $25180.00",
+  "type": "fact",
+  "value": {
+   "date": "2021-07-01",
+   "grade": "",
+   "id": "AT-11-F008",
+   "object": "filing A5 period 2021-07-01/2021-12-31: Line 6 payments $60563.65; Line 11 total expenditures $85743.65; ending cash $118512.19; outstanding debts $25180.00",
+   "predicate": "form460_period_totals",
+   "source": "round2/04-money/county-forms-inventory.tsv (filed Form 460 family, round-2 portal pull)",
+   "subject": "committee:friends-of-alfredo-pedroza"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:1374964",
+     "name": "Friends of Alfredo Pedroza for Supervisor (FPPC 1374964)",
+     "path": "graph/committee/committee-1374964-8bb971be.json",
+     "edge_id": "edge:4680ece13a0008e9e7b2dfd514719ff8cba834ad06bf27a59114811837be9dd3",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

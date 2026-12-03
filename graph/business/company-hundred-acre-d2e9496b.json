@@ -1,0 +1,111 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "company-hundred-acre",
+ "type": "business",
+ "name": "Hundred Acre",
+ "md": "graph/business/company-hundred-acre-d2e9496b.md",
+ "json": "graph/business/company-hundred-acre-d2e9496b.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/business/company-hundred-acre-d2e9496b.json",
+ "aliases": [],
+ "record": {
+  "aliases": "Hundred Acre Wine; Hundred Acre Wine Group; Hundred Acre Wine Group Inc.; Hundred Acre Wines; Hundred Acre — Jayson Woodbridge",
+  "evidence_status": "source_reported_entity",
+  "id": "company-hundred-acre",
+  "identity_status": "source_registry_identity",
+  "name": "Hundred Acre",
+  "ontology": "02 Federal investigation; 04 Campaign money & donors",
+  "provenance": [
+   {
+    "locator": "canonical_name and entity_type",
+    "source_id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:17810"
+   }
+  ],
+  "roles_as_reported": "Woodbridge's vineyard; among the 40 subpoenaed | Woodbridge's winery; named in the subpoena | winery named among those in the subpoena coverage | winery; gave $25,000 to the Fund; named in the subpoena | PAC donor of $25,000 (October 2022) | Woodbridge's wine group | (+1 further roles in the source row)",
+  "source_entity_type": "company / business (legal form as sourced)",
+  "type": "business",
+  "visibility": "public"
+ },
+ "out": {
+  "classified_as": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "ontology:pedroza:7d179dd61a4ca370",
+     "name": "04 Campaign money & donors",
+     "path": "graph/ontology/ontology-pedroza-7d179dd61a4ca370-b36d2d26.json",
+     "edge_id": "edge:541d89294515508373bfdea33a943d99d4de2bc159e346dbe9402d8d2fd7652e",
+     "evidence_status": null
+    },
+    {
+     "id": "ontology:pedroza:caef58ed52e869fc",
+     "name": "02 Federal investigation",
+     "path": "graph/ontology/ontology-pedroza-caef58ed52e869fc-3bc0300e.json",
+     "edge_id": "edge:74b395e5773b1f0a9ddaea0cee7b7098150229aca053da5dd2b38d26eedc5c87",
+     "evidence_status": null
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:862da457a65f19102ae8581efde5f8bc515ec7fe90b5077be059a923e89ce5ea",
+     "evidence_status": null
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:17810",
+     "name": "WAR ROOM — entity registry",
+     "path": "graph/_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9#row-17810",
+     "edge_id": "edge:b85fb9f2489f67184257c066b67b21e6a56dc9ee49aadaeb2c866d8d6cc1b2fe",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "article:all-in-the-pedroza-record",
+     "name": "All In: The Pedroza Record",
+     "path": "graph/article/article-all-in-the-pedroza-record-74ee4d32.json",
+     "edge_id": "edge:3681ab90e0d353c1b3af412a731408c4548f1848f5111b72a45685fe0503ac1a",
+     "evidence_status": "source_reported"
+    }
+   ]
+  },
+  "payer_as_reported": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "sheetrow:1hczzxOEfuPj7PrmYeJEzi2IaMu6tQbvQqC9AcolIvUg:1613771930:17337",
+     "name": "WAR ROOM — money ledger",
+     "path": "graph/_sheets/source-sheet-1hczzxoefupj7prmyejezi2iamu6tqbvqqc9acolivug-16-d16974e7#row-17337",
+     "edge_id": "edge:9f63cb5b3ceac8595abaf1bd563dffd9073d13a18669fb4336e32756b88e91d8",
+     "evidence_status": "source_reported_label"
+    },
+    {
+     "id": "sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:0:17337",
+     "name": "WAR ROOM — money ledger",
+     "path": "graph/_sheets/source-sheet-1wbgcjmflatq23mp0-6-ktqt1bzqlgggqwt2juoyrvl0-0-d205dcf9#row-17337",
+     "edge_id": "edge:5cee97a347b455bd0606b74146aff6f45ba7ef3aee1de6152503726b0856d0c2",
+     "evidence_status": "source_reported_label"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2EORG-00056",
+ "type": "fact",
+ "name": "compost_facility_permit_cap",
+ "md": "graph/fact/4c/fact-r2eorg-00056-4c8b49e0.md",
+ "json": "graph/fact/4c/fact-r2eorg-00056-4c8b49e0.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/4c/fact-r2eorg-00056-4c8b49e0.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "CONFIRMED",
+  "id": "fact:R2EORG-00056",
+  "name": "compost_facility_permit_cap",
+  "observed_at": "",
+  "predicate": "compost_facility_permit_cap",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:12583",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "34,000 tons per year; 240 vehicles per day maximum (Napa County PBES permit)",
+  "src": "https://www.napacounty.gov/1534/Upper-Valley-Waste-Management-Agency | UVWMA page, LEA Q&A on permitted volumes",
+  "subject": "company:upper-valley-disposal-service",
+  "text": "34,000 tons per year; 240 vehicles per day maximum (Napa County PBES permit)",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "CONFIRMED",
+   "id": "R2EORG-00056",
+   "object": "34,000 tons per year; 240 vehicles per day maximum (Napa County PBES permit)",
+   "predicate": "compost_facility_permit_cap",
+   "source": "https://www.napacounty.gov/1534/Upper-Valley-Waste-Management-Agency | UVWMA page, LEA Q&A on permitted volumes",
+   "subject": "company:upper-valley-disposal"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "company:upper-valley-disposal-service",
+     "name": "Upper Valley Disposal Service",
+     "path": "graph/company/company-upper-valley-disposal-service-e7f8b462.json",
+     "edge_id": "edge:687b555ad03862db930c5a5494b66edafbb0eb7a8c15e534e70bcc860c11a7d4",
+     "evidence_status": "CONFIRMED"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

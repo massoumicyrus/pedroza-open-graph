@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:EV-00103",
+ "type": "fact",
+ "name": "recusal_events_strict_minutes_extract",
+ "md": "graph/fact/87/fact-ev-00103-870be958.md",
+ "json": "graph/fact/87/fact-ev-00103-870be958.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/87/fact-ev-00103-870be958.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "REPORT",
+  "id": "fact:EV-00103",
+  "name": "recusal_events_strict_minutes_extract",
+  "observed_at": "",
+  "predicate": "recusal_events_strict_minutes_extract",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:10752",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "5",
+  "src": "pedroza-votes/lane2-bos-2017-2018.jsonl | Strict-pattern count over lanes 1-5 (name immediately tied to 'recused' / 'Recusals:' / 'Recused (Name)' in minutes text)",
+  "subject": "person:ramos",
+  "text": "5",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "REPORT",
+   "id": "EV-00103",
+   "object": "5",
+   "predicate": "recusal_events_strict_minutes_extract",
+   "source": "pedroza-votes/lane2-bos-2017-2018.jsonl | Strict-pattern count over lanes 1-5 (name immediately tied to 'recused' / 'Recusals:' / 'Recused (Name)' in minutes text)",
+   "subject": "person:ramos"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "person:ramos",
+     "name": "person:ramos",
+     "path": "graph/person/cb/person-ramos-cb63936e.json",
+     "edge_id": "edge:b612cb36168a7b24b2902d7a9fd7b70a12f2f46faf2b162bc1bbea363673b6e8",
+     "evidence_status": "REPORT"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

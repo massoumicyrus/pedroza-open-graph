@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:sha256:d9135464c3307d31d33d88f7143b3066827cfb3ca661e56d6c9f3fd6b6df3ee8",
+ "type": "fact",
+ "name": "loans_received_all_filings",
+ "md": "graph/fact/bd/fact-sha256-d9135464c3307d31d33d88f7143b3066827cfb3ca661e56d-bd56fccb.md",
+ "json": "graph/fact/bd/fact-sha256-d9135464c3307d31d33d88f7143b3066827cfb3ca661e56d-bd56fccb.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/bd/fact-sha256-d9135464c3307d31d33d88f7143b3066827cfb3ca661e56d-bd56fccb.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "PRIMARY",
+  "id": "fact:sha256:d9135464c3307d31d33d88f7143b3066827cfb3ca661e56d6c9f3fd6b6df3ee8",
+  "name": "loans_received_all_filings",
+  "observed_at": "2024-12-31",
+  "predicate": "loans_received_all_filings",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:20924",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "Schedule B / Summary Line 2 = $0.00 in all four filings (2834333, 2872526, 2934951, 3008850). The committee never borrowed; no Schedule F loan exists.",
+  "src": "round2/04-money (filed Form 460 PDFs, Cal-Access pull) via VM 03 phase 2",
+  "subject": "committee:pedroza-for-state-senate-2024",
+  "text": "Schedule B / Summary Line 2 = $0.00 in all four filings (2834333, 2872526, 2934951, 3008850). The committee never borrowed; no Schedule F loan exists.",
+  "type": "fact",
+  "value": {
+   "date": "2024-12-31",
+   "grade": "PRIMARY",
+   "id": "F01",
+   "object": "Schedule B / Summary Line 2 = $0.00 in all four filings (2834333, 2872526, 2934951, 3008850). The committee never borrowed; no Schedule F loan exists.",
+   "predicate": "loans_received_all_filings",
+   "source": "round2/04-money (filed Form 460 PDFs, Cal-Access pull) via VM 03 phase 2",
+   "subject": "committee:pedroza-for-state-senate-2024"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "committee:pedroza-for-state-senate-2024",
+     "name": "committee:pedroza-for-state-senate-2024",
+     "path": "graph/committee/committee-pedroza-for-state-senate-2024-5ef3110a.json",
+     "edge_id": "edge:b48c54a1224fc82ed72a84d3dbf5adecf94d557b48bec23375cb8b562fbddacd",
+     "evidence_status": "PRIMARY"
+    }
+   ]
+  }
+ },
+ "in": {}
+}

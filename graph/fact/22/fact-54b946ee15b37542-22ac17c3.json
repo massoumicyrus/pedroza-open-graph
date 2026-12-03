@@ -1,0 +1,123 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:54b946ee15b37542",
+ "type": "fact",
+ "name": "Provecho Wine Company LLC, CA entity 202565418149, formed in California; Statement of Information filed 2025-01-23 lists principal address [street address omitt",
+ "md": "graph/fact/22/fact-54b946ee15b37542-22ac17c3.md",
+ "json": "graph/fact/22/fact-54b946ee15b37542-22ac17c3.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/22/fact-54b946ee15b37542-22ac17c3.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "third_party_copy_of_filing",
+  "history": [
+   {
+    "action": "edit",
+    "at": "2026-11-16T06:00:35.474Z",
+    "previous_hash": "4a28b90421649d5fa2c20fe742cd62adf67d260a8e44c2772067bd853e517b68",
+    "reason": "Reconcile canonical statement and evidence scope against original source or retained source limits."
+   }
+  ],
+  "id": "fact:54b946ee15b37542",
+  "locator": "SOS Statement of Information BA20250163911, Entity Details / Managers / Agent sections",
+  "name": "Provecho Wine Company LLC, CA entity 202565418149, formed in California; Statement of Information filed 2025-01-23 lists principal address [street address omitt",
+  "observed_at": "2026-11-11T07:18:27.000Z",
+  "predicate": "sos_identity_and_managers",
+  "provenance": [
+   {
+    "locator": "records/fact:54b946ee15b37542",
+    "source_id": "source:build:jarticle:pedroza-protocol:v9"
+   },
+   {
+    "locator": "records/fact:54b946ee15b37542",
+    "source_id": "source:archive:2026-11-12"
+   }
+  ],
+  "quote": "Entity No. 202565418149; managers Alfredo Pedroza and Brenda C Pedroza, both at [street address omitted], NAPA, CA 94559; Agent for Service of Process: UNITED STATES CORPORATION AGENTS, INC.; Type of Business: Making and selling wine.",
+  "reconciliation": {
+   "checked_at": "2026-11-16T06:00:35.225Z",
+   "note": "The cited PDF is hosted by Bizprofile, not California SOS. Preserve the described filing date; current management and registry status are not established."
+  },
+  "source_date": "2025-01-23",
+  "source_ids": [
+   "doc:c2a146ebb0e9bded4aed194c3319e6a854ced3787c775470f088f88f1dbc3dd5"
+  ],
+  "source_versions": {
+   "archive-v8": "sha256:3800f435987ac104a3f2d539b086a3a27c3a85492acc4bc27de2c9e6bb1e265f",
+   "build-v9": "sha256:3800f435987ac104a3f2d539b086a3a27c3a85492acc4bc27de2c9e6bb1e265f"
+  },
+  "src": "https://static.bizprofile.net/6/5/5/1/0/8/65510832.pdf",
+  "subject": "ENT-ORG-PROVECHO-WINE-COMPANY-LLC",
+  "text": "Provecho Wine Company LLC, CA entity 202565418149, formed in California; Statement of Information filed 2025-01-23 lists principal address [street address omitted], Napa, CA 94559, managers Alfredo Pedroza and Brenda C Pedroza (both at that address), agent for service of process United States Corporation Agents, Inc., business: making and selling wine.",
+  "type": "fact",
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "ENT-ORG-PROVECHO-WINE-COMPANY-LLC",
+     "name": "Provecho Wine Company LLC",
+     "path": "graph/business/ent-org-provecho-wine-company-llc-816bcef0.json",
+     "edge_id": "edge:41deb6401702b05dc685cdb1837fd6e36ec5f0fd2da4ac243f9b1e7ece902f4b",
+     "evidence_status": "source_record"
+    }
+   ]
+  },
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:7adf2375e172e6177e6b74b2e298f791c1fba12f92bfb9dc090a4dfea8684036",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:3800f435987ac104a3f2d539b086a3a27c3a85492acc4bc27de2c9e6bb1e265f",
+     "name": "Source content 3800f435987a",
+     "path": "graph/source_content/89/sha256-3800f435987ac104a3f2d539b086a3a27c3a85492acc4bc27de2c-89254964.json",
+     "edge_id": "edge:e202f5997d9755f8d3c67440e2cea008adea43d6d83664c08b98dbfd83ba2d27",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  },
+  "sourced_from": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "doc:c2a146ebb0e9bded4aed194c3319e6a854ced3787c775470f088f88f1dbc3dd5",
+     "name": "Provecho Wine Company LLC Statement of Information (CA SOS filing BA20250163911, filed 2025-01-23)",
+     "path": "graph/document/21/doc-c2a146ebb0e9bded4aed194c3319e6a854ced3787c775470f088f88f-2103d4d3.json",
+     "edge_id": "edge:6d90fea1e3c246737aaf1a1668386f177636493fa6cf5871d0a05cc5144c467d",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "document:pedroza-reconciliation-2026-11-15",
+     "name": "Complete Pedroza graph and site reconciliation",
+     "path": "graph/document/ca/document-pedroza-reconciliation-2026-11-15-cadfc4c1.json",
+     "edge_id": "edge:3cceeb4765c8a47678b4cc81783ed2757d2e08f291823d3868ab1a564de8d8f7",
+     "evidence_status": "owner_submitted"
+    }
+   ]
+  }
+ }
+}

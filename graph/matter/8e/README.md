@@ -1,0 +1,50 @@
+# matter, group 8e
+
+46 objects.
+
+- [9:20 AM Recess to the Napa Berryessa Resort Improvement District (NBRID) meeting (see NBRID Minutes).](matter-2018-05-08-9c-f756b31b-8e350939.md) `matter:2018-05-08-9c-f756b31b`
+- [9:30 AM Recess to the Napa County Housing Authority (NCHA) meeting (see NCHA minutes). :](matter-2017-02-28-9c-770bb293-8e8c1fea.md) `matter:2017-02-28-9c-770bb293`
+- [Acting County Executive Officer requests the appointment of Jose (Manuel) Iniguez to represent Probation on the Napa County Advisory Board on Alcohol and Drug P](matter-2022-10-18-22-1908-48654e1c-8e2075bc.md) `matter:2022-10-18-22-1908-48654e1c`
+- [Active Transportation Program Funding for State Route 29 Bicycle and Pedestrian Undercrossing Project](matter-2014-06-17-hist-10990-c1ba4739-8e1d27a9.md) `matter:2014-06-17-hist-10990-c1ba4739`
+- [Agricultural Commissioner/Sealer of Weights and Measures requests approval of and authorization for the](matter-2016-05-24-6r-7826b78d-8e407f3e.md) `matter:2016-05-24-6r-7826b78d`
+- [Approve a Budget Amendment to increase the Fire Operations Capital Assets appropriation by $5,000 to purchase HazMat Equipment from an awarded OES Hazmat Grant ](matter-2024-03-26-24-424-c022f4c5-8ea2fbc0.md) `matter:2024-03-26-24-424-c022f4c5`
+- [Approve and authorize Memorandum of Understanding and Cost Share Agreement No. 250005B NorthNet Library System (NLS), for a maximum of $89,842 for the term July](matter-2024-06-04-24-880-66ecc3d5-8e3ed40c.md) `matter:2024-06-04-24-880-66ecc3d5`
+- [Approve City Council Minutes for the Regular City Council Meetings.](matter-2013-03-05-hist-8544-02612259-8ea5869d.md) `matter:2013-03-05-hist-8544-02612259`
+- [Budget Workshop - City of Napa FY 2013-14 and 2014-15 Proposed Budget](matter-2013-05-21-hist-8889-bf7e8c5d-8ee12621.md) `matter:2013-05-21-hist-8889-bf7e8c5d`
+- [CalHome Amendment for Earthquake Repairs](matter-2014-09-16-hist-11376-43eec200-8e70c302.md) `matter:2014-09-16-hist-11376-43eec200`
+- [California Office of Emergency Services Agency Children Exposed to Domestic Violence Response Program Grant Award](matter-2014-03-04-hist-10274-f1a3bf66-8e434005.md) `matter:2014-03-04-hist-10274-f1a3bf66`
+- [Chief Information Officer requests adoption of a resolution approving revisions and additions to the Office of County Counsel, District Attorney, Public Defende](matter-2018-12-04-6o-d1c14d95-8eaa87f3.md) `matter:2018-12-04-6o-d1c14d95`
+- [Chief Information Officer requests that the Board receive a presentation related to the implementation of a new Enterprise Data Management Solution and requests](matter-2023-11-28-23-1704-3de30aa2-8e1fda91.md) `matter:2023-11-28-23-1704-3de30aa2`
+- [CONFERENCE WITH LEGAL COUNSEL - ANTICIPATED LITIGATION Significant exposure to litigation pursuant to Government Code Section 54956.9(d) (2): (1 case) Closed se](matter-2016-01-12-15b-8dfb6495-8e7628e0.md) `matter:2016-01-12-15b-8dfb6495`
+- [CONFERENCE WITH REAL PROPERTY NEGOTIATOR (Government Code Section 54956.8)](matter-2020-01-28-15a-df6645eb-8e775470.md) `matter:2020-01-28-15a-df6645eb`
+- [County Executive Officer requests adoption of a resolution approving joint application from Napa and Solano Counties for Designation as the Area Agency on Aging](matter-2018-09-11-6u-70522084-8e4377a6.md) `matter:2018-09-11-6u-70522084`
+- [County Executive Officer requests direction regarding updates to Napa County Policy Part 1, Section 8, as it pertains to the Board of Supervisors.](matter-2019-09-10-10f-4fad6631-8e719120.md) `matter:2019-09-10-10f-4fad6631`
+- [County Fire Chief requests approval of and authorization for the Chair to sign Amendment No. 1 to Agreement No. 200147B with Air Instrumentation of California i](matter-2020-04-21-6a-50e6cdd2-8ea31750.md) `matter:2020-04-21-6a-50e6cdd2`
+- [Director of Health and Human Services requests approval of and authorization for the Chair to sign Amendment No. 2 to Agreement No.](matter-2015-08-11-6e-afdd3980-8e25f577.md) `matter:2015-08-11-6e-afdd3980`
+- [Director of Housing and Intergovernmental Affairs requests adoption of a resolution creating Section 30 of the County Policy Manual establishing guidelines for ](matter-2015-01-27-6k-fde96251-8e39dec3.md) `matter:2015-01-27-6k-fde96251`
+- [Director of Human Resources and County Executive Officer request adoption of a Resolution amending the Table and Index of Classes, Departmental Allocation List ](matter-2023-10-17-23-1734-2db1fc07-8e190c21.md) `matter:2023-10-17-23-1734-2db1fc07`
+- [Director of Human Resources and District Attorney request adoption of a Resolution amending the Table and Index of Classes, Appropriate Personnel Policies and t](matter-2022-11-08-22-2052-0d8330cc-8e3d7d1a.md) `matter:2022-11-08-22-2052-0d8330cc`
+- [Director of Planning, Building and Environmental Services requests approval of and authorization for the](matter-2016-06-21-6y-028478b3-8ec5f0e9.md) `matter:2016-06-21-6y-028478b3`
+- [Director of Public Works requests the following actions regarding a grant from the California Department of Food and Agriculture (CDFA) for the Napa County Anim](matter-2019-07-30-6h-319c49b8-8e5f0e5d.md) `matter:2019-07-30-6h-319c49b8`
+- [District Engineer requests approval and authorization for the Chair to sign an Agreement with GHD, Inc. for a maximum of $21,984 for the term of May 4, 2021 thr](matter-2021-06-15-21-445-fd65cf13-8ef1d218.md) `matter:2021-06-15-21-445-fd65cf13`
+- [Informational Report on Napa Renewable Resources Project at City™s Materials Diversion Facility](matter-2013-03-05-hist-8539-51332e3d-8ecb6402.md) `matter:2013-03-05-hist-8539-51332e3d`
+- [matter:2015-05-05-11B](matter-2015-05-05-11b-8ebf9ad7.md) `matter:2015-05-05-11B`
+- [matter:2016-01-05-10C](matter-2016-01-05-10c-8e52fe64.md) `matter:2016-01-05-10C`
+- [matter:2016-12-20-9C](matter-2016-12-20-9c-8e04a14a.md) `matter:2016-12-20-9C`
+- [matter:2017-01-10-6II](matter-2017-01-10-6ii-8e512ea5.md) `matter:2017-01-10-6II`
+- [matter:2017-04-18-6CC](matter-2017-04-18-6cc-8ece9bef.md) `matter:2017-04-18-6CC`
+- [matter:2017-10-24-6E](matter-2017-10-24-6e-8ed5ad8a.md) `matter:2017-10-24-6E`
+- [matter:2018-08-14-6F](matter-2018-08-14-6f-8ecfef7c.md) `matter:2018-08-14-6F`
+- [matter:2019-01-29-6S](matter-2019-01-29-6s-8e65a491.md) `matter:2019-01-29-6S`
+- [matter:2019-03-26-6L](matter-2019-03-26-6l-8ed89e8e.md) `matter:2019-03-26-6L`
+- [matter:2019-06-18-6W](matter-2019-06-18-6w-8e43e7c7.md) `matter:2019-06-18-6W`
+- [matter:2019-07-23-6J](matter-2019-07-23-6j-8e0fe178.md) `matter:2019-07-23-6J`
+- [matter:2020-01-14-6B](matter-2020-01-14-6b-8e801201.md) `matter:2020-01-14-6B`
+- [matter:2020-12-08-6N](matter-2020-12-08-6n-8e1b54e2.md) `matter:2020-12-08-6N`
+- [matter:2021-06-08-21-314-2fed4a43](matter-2021-06-08-21-314-2fed4a43-8eb7f330.md) `matter:2021-06-08-21-314-2fed4a43`
+- [matter:2021-08-10-21-707-addd8dfe](matter-2021-08-10-21-707-addd8dfe-8ef014a2.md) `matter:2021-08-10-21-707-addd8dfe`
+- [matter:2022-06-21-22-1193-dc5c08b4](matter-2022-06-21-22-1193-dc5c08b4-8e75943c.md) `matter:2022-06-21-22-1193-dc5c08b4`
+- [matter:2022-10-18-](matter-2022-10-18-8e7084ce.md) `matter:2022-10-18-`
+- [matter:2023-06-27-23-1176-c2e39749](matter-2023-06-27-23-1176-c2e39749-8ed286be.md) `matter:2023-06-27-23-1176-c2e39749`
+- [PUBLIC HEARING 9:00 AM County Executive Officer and Auditor-Controller request the following pertaining to the Fiscal Year 2022-23 County Service Area No. 4 (CS](matter-2022-06-14-22-1034-03bd09cd-8e039d9f.md) `matter:2022-06-14-22-1034-03bd09cd`
+- [PUBLIC HEARING 9:30 AM - 5 Minutes Auditor-Controller requests adoption of a resolution adopting the recommended budget for Napa County Community Facilities Dis](matter-2021-06-22-21-538-936da06f-8e7fd0a1.md) `matter:2021-06-22-21-538-936da06f`

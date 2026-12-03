@@ -1,0 +1,74 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "person:ryan-nakashima",
+ "type": "person",
+ "name": "Ryan Nakashima",
+ "md": "graph/person/1f/person-ryan-nakashima-1f8b813c.md",
+ "json": "graph/person/1f/person-ryan-nakashima-1f8b813c.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/1f/person-ryan-nakashima-1f8b813c.json",
+ "aliases": [],
+ "record": {
+  "degree": 2,
+  "id": "person:ryan-nakashima",
+  "kind": "person",
+  "name": "Ryan Nakashima",
+  "props": {
+   "props": {
+    "source": "CA SOS record via Bizapedia mirror, pulled 2026-11-10"
+   }
+  },
+  "provenance": [
+   {
+    "locator": "objects.jsonl:9854",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "3f7ad1835fd44f3c944f251e91162e851fa257011092aa29f42c0cc140af2f3e"
+   }
+  ],
+  "type": "person",
+  "visibility": "public"
+ },
+ "out": {
+  "officer_of": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "organization:bay-city-news-foundation-bay-city-news-inc",
+     "name": "Bay City News Foundation / Bay City News, Inc.",
+     "path": "graph/organization/07/organization-bay-city-news-foundation-bay-city-news-inc-0761474b.json",
+     "edge_id": "edge:34d5d19b06952952839d0065237e048f89a2090db4009d81bb19309daa60897a",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ },
+ "in": {
+  "about": {
+   "count": 3,
+   "listed": 3,
+   "items": [
+    {
+     "id": "fact:EPPL-00995",
+     "name": "officer_of",
+     "path": "graph/fact/68/fact-eppl-00995-68a174f9.json",
+     "edge_id": "edge:f267d1f6ce81db8ecf71ad83fccb64f1e1dc5f20e8f77d81c05c93441a126491",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:EPPL-00996",
+     "name": "affiliation_via_edge",
+     "path": "graph/fact/13/fact-eppl-00996-131f66c3.json",
+     "edge_id": "edge:8832b6076de72579dcdb299d6f9f1d4305e8c1f46202b79e499610f09f7dbb24",
+     "evidence_status": "SOURCED"
+    },
+    {
+     "id": "fact:F-S1004",
+     "name": "officer_of",
+     "path": "graph/fact/e3/fact-f-s1004-e355d05c.json",
+     "edge_id": "edge:3ddfae1a20b0914ea1e82143ba385b55284a51b3fd7c86dd2f0293ac9d31c1cf",
+     "evidence_status": "SOURCED"
+    }
+   ]
+  }
+ }
+}

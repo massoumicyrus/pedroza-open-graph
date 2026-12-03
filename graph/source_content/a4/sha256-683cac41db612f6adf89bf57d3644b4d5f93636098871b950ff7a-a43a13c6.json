@@ -1,0 +1,83 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "sha256:683cac41db612f6adf89bf57d3644b4d5f93636098871b950ff7adec844381f0",
+ "type": "source_content",
+ "name": "Spawn new tasks for each material discovered company or contract not yet investigated",
+ "md": "graph/source_content/a4/sha256-683cac41db612f6adf89bf57d3644b4d5f93636098871b950ff7a-a43a13c6.md",
+ "json": "graph/source_content/a4/sha256-683cac41db612f6adf89bf57d3644b4d5f93636098871b950ff7a-a43a13c6.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/source_content/a4/sha256-683cac41db612f6adf89bf57d3644b4d5f93636098871b950ff7a-a43a13c6.json",
+ "aliases": [],
+ "record": {
+  "id": "sha256:683cac41db612f6adf89bf57d3644b4d5f93636098871b950ff7adec844381f0",
+  "name": "Spawn new tasks for each material discovered company or contract not yet investigated",
+  "provenance": [
+   {
+    "locator": "content/sha256:683cac41db612f6adf89bf57d3644b4d5f93636098871b950ff7adec844381f0",
+    "source_id": "pedroza-graph"
+   }
+  ],
+  "type": "source_content",
+  "value": {
+   "added_at": null,
+   "claimable": false,
+   "completed_at": "2026-11-10T20:12:00-08:00",
+   "completion_criteria": "Parent-linked tasks with evidence target",
+   "history": [
+    {
+     "at": "2026-11-10T20:08:00-08:00",
+     "event": "taken",
+     "origin": "source_queue"
+    },
+    {
+     "at": "2026-11-10T20:12:00-08:00",
+     "event": "completed",
+     "origin": "source_queue",
+     "verification": "reported"
+    }
+   ],
+   "id": "task:T090",
+   "native_id": null,
+   "native_state": null,
+   "removed_at": null,
+   "source_batch": "Batch 4",
+   "source_row": 91,
+   "source_state": "COMPLETED",
+   "source_where": "New graph nodes and evidence",
+   "taken_at": "2026-11-10T20:08:00-08:00",
+   "title": "Spawn new tasks for each material discovered company or contract not yet investigated",
+   "type": "task",
+   "work_id": "T090"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:9c041204e8d2807ce6ed510fb10732589aa8cef849e8cfda54e65c4d1c7ae930",
+     "evidence_status": null
+    }
+   ]
+  }
+ },
+ "in": {
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "protocol-task:task:T090",
+     "name": "Spawn new tasks for each material discovered company or contract not yet investigated",
+     "path": "graph/protocol_task/protocol-task-task-t090-f9a340ed.json",
+     "edge_id": "edge:286e871be7c43f65f77c73b662edab4d48b79a49f87207bcedf9f3840a9a333b",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ }
+}

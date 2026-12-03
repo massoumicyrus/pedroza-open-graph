@@ -1,0 +1,51 @@
+# entity_number
+
+`fact:EORG-1126` · type `fact` · [JSON](fact-eorg-1126-9f94d7ca.json)
+
+## Record
+
+- **id**: fact:EORG-1126
+- **type**: fact
+- **name**: entity_number
+- **text**: 199921510033
+- **quote**: 199921510033
+- **src**: https://www.bizapedia.com/south-lake-refuse-company-llc.html | objects.jsonl id=company:south-lake-refuse props.sos_* (match=FOUND-VARIANT)
+- **evidence_status**: LEAD
+- **observed_at**: 1999-07-30
+- **predicate**: entity_number
+- **provenance**: 
+
+```json
+[
+ {
+  "locator": "facts.jsonl:5736",
+  "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+  "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+ }
+]
+```
+
+- **subject**: company:south-lake-refuse
+- **visibility**: public
+
+- **value**: 
+
+```json
+{
+ "date": "1999-07-30",
+ "grade": "LEAD",
+ "id": "EORG-1126",
+ "object": "199921510033",
+ "predicate": "entity_number",
+ "source": "https://www.bizapedia.com/south-lake-refuse-company-llc.html | objects.jsonl id=company:south-lake-refuse props.sos_* (match=FOUND-VARIANT)",
+ "subject": "company:south-lake-refuse"
+}
+```
+
+
+## Links out (this → other)
+
+**about** (1)
+
+- [South Lake Refuse Company, LLC (SLRC)](../../company/company-south-lake-refuse-9d989c6b.md) `company:south-lake-refuse`
+

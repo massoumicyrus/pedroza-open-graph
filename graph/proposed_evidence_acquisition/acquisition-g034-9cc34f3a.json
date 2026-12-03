@@ -1,0 +1,80 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "acquisition:G034",
+ "type": "proposed_evidence_acquisition",
+ "name": "Vineyard-related discretionary permits",
+ "md": "graph/proposed_evidence_acquisition/acquisition-g034-9cc34f3a.md",
+ "json": "graph/proposed_evidence_acquisition/acquisition-g034-9cc34f3a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/proposed_evidence_acquisition/acquisition-g034-9cc34f3a.json",
+ "aliases": [],
+ "record": {
+  "custodian": "County Agricultural Commissioner",
+  "domain": "Land scarcity",
+  "id": "acquisition:G034",
+  "name": "Vineyard-related discretionary permits",
+  "priority_as_reported": "P3",
+  "proposal_ref": "sha256:15e8353b1c73f9372e7d3bde3f0bf6ccc0c917d283c3990be2a0e1842d166599",
+  "provenance": [
+   {
+    "locator": "acquisitions/G034",
+    "source_id": "source:build:checked-in-head:2026-11-13.1"
+   }
+  ],
+  "source_state": "Portal receipts and email sends",
+  "success_not_inferred": true,
+  "title": "Vineyard-related discretionary permits",
+  "type": "proposed_evidence_acquisition",
+  "visibility": "public",
+  "work_id": "G034"
+ },
+ "out": {
+  "in_case": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "pedroza-graph",
+     "name": "Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph",
+     "path": "graph/graph/pedroza-graph-4dca0885.json",
+     "edge_id": "edge:0b5ff2c349494e998e165920f129a210e588b75723726c850eb66678d941c671",
+     "evidence_status": null
+    }
+   ]
+  },
+  "source_content": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "sha256:15e8353b1c73f9372e7d3bde3f0bf6ccc0c917d283c3990be2a0e1842d166599",
+     "name": "Source content 15e8353b1c73",
+     "path": "graph/source_content/d7/sha256-15e8353b1c73f9372e7d3bde3f0bf6ccc0c917d283c3990be2a0e-d7b7e4c7.json",
+     "edge_id": "edge:dac7aa576619059568526e77dd3e3682f8fa629612f2e2cf340ad81cfa5536f2",
+     "evidence_status": "retained_source_reference"
+    }
+   ]
+  }
+ },
+ "in": {
+  "filing_addresses_proposed_acquisition": {
+   "count": 2,
+   "listed": 2,
+   "items": [
+    {
+     "id": "request:city-of-napa:PX-05",
+     "name": "City discretionary benefits, recipient and payment indexes, 2012–2015",
+     "path": "graph/public_records_request/request-city-of-napa-px-05-8e6eddeb.json",
+     "edge_id": "edge:965527ef7fe9dc98b2928a733401fb063d0231a48b5964f499d4a1969344827a",
+     "evidence_status": "source_record"
+    },
+    {
+     "id": "request:napa-county:26-1587",
+     "name": "County award, payment, entitlement and fee registers, 2015–2024",
+     "path": "graph/public_records_request/request-napa-county-26-1587-21c04083.json",
+     "edge_id": "edge:92a6c8529d01cac06dd7f52937622cf81458220762e6319545bd85824bb78a94",
+     "evidence_status": "source_record"
+    }
+   ]
+  }
+ }
+}

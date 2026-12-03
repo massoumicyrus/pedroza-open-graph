@@ -1,0 +1,55 @@
+{
+ "about_this_file": "One object of the Pedroza / Napa public graph. \"record\" is the object exactly as published. \"out\" and \"in\" are its relationships: out = this object -> other, in = other -> this. Each relation lists at most 200 neighbours; \"count\" is the true total (all are in data/edges*.jsonl). \"path\" is the neighbour's file in this repository. Start of the graph: graph/README.md.",
+ "id": "fact:R2ELAND-00221",
+ "type": "fact",
+ "name": "williamson_act_status_live_r2",
+ "md": "graph/fact/58/fact-r2eland-00221-58ecb56a.md",
+ "json": "graph/fact/58/fact-r2eland-00221-58ecb56a.json",
+ "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/fact/58/fact-r2eland-00221-58ecb56a.json",
+ "aliases": [],
+ "record": {
+  "evidence_status": "RECORD",
+  "id": "fact:R2ELAND-00221",
+  "name": "williamson_act_status_live_r2",
+  "observed_at": "",
+  "predicate": "williamson_act_status_live_r2",
+  "provenance": [
+   {
+    "locator": "facts.jsonl:11165",
+    "source_id": "document:napa-working-graph:2026-11-18:bf4d4b449b7a2f09",
+    "source_sha256": "62a33402fec112c03f67ee1f371b280b7a8ffd9912bd9218517bd2229be00ce0"
+   }
+  ],
+  "quote": "NOT IN LAYER (no Williamson_Act_Parcels_Public feature for this asmt in live query 2026-11-16)",
+  "src": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Williamson_Act_Parcels_Public/FeatureServer/0 | live query 2026-11-16, asmt IN list of 70 APNs returned 13 features; this APN absent",
+  "subject": "parcel:032-480-007",
+  "text": "NOT IN LAYER (no Williamson_Act_Parcels_Public feature for this asmt in live query 2026-11-16)",
+  "type": "fact",
+  "value": {
+   "date": "",
+   "grade": "RECORD",
+   "id": "R2ELAND-00221",
+   "object": "NOT IN LAYER (no Williamson_Act_Parcels_Public feature for this asmt in live query 2026-11-16)",
+   "predicate": "williamson_act_status_live_r2",
+   "source": "https://gis.napacounty.gov/arcgis/rest/services/Hosted/Williamson_Act_Parcels_Public/FeatureServer/0 | live query 2026-11-16, asmt IN list of 70 APNs returned 13 features; this APN absent",
+   "subject": "parcel:032-480-007"
+  },
+  "visibility": "public"
+ },
+ "out": {
+  "about": {
+   "count": 1,
+   "listed": 1,
+   "items": [
+    {
+     "id": "parcel:032-480-007",
+     "name": "parcel:032-480-007",
+     "path": "graph/parcel/parcel-032-480-007-8585dc84.json",
+     "edge_id": "edge:814b716e592d7e76c63d70953f7873365ddfd6c1e0e81350c496949cc5421bcd",
+     "evidence_status": "RECORD"
+    }
+   ]
+  }
+ },
+ "in": {}
+}
