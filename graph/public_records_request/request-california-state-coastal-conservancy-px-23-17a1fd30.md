@@ -239,3 +239,4 @@ The State Coastal Conservancy produced 8 records for Walt Ranch Acquisition proj
 - 2026-11-21T01:06:14.294Z edit: Reconciled the agency response and retained original files against the existing request.
 - 2026-12-03T03:42:11.084Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
 - 2026-12-03T03:49:56.599Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T10:43:11.325Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

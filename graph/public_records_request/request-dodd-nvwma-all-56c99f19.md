@@ -162,3 +162,4 @@ Cyrus Massoumi
 
 - 2026-11-21T00:50:29.210Z edit: Record the Authority’s acknowledgment of the separate Dodd request and its anticipated email production date.
 - 2026-11-21T02:29:06.157Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T11:20:12.835Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

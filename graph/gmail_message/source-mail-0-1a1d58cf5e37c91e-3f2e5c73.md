@@ -8,6 +8,7 @@
 - **type**: gmail_message
 - **name**: California Public Records Act request PX-24 — Walt Ranch August 2023 grant, terms and actual payment
 - **title**: California Public Records Act request PX-24 — Walt Ranch August 2023 grant, terms and actual payment
+- **src**: gmail:message:1a1d58cf5e37c91e
 - **account**: work
 - **message_id**: 1a1d58cf5e37c91e
 - **thread_id**: 1a1d58cf5e37c91e
@@ -20,3 +21,7 @@
 
 - [Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph](../graph/pedroza-graph-4dca0885.md) `pedroza-graph`
 
+
+## Edit history
+
+- 2026-12-03T12:37:06.797Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

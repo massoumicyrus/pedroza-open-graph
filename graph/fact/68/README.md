@@ -1,6 +1,6 @@
 # fact, group 68
 
-129 objects.
+128 objects.
 
 - [abc_license_record](fact-vm16-lanea-00970-6856f889.md) `fact:vm16-laneA-00970`
 - [abc_license_record](fact-vm16-lanea-01629-68ed533c.md) `fact:vm16-laneA-01629`
@@ -118,7 +118,6 @@
 - [stated_in_story](fact-sha256-bcb4342a462c60ad50b7d0b5f230dd50d08deeb19ff8d010-68b52d96.md) `fact:sha256:bcb4342a462c60ad50b7d0b5f230dd50d08deeb19ff8d010e77a645bfb69c07c`
 - [stated_in_story](fact-sha256-be307f27ce929c8c96b9178c127f12f409b20a3736d69227-68c6e0d4.md) `fact:sha256:be307f27ce929c8c96b9178c127f12f409b20a3736d6922708f66d2736ff3161`
 - [stated_in_story](fact-sha256-df5a4dee75e1e48ede7a3f62c61ffdb2731b6adbae319354-686b602e.md) `fact:sha256:df5a4dee75e1e48ede7a3f62c61ffdb2731b6adbae319354e8fe787e51be3598`
-- [submission_receipt_observed](fact-r2ereq-00005-684b6d09.md) `fact:R2EREQ-00005`
 - [supporting_evidence](fact-at07-f008-686b4bf5.md) `fact:AT07-F008`
 - [ucc_negative_exact_name](fact-at03-f031-68831ec8.md) `fact:AT03-F031`
 - [vote_tally_recorded](fact-r2evote-00211-682f21e6.md) `fact:R2EVOTE-00211`

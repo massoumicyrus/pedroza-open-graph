@@ -194,3 +194,4 @@
 - 2026-11-17T01:57:05.552Z edit: Append actual released documents without treating production as complete
 - 2026-11-18T08:41:12.814Z edit: Reconcile the dated agency release, routing or closure notice in the existing request archive.
 - 2026-12-03T02:25:54.556Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T11:34:36.528Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

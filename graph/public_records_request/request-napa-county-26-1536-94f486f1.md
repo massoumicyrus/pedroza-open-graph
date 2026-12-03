@@ -193,3 +193,4 @@
 
 - 2026-11-16T07:54:08.356Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-16T11:28:57.052Z edit: Preserve actual parcel-response constraints and distinguish an authorization form from underlying record production
+- 2026-12-03T11:33:54.406Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

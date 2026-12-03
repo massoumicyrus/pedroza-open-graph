@@ -251,3 +251,4 @@ The Napa-Vallejo Waste Management Authority answered follow-up questions on the 
 - 2026-11-21T00:59:47.450Z edit: Link the individually verified November 20 Dropbox originals to this request.
 - 2026-11-21T02:24:12.789Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
 - 2026-12-03T03:35:31.199Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T11:44:57.016Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

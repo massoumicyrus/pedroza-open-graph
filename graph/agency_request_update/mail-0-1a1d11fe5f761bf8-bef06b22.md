@@ -56,3 +56,7 @@
 
 - [Source content 1207bbdc0afa](../source_content/3a/sha256-1207bbdc0afaf764f694b460de3290e7bd06ba30f24b6047c77e2-3a3d27ac.md) `sha256:1207bbdc0afaf764f694b460de3290e7bd06ba30f24b6047c77e2d40f7d02c6c`
 
+
+## Edit history
+
+- 2026-12-03T12:18:25.707Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

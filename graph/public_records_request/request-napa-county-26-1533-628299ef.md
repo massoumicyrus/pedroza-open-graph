@@ -170,3 +170,4 @@
 
 - 2026-11-16T07:54:06.551Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-12-03T02:27:33.860Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T11:27:27.518Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

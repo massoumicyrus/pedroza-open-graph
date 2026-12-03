@@ -243,3 +243,4 @@
 - 2026-11-16T08:03:06.368Z edit: Attach verified agency return bytes and provenance.
 - 2026-11-16T08:03:11.767Z edit: Attach verified agency return bytes and provenance.
 - 2026-11-21T00:51:03.158Z edit: Link the verified files released with the County notice for 26-1578.
+- 2026-12-03T11:49:53.697Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

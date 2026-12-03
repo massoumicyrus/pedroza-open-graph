@@ -262,3 +262,4 @@
 - 2026-11-16T08:03:46.491Z edit: Attach verified agency return bytes and provenance.
 - 2026-11-16T08:03:49.099Z edit: Attach verified agency return bytes and provenance.
 - 2026-11-16T08:03:51.839Z edit: Attach verified agency return bytes and provenance.
+- 2026-12-03T11:55:41.708Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

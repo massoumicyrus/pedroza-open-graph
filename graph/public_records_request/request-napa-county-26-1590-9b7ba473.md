@@ -212,3 +212,4 @@
 
 - 2026-11-16T07:54:36.700Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-21T02:14:02.173Z edit: Reconcile the existing request with its official published status or verified requester notification from the November 20 case crosswalk.
+- 2026-12-03T11:41:10.614Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

@@ -136,3 +136,4 @@ Cyrus Massoumi
 ## Edit history
 
 - 2026-11-16T11:28:23.388Z edit: Reconcile historical submission state against preserved owning message; no new submission performed
+- 2026-12-03T10:48:26.181Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

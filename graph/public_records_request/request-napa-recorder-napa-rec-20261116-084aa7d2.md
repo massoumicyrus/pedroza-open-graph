@@ -114,3 +114,7 @@ Cyrus Massoumi
 - [Pedroza AT-10 | Parcel and Title Chain Completion](../native_task/native-task-t-0377-f6d0d694.md) `native-task:T-0377`
 - [Identify exact Recorder instruments for parcel evidence](../task/task-napa-recorded-instrument-identification-20261116-47be4b78.md) `task:napa-recorded-instrument-identification-20261116`
 
+
+## Edit history
+
+- 2026-12-03T11:54:26.188Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

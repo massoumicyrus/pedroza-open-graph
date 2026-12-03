@@ -119,3 +119,7 @@ For fee purposes, treat this as an other/noncommercial request concerning govern
 
 - [Napa countywide records acquisition:48-category coverage matrix](../document/17/document-napa-countywide-coverage-matrix-20261116-17ad103b.md) `document:napa-countywide-coverage-matrix-20261116`
 
+
+## Edit history
+
+- 2026-12-03T11:10:05.815Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

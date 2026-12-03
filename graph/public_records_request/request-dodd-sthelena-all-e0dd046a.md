@@ -115,3 +115,7 @@ Cyrus Massoumi
 - [Napa precise residual acquisition supplements — submitted and unsent](../document/2d/document-napa-countywide-unsent-gap-supplements-20261116-2db70721.md) `document:napa-countywide-unsent-gap-supplements-20261116`
 - [Resolve independent municipal and district decision-universe coverage](../task/task-napa-independent-jurisdiction-decision-coverage-2026111-b7bdd50e.md) `task:napa-independent-jurisdiction-decision-coverage-20261116`
 
+
+## Edit history
+
+- 2026-12-03T11:22:05.902Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

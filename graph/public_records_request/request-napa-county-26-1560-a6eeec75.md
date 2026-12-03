@@ -181,3 +181,4 @@
 - 2026-11-16T07:54:20.964Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-17T01:56:37.792Z edit: Append actual released documents without treating production as complete
 - 2026-11-18T08:42:06.321Z edit: Reconcile the dated agency release, routing or closure notice in the existing request archive.
+- 2026-12-03T11:38:06.401Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

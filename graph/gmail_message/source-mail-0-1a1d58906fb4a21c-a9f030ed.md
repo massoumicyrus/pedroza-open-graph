@@ -8,6 +8,7 @@
 - **type**: gmail_message
 - **name**: California Public Records Act request PX-03 — City Council actions and appointments, 2012–January 2, 2015
 - **title**: California Public Records Act request PX-03 — City Council actions and appointments, 2012–January 2, 2015
+- **src**: gmail:message:1a1d58906fb4a21c
 - **account**: work
 - **message_id**: 1a1d58906fb4a21c
 - **thread_id**: 1a1d58906fb4a21c
@@ -20,3 +21,7 @@
 
 - [Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph](../graph/pedroza-graph-4dca0885.md) `pedroza-graph`
 
+
+## Edit history
+
+- 2026-12-03T12:11:54.820Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

@@ -81,3 +81,4 @@ Cyrus Massoumi
 
 - 2026-11-16T07:53:26.187Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-16T08:49:12.408Z edit: Reconcile current evidence dates and missing request-return edges.
+- 2026-12-03T12:32:12.942Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

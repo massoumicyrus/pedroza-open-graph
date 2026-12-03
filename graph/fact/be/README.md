@@ -1,6 +1,6 @@
 # fact, group be
 
-128 objects.
+127 objects.
 
 - [ABC license](fact-sha256-38822611057854b5f892780091386a4da766bce272066197-be4ad6aa.md) `fact:sha256:38822611057854b5f892780091386a4da766bce272066197eba1004f837d99c1`
 - [abc_license_record](fact-vm16-lanea-01217-bef2ae9f.md) `fact:vm16-laneA-01217`
@@ -110,7 +110,6 @@
 - [stated_in_story](fact-sha256-427271bf9442c52cf6e55e2e25f10eae8a7f8535e4b8b4dd-be18dfbe.md) `fact:sha256:427271bf9442c52cf6e55e2e25f10eae8a7f8535e4b8b4ddad7cd4e779845cd7`
 - [stated_in_story](fact-sha256-b36fdeb849a6d722c4c21fa8f13228e1cceef6f020c5f2f7-beb32fb4.md) `fact:sha256:b36fdeb849a6d722c4c21fa8f13228e1cceef6f020c5f2f7c72230f83faad60a`
 - [stated_in_story](fact-sha256-b76210a86eb87fe37e0dd82347faa8cb1cc815b1f7a9bb49-bebbc244.md) `fact:sha256:b76210a86eb87fe37e0dd82347faa8cb1cc815b1f7a9bb499bdcf3c5583fa37f`
-- [submission_receipt_observed](fact-r2ereq-00006-be4c3c5d.md) `fact:R2EREQ-00006`
 - [supporting_evidence](fact-at07-f012-be5c083e.md) `fact:AT07-F012`
 - [total_revenue_2020](fact-r2eorg-00031-be1a148a.md) `fact:R2EORG-00031`
 - [ucc_financing_statement](fact-at03-f025-bef0071a.md) `fact:AT03-F025`

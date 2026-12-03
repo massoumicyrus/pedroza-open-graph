@@ -8,6 +8,7 @@
 - **type**: gmail_message
 - **name**: California Public Records Act request PX-20 — Clover Flat state solid-waste permit and compliance file
 - **title**: California Public Records Act request PX-20 — Clover Flat state solid-waste permit and compliance file
+- **src**: gmail:message:1a1d58b870c9c2ed
 - **account**: work
 - **message_id**: 1a1d58b870c9c2ed
 - **thread_id**: 1a1d58b870c9c2ed
@@ -20,3 +21,7 @@
 
 - [Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph](../graph/pedroza-graph-4dca0885.md) `pedroza-graph`
 
+
+## Edit history
+
+- 2026-12-03T12:14:16.013Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

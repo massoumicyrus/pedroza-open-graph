@@ -2,7 +2,7 @@
 
 Every public object of the Pedroza / Napa graph has two files here: `<name>.md` to read and `<name>.json`
 for programs. Both list the object's relationships, and each relationship links to the other object's file,
-so you can follow the graph by clicking. Data version: dataset `2f6ed0c247e86b38de965ab61a751cf8dd88647a6b6416d84579fda864e0beb0`, live revision `4181`.
+so you can follow the graph by clicking. Data version: dataset `2f6ed0c247e86b38de965ab61a751cf8dd88647a6b6416d84579fda864e0beb0`, live revision `4908`.
 
 ## Find an object
 
@@ -37,7 +37,7 @@ relationship lists are in `data/edges.part-*.jsonl`.
 | Type | Objects | Folder |
 |---|---:|---|
 | `source_observation` | 140,727 | [_sheets/](_sheets/README.md) |
-| `fact` | 32,627 | [fact/](fact/README.md) |
+| `fact` | 32,605 | [fact/](fact/README.md) |
 | `source_value` | 23,185 | [_sheets/](_sheets/README.md) |
 | `matter` | 10,898 | [matter/](matter/README.md) |
 | `source_link_cited_by_workbook` | 4,867 | [source_link_cited_by_workbook/](source_link_cited_by_workbook/README.md) |
@@ -47,7 +47,7 @@ relationship lists are in `data/edges.part-*.jsonl`.
 | `source_content` | 1,424 | [source_content/](source_content/README.md) |
 | `organization` | 1,278 | [organization/](organization/README.md) |
 | `site` | 672 | [site/](site/README.md) |
-| `entity` | 647 | [entity/](entity/README.md) |
+| `entity` | 646 | [entity/](entity/README.md) |
 | `decision` | 555 | [decision/](decision/README.md) |
 | `thing` | 523 | [thing/](thing/README.md) |
 | `public_records_request` | 394 | [public_records_request/](public_records_request/README.md) |

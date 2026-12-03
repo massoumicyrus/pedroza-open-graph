@@ -1,6 +1,6 @@
 # fact, group 60
 
-144 objects.
+143 objects.
 
 - [abc_license_record](fact-vm16-lanea-00489-60d12516.md) `fact:vm16-laneA-00489`
 - [abc_license_record](fact-vm16-lanea-01325-6057c98f.md) `fact:vm16-laneA-01325`
@@ -123,7 +123,6 @@
 - [stated_in_story](fact-sha256-edf632f79981384f5d501bc98aca66d3ae24cf1a3f497a63-607b4223.md) `fact:sha256:edf632f79981384f5d501bc98aca66d3ae24cf1a3f497a63c50af34fd7408e25`
 - [stated_in_story](fact-sha256-f104eed227207b9e72d007120eac017a4f719b6b2873d032-608709be.md) `fact:sha256:f104eed227207b9e72d007120eac017a4f719b6b2873d0320c07a8183a3e6193`
 - [stated_in_story](fact-sha256-f1447a8669fde1ff3b237c0a241e78656d1d56f2bd904605-609b45ec.md) `fact:sha256:f1447a8669fde1ff3b237c0a241e78656d1d56f2bd904605fffc305c4467670e`
-- [submission_receipt_observed](fact-r2ereq-00004-60381f2d.md) `fact:R2EREQ-00004`
 - [tax_rate_area_live_r2](fact-r2eland-00753-600a8acd.md) `fact:R2ELAND-00753`
 - [The Land Trust announced acquisition and permanent protection of Walt Ranch.](fact-c9f4f1aaeacfaca6-600ba536.md) `fact:c9f4f1aaeacfaca6`
 - [vote_tally_recorded](fact-r2evote-00209-60e8e448.md) `fact:R2EVOTE-00209`

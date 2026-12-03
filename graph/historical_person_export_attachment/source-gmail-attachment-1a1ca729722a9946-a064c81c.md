@@ -8,6 +8,7 @@
 - **type**: historical_person_export_attachment
 - **name**: alfredo-pedroza-canonical-2026-11-11.1.json
 - **title**: alfredo-pedroza-canonical-2026-11-11.1.json
+- **src**: gmail:message:1a1ca729722a9946
 - **as_of**: 2026-11-11T11:50:56.479Z
 - **bytes**: `95093`
 - **filename**: alfredo-pedroza-canonical-2026-11-11.1.json
@@ -24,3 +25,7 @@
 
 - [Pedroza / Pedroxa investigation — Murray and Pedroza, canonical evidence and source graph](../graph/pedroza-graph-4dca0885.md) `pedroza-graph`
 
+
+## Edit history
+
+- 2026-12-03T08:30:56.745Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

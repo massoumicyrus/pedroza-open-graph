@@ -173,3 +173,4 @@ For fee purposes, treat this as an other/noncommercial request concerning govern
 -  : 
 - 2026-11-21T03:02:09.133Z edit: Reconciled the direct agency correspondence, exact source occurrences, filing receipts, and dated case evidence.
 - 2026-12-03T04:05:33.209Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T11:16:24.120Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

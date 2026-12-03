@@ -171,3 +171,4 @@ The November 17 release supplies two lease-record PDFs and two recorded quitclai
 
 - 2026-11-16T07:54:21.470Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-17T18:43:07.465Z edit: Reconcile the actual release and closure against the original request
+- 2026-12-03T11:41:20.710Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

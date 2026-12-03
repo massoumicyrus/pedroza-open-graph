@@ -191,3 +191,4 @@
 
 - 2026-11-16T07:53:42.440Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-21T02:31:15.854Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T10:42:21.609Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

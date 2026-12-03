@@ -189,3 +189,4 @@
 - 2026-11-21T00:48:54.714Z edit: Link the verified files released with the County notice for 26-1573.
 - 2026-11-21T00:57:04.205Z edit: Link the verified files released with the County notice for 26-1573.
 - 2026-12-03T02:28:35.278Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T11:38:48.801Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

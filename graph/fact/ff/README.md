@@ -1,6 +1,6 @@
 # fact, group ff
 
-122 objects.
+121 objects.
 
 - [abc_license_record](fact-vm16-lanea-00897-ff361eb7.md) `fact:vm16-laneA-00897`
 - [abc_license_record](fact-vm16-lanea-01231-ff3c6ae3.md) `fact:vm16-laneA-01231`
@@ -110,7 +110,6 @@
 - [stated_in_story](fact-sha256-91efd55efc08764950177917a6bb1488e292ea1267e99b34-ffbb9f61.md) `fact:sha256:91efd55efc08764950177917a6bb1488e292ea1267e99b34b625fb2c6bc0400c`
 - [stated_in_story](fact-sha256-a8a6ba71cbe5761d99d0e7b43e480963b4ce24bbe4d6c6a1-ff0eca2b.md) `fact:sha256:a8a6ba71cbe5761d99d0e7b43e480963b4ce24bbe4d6c6a18b730be71cc1f20f`
 - [stated_in_story](fact-sha256-f9da44ac8a3a396d0afc3b5b0c2e5c776a9b008ef4c0ee7f-ff06a068.md) `fact:sha256:f9da44ac8a3a396d0afc3b5b0c2e5c776a9b008ef4c0ee7f7ada126fb960eddc`
-- [submission_receipt_observed](fact-r2ereq-00002-ff9c485d.md) `fact:R2EREQ-00002`
 - [Timeline overlay (AT-06, worker pedroza-tasks-05): every dated record in the Napa graph was aligned at day level — 252 dated contribution edges and 2,885 dated ](fact-b20cd7e199c0e29e-ff2e6c93.md) `fact:b20cd7e199c0e29e`
 - [vote_tally_recorded](fact-r2evote-00757-ff976a5f.md) `fact:R2EVOTE-00757`
 - [vote_tally_recorded](fact-r2evote-01185-ffe3b157.md) `fact:R2EVOTE-01185`

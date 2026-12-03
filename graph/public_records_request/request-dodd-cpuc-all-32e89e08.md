@@ -141,3 +141,4 @@ Cyrus Massoumi
 
 - 2026-11-17T06:13:01.436Z edit: Reconcile the November 16 agency reply with the existing request
 - 2026-11-17T18:44:42.011Z edit: Match the generic receipt to its owning public portal and preserve the full scope
+- 2026-12-03T11:05:44.306Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

@@ -159,3 +159,4 @@ Cyrus Massoumi
 - 2026-11-17T06:07:21.444Z edit: Reconcile the November 16 agency reply with the existing request
 - 2026-11-21T02:19:12.140Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
 - 2026-12-03T03:56:20.441Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T11:06:31.178Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

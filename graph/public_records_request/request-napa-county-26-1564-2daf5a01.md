@@ -157,3 +157,4 @@
 ## Edit history
 
 - 2026-11-16T07:54:23.161Z edit: Reconcile canonical request, dated agency evidence and return references.
+- 2026-12-03T11:38:19.318Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

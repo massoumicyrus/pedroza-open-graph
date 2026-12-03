@@ -241,3 +241,4 @@ Please provide responsive records in electronic form where available. Thank you.
 - 2026-11-17T01:30:43.305Z edit: Reconcile published request wording and November 16 closure
 - 2026-11-17T01:54:42.811Z edit: Append actual released documents without treating production as complete
 - 2026-11-17T01:58:12.508Z edit: Apply the later closure after production-batch indexing
+- 2026-12-03T11:26:21.197Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

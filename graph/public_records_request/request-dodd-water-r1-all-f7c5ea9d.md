@@ -141,3 +141,4 @@ Cyrus Massoumi
 ## Edit history
 
 - 2026-12-03T04:03:48.595Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T11:27:05.007Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

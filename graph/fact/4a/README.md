@@ -1,6 +1,6 @@
 # fact, group 4a
 
-115 objects.
+114 objects.
 
 - [abc_license_record](fact-vm16-lanea-01691-4a0aa739.md) `fact:vm16-laneA-01691`
 - [abc_license_record](fact-vm16-lanea-02273-4a6a3f1a.md) `fact:vm16-laneA-02273`
@@ -103,7 +103,6 @@
 - [statement_text](fact-at-13-f005-4a1681c9.md) `fact:AT-13-F005`
 - [street_address](fact-el-0145-4ae94931.md) `fact:EL-0145`
 - [street_address_gis_live_r2](fact-r2eland-00691-4ae54eb8.md) `fact:R2ELAND-00691`
-- [submission_receipt_observed](fact-r2ereq-00021-4a168f77.md) `fact:R2EREQ-00021`
 - [vote_tally_recorded](fact-r2evote-00650-4a7baebb.md) `fact:R2EVOTE-00650`
 - [vote_tally_recorded](fact-r2evote-01941-4a8082d1.md) `fact:R2EVOTE-01941`
 - [vote_tally_recorded](fact-r2evote-02243-4af301eb.md) `fact:R2EVOTE-02243`

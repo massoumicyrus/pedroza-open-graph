@@ -195,3 +195,4 @@
 - 2026-11-21T00:57:23.275Z edit: Link the verified files released with the County notice for 26-1527.
 - 2026-11-21T02:25:29.903Z edit: Match the original agency notice to its existing canonical request and correspondence record: correspondence:gmail:1a1f0df2882f1bb7
 - 2026-12-03T02:35:51.248Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T11:31:57.000Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

@@ -83,3 +83,4 @@
 ## Edit history
 
 - 2026-11-16T08:09:19.880Z edit: Retain searchable native text separately from original agency return bytes.
+- 2026-12-03T10:00:47.794Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

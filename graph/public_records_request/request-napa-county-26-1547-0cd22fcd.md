@@ -340,3 +340,4 @@
 
 - 2026-11-16T07:54:14.001Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-21T00:46:21.513Z edit: Link the verified files released with the County notice for 26-1547.
+- 2026-12-03T11:34:44.088Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

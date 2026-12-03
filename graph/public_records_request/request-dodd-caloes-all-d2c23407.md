@@ -129,3 +129,4 @@ Cyrus Massoumi
 
 - 2026-11-17T06:00:29.872Z edit: Reconcile the November 16 agency reply with the existing request
 - 2026-11-21T01:05:54.659Z edit: Reconciled the agency response and retained original files against the existing request.
+- 2026-12-03T10:52:50.299Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

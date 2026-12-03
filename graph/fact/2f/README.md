@@ -1,6 +1,6 @@
 # fact, group 2f
 
-119 objects.
+118 objects.
 
 - [abc_license_record](fact-vm16-lanea-01106-2fb71dc2.md) `fact:vm16-laneA-01106`
 - [abc_license_record](fact-vm16-lanea-01375-2fade5ef.md) `fact:vm16-laneA-01375`
@@ -111,7 +111,6 @@
 - [stated_in_story](fact-sha256-c1e10d48fb7045c646cefdd3f5f2047ee5e1a8b1dcccdc9f-2f207082.md) `fact:sha256:c1e10d48fb7045c646cefdd3f5f2047ee5e1a8b1dcccdc9fee1272e081fe5b7b`
 - [stated_in_story](fact-sha256-ca3100152a4416d295e2eec617b3237ecaeedbb828873c60-2f8d198a.md) `fact:sha256:ca3100152a4416d295e2eec617b3237ecaeedbb828873c60bf07c5858c3eb55f`
 - [stated_in_story](fact-sha256-e480ab537535a1ae040b9b3a5e37ec7e62ca318c4e8c44b4-2fc9db91.md) `fact:sha256:e480ab537535a1ae040b9b3a5e37ec7e62ca318c4e8c44b45df42a50535b1b40`
-- [submission_receipt_observed](fact-r2ereq-00019-2f1e652f.md) `fact:R2EREQ-00019`
 - [vote_tally_recorded](fact-r2evote-01209-2ffee21e.md) `fact:R2EVOTE-01209`
 - [vote_tally_recorded](fact-r2evote-01297-2f28c279.md) `fact:R2EVOTE-01297`
 - [vote_tally_recorded](fact-r2evote-02329-2f34707f.md) `fact:R2EVOTE-02329`

@@ -219,3 +219,4 @@
 - 2026-11-21T00:53:30.760Z edit: Link the verified files released with the County notice for 26-1556.
 - 2026-11-21T00:55:10.614Z edit: Link the verified files released with the County notice for 26-1556.
 - 2026-11-21T00:55:33.522Z edit: Link the verified files released with the County notice for 26-1556.
+- 2026-12-03T11:37:49.472Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

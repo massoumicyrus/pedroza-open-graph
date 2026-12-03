@@ -51,3 +51,7 @@
 
 - [Project authorizations and official contact records outside prior requests](../../public_records_request/request-napa-county-26-1595-cc383326.md) `request:napa-county:26-1595`
 
+
+## Edit history
+
+- 2026-12-03T08:17:01.690Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

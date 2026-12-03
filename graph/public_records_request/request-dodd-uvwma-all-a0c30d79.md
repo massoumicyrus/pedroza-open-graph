@@ -138,3 +138,4 @@ Cyrus Massoumi
 
 - 2026-11-17T05:50:43.379Z edit: Reconcile actual attached production with the agency closure statement
 - 2026-11-21T02:18:02.391Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T11:24:59.480Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

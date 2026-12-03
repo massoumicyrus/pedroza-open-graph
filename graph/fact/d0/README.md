@@ -1,6 +1,6 @@
 # fact, group d0
 
-126 objects.
+125 objects.
 
 - [abc_license_record](fact-vm16-lanea-00632-d07a6e01.md) `fact:vm16-laneA-00632`
 - [abc_license_record](fact-vm16-lanea-01269-d02125db.md) `fact:vm16-laneA-01269`
@@ -42,7 +42,6 @@
 - [cash_story_complete_state_verified](fact-vm03b10-001-d04c5e2f.md) `fact:vm03b10-001`
 - [census_set_membership_r2](fact-r2eland-00225-d07c3aba.md) `fact:R2ELAND-00225`
 - [city_amendment_2022](fact-ew-030-d0381c8b.md) `fact:EW-030`
-- [closure_category](fact-r2ereq-00041-d0e0211c.md) `fact:R2EREQ-00041`
 - [contribution_as_filed](fact-r2emny-00093-d08a8d04.md) `fact:R2EMNY-00093`
 - [contribution_as_filed](fact-r2emny-00220-d083ce33.md) `fact:R2EMNY-00220`
 - [contribution_made](fact-r2egap-00009-d0db89e3.md) `fact:R2EGAP-00009`

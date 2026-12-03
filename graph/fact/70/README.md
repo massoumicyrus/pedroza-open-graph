@@ -1,6 +1,6 @@
 # fact, group 70
 
-119 objects.
+118 objects.
 
 - [abc_license_record](fact-vm16-lanea-00877-703d838c.md) `fact:vm16-laneA-00877`
 - [abc_license_record](fact-vm16-lanea-01961-70ece554.md) `fact:vm16-laneA-01961`
@@ -105,7 +105,6 @@
 - [stated_in_story](fact-sha256-4121f82e7ef59755009c506dd44856ded1eacbe01457c134-700a87ae.md) `fact:sha256:4121f82e7ef59755009c506dd44856ded1eacbe01457c13437ba599857adce8b`
 - [stated_in_story](fact-sha256-496ddb81c86c3cd6f71f5886ead069b75555911adc112664-7059eeb3.md) `fact:sha256:496ddb81c86c3cd6f71f5886ead069b75555911adc1126644b4de39e2b5e537a`
 - [stated_in_story](fact-sha256-973506f2e6ee841ae39a0bdeea2a359a6eb2d07466eb0409-70a5b4a1.md) `fact:sha256:973506f2e6ee841ae39a0bdeea2a359a6eb2d07466eb04098007e845ceed3fc9`
-- [submission_receipt_observed](fact-r2ereq-00020-70d56d90.md) `fact:R2EREQ-00020`
 - [supporting_evidence](fact-at07-f020-7030bbc4.md) `fact:AT07-F020`
 - [tax_exempt_status](fact-r2eorg-00003-70ebd2d0.md) `fact:R2EORG-00003`
 - [tax_rate_area_live_r2](fact-r2eland-00619-70de3f51.md) `fact:R2ELAND-00619`

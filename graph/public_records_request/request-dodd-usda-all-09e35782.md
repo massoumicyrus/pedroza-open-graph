@@ -154,3 +154,4 @@ For fee purposes, treat this as an other/noncommercial request concerning govern
 - 2026-11-17T01:45:56.075Z edit: Record final-snapshot response without treating it as production
 - 2026-11-21T01:06:33.943Z edit: Reconciled the agency response and retained original files against the existing request.
 - 2026-11-21T02:28:30.192Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T11:26:49.101Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

@@ -139,3 +139,4 @@ Cyrus Massoumi
 
 - 2026-11-17T01:38:02.044Z edit: Record receipt acknowledgment separately from substantive determination and production
 - 2026-11-21T02:20:11.467Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T11:20:35.099Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

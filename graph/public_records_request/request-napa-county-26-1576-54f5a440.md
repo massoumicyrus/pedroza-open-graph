@@ -203,3 +203,4 @@ Released 20 records of the 2022-23 recall effort against the 4th District Superv
 - 2026-11-18T08:42:53.825Z edit: Reconcile the dated agency release, routing or closure notice in the existing request archive.
 - 2026-11-18T20:51:55.966Z edit: Link the individually identified files in the County release for 26-1576.
 - 2026-12-03T02:33:02.761Z edit: Add agency correspondence received after live revision 3860 (mail update 2026-12-02).
+- 2026-12-03T11:48:29.303Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

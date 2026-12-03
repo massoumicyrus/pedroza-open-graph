@@ -148,3 +148,4 @@ Cyrus Massoumi
 
 - 2026-11-17T01:46:47.333Z edit: Record final-snapshot response without treating it as production
 - 2026-11-21T01:06:36.865Z edit: Reconciled the agency response and retained original files against the existing request.
+- 2026-12-03T11:18:09.403Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

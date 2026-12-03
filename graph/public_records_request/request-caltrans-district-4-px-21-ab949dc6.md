@@ -215,3 +215,4 @@ After the requester supplied project IDs, locations and date range, District 4 i
 - 2026-11-16T07:53:42.905Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-17T05:43:44.875Z edit: Reconcile the November 16 agency reply with the existing request
 - 2026-11-21T02:20:44.432Z edit: November 20 reconciliation of the agency correspondence, retained source documents and current task evidence.
+- 2026-12-03T10:43:25.898Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

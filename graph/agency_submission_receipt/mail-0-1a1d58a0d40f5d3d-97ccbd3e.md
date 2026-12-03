@@ -112,3 +112,4 @@ Reply to this email or sign in to contact Napa County.<br><br>
 
 - 2026-11-16T07:53:08.459Z edit: Reconcile canonical request, dated agency evidence and return references.
 - 2026-11-16T08:33:09.669Z edit: Reconcile current request and task evidence without changing underlying agency or native task states.
+- 2026-12-03T10:28:15.714Z edit: Remove the requester's own e-mail address from the public projection (owner decision 2026-12-02). Message ids and dates are kept; the address is replaced with [requester email].

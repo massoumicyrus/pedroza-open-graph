@@ -17,12 +17,12 @@ No account, key or password is needed to read or query anything here. Everything
 | Field | Value |
 |---|---|
 | Dataset revision (frozen partitions) | `2f6ed0c247e86b38de965ab61a751cf8dd88647a6b6416d84579fda864e0beb0` |
-| Live revision (edits on top) | `4181` |
+| Live revision (edits on top) | `4908` |
 | Store head written at | `2026-11-21T03:11:59.957Z` |
-| Public objects | 227,638 |
-| Public relationships (edges) | 495,830 |
+| Public objects | 227,615 |
+| Public relationships (edges) | 495,807 |
 | Identity aliases | 5,049 |
-| Objects withheld (marked private, or deleted) | 632,182 |
+| Objects withheld (marked private, or deleted) | 632,205 |
 | Root object | `ENT-PERSON-PEDROZA` (Alfredo Pedroza) |
 
 Each change to the graph produces a new commit. `git log` is the history of the graph. `MANIFEST.sha256` lists the SHA-256 of every data file in this commit.
@@ -171,7 +171,7 @@ Objects by type (176 types):
 | Type | Objects | File(s) |
 |---|---:|---|
 | `source_observation` | 140,727 | `objects/source_observation.part-001.jsonl`, `objects/source_observation.part-002.jsonl`, `objects/source_observation.part-003.jsonl`, `objects/source_observation.part-004.jsonl`, `objects/source_observation.part-005.jsonl`, `objects/source_observation.part-006.jsonl`, `objects/source_observation.part-007.jsonl` |
-| `fact` | 32,627 | `objects/fact.jsonl` |
+| `fact` | 32,605 | `objects/fact.jsonl` |
 | `source_value` | 23,185 | `objects/source_value.jsonl` |
 | `matter` | 10,898 | `objects/matter.jsonl` |
 | `source_link_cited_by_workbook` | 4,867 | `objects/source_link_cited_by_workbook.jsonl` |
@@ -181,7 +181,7 @@ Objects by type (176 types):
 | `source_content` | 1,424 | `objects/source_content.part-001.jsonl`, `objects/source_content.part-002.jsonl`, `objects/source_content.part-003.jsonl` |
 | `organization` | 1,278 | `objects/organization.jsonl` |
 | `site` | 672 | `objects/site.jsonl` |
-| `entity` | 647 | `objects/entity.jsonl` |
+| `entity` | 646 | `objects/entity.jsonl` |
 | `decision` | 555 | `objects/decision.jsonl` |
 | `thing` | 523 | `objects/thing.jsonl` |
 | `public_records_request` | 394 | `objects/public_records_request.jsonl` |
@@ -347,13 +347,13 @@ Objects by type (176 types):
 | `working_protocol_specification` | 1 | `objects/working_protocol_specification.jsonl` |
 | `zoning designation` | 1 | `objects/zoning_designation.jsonl` |
 
-Relationships by relation (1602 relations; those with 10 or more shown, all are in `data/contract.json`):
+Relationships by relation (1601 relations; those with 10 or more shown, all are in `data/contract.json`):
 
 | Relation | Edges |
 |---|---:|
 | `sourced_from` | 186,915 |
 | `in_case` | 154,348 |
-| `about` | 60,641 |
+| `about` | 60,619 |
 | `has_value` | 42,839 |
 | `decided_by_board_incl` | 10,793 |
 | `vote_aye` | 7,883 |
