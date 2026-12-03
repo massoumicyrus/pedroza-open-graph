@@ -102,10 +102,11 @@ for ch, members in by_chunk.items():
     c = part(ch)['objects']
     for i in members: objs[i] = c[i]
 for i in pub:
-    if i in lobj: objs[i] = lobj[i]
+    if i in lobj: objs[i] = dict(lobj[i])
 for i, o in objs.items():
     if o.get('type') == 'source_content' and o.get('content_partition'):
         o.update(part(o['content_partition'])['objects'][i])
+        if i in lobj: o.update(lobj[i])  # live edits (corrections, redactions) win over the stored partition
     if 'history' in o:
         o['history'] = [{k: v for k, v in h.items() if k != 'previous'} for h in o['history']]
 
