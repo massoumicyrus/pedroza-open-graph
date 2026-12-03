@@ -1,0 +1,276 @@
+{
+  "schema": "https://miscsubjects.com/schemas/jarticle.json",
+  "status": "published",
+  "slug": "pedroza-graph-rest-contracts",
+  "title": "The Pedroza graph over REST: every call, with its reply",
+  "kind": "procedure",
+  "summary": "How to read, search, walk and change the Pedroza / Napa graph with plain HTTP calls, from a browser, curl or a Google Sheet. No programming needed.",
+  "tags": [
+    "pedroza",
+    "napa",
+    "graph",
+    "rest",
+    "api"
+  ],
+  "facts": {
+    "contract_json": "https://miscsubjects.com/graph/pedroza.json",
+    "contract_text": "https://miscsubjects.com/graph/pedroza.txt?view=contract",
+    "durable_copy": "https://github.com/massoumicyrus/pedroza-open-graph",
+    "all_calls_with_replies": "https://github.com/massoumicyrus/pedroza-open-graph/blob/main/CONTRACTS.md",
+    "read_key_needed": false,
+    "write_key_needed": true
+  },
+  "card_fields": [
+    "contract_json",
+    "durable_copy"
+  ],
+  "body": [
+    "The graph answers plain HTTP calls. Reading needs no account and no key. Changing it needs the owner key and the hash of the version you read.",
+    "## Start here\n\n`GET https://miscsubjects.com/graph/pedroza.json` returns a JSON document that lists every operation, its method, path and body, and the vocabulary of types and relations.",
+    {
+      "type": "json",
+      "ref": "#facts",
+      "title": "Where everything is"
+    },
+    "## Every call\n\nEach call, from the simplest file read to publishing an article, is listed with its exact request and the reply it returned in [CONTRACTS.md](https://github.com/massoumicyrus/pedroza-open-graph/blob/main/CONTRACTS.md). Calls are grouped in six levels; levels 1–4 need no key."
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/GUIDE.md",
+      "title": "Pedroza open graph: guide",
+      "publisher": "GitHub: massoumicyrus/pedroza-open-graph",
+      "source_type": "dataset",
+      "quote": "You don't need an account or a password.",
+      "quote_sha256": "23ae6395380d45bd4ff6184f9ee9f030fe457e0ff2d4a3500d65053a46526802",
+      "http_status": 200,
+      "snapshot_sha256": "6f79973eb09bacd368e9cc3e5084a92611288c5d8f66e328a3a104755d160620",
+      "snapshot_bytes": 7796,
+      "quote_found": true,
+      "verified_at": "2026-12-03T04:05:39.358Z"
+    }
+  ],
+  "type": "article",
+  "created": "2026-12-03T04:05:36.977Z",
+  "updated": "2026-12-03T04:05:40.370Z",
+  "version": 4,
+  "published_at": "2026-12-03T04:05:40.370Z",
+  "hash": "b9968c58b257748c30d29283151865b123e5d6547cd484a4798e3edec01127b4",
+  "theme": "https://miscsubjects.com/article-theme.json",
+  "styling": {
+    "scope": "shared",
+    "theme_ref": "https://miscsubjects.com/article-theme.json"
+  },
+  "page": "https://miscsubjects.com/a/pedroza-graph-rest-contracts",
+  "json": "https://miscsubjects.com/a/pedroza-graph-rest-contracts.json",
+  "markdown": "https://miscsubjects.com/a/pedroza-graph-rest-contracts.md",
+  "calls": [
+    {
+      "what": "this article as a page (no key)",
+      "method": "GET",
+      "url": "https://miscsubjects.com/a/pedroza-graph-rest-contracts",
+      "headers": {}
+    },
+    {
+      "what": "this article as its object (no key)",
+      "method": "GET",
+      "url": "https://miscsubjects.com/a/pedroza-graph-rest-contracts.json",
+      "headers": {}
+    },
+    {
+      "what": "this article as Markdown (no key)",
+      "method": "GET",
+      "url": "https://miscsubjects.com/a/pedroza-graph-rest-contracts.md",
+      "headers": {}
+    },
+    {
+      "what": "the object with its hash, drafts too",
+      "method": "GET",
+      "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>"
+      }
+    },
+    {
+      "what": "one piece and that piece’s hash",
+      "method": "GET",
+      "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts/at?path=facts",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>"
+      }
+    },
+    {
+      "what": "grep: every key or value that matches, with the path to change it",
+      "method": "GET",
+      "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts/grep?q=owner",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>"
+      }
+    },
+    {
+      "what": "change pieces (set, merge, delete, append, insert, move); if-match is the hash",
+      "method": "PATCH",
+      "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>",
+        "content-type": "application/json",
+        "if-match": "<hash from the read>"
+      },
+      "body": {
+        "ops": [
+          {
+            "op": "set",
+            "path": "facts.example",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "what": "replace the whole object",
+      "method": "PUT",
+      "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>",
+        "content-type": "application/json",
+        "if-match": "<hash>"
+      },
+      "body": {
+        "slug": "pedroza-graph-rest-contracts",
+        "title": "…"
+      }
+    },
+    {
+      "what": "fetch every source, hash what came back and check the quote is in it",
+      "method": "POST",
+      "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts/verify",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>",
+        "content-type": "application/json"
+      },
+      "body": {}
+    },
+    {
+      "what": "an Obsidian-style command",
+      "method": "POST",
+      "url": "https://miscsubjects.com/api/jarticles/cli",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>",
+        "content-type": "application/json"
+      },
+      "body": {
+        "command": "backlinks",
+        "file": "pedroza-graph-rest-contracts"
+      }
+    }
+  ],
+  "entities": {
+    "pedroza-graph-rest-contracts": {
+      "id": "pedroza-graph-rest-contracts",
+      "label": "The Pedroza graph over REST: every call, with its reply",
+      "type": "procedure",
+      "page": "https://miscsubjects.com/a/pedroza-graph-rest-contracts",
+      "json": "https://miscsubjects.com/a/pedroza-graph-rest-contracts.json"
+    }
+  },
+  "relationships": {
+    "upward": {
+      "total": 0,
+      "offset": 0,
+      "limit": 50,
+      "items": [],
+      "next": null
+    },
+    "downward": {
+      "total": 0,
+      "offset": 0,
+      "limit": 50,
+      "items": [],
+      "next": null
+    },
+    "sideways": {
+      "total": 0,
+      "offset": 0,
+      "limit": 50,
+      "items": [],
+      "next": null
+    },
+    "references": {
+      "total": 0,
+      "offset": 0,
+      "limit": 50,
+      "items": [],
+      "next": null
+    },
+    "referenced_by": {
+      "total": 0,
+      "offset": 0,
+      "limit": 50,
+      "items": [],
+      "next": null
+    }
+  },
+  "hierarchy": {
+    "paths": [],
+    "order": "subject to parent to ancestor",
+    "complete": true,
+    "cycles": [],
+    "limits": {
+      "depth": 12,
+      "objects": 250
+    },
+    "unresolved_refs": []
+  },
+  "reference_contract": {
+    "canonical_id": "slug",
+    "entity_lookup": "entities[ref]; # resolves to this object via self_ref",
+    "self_ref": "pedroza-graph-rest-contracts",
+    "entity_fields": "page and json are canonical object links; source_url is the external source",
+    "directions": {
+      "upward": "Parents and collections containing this object; predicate distinguishes location from membership.",
+      "downward": "Objects naming this object as their parent, container or collection.",
+      "sideways": "Associations and objects sharing a direct parent.",
+      "references": "Objects referenced by this record.",
+      "referenced_by": "Published articles referencing this record."
+    },
+    "predicates": {
+      "part_of": "Declared parent hierarchy.",
+      "located_in": "Location asserted on this object.",
+      "associated_parcel": "Associated parcel, a separate object with its own jurisdiction and facts.",
+      "member_of": "Collection membership, not geographic containment.",
+      "included_in": "Editorial nesting, not geographic containment.",
+      "shares_parent": "Shares the identified parent; no other relationship is implied.",
+      "related_to": "An association with no more specific predicate recorded."
+    },
+    "scope": "Published article objects; Atlas inventories have their own counted, paged links. An association does not transfer facts or jurisdiction. An absent neighborhood means no neighborhood relationship is recorded."
+  },
+  "hash_spec": {
+    "algorithm": "sha256",
+    "encoding": "lowercase hexadecimal",
+    "scope": "stored record; hash is also the write concurrency token",
+    "included_keys": [
+      "body",
+      "card_fields",
+      "created",
+      "facts",
+      "kind",
+      "published_at",
+      "schema",
+      "slug",
+      "sources",
+      "status",
+      "summary",
+      "tags",
+      "title",
+      "type",
+      "updated",
+      "version"
+    ],
+    "field_overrides": {
+      "schema": "jarticle/1"
+    },
+    "canonicalization": "Select included_keys from this response, apply field_overrides, recursively sort object keys using JavaScript Object.keys().sort(), retain array order, serialize primitives with JSON.stringify, join without whitespace, hash UTF-8 bytes.",
+    "updated_included": true,
+    "generated_fields": "All fields absent from included_keys are excluded. Relationship counts and theme references are generated and can change without changing the stored-record hash."
+  }
+}

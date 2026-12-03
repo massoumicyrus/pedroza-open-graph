@@ -1,0 +1,774 @@
+{
+ "about": "Every REST call for the Pedroza / Napa graph and for articles on miscsubjects.com, from least to most complex. Each call lists method, url, headers and body exactly as sent. {{KEY}} = the owner key (never published; levels 1-4 do not use it). {{row:N.path}} = take that value from the reply of call N. {{sha2:ID}} = first 2 hex of sha256(ID).",
+ "levels": {
+  "1": "Read a file. No key, no server: GitHub serves the published copy. Never goes down with the site.",
+  "2": "Read one thing from the live site by its address. No key.",
+  "3": "Search: send a question as JSON, get matching objects. No key.",
+  "4": "Follow links, filter, page through results, chain one answer into the next call. No key.",
+  "5": "Change the graph. Owner key required; every change to an existing object must send the hash you last read (If-Match).",
+  "6": "Write, change, publish and delete articles on miscsubjects.com. Owner key required; same hash rule."
+ },
+ "calls": [
+  {
+   "n": 1,
+   "level": 1,
+   "title": "Plain-language guide",
+   "method": "GET",
+   "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/GUIDE.md",
+   "headers": {},
+   "body": null,
+   "returns": "Markdown text written for non-programmers: what the graph is, what it can find, how to use it.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 2,
+   "level": 1,
+   "title": "Machine contract of the published copy",
+   "method": "GET",
+   "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/data/contract.json",
+   "headers": {},
+   "body": null,
+   "returns": "JSON: version, counts per type and relation, the list of files, what is unresolved.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 3,
+   "level": 1,
+   "title": "Find the file for any id (step 1 of 2)",
+   "method": "GET",
+   "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/_lookup/{{sha2:ENT-PERSON-PEDROZA}}.json",
+   "headers": {},
+   "body": null,
+   "returns": "JSON map {id: path}. The file name is the first 2 hex characters of sha256(id). Here sha256(\"ENT-PERSON-PEDROZA\") starts with \"{{sha2:ENT-PERSON-PEDROZA}}\".",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 4,
+   "level": 1,
+   "title": "Read one object with all its links (step 2 of 2)",
+   "method": "GET",
+   "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/graph/person/de/ent-person-pedroza-ded5664a.json",
+   "headers": {},
+   "body": null,
+   "returns": "JSON: the object record, plus \"out\" and \"in\": every linked object grouped by relation, each with its id, name and file.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 5,
+   "level": 1,
+   "title": "List every published version",
+   "method": "GET",
+   "url": "https://api.github.com/repos/massoumicyrus/pedroza-open-graph/releases",
+   "headers": {},
+   "body": null,
+   "returns": "JSON array of releases; each lists downloadable files (pedroza-graph.json.gz = everything in one file, pedroza.sqlite.gz = a database).",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 6,
+   "level": 2,
+   "title": "The live self-describing contract",
+   "method": "GET",
+   "url": "https://miscsubjects.com/graph/pedroza.json",
+   "headers": {},
+   "body": null,
+   "returns": "JSON describing the whole live graph: counts, every operation (method, path, body), vocabulary, evidence rules, examples. A cold reader starts here.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 7,
+   "level": 2,
+   "title": "One object by id",
+   "method": "GET",
+   "url": "https://miscsubjects.com/graph/object.json?id=ENT-PERSON-PEDROZA",
+   "headers": {},
+   "body": null,
+   "returns": "JSON: the object, its neighbours (one step), its hash, and links to its page and canvas.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 8,
+   "level": 2,
+   "title": "The whole contract as plain text",
+   "method": "GET",
+   "url": "https://miscsubjects.com/graph/pedroza.txt?view=contract",
+   "headers": {},
+   "body": null,
+   "returns": "Plain text: the complete execution contract, readable without any JSON tool. Other views: all, facts, requests, reconciliation.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 9,
+   "level": 2,
+   "title": "A published article as JSON",
+   "method": "GET",
+   "url": "https://miscsubjects.com/a/pedroza-protocol.json",
+   "headers": {},
+   "body": null,
+   "returns": "JSON: the whole article object (title, facts, body, sources with quotes and hashes).",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 10,
+   "level": 2,
+   "title": "Schema of an article",
+   "method": "GET",
+   "url": "https://miscsubjects.com/schemas/jarticle.json",
+   "headers": {},
+   "body": null,
+   "returns": "JSON Schema: every field an article may have.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 11,
+   "level": 3,
+   "title": "Search by words",
+   "method": "GET",
+   "url": "https://miscsubjects.com/graph/query.json?q=%7B%22graph%22%3A%22pedroza%22%2C%22q%22%3A%22Walt%20Ranch%22%2C%22limit%22%3A5%7D",
+   "headers": {},
+   "body": null,
+   "returns": "JSON {total, returned, items, next}: objects whose text matches, best first.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 12,
+   "level": 3,
+   "title": "Every object of one type",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/jarticles/query",
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "graph": "pedroza",
+    "type": "hypothesis",
+    "limit": 20
+   },
+   "returns": "JSON {results, next}: all 9 hypothesis objects with their statements (in items).",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 13,
+   "level": 3,
+   "title": "Filter on a field",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/jarticles/query",
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "graph": "pedroza",
+    "type": "public_records_request",
+    "where": {
+     "latest_observed_state": {
+      "contains": "clarification"
+     }
+    },
+    "limit": 20
+   },
+   "returns": "JSON: public-records requests whose latest state mentions clarification.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 14,
+   "level": 3,
+   "title": "Objects linked by one relation",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/jarticles/query",
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "graph": "pedroza",
+    "related": {
+     "predicate": "voted_aye_on",
+     "from": "ENT-PERSON-PEDROZA"
+    },
+    "limit": 5
+   },
+   "returns": "JSON: every object Pedroza links to with relation voted_aye_on (his recorded aye votes).",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 15,
+   "level": 3,
+   "title": "Choose which fields come back",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/jarticles/query",
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "graph": "pedroza",
+    "type": "pattern",
+    "select": [
+     "id",
+     "name",
+     "type"
+    ],
+    "limit": 20
+   },
+   "returns": "JSON: only id, name and type for each pattern object.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 16,
+   "level": 4,
+   "title": "Walk outward from one object",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/graph/walk",
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "id": "ENT-PERSON-PEDROZA",
+    "depth": 2,
+    "include": "politician,work",
+    "limit": 25
+   },
+   "returns": "JSON {nodes, edges, next}: everything within 2 steps of Pedroza, limited to politics and work links.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 17,
+   "level": 4,
+   "title": "Walk both directions, with evidence",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/graph/walk",
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "id": "request:napa-county:26-1578",
+    "depth": 1,
+    "direction": "both",
+    "include_evidence": true,
+    "limit": 25
+   },
+   "returns": "JSON: one records request, its correspondence and released documents, with the source edges.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 18,
+   "level": 4,
+   "title": "First page of a long list",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/jarticles/query",
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "graph": "pedroza",
+    "type": "decision",
+    "select": [
+     "id",
+     "name"
+    ],
+    "limit": 3
+   },
+   "returns": "JSON: 3 decisions and \"next\", the exact body to send for the next page. next = null means done.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 19,
+   "level": 4,
+   "title": "Next page (chained from the row above)",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/jarticles/query",
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": "{{row:18.next}}",
+   "returns": "JSON: the following 3 decisions. The body is the previous reply's \"next\", sent unchanged.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 20,
+   "level": 4,
+   "title": "Read an id found by a search (chained)",
+   "method": "GET",
+   "url": "https://miscsubjects.com/graph/object.json?id={{row:12.items.0.id|url}}",
+   "headers": {},
+   "body": null,
+   "returns": "JSON: the first hypothesis from row 12, opened in full.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 21,
+   "level": 5,
+   "title": "A write without the key is refused",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/graph/objects",
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "id": "task:rest-contract-demo-2026-12-02",
+    "type": "task"
+   },
+   "returns": "JSON {ok:false, error}. Status 401. Nothing is written.",
+   "writes": "nothing",
+   "expect_status": 401
+  },
+  {
+   "n": 22,
+   "level": 5,
+   "title": "Create a private object",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/graph/objects",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "content-type": "application/json"
+   },
+   "body": {
+    "id": "task:rest-contract-demo-2026-12-02",
+    "type": "task",
+    "title": "REST contract demonstration",
+    "spec": "Shows create, read, edit, transition and delete over REST. Private; never published.",
+    "state": "open",
+    "visibility": "private"
+   },
+   "returns": "JSON with the new object. Status 201. visibility defaults to private if omitted; send \"public\" to publish.",
+   "writes": "creates one private task object",
+   "expect_status": 201
+  },
+  {
+   "n": 23,
+   "level": 5,
+   "title": "Creating the same id again is refused",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/graph/objects",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "content-type": "application/json"
+   },
+   "body": {
+    "id": "task:rest-contract-demo-2026-12-02",
+    "type": "task",
+    "title": "duplicate",
+    "spec": "x",
+    "state": "open"
+   },
+   "returns": "JSON error. Status 409: the id exists.",
+   "writes": "nothing (refused)",
+   "expect_status": 409
+  },
+  {
+   "n": 24,
+   "level": 5,
+   "title": "Read it with the key, to get its hash",
+   "method": "GET",
+   "url": "https://miscsubjects.com/api/graph/objects/task%3Arest-contract-demo-2026-12-02",
+   "headers": {
+    "x-terminal-key": "{{KEY}}"
+   },
+   "body": null,
+   "returns": "JSON {object}. object.hash is what every later change must send as If-Match.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 25,
+   "level": 5,
+   "title": "Edit a field",
+   "method": "PATCH",
+   "url": "https://miscsubjects.com/api/graph/objects/task%3Arest-contract-demo-2026-12-02",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "content-type": "application/json",
+    "if-match": "{{row:24.object.hash}}"
+   },
+   "body": {
+    "set": {
+     "spec": "Edited over REST with If-Match."
+    },
+    "reason": "Demonstrate a conditional edit"
+   },
+   "returns": "JSON with the edited object. The edit, its reason and the previous hash are added to history.",
+   "writes": "edits the private task",
+   "expect_status": 200
+  },
+  {
+   "n": 26,
+   "level": 5,
+   "title": "Edit with an old hash is refused",
+   "method": "PATCH",
+   "url": "https://miscsubjects.com/api/graph/objects/task%3Arest-contract-demo-2026-12-02",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "content-type": "application/json",
+    "if-match": "{{row:24.object.hash}}"
+   },
+   "body": {
+    "set": {
+     "spec": "stale"
+    },
+    "reason": "stale hash"
+   },
+   "returns": "JSON error. Status 412: someone changed it since you read it. Read again, then resend.",
+   "writes": "nothing (refused)",
+   "expect_status": 412
+  },
+  {
+   "n": 27,
+   "level": 5,
+   "title": "Read again for the current hash",
+   "method": "GET",
+   "url": "https://miscsubjects.com/api/graph/objects/task%3Arest-contract-demo-2026-12-02",
+   "headers": {
+    "x-terminal-key": "{{KEY}}"
+   },
+   "body": null,
+   "returns": "JSON {object} with the new hash.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 28,
+   "level": 5,
+   "title": "Move a task to its next state",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/graph/tasks/task%3Arest-contract-demo-2026-12-02",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "content-type": "application/json",
+    "if-match": "{{row:27.object.hash}}"
+   },
+   "body": {
+    "action": "take",
+    "worker": "rest-contract-demo"
+   },
+   "returns": "JSON: the task, now taken by the named worker. Allowed moves: take, release, complete (needs evidence), reopen.",
+   "writes": "changes the task state open -> taken",
+   "expect_status": 200
+  },
+  {
+   "n": 29,
+   "level": 5,
+   "title": "Read again for the current hash",
+   "method": "GET",
+   "url": "https://miscsubjects.com/api/graph/objects/task%3Arest-contract-demo-2026-12-02",
+   "headers": {
+    "x-terminal-key": "{{KEY}}"
+   },
+   "body": null,
+   "returns": "JSON {object} with the new hash.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 30,
+   "level": 5,
+   "title": "Delete (tombstone)",
+   "method": "DELETE",
+   "url": "https://miscsubjects.com/api/graph/objects/task%3Arest-contract-demo-2026-12-02",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "if-match": "{{row:29.object.hash}}"
+   },
+   "body": null,
+   "returns": "JSON. The object disappears from every reader; its history is kept.",
+   "writes": "tombstones the private task",
+   "expect_status": 200
+  },
+  {
+   "n": 31,
+   "level": 6,
+   "title": "Article writes without the key are refused",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/jarticles",
+   "headers": {
+    "content-type": "application/json"
+   },
+   "body": {
+    "slug": "pedroza-graph-rest-contracts",
+    "title": "x"
+   },
+   "returns": "JSON {error}. Status 401.",
+   "writes": "nothing",
+   "expect_status": 401
+  },
+  {
+   "n": 32,
+   "level": 6,
+   "title": "Create an article (draft)",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/jarticles",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "content-type": "application/json"
+   },
+   "body": {
+    "slug": "pedroza-graph-rest-contracts",
+    "title": "The Pedroza graph over REST: every call, with its reply",
+    "kind": "procedure",
+    "status": "draft",
+    "summary": "How to read, search, walk and change the Pedroza / Napa graph with plain HTTP calls, from a browser, curl or a Google Sheet. No programming needed.",
+    "tags": [
+     "pedroza",
+     "napa",
+     "graph",
+     "rest",
+     "api"
+    ],
+    "facts": {
+     "contract_json": "https://miscsubjects.com/graph/pedroza.json",
+     "contract_text": "https://miscsubjects.com/graph/pedroza.txt?view=contract",
+     "durable_copy": "https://github.com/massoumicyrus/pedroza-open-graph",
+     "all_calls_with_replies": "https://github.com/massoumicyrus/pedroza-open-graph/blob/main/CONTRACTS.md",
+     "read_key_needed": false,
+     "write_key_needed": true
+    },
+    "card_fields": [
+     "contract_json",
+     "durable_copy"
+    ],
+    "body": [
+     "The graph answers plain HTTP calls. Reading needs no account and no key. Changing it needs the owner key and the hash of the version you read.",
+     "## Start here\n\n`GET https://miscsubjects.com/graph/pedroza.json` returns a JSON document that lists every operation, its method, path and body, and the vocabulary of types and relations.",
+     {
+      "type": "json",
+      "ref": "#facts",
+      "title": "Where everything is"
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://raw.githubusercontent.com/massoumicyrus/pedroza-open-graph/main/GUIDE.md",
+      "title": "Pedroza open graph: guide",
+      "publisher": "GitHub: massoumicyrus/pedroza-open-graph",
+      "source_type": "dataset",
+      "quote": "You don't need an account or a password."
+     }
+    ]
+   },
+   "returns": "JSON: the saved article with its hash and version. Status 201. Status 409 if the slug exists.",
+   "writes": "creates article pedroza-graph-rest-contracts as draft",
+   "expect_status": 201
+  },
+  {
+   "n": 33,
+   "level": 6,
+   "title": "Read it whole, with its hash",
+   "method": "GET",
+   "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts",
+   "headers": {
+    "x-terminal-key": "{{KEY}}"
+   },
+   "body": null,
+   "returns": "JSON {record, hash, validation, links, page, calls}. hash is the If-Match for the next change.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 34,
+   "level": 6,
+   "title": "Add a paragraph",
+   "method": "PATCH",
+   "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "content-type": "application/json",
+    "if-match": "{{row:33.hash}}"
+   },
+   "body": {
+    "ops": [
+     {
+      "op": "append",
+      "path": "body",
+      "value": "## Every call\n\nEach call, from the simplest file read to publishing an article, is listed with its exact request and the reply it returned in [CONTRACTS.md](https://github.com/massoumicyrus/pedroza-open-graph/blob/main/CONTRACTS.md). Calls are grouped in six levels; levels 1–4 need no key."
+     }
+    ]
+   },
+   "returns": "JSON {changed, ops, hash, version, page}. Ops: set, merge, delete, append, insert, move.",
+   "writes": "edits the draft",
+   "expect_status": 200
+  },
+  {
+   "n": 35,
+   "level": 6,
+   "title": "Change with an old hash is refused",
+   "method": "PATCH",
+   "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "content-type": "application/json",
+    "if-match": "{{row:33.hash}}"
+   },
+   "body": {
+    "ops": [
+     {
+      "op": "set",
+      "path": "title",
+      "value": "stale"
+     }
+    ]
+   },
+   "returns": "JSON {error, hash}. Status 412. The reply carries the current hash.",
+   "writes": "nothing (refused)",
+   "expect_status": 412
+  },
+  {
+   "n": 36,
+   "level": 6,
+   "title": "Read one piece",
+   "method": "GET",
+   "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts/at?path=facts.contract_json",
+   "headers": {
+    "x-terminal-key": "{{KEY}}"
+   },
+   "body": null,
+   "returns": "JSON {value, piece_hash, hash}: one field only.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 37,
+   "level": 6,
+   "title": "Check every source quote",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts/verify",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "content-type": "application/json"
+   },
+   "body": {},
+   "returns": "JSON: each source fetched; quote_found true/false and snapshot_sha256 stored.",
+   "writes": "stores source snapshots on the article",
+   "expect_status": 200
+  },
+  {
+   "n": 38,
+   "level": 6,
+   "title": "Read again for the current hash",
+   "method": "GET",
+   "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts",
+   "headers": {
+    "x-terminal-key": "{{KEY}}"
+   },
+   "body": null,
+   "returns": "JSON with the hash after verify.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 39,
+   "level": 6,
+   "title": "Publish",
+   "method": "PATCH",
+   "url": "https://miscsubjects.com/api/jarticles/pedroza-graph-rest-contracts",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "content-type": "application/json",
+    "if-match": "{{row:38.hash}}"
+   },
+   "body": {
+    "ops": [
+     {
+      "op": "set",
+      "path": "status",
+      "value": "published"
+     }
+    ]
+   },
+   "returns": "JSON {changed, hash, page}. The page is now public.",
+   "writes": "publishes the article",
+   "expect_status": 200
+  },
+  {
+   "n": 40,
+   "level": 6,
+   "title": "Anyone reads the published article as JSON",
+   "method": "GET",
+   "url": "https://miscsubjects.com/a/pedroza-graph-rest-contracts.json",
+   "headers": {},
+   "body": null,
+   "returns": "JSON: the published article. No key.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 41,
+   "level": 6,
+   "title": "Anyone reads the published page",
+   "method": "GET",
+   "url": "https://miscsubjects.com/a/pedroza-graph-rest-contracts",
+   "headers": {},
+   "body": null,
+   "returns": "HTML page.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 42,
+   "level": 6,
+   "title": "Create a throwaway draft (for the delete call)",
+   "method": "POST",
+   "url": "https://miscsubjects.com/api/jarticles",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "content-type": "application/json"
+   },
+   "body": {
+    "slug": "rest-contract-delete-demo-2026-12-02",
+    "title": "Delete demonstration",
+    "kind": "note",
+    "status": "draft",
+    "summary": "Created only to show the delete call.",
+    "body": "Created only to show the delete call."
+   },
+   "returns": "JSON, status 201.",
+   "writes": "creates draft rest-contract-delete-demo-2026-12-02",
+   "expect_status": 201
+  },
+  {
+   "n": 43,
+   "level": 6,
+   "title": "Read its hash",
+   "method": "GET",
+   "url": "https://miscsubjects.com/api/jarticles/rest-contract-delete-demo-2026-12-02",
+   "headers": {
+    "x-terminal-key": "{{KEY}}"
+   },
+   "body": null,
+   "returns": "JSON with hash.",
+   "writes": "nothing",
+   "expect_status": 200
+  },
+  {
+   "n": 44,
+   "level": 6,
+   "title": "Delete an article",
+   "method": "DELETE",
+   "url": "https://miscsubjects.com/api/jarticles/rest-contract-delete-demo-2026-12-02",
+   "headers": {
+    "x-terminal-key": "{{KEY}}",
+    "if-match": "{{row:43.hash}}"
+   },
+   "body": null,
+   "returns": "JSON {deleted, last}: the article is gone; last is its final content.",
+   "writes": "deletes draft rest-contract-delete-demo-2026-12-02",
+   "expect_status": 200
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+  "record": {
+    "schema": "jarticle/1",
+    "status": "draft",
+    "slug": "rest-contract-delete-demo-2026-12-02",
+    "title": "Delete demonstration",
+    "kind": "note",
+    "summary": "Created only to show the delete call.",
+    "body": "Created only to show the delete call.",
+    "type": "article",
+    "created": "2026-12-03T04:05:41.857Z",
+    "updated": "2026-12-03T04:05:41.857Z",
+    "version": 1,
+    "hash": "9a6031fc35fdb01d75f697882d04c46500b97f09cb0180575e8827086c69a09b"
+  },
+  "hash": "9a6031fc35fdb01d75f697882d04c46500b97f09cb0180575e8827086c69a09b",
+  "validation": {
+    "ok": true,
+    "errors": []
+  },
+  "links": [],
+  "page": "https://miscsubjects.com/a/rest-contract-delete-demo-2026-12-02",
+  "calls": [
+    {
+      "what": "this article as a page (no key)",
+      "method": "GET",
+      "url": "https://miscsubjects.com/a/rest-contract-delete-demo-2026-12-02",
+      "headers": {}
+    },
+    {
+      "what": "this article as its object (no key)",
+      "method": "GET",
+      "url": "https://miscsubjects.com/a/rest-contract-delete-demo-2026-12-02.json",
+      "headers": {}
+    },
+    {
+      "what": "this article as Markdown (no key)",
+      "method": "GET",
+      "url": "https://miscsubjects.com/a/rest-contract-delete-demo-2026-12-02.md",
+      "headers": {}
+    },
+    {
+      "what": "the object with its hash, drafts too",
+      "method": "GET",
+      "url": "https://miscsubjects.com/api/jarticles/rest-contract-delete-demo-2026-12-02",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>"
+      }
+    },
+    {
+      "what": "one piece and that piece’s hash",
+      "method": "GET",
+      "url": "https://miscsubjects.com/api/jarticles/rest-contract-delete-demo-2026-12-02/at?path=facts",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>"
+      }
+    },
+    {
+      "what": "grep: every key or value that matches, with the path to change it",
+      "method": "GET",
+      "url": "https://miscsubjects.com/api/jarticles/rest-contract-delete-demo-2026-12-02/grep?q=owner",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>"
+      }
+    },
+    {
+      "what": "change pieces (set, merge, delete, append, insert, move); if-match is the hash",
+      "method": "PATCH",
+      "url": "https://miscsubjects.com/api/jarticles/rest-contract-delete-demo-2026-12-02",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>",
+        "content-type": "application/json",
+        "if-match": "<hash from the read>"
+      },
+      "body": {
+        "ops": [
+          {
+            "op": "set",
+            "path": "facts.example",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "what": "replace the whole object",
+      "method": "PUT",
+      "url": "https://miscsubjects.com/api/jarticles/rest-contract-delete-demo-2026-12-02",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>",
+        "content-type": "application/json",
+        "if-match": "<hash>"
+      },
+      "body": {
+        "slug": "rest-contract-delete-demo-2026-12-02",
+        "title": "…"
+      }
+    },
+    {
+      "what": "fetch every source, hash what came back and check the quote is in it",
+      "method": "POST",
+      "url": "https://miscsubjects.com/api/jarticles/rest-contract-delete-demo-2026-12-02/verify",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>",
+        "content-type": "application/json"
+      },
+      "body": {}
+    },
+    {
+      "what": "an Obsidian-style command",
+      "method": "POST",
+      "url": "https://miscsubjects.com/api/jarticles/cli",
+      "headers": {
+        "x-terminal-key": "<YOUR_TERMINAL_KEY>",
+        "content-type": "application/json"
+      },
+      "body": {
+        "command": "backlinks",
+        "file": "rest-contract-delete-demo-2026-12-02"
+      }
+    }
+  ]
+}
