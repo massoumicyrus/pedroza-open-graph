@@ -27,9 +27,13 @@ Everything the chat sessions of 2026-12-02 to 2026-12-04 produced that the graph
 
 ## Held privately, not in this repository
 
-Personal and family records requests (26-1911 to 26-1943 and the Dec 2 emailed request) appear here by number and status only. The elder-abuse request wording, supplements quoting private correspondence, the donor list with its records menu, and litigation strategy notes are held in the graph as private objects.
+Personal and family records requests (26-1911 to 26-1943 and the Dec 2 emailed request) appear here by number and status only. The elder-abuse request wording and supplements quoting private correspondence are held in the graph as private objects (`request:napa-county:26-1945`, `request:city-of-napa:26-767`). The donor list with its records menu and the calendar writ strategy notes are not published here and are not yet in the graph.
 
 ## Gaps
 
 - Wording of 26-1911 to 26-1943 and City 26-758 to 26-766 is not captured; the fleet numbers 26-1952 to 26-1990 are matched to work-order entries by filing order and need a signed-in portal check.
 - County numbers 26-1630 to 26-1720 may include more closed, unpublished requests that only the graph register holds.
+
+## Applied to the live graph on 2026-12-04 (revisions 4909-4917)
+
+`document:cpra-request-register-20261204`, `request:napa-county:26-1531` (denial, follow-ups, reconsideration, demand), `request:napa-county:26-2002`, `request:napa-county:26-2003`, `request:napa-county:email-2026-12-04-request-handling`, `request:city-of-napa:26-767` (supplement), `document:donor-winery-request-queue-20261203`, and `task:owner-request-reconcile-chat-20261204`, which asks the maintaining session to apply `public_records_request.patch.jsonl` to the remaining request objects.
