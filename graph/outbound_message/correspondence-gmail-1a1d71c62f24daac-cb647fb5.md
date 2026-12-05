@@ -10,7 +10,7 @@
 - **title**: Public records request — Murray appointment, disclosures and Assessment Appeals Board records [Murray-CountyOffices]
 - **access**: owner_private
 - **at**: 2026-11-13T22:52:03.000Z
-- **cc**: massoumi.cyrus@gmail.com
+- **cc**: [requester email]
 - **date_note**: Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.
 - **dispatch**: 
 

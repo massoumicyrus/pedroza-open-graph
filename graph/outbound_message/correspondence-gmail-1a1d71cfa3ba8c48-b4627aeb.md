@@ -10,7 +10,7 @@
 - **title**: Public records request — FBN, public roll, deeds and facility land-use records [Murray-CountyProperty]
 - **access**: owner_private
 - **at**: 2026-11-13T22:52:42.000Z
-- **cc**: massoumi.cyrus@gmail.com
+- **cc**: [requester email]
 - **date_note**: Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.
 - **dispatch**: 
 

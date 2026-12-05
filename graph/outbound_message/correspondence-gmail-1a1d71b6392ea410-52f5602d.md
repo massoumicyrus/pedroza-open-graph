@@ -10,7 +10,7 @@
 - **title**: Public records request — Public case and advice records for Local People and Murray 14/1317 [Murray-FPPC]
 - **access**: owner_private
 - **at**: 2026-11-13T22:50:58.000Z
-- **cc**: massoumi.cyrus@gmail.com
+- **cc**: [requester email]
 - **date_note**: Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.
 - **dispatch**: 
 

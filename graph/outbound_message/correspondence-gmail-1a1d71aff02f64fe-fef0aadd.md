@@ -10,7 +10,7 @@
 - **title**: Public records request — Agreement 8687, waste rates, Planning Commission and permits [Murray-City]
 - **access**: owner_private
 - **at**: 2026-11-13T22:50:33.000Z
-- **cc**: massoumi.cyrus@gmail.com
+- **cc**: [requester email]
 - **date_note**: Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.
 - **dispatch**: 
 

@@ -4133,43 +4133,43 @@ SECTION — MURRAY REQUEST DISPATCH — NOVEMBER 13, 2026
 Sent time (Pacific) | Custodian | Request subject | CC | Gmail receipt | Scope references
 
 <a id="row-1593"></a>**row 1593** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1593`  
-2:50:20 PM | clerkoftheboard@napacounty.gov | Public records request — Local People filings and campaign disclosure gaps [Murray-Elections] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71accba06b8f | MR-002, MR-003, MR-007, MR-009, MR-014, MR-064, MR-001, MR-013, MR-018, MR-095
+2:50:20 PM | clerkoftheboard@napacounty.gov | Public records request — Local People filings and campaign disclosure gaps [Murray-Elections] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71accba06b8f | MR-002, MR-003, MR-007, MR-009, MR-014, MR-064, MR-001, MR-013, MR-018, MR-095
 
 <a id="row-1594"></a>**row 1594** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1594`  
-2:50:33 PM | clerkpra@cityofnapa.org | Public records request — Agreement 8687, waste rates, Planning Commission and permits [Murray-City] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71aff02f64fe | MR-030, MR-032, MR-035, MR-037, MR-065, MR-078, MR-088, MR-031, MR-034
+2:50:33 PM | clerkpra@cityofnapa.org | Public records request — Agreement 8687, waste rates, Planning Commission and permits [Murray-City] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71aff02f64fe | MR-030, MR-032, MR-035, MR-037, MR-065, MR-078, MR-088, MR-031, MR-034
 
 <a id="row-1595"></a>**row 1595** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1595`  
-2:50:45 PM | prdcopies@sos.ca.gov | Public records request — Local People Form 410 amendments and campaign filing gaps [Murray-PRD] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71b315faa86e | MR-004, MR-016, MR-094
+2:50:45 PM | prdcopies@sos.ca.gov | Public records request — Local People Form 410 amendments and campaign filing gaps [Murray-PRD] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71b315faa86e | MR-004, MR-016, MR-094
 
 <a id="row-1596"></a>**row 1596** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1596`  
-2:50:58 PM | CPRA@fppc.ca.gov | Public records request — Public case and advice records for Local People and Murray 14/1317 [Murray-FPPC] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71b6392ea410 | MR-008, MR-042, MR-019
+2:50:58 PM | CPRA@fppc.ca.gov | Public records request — Public case and advice records for Local People and Murray 14/1317 [Murray-FPPC] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71b6392ea410 | MR-008, MR-042, MR-019
 
 <a id="row-1597"></a>**row 1597** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1597`  
-2:51:11 PM | upvalleyrecycles@napacounty.gov | Public records request — Franchise oversight and ownership exhibit supplement to PX-01 [Murray-UVWMA] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71b96733fab6 | MR-072, MR-096, MR-051, MR-052
+2:51:11 PM | upvalleyrecycles@napacounty.gov | Public records request — Franchise oversight and ownership exhibit supplement to PX-01 [Murray-UVWMA] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71b96733fab6 | MR-072, MR-096, MR-051, MR-052
 
 <a id="row-1598"></a>**row 1598** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1598`  
-2:51:25 PM | clerkoftheboard@napacounty.gov | Public records request — Zone One franchise, rate models and 2013 R3 audit [Murray-CountyFranchise] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71bcba5ed53b | MR-020, MR-022, MR-023, MR-063, MR-021, MR-024, MR-027, MR-028
+2:51:25 PM | clerkoftheboard@napacounty.gov | Public records request — Zone One franchise, rate models and 2013 R3 audit [Murray-CountyFranchise] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71bcba5ed53b | MR-020, MR-022, MR-023, MR-063, MR-021, MR-024, MR-027, MR-028
 
 <a id="row-1599"></a>**row 1599** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1599`  
-2:51:38 PM | PRAPublicRequest@sos.ca.gov | Public records request — Business entity and UCC public filing histories [Murray-Bizfile] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71bfcd69518a | MR-044, MR-045
+2:51:38 PM | PRAPublicRequest@sos.ca.gov | Public records request — Business entity and UCC public filing histories [Murray-Bizfile] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71bfcd69518a | MR-044, MR-045
 
 <a id="row-1600"></a>**row 1600** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1600`  
-2:51:51 PM | outreach@cba.ca.gov | Public records request — Public license history for California CPA 63590 [Murray-CBA] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71c2fd996de3 | MR-048
+2:51:51 PM | outreach@cba.ca.gov | Public records request — Public license history for California CPA 63590 [Murray-CBA] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71c2fd996de3 | MR-048
 
 <a id="row-1601"></a>**row 1601** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1601`  
-2:52:03 PM | clerkoftheboard@napacounty.gov | Public records request — Murray appointment, disclosures and Assessment Appeals Board records [Murray-CountyOffices] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71c62f24daac | MR-038, MR-039, MR-066, MR-067, MR-068
+2:52:03 PM | clerkoftheboard@napacounty.gov | Public records request — Murray appointment, disclosures and Assessment Appeals Board records [Murray-CountyOffices] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71c62f24daac | MR-038, MR-039, MR-066, MR-067, MR-068
 
 <a id="row-1602"></a>**row 1602** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1602`  
-2:52:16 PM | charlie.gray@napa.lafco.ca.gov | Public records request — Public service-area records for Napa solid waste franchises [Murray-LAFCO] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71c947a2d884 | MR-087
+2:52:16 PM | charlie.gray@napa.lafco.ca.gov | Public records request — Public service-area records for Napa solid waste franchises [Murray-LAFCO] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71c947a2d884 | MR-087
 
 <a id="row-1603"></a>**row 1603** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1603`  
-2:52:29 PM | zerowastesonoma@sonomacounty.gov | Public records request — 2018 organics procurement for Napa Recycling & Waste Services [Murray-Sonoma] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71cc6de09557 | MR-053
+2:52:29 PM | zerowastesonoma@sonomacounty.gov | Public records request — 2018 organics procurement for Napa Recycling & Waste Services [Murray-Sonoma] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71cc6de09557 | MR-053
 
 <a id="row-1604"></a>**row 1604** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1604`  
-2:52:42 PM | clerkoftheboard@napacounty.gov | Public records request — FBN, public roll, deeds and facility land-use records [Murray-CountyProperty] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71cfa3ba8c48 | MR-046, MR-077, MR-079
+2:52:42 PM | clerkoftheboard@napacounty.gov | Public records request — FBN, public roll, deeds and facility land-use records [Murray-CountyProperty] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71cfa3ba8c48 | MR-046, MR-077, MR-079
 
 <a id="row-1605"></a>**row 1605** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1605`  
-2:52:56 PM | [email address withheld] | Archive lookup — April 3, 2022 Napa Valley Register print edition [Murray-Archive] | massoumi.cyrus@gmail.com | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71d30d0d8be2 | MR-005
+2:52:56 PM | [email address withheld] | Archive lookup — April 3, 2022 Napa Valley Register print edition [Murray-Archive] | [requester email] | https://mail.google.com/mail/u/?authuser=[requester email]#all/1a1d71d30d0d8be2 | MR-005
 
 <a id="row-1606"></a>**row 1606** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1606`  
 Civil case index — not submitted. Napa Superior Court uses a CAPTCHA for public Smart Search and accepts staff case searches by mail or in person. https://www.napa.courts.ca.gov/research-records
@@ -4499,28 +4499,28 @@ SECTION — VERIFIED MURRAY FOLLOW-UP DISPATCH AND PRODUCTIONS — NOVEMBER 13, 
 Sent time (Pacific) | Custodian email | Public records request subject | CC | Provider and tracking receipts | Inventory scope or filing note
 
 <a id="row-1715"></a>**row 1715** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1715`  
-3:55:36 PM | recordsrequests@treasurer.ca.gov | Public Records Act Request — Napa and Northern Recycling financing applications 915(SB), 965 and 07-057 [Murray-Treasurer] | massoumi.cyrus@gmail.com | Provider 01a1d756-904d-7718-8921-cdc057deb9ea · Tracking es_95e9bc28a893dbabe148 · CC mailbox 1a1d756938712468 | MR-070, MR-071, MR-075 · Provider delivery verified
+3:55:36 PM | recordsrequests@treasurer.ca.gov | Public Records Act Request — Napa and Northern Recycling financing applications 915(SB), 965 and 07-057 [Murray-Treasurer] | [requester email] | Provider 01a1d756-904d-7718-8921-cdc057deb9ea · Tracking es_95e9bc28a893dbabe148 · CC mailbox 1a1d756938712468 | MR-070, MR-071, MR-075 · Provider delivery verified
 
 <a id="row-1716"></a>**row 1716** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1716`  
-3:56:15 PM | NVWMA@napacounty.gov | Public Records Act Request — Devlin Road operator Agreement 07-03 [Murray-NVWMA] | massoumi.cyrus@gmail.com | Provider 01a1d757-2730-7dae-a1d6-15a31e2dbb51 · Tracking es_2fa19cff955685aa46bb · CC mailbox 1a1d75728a3c649d | MR-073 · Provider delivery verified
+3:56:15 PM | NVWMA@napacounty.gov | Public Records Act Request — Devlin Road operator Agreement 07-03 [Murray-NVWMA] | [requester email] | Provider 01a1d757-2730-7dae-a1d6-15a31e2dbb51 · Tracking es_2fa19cff955685aa46bb · CC mailbox 1a1d75728a3c649d | MR-073 · Provider delivery verified
 
 <a id="row-1717"></a>**row 1717** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1717`  
-3:58:02 PM | melvis@paradiseca.gov | Public Records Act Request — Northern Recycling & Waste Services franchise, Paradise [Murray-Paradise] | massoumi.cyrus@gmail.com | Provider 01a1d758-c871-7678-80a3-20993e297ca8 · Tracking es_1aa55561160ea116a524 · CC mailbox 1a1d758ca7b9375f | MR-074 · Provider delivery verified
+3:58:02 PM | melvis@paradiseca.gov | Public Records Act Request — Northern Recycling & Waste Services franchise, Paradise [Murray-Paradise] | [requester email] | Provider 01a1d758-c871-7678-80a3-20993e297ca8 · Tracking es_1aa55561160ea116a524 · CC mailbox 1a1d758ca7b9375f | MR-074 · Provider delivery verified
 
 <a id="row-1718"></a>**row 1718** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1718`  
-3:59:10 PM | clerkoftheboard@napacounty.gov | Public Records Act Request — County campaign filing index for Michael A. Murray and Mark Luce for Supervisor 2016 [Murray-FilingIndex] | massoumi.cyrus@gmail.com | Provider 01a1d759-d0fe-7185-a335-1c651804500e · Tracking es_67c2a2a288b68b220964 · CC mailbox 1a1d759d331cd241 | MR-015 · Provider delivery verified
+3:59:10 PM | clerkoftheboard@napacounty.gov | Public Records Act Request — County campaign filing index for Michael A. Murray and Mark Luce for Supervisor 2016 [Murray-FilingIndex] | [requester email] | Provider 01a1d759-d0fe-7185-a335-1c651804500e · Tracking es_67c2a2a288b68b220964 · CC mailbox 1a1d759d331cd241 | MR-015 · Provider delivery verified
 
 <a id="row-1719"></a>**row 1719** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1719`  
-3:59:31 PM | RecCert1@cslb.ca.gov | Public Records Act Request — Napa Recycling & Waste Services LLC, CSLB License 1052382 [Murray-CSLB] | massoumi.cyrus@gmail.com | Provider 01a1d75a-236f-7aec-830c-5f95f74e2495 · Tracking es_cff3338cb2fa4278ae8f · CC mailbox 1a1d75a2759b953c | MR-080 · Provider delivery verified
+3:59:31 PM | RecCert1@cslb.ca.gov | Public Records Act Request — Napa Recycling & Waste Services LLC, CSLB License 1052382 [Murray-CSLB] | [requester email] | Provider 01a1d75a-236f-7aec-830c-5f95f74e2495 · Tracking es_cff3338cb2fa4278ae8f · CC mailbox 1a1d75a2759b953c | MR-080 · Provider delivery verified
 
 <a id="row-1720"></a>**row 1720** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1720`  
-4:03:49 PM | GovQAassistance@calrecycle.ca.gov | Public Records Act Request — Napa Materials Diversion and Devlin Road permits 28-AA-0030 and 28-AA-0027 [Murray-CalRecycle] | massoumi.cyrus@gmail.com | Provider 01a1d75e-145f-723d-a56b-b9ed8f442922 · Tracking es_b8cb6105e21164b9593e · CC mailbox 1a1d75e1748e3124 | MR-049 · Email delivered; formal case number pending
+4:03:49 PM | GovQAassistance@calrecycle.ca.gov | Public Records Act Request — Napa Materials Diversion and Devlin Road permits 28-AA-0030 and 28-AA-0027 [Murray-CalRecycle] | [requester email] | Provider 01a1d75e-145f-723d-a56b-b9ed8f442922 · Tracking es_b8cb6105e21164b9593e · CC mailbox 1a1d75e1748e3124 | MR-049 · Email delivered; formal case number pending
 
 <a id="row-1721"></a>**row 1721** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1721`  
-4:09:26 PM | clerkoftheboard@napacounty.gov | Public Records Act Request — County extension decision support and filed recusals [Murray-CountyDecisionGaps] | massoumi.cyrus@gmail.com | Provider 01a1d763-3998-7c9a-b573-12604fb06267 · Tracking es_eaf1758cb3c08a1b6f6f · CC mailbox 1a1d7633c26de80a | MR-029, MR-043 · Provider delivery verified
+4:09:26 PM | clerkoftheboard@napacounty.gov | Public Records Act Request — County extension decision support and filed recusals [Murray-CountyDecisionGaps] | [requester email] | Provider 01a1d763-3998-7c9a-b573-12604fb06267 · Tracking es_eaf1758cb3c08a1b6f6f · CC mailbox 1a1d7633c26de80a | MR-029, MR-043 · Provider delivery verified
 
 <a id="row-1722"></a>**row 1722** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1722`  
-4:11:17 PM | Ask.DFPI@dfpi.ca.gov | Public Records Act Request — Public investment adviser representative history, CRD 8190731 [Murray-DFPI] | massoumi.cyrus@gmail.com | Provider 01a1d764-e899-735d-ad07-1b5d04146b5c · Tracking es_04b4306a28b0cc552c0c · CC mailbox 1a1d764eafc0e356 | MR-082 · Email delivered; formal case number pending
+4:11:17 PM | Ask.DFPI@dfpi.ca.gov | Public Records Act Request — Public investment adviser representative history, CRD 8190731 [Murray-DFPI] | [requester email] | Provider 01a1d764-e899-735d-ad07-1b5d04146b5c · Tracking es_04b4306a28b0cc552c0c · CC mailbox 1a1d764eafc0e356 | MR-082 · Email delivered; formal case number pending
 
 <a id="row-1723"></a>**row 1723** `sheetrow:1wbGCjmFlATq23Mp0-6_kTQt1bzqlgGGqwt2juOYRvl0:698649583:1723`  
 County Elections scope reconciliation | 26-1607 already includes the named filing index. The later email sought the index first and cross-referenced 26-1607. Use the same County file when assigned.
