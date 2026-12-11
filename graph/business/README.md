@@ -3,7 +3,7 @@
 278 objects.
 
 - [1200 Jefferson St LLC](business-1200-jefferson-st-llc-464fb6f9.md) `business:1200-jefferson-st-llc`
-- [150 Silverado Springs LLC](business-150-silverado-springs-llc-e2ee748f.md) `business:150-silverado-springs-llc`
+- [[residence 2023-25, Doc 2023-0010217] LLC](business-residence-2023-llc-e2ee748f.md) `business:residence-2023-llc`
 - [4300 Atlas Peak, LLC](business-4300-atlas-peak-llc-92326696.md) `business:4300-atlas-peak-llc`
 - [505 Lincoln Avenue Napa LLC](business-505-lincoln-avenue-napa-llc-69e35174.md) `business:505-lincoln-avenue-napa-llc`
 - [600 Tower Road Operations](business-600-tower-road-operations-193dffd0.md) `business:600-tower-road-operations`

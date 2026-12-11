@@ -105,7 +105,7 @@
 - [Ryan Gregory Form 700s (2016-2024) | Clerk recusal disclosure forms for Files 21-735 | 23-0772 | 23-1234 | 24-947 | 24-1](records-demand-t104-a02ee057.md) `records-demand:T104`
 - [SB 272 enterprise-system catalog; system inventory; data dictionaries/schemas (Munis, Accela, Legistar, NextRequest, Cam](records-demand-t01-9f6bdde4.md) `records-demand:T01`
 - [Scheduled-report and export-format inventory for Elections systems (CampaignDocs | eDisclosure)](records-demand-t80-0dd78216.md) `records-demand:T80`
-- [Search-warrant returns and inventories: Dec 18, 2023 search of the Silverado Springs Drive home; Aug 7, 2024 UVDS St. He](records-demand-t86-2fc6f5c4.md) `records-demand:T86`
+- [Search-warrant returns and inventories: Dec 18, 2023 search of the 2023-25 residence (Doc 2023-0010217) home; Aug 7, 2024 UVDS St. He](records-demand-t86-2fc6f5c4.md) `records-demand:T86`
 - [Sheriff's Office Dec 18, 2023 call-for-service log page for the Pedroza home search (FBI notification call, SA Shaun Owe](records-demand-t88-0d99f11b.md) `records-demand:T88`
 - [Soda Canyon Road compilation behind the $42,300 Hall figure (forum.php?t=387): each component dated and sourced — or a r](records-demand-t98-70dea840.md) `records-demand:T98`
 - [SOS bizfile: Business Entities Master Unload; entity files (Vinedos AP LLC; 1207 Coombs St LLC SOS doc 202354815808; Pro](records-demand-t66-0987829b.md) `records-demand:T66`

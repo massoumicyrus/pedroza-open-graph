@@ -7,8 +7,8 @@
 - **id**: fact:sha256:ef7ad308226a714f26edc9a8d76d55cbd0c62bb4468dee7acfef45998778b21f
 - **type**: fact
 - **name**: stated_in_story
-- **text**: The search took place at Pedroza's home on Silverado Springs Drive.
-- **quote**: The search took place at Pedroza's home on Silverado Springs Drive.
+- **text**: The search took place at Pedroza's home on the 2023-25 residence (Doc 2023-0010217).
+- **quote**: The search took place at Pedroza's home on the 2023-25 residence (Doc 2023-0010217).
 - **src**: Napa Valley Register 2024-03-05 https://napavalleyregister.com/news/local/napa-county-alfredo-pedroza-fbi-seach/article_420e5a4e-db22-11ee-8ea0-7396cf92db1f.html
 - **evidence_status**: source_record
 - **observed_at**: 2024-03-05
@@ -35,7 +35,7 @@
  "date": "2024-03-05",
  "grade": "",
  "id": "",
- "object": "The search took place at Pedroza's home on Silverado Springs Drive.",
+ "object": "The search took place at Pedroza's home on the 2023-25 residence (Doc 2023-0010217).",
  "predicate": "stated_in_story",
  "source": "Napa Valley Register 2024-03-05 https://napavalleyregister.com/news/local/napa-county-alfredo-pedroza-fbi-seach/article_420e5a4e-db22-11ee-8ea0-7396cf92db1f.html",
  "subject": ""

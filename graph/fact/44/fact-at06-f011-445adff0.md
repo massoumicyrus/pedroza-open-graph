@@ -7,8 +7,8 @@
 - **id**: fact:AT06-F011
 - **type**: fact
 - **name**: event
-- **text**: FBI search of Pedroza home, 332 Troon area / Silverado
-- **quote**: FBI search of Pedroza home, 332 Troon area / Silverado
+- **text**: FBI search of Pedroza home, [residence, APN 061-151-008] area / Silverado
+- **quote**: FBI search of Pedroza home, [residence, APN 061-151-008] area / Silverado
 - **src**: LA Times 2024-03-20; Register via corpus
 - **evidence_status**: source_record
 - **observed_at**: 2023-12-18
@@ -35,7 +35,7 @@
  "date": "2023-12-18",
  "grade": "",
  "id": "AT06-F011",
- "object": "FBI search of Pedroza home, 332 Troon area / Silverado",
+ "object": "FBI search of Pedroza home, [residence, APN 061-151-008] area / Silverado",
  "predicate": "event",
  "source": "LA Times 2024-03-20; Register via corpus",
  "subject": "timeline:pedroza-overlay"

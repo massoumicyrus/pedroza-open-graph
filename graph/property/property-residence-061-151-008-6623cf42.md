@@ -1,12 +1,12 @@
-# 332 Troon Drive, Napa
+# [residence, APN 061-151-008], Napa
 
-`property:332-troon-dr` · type `property` · [JSON](property-332-troon-dr-6623cf42.json)
+`property:residence-061-151-008` · type `property` · [JSON](property-residence-061-151-008-6623cf42.json)
 
 ## Record
 
-- **id**: property:332-troon-dr
+- **id**: property:residence-061-151-008
 - **type**: property
-- **name**: 332 Troon Drive, Napa
+- **name**: [residence, APN 061-151-008], Napa
 - **degree**: `1`
 - **kind**: property
 - **props**: 

@@ -7,8 +7,8 @@
 - **id**: fact:AT07-F002
 - **type**: fact
 - **name**: supporting_evidence
-- **text**: Poppy DOT on the parcels (Doc 2021-0031848) names no Pedroza, no cross-collateral clause naming 332 Troon (deeds-read.md).
-- **quote**: Poppy DOT on the parcels (Doc 2021-0031848) names no Pedroza, no cross-collateral clause naming 332 Troon (deeds-read.md).
+- **text**: Poppy DOT on the parcels (Doc 2021-0031848) names no Pedroza, no cross-collateral clause naming [residence, APN 061-151-008] (deeds-read.md).
+- **quote**: Poppy DOT on the parcels (Doc 2021-0031848) names no Pedroza, no cross-collateral clause naming [residence, APN 061-151-008] (deeds-read.md).
 - **src**: cited inline in object text; corpus files vm-round/vm02, vm05, vm06, round2/01-vinedos, round2/x1-hypotheses
 - **evidence_status**: source_record
 - **observed_at**: 
@@ -35,7 +35,7 @@
  "date": "",
  "grade": "",
  "id": "AT07-F002",
- "object": "Poppy DOT on the parcels (Doc 2021-0031848) names no Pedroza, no cross-collateral clause naming 332 Troon (deeds-read.md).",
+ "object": "Poppy DOT on the parcels (Doc 2021-0031848) names no Pedroza, no cross-collateral clause naming [residence, APN 061-151-008] (deeds-read.md).",
  "predicate": "supporting_evidence",
  "source": "cited inline in object text; corpus files vm-round/vm02, vm05, vm06, round2/01-vinedos, round2/x1-hypotheses",
  "subject": "hypothesis:vinedos-financing-ordinary-course"

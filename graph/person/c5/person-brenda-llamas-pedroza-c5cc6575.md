@@ -22,7 +22,7 @@
 ]
 ```
 
-- **roles_as_reported**: Pedroza's wife, also a Napa native | Pedroza's wife; co-purchased the Silverado Springs Drive property in July 2023 | Pedroza's wife; daughter of Esteban Llamas
+- **roles_as_reported**: Pedroza's wife, also a Napa native | Pedroza's wife; co-purchased the 2023-25 residence (Doc 2023-0010217) property in July 2023 | Pedroza's wife; daughter of Esteban Llamas
 - **source_entity_type**: person
 - **visibility**: public
 

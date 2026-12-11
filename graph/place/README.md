@@ -43,7 +43,7 @@
 - [San Jose](place-san-jose-eaee7a29.md) `place:san-jose`
 - [Silverado Country Club](place-silverado-country-club-d95726d2.md) `place:silverado-country-club`
 - [Silverado Resort](place-silverado-resort-484b927b.md) `place:silverado-resort`
-- [Silverado Springs Drive](place-silverado-springs-drive-80aefa72.md) `place:silverado-springs-drive`
+- [the 2023-25 residence (Doc 2023-0010217)](place-silverado-springs-drive-80aefa72.md) `place:silverado-springs-drive`
 - [Soda Canyon](place-soda-canyon-a0475059.md) `place:soda-canyon`
 - [Soda Canyon Road](place-soda-canyon-road-39c3df6f.md) `place:soda-canyon-road`
 - [Soda Canyon Road / Silverado Trail, Napa](place-soda-canyon-road-silverado-trail-napa-7175a774.md) `place:soda-canyon-road-silverado-trail-napa`

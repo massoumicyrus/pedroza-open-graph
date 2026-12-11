@@ -1,12 +1,12 @@
-# 332 Troon Drive, Napa, CA 94558
+# [residence, APN 061-151-008], Napa, CA 94558
 
-`address:332-troon-dr-napa` · type `address-cluster` · [JSON](address-332-troon-dr-napa-9786acff.json)
+`address:residence-061-151-008-napa` · type `address-cluster` · [JSON](address-residence-061-151-008-napa-9786acff.json)
 
 ## Record
 
-- **id**: address:332-troon-dr-napa
+- **id**: address:residence-061-151-008-napa
 - **type**: address-cluster
-- **name**: 332 Troon Drive, Napa, CA 94558
+- **name**: [residence, APN 061-151-008], Napa, CA 94558
 - **degree**: `1`
 - **kind**: address-cluster
 - **props**: 
@@ -14,7 +14,7 @@
 ```json
 {
  "props": {
-  "note": "Pedroza Consulting (sole proprietorship) address on Form 700s 2016-2022; the business's address then moves to 1207 Coombs St (2023) and 150 Silverado Springs (2024) — the consulting business migrates onto the Coombs property the year after the Coombs LLC is formed.",
+  "note": "Pedroza Consulting (sole proprietorship) address on Form 700s 2016-2022; the business's address then moves to 1207 Coombs St (2023) and [residence 2023-25, Doc 2023-0010217] (2024) — the consulting business migrates onto the Coombs property the year after the Coombs LLC is formed.",
   "task": "AT-02"
  }
 }

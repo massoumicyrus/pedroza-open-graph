@@ -4,7 +4,7 @@
 
 - [1141 Pear Tree Lane, Suite 100, Napa, CA 94558](address-1141-pear-tree-lane-100-napa-17dacada.md) `address:1141-pear-tree-lane-100-napa`
 - [2025 Fourth St, Berkeley, CA](address-2025-fourth-st-berkeley-b7e16027.md) `address:2025-fourth-st-berkeley`
-- [332 Troon Drive, Napa, CA 94558](address-332-troon-dr-napa-9786acff.md) `address:332-troon-dr-napa`
+- [[residence, APN 061-151-008], Napa, CA 94558](address-residence-061-151-008-napa-9786acff.md) `address:residence-061-151-008-napa`
 - [3547 Wilkinson Lane, Lafayette, CA 94549](address-3547-wilkinson-lane-lafayette-9f25950a.md) `address:3547-wilkinson-lane-lafayette`
 - [3681 Atlas Peak Rd, Napa, CA 94558](address-3681-atlas-peak-rd-napa-10f7de68.md) `address:3681-atlas-peak-rd-napa`
 - [4484 Hess Road, American Canyon, CA 94503](address-4484-hess-rd-american-canyon-aa13d8ac.md) `address:4484-hess-rd-american-canyon`

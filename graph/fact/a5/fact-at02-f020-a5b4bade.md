@@ -7,8 +7,8 @@
 - **id**: fact:AT02-F020
 - **type**: fact
 - **name**: address_2016_2022
-- **text**: address:332-troon-dr-napa
-- **quote**: address:332-troon-dr-napa
+- **text**: address:residence-061-151-008-napa
+- **quote**: address:residence-061-151-008-napa
 - **src**: Form 700 Schedule A-2 filings 2016-2022, via vm-round/vm08-consulting/facts.jsonl vm08-f001 et seq.
 - **evidence_status**: PRIMARY
 - **observed_at**: 
@@ -35,7 +35,7 @@
  "date": "",
  "grade": "PRIMARY",
  "id": "AT02-F020",
- "object": "address:332-troon-dr-napa",
+ "object": "address:residence-061-151-008-napa",
  "predicate": "address_2016_2022",
  "source": "Form 700 Schedule A-2 filings 2016-2022, via vm-round/vm08-consulting/facts.jsonl vm08-f001 et seq.",
  "subject": "business:pedroza-consulting"

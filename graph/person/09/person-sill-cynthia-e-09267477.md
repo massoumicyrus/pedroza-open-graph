@@ -58,7 +58,7 @@ Also recorded under: `donor:cynthia-e-sill`, `donor:sill-cynthia-e`
 **temporal_proximity_90d** (2)
 
 - [PUBLIC HEARING 2:00 P.M. - 2 Hours (Walt Ranch Appeal) Consideration and possible action regarding an appeal filed by Center for Biological Diversity (Appellant](../../decision/dec-2021-12-14-napa-21-1269-20117cc5.md) `dec-2021-12-14-napa-21-1269`
-- [Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 (332 Troon)](../../decision/decision-poppy-refi-2021-10-12-76e190f1.md) `decision:poppy-refi-2021-10-12`
+- [Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 ([residence, APN 061-151-008])](../../decision/decision-poppy-refi-2021-10-12-76e190f1.md) `decision:poppy-refi-2021-10-12`
 
 
 ## Links in (other → this)

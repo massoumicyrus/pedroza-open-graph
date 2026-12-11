@@ -1,4 +1,4 @@
-# Silverado Springs Drive
+# the 2023-25 residence (Doc 2023-0010217)
 
 `place-silverado-springs-drive` · type `thing` · [JSON](place-silverado-springs-drive-cc3bdcc8.json)
 
@@ -6,7 +6,7 @@
 
 - **id**: place-silverado-springs-drive
 - **type**: thing
-- **name**: Silverado Springs Drive
+- **name**: the 2023-25 residence (Doc 2023-0010217)
 - **evidence_status**: source_reported_entity
 - **identity_status**: source_registry_identity
 - **ontology**: Contextual mention — no material ontology established in the corpus
