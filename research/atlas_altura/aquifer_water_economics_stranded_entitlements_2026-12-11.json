@@ -1,273 +1,287 @@
 {
-  "title": "Shared volcanic aquifer, water economics and stranded entitlements: Circle S/Circle R (Read), Vinedos AP LLC, Walt Ranch (Hall), Circle Oaks CWD, and Pedroza water governance",
-  "date": "2026-12-11",
-  "aquifer_budget": {
-    "source_court": "Living Rivers Council v. County of Napa, 1st Dist. Div. 4, A154253/A154300/A154314, filed 9/30/2019 (unpublished), https://www.courthousenews.com/wp-content/uploads/2019/10/WaltRanchNapa-Calif1AD.pdf",
-    "source_county": "Napa County BOS attachment (Walt Ranch findings quoting FEIR General Response 14), https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=40358",
-    "aquifer": "Sonoma Volcanics fractured volcanic aquifer; court: 'The three main users of the volcanic aquifer are Walt Ranch, Circle S Vineyard, and the Circle Oaks County Water District.'",
-    "court_fn7": "'The Circle S Vineyard is yet to be built on the Circle S Ranch but is considered as part of the cumulative groundwater analysis.'",
-    "wells": "Walt Ranch 5 wells (WR-3/4/5 functional); Circle S 4 wells; COCWD 4 wells. RCS 96-hr pump test June 2009 at WR-3 (153 gpm) monitored 4 Circle S irrigation wells; did not monitor COCWD wells (COCWD did not respond).",
-    "demand_afy": {
-      "walt_ranch": 187,
-      "walt_ranch_irrigation": 147,
-      "walt_ranch_frost": 40,
-      "walt_ranch_county_cap": 144.5,
-      "circle_s": 189.9,
-      "cocwd_horizontal_well": 16.2,
-      "cocwd_well_no1": 40.5,
-      "cocwd_reported_total": 56.7,
-      "cocwd_actual_delivered_2015_16_LAFCO": 72
-    },
-    "recharge_afy": {
-      "walt_ranch_at_7pct": 161,
-      "walt_ranch_range": [
-        161.3,
-        276.5
-      ],
-      "walt_ranch_best_estimate": 207,
-      "circle_s": 325,
-      "combined": 486,
-      "storage_af": 4301
-    },
-    "county_393_1_composition": "187 + 16.2 (COCWD horizontal well only) + 189.9 = 393.1 = 80.9% of 486. Excludes COCWD Well No.1 (40.5). With it: 433.6 = 89.2%.",
-    "court_arithmetic_error": "Court states that with the 144.5 cap 'combined demand is reduced to 393.1'; 144.5+189.9+56.7 = 391.1. 393.1 is actually the uncapped FEIR figure that drops 40.5 AF of COCWD pumping.",
-    "circle_s_recharge_note": "325 of the 486 AFY 'recharge' (66.9%) is credited to Circle S land — the same ranch whose 189.9 AFY of vineyard demand is in the budget. The 486 figure assumes recharge on both ranches only.",
-    "scenarios": [
-      {
-        "id": "A_county_findings",
-        "desc": "County findings / FEIR General Response 14: Walt Ranch 187 + COCWD horizontal well only 16.2 + Circle S 189.9",
-        "walt": 187,
-        "cs": 189.9,
-        "cocwd": 16.2,
-        "total_afy": 393.1,
-        "pct_of_486": 80.88,
-        "surplus_or_deficit_afy": 92.9
-      },
-      {
-        "id": "B_court_full_cocwd",
-        "desc": "Court-recited RCS figure with COCWD reported 56.7 (incl. Well No.1 40.5)",
-        "walt": 187,
-        "cs": 189.9,
-        "cocwd": 56.7,
-        "total_afy": 433.6,
-        "pct_of_486": 89.22,
-        "surplus_or_deficit_afy": 52.4
-      },
-      {
-        "id": "C_cocwd_actual_LAFCO",
-        "desc": "COCWD actual delivered 72 AF (LAFCO MSR 2016, Jan 2015–Jan 2016)",
-        "walt": 187,
-        "cs": 189.9,
-        "cocwd": 72,
-        "total_afy": 448.9,
-        "pct_of_486": 92.37,
-        "surplus_or_deficit_afy": 37.1
-      },
-      {
-        "id": "D_WAA_irr0.5_frost0.25",
-        "desc": "Independent County WAA 2015 duty 0.75 AF/ac (irrigation 0.5 + frost 0.25) on full entitlements: Circle S 344 ac, Walt Ranch 209 ac; COCWD 72",
-        "walt": 156.75,
-        "cs": 258,
-        "cocwd": 72,
-        "total_afy": 486.75,
-        "pct_of_486": 100.15,
-        "surplus_or_deficit_afy": -0.75
-      },
-      {
-        "id": "E_WAA_full_1.0",
-        "desc": "WAA 2015 upper duty 1.0 AF/ac (irrigation 0.5 + frost 0.25 + heat 0.25): Circle S 344 ac, Walt Ranch 209 ac; COCWD 72",
-        "walt": 209,
-        "cs": 344,
-        "cocwd": 72,
-        "total_afy": 625,
-        "pct_of_486": 128.6,
-        "surplus_or_deficit_afy": -139
-      },
-      {
-        "id": "F_waltranch_rate_applied",
-        "desc": "Walt Ranch's own RCS duty 0.895 AF/ac (187/209) applied to Circle S 344 ac; COCWD 72",
-        "walt": 187,
-        "cs": 307.79,
-        "cocwd": 72,
-        "total_afy": 566.79,
-        "pct_of_486": 116.62,
-        "surplus_or_deficit_afy": -80.79
-      }
-    ],
-    "walt_ranch_extinguished_scenarios": [
-      {
-        "duty": 0.75,
-        "cs": 258,
-        "cocwd": 72,
-        "total": 330,
-        "pct": 67.9,
-        "surplus": 156
-      },
-      {
-        "duty": 1,
-        "cs": 344,
-        "cocwd": 72,
-        "total": 416,
-        "pct": 85.6,
-        "surplus": 70
-      }
-    ]
+ "title": "Shared volcanic aquifer, water economics and stranded entitlements: Circle S/Circle R (Read), Vinedos AP LLC, Walt Ranch (Hall), Circle Oaks CWD, and Pedroza water governance",
+ "date": "2026-12-11",
+ "aquifer_budget": {
+  "source_court": "Living Rivers Council v. County of Napa, 1st Dist. Div. 4, A154253/A154300/A154314, filed 9/30/2019 (unpublished), https://www.courthousenews.com/wp-content/uploads/2019/10/WaltRanchNapa-Calif1AD.pdf",
+  "source_county": "Napa County BOS attachment (Walt Ranch findings quoting FEIR General Response 14), https://services.napacounty.gov/AgendaNet/DownloadDocument.aspx?type=BOS&doctype=ATTACHMENT&id=40358",
+  "aquifer": "Sonoma Volcanics fractured volcanic aquifer; court: 'The three main users of the volcanic aquifer are Walt Ranch, Circle S Vineyard, and the Circle Oaks County Water District.'",
+  "court_fn7": "'The Circle S Vineyard is yet to be built on the Circle S Ranch but is considered as part of the cumulative groundwater analysis.'",
+  "wells": "Walt Ranch 5 wells (WR-3/4/5 functional); Circle S 4 wells; COCWD 4 wells. RCS 96-hr pump test June 2009 at WR-3 (153 gpm) monitored 4 Circle S irrigation wells; did not monitor COCWD wells (COCWD did not respond).",
+  "demand_afy": {
+   "walt_ranch": 187,
+   "walt_ranch_irrigation": 147,
+   "walt_ranch_frost": 40,
+   "walt_ranch_county_cap": 144.5,
+   "circle_s": 189.9,
+   "cocwd_horizontal_well": 16.2,
+   "cocwd_well_no1": 40.5,
+   "cocwd_reported_total": 56.7,
+   "cocwd_actual_delivered_2015_16_LAFCO": 72
   },
-  "independent_water_duty_benchmarks": [
-    {
-      "source": "Napa County Water Availability Analysis Guidance, adopted May 12, 2015 (county standard, not developer); table as reproduced at diamondgroupestates.com/vineyards/napa-groundwater-rules/ (county PDF fetch got 403)",
-      "vineyard_irrigation_af_ac": "0.2–0.5",
-      "frost_af_ac": 0.25,
-      "heat_af_ac": 0.25,
-      "max_total_af_ac": 1
-    },
-    {
-      "source": "UC Cooperative Extension 2003 Napa Cabernet cost study GR-NC-03 (Weber/Klonsky)",
-      "mature_applied_acre_inches": 5.73,
-      "mature_af_ac": 0.48,
-      "establishment_acre_inches": 4.58,
-      "establishment_af_ac": 0.38,
-      "note": "valley/benchmark site, drip, wells; 'Water is from wells and does not have a cost'; pumping $30–$50/ac, $40 avg = $6.98/acre-inch = $83.76/AF (2003 $). Frost = wind machine on lower 10 ac, no water."
-    },
-    {
-      "source": "Walt Ranch RCS (hillside, same aquifer)",
-      "af_ac": 0.895,
-      "detail": "187 AFY on 209 net ac: 0.70 irrigation + 0.19 frost"
-    },
-    {
-      "source": "Circle S FEIR (developer)",
-      "af_ac": "0.50–0.55",
-      "detail": "189.9 AFY on 377.6 net ac proposed (0.50) / 344 ac approved (0.55)"
-    },
-    {
-      "source": "Silicon Valley Bank State of the Wine Industry reports",
-      "result": "No per-acre water-duty or water-cost figure located; SVB is not a usable source for this number."
-    }
+  "recharge_afy": {
+   "walt_ranch_at_7pct": 161,
+   "walt_ranch_range": [
+    161.3,
+    276.5
+   ],
+   "walt_ranch_best_estimate": 207,
+   "circle_s": 325,
+   "combined": 486,
+   "storage_af": 4301
+  },
+  "county_393_1_composition": "187 + 16.2 (COCWD horizontal well only) + 189.9 = 393.1 = 80.9% of 486. Excludes COCWD Well No.1 (40.5). With it: 433.6 = 89.2%.",
+  "court_arithmetic_error": "Court states that with the 144.5 cap 'combined demand is reduced to 393.1'; 144.5+189.9+56.7 = 391.1. 393.1 is actually the uncapped FEIR figure that drops 40.5 AF of COCWD pumping.",
+  "circle_s_recharge_note": "325 of the 486 AFY 'recharge' (66.9%) is credited to Circle S land — the same ranch whose 189.9 AFY of vineyard demand is in the budget. The 486 figure assumes recharge on both ranches only.",
+  "scenarios": [
+   {
+    "id": "A_county_findings",
+    "desc": "County findings / FEIR General Response 14: Walt Ranch 187 + COCWD horizontal well only 16.2 + Circle S 189.9",
+    "walt": 187,
+    "cs": 189.9,
+    "cocwd": 16.2,
+    "total_afy": 393.1,
+    "pct_of_486": 80.88,
+    "surplus_or_deficit_afy": 92.9
+   },
+   {
+    "id": "B_court_full_cocwd",
+    "desc": "Court-recited RCS figure with COCWD reported 56.7 (incl. Well No.1 40.5)",
+    "walt": 187,
+    "cs": 189.9,
+    "cocwd": 56.7,
+    "total_afy": 433.6,
+    "pct_of_486": 89.22,
+    "surplus_or_deficit_afy": 52.4
+   },
+   {
+    "id": "C_cocwd_actual_LAFCO",
+    "desc": "COCWD actual delivered 72 AF (LAFCO MSR 2016, Jan 2015–Jan 2016)",
+    "walt": 187,
+    "cs": 189.9,
+    "cocwd": 72,
+    "total_afy": 448.9,
+    "pct_of_486": 92.37,
+    "surplus_or_deficit_afy": 37.1
+   },
+   {
+    "id": "D_WAA_irr0.5_frost0.25",
+    "desc": "Independent County WAA 2015 duty 0.75 AF/ac (irrigation 0.5 + frost 0.25) on full entitlements: Circle S 344 ac, Walt Ranch 209 ac; COCWD 72",
+    "walt": 156.75,
+    "cs": 258,
+    "cocwd": 72,
+    "total_afy": 486.75,
+    "pct_of_486": 100.15,
+    "surplus_or_deficit_afy": -0.75
+   },
+   {
+    "id": "E_WAA_full_1.0",
+    "desc": "WAA 2015 upper duty 1.0 AF/ac (irrigation 0.5 + frost 0.25 + heat 0.25): Circle S 344 ac, Walt Ranch 209 ac; COCWD 72",
+    "walt": 209,
+    "cs": 344,
+    "cocwd": 72,
+    "total_afy": 625,
+    "pct_of_486": 128.6,
+    "surplus_or_deficit_afy": -139
+   },
+   {
+    "id": "F_waltranch_rate_applied",
+    "desc": "Walt Ranch's own RCS duty 0.895 AF/ac (187/209) applied to Circle S 344 ac; COCWD 72",
+    "walt": 187,
+    "cs": 307.79,
+    "cocwd": 72,
+    "total_afy": 566.79,
+    "pct_of_486": 116.62,
+    "surplus_or_deficit_afy": -80.79
+   }
   ],
-  "hillside_vs_floor": "County 2015 WAA Tier 1 screening: valley floor 1.0 AF/ac/yr of parcel; MST deficient area 0.3; all other areas (Atlas Peak/Foss Valley hillsides) = parcel-specific recharge. July 20, 2022 well standards: inside Napa Valley Subbasin new wells 0.3 AF/ac (from 1.0); OUTSIDE subbasin new wells 'water use based on parcel specific recharge', new domestic 2 AF/yr, replacement wells 'no net increase'; Tier 2 (500 ft wells / 1,500 ft springs) and Tier 3 (1,500 ft streams) interference studies at applicant cost. Sources: napawatersheds.org/documents/view/15504 (PBES Morrison/Crosby, Jul 28, 2022); 07.20.22 standards sheet.",
-  "water_supply_and_cost": {
-    "answer": "No municipal, district or State Water Project water is available to Circle S/Circle R, Vinedos AP LLC or Walt Ranch. Every acre-foot is on-site groundwater (Sonoma Volcanics wells), on-site reservoirs/ponds filled from those wells or winter runoff, or trucked water.",
-    "swp": "Napa County FCWCD holds 29,025 AF SWP entitlement, subcontracted to American Canyon, Napa and Calistoga only (napawatersheds.org Water Supply & Demand Numbers). Unincorporated demand 39,600 AF (ag 32,000) met by groundwater 31,700 AF, surface 7,000, recycled 900.",
-    "cocwd": "COCWD 'does not provide any services to out-of-boundary customers' (Napa LAFCO MSR, Aug 1, 2016); 188 connections; one usable well + spring horizontal wells; Walt Ranch 'not proposing to connect.' LAFCO policy directs municipal service extensions away from agricultural land. COCWD top tier $31.38/1,000 gal = $10,225/AF (cocwd.com, current).",
-    "city_of_napa": "Milliken Reservoir is City of Napa's (SWRCB license; 1,382 AF capacity; 6,000-ac tributary watershed). Circle R carries 2+ miles of Milliken Creek (NVR Jul 28, 2017). City outside-city irrigation rate per 1,000 gal: 2024-01-01 $11.27 (= $3672.34/AF); 2024-10-01 $12.62 (= $4112.24/AF); 2025-10-01 $13.76 (= $4483.71/AF); 2026-10-01 $15 (= $4887.77/AF); 2027-10-01 $16.2 (= $5278.79/AF). No City main serves Atlas Peak ranches; these rates are the benchmark price of purchased water in Napa, not an available supply.",
-    "cost_per_acre": {
-      "groundwater_energy_only_2003_usd_per_af": 83.76,
-      "city_outside_irrigation_usd_per_af_2026": 4887.77,
-      "city_cost_per_acre_at_0_75": 3665.83,
-      "city_cost_per_acre_at_1_0": 4887.77,
-      "vinedos_106_09ac_annual_af_at_0_75": 79.57,
-      "vinedos_annual_gallons_at_0_75": 25927149,
-      "vinedos_annual_gallons_at_1_0": 34569533,
-      "vinedos_purchased_equiv_usd_at_0_75": 388919.86,
-      "vinedos_purchased_equiv_usd_at_1_0": 518543.52
-    },
-    "not_located": "Trucked-water $/gal for Atlas Peak; Napa hillside well drilling $/ft from a primary source; pond construction $/AF from a primary source."
-  },
-  "entitlement_questions": {
-    "p06_01508": "Filed 12/14/2006 (377.6 net ac/458.7 gross on 1,593 ac); DEIR 11/24/2008; Supplemental DEIR 4/22/2011 (new groundwater, biological, traffic, GHG studies); FEIR 11/17/2011; approved 12/22/2011 at 344 ac/37 blocks; county planner Brian Bordona on all CEQAnet filings (SCH 2007062069).",
-    "expiration": "Operative expiration condition not obtained: napacounty.gov ECP pages and the 18.108 code text fetches got 403/no text. County record shows P06-01508 kept live: records on 032-550-014 run to 7/27/2021 and 5/2/2024; Read planted 44.53 ac 2017–2022 and Vinedos planted 16.41 ac on 032-160-084 in 2022 under P06-01508, with a P06-01508 environmental record filed there 5/31/2022. Partial installation is what kept the approval in use.",
-    "read_planting": "Read (NVR Star 2018): 'has permission to plant 300 acres' but will plant 'an additional 30 acres and keep an additional 20 in our back pocket'; ranch sustained by 60–70 ac. NVR Jul 28, 2017: Read giving back most approved vineyard land ('agricultural equivalent of gold') to Land Trust easement. Actual: 73.10 planted vs 236.15 approved on his 11 parcels; 89 approved ac inside the 246-ac easement 2017-0023581 (10/19/2017).",
-    "water_supported_full_buildout": "No. Circle S's 189.9 AFY was calculated at 0.50–0.55 AF/ac. At the County's own 2015 WAA duty (0.75 irrigation+frost) the 344 ac needs 258 AFY; at 1.0 needs 344 AFY. With Walt Ranch at 187 and COCWD at its actual 72, the combined draw is 486.75 AFY (100.2% of recharge) or 625 AFY (128.6%) — the aquifer cannot carry both ranches at full build.",
-    "walt_ranch_removal_effect": "Walt Ranch extinguished (Land Trust contract 1/4/2023, closed 6/1/2023): Circle S full 344 ac + COCWD 72 = 330 AFY (67.9%) at 0.75 or 416 AFY (85.6%) at 1.0 — inside the 486 recharge. Killing Walt Ranch's 187 AFY converts Circle S/Vinedos acres from water-short to water-supported.",
-    "vinedos_application": "P21-00286 ECP filed by Vinedos AP LLC on 032-160-084 on 12/15/2021 — the day after Pedroza's 12/14/2021 Walt Ranch vote; correspondence 4/22/2022; never in the approved-ECP layer. A 'Dec 2, 2021 withdrawal' is not supported by any record located.",
-    "sale_split_waa": "No amendment or new WAA for the 5/28/2021 transfer located. The FEIR groundwater analysis treated Circle S as one ranch with 4 wells and 325 AFY recharge; after the sale Vinedos's six lots have one recorded irrigation well (032-160-085, Huckfeldt 2006, 400 gpm). Sale-day instruments 2021-0018504/-0018505/-0018505-001 and 2021-0013728 are where any well/water-sharing terms would sit."
-  },
-  "pedroza_water_governance": [
-    {
-      "date": "2016-12-20",
-      "body": "BOS",
-      "item": "Walt Ranch appeals R-2016-180..184",
-      "vote": "Pedroza chaired, yes, 5-0 each"
-    },
-    {
-      "date": "2021-05-28",
-      "body": "-",
-      "item": "Vinedos AP LLC (Esteban Llamas, father-in-law) buys six Circle S lots, 106.09 approved ac, from Read",
-      "vote": "-"
-    },
-    {
-      "date": "2021-12-14",
-      "body": "BOS",
-      "item": "21-1269 Walt Ranch MM 6-1 appeal (tentative denial)",
-      "vote": "Pedroza YES, 3-2 (Dillon, Wagenknecht no); no recusal"
-    },
-    {
-      "date": "2021-12-15",
-      "body": "-",
-      "item": "Vinedos files P21-00286 ECP",
-      "vote": "-"
-    },
-    {
-      "date": "2022-01-04",
-      "body": "NCGSA",
-      "item": "21-1401 GSA bylaws R-2022-01 (NCGSA)",
-      "vote": "Pedroza yes 5-0"
-    },
-    {
-      "date": "2022-01-11",
-      "body": "NCGSA",
-      "item": "21-1519 adopt Napa Valley Subbasin GSP, R-2022-02 (GSA)",
-      "vote": "Pedroza yes 4-0 (Gregory excused)"
-    },
-    {
-      "date": "2022-02-08",
-      "body": "NCGSA",
-      "item": "22-277 GSP implementation TAG/SAG, workplans",
-      "vote": "discussion/direction"
-    },
-    {
-      "date": "2022-02-08",
-      "body": "BOS",
-      "item": "22-333 drought: revise WAA, suspend valley-floor screening during drought, move WAA authority from Public Works to PBES, rewrite Ch. 13.04/13.12/13.15",
-      "vote": "Pedroza yes 5-0"
-    },
-    {
-      "date": "2022-02-08",
-      "body": "BOS",
-      "item": "21-1377 Walt Ranch findings R-2022-19",
-      "vote": "Pedroza RECUSED (same meeting)"
-    },
-    {
-      "date": "2022-03-01",
-      "body": "BOS",
-      "item": "22-448 Walt Ranch reconsideration",
-      "vote": "Pedroza recused 'due to potential conflict of interest'"
-    },
-    {
-      "date": "2022-04-19",
-      "body": "BOS",
-      "item": "22-605 Walt Ranch appeal hearing",
-      "vote": "Pedroza recused"
-    },
-    {
-      "date": "2022-05-17",
-      "body": "BOS",
-      "item": "22-1043 Walt Ranch appeal denied",
-      "vote": "Pedroza recused"
-    },
-    {
-      "date": "2022-07-12",
-      "body": "BOS",
-      "item": "22-1388 Walt Ranch R-2022-101",
-      "vote": "Pedroza recused 'out of caution'"
-    },
-    {
-      "date": "2022-07-20",
-      "body": "PBES",
-      "item": "New well standards effective (outside subbasin: parcel-specific recharge; replacement no net increase; Tier 2/3) implementing 22-333 + EO N-7-22",
-      "vote": "administrative"
-    },
-    {
-      "date": "standing",
-      "body": "NCFCWCD",
-      "item": "Board of Supervisors sits as the Napa County Flood Control & Water Conservation District board (holder of 29,025 AF SWP entitlement); minutes record 'Recess to the NCFCWCD' at BOS meetings 2015–2021",
-      "vote": "Pedroza member throughout tenure"
-    }
-  ],
-  "unverified": [
-    "Jun 7, 2022 Board well-permit vote (minutes fetch timed out)",
-    "P06-01508 conditions of approval / expiration clause",
-    "P21-00286 file contents",
-    "Walt Ranch Land Trust purchase price"
+  "walt_ranch_extinguished_scenarios": [
+   {
+    "duty": 0.75,
+    "cs": 258,
+    "cocwd": 72,
+    "total": 330,
+    "pct": 67.9,
+    "surplus": 156
+   },
+   {
+    "duty": 1,
+    "cs": 344,
+    "cocwd": 72,
+    "total": 416,
+    "pct": 85.6,
+    "surplus": 70
+   }
   ]
+ },
+ "independent_water_duty_benchmarks": [
+  {
+   "source": "Napa County Water Availability Analysis Guidance, adopted May 12, 2015 (county standard, not developer); table as reproduced at diamondgroupestates.com/vineyards/napa-groundwater-rules/ (county PDF fetch got 403)",
+   "vineyard_irrigation_af_ac": "0.2–0.5",
+   "frost_af_ac": 0.25,
+   "heat_af_ac": 0.25,
+   "max_total_af_ac": 1
+  },
+  {
+   "source": "UC Cooperative Extension 2003 Napa Cabernet cost study GR-NC-03 (Weber/Klonsky)",
+   "mature_applied_acre_inches": 5.73,
+   "mature_af_ac": 0.48,
+   "establishment_acre_inches": 4.58,
+   "establishment_af_ac": 0.38,
+   "note": "valley/benchmark site, drip, wells; 'Water is from wells and does not have a cost'; pumping $30–$50/ac, $40 avg = $6.98/acre-inch = $83.76/AF (2003 $). Frost = wind machine on lower 10 ac, no water."
+  },
+  {
+   "source": "Walt Ranch RCS (hillside, same aquifer)",
+   "af_ac": 0.895,
+   "detail": "187 AFY on 209 net ac: 0.70 irrigation + 0.19 frost"
+  },
+  {
+   "source": "Circle S FEIR (developer)",
+   "af_ac": "0.50–0.55",
+   "detail": "189.9 AFY on 377.6 net ac proposed (0.50) / 344 ac approved (0.55)"
+  },
+  {
+   "source": "Silicon Valley Bank State of the Wine Industry reports",
+   "result": "No per-acre water-duty or water-cost figure located; SVB is not a usable source for this number."
+  }
+ ],
+ "hillside_vs_floor": "County 2015 WAA Tier 1 screening: valley floor 1.0 AF/ac/yr of parcel; MST deficient area 0.3; all other areas (Atlas Peak/Foss Valley hillsides) = parcel-specific recharge. July 20, 2022 well standards: inside Napa Valley Subbasin new wells 0.3 AF/ac (from 1.0); OUTSIDE subbasin new wells 'water use based on parcel specific recharge', new domestic 2 AF/yr, replacement wells 'no net increase'; Tier 2 (500 ft wells / 1,500 ft springs) and Tier 3 (1,500 ft streams) interference studies at applicant cost. Sources: napawatersheds.org/documents/view/15504 (PBES Morrison/Crosby, Jul 28, 2022); 07.20.22 standards sheet.",
+ "water_supply_and_cost": {
+  "answer": "No municipal, district or State Water Project water is available to Circle S/Circle R, Vinedos AP LLC or Walt Ranch. Every acre-foot is on-site groundwater (Sonoma Volcanics wells), on-site reservoirs/ponds filled from those wells or winter runoff, or trucked water.",
+  "swp": "Napa County FCWCD holds 29,025 AF SWP entitlement, subcontracted to American Canyon, Napa and Calistoga only (napawatersheds.org Water Supply & Demand Numbers). Unincorporated demand 39,600 AF (ag 32,000) met by groundwater 31,700 AF, surface 7,000, recycled 900.",
+  "cocwd": "COCWD 'does not provide any services to out-of-boundary customers' (Napa LAFCO MSR, Aug 1, 2016); 188 connections; one usable well + spring horizontal wells; Walt Ranch 'not proposing to connect.' LAFCO policy directs municipal service extensions away from agricultural land. COCWD top tier $31.38/1,000 gal = $10,225/AF (cocwd.com, current).",
+  "city_of_napa": "Milliken Reservoir is City of Napa's (SWRCB license; 1,382 AF capacity; 6,000-ac tributary watershed). Circle R carries 2+ miles of Milliken Creek (NVR Jul 28, 2017). City outside-city irrigation rate per 1,000 gal: 2024-01-01 $11.27 (= $3672.34/AF); 2024-10-01 $12.62 (= $4112.24/AF); 2025-10-01 $13.76 (= $4483.71/AF); 2026-10-01 $15 (= $4887.77/AF); 2027-10-01 $16.2 (= $5278.79/AF). No City main serves Atlas Peak ranches; these rates are the benchmark price of purchased water in Napa, not an available supply.",
+  "cost_per_acre": {
+   "groundwater_energy_only_2003_usd_per_af": 83.76,
+   "city_outside_irrigation_usd_per_af_2026": 4887.77,
+   "city_cost_per_acre_at_0_75": 3665.83,
+   "city_cost_per_acre_at_1_0": 4887.77,
+   "vinedos_106_09ac_annual_af_at_0_75": 79.57,
+   "vinedos_annual_gallons_at_0_75": 25927149,
+   "vinedos_annual_gallons_at_1_0": 34569533,
+   "vinedos_purchased_equiv_usd_at_0_75": 388919.86,
+   "vinedos_purchased_equiv_usd_at_1_0": 518543.52
+  },
+  "not_located": "Trucked-water $/gal for Atlas Peak; Napa hillside well drilling $/ft from a primary source; pond construction $/AF from a primary source."
+ },
+ "entitlement_questions": {
+  "p06_01508": "Filed 12/14/2006 (377.6 net ac/458.7 gross on 1,593 ac); DEIR 11/24/2008; Supplemental DEIR 4/22/2011 (new groundwater, biological, traffic, GHG studies); FEIR 11/17/2011; approved 12/22/2011 at 344 ac/37 blocks; county planner Brian Bordona on all CEQAnet filings (SCH 2007062069).",
+  "expiration": "Operative expiration condition not obtained: napacounty.gov ECP pages and the 18.108 code text fetches got 403/no text. County record shows P06-01508 kept live: records on 032-550-014 run to 7/27/2021 and 5/2/2024; Read planted 44.53 ac 2017–2022 and Vinedos planted 16.41 ac on 032-160-084 in 2022 under P06-01508, with a P06-01508 environmental record filed there 5/31/2022. Partial installation is what kept the approval in use.",
+  "read_planting": "Read (NVR Star 2018): 'has permission to plant 300 acres' but will plant 'an additional 30 acres and keep an additional 20 in our back pocket'; ranch sustained by 60–70 ac. NVR Jul 28, 2017: Read giving back most approved vineyard land ('agricultural equivalent of gold') to Land Trust easement. Actual: 73.10 planted vs 236.15 approved on his 11 parcels; 89 approved ac inside the 246-ac easement 2017-0023581 (10/19/2017).",
+  "water_supported_full_buildout": "No. Circle S's 189.9 AFY was calculated at 0.50–0.55 AF/ac. At the County's own 2015 WAA duty (0.75 irrigation+frost) the 344 ac needs 258 AFY; at 1.0 needs 344 AFY. With Walt Ranch at 187 and COCWD at its actual 72, the combined draw is 486.75 AFY (100.2% of recharge) or 625 AFY (128.6%) — the aquifer cannot carry both ranches at full build.",
+  "walt_ranch_removal_effect": "Walt Ranch extinguished (Land Trust contract 1/4/2023, closed 6/1/2023): Circle S full 344 ac + COCWD 72 = 330 AFY (67.9%) at 0.75 or 416 AFY (85.6%) at 1.0 — inside the 486 recharge. Killing Walt Ranch's 187 AFY converts Circle S/Vinedos acres from water-short to water-supported.",
+  "vinedos_application": "P21-00286 (PBES file, 4 PDFs): Vinedos AP LLC signed the ECP Basic Application 10/15/2021 (applicant and owner: Vinedos AP, LLC; APN 032-160-084; parcel 155.96 ac; development area 18.1 ac; slope 11-13%; water source 'Existing well'; related permit 'Approved ECP #P06-01508-ECPA'); PPI Engineering hand-delivered it with check #30032 for $2,000 on 10/22/2021 (County RECEIVED stamp Oct 22 2021). Pedroza and his wife were Vinedos members 1/29/2021-11/1/2021 (his 2021 Form 700); Poppy Bank recorded $2.7M deeds of trust on the six lots (2021-0031848) and on the Pedrozas' residence APN 061-151-008 (2021-0031857) on 10/12/2021, three days before the application was signed. 11/18/2021 County letter (Planner III Dana Morrison) to Vinedos AP, LLC at the Pedroza residence (APN 061-151-008), 'Request for Additional Information - ECPA Split Circle S/R Ranch': segmentation of the 2011 Circle S Ranch ECPA (344 gross / 269 net ac in 45 blocks on 1,594 ac); demands vineyard blocks, access improvements under Encroachment Permit W21-00342 ('a new road proposed which crosses over or near an existing well'), water sources and main irrigation lines, wildlife movement corridors, compliance with the Phasing Agreements of the Circle R/S Ranch ECPA (Instrument Numbers 2017-0014668, 2018-0019072 and 2021-0013728); warns changes 'may require additional/supplemental project modeling and CEQA review'. 12/2/2021 12:36 PM email, Jim Bushey (PPI Engineering) to Dana Morrison, cc Brian Bordona and Annalee Sanborn: withdraws P21-00286; County charges billed to the P06-01508-ECPA account with the owners allocating charges among themselves; the security already posted for P06-01508-ECPA covers the arrangement; 'We will submit written documentation of this agreement within the coming weeks'; 'The deed restriction for mitigation regarding this parcel will be recorded this week.' Declaration 2021-0036801 recorded 12/3/2021 10:02 AM. 12/3/2021 closure letter, Dana Morrison to Jim Bushey (cc Charlene Gallina, Acting Deputy Director PBES; John McDowell, Supervising Planner): 'the entire 1,594 acre holding will remain under the existing ECPA (#P06-01508).' Twelve days later, 12/14/2021, Pedroza cast the deciding 3-2 Walt Ranch vote.",
+  "sale_split_waa": "No amendment or new WAA for the 5/28/2021 transfer located. The FEIR groundwater analysis treated Circle S as one ranch with 4 wells and 325 AFY recharge; after the sale Vinedos's six lots have one recorded irrigation well (032-160-085, Huckfeldt 2006, 400 gpm). Sale-day instruments 2021-0018504/-0018505/-0018505-001 and 2021-0013728 are where any well/water-sharing terms would sit."
+ },
+ "pedroza_water_governance": [
+  {
+   "date": "2016-12-20",
+   "body": "BOS",
+   "item": "Walt Ranch appeals R-2016-180..184",
+   "vote": "Pedroza chaired, yes, 5-0 each"
+  },
+  {
+   "date": "2021-05-28",
+   "body": "-",
+   "item": "Vinedos AP LLC (Esteban Llamas, father-in-law) buys six Circle S lots, 106.09 approved ac, from Read",
+   "vote": "-"
+  },
+  {
+   "date": "2021-12-14",
+   "body": "BOS",
+   "item": "21-1269 Walt Ranch MM 6-1 appeal (tentative denial)",
+   "vote": "Pedroza YES, 3-2 (Dillon, Wagenknecht no); no recusal"
+  },
+  {
+   "date": "2021-10-22",
+   "body": "-",
+   "item": "Vinedos signs (10/15) and files (10/22/2021) P21-00286; withdrawn 12/2, closed 12/3/2021 under P06-01508",
+   "vote": "-"
+  },
+  {
+   "date": "2022-01-04",
+   "body": "NCGSA",
+   "item": "21-1401 GSA bylaws R-2022-01 (NCGSA)",
+   "vote": "Pedroza yes 5-0"
+  },
+  {
+   "date": "2022-01-11",
+   "body": "NCGSA",
+   "item": "21-1519 adopt Napa Valley Subbasin GSP, R-2022-02 (GSA)",
+   "vote": "Pedroza yes 4-0 (Gregory excused)"
+  },
+  {
+   "date": "2022-02-08",
+   "body": "NCGSA",
+   "item": "22-277 GSP implementation TAG/SAG, workplans",
+   "vote": "discussion/direction"
+  },
+  {
+   "date": "2022-02-08",
+   "body": "BOS",
+   "item": "22-333 drought: revise WAA, suspend valley-floor screening during drought, move WAA authority from Public Works to PBES, rewrite Ch. 13.04/13.12/13.15",
+   "vote": "Pedroza yes 5-0"
+  },
+  {
+   "date": "2022-02-08",
+   "body": "BOS",
+   "item": "21-1377 Walt Ranch findings R-2022-19",
+   "vote": "Pedroza RECUSED (same meeting)"
+  },
+  {
+   "date": "2022-03-01",
+   "body": "BOS",
+   "item": "22-448 Walt Ranch reconsideration",
+   "vote": "Pedroza recused 'due to potential conflict of interest'"
+  },
+  {
+   "date": "2022-04-19",
+   "body": "BOS",
+   "item": "22-605 Walt Ranch appeal hearing",
+   "vote": "Pedroza recused"
+  },
+  {
+   "date": "2022-05-17",
+   "body": "BOS",
+   "item": "22-1043 Walt Ranch appeal denied",
+   "vote": "Pedroza recused"
+  },
+  {
+   "date": "2022-07-12",
+   "body": "BOS",
+   "item": "22-1388 Walt Ranch R-2022-101",
+   "vote": "Pedroza recused 'out of caution'"
+  },
+  {
+   "date": "2022-07-20",
+   "body": "PBES",
+   "item": "New well standards effective (outside subbasin: parcel-specific recharge; replacement no net increase; Tier 2/3) implementing 22-333 + EO N-7-22",
+   "vote": "administrative"
+  },
+  {
+   "date": "standing",
+   "body": "NCFCWCD",
+   "item": "Board of Supervisors sits as the Napa County Flood Control & Water Conservation District board (holder of 29,025 AF SWP entitlement); minutes record 'Recess to the NCFCWCD' at BOS meetings 2015–2021",
+   "vote": "Pedroza member throughout tenure"
+  }
+ ],
+ "unverified": [
+  "Jun 7, 2022 Board well-permit vote (minutes fetch timed out)",
+  "P06-01508 conditions of approval / expiration clause",
+  "Written owner cost-allocation agreement promised by Bushey 12/2/2021 (not in PBES file)",
+  "Walt Ranch Land Trust purchase price"
+ ],
+ "p21_00286_pbes_file": {
+  "summary": "P21-00286 (PBES file, 4 PDFs): Vinedos AP LLC signed the ECP Basic Application 10/15/2021 (applicant and owner: Vinedos AP, LLC; APN 032-160-084; parcel 155.96 ac; development area 18.1 ac; slope 11-13%; water source 'Existing well'; related permit 'Approved ECP #P06-01508-ECPA'); PPI Engineering hand-delivered it with check #30032 for $2,000 on 10/22/2021 (County RECEIVED stamp Oct 22 2021). Pedroza and his wife were Vinedos members 1/29/2021-11/1/2021 (his 2021 Form 700); Poppy Bank recorded $2.7M deeds of trust on the six lots (2021-0031848) and on the Pedrozas' residence APN 061-151-008 (2021-0031857) on 10/12/2021, three days before the application was signed. 11/18/2021 County letter (Planner III Dana Morrison) to Vinedos AP, LLC at the Pedroza residence (APN 061-151-008), 'Request for Additional Information - ECPA Split Circle S/R Ranch': segmentation of the 2011 Circle S Ranch ECPA (344 gross / 269 net ac in 45 blocks on 1,594 ac); demands vineyard blocks, access improvements under Encroachment Permit W21-00342 ('a new road proposed which crosses over or near an existing well'), water sources and main irrigation lines, wildlife movement corridors, compliance with the Phasing Agreements of the Circle R/S Ranch ECPA (Instrument Numbers 2017-0014668, 2018-0019072 and 2021-0013728); warns changes 'may require additional/supplemental project modeling and CEQA review'. 12/2/2021 12:36 PM email, Jim Bushey (PPI Engineering) to Dana Morrison, cc Brian Bordona and Annalee Sanborn: withdraws P21-00286; County charges billed to the P06-01508-ECPA account with the owners allocating charges among themselves; the security already posted for P06-01508-ECPA covers the arrangement; 'We will submit written documentation of this agreement within the coming weeks'; 'The deed restriction for mitigation regarding this parcel will be recorded this week.' Declaration 2021-0036801 recorded 12/3/2021 10:02 AM. 12/3/2021 closure letter, Dana Morrison to Jim Bushey (cc Charlene Gallina, Acting Deputy Director PBES; John McDowell, Supervising Planner): 'the entire 1,594 acre holding will remain under the existing ECPA (#P06-01508).' Twelve days later, 12/14/2021, Pedroza cast the deciding 3-2 Walt Ranch vote.",
+  "pdfs": [
+   "application+transmittal 10/15-10/22/2021",
+   "County review letter 11/18/2021",
+   "Bushey withdrawal email 12/2/2021",
+   "County closure letter 12/3/2021"
+  ],
+  "phasing_agreements": [
+   "2017-0014668",
+   "2018-0019072",
+   "2021-0013728"
+  ]
+ }
 }
