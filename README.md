@@ -428,6 +428,10 @@ Relationships by relation (1601 relations; those with 10 or more shown, all are 
 | `manager_of` | 10 |
 | `spouse_of` | 10 |
 
-## 12. License and use
+## 12. Complaints
+
+Unsigned drafts of two complaints to the Fair Political Practices Commission, published December 5, 2026 before filing, are in [`complaints/2026-12-05/`](complaints/2026-12-05/). The live pages are https://miscsubjects.com/a/pedroza-fppc-complaint-draft and https://miscsubjects.com/a/murray-fppc-complaint-draft. Statements marked "on information and belief" are allegations; nothing there is an agency finding.
+
+## 13. License and use
 
 The records are public records and published sources, organised by the maintainer. Use, quote and republish them freely; cite the record id and its `src` / `provenance` so others can check the original.

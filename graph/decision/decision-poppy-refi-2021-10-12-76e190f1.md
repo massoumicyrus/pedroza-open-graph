@@ -1,4 +1,4 @@
-# Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 (332 Troon)
+# Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 ([residence, APN 061-151-008])
 
 `decision:poppy-refi-2021-10-12` · type `decision` · [JSON](decision-poppy-refi-2021-10-12-76e190f1.json)
 
@@ -6,7 +6,7 @@
 
 - **id**: decision:poppy-refi-2021-10-12
 - **type**: decision
-- **name**: Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 (332 Troon)
+- **name**: Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 ([residence, APN 061-151-008])
 - **degree**: `1`
 - **kind**: decision
 - **props**: 

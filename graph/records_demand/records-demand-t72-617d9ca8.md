@@ -16,7 +16,7 @@
  "facts": {
   "custodian": "Napa County Treasurer-Tax Collector",
   "filed_status": "NOT FILED | no request made; PKT-U (T125) is the only TTC packet drafted and it ",
-  "missing_fact": "Whether any target parcel (the six Vinedos APNs, 332 Troon Dr, 1207 Coombs St, 3162 Vichy Ave) or target entity ever appeared on a published tax-defaulted/delinquent list — the financial-distress test for Issue 05",
+  "missing_fact": "Whether any target parcel (the six Vinedos APNs, [residence, APN 061-151-008], 1207 Coombs St, 3162 Vichy Ave) or target entity ever appeared on a published tax-defaulted/delinquent list — the financial-distress test for Issue 05",
   "status_class": "PUBLIC-RETRIEVABLE-NOW"
  }
 }

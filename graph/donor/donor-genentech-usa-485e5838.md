@@ -45,7 +45,7 @@
 
 - [PUBLIC HEARING 2:00 P.M. - 2 Hours (Walt Ranch Appeal) Consideration and possible action regarding an appeal filed by Center for Biological Diversity (Appellant](../decision/dec-2021-12-14-napa-21-1269-20117cc5.md) `dec-2021-12-14-napa-21-1269`
 - [Board awards Atlantic + Skyservice FBO leases (Pedroza absent)](../decision/decision-airport-leases-2022-12-06-527be82a.md) `decision:airport-leases-2022-12-06`
-- [Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 (332 Troon)](../decision/decision-poppy-refi-2021-10-12-76e190f1.md) `decision:poppy-refi-2021-10-12`
+- [Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 ([residence, APN 061-151-008])](../decision/decision-poppy-refi-2021-10-12-76e190f1.md) `decision:poppy-refi-2021-10-12`
 - [UVWMA Res. 22-06/22-07 franchise stock-sale consent, Pedroza presiding, AYE](../decision/decision-uvwma-2022-10-17-4536b84a.md) `decision:uvwma-2022-10-17`
 
 

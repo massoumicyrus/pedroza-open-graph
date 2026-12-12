@@ -1,4 +1,4 @@
-# Silverado Springs Drive
+# the 2023-25 residence (Doc 2023-0010217)
 
 `place:silverado-springs-drive` · type `place` · [JSON](place-silverado-springs-drive-80aefa72.json)
 
@@ -6,7 +6,7 @@
 
 - **id**: place:silverado-springs-drive
 - **type**: place
-- **name**: Silverado Springs Drive
+- **name**: the 2023-25 residence (Doc 2023-0010217)
 - **degree**: `1`
 - **kind**: place
 - **props**: 
@@ -24,7 +24,7 @@
   "interests": [],
   "links": [
    {
-    "title": "Bohemian: FBI searched the Pedroza house on Silverado Springs Drive, Napa, on Dec 18, 2023; FBI supervisory agent Shaun Owen notified local law enforcement by phone; the notification document names no one and accuses no one",
+    "title": "Bohemian: FBI searched the Pedrozthe 2023-25 residence (Doc 2023-0010217), Napa, on Dec 18, 2023; FBI supervisory agent Shaun Owen notified local law enforcement by phone; the notification document names no one and accuses no one",
     "type": "news",
     "url": "https://bohemian.com/feds-target-napa-county-politician/"
    }

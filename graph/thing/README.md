@@ -442,7 +442,7 @@
 - [Silver Oak Cellars](thing-pedroza-source-label-893c8d5a3cf609e18fab-8c6408ca.md) `thing:pedroza-source-label:893c8d5a3cf609e18fab`
 - [Silverado Country Club](place-silverado-country-club-923c89ce.md) `place-silverado-country-club`
 - [Silverado Resort](place-silverado-resort-b19dfac2.md) `place-silverado-resort`
-- [Silverado Springs Drive](place-silverado-springs-drive-cc3bdcc8.md) `place-silverado-springs-drive`
+- [the 2023-25 residence (Doc 2023-0010217)](place-silverado-springs-drive-cc3bdcc8.md) `place-silverado-springs-drive`
 - [Six parcels APNs 032-160-072/-084/-085/-086/-087/-088](thing-pedroza-source-label-5163ab98c93c268fcd2d-d039b0fe.md) `thing:pedroza-source-label:5163ab98c93c268fcd2d`
 - [Six winemakers / winemaking concerns](thing-pedroza-source-label-d96363025985361f107d-1281dd4f.md) `thing:pedroza-source-label:d96363025985361f107d`
 - [Skyservice (Agreement 230234B)](thing-pedroza-source-label-806f8392d3293610990b-bf02266e.md) `thing:pedroza-source-label:806f8392d3293610990b`

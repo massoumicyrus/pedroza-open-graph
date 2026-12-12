@@ -15,7 +15,7 @@
 - [2751 Napa Valley Corporate Drive, Napa (County of Napa South Campus Facility)](property-2751-napa-valley-corporate-dr-021aafcd.md) `property:2751-napa-valley-corporate-dr`
 - [300 Hartle Court, Napa (South Napa Campus)](property-300-hartle-court-8646225a.md) `property:300-hartle-court`
 - [3265 Soda Canyon Road, Napa — APN 032-500-033](prop-soda-canyon-3265-a6c38ad0.md) `prop-soda-canyon-3265`
-- [332 Troon Drive, Napa](property-332-troon-dr-6623cf42.md) `property:332-troon-dr`
+- [[residence, APN 061-151-008], Napa](property-residence-061-151-008-6623cf42.md) `property:residence-061-151-008`
 - [470 Chadbourne Rd, Fairfield](property-470-chadbourne-rd-91336028.md) `property:470-chadbourne-rd`
 - [933 Water Street, Napa (APN 003-242-003-000)](property-933-water-street-ccaeb5f4.md) `property:933-water-street`
 - [APN 035-470-046 (3454 Redwood Rd) + APN 035-460-038](property-apn-035-470-046-a5dd2ad0.md) `property:apn-035-470-046`

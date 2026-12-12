@@ -10,7 +10,7 @@
 - **title**: Public records request — Zone One franchise, rate models and 2013 R3 audit [Murray-CountyFranchise]
 - **access**: owner_private
 - **at**: 2026-11-13T22:51:25.000Z
-- **cc**: massoumi.cyrus@gmail.com
+- **cc**: [requester email]
 - **date_note**: Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.
 - **dispatch**: 
 

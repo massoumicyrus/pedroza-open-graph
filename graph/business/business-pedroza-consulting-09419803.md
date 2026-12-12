@@ -14,9 +14,9 @@
 ```json
 {
  "addresses_by_year": {
-  "2016-2022": "332 Troon Drive, Napa, CA 94558",
+  "2016-2022": "[residence, APN 061-151-008], Napa, CA 94558",
   "2023": "1207 Coombs St",
-  "2024": "150 Silverado Springs"
+  "2024": "[residence 2023-25, Doc 2023-0010217]"
  },
  "descriptions_by_year": {
   "2016-2022": "Finance, Banking, Investments",
@@ -37,9 +37,9 @@
  },
  "props": {
   "addresses_by_year": {
-   "2016-2022": "332 Troon Drive, Napa, CA 94558",
+   "2016-2022": "[residence, APN 061-151-008], Napa, CA 94558",
    "2023": "1207 Coombs St",
-   "2024": "150 Silverado Springs"
+   "2024": "[residence 2023-25, Doc 2023-0010217]"
   },
   "descriptions_by_year": {
    "2016-2022": "Finance, Banking, Investments",
@@ -82,7 +82,7 @@
 
 **address_2016_2022** (1)
 
-- [332 Troon Drive, Napa, CA 94558](../address_cluster/address-332-troon-dr-napa-9786acff.md) `address:332-troon-dr-napa`
+- [[residence, APN 061-151-008], Napa, CA 94558](../address_cluster/address-residence-061-151-008-napa-9786acff.md) `address:residence-061-151-008-napa`
 
 **address_2023** (1)
 

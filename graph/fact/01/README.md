@@ -68,7 +68,7 @@
 - [holds_license](fact-vm16-lanea-04810-01fbfd85.md) `fact:vm16-laneA-04810`
 - [holds_role](fact-eovr-f0017-018c5d0d.md) `fact:EOVR-F0017`
 - [holds_role](fact-eovr-f0398-0106a4eb.md) `fact:EOVR-F0398`
-- [home deed of trust (332 Troon Dr)](fact-sha256-cfe6cff2f01c146b53e4bea44edd84117b5f079ff1d9aa61-0165767f.md) `fact:sha256:cfe6cff2f01c146b53e4bea44edd84117b5f079ff1d9aa61c83b43fe5508f67a`
+- [home deed of trust ([residence, APN 061-151-008])](fact-sha256-cfe6cff2f01c146b53e4bea44edd84117b5f079ff1d9aa61-0165767f.md) `fact:sha256:cfe6cff2f01c146b53e4bea44edd84117b5f079ff1d9aa61c83b43fe5508f67a`
 - [member_of](fact-eppl-01558-01e873ce.md) `fact:EPPL-01558`
 - [member_of](fact-f-s1131-01965079.md) `fact:F-S1131`
 - [member_of](fact-f-s2082-015b548a.md) `fact:F-S2082`

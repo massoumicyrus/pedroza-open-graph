@@ -10,7 +10,7 @@
 - **title**: Public records request — Local People filings and campaign disclosure gaps [Murray-Elections]
 - **access**: owner_private
 - **at**: 2026-11-13T22:50:20.000Z
-- **cc**: massoumi.cyrus@gmail.com
+- **cc**: [requester email]
 - **date_note**: Source event time is retained separately; this verified_at records canonical reconciliation, not the source event.
 - **dispatch**: 
 

@@ -1,4 +1,4 @@
-# Search-warrant returns and inventories: Dec 18, 2023 search of the Silverado Springs Drive home; Aug 7, 2024 UVDS St. He
+# Search-warrant returns and inventories: Dec 18, 2023 search of the 2023-25 residence (Doc 2023-0010217) home; Aug 7, 2024 UVDS St. He
 
 `records-demand:T86` · type `records-demand` · [JSON](records-demand-t86-2fc6f5c4.json)
 
@@ -6,7 +6,7 @@
 
 - **id**: records-demand:T86
 - **type**: records-demand
-- **name**: Search-warrant returns and inventories: Dec 18, 2023 search of the Silverado Springs Drive home; Aug 7, 2024 UVDS St. He
+- **name**: Search-warrant returns and inventories: Dec 18, 2023 search of the 2023-25 residence (Doc 2023-0010217) home; Aug 7, 2024 UVDS St. He
 - **degree**: `1`
 - **kind**: records-demand
 - **props**: 

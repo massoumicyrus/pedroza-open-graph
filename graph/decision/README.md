@@ -442,7 +442,7 @@
 - [NVTA Chair — two-year term (Res. 21-24 approved 'the second of a two year term for Chair Alfredo Pedroza and Vice Chair Liz Alessio,' Oct 20, 2021); chaired and](dec-2021-10-20-napa-d52-db926cd4.md) `dec-2021-10-20-napa-d52`
 - [Open Session: Appointment of Executive Director and Approval of Employment Agreement](dec-2023-02-22-mtc-23-0406-65f9cdb6.md) `dec-2023-02-22-mtc-23-0406`
 - [Plan Bay Area 2050:  Request for Regionally-Significant Projects (Alberto Esqueda) (Pages 167-191)](dec-2019-04-17-nvta-19-1336-ee002799.md) `dec-2019-04-17-nvta-19-1336`
-- [Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 (332 Troon)](decision-poppy-refi-2021-10-12-76e190f1.md) `decision:poppy-refi-2021-10-12`
+- [Poppy Bank DOTs recorded, Docs 2021-0031848 (parcels) + 2021-0031857 ([residence, APN 061-151-008])](decision-poppy-refi-2021-10-12-76e190f1.md) `decision:poppy-refi-2021-10-12`
 - [Post-RFP direct negotiations replace competition for both FBO leases (2021-2022)](decision-2021-22-direct-negotiations-f2dad7a8.md) `decision-2021-22-direct-negotiations`
 - [Potential Legislation on Bay Area Housing Finance Authority Labor Standards    Potential legislation to authorize the Bay Area Housing Finance Authority (BAHFA)](dec-2024-05-22-mtc-24-0623-56cae2e1.md) `dec-2024-05-22-mtc-24-0623`
 - [Priority Sites: Proposed Awards for Technical Assistance  Referral of technical assistance awards to advance equitable transit-oriented development on locally n](dec-2024-05-22-mtc-24-0500-99355a7a.md) `dec-2024-05-22-mtc-24-0500`

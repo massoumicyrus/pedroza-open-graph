@@ -14,7 +14,7 @@
 
 ```json
 [
- "massoumi.cyrus@gmail.com"
+ "[requester email]"
 ]
 ```
 
