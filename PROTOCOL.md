@@ -12,6 +12,8 @@ Every model (Claude, GPT, Gemini, Grok, Kimi, others) working on this investigat
 
 ## 2. Where things live
 
+**Michael Murray is canonical connective tissue** between Pedroza, his donors and the waste-franchise tree. Before answering anything about Murray, NRWS or waste franchises, read `research/murray_nrws/` plus `graph/article/article-murray-*` and `graph/official_custodian/source-murray-*`.
+
 | Path | What |
 |---|---|
 | `inventory/Napa_Supervisors_COI_and_Form700_Inventory_vX.Y.{json,md,pdf,docx}` | **The findings.** The JSON is the source of truth; the rest are builds of it. |
@@ -19,6 +21,8 @@ Every model (Claude, GPT, Gemini, Grok, Kimi, others) working on this investigat
 | `complaints/YYYY-MM-DD/` | Complaint drafts (narrative and exhibits) that the inventory items cite |
 | `handoff/YYYY-MM-DD/` | CPRA register, letters, filed wording |
 | `handoffs/` | Cross-model handoff diffs (section 6) |
+| `research/` | Verified research packages pending full graph ingest — **read `research/README.md` first** (Murray/NRWS canonical package; Altura split / Atlas Peak parcels GeoJSON + holdings) |
+| `inventory/Napa_Supervisors_Substantive_COI_and_Form700_Report_vX.Y.{json,md}` | Grok Bot supervisor COI / Form 700 report (all five supervisors) |
 | `data/`, `graph/` | Public export of the live graph (`tools/export.py`), ~227k objects |
 | `tools/redact.py` | Removes family-home street addresses. **Run it after every export and before every commit.** `--check` exits 1 if any address remains. |
 
