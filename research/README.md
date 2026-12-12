@@ -20,6 +20,9 @@ Michael Murray is the connective tissue between Alfredo Pedroza, Pedroza's donor
 |---|---|
 | `parcels_groups_4326.geojson` | 67 parcels (EPSG:4326 outlines + attributes) grouped by actor: Pedroza, Pedroza immediate family, Vinedos AP LLC, Peter Read (Circle R / Rocking R / Foss Valley), Walt Ranch / Halls, Altura split |
 | `holdings.json` | Per-actor holdings ledger: APN, acquisition/disposition dates and recorded documents, acres, vineyard acres, verified prices, 2026 roll values, GPS |
+| `altura_w25_00055_deep_dive_2026-12-11.{md,json}` | W25-00055 / LLA 2110 (Public Works ch. 17.46, 70 days); 4300 Atlas Peak LLC managers incl. Grant Long Jr. (subpoena Item 27); 2025-0008571 sale of APN 049-010-037 to Arora trust; 032-160-011; Atlas Peak Partners LP; Pedroza + Flores deed 2022-0022799 into Napa Valle LLC |
+| `enrichment_t846u_2026-12-11.json` | 12 newly enriched LLCs, family roster, plus `t847u_findings` |
+| `networth_2005_2026.json` | Year-by-year work and net-worth chronology 2005-2026 |
 | `ecp_stats.json` | Napa County erosion-control-plan (vineyard permit) processing-time stats, Track I new vs Track II replant |
 
 ## Related
