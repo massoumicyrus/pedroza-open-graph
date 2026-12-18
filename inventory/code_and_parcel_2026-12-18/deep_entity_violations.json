@@ -1,0 +1,196 @@
+{
+  "generated_at": "2026-12-18",
+  "audit_scope": "Non-parcel regulatory, corporate, alcohol (CA ABC/TTB), pesticide (252,204-row CalAgPermits/PUR), labor (US DOL H-2A/MSPA/DIR FLC), and political-law (FPPC Form 700 / Gov. Code 87406.3)",
+  "corrections": [
+    {
+      "entity": "Vinedos Distribution, LLC",
+      "sos_id": "202111610249",
+      "abc_license": "00670515",
+      "prior_abc_license": "00626960",
+      "finding": "Unrelated Ohio LLC (201 E Commerce St Ste 5, Youngstown, OH 44503; registered agent Drea Helfer, Santa Rosa). Not owned by or affiliated with Alfredo Pedroza or Vinedos AP LLC. Provecho Wine Company LLC, Vinedos AP LLC, and Alfredo Pedroza hold ZERO California ABC licenses."
+    },
+    {
+      "entity": "A&W Capital Ventures LLC",
+      "sos_id": "202252013551",
+      "finding": "Lists manager 'Alfredo Pedroza from San Francisco CA' at 1043 Hampshire St, SF. Excluded pending identity confirmation."
+    }
+  ],
+  "violations": [
+    {
+      "id": "ABC-001",
+      "stream": "CA ABC & Federal TTB",
+      "subjects": [
+        "Provecho Wine Company LLC",
+        "Alfredo Pedroza"
+      ],
+      "statutes": [
+        "CA Bus. & Prof. Code §§ 23300, 23355, 25617, 25350",
+        "27 U.S.C. §§ 203, 205(e)",
+        "27 CFR Part 4"
+      ],
+      "summary": "Live DTC retail offer of 2023 Provecho Cabernet Sauvignon (La Amistad, Coombsville, 750ml, 14.9% alc., Winemaker Julien Fayard, Farmer Esteban Llamas) at $95/bottle via provechowines.com and Alfredo@apedroza.com with zero CA ABC license and zero City of Napa tasting-room use permit at 1207 Coombs St.",
+      "evidence": [
+        "http://www.provechowines.com/",
+        "CA SOS Provecho Wine Company LLC (formed 2025-01-21, 1207 Coombs St, Napa)",
+        "CA ABC license lookup (zero licenses for Provecho/Vinedos AP/Pedroza)",
+        "City of Napa EnerGov 1207 Coombs St"
+      ]
+    },
+    {
+      "id": "PUR-001",
+      "stream": "CalAgPermits / CA DPR (252,204 rows)",
+      "subjects": [
+        "Bianco Winegrowing (2800475)",
+        "Grand Crew (2800232)",
+        "T & M Agricultural Services LLC (2800501)",
+        "Pearls Farm Labor Inc. (2800140)",
+        "Flores Family Estates (2800599)",
+        "Vinedresser Vineyard Management (2800810)",
+        "Vinedos AP LLC (2800650)"
+      ],
+      "statutes": [
+        "3 CCR § 6627",
+        "FAC § 12999.5"
+      ],
+      "summary": "1,543 late agricultural PURs filed past the 10th-of-following-month statutory deadline across core network operators (Bianco 743 up to 115d; Grand Crew 678 up to 128d; T&M 46 up to 187d; Pearls 36 up to 150d incl. Circle R WEB2519427115; Flores Family Estates 22; Vinedresser 16 up to 121d; Vinedos AP 2 incl. WEB2621185640).",
+      "evidence": [
+        "26-2025_All_Ag_PURs.xlsx",
+        "26-2025_CalAgdata.xlsx",
+        "stream1_pur_audit.json"
+      ]
+    },
+    {
+      "id": "PUR-002",
+      "stream": "CalAgPermits / CA DPR",
+      "subjects": [
+        "Bianco Winegrowing (2800475)",
+        "Circle R Ranch LLC"
+      ],
+      "statutes": [
+        "3 CCR §§ 6624, 6627",
+        "FAC §§ 12973, 12999.5, 14008"
+      ],
+      "summary": "On 7E-1 Circle R Ranch (3683 Atlas Peak Rd), planted acres jumped from 45.0 ac (2025-01-21) to 75.0 ac (2026-01-12, +30.00 ac, doc=197) vs 44.44 GIS acres under prior operator 2800981. Also 38+ single-PUR treated > planted violations across Bianco sites (Kelham 12.08 vs 6.14 ac; IX Estate East 20+ sprays; Meteor 24.73 vs 23.0; Altimeter 11.21 vs 11.0).",
+      "evidence": [
+        "26-2025_All_Ag_PURs.xlsx",
+        "26-2025_CalAgdata.xlsx"
+      ]
+    },
+    {
+      "id": "PUR-003",
+      "stream": "CalAgPermits / CA DPR",
+      "subjects": [
+        "Flores Family Estates (2800599)",
+        "Vinedresser Vineyard Management (2800810)",
+        "Heritage Vineyard Mgmt., Inc. (2800201)",
+        "Gandona, Inc. (2800945)"
+      ],
+      "statutes": [
+        "3 CCR § 6627",
+        "FAC §§ 12999.5, 14008"
+      ],
+      "summary": "Flores Family Estates (Guadalupe Flores Martinez, 1827 Clay St) operates Pearls's exact 3 vineyard sites with GIS overreporting on 4016 Atlas Peak Rd (11 PURs) & 2110 Penny Ln (3 PURs). Vinedresser overreported La Amistad (4.0 vs 2.80 GIS, 9 PURs) and sprayed 8.05 treated ac on 1.21 planted ac at Ranch 155 (doc=16689471). Heritage overreported 5 additional sites (81 PURs). Gandona Inc. logged 10 Violation Permit = Yes PURs in Mar-May 2025.",
+      "evidence": [
+        "26-2025_All_Ag_PURs.xlsx",
+        "26-2025_CalAgdata.xlsx",
+        "26-1808_Heritage_OpID_history.xlsx"
+      ]
+    },
+    {
+      "id": "DOL-001",
+      "stream": "US DOL H-2A / MSPA & CA DIR FLC",
+      "subjects": [
+        "Heritage Vineyard Management Inc."
+      ],
+      "statutes": [
+        "20 CFR §§ 655.132(b)(3), 655.182",
+        "29 U.S.C. § 1811 (MSPA)",
+        "CA Labor Code §§ 1683, 1695.7"
+      ],
+      "summary": "Active federal H-2A employer (37 workers certified FY2026 at $16.90/hr; 128 total FY2020-FY2026) whose CA DIR FLC license (FLC000184249) expired Dec 17, 2026 with no renewal on file.",
+      "evidence": [
+        "US DOL OFLC Disclosure Data FY2020-FY2026 (via Vexazo)",
+        "CA DIR FLC Lookup FLC000184249"
+      ]
+    },
+    {
+      "id": "FPPC-001",
+      "stream": "FPPC Form 700 (2025 Leaving Office)",
+      "subjects": [
+        "Alfredo Pedroza",
+        "AP Advisors LLC",
+        "Napa Valle LLC",
+        "1200 Jefferson St LLC",
+        "1207 Coombs St LLC"
+      ],
+      "statutes": [
+        "CA Gov. Code §§ 87204, 87206, 87207, 91000"
+      ],
+      "summary": "Two statutorily late Leaving Office Form 700s (02/27/2025 for 01/06/2025 departure = 22 days late; 04/02/2025 for 01/03/2025 departure = 59 days late); 1827 Clay St missing 12/19/2024 disposal date to Blessed Futures LLC and 'None' tenants (omitting Pearls & Artisan Cooperages); 1200 Jefferson St LLC, 1207 Coombs St LLC, and Napa Valle LLC omitted from Schedule A-2; 3149 Vichy Ave omitted from Schedule B; 2119 Monticello Rd reporting >$100,000 gross rent with 'None' tenants.",
+      "evidence": [
+        "Pedroza_Alfredo_2025_Leaving.pdf (Filed 02/27/2025)",
+        "Pedroza_f1_0_700_L_Leavin_2025_02_03_2025.pdf (Filed 04/02/2025)",
+        "Deed 2024-0018627",
+        "Lease 2022-0022802",
+        "Lease 2022-0022804",
+        "Termination 2024-0013228"
+      ]
+    },
+    {
+      "id": "FPPC-002",
+      "stream": "CAL-ACCESS Lobbying & Revolving Door",
+      "subjects": [
+        "Alfredo Pedroza",
+        "AP Advisors LLC"
+      ],
+      "statutes": [
+        "CA Gov. Code § 87406.3"
+      ],
+      "summary": "Alfredo Pedroza is registered in CAL-ACCESS (2025-2026, Forms 615/625/635) as an in-house California lobbyist for AP Advisors LLC (which disclosed 2024 >=$10k clients California Farm Bureau and Pacific Hospitality Group while he was sitting Supervisor). Triggers mandatory 1-year post-government revolving-door audit (01/06/2025 to 01/06/2026) across Napa County, Flood Control, Housing Authority, MTC, ABAG, NVTA, BAHFA, GSFA, RCRC, and GSCA.",
+      "evidence": [
+        "CAL-ACCESS 2025-2026 Lobbyist Registration (California Lobby Guide)",
+        "Pedroza_Alfredo_2025_Leaving.pdf Schedule A-2"
+      ]
+    }
+  ],
+  "entity_licensing_verified": {
+    "white_rabbit_investments_llc": {
+      "sos_id": "202359717087",
+      "abc_license": "00664748",
+      "abc_type": "Type 02 Winegrower",
+      "abc_location": "201 Devlin Rd, Napa",
+      "status": "Active",
+      "expires": "2027-06-30",
+      "vineyard_manager_2027": "T & M Agricultural Services LLC (2800501, 7E-1 JACK, 4310 Atlas Peak Rd)"
+    },
+    "provecho_wine_company_llc": {
+      "formed": "2025-01-21",
+      "address": "1207 Coombs St, Napa, CA 94559",
+      "abc_license": "NONE",
+      "website": "http://www.provechowines.com/"
+    },
+    "pearls_farm_labor_inc": {
+      "flc_license": "FLC000214972",
+      "status": "Active",
+      "address": "1827 Clay St Suite 100, Napa",
+      "op_id": "2800140",
+      "h2a_history": "FY2022: 60 workers certified ($17.51/hr)"
+    },
+    "flores_family_estates": {
+      "agent": "Guadalupe Flores Martinez",
+      "address": "1827 Clay St, Napa",
+      "op_id": "2800599",
+      "shared_sites_with_pearls": [
+        "1190 Bayview Ave",
+        "2110 Penny Ln",
+        "4016 Atlas Peak Rd"
+      ]
+    },
+    "heritage_vineyard_mgmt_inc": {
+      "flc_license": "FLC000184249",
+      "status": "EXPIRED 2026-12-17",
+      "op_id": "2800201",
+      "h2a_history": "FY2026: 37 workers certified ($16.90/hr); 128 total FY2020-FY2026"
+    }
+  }
+}
