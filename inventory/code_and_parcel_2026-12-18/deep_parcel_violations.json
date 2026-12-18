@@ -1,0 +1,458 @@
+{
+  "generated_date": "2026-12-18",
+  "total_parcels_audited": 37,
+  "canonical_parcels_count": 29,
+  "newly_discovered_parcels_count": 8,
+  "newly_discovered_parcels": [
+    {
+      "apn": "061-151-008",
+      "address": "332 Troon Dr, Napa",
+      "owner_link": "Alfredo & Brenda Pedroza (residence / Pedroza Consulting, Deed 2023-0009358)",
+      "net_assessed": 1582609,
+      "notes": "Assessor 1 bldg/2,211 sf vs GIS 1 bldg/3,238 sf"
+    },
+    {
+      "apn": "061-161-011",
+      "address": "150 Silverado Springs Dr, Napa",
+      "owner_link": "Alfredo & Brenda Pedroza (2023-2025 residence, Deed 2023-0010217 -> sold 2025-0004867)",
+      "net_assessed": 1547850,
+      "notes": "Assessor 1 bldg/2,211 sf vs GIS 1 bldg/3,234 sf"
+    },
+    {
+      "apn": "007-065-005",
+      "address": "46 Winedale Ln, Napa",
+      "owner_link": "Janet Llamas / Ricardo Dominguez (Deeds 2018-0009612, 2018-0009613)",
+      "net_assessed": 904087,
+      "notes": "City of Napa RS 5 zoning"
+    },
+    {
+      "apn": "058-602-047",
+      "address": "544 Wetlands Edge Rd, American Canyon",
+      "owner_link": "Blessed Futures, LLC (Leodegario Flores Martinez, Deed 2025-0000026)",
+      "net_assessed": 999600,
+      "notes": "SFR, 3,332 sf"
+    },
+    {
+      "apn": "046-351-011",
+      "address": "2110 Penny Ln, Napa",
+      "owner_link": "Thriving Vineyards, LLC (Flores Rev Living Trust, Deed 2023-0003167)",
+      "net_assessed": 4458394,
+      "notes": "CRITICAL: Kreuse Creek 0.0 ft, 1.129 ac outside ECP, 100% MST + Domestic-only well"
+    },
+    {
+      "apn": "047-280-022",
+      "address": "1190 Bayview Ave, Napa",
+      "owner_link": "Thriving Vineyards, LLC (Flores Rev Living Trust, Deed 2023-0003169)",
+      "net_assessed": 2440775,
+      "notes": "HIGH: 4.501 ac outside ECP, 2 Domestic-only wells, 4 GIS bldgs (3,416 sf) vs 1 Assessor (1,560 sf)"
+    },
+    {
+      "apn": "035-480-007",
+      "address": "4435 Solano Ave, Napa",
+      "owner_link": "Thriving Vineyards, LLC (Flores Rev Living Trust, Deed 2023-0003168)",
+      "net_assessed": 428250,
+      "notes": "City of Napa RI 4 zoning; GIS 2 bldgs (1,581 sf) vs Assessor 1 bldg (775 sf + 220 sf garage)"
+    },
+    {
+      "apn": "035-480-008",
+      "address": "Solano Ave (vacant), Napa",
+      "owner_link": "Thriving Vineyards, LLC (Flores Rev Living Trust, Deed 2023-0003168)",
+      "net_assessed": 116056,
+      "notes": "City of Napa RI 4 zoning; 59.3 ft from Salvador Collector stream"
+    }
+  ],
+  "verified_violations_count": 14,
+  "verified_violations": [
+    {
+      "id": "DEEP-001",
+      "stream": "1_hidden_parcels",
+      "severity": "HIGH",
+      "apn": "046-351-011",
+      "address": "2110 Penny Ln, Napa",
+      "entity_owner": "Thriving Vineyards, LLC (Leodegario Flores Martinez / Flores Rev Living Trust, Deed 2023-0003167)",
+      "agencies": [
+        "Napa County PBES",
+        "CDFW (Section 1602)",
+        "SF Bay RWQCB (Region 2)",
+        "Napa County Assessor"
+      ],
+      "statutes": [
+        "NCC § 18.108.025(B)(1) (45-ft stream setback on 1-5% slope)",
+        "NCC § 18.108.070 (ECP)",
+        "NCC § 13.15.010 / § 13.15.100 (MST Groundwater)",
+        "Fish & Game Code § 1602",
+        "Rev. & Tax Code § 531"
+      ],
+      "summary": "Vines encroach directly into Kreuse Creek (0.0 ft from Significant Stream, 13.1-13.3 ft from mapped stream on 1.5% USGS 3DEP slope vs 45-ft required setback); 1.129 ac of 3.502 ac vines outside any ECP; 100% inside MST groundwater-deficient area irrigated by Domestic-only well WCR1999-005791 (400 ft, 90 gpm); GIS maps 2 buildings totaling 5,301 sq ft (2,793 + 2,508 sf) vs Assessor 1 building / 3,049 sq ft (+693 sf garage).",
+      "metrics": {
+        "acres": 7.93,
+        "vines_ac": 3.502,
+        "vines_outside_ecp_ac": 1.129,
+        "sig_stream_name": "Kreuse Creek",
+        "sig_stream_vines_ft": 0,
+        "stream_vines_ft": 13.1,
+        "usgs_3dep_slope_pct": 1.5,
+        "required_setback_ft": 45,
+        "mst_pct": 100,
+        "wells": [
+          "WCR1999-005791 (Domestic, 400 ft, 90 gpm)"
+        ],
+        "assessor_bldg_sf": 3049,
+        "gis_bldg_sf": 5301
+      }
+    },
+    {
+      "id": "DEEP-002",
+      "stream": "1_hidden_parcels",
+      "severity": "HIGH",
+      "apn": "047-280-022",
+      "address": "1190 Bayview Ave, Napa",
+      "entity_owner": "Thriving Vineyards, LLC (Leodegario Flores Martinez / Flores Rev Living Trust, Deed 2023-0003169)",
+      "agencies": [
+        "Napa County PBES",
+        "Napa County Assessor"
+      ],
+      "statutes": [
+        "NCC § 18.108.070 (ECP)",
+        "NCC § 13.15 (Domestic well commercial irrigation)",
+        "Rev. & Tax Code § 531"
+      ],
+      "summary": "4.501 ac of 7.675 ac mapped vines sit outside any approved ECP; both mapped wells (WCR2002-003685 & WCR2002-003686) are permitted Domestic-only (eWRIMS A029742 holds 4.4 AF licensed storage on 0.575-ac pond); GIS maps 4 buildings totaling 3,416 sq ft (1,690, 783, 676, 267 sf) vs Assessor 1 building / 1,560 sq ft (+1,856 sq ft across 3 unrecorded structures).",
+      "metrics": {
+        "acres": 9.89,
+        "vines_ac": 7.675,
+        "vines_outside_ecp_ac": 4.501,
+        "wells": [
+          "WCR2002-003685 (Domestic, 250 ft, 3 gpm)",
+          "WCR2002-003686 (Domestic, 530 ft, 12 gpm)"
+        ],
+        "ewrims": [
+          "A029742 (Appropriative, Licensed, 4.4 AF storage)"
+        ],
+        "assessor_bldg_sf": 1560,
+        "gis_bldg_sf": 3416
+      }
+    },
+    {
+      "id": "DEEP-003",
+      "stream": "2_wells_water_rights",
+      "severity": "CRITICAL",
+      "apn": "049-010-037",
+      "address": "2119 Monticello Rd, Napa (La Amistad)",
+      "entity_owner": "Alfredo & Brenda Pedroza (owned Jan 2024 - Jun 20, 2025, Deeds 2024-0000792 / 2025-0008571 -> Arora Navneet Living Trust)",
+      "agencies": [
+        "Napa County PBES",
+        "Napa County Environmental Health"
+      ],
+      "statutes": [
+        "NCC § 13.15.010 / § 13.15.100 (MST Groundwater, up to $1,000/day)",
+        "NCC § 18.108.070 (ECP)"
+      ],
+      "summary": "61.5% of parcel sits inside Napa Valley Floor-MST groundwater-deficient area. Parcel has 2.718 ac commercial vines (0.0 ac under any ECP; generated >$100k gross rent on Pedroza's 2024 Form 700), yet the ONLY mapped well is WCR1999-005447 permitted Domestic-only (12/9/1998, 220 ft, 100 gpm). GIS also maps a 523 sq ft structure where Assessor lists BuildingCount=None.",
+      "metrics": {
+        "acres": 10.12,
+        "vines_ac": 2.718,
+        "vines_outside_ecp_ac": 2.718,
+        "mst_pct": 61.5,
+        "wells": [
+          "WCR1999-005447 (Domestic, 220 ft, 100 gpm)"
+        ],
+        "gis_bldg_sf": 523
+      }
+    },
+    {
+      "id": "DEEP-004",
+      "stream": "2_wells_water_rights",
+      "severity": "CRITICAL",
+      "apn": "032-120-032",
+      "address": "4300 Atlas Peak Rd, Napa",
+      "entity_owner": "4300 Atlas Peak, LLC (Brandt Mori, Deed 2025-0005408, Apr 18, 2025)",
+      "agencies": [
+        "State Water Board Division of Water Rights",
+        "Napa County PBES",
+        "CDFW (Section 1602)",
+        "Central Valley RWQCB (Region 5)"
+      ],
+      "statutes": [
+        "Water Code §§ 1052, 5101 (Unauthorized Diversion / Missing Statement of Diversion and Use)",
+        "NCC § 18.108.025(B)(1) (65-ft stream setback on 28.2% slope)",
+        "NCC § 18.108.070",
+        "NCC Title 15 (Expired Tank Permit BC22-02116)"
+      ],
+      "summary": "1) Strictly contains a 0.590-acre NHD pond/reservoir with ZERO eWRIMS water right or Statement of Water Diversion and Use on file. 2) Vines sit 54.0-56.3 ft from a mapped stream on a USGS 3DEP 28.2% slope, encroaching 9-11 ft inside the mandatory 65-ft setback under NCC § 18.108.025(B)(1) (Capell Creek Significant Stream is 130.4 ft away). 3) 100% of mapped vines (12.114 ac) sit on mapped landslide terrain (152.392 ac total landslide), with 0.692 ac outside any ECP. 4) Retired parent parcel 032-120-015 carried expired tank permit BC22-02116 and ~0.09-0.10 ac of Block 3 (P15-00259 / P25-00313) maps onto Land Trust parcel 032-480-028.",
+      "metrics": {
+        "acres": 167.94,
+        "pond_ac": 0.59,
+        "ewrims_pods": 0,
+        "vines_ac": 12.114,
+        "vines_outside_ecp_ac": 0.692,
+        "vines_on_landslide_ac": 12.114,
+        "stream_vines_ft": 54,
+        "sig_stream_name": "Capell Creek",
+        "sig_stream_vines_ft": 130.4,
+        "usgs_3dep_slope_pct": 28.2,
+        "required_setback_ft": 65
+      }
+    },
+    {
+      "id": "DEEP-005",
+      "stream": "2_wells_water_rights",
+      "severity": "HIGH",
+      "apn": "032-550-024",
+      "address": "3675 Atlas Peak Rd, Napa",
+      "entity_owner": "Circle R Ranch LLC (Peter Read, Deed 2015-0018149)",
+      "agencies": [
+        "Napa County PBES",
+        "Napa County Environmental Health"
+      ],
+      "statutes": [
+        "NCC § 13.15 (Domestic well used for commercial vineyard irrigation)",
+        "P06-01508 Condition 6 (Groundwater monitoring)"
+      ],
+      "summary": "305.43-acre parcel with 29.107 acres of mapped commercial vines, yet the ONLY mapped well on the parcel is WCR2022-009720 (permitted Jun 29, 2022, 398 ft, 200 gpm) classified Domestic-only. Zero Irrigation/Agricultural well on parcel.",
+      "metrics": {
+        "acres": 305.43,
+        "vines_ac": 29.107,
+        "wells": [
+          "WCR2022-009720 (Domestic, 398 ft, 200 gpm, 6/29/2022)"
+        ]
+      }
+    },
+    {
+      "id": "DEEP-006",
+      "stream": "2_wells_water_rights",
+      "severity": "HIGH",
+      "apn": "032-550-022",
+      "address": "3683 Atlas Peak Rd, Napa",
+      "entity_owner": "Foss Valley Ranch LLC (Peter Read, Deed 2015-0018151)",
+      "agencies": [
+        "State Water Board Division of Water Rights",
+        "Napa County PBES"
+      ],
+      "statutes": [
+        "Water Code §§ 1052, 5101",
+        "NCC § 13.15",
+        "NCC § 18.108.070 (7.203 ac vines outside ECP)"
+      ],
+      "summary": "Contains a 0.553-acre NHD pond/reservoir strictly inside the parcel, yet Statement of Diversion and Use S022157 is marked INACTIVE and active registration L032118 (2.0 AF) is strictly 'Registration Livestock' (not vineyard irrigation). The only mapped well on the parcel (WCR2020-016866, 540 ft, 70 gpm, Nov 30, 2020) is permitted Domestic-only despite 7.203 ac of vines (100% outside any ECP) and 17 GIS buildings (29,918 sq ft).",
+      "metrics": {
+        "acres": 84.22,
+        "pond_ac": 0.553,
+        "vines_ac": 7.203,
+        "vines_outside_ecp_ac": 7.203,
+        "wells": [
+          "WCR2020-016866 (Domestic, 540 ft, 70 gpm)"
+        ],
+        "ewrims": [
+          "S022157 (Statement - INACTIVE)",
+          "L032118 (Registration Livestock - 2.0 AF)"
+        ]
+      }
+    },
+    {
+      "id": "DEEP-007",
+      "stream": "2_wells_water_rights",
+      "severity": "HIGH",
+      "apn": "032-160-084",
+      "address": "Atlas Peak Rd (La Fe), Napa",
+      "entity_owner": "Vinedos AP LLC (Alfredo Pedroza, Deed 2021-0018502)",
+      "agencies": [
+        "Napa County PBES",
+        "Napa County Assessor"
+      ],
+      "statutes": [
+        "P06-01508 Condition 6 (Groundwater monitoring / off-parcel pumping)",
+        "Rev. & Tax Code §§ 211, 531 ($0 GrowingImproved)",
+        "NCC § 18.108.070 (0.444 ac outside ECP)"
+      ],
+      "summary": "16.414 acres of mapped commercial vines with ZERO mapped wells on the parcel (the 400-gpm irrigation well WCR2006-005838 sits off-parcel on unplanted lot 032-160-085), triggering off-parcel groundwater export/monitoring review under P06-01508 Condition 6, PLUS $0 GrowingImproved on the tax roll despite 16.414 ac of vines.",
+      "metrics": {
+        "acres": 155.96,
+        "vines_ac": 16.414,
+        "vines_outside_ecp_ac": 0.444,
+        "growing_improved": 0,
+        "wells_on_parcel": 0,
+        "adjacent_well_032_160_085": "WCR2006-005838 (Irrigation/Ag, 640 ft, 400 gpm)"
+      }
+    },
+    {
+      "id": "DEEP-008",
+      "stream": "2_wells_water_rights",
+      "severity": "MEDIUM",
+      "apn": "032-550-015",
+      "address": "Atlas Peak Rd, Napa",
+      "entity_owner": "Foss Valley Ranch LLC (Peter Read, Deed 2015-0018151)",
+      "agencies": [
+        "State Water Board Division of Water Rights"
+      ],
+      "statutes": [
+        "Water Code § 5101"
+      ],
+      "summary": "Contains a 0.148-acre NHD pond/reservoir strictly inside the parcel with ZERO eWRIMS water right or Statement of Water Diversion and Use.",
+      "metrics": {
+        "acres": 22.65,
+        "pond_ac": 0.148,
+        "ewrims_pods": 0
+      }
+    },
+    {
+      "id": "DEEP-009",
+      "stream": "3_streams_slopes_landslides",
+      "severity": "CRITICAL",
+      "apn": "032-550-013",
+      "address": "Atlas Peak Rd, Napa",
+      "entity_owner": "Circle R Ranch LLC (Peter Read, Deed 2015-0018149)",
+      "agencies": [
+        "Napa County PBES",
+        "CDFW (Section 1602)",
+        "SF Bay RWQCB (Region 2)"
+      ],
+      "statutes": [
+        "NCC § 18.108.025(B)(1) (55-ft stream setback on 14.4% slope)",
+        "NCC § 18.108.070 (21.926 ac outside ECP)"
+      ],
+      "summary": "Mapped vines sit 46.6-47.1 ft from a mapped Napa County stream on a USGS 3DEP 14.4% slope, encroaching ~8 ft inside the mandatory 55-ft stream setback (5-15% slope class) under NCC § 18.108.025(B)(1). Parcel also has 21.926 ac of 25.937 ac vines outside any approved ECP (verify 2002/2005 fallow status).",
+      "metrics": {
+        "acres": 319.32,
+        "vines_ac": 25.937,
+        "vines_outside_ecp_ac": 21.926,
+        "stream_vines_ft": 46.6,
+        "usgs_3dep_slope_pct": 14.4,
+        "required_setback_ft": 55
+      }
+    },
+    {
+      "id": "DEEP-010",
+      "stream": "3_streams_slopes_landslides",
+      "severity": "HIGH",
+      "apn": "032-120-027",
+      "address": "4310 Atlas Peak Rd, Napa (White Rabbit Vineyard)",
+      "entity_owner": "White Rabbit Investments, LLC (Brandt Mori, Grant Long, Ryan Pickett, Ryan Stiefvater, Deed 2024-0000405)",
+      "agencies": [
+        "Napa County PBES",
+        "Napa County Assessor"
+      ],
+      "statutes": [
+        "NCC § 18.108.070 (0.771 ac outside P05-0103 on 100% landslide terrain)",
+        "Rev. & Tax Code § 531"
+      ],
+      "summary": "100% of mapped vines (14.842 ac) sit on mapped landslide terrain (28.076 ac total landslide), with 0.771 ac outside P05-0103 and zero post-2024 ECPs. GIS maps 2 buildings totaling 4,062 sq ft (2,657 + 1,405 sf) vs Assessor 1 building / 1,520 sq ft (+1,300 sf garage = 2,820 sf; +1,242 sf unrecorded).",
+      "metrics": {
+        "acres": 30.38,
+        "vines_ac": 14.842,
+        "vines_outside_ecp_ac": 0.771,
+        "vines_on_landslide_ac": 14.842,
+        "assessor_bldg_sf": 1520,
+        "assessor_garage_sf": 1300,
+        "gis_bldg_sf": 4062
+      }
+    },
+    {
+      "id": "DEEP-011",
+      "stream": "4_assessor_williamson",
+      "severity": "CRITICAL",
+      "apn": "049-250-009",
+      "address": "3149 Vichy Ave, Napa",
+      "entity_owner": "Alfredo & Brenda Pedroza (Deed 2025-0014380, Oct 15, 2025)",
+      "agencies": [
+        "Napa County Assessor",
+        "Napa County PBES"
+      ],
+      "statutes": [
+        "Rev. & Tax Code § 531 (Escape Assessment)",
+        "CBC § 105 / NCC Title 15 (Unpermitted Structures)",
+        "NCC § 13.15.100 (MST Groundwater, $1,000/day)"
+      ],
+      "summary": "Assessor lists ONLY 1 building / 872 sq ft (0 garage), yet Napa County's own BuildingFootprint_Public GIS layer maps 3 large structures totaling 5,875 sq ft (2,385 sf + 1,784 sf + 1,706 sf) — a +5,003 sq ft / 6.7x discrepancy confirmed on 2026 ESRI Wayback aerials (alongside a swimming pool and post-2015 vineyard rows in 100% MST groundwater-deficient zone with Domestic-only well WCR0098379 and Sarco Creek intersecting the parcel at 0.0 ft).",
+      "metrics": {
+        "acres": 1.43,
+        "assessor_bldg_count": 1,
+        "assessor_bldg_sf": 872,
+        "gis_bldg_count": 3,
+        "gis_bldg_sizes_sf": [
+          2385,
+          1784,
+          1706
+        ],
+        "gis_bldg_total_sf": 5875,
+        "mst_pct": 100,
+        "sig_stream_parcel_ft": 0,
+        "wells": [
+          "WCR0098379 (Domestic, 470 ft, 50 gpm)"
+        ]
+      }
+    },
+    {
+      "id": "DEEP-012",
+      "stream": "4_assessor_williamson",
+      "severity": "HIGH",
+      "apn": "032-550-025",
+      "address": "Atlas Peak Rd, Napa",
+      "entity_owner": "Rocking R Ranch LLC (Peter Read, Deed 2015-0018150)",
+      "agencies": [
+        "Napa County PBES",
+        "Napa County Assessor",
+        "CA Dept. of Conservation (DLRP)"
+      ],
+      "statutes": [
+        "Gov. Code §§ 51222, 51230 (Williamson Act 40-acre minimum for non-prime land)",
+        "Napa County Williamson Act Rules (Type A/C/H)"
+      ],
+      "summary": "Assessed as 'CONTRACTS LAND-NON-VINEYARD' (Williamson Act restricted tax value of just $39,596) despite being only 25.30 acres with 0.00 ac of vines — below Napa County's 40-acre minimum parcel size for non-prime Williamson Act agricultural preserve contracts and lacking bona fide agricultural production.",
+      "metrics": {
+        "acres": 25.3,
+        "vines_ac": 0,
+        "net_assessed": 39596,
+        "land_use": "CONTRACTS LAND-NON-VINEYARD"
+      }
+    },
+    {
+      "id": "DEEP-013",
+      "stream": "5_city_napa_zoning",
+      "severity": "CRITICAL",
+      "apn": "002-153-009",
+      "address": "1827 Clay St, Napa (Suite 100)",
+      "entity_owner": "Blessed Futures, LLC (Leodegario Flores Martinez, Deed 2024-0018627, Dec 19, 2024; prior Napa Valle LLC / Pedroza)",
+      "agencies": [
+        "City of Napa Community Development / Code Enforcement",
+        "FPPC (COM-12122026-05630)"
+      ],
+      "statutes": [
+        "Napa Municipal Code Ch. 17.08 (RT 5 Traditional Residential Infill — Commercial Offices PROHIBITED)",
+        "NMC Ch. 17.72 (Enforcement)",
+        "CBC § 111 (Change of Occupancy)"
+      ],
+      "summary": "City of Napa live GIS Zoning confirms 1827 Clay St is zoned RT 5 (Traditional Residential Infill, min lot 5,000 sq ft). Under NMC Chapter 17.08, commercial/business/administrative offices are NOT permitted or conditionally permitted in RT 5 (only incidental Home Occupations and Temporary Real Estate Offices). Yet Pearls Farm Labor, Inc. (active CA DIR FLC000214972 through Nov 16, 2027) operates its commercial FLC headquarters at Suite 100 (recorded lease 2022-0022802) and Artisan Cooperages Inc. held recorded commercial lease 2022-0022804, with ZERO commercial use permit on City EnerGov and an open Property Maintenance case FCE0808-0017 still In Progress.",
+      "metrics": {
+        "city_zone": "RT 5",
+        "zone_desc": "Traditional Residential Infill, Minimum Lot Size 5,000 Sq Ft",
+        "lot_sqft": 7911,
+        "active_flc": "FLC000214972 (Pearls Farm Labor, Inc., Suite 100)",
+        "open_code_case": "FCE0808-0017"
+      }
+    },
+    {
+      "id": "DEEP-014",
+      "stream": "5_city_napa_zoning",
+      "severity": "CRITICAL",
+      "apn": "003-133-009",
+      "address": "1207 Coombs St, Napa",
+      "entity_owner": "1207 Coombs St LLC -> Monarch Empress Nova Enterprises LLC (Deeds 2023-0002559 / 2026-0015800)",
+      "agencies": [
+        "City of Napa Community Development / Building & Code Enforcement"
+      ],
+      "statutes": [
+        "Napa Municipal Code Ch. 17.10, Table 17.10-2 (DN Downtown Neighborhood — Wine Tasting Facility requires Conditional Use Permit C* AND nonresidential construction pre-May 1, 2012)",
+        "CBC § 105 / NMC Title 15 (Residential vs Commercial Permit Misrepresentation)"
+      ],
+      "summary": "City of Napa live GIS Zoning confirms 1207 Coombs St is zoned DN (Downtown Neighborhood). Under NMC Ch. 17.10 Table 17.10-2, a 'Wine tasting facility, with or without associated retail sales' in DN is strictly Conditionally Permitted (C*) on the ground floor ONLY — requiring a Use Permit AND restricted to 'buildings constructed for nonresidential use and existing as of May 1, 2012' (and PROHIBITED on upper floors). City EnerGov confirms ZERO Use Permit on file, AND the parcel holds an active RESIDENTIAL reroof permit (ROOF-2611-0022, final inspection requested Dec 21, 2026) — directly contradicting nonresidential status and misclassifying an Assessor 'OFFICE' / commercial building.",
+      "metrics": {
+        "city_zone": "DN",
+        "zone_desc": "Downtown Neighborhood",
+        "lot_sqft": 3110,
+        "active_permit": "ROOF-2611-0022 (Residential Reroof, final inspection Dec 21, 2026)",
+        "use_permits_on_file": 0
+      }
+    }
+  ]
+}
