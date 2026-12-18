@@ -1,0 +1,45 @@
+css = """
+@page { size: letter; margin: 0.6in 0.55in 0.65in 0.55in;
+  @bottom-center { content: counter(page); font-size: 8.5pt; color: #555; }
+  @bottom-right { content: "Pedroza Network — Complete End-to-End Report"; font-size: 7.5pt; color: #888; } }
+body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 9.6pt; line-height: 1.38; color: #111; }
+h1 { font-size: 18pt; color: #1a2a4a; border-bottom: 2px solid #1a2a4a; padding-bottom: 4px; margin-top: 0; bookmark-level: 1; }
+h2 { font-size: 14pt; color: #1a2a4a; margin-top: 16px; bookmark-level: 2; }
+h3 { font-size: 11.5pt; color: #243b66; margin-top: 12px; bookmark-level: 3; }
+h4 { font-size: 10.3pt; color: #333; margin-top: 9px; }
+h5 { font-size: 9.8pt; }
+.newpage { break-before: page; }
+.cover { text-align: center; padding-top: 2.2in; break-after: page; }
+.covertitle { font-size: 28pt; border: none; line-height: 1.2; bookmark-level: none; }
+.coversub { font-size: 12pt; margin: 14px 40px; color: #333; }
+.covernote { font-size: 10pt; margin: 40px 50px; text-align: left; border-top: 1px solid #999; padding-top: 12px; }
+.toc p { margin: 5px 0; font-size: 11pt; }
+.toc p.sub { margin-left: 22px; font-size: 9.8pt; }
+.toc a { color: #1a2a4a; text-decoration: none; }
+.verdict { background: #f3f0e6; border-left: 5px solid #8a1c1c; padding: 8px 12px; margin: 10px 0; font-size: 10.5pt; }
+table { border-collapse: collapse; width: 100%; margin: 6px 0 10px 0; font-size: 7.6pt; line-height: 1.28; }
+th, td { border: 0.6px solid #9aa3b2; padding: 2.5px 3.5px; vertical-align: top; overflow-wrap: anywhere; word-wrap: break-word; hyphens: manual; }
+th { background: #dde3ee; text-align: left; }
+tr { break-inside: avoid; }
+tr.urgent td { background: #fbeaea; }
+code { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 0.95em; background: none; }
+hr { border: none; border-top: 1px solid #ccc; }
+.aerial { break-inside: avoid; margin: 10px 0 16px 0; }
+.aerial img { width: 100%; }
+.cap { font-size: 9pt; margin: 3px 0 0 0; }
+"""
+
+html = f"""<!doctype html><html><head><meta charset="utf-8"><title>Pedroza Network — Complete End-to-End Report, December 18, 2026</title><style>{css}</style></head><body>
+{front}
+<h1 id="p2" class="newpage">Part 2 — Full End-to-End Write-Up (earlier today)</h1>
+{dossier}
+<h1 id="p3" class="newpage">Part 3 — Sweep-by-Sweep Deep Dives</h1>
+<p>The full reports from each sweep, with their tables and source records. Internal tracking labels have been removed; every finding is stated with its facts and records.</p>
+{deep}
+{aer}
+<h1 id="p5" class="newpage">Part 5 — Appendix: All 10 Ready-to-File Agency Complaints</h1>
+<p>The next pages are the complete merged filings pack: 01A and 01B (County code office, PBES), 02 (Agricultural Commissioner / pesticide agency), 03 (water boards and City of Napa Utilities), 04 (FPPC), 05 (City of Napa code enforcement), 06 (ABC and TTB), 07 (state labor department and U.S. DOL), 08 (Assessor), and 09 (records requests). Nothing has been filed or sent.</p>
+</body></html>"""
+open(f"{W}/master.html", "w").write(html)
+HTML(f"{W}/master.html", base_url=W).write_pdf(f"{W}/master_body.pdf")
+print("body pages", len(PdfReader(f"{W}/master_body.pdf").pages))
