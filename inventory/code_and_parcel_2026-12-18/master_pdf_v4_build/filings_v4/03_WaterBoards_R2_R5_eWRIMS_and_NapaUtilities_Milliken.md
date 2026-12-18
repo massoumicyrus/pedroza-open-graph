@@ -91,3 +91,9 @@ Please provide complaint tracking numbers and written inspection findings.
 
 Cyrus G. Massoumi  
 cc@llmasos.com
+
+### Added December 18, 2026 — Region 5 Directive Request ($1,000/Day), La Fe 1-Year Pre-Planting Rule, and MST Well Math
+
+1. **Central Valley RWQCB (Region 5) — Request for Water Code § 13267 Directive:** Across the three unenrolled Region 5 parcels (**032-120-027**, 14.842 ac, Mori; **032-120-032**, 12.114 ac, Mori — 26.96 ac combined for Mori; and **032-160-089**, 5.604 ac, Vinedos AP LLC; **32.56 acres total**), please issue a formal **Water Code § 13267** directive requiring immediate ILRP enrollment. Non-compliance following a directive carries administrative civil liability up to **$1,000 per day** under **Water Code § 13261** (and up to $5,000/day judicially).
+2. **SF Bay RWQCB (Region 2) — La Fe (APN 032-160-084) 1-Year Pre-Planting Enrollment Rule:** Under **Order No. R2-2017-0033**, new vineyard properties (5+ acres planted after July 2017) in the Napa River watershed must submit a Notice of Intent (NOI) to enroll **one year prior to vineyard construction/planting**. Vinedos AP LLC acquired La Fe (16.414 ac) in May 2021, cleared oak woodland in summer 2021, and planted in 2022 without prior enrollment.
+3. **MST Groundwater Allowance Math (APN 049-242-001):** APN **049-242-001** (9.56 acres in MST Unit 3) has a 0.3 AF/acre/year allowance = **2.87 AF/year**. Its 937-foot, **300 GPM** irrigation well (**E24-00062** / **WCR2024-005764**, completed June 21, 2024) pumps that entire annual allowance in **52 hours**.

@@ -33,12 +33,12 @@ front = "".join(open(f"{W}/front{i}.html").read() for i in (1, 2, 3))
 front = fixes.family(fixes.fixes_v3(front))
 front = front.replace("Complete End-to-End Report</h1>", "Complete End-to-End Report<br>v4</h1>")
 front = front.replace('<p><a href="#p1">Part 1 — Executive Master Index (new findings first)</a></p>',
-  '<p><a href="#p1">Part 1 — Executive Master Index (new findings first)</a></p>\n<p class="sub"><a href="#p1v3">1.0 New in v3 (Wave-3: E9–E11 and cross-audit reconciliations)</a> · <a href="#p1new">1.0v2 New in v2: E5–E8 sweeps</a> · <a href="#p1v">1.1 The verdict</a></p>')
+  '<p><a href="#p1">Part 1 — Executive Master Index (new findings first)</a></p>\n<p class="sub"><a href="#p1v4">1.0v4 Expanded v4: 7 Hits, Dollar Exposure &amp; Net-New Criminal/FPPC</a> · <a href="#p1v3">1.0 New in v3 (Wave-3: E9–E11 and cross-audit reconciliations)</a> · <a href="#p1new">1.0v2 New in v2: E5–E8 sweeps</a> · <a href="#p1v">1.1 The verdict</a></p>')
 front = front.replace('<a href="#p1v">1.1 The verdict</a> · <a href="#p1sol">', '<a href="#p1sol">')
 front = re.sub(r'<p class="sub"><a href="#e1">3\.4.*?</p>', lambda m: m.group(0), front)
 front = front.replace('<p><a href="#p4">Part 4 — Visual Evidence: 11 Aerial Timelines, 1993–2025</a></p>',
   '<p class="sub"><a href="#e5">3.8 New parcels audit (E5)</a></p>\n<p class="sub"><a href="#e6">3.9 Wineries, ABC licenses, labor contractors and pesticide reports (E6)</a></p>\n<p class="sub"><a href="#e7">3.10 Clover Flat quitclaim deeds and the County staff trail (E7)</a></p>\n<p class="sub"><a href="#e8">3.11 Pacific Hospitality Group, Pedroza, Dodd and Soscol Junction (E8)</a></p>\n<p class="sub"><a href="#e9">3.12 Dams, reservoirs, wells and water rights (E9, Wave-3)</a></p>\n<p class="sub"><a href="#e11">3.13 PPP loans, liens, courts and back-tax model (E11, Wave-3)</a></p>\n<p class="sub"><a href="#e10">3.14 Regional boards, donors and airport votes (E10, Wave-3)</a></p>\n<p><a href="#p4">Part 4 — Visual Evidence: 15 Aerial Timelines, 1993–2025</a></p>')
-front = front.replace('<h2 id="p1v">1.1 The verdict</h2>', open(f"{W}/new_front_v3.html").read() + '\n' + open(f"{W}/new_front.html").read().replace('<h2 id="p1new">1.0 New in this v2 edition', '<h2 id="p1new">1.0v2 New in this v2 edition') + '\n<h2 id="p1v">1.1 The verdict</h2>')
+front = front.replace('<h2 id="p1v">1.1 The verdict</h2>', open(f"{W}/new_front_v4.html").read() + "\n" + open(f"{W}/new_front_v3.html").read() + '\n' + open(f"{W}/new_front.html").read().replace('<h2 id="p1new">1.0 New in this v2 edition', '<h2 id="p1new">1.0v2 New in this v2 edition') + '\n<h2 id="p1v">1.1 The verdict</h2>')
 front = front.replace("December 18, 2026 · Prepared for Cyrus G. Massoumi", "December 18, 2026 · v4 · Prepared for Cyrus G. Massoumi")
 
 dossier = md2html(fixes.family(fixes.fix_oldsonoma_body(prep("total_complaints_v2_2026-12-18/00_MASTER_END_TO_END_DOSSIER_2026-12-18.md"))))

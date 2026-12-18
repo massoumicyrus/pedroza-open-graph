@@ -107,6 +107,7 @@ intro = """<h1 id="p6">Part 6 — Original Complaints and Sent Emails, as Filed 
 <li>6.14 Prepared 3149 Vichy Avenue multi-agency complaint package (December 12, 2026), including the Agricultural Commissioner, U.S. EPA Region 9 and CSLB / Labor Commissioner complaints</li>
 <li>6.15 Facts restored from earlier master reports and the canonical inventory</li>
 <li>6.16 Napa County Public Records Act Request 26-2133 (December 12, 2026), with its 91 listed matters</li>
+<li>6.17 All-Code and All-Real-Estate Sweep Restorations (4 APNs, 7 Deeds, 1 Well Permit, P06-01508 EIR 21 APNs)</li>
 </ul>"""
 
 add_text_doc('s61', '6.1 Sworn FPPC Complaint COM-12122026-05630 (filed December 12, 2026) — record copy', open(f'{A}/fppc_dec12.md').read(), pre=False)
@@ -180,6 +181,35 @@ add_text_doc('s615', '6.15 Facts restored from earlier master reports and the ca
 sections.insert(len(sections), sections.pop())
 
 add_text_doc('s616', '6.16 Napa County Public Records Act Request 26-2133, oath-of-office demand and reporting questionnaire (submitted December 12, 2026, 1:03 PM PT), with its 91 listed conflict-of-interest, Form 700, land and permit matters', open('/tmp/pog_wt/research/filings_2026-12-12/cpra_26-2133_oaths_questionnaire.md').read())
+
+
+RESTORED_SWEEP = r"""6.17 All-Code and All-Real-Estate Sweep Restorations (December 18, 2026)
+
+This section restores every remaining real network parcel, parent APN, deed, well permit, and P06-01508 EIR parcel record found in the workspace and pedroza-open-graph repository sweep that was not yet in v4.
+
+A. Missing Network, Parent, and Easement APNs Restored (4 APNs)
+- 032-080-073: Retired parent APN for Circle R Ranch LLC / Peter Read parcel 032-550-022; carries Ag Irrigation well WCR0174142 (permit E06-01169, completed September 8, 2006, 810 ft, 200 GPM).
+- 040-050-031: Prior APN for 061-140-016 (2112 Monticello Rd, Brandt Mori / Silver Trail Ventures LLC); carries legacy pre-1991 wells (1964, 1980, 1991) with zero MST Groundwater Permits in 31 PBES records.
+- 046-610-019 (and 046-610-020): Trinitas Realty LLC avigation easement parcels approved alongside PHG Napa LLC (046-610-009) on a 5-0 YES vote by Alfredo Pedroza without recusal (BOS minutes 4423.txt).
+- 049-010-012: Prior APN for 049-010-037 (2119 Monticello Rd, La Amistad, Alfredo Pedroza); carries 1998 well permit 96-10781 and August 11, 2020 County groundwater correspondence to prior owners Robert M. and Janice M. Lee.
+
+B. Missing Deeds and Recorded Instruments Restored (7 Deeds)
+- 2015-0018149: Circle R Ranch LLC (Peter Read) vesting deed.
+- 2015-0018151: Foss Valley Ranch LLC (Peter Read) vesting deed.
+- 2016-0015038: June 21, 2016 deed on Pedroza Form 700 residential parcel 038-355-003 (3665 Parrett Ave, disclosed 2016).
+- 2022-0002258: February 2022 substitution and reconveyance of the Peter Read $1.7M carryback deed of trust (replaced by Altamura financing 2022-0002259).
+- 2023-0003167: Flores Revocable Living Trust to Thriving Vineyards, LLC deed on 046-351-011 (2110 Penny Ln, $4,458,394).
+- 2023-0003169: Flores Revocable Living Trust to Thriving Vineyards, LLC deed on 047-280-022 (1190 Bayview Ave, $2,440,775).
+- 2023-0012936: September 6, 2023 deed on Pedroza Form 700 residential parcel 007-352-009 (2433 Flagstone Dr, disclosed 2016-2024).
+
+C. Missing Well Permit Restored (1 Permit)
+- E06-01169: Napa County well permit for Circle R Ranch LLC Ag Irrigation well WCR0174142 (completed September 8, 2006, 810 ft, 200 GPM) on retired APN 032-080-073 (maps to 032-550-022).
+
+D. P06-01508 Circle S Ranch Final EIR Pre-Reparcelization Parcel List (21 APNs, 40 Proposed Vineyard Blocks, 1,593-Acre Holding)
+Source: P06_01508_PBES_ENVR_5_2_2024_032_550_014_000_CIRCLE_S_RANCH_LLC_PLANNING__806993.pdf (491 pp., Figure 4 on pp. 7, 15, 245, 270):
+032-080-032, 032-080-061, 032-080-062, 032-080-063, 032-080-064, 032-080-065, 032-080-066, 032-080-067, 032-080-068, 032-080-069, 032-080-070, 032-080-071, 032-080-072, 032-080-073, 032-080-074, 032-080-075, 032-080-076, 032-160-069, 032-160-070, 032-160-071, 032-160-072.
+"""
+add_text_doc('s617', '6.17 All-Code and All-Real-Estate Sweep Restorations (December 18, 2026)', RESTORED_SWEEP)
 
 doc = f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{intro}\n' + '\n'.join(s[2] for s in sections) + '</body></html>'
 open(f'{OUT}/appendix6.html', 'w').write(doc)

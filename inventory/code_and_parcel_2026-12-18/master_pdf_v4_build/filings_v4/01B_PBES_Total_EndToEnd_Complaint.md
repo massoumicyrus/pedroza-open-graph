@@ -123,6 +123,14 @@ This count restates my December 14, 2026 complaint to PBES Reception (12:58 AM),
 
 ---
 
+
+### Repeat-Violation History (Six Prior PBES Code Cases on Five Parcels) & Additional Verified Facts (December 18, 2026)
+
+1. **Six Prior PBES Code Cases on Five Network Parcels (Repeat Offenders):** County PBES archive records document six prior code cases on five of the parcels in this complaint: **CE15-00057** on APN **049-250-009** (3149 Vichy Avenue; three formal NOVs issued March 4, March 25, and April 20, 2015); **CE17-00030** on APN **032-120-032** (former 032-120-015, 2016 over-clearing); **CE18-00085** and **CE21-00007** on APN **046-351-011** (2110 Penny Lane, Pearls Farm Labor / Thriving Vineyards — making the current Kreuse Creek setback complaint the **third** code case on this parcel); **CE22-00199** on APN **049-242-001** (unpermitted-vineyard NOV); and **CE23-00181** on APN **061-140-016** (2112 Monticello Road, Freethy / Brandt Mori, August 8, 2023). Apply repeat-violation penalty tiers under NCC § 1.20.155.
+2. **Brandt Mori Acre Jump (APNs 032-120-032 & 061-140-016):** On APN **032-120-032** (4300 Atlas Peak Road), **11.24 acres** are planted against an unissued **7.92-acre** replant plan (**P25-00313**, filed December 22, 2025). On APN **061-140-016** (2112 Monticello Road, Silver Trail Ventures LLC), **3.888 acres** of vines sit with zero ECP, 19.5 ft from Milliken Creek (45-ft setback required), and an open 2023 code case (**CE23-00181**).
+3. **MST Groundwater Allowance Math on APN 049-242-001:** On APN **049-242-001** (9.56 acres in MST Groundwater-Deficient Area Unit 3), the 0.3 AF/acre/year deficient-area allowance equals **2.87 AF/year** (2.868 AF/yr). The 937-foot, **300 GPM** irrigation well completed June 21, 2024 under County permit **E24-00062** (**WCR2024-005764**) pumps 0.05524 AF/hour — exhausting the entire annual allowance in **52 hours** (51.92 hours).
+4. **P06-01508 Final Approved Block Map (APNs 032-550-013 & 032-550-022):** Live County GIS ECP polygons show **29.13 acres** of planted vines (21.925 ac on 032-550-013 + 7.203 ac on 032-550-022) outside all ECP polygons. Verify against the final December 22, 2011 approved block map for P06-01508.
+
 ## PART II — TIER 2 FIELD-VERIFICATION LEADS
 
 1. **APN 047-280-022 (1190 Bayview Ave, Thriving Vineyards, LLC / Leodegario Flores Martinez):** 4.501 ac of 7.675 mapped vineyard acres sit outside any ECP; two mapped wells (WCR2002-003685, WCR2002-003686); GIS maps 4 buildings vs. 1 Assessor building (+1,856 sq ft). Verify slope (>=5%), planting dates, and building permits.

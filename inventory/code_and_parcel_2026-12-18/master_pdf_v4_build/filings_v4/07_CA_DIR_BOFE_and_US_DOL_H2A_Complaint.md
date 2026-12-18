@@ -30,6 +30,9 @@ Live verification of the California DIR Farm Labor Contractor (FLC) Registry on 
 
 ---
 
+
+- **Expired Workers' Compensation Certificate on State Registry (Labor Code § 3700.5 Misdemeanor):** Live CA DIR FLC registry verification for **FLC000184249** shows Heritage Vineyard Management, Inc.'s workers' compensation certificate on file **expired October 1, 2026** (over two and a half months prior to this filing), while **37 FY2026 H-2A guest workers** were certified (128 positions FY2020–FY2026). Operating without valid workers' compensation insurance is a **misdemeanor** under **California Labor Code § 3700.5** (punishable by up to 1 year in county jail and a fine of not less than $10,000), triggers an immediate **BOFE stop-order** and $1,000-per-employee penalty under **Labor Code § 3710.1**, warrants **FLC license revocation**, exposes hiring growers to strict joint liability under **Labor Code § 1695.7**, and warrants **federal H-2A debarment** under **20 CFR §§ 655.132(b)(3) and 655.182**.
+
 ## Subject 2: Ricardo Dominguez / Dominguez Family Vineyards (CA DIR FLC-LR-1001271740 — EXPIRED NOVEMBER 22, 2026)
 
 - **Registered Address & Parcel Link:** Registered at **3681 Atlas Peak Rd, Napa, CA 94558** — verified via Napa County GIS as **APN 032-550-023** (owned by **Rocking R Ranch LLC / Peter Read**, part of the Circle R Ranch holding where Dominguez serves as ranch manager).
