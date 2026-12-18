@@ -1,5 +1,5 @@
 # FLEET ORDERS v2 — NETWORK LAND, CODE & REGULATORY AUDIT (CANONICAL)
-Version: 2026-12-18 v2 (supersedes Claude's v1; merges v1 + live baseline at commit \`e1016245\` + Claude's Dec 14 PBES red-team audit) · Owner: Cyrus · Applies to: Muse fleet, Grok, Claude
+Version: 2026-12-18 v2 (supersedes Claude's v1; merges v1 + live baseline at commit `e1016245` + Claude's Dec 14 PBES red-team audit) · Owner: Cyrus · Applies to: Muse fleet, Grok, Claude
 
 ## 0. MISSION
 Audit every parcel held or operated by every member of the Pedroza network for code, land-use, water, pesticide, alcohol, labor and enforcement-history violations. Rank findings by damage to the land: vines removed, entitlements frozen, irrigation stopped. Second goal: prove that the County did not enforce while Pedroza held office (the "immunity record").
@@ -7,21 +7,21 @@ Audit every parcel held or operated by every member of the Pedroza network for c
 Scope is TOTAL. Every APN, every entity, every year that records exist. Do not narrow scope. Do not stop at the first violation on a parcel.
 
 **Canonical baseline to pull first (audit and expand; do not redo):**
-- Repo: \`massoumicyrus/pedroza-open-graph\`, branch \`handoff/2026-12-18-canonical-code-and-parcel-inventory\`, HEAD \`e1016245\`
-- Directory: \`inventory/code_and_parcel_2026-12-18/\`
-  - \`CANONICAL_CODE_AND_PARCEL_INVENTORY.{json,md}\` (29-parcel seed + legal framework)
-  - \`DEEP_PARCEL_VIOLATIONS_2026-12-18.md\` + \`deep_parcel_violations.json\` (37 active parcels: GIS, wells, DWR OSWCR, eWRIMS, USGS 3DEP slopes, City Title 17 zoning, Assessor, 2015 vs 2026 aerials)
-  - \`DEEP_ENTITY_AND_REGULATORY_VIOLATIONS_2026-12-18.md\` + \`deep_entity_violations.json\` (252,204-row PUR audit, ABC/TTB, DOL H-2A, 2025 Leaving Office Form 700s, CAL-ACCESS lobbyist firm 1334301)
-  - \`AGENCY_COMPLAINTS_2026-12-18.md\` + \`AGENCY_COMPLAINTS_ADDENDUM_2026-12-18.md\`
+- Repo: `massoumicyrus/pedroza-open-graph`, branch `handoff/2026-12-18-canonical-code-and-parcel-inventory`, HEAD `e1016245`
+- Directory: `inventory/code_and_parcel_2026-12-18/`
+  - `CANONICAL_CODE_AND_PARCEL_INVENTORY.{json,md}` (29-parcel seed + legal framework)
+  - `DEEP_PARCEL_VIOLATIONS_2026-12-18.md` + `deep_parcel_violations.json` (37 active parcels: GIS, wells, DWR OSWCR, eWRIMS, USGS 3DEP slopes, City Title 17 zoning, Assessor, 2015 vs 2026 aerials)
+  - `DEEP_ENTITY_AND_REGULATORY_VIOLATIONS_2026-12-18.md` + `deep_entity_violations.json` (252,204-row PUR audit, ABC/TTB, DOL H-2A, 2025 Leaving Office Form 700s, CAL-ACCESS lobbyist firm 1334301)
+  - `AGENCY_COMPLAINTS_2026-12-18.md` + `AGENCY_COMPLAINTS_ADDENDUM_2026-12-18.md`
 
-**Output destinations.** Repo: \`inventory/network-audit/\` on a dated handoff branch. If a session is writing to Google Sheets instead, use the same file names as tab names (\`roster\`, \`parcels\`, \`S1_pedroza\`, ... \`NETWORK_AUDIT_RANKED\`) and the column schema in Section 8, and mirror the tabs back to the repo branch.
+**Output destinations.** Repo: `inventory/network-audit/` on a dated handoff branch. If a session is writing to Google Sheets instead, use the same file names as tab names (`roster`, `parcels`, `S1_pedroza`, ... `NETWORK_AUDIT_RANKED`) and the column schema in Section 8, and mirror the tabs back to the repo branch.
 
 ## 1. STANDING RULES (NON-NEGOTIABLE)
-1. Canonical source of truth: GitHub \`massoumicyrus/pedroza-open-graph\` (+ \`object-graph-public\`). Write outputs under \`inventory/network-audit/\`. Work on a dated handoff branch (\`handoff/YYYY-MM-DD-<session>\`) and open a PR. Never commit to main.
+1. Canonical source of truth: GitHub `massoumicyrus/pedroza-open-graph` (+ `object-graph-public`). Write outputs under `inventory/network-audit/`. Work on a dated handoff branch (`handoff/YYYY-MM-DD-<session>`) and open a PR. Never commit to main.
 2. Never file, email, submit, post or send anything without Cyrus's explicit approval.
 3. Never include Cyrus's mailing address or any family home street address. Cite APNs only. Never cite Cyrus as a source in anything agency-facing.
 4. **Esteban Llamas / 3162 Vichy guardrail:** Do NOT build or trigger Labor Code § 1695.7 grower joint-liability claims that touch 3162 Vichy (this could hit Cyrus's late mother's estate). Scope all FLC/labor enforcement strictly to Pedroza, Read, Mori, Flores, Heritage, Dominguez and Pearls parcels and operators.
-5. **Known false positive (drop it):** \`Vinedos Distribution, LLC\` (CA SOS 202111610249; ABC 00670515 / prior 00626960; Windsor/Santa Rosa) is an unrelated Ohio LLC. Do not attribute it to Pedroza. Also hold \`A&W Capital Ventures LLC\` (CA SOS 202252013551) until the "Alfredo Pedroza from San Francisco" identity is confirmed.
+5. **Known false positive (drop it):** `Vinedos Distribution, LLC` (CA SOS 202111610249; ABC 00670515 / prior 00626960; Windsor/Santa Rosa) is an unrelated Ohio LLC. Do not attribute it to Pedroza. Also hold `A&W Capital Ventures LLC` (CA SOS 202252013551) until the "Alfredo Pedroza from San Francisco" identity is confirmed.
 6. Primary records only: Napa County GIS layers, Assessor roll, Recorder document numbers, PBES/ECP permit numbers, CalAgPermits/PUR records (CPRA #26-1808, #26-2025, #26-2138 and later), Water Board records, eWRIMS, CA SOS bizfile, DIR FLC registry, ABC LicenseQuery, FPPC/NetFile, Board agendas/minutes, aerial imagery with capture date. Every fact carries its document ID or layer name and the date it was pulled.
 7. A missing record is a finding (state "no record found in <source> as of <date>"). It is not proof of absence.
 8. Ledger rule: collapse each person's entities into ONE counterparty. Pedroza + spouse + family + in-laws (incl. Ricardo Dominguez and Janet Llamas) = ONE unit. Record every flow between counterparties (land, money, easements, labor, addresses, permits, votes) in both directions.
@@ -104,27 +104,27 @@ Run S0 first. Then S1–S7 and X1–X8 in parallel. S8 runs last.
 
 | ID | Session | Charter | Output file |
 |---|---|---|---|
-| S0 | Roster & parcel master | SOS bizfile Statements of Information (all years) for every entity in all 7 units; Assessor + Recorder for every APN held since 2010; CalAgPermits Op ID sites; shared addresses. Expand 37 parcels to every APN held since 2010. | \`roster.csv\`, \`parcels.csv\` |
-| S1 | PEDROZA unit | C01–C17 on 032-160-072..-089, 049-250-009, 049-010-037, 003-133-009, 003-152-027, 004-291-024, 007-352-009, 038-451-022, 038-355-003, 061-151-008, 061-161-011, 007-065-005. Audit Vichy STRM-02 + 5,875 vs 872 sq ft; 2119 Monticello >$100k rent and use; 1207 Coombs leases, Bonita Bonita / 63 Raw Acres, Provecho DTC; Section 4 items 5–7. | \`S1_pedroza.csv\` |
-| S2 | READ unit | C01–C17 on 032-550-013..-017, -020..-025 + any new Read LLC APNs. Audit 29.13 ac outside P06-01508, -013 setback, -022/-015 ponds, -024/-022 domestic wells, -025 Williamson Act, P06-01508 Condition 6 pre-phase review gap; Read carry-back 2021-0018503. | \`S2_read.csv\` |
-| S3 | MORI unit | C01–C17 on 032-120-032, 032-120-027, retired 032-120-015, Land Trust overlap 032-480-028, every other 952 School St #101 / White Rabbit parcel. July 2025 clearing before P25-00313, 0.590-ac pond, setback, BC22-02116, Gandona PURs, T & M. | \`S3_mori.csv\` |
-| S4 | FLORES unit | C01–C17 on 002-153-009, 046-351-011, 047-280-022, 035-480-007/-008, 058-602-047, plus Flores Family Estates 2800599 and Artisan Cooperages. | \`S4_flores.csv\` |
-| S5 | LLAMAS unit | C01–C17 on Esteban Llamas parcels and entities; verify Vinedos AP LLC manager role and La Amistad / Stagecoach farming; verify "E. Llamas" signature. Strict guardrail 1.4. | \`S5_llamas.csv\` |
-| S6 | OPERATORS unit | Sites operated, not owned: Heritage (H-2A + expired FLC), Bianco, T & M, Grand Crew, Vinedresser, Big Ranch, Pearls (FLC000214972), Dominguez (expired FLC). Workers' comp (WCIRB; uninsured = stop-work under Labor Code § 3710.1), Cal/OSHA, WHD. | \`S6_operators.csv\` |
-| S7 | MURRAY unit | Missing from prior packets; build from scratch. S0 + C01–C17 on Michael Murray, Local People, NRWS-linked entities and parcels; Napa-Vallejo Waste Management Authority link; every flow to PEDROZA unit. | \`S7_murray.csv\` |
-| X1 | PUR rate & label math | Exact oz/ac per product per PUR at reported acres and at GIS acres vs CA DPR label max (per application and per year). Flags (a)–(e) in Section 7. | \`X1_pur_audit.csv\` |
-| X2 | Immunity record & CPRAs | 2010–2026 enforcement history for every APN/entity; seed CE17-00030, CE26-00291..293, FCE0808-0017, PWCE2610-0005; Bordona deer-fence emails. | \`X2_enforcement.csv\`, \`X2_cpra_list.md\` |
-| X3 | Water Boards & Milliken ally | CIWQS/SMARTS enrollment and farm-plan status: Region 2 Order R2-2017-0033 (032-160-084, 032-550-013, -022, 049-250-009, 049-010-037) and Region 5 ILRP (032-160-089, 032-120-032, -027). Map parcels draining to Milliken Reservoir. | \`X3_waterboard.csv\` |
-| X4 | Setback & WQTPO verification | Check USGS 3DEP slope math against actual text of NCC § 18.108.025 table + 2019 WQTPO (Ord. 1438) municipal-reservoir setbacks for every vine block within 300 ft of a mapped stream; acres of vines inside setback. Apply Section 4 correction 10. | \`X4_setbacks.csv\` |
-| X5 | Historic aerial planting dates | Pre-1991, 1993–2005, 2012–2019, 2020–2026 aerials (USGS EarthExplorer, UCSB FrameFinder, NAIP, ESRI Wayback) for every vine block; classify pre-1991 / 1991–2019 / post-2019 WQTPO / post-2024; clearing dates. | \`X5_planting_dates.csv\` |
-| X6 | Counterparty ledger & chain of title | Bidirectional flow ledger + chain of title (transfer-tax price vs assessed, deed-of-trust beneficiary). Priority docs: 2021-0018502, 2021-0018503, 2018-0019072, 2021-0013728, 2024-0018642, 2024-0018627, 2022-0020190/-0191, 2022-0022802/-22804, 2024-0013228, LLA 2110 + water easement 2025-0005409. | \`X6_ledger.csv\` |
-| X7 | Political law, Levine Act & limitations | FPPC/NetFile Form 460s for every roster person/entity × Board agendas 2021–01/06/2025 (±12 months) for Gov. Code § 84308 and § 87100 (incl. Big Ranch Vineyards rent, CA Farm Bureau, Pacific Hospitality Group, Bonita Bonita, 63 Raw Acres). CAL-ACCESS firm 1334301 revolving-door audit. Statute-of-limitations table, soonest first. | \`X7_political_and_sol.csv\` |
-| X8 | Red team (Grok) | Hostile defense counsel on every Grade A/B finding from S1–S7 and X1–X7: strongest innocent explanation, document that would prove it, downgrade failures. (In v1 this was X7.) | \`X8_redteam.csv\` |
-| S8 | Merge, score & rank | Merge and dedupe by APN + check; sum L1/L2/L3 acres per unit and parcel; pair with X2 immunity history and X7 soonest limitation dates. | \`NETWORK_AUDIT_RANKED.md\` |
+| S0 | Roster & parcel master | SOS bizfile Statements of Information (all years) for every entity in all 7 units; Assessor + Recorder for every APN held since 2010; CalAgPermits Op ID sites; shared addresses. Expand 37 parcels to every APN held since 2010. | `roster.csv`, `parcels.csv` |
+| S1 | PEDROZA unit | C01–C17 on 032-160-072..-089, 049-250-009, 049-010-037, 003-133-009, 003-152-027, 004-291-024, 007-352-009, 038-451-022, 038-355-003, 061-151-008, 061-161-011, 007-065-005. Audit Vichy STRM-02 + 5,875 vs 872 sq ft; 2119 Monticello >$100k rent and use; 1207 Coombs leases, Bonita Bonita / 63 Raw Acres, Provecho DTC; Section 4 items 5–7. | `S1_pedroza.csv` |
+| S2 | READ unit | C01–C17 on 032-550-013..-017, -020..-025 + any new Read LLC APNs. Audit 29.13 ac outside P06-01508, -013 setback, -022/-015 ponds, -024/-022 domestic wells, -025 Williamson Act, P06-01508 Condition 6 pre-phase review gap; Read carry-back 2021-0018503. | `S2_read.csv` |
+| S3 | MORI unit | C01–C17 on 032-120-032, 032-120-027, retired 032-120-015, Land Trust overlap 032-480-028, every other 952 School St #101 / White Rabbit parcel. July 2025 clearing before P25-00313, 0.590-ac pond, setback, BC22-02116, Gandona PURs, T & M. | `S3_mori.csv` |
+| S4 | FLORES unit | C01–C17 on 002-153-009, 046-351-011, 047-280-022, 035-480-007/-008, 058-602-047, plus Flores Family Estates 2800599 and Artisan Cooperages. | `S4_flores.csv` |
+| S5 | LLAMAS unit | C01–C17 on Esteban Llamas parcels and entities; verify Vinedos AP LLC manager role and La Amistad / Stagecoach farming; verify "E. Llamas" signature. Strict guardrail 1.4. | `S5_llamas.csv` |
+| S6 | OPERATORS unit | Sites operated, not owned: Heritage (H-2A + expired FLC), Bianco, T & M, Grand Crew, Vinedresser, Big Ranch, Pearls (FLC000214972), Dominguez (expired FLC). Workers' comp (WCIRB; uninsured = stop-work under Labor Code § 3710.1), Cal/OSHA, WHD. | `S6_operators.csv` |
+| S7 | MURRAY unit | Missing from prior packets; build from scratch. S0 + C01–C17 on Michael Murray, Local People, NRWS-linked entities and parcels; Napa-Vallejo Waste Management Authority link; every flow to PEDROZA unit. | `S7_murray.csv` |
+| X1 | PUR rate & label math | Exact oz/ac per product per PUR at reported acres and at GIS acres vs CA DPR label max (per application and per year). Flags (a)–(e) in Section 7. | `X1_pur_audit.csv` |
+| X2 | Immunity record & CPRAs | 2010–2026 enforcement history for every APN/entity; seed CE17-00030, CE26-00291..293, FCE0808-0017, PWCE2610-0005; Bordona deer-fence emails. | `X2_enforcement.csv`, `X2_cpra_list.md` |
+| X3 | Water Boards & Milliken ally | CIWQS/SMARTS enrollment and farm-plan status: Region 2 Order R2-2017-0033 (032-160-084, 032-550-013, -022, 049-250-009, 049-010-037) and Region 5 ILRP (032-160-089, 032-120-032, -027). Map parcels draining to Milliken Reservoir. | `X3_waterboard.csv` |
+| X4 | Setback & WQTPO verification | Check USGS 3DEP slope math against actual text of NCC § 18.108.025 table + 2019 WQTPO (Ord. 1438) municipal-reservoir setbacks for every vine block within 300 ft of a mapped stream; acres of vines inside setback. Apply Section 4 correction 10. | `X4_setbacks.csv` |
+| X5 | Historic aerial planting dates | Pre-1991, 1993–2005, 2012–2019, 2020–2026 aerials (USGS EarthExplorer, UCSB FrameFinder, NAIP, ESRI Wayback) for every vine block; classify pre-1991 / 1991–2019 / post-2019 WQTPO / post-2024; clearing dates. | `X5_planting_dates.csv` |
+| X6 | Counterparty ledger & chain of title | Bidirectional flow ledger + chain of title (transfer-tax price vs assessed, deed-of-trust beneficiary). Priority docs: 2021-0018502, 2021-0018503, 2018-0019072, 2021-0013728, 2024-0018642, 2024-0018627, 2022-0020190/-0191, 2022-0022802/-22804, 2024-0013228, LLA 2110 + water easement 2025-0005409. | `X6_ledger.csv` |
+| X7 | Political law, Levine Act & limitations | FPPC/NetFile Form 460s for every roster person/entity × Board agendas 2021–01/06/2025 (±12 months) for Gov. Code § 84308 and § 87100 (incl. Big Ranch Vineyards rent, CA Farm Bureau, Pacific Hospitality Group, Bonita Bonita, 63 Raw Acres). CAL-ACCESS firm 1334301 revolving-door audit. Statute-of-limitations table, soonest first. | `X7_political_and_sol.csv` |
+| X8 | Red team (Grok) | Hostile defense counsel on every Grade A/B finding from S1–S7 and X1–X7: strongest innocent explanation, document that would prove it, downgrade failures. (In v1 this was X7.) | `X8_redteam.csv` |
+| S8 | Merge, score & rank | Merge and dedupe by APN + check; sum L1/L2/L3 acres per unit and parcel; pair with X2 immunity history and X7 soonest limitation dates. | `NETWORK_AUDIT_RANKED.md` |
 
 ## 6. S0 AND PER-PARCEL CHECKLIST
 **S0 steps:** (1) SOS bizfile Statements of Information, all years → officers, managers, members, agent, addresses (bizfile blocks cloud IPs; run from a residential / non-rate-limited IP). (2) Assessor roll + Recorder grantor/grantee index: every APN held by any roster person or entity, current and sold since 2010. (3) CalAgPermits: every Op ID site (site ID, APN, address, planted acres, years). (4) Shared addresses → every other entity registered there.
-\`parcels.csv\` columns: APN, current owner, owner unit, acquired (doc #, date), sold (doc #, date), acreage, zoning, situs (APN-only if a family home), Op ID sites on parcel, operators on parcel.
+`parcels.csv` columns: APN, current owner, owner unit, acquired (doc #, date), sold (doc #, date), acreage, zoning, situs (APN-only if a family home), Op ID sites on parcel, operators on parcel.
 
 **S1–S7 run ALL checks on EVERY parcel:**
 | Code | Check | Source | Violation trigger |
@@ -165,7 +165,7 @@ Run S0 first. Then S1–S7 and X1–X8 in parallel. S8 runs last.
 **X8 — Red team.** For every A/B finding: best defense, record that would prove it, survives or not. Start from Section 4.
 
 ## 8. FINDING FORMAT (every session, one row per finding)
-\`finding_id\` = \`NET-<session>-<APN>-<check code>-<nn>\` (e.g. NET-S1-032160084-C05-01)
+`finding_id` = `NET-<session>-<APN>-<check code>-<nn>` (e.g. NET-S1-032160084-C05-01)
 Columns: finding_id, unit, APN, entity, check_code, fact (one sentence), numbers (acres/ft/oz/$), source_doc_ids_and_pull_date, innocent_explanation, defeating_record_status (held / to request), grade (A/B/C), land_impact_tier, agency, statute_code_section (from actual text), limitation_date, ledger_row_ids.
 
 ## 9. S8 — MERGE, SCORE, RANK
@@ -173,11 +173,11 @@ Columns: finding_id, unit, APN, entity, check_code, fact (one sentence), numbers
 2. Per unit and per parcel: count of A/B findings by tier; vine acres exposed to removal (L2); entitled acres exposed to freeze (L1); irrigation-dependent acres exposed (L3).
 3. Rank parcels by L1 acres, then L2, then L3.
 4. Immunity table: each L1–L3 finding next to its X2 history (complaint ignored? approval issued over it? during Pedroza's tenure?).
-5. Output \`NETWORK_AUDIT_RANKED.md\`: top 25 parcels, top findings per agency (PBES, Ag Commissioner/DPR, Water Boards, City of Napa, City of Napa Utilities, DIR, ABC), CPRA list, limitation dates sorted soonest first.
+5. Output `NETWORK_AUDIT_RANKED.md`: top 25 parcels, top findings per agency (PBES, Ag Commissioner/DPR, Water Boards, City of Napa, City of Napa Utilities, DIR, ABC), CPRA list, limitation dates sorted soonest first.
 6. Draft nothing for agencies. Cyrus approves before any filing is written or sent.
 
 ## 10. DONE MEANS
-- Every APN in \`parcels.csv\` has a row for every check C01–C17 (a finding, "clear", or "no record found <source> <date>").
+- Every APN in `parcels.csv` has a row for every check C01–C17 (a finding, "clear", or "no record found <source> <date>").
 - Every operator Op ID site is reconciled in X1.
 - Every A/B finding has passed X8.
 - Section 4 holds (birds, oak easements, "E. Llamas" signature, Form 700 membership dates) are resolved or marked open with the exact record needed.
